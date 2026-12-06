@@ -13,7 +13,8 @@ The halves overlap by a few lines; do not transcribe the overlapping lines twice
 
 ## Transcription rules (diplomatic)
 
-- Keep spelling, capitals, punctuation, abbreviations and superscript abbreviations as written (write superscripts inline: `Sept 4th`, `Capt`, `&c`). Keep `&`. Do not correct or modernise.
+- Keep spelling, capitals and punctuation as written. Bring superscript letters down to the line. Keep `&`. Do not correct or modernise.
+- Expand every abbreviation, putting the letters you supply in square brackets inside the word and keeping the letters and any point or colon the scribe wrote: `q[ue]`, `S[ua]. Ex[celenci]a.`, `voorn[oemde]:`, `Cap[tain]`, `Sep[tember]`. A sign with no letter of its own (tilde, stroke, loop) is replaced by the bracketed letters. Follow the scribe's own spelling of the word where it is written in full elsewhere. Do not expand `&` or numerals. If the expansion is uncertain, leave the abbreviation as written and add `[?]`. See `docs/EDITORIAL.md`.
 - Keep the manuscript's line breaks inside an entry as `\n` in the JSON string. A word broken across lines stays broken as written.
 - Struck-through text: `~~text~~`. Text inserted above the line: `^text^`. Underlined: `_text_`.
 - Editorial additions only in square brackets: `[illegible]`, `[?]`, `[blot]`, `[torn]`, `[sketch of ...]`.

@@ -91,7 +91,7 @@ export function drawMap(slug: string, route: Route, spec: MapSpec): string {
     const xy = proj([s.lon, s.lat]); if (!xy) continue;
     const L = spec.labels?.[s.id] || {};
     const dx = L.dx ?? 8, dy = L.dy ?? 4, anchor = L.anchor || "start";
-    out.push(`<a href="/${slug}/text/${s.leaf}" class="m-stop" data-stop="${s.id}" data-tip="${esc(`${s.name} · ${s.modern}${s.dates ? " · " + s.dates : ""}`)}">` +
+    out.push(`<a href="/${slug}/text/${s.leaf}" class="m-stop${(s as any).est ? " est" : ""}" data-stop="${s.id}" data-tip="${esc(`${s.name} · ${s.modern}${s.dates ? " · " + s.dates : ""}`)}">` +
       `<circle cx="${xy[0].toFixed(1)}" cy="${xy[1].toFixed(1)}" r="4.2"/>` +
       (L.hide ? "" : `<text x="${(xy[0] + dx).toFixed(1)}" y="${(xy[1] + dy).toFixed(1)}" text-anchor="${anchor}">${esc(s.name)}</text>`) + `</a>`);
   }

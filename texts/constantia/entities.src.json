@@ -5,8 +5,8 @@
   "name": "Cornelis van Schaik",
   "forms": [
    "Cornelis van schaik",
-   "C:s V:n Schaik",
-   "Capt:n",
+   "Cs Vn Schaik",
+   "Captn",
    "Schaik"
   ],
   "modern": "",
@@ -23,8 +23,8 @@
   "name": "Pieter de Jong",
   "forms": [
    "Pieter de Jong",
-   "P:r De Jong",
-   "P:r de Jong",
+   "Pr De Jong",
+   "Pr de Jong",
    "De Jong:"
   ],
   "modern": "",
@@ -42,7 +42,7 @@
   "forms": [
    "marten muller",
    "Marten muller",
-   "M:n Muller"
+   "Mn Muller"
   ],
   "modern": "",
   "lat": null,
@@ -295,7 +295,7 @@
   "type": "person",
   "name": "John Hutton",
   "forms": [
-   "Capt:n John hutton",
+   "Captn John hutton",
    "Engels Loos",
    "Englesch Loos"
   ],
@@ -315,7 +315,7 @@
   "name": "Jonathan Smart",
   "forms": [
    "Jonatam Smart",
-   "Jona:t: Smart",
+   "Jonat: Smart",
    "heer Smart",
    "heer smart",
    "smart"
@@ -457,7 +457,7 @@
    "gesant van Candi",
    "Candiase ambass:",
    "ambassadeur",
-   "ambass:r",
+   "ambassr",
    "ambassr:",
    "ambassr.",
    "gesant"
@@ -616,7 +616,7 @@
   "type": "place",
   "name": "P:o waij",
   "forms": [
-   "P:o waij"
+   "Po waij"
   ],
   "modern": "Pulau Weh, Aceh, Indonesia",
   "lat": 5.84,
@@ -1798,7 +1798,7 @@
    "opperhooft",
    "opperhoofd",
    "opperhoofde",
-   "opperh:t",
+   "opperht",
    "opperh:"
   ],
   "modern": "",
@@ -1990,10 +1990,9 @@
   "forms": [
    "Ambassadeurs",
    "ambassadeurs",
-   "ambass:rs",
-   "ambass:s",
-   "sendelingen",
-   "ambassr"
+   "ambassrs",
+   "ambasss",
+   "sendelingen"
   ],
   "modern": "",
   "lat": null,
@@ -2100,7 +2099,7 @@
   "type": "word",
   "name": "rd:s",
   "forms": [
-   "rd:s"
+   "rds"
   ],
   "modern": "",
   "lat": null,
@@ -2121,7 +2120,7 @@
    "Pagooden",
    "pagood",
    "Pagood",
-   "pag:n",
+   "pagn",
    "pag:"
   ],
   "modern": "",
@@ -2183,7 +2182,7 @@
   "type": "word",
   "name": "vaam",
   "forms": [
-   "v:m",
+   "vm",
    "vaam"
   ],
   "modern": "",

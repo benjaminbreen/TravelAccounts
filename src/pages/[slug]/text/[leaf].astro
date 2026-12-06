@@ -189,6 +189,7 @@ const title = `${U} ${n}${range ? ` · ${range}` : ""} · ${m.short}`;
   .tx :global(del) { color: var(--ink-3); text-decoration-thickness: 1px; }
   .tx :global(.ins) { font-size: 0.82em; vertical-align: 0.38em; color: var(--ink-2); }
   .tx :global(.ins)::before { content: "⸌"; color: var(--ink-3); } .tx :global(.ins)::after { content: "⸍"; color: var(--ink-3); }
+  .tx :global(.ex), .en :global(.ex) { color: var(--ink-3); }
   .tx :global(.ed) { font: 0.8em var(--f-ui); color: var(--ink-3); }
   .tx :global(.q) { font: 600 0.62em var(--f-ui); vertical-align: 0.6em; color: var(--accent); margin-left: 1px; cursor: help; }
   .tx :global(a.ent) { text-decoration: underline dotted; text-decoration-color: color-mix(in srgb, var(--accent) 55%, transparent); text-underline-offset: 4px; text-decoration-thickness: 1.5px; }

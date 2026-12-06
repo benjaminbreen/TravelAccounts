@@ -6,7 +6,7 @@ import { SITE_NAME } from "../config";
   <header class="wrap page-head"><span class="label">{SITE_NAME}</span><h1>About</h1></header>
   <div class="wrap narrow body">
     <article class="prose">
-      <p>{SITE_NAME} publishes travel accounts that survive only in manuscript: ships' journals, traders' logs, diaries and relations of voyages written between the sixteenth and nineteenth centuries that have not been printed, or not translated into English. Each account is given in full, leaf by leaf, beside images of the manuscript.</p>
+      <p>{SITE_NAME} publishes travel accounts that survive only in manuscript: ships' journals, traders' logs, diaries and relations of voyages written between the sixteenth and nineteenth centuries that have not been printed. Each account is given in full, leaf by leaf, beside images of the manuscript.</p>
       <h2 id="what">What each edition contains</h2>
       <ul>
         <li>A transcription of every leaf, with the page image beside it and a link to the same page at the holding institution or the Internet Archive.</li>
@@ -15,17 +15,22 @@ import { SITE_NAME } from "../config";
         <li>Notes on the people, peoples, vessels and places named, gathered in an index.</li>
         <li>Maps drawn from the positions and places recorded in the text.</li>
       </ul>
+      <h2 id="scope">What is published</h2>
+      <p>Accounts of journeys written between 1500 and 1900 for which no printed edition, transcription or translation of the full text has been found. The introduction to each account lists what was searched and what was not consulted. If an edition comes to light later, the account stays and the edition is cited at the head of its introduction. Manuscript copies of texts that are already in print are not published.</p>
       <h2 id="method">Method</h2>
-      <p>Transcriptions are diplomatic. Spelling, capitals, punctuation and abbreviations stand as written, and the line breaks of the manuscript are kept (a button on each page runs the lines together for easier reading). Words struck out by the writer are shown struck out; words added above the line are set between ⸌ and ⸍. Everything supplied by the editor is in square brackets. A small raised question mark follows a word whose reading is doubtful.</p>
-      <p>The first reading of each leaf is made from high-resolution page images by Claude, an AI model made by Anthropic, working a few pages at a time under the editor's direction. A sample of leaves is then read a second time independently, the two readings are compared word by word, and every difference is settled against the image. The share of words that the first reading got wrong in that sample is stated in the introduction to each account. Leaves outside the sample have had one reading only, and names and figures in them should be checked against the image before they are quoted.</p>
-      <p>Notes identify people and places from published scholarship, which is cited. Where an identification is uncertain or was not found, the note says so.</p>
+      <p>Transcriptions are diplomatic. Spelling, capitals and punctuation stand as written, and the line breaks of the manuscript are kept (a button on each page runs the lines together for easier reading). Abbreviations are expanded with the supplied letters in square brackets inside the word. Words struck out by the writer are shown struck out; words added above the line are set between ⸌ and ⸍. Everything supplied by the editor is in square brackets. A small raised question mark follows a word whose reading is doubtful.</p>
+      <p>In translations, proper names keep the manuscript's spelling, and the modern form follows in square brackets at the first mention on each page where the identification is secure.</p>
+      <h2 id="ai">How the texts are read</h2>
+      <p>The readings are made by Claude Fable 5.2, an AI model made by Anthropic, working from high-resolution page images a few pages at a time under the editor's direction. No person has collated the transcriptions against the manuscripts.</p>
+      <p>Each page is read once. For an account marked "read twice", every page is then read a second time independently, without sight of the first reading. The two readings are compared word by word by a script, and each difference of substance is settled by a third reading of the image. For an account marked "sampled", this is done for a spread sample of pages and the others have had one reading only. The share of words that the first reading got wrong is stated on each account's page and in its introduction.</p>
+      <p>The same model drafts the translation, the notes and the introduction. Before any reading starts it searches for an existing edition and records what it opened and what it could not consult. Names and figures should be checked against the image before they are quoted; names of places and people are the words most often misread.</p>
+      <p>Notes identify people and places from published scholarship, which is cited. A note that does not rest on a source that was opened is marked as not checked. Where an identification was not found, the note says so. On the maps, a hollow circle marks an estimated position.</p>
+      <p>The full rules are in the <a href="https://github.com/benjaminbreen/TravelAccounts/blob/main/docs/EDITORIAL.md">editorial policy</a>.</p>
       <h2 id="corrections">Corrections</h2>
-      <p>Corrections to readings, identifications and notes are welcome, and knowledge held by the communities whose ancestors and homelands appear in these accounts is especially welcome. Write to Benjamin Breen through <a href="https://benjaminpbreen.com">benjaminpbreen.com</a>.</p>
+      <p>Corrections are made in place, and the record of changes is the history of the <a href="https://github.com/benjaminbreen/TravelAccounts">repository</a>. Corrections to readings, identifications and notes are welcome, and knowledge held by the communities whose ancestors and homelands appear in these accounts is especially welcome. Write to Benjamin Breen through <a href="https://benjaminpbreen.com">benjaminpbreen.com</a>.</p>
       <h2 id="rights">Rights</h2>
-      <p>Transcriptions, translations, notes and maps are released under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Page images remain with the institutions that hold the manuscripts and are reproduced from their public scans; each account names its source. Coastlines on the maps are from Natural Earth.</p>
-      <h2 id="name">The name</h2>
-      <p>“{SITE_NAME}” is a working title.</p>
-    </article>
+      <p>Transcriptions, translations, notes and maps are released under <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a>. Page images remain with the institutions that hold the manuscripts and are reproduced from their public scans; each account names its source. Coastlines on the maps are from Natural Earth.</p>
+      </article>
   </div>
 </Base>
 <style>.body { padding-top: 36px; }</style>

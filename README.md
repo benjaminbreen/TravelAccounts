@@ -1,6 +1,6 @@
 # Unprinted Voyages
 
-Editions of manuscript travel accounts that have not been printed. Each text is transcribed in full, shown beside its page images, annotated and mapped. The site name is provisional.
+Editions of manuscript travel accounts that have not been printed. Each text is transcribed in full, shown beside its page images, annotated and mapped. The rules the editions follow are in [docs/EDITORIAL.md](docs/EDITORIAL.md).
 
 ## Texts
 
@@ -31,7 +31,7 @@ No edition or translation was found; a machine transcription is online.
 
 ## Status of the texts
 
-The transcriptions were read from the page images by Claude, an AI model made by Anthropic, under the editor's direction. No person has yet collated them against the manuscripts. Each account carries one of four labels: read once, sampled, read twice, collated.
+The transcriptions were read from the page images by Claude Fable 5.2, an AI model made by Anthropic, under the editor's direction. No person has yet collated them against the manuscripts. Each account carries one of four labels: read once, sampled, read twice, collated.
 
 Rob Roy journal (sampled): every leaf was read once. Thirty-four leaves (11,744 words) were read a second time independently, the two readings were compared word by word, and each difference was settled against the image. The first reading was wrong in 212 words, an accuracy of 98.2 per cent. The 34 sampled leaves are corrected; the others are not. Of the 480 notes, 216 rest on a source that was opened; the rest are marked as not checked or not identified.
 
@@ -80,4 +80,4 @@ Follow `docs/PIPELINE.md`: check that the text is unprinted, set up `meta.json` 
 
 ## Credits and rights
 
-Made by Benjamin Breen. Page images of the Rob Roy journal are from the Nantucket Historical Association's digitisation, published on the Internet Archive with a public domain mark. Page images of the Bishop of Nanking's journey are served by the Biblioteca Nacional de Portugal.
+Made by Benjamin Breen. Transcriptions, translations, notes, introductions and maps are released under CC BY-NC 4.0. Page images of the Rob Roy journal are from the Nantucket Historical Association's digitisation, published on the Internet Archive with a public domain mark. Page images of the Bishop of Nanking's journey are served by the Biblioteca Nacional de Portugal.

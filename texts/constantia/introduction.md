@@ -61,9 +61,9 @@ Not consulted: Wagenaar; Goonewardena on Ayutthaya and Sri Lanka; Dewaraja's *Ka
 
 Every page was read twice from the images, independently, and the two readings were compared word by word. Where they differed in more than word division, the page was read a third time to decide between them. There were 605 such differences in about 12,300 words, of which 279 were differences of convention. The first reading was wrong in 272 words, an accuracy of 97.8 per cent before correction.
 
-The transcription keeps the spelling, capitals, punctuation, abbreviations and line breaks of the copy. Two conventions depart from the letter. The hand ends many words with a stroke that stands for a final e or en; these are written out. On left-hand pages the scan cuts off the ends of many lines at the binding; letters supplied there are in square brackets, and "[cut]" marks a loss that could not be supplied. A doubtful reading is followed by "[?]".
+The transcription keeps the spelling, capitals, punctuation and line breaks of the copy. Abbreviations are expanded, with the letters supplied in square brackets: "voorn[oemde]:", "E[dele]: Comp[agnie]:". The expansions were made from the transcription, without a further look at the images. The hand ends many words with a stroke that stands for a final e or en; these are written out without brackets. On left-hand pages the scan cuts off the ends of many lines at the binding; letters supplied there are also in square brackets, and "[cut]" marks a loss that could not be supplied. A doubtful reading is followed by "[?]".
 
-The English translation is close and expands abbreviations silently. Proper names in it keep the manuscript's spelling; the notes give the modern names.
+The English translation is close. Proper names in it keep the manuscript's spelling, with the modern name in square brackets at the first mention on each page where the place is identified.
 
 The names of the villages between the landing place and Martaban are the least certain readings, and the clerk who copied them may not have understood them either.
 

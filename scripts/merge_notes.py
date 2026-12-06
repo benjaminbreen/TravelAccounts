@@ -1,3 +1,4 @@
+import unicodedata
 """Merge the note files in work/<slug>/notes/ into texts/<slug>/entities.src.json.
 If work/<slug>/itinerary.json exists, also add its stops and itinerary to texts/<slug>/route.src.json.
 
@@ -17,6 +18,9 @@ for f in glob.glob(os.path.join(W, "tx", "*.json")):
         for t in (e.get("text") or "", str(mg), e.get("place_ms") or ""):
             lines.update(t.split("\n"))
 blob = "\n".join(lines)
+# names are matched as if bracketed expansions and supplied letters (q[ue], gekom[en]) were not there
+_MARKS = {"torn", "hole", "blot", "cut", "lost", "illegible", "sic", "gutter", "catchword", "signature", "blank", "paraph"}
+blob += "\n" + re.sub(r"(?:(?<=[^\W\d_])|(?=\[[^\W\d_]+\][^\W\d_]))\[([^\W\d_]+)\]", lambda m: "" if m.group(1).lower() not in _MARKS else m.group(0), blob)
 
 ents, seen = [], {}
 for f in sorted(glob.glob(os.path.join(W, "notes", "*.json"))):
@@ -30,7 +34,13 @@ for f in sorted(glob.glob(os.path.join(W, "notes", "*.json"))):
             e["id"] += "-" + e["type"]
         good = []
         for fm in e.get("forms", []):
-            if not fm or "\n" in fm or "[?]" in fm or "^" in fm or "~~" in fm or len(fm) < 3 or fm not in blob:
+            orig = fm
+            if fm and fm not in blob:
+                # a sign inside the word may since have been replaced by bracketed letters
+                alt = unicodedata.normalize("NFC", re.sub(r"(?<=\w)[:~\u0303](?=\w|$)", "", unicodedata.normalize("NFD", fm).replace("\u0303", "")))
+                alt2 = re.sub(r"(?<=\w):(?=\w)", "", fm)
+                fm = next((x for x in (alt2, alt) if x in blob), fm)
+            if not fm or "\n" in fm or "[?]" in fm or "^" in fm or "~~" in fm or len(orig) < 3 or fm not in blob:
                 print("form dropped:", e["id"], repr(fm), file=sys.stderr); continue
             good.append(fm)
         e["forms"] = good

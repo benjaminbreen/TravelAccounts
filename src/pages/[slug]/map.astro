@@ -90,6 +90,7 @@ const est = R.track.filter((t: any) => t.est).length;
   .m-fix circle { fill: var(--surface); stroke-width: 1; }
   .m-fix:hover circle, .m-fix.on circle { r: 5.5; fill: var(--accent); stroke: var(--accent); }
   .m-stop circle { fill: var(--ink); stroke: var(--surface); stroke-width: 1.4; }
+  .m-stop.est circle { fill: var(--surface); stroke: var(--ink); stroke-width: 1.6; }
   .m-stop text { font: 500 11.5px var(--f-ui); fill: var(--ink); paint-order: stroke; stroke: var(--land); stroke-width: 3px; stroke-linejoin: round; }
   .map-world .m-stop text { stroke: var(--sea); }
   .m-stop:hover circle, .m-stop.on circle { fill: var(--accent); r: 6.5; }

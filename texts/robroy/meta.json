@@ -14,12 +14,12 @@
  "summary": "A young Bostonian's journal of four years in the maritime fur trade: out round Cape Horn to Hawaii, three seasons trading for sea otter skins among the Haida, Tlingit and Tsimshian, then home by Agrihan, Canton, the Sunda Strait and Rio de Janeiro. It names chiefs and harbours, records the quarrels of rival Boston vessels, and holds a vocabulary of the trade language of the coast.",
  "cover": 4,
  "leaves": 242,
- "status": "first complete transcription",
  "source": {
   "name": "Internet Archive",
   "url": "https://archive.org/details/ms220log212",
   "pageUrl": "https://archive.org/details/ms220log212/page/n{leaf}/mode/1up",
-  "rights": "Nantucket Historical Association; public domain mark"
+  "rights": "Nantucket Historical Association; public domain mark",
+  "image": "https://iiif.archive.org/image/iiif/3/ms220log212%2FMS220_Log212_jp2.zip%2FMS220_Log212_jp2%2FMS220_Log212_{leaf4}.jp2/full/{w},/0/default.jpg"
  },
  "facts": [
   [
@@ -48,7 +48,7 @@
   ],
   [
    "Transcription",
-   "67,000 words. Measured accuracy of the first reading 98.2 per cent on a sample of 34 leaves; see the introduction."
+   "About 67,000 words."
   ]
  ],
  "sections": [
@@ -169,5 +169,15 @@
    "vessel": "lascar",
    "blurb": "Blank leaves, a table of distances sailed, a worked lunar observation, bets with Captain Harris and pencilled trading orders."
   }
- ]
+ ],
+ "kind": "Sea journal",
+ "regions": [
+  "Northwest Coast",
+  "Hawaiʻi",
+  "China",
+  "Pacific",
+  "Atlantic"
+ ],
+ "reading": "sampled",
+ "accuracy": "98.2 per cent on 34 leaves read twice"
 }

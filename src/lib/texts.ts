@@ -7,24 +7,24 @@ const ROOT = path.join(process.cwd(), "texts");
 
 export interface Entry {
   id: string; date_ms: string; date_iso: string | null; place_ms: string; continued: boolean;
-  courses?: string[]; winds?: string[]; margin?: string; html: string; lat: number | null; lon: number | null;
+  courses?: string[]; winds?: string[]; margin?: string; html: string; html_en?: string; lat: number | null; lon: number | null;
   notes?: { id: string; label: string; type: string }[];
 }
 export interface Leaf {
   leaf: number; kind: string; head: string; summary: string; section: string; entries: Entry[];
-  uncertain?: string; first?: string | null; last?: string | null; place?: string; external?: { label: string; href: string };
+  uncertain?: string; readings?: number; first?: string | null; last?: string | null; place?: string; external?: { label: string; href: string };
 }
 export interface Entity {
   id: string; type: "person" | "ship" | "place" | "people" | "word" | "goods"; name: string; forms: string[];
-  modern?: string; lat?: number; lon?: number; note: string; sources?: string[];
+  modern?: string; lat?: number; lon?: number; note: string; sources?: string[]; ref?: string; checked?: boolean;
   mentions: { leaf: number; entry: string; date: string | null }[];
 }
 export interface Section { id: string; title: string; from: number; to: number; dates: string; blurb: string; vessel?: string }
 export interface Meta {
   slug: string; title: string; short: string; keeper: string; dates: string; years: [number, number];
   repository: string; shelfmark: string; language: string; summary: string; cover: number;
-  source: { name: string; url: string; pageUrl: string; rights: string }; leaves: number; sections: Section[];
-  facts: [string, string][]; status?: string;
+  source: { name: string; url: string; pageUrl: string; image?: string; rights: string }; leaves: number; sections: Section[];
+  facts: [string, string][]; kind?: string; regions?: string[]; reading?: "once" | "sampled" | "twice" | "collated"; accuracy?: string; translated?: boolean;
 }
 export interface Route {
   track: { d: string; lat: number; lon: number; leaf: number; entry: string; vessel: string }[];
@@ -48,6 +48,37 @@ export const entities = (slug: string) => memo(`e:${slug}`, () => read<Entity[]>
 export const route = (slug: string) => memo(`r:${slug}`, () => read<Route>(slug, "route.json", { track: [], stops: [] }));
 export const vocabulary = (slug: string) => memo(`v:${slug}`, () => read<any>(slug, "vocabulary.json", null));
 export const allMeta = () => slugs().map(meta).sort((a, b) => a.years[0] - b.years[0]);
+
+// Page images are loaded from the holding library (meta.source.image, a template with {leaf}, {leaf4}, {w}).
+// Only thumbnails are kept in the repository, under public/scans/<slug>/.
+export const imageUrl = (m: Meta, leaf: number, w = 1400) =>
+  m.source.image
+    ? m.source.image.replace("{leaf4}", String(leaf).padStart(4, "0")).replace("{leaf}", String(leaf)).replace("{w}", String(w))
+    : `/scans/${m.slug}/${String(leaf).padStart(4, "0")}.webp`;
+export const thumbUrl = (m: Meta, leaf: number) => `/scans/${m.slug}/${String(leaf).padStart(4, "0")}-t.webp`;
+
+export const READING: Record<string, { short: string; long: string }> = {
+  once: { short: "Read once", long: "Every leaf read once from the page images. Not yet checked by a second reading." },
+  sampled: { short: "Read once, sample checked", long: "Every leaf read once from the page images; a sample read a second time and corrected." },
+  twice: { short: "Read twice", long: "Every leaf read twice from the page images and the differences settled against the image." },
+  collated: { short: "Collated", long: "Checked against the manuscript by a person." },
+};
+export const century = (y: number) => `${Math.floor(y / 100) + 1}th century`;
+
+// The general index: one record for each person, vessel, place, people, word or kind of goods across all accounts.
+// Records join on an outside identifier (ref) where there is one, otherwise on type and id. See docs/authority.md.
+export interface Joined { key: string; type: Entity["type"]; name: string; modern?: string; ref?: string; lat?: number; lon?: number;
+  in: { slug: string; id: string; name: string; note: string; leaves: number }[] }
+export const generalIndex = () => memo("gi", () => {
+  const by = new Map<string, Joined>();
+  for (const slug of slugs()) for (const e of entities(slug)) {
+    const key = e.ref || `${e.type}:${e.id}`;
+    let j = by.get(key);
+    if (!j) { j = { key, type: e.type, name: e.name, modern: e.modern, ref: e.ref, lat: e.lat, lon: e.lon, in: [] }; by.set(key, j); }
+    j.in.push({ slug, id: e.id, name: e.name, note: e.note, leaves: new Set(e.mentions.map((x) => x.leaf)).size });
+  }
+  return [...by.values()].sort((a, b) => a.name.localeCompare(b.name));
+});
 
 export interface Intro { html: string; toc: { id: string; text: string }[] }
 export const introduction = (slug: string): Intro => memo(`i:${slug}`, () => {

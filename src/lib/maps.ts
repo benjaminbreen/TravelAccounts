@@ -15,6 +15,7 @@ export interface MapSpec {
   rotate?: number;                      // world: central meridian is -rotate
   bbox?: [number, number, number, number]; // detail: west, south, east, north
   labels?: Record<string, { dx?: number; dy?: number; anchor?: "start" | "end" | "middle"; hide?: boolean }>;
+  colors?: Record<string, string>;        // vessel -> colour of its track
   only?: string;                         // show only stops with this region
   seaLabels?: { text: string; lat: number; lon: number; size?: number }[];
 }
@@ -38,6 +39,7 @@ export function drawMap(slug: string, route: Route, spec: MapSpec): string {
     const [w, s, e, n] = spec.bbox!;
     return lon >= w && lon <= e && lat >= s && lat <= n;
   };
+  const col = (v: string) => spec.colors?.[v] || "var(--accent)";
   const out: string[] = [];
   out.push(`<svg class="map map-${spec.kind}" viewBox="0 0 ${W} ${H}" role="img" aria-label="Map of the voyage">`);
   if (spec.kind === "world") out.push(`<path class="m-sphere" d="${p({ type: "Sphere" } as any)}"/>`);
@@ -69,12 +71,12 @@ export function drawMap(slug: string, route: Route, spec: MapSpec): string {
   for (const s of segs) {
     if (s.pts.length < 2) continue;
     const d = p({ type: "LineString", coordinates: s.pts } as any);
-    if (d) out.push(`<path class="m-track v-${s.vessel}" d="${d}"/>`);
+    if (d) out.push(`<path class="m-track" style="stroke:${col(s.vessel)}" d="${d}"/>`);
   }
   for (const f of route.track) {
     if (!inBox(f.lat, f.lon)) continue;
     const xy = proj([f.lon, f.lat]); if (!xy) continue;
-    out.push(`<a href="/${slug}/text/${f.leaf}#${f.entry}" class="m-fix v-${f.vessel}" data-d="${f.d}" data-tip="${esc(f.label || f.d)}"><circle cx="${xy[0].toFixed(1)}" cy="${xy[1].toFixed(1)}" r="${spec.kind === "world" ? 2.1 : 3}"/></a>`);
+    out.push(`<a href="/${slug}/text/${f.leaf}#${f.entry}" class="m-fix" style="--c:${col(f.vessel)}" data-d="${f.d}" data-tip="${esc(f.label || f.d)}"><circle cx="${xy[0].toFixed(1)}" cy="${xy[1].toFixed(1)}" r="${spec.kind === "world" ? 2.1 : 3}"/></a>`);
   }
   for (const s of route.stops) {
     if (spec.only && s.region !== spec.only) continue;
@@ -86,6 +88,36 @@ export function drawMap(slug: string, route: Route, spec: MapSpec): string {
     out.push(`<a href="/${slug}/text/${s.leaf}" class="m-stop" data-stop="${s.id}" data-tip="${esc(`${s.name} · ${s.modern}${s.dates ? " · " + s.dates : ""}`)}">` +
       `<circle cx="${xy[0].toFixed(1)}" cy="${xy[1].toFixed(1)}" r="4.2"/>` +
       (L.hide ? "" : `<text x="${(xy[0] + dx).toFixed(1)}" y="${(xy[1] + dy).toFixed(1)}" text-anchor="${anchor}">${esc(s.name)}</text>`) + `</a>`);
+  }
+  out.push(`</svg>`);
+  return out.join("");
+}
+
+// The home page map: every account's track as one line, and a dot for each place given in meta.places
+// (for accounts that have no dated positions). Lines and dots link to the account.
+export function drawOverview(accounts: { slug: string; short: string; route: Route; places?: { name: string; lat: number; lon: number }[] }[], W = 1200, H = 610, rotate = 115): string {
+  const proj = geoEqualEarth().rotate([rotate, 0]).fitExtent([[6, 6], [W - 6, H - 6]], { type: "Sphere" } as any);
+  const p = geoPath(proj);
+  const out: string[] = [`<svg class="map map-world" viewBox="0 0 ${W} ${H}" role="img" aria-label="Map of the journeys in all accounts">`];
+  out.push(`<path class="m-sphere" d="${p({ type: "Sphere" } as any)}"/>`, `<path class="m-grat" d="${p(geoGraticule10())}"/>`, `<path class="m-land" d="${p(land("50m"))}"/>`);
+  for (const a of accounts) {
+    const parts: string[] = [];
+    let seg: [number, number][] = []; let prev: any = null;
+    const flush = () => { if (seg.length > 1) { const d = p({ type: "LineString", coordinates: seg } as any); if (d) parts.push(`<path class="m-track" d="${d}"/>`); } seg = []; };
+    for (const f of a.route.track) {
+      if (prev && (prev.vessel !== f.vessel && false || Date.parse(f.d) - Date.parse(prev.d) > 60 * 864e5)) flush();
+      seg.push([f.lon, f.lat]); prev = f;
+    }
+    flush();
+    for (const pl of a.places || []) {
+      const xy = proj([pl.lon, pl.lat]); if (!xy) continue;
+      parts.push(`<circle class="m-place" cx="${xy[0].toFixed(1)}" cy="${xy[1].toFixed(1)}" r="4"><title>${esc(pl.name)}</title></circle>`);
+    }
+    if ((a.places || []).length > 1) {
+      const d = p({ type: "LineString", coordinates: a.places!.map((x) => [x.lon, x.lat]) } as any);
+      if (d) parts.unshift(`<path class="m-track m-dash" d="${d}"/>`);
+    }
+    if (parts.length) out.push(`<a href="/${a.slug}" class="m-acct" data-slug="${a.slug}"><title>${esc(a.short)}</title>${parts.join("")}</a>`);
   }
   out.push(`</svg>`);
   return out.join("");

@@ -1,0 +1,24 @@
+---
+import Base from "../layouts/Base.astro";
+---
+<Base title="Search" nav="search" description="Search the text of every account.">
+  <Fragment slot="head"><link href="/pagefind/pagefind-ui.css" rel="stylesheet" /></Fragment>
+  <header class="wrap page-head">
+    <span class="label">All accounts</span><h1>Search</h1>
+    <p class="lede">Searches the transcriptions, translations and introductions. Spelling in the manuscripts is irregular; try the spellings given in the index of names.</p>
+  </header>
+  <div class="wrap box"><div id="search"></div><p id="nosearch" hidden>Search is built with the site and is not available in the development preview.</p></div>
+  <script is:inline>
+    const s = document.createElement("script"); s.src = "/pagefind/pagefind-ui.js";
+    s.onload = () => { new PagefindUI({ element: "#search", showSubResults: false, showImages: false, pageSize: 20, autofocus: true });
+      const q = new URLSearchParams(location.search).get("q"); if (q) { const i = document.querySelector("#search input"); if (i) { i.value = q; i.dispatchEvent(new Event("input")); } } };
+    s.onerror = () => { document.getElementById("nosearch").hidden = false; };
+    document.head.appendChild(s);
+  </script>
+</Base>
+<style is:global>
+  .box { padding-block: 28px 80px; max-width: 900px; }
+  #search { --pagefind-ui-primary: var(--accent); --pagefind-ui-text: var(--ink); --pagefind-ui-background: var(--surface); --pagefind-ui-border: var(--rule); --pagefind-ui-tag: var(--accent-soft); --pagefind-ui-font: var(--f-ui); --pagefind-ui-border-width: 1px; --pagefind-ui-border-radius: 6px; }
+  #search .pagefind-ui__result-title { font: 400 1.2rem/1.3 var(--f-serif); }
+  #search mark { background: var(--mark); color: inherit; }
+</style>

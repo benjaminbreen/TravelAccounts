@@ -10,7 +10,7 @@ const m = meta(slug!);
 const R = route(slug!) as any;
 const cfgPath = path.join(process.cwd(), "texts", slug!, "maps.json");
 const cfg = fs.existsSync(cfgPath) ? JSON.parse(fs.readFileSync(cfgPath, "utf8")) : { maps: [] };
-const maps = cfg.maps.map((s: any) => ({ ...s, svg: drawMap(slug!, R, s) }));
+const maps = cfg.maps.map((s: any) => ({ ...s, svg: drawMap(slug!, R, { colors: cfg.colors, ...s }) }));
 const itin = (R.itinerary || []) as { d: string; to?: string; stop: string; leaf: number; text: string }[];
 const stopName = Object.fromEntries(R.stops.map((s: any) => [s.id, s]));
 const est = R.track.filter((t: any) => t.est).length;
@@ -27,7 +27,7 @@ const est = R.track.filter((t: any) => t.est).length;
         <div class="svgwrap" set:html={mp.svg} />
         {mp.legend && (
           <ul class="legend">
-            {mp.legend.map((g: any) => <li><span class={`sw v-${g.vessel}`} />{g.label}</li>)}
+            {mp.legend.map((g: any) => <li><span class="sw" style={`border-color:${g.color || cfg.colors?.[g.vessel] || "var(--accent)"}`} />{g.label}</li>)}
             <li><span class="sw stop" />Port or anchorage</li>
           </ul>
         )}
@@ -85,9 +85,7 @@ const est = R.track.filter((t: any) => t.est).length;
   .m-land { fill: var(--land); stroke: var(--land-line); stroke-width: 0.6; stroke-linejoin: round; }
   .m-sea { font: italic 400 13px var(--f-serif); fill: var(--ink-3); text-anchor: middle; letter-spacing: 0.12em; }
   .m-track { fill: none; stroke-width: 1.3; stroke-linejoin: round; stroke-linecap: round; }
-  .m-track.v-robroy, .m-fix.v-robroy circle { stroke: var(--accent); }
-  .m-track.v-mentor, .m-fix.v-mentor circle { stroke: #3d6a8a; }
-  .m-track.v-lascar, .m-fix.v-lascar circle { stroke: var(--ink); }
+  .m-fix circle { stroke: var(--c, var(--accent)); }
   .m-fix circle { fill: var(--surface); stroke-width: 1; }
   .m-fix:hover circle, .m-fix.on circle { r: 5.5; fill: var(--accent); stroke: var(--accent); }
   .m-stop circle { fill: var(--ink); stroke: var(--surface); stroke-width: 1.4; }
@@ -105,7 +103,6 @@ const est = R.track.filter((t: any) => t.est).length;
   .mapbox.detail { max-width: 860px; }
   .legend { list-style: none; display: flex; flex-wrap: wrap; gap: 6px 22px; margin: 0; padding: 10px 14px; border-top: 1px solid var(--rule); font-size: 12.5px; color: var(--ink-2); }
   .sw { display: inline-block; width: 22px; height: 0; border-top: 2px solid; margin-right: 8px; vertical-align: middle; }
-  .sw.v-robroy { border-color: var(--accent); } .sw.v-mentor { border-color: #3d6a8a; } .sw.v-lascar { border-color: var(--ink); }
   .sw.stop { width: 9px; height: 9px; border: 0; border-radius: 50%; background: var(--ink); }
   .mapsec:has(.itin) { display: grid; grid-template-columns: minmax(0, 860px) minmax(260px, 1fr); gap: 0 36px; }
   .mapsec:has(.itin) > header { grid-column: 1 / -1; }

@@ -1,6 +1,6 @@
 ---
 import Base from "../../../layouts/Base.astro";
-import { slugs, meta, leaves, entities, fmtDate, pad, typeLabel } from "../../../lib/texts";
+import { slugs, meta, leaves, entities, fmtDate, pad, typeLabel, imageUrl, thumbUrl, READING } from "../../../lib/texts";
 export function getStaticPaths() {
   return slugs().flatMap((slug) => leaves(slug).map((l) => ({ params: { slug, leaf: String(l.leaf) } })));
 }
@@ -19,9 +19,10 @@ notes.sort((a, b) => order.indexOf(a.type) - order.indexOf(b.type));
 const range = l.first ? (l.last && l.last !== l.first ? `${fmtDate(l.first)} – ${fmtDate(l.last)}` : fmtDate(l.first)) : "";
 const src = m.source.pageUrl.replace("{leaf}", String(n));
 const vocab = (l as any).vocab as { id: string; title: string; href: string; rows: any[] }[] | undefined;
+const hasEn = l.entries.some((e) => e.html_en);
 const title = `Leaf ${n}${range ? ` · ${range}` : ""} · ${m.short}`;
 ---
-<Base title={title} description={l.summary} slug={slug} sub="text" image={`/scans/${slug}/${pad(n)}.webp`}>
+<Base title={title} description={l.summary} slug={slug} sub="text" image={thumbUrl(m, n)}>
   <div class="bar">
     <div class="wrap">
       <a class="pn" href={n > 0 ? `/${slug}/text/${n - 1}` : undefined} rel="prev" aria-label="Previous leaf" id="prev">←</a>
@@ -37,18 +38,21 @@ const title = `Leaf ${n}${range ? ` · ${range}` : ""} · ${m.short}`;
   </div>
   <div class="wrap facing">
     <figure class="scan">
-      <div class="frame" id="frame"><img id="scan" src={`/scans/${slug}/${pad(n)}.webp`} alt={`Manuscript leaf ${n}`} width="1400" /></div>
+      <div class="frame" id="frame"><img id="scan" src={imageUrl(m, n, 1400)} alt={`Manuscript leaf ${n}`} width="1400" style={`background-image:url(${thumbUrl(m, n)})`} /></div>
       <figcaption>
         <button type="button" id="zoom" class="tool">Zoom</button>
         <a class="tool" href={src} target="_blank" rel="noopener">This page at the {m.source.name} ↗</a>
         <span class="faint">{m.repository}, {m.shelfmark}</span>
       </figcaption>
     </figure>
-    <article class="tx" data-lines="ms">
+    <article class="tx" data-lines="ms" data-view={hasEn ? "both" : "orig"} data-pagefind-body data-pagefind-filter={`Account:${m.short}`}>
       <header class="tx-head">
         {l.summary && <p class="sum">{l.summary}</p>}
         <div class="opts">
           {l.head && <span class="rh"><span class="label">Running head</span> {l.head}</span>}
+          {hasEn && <span class="views" role="group" aria-label="Show">
+            <button type="button" class="tool" data-v="orig">{m.language}</button><button type="button" class="tool" data-v="en">English</button><button type="button" class="tool" data-v="both" aria-pressed="true">Both</button>
+          </span>}
           {l.entries.length > 0 && <button type="button" class="tool" id="lines" aria-pressed="false">Run lines together</button>}
         </div>
       </header>
@@ -63,7 +67,10 @@ const title = `Leaf ${n}${range ? ` · ${range}` : ""} · ${m.short}`;
               {e.lat != null && <a class="pos mono" href={`/${slug}/map#${e.date_iso}`} title="Show on the map">{Math.abs(e.lat).toFixed(2)}°{e.lat >= 0 ? "N" : "S"}{e.lon != null ? ` ${Math.abs(e.lon).toFixed(2)}°${e.lon >= 0 ? "E" : "W"}` : ""}</a>}
             </header>
           )}
-          <div class="body" set:html={e.html} />
+          <div class="pair">
+            <div class="body orig" lang={hasEn ? undefined : "en"} set:html={e.html} />
+            {e.html_en && <div class="body en" set:html={e.html_en} />}
+          </div>
           {(e.courses || e.winds || e.margin) && (
             <dl class="cols">
               {e.courses && <><dt>Courses</dt><dd set:html={e.courses.join(" · ")} /></>}
@@ -75,7 +82,7 @@ const title = `Leaf ${n}${range ? ` · ${range}` : ""} · ${m.short}`;
       ))}
       {vocab && (
         <section class="vocab">
-          <p class="note">The word lists on leaves 68–72 are edited in full, with identifications, at <a href={vocab[0].href}>Wordes of their Language</a>. The readings below are taken from that edition.</p>
+          <p class="note">The word lists are edited in full, with identifications, at <a href={vocab[0].href}>Wordes of Their Language</a>. The readings below are taken from that edition.</p>
           {vocab.filter((t) => t.rows.length).map((t) => (
             <div>
               <h3><a href={t.href}>{t.title}</a> <span class="faint">{t.rows.length} entries on this leaf</span></h3>
@@ -98,7 +105,8 @@ const title = `Leaf ${n}${range ? ` · ${range}` : ""} · ${m.short}`;
       {l.uncertain && (
         <details class="unc"><summary class="label">Textual notes</summary><p>{l.uncertain}</p></details>
       )}
-      <nav class="foot-pn">
+      {l.kind !== "blank" && <p class="rd" data-pagefind-ignore>{l.readings === 2 ? "This leaf was read twice and the differences settled against the image." : m.reading === "collated" ? READING.collated.long : "This leaf was read once from the image."}</p>}
+      <nav class="foot-pn" data-pagefind-ignore>
         {n > 0 ? <a href={`/${slug}/text/${n - 1}`}>← Leaf {n - 1}</a> : <span />}
         {n < m.leaves - 1 ? <a href={`/${slug}/text/${n + 1}`}>Leaf {n + 1} →</a> : <span />}
       </nav>
@@ -125,6 +133,10 @@ const title = `Leaf ${n}${range ? ` · ${range}` : ""} · ${m.short}`;
     const tx = document.querySelector(".tx"), lb = document.getElementById("lines");
     const apply = (run) => { tx.dataset.lines = run ? "run" : "ms"; if (lb) { lb.setAttribute("aria-pressed", run); lb.textContent = run ? "Show lines as written" : "Run lines together"; } };
     try { apply(localStorage.getItem("lines") === "run"); } catch (e) {}
+    const vb = document.querySelectorAll(".views button");
+    const view = (v) => { tx.dataset.view = v; document.querySelector(".facing").dataset.view = v; vb.forEach((b) => b.setAttribute("aria-pressed", b.dataset.v === v)); };
+    if (vb.length) { try { view(localStorage.getItem("view") || "both"); } catch (e) { view("both"); }
+      vb.forEach((b) => b.addEventListener("click", () => { view(b.dataset.v); try { localStorage.setItem("view", b.dataset.v); } catch (e) {} })); }
     lb?.addEventListener("click", () => { const run = tx.dataset.lines !== "run"; apply(run); try { localStorage.setItem("lines", run ? "run" : "ms"); } catch (e) {} });
     document.querySelectorAll("a.ent").forEach((a) => a.addEventListener("click", (e) => {
       const t = document.getElementById("n-" + a.dataset.ent); if (!t) return;
@@ -134,6 +146,16 @@ const title = `Leaf ${n}${range ? ` · ${range}` : ""} · ${m.short}`;
   </script>
 </Base>
 <style>
+  .pair { display: grid; gap: 0 28px; }
+  .tx[data-view="both"] .pair:has(.en) { grid-template-columns: 1fr 1fr; }
+  .tx[data-view="orig"] .en, .tx[data-view="en"] .pair:has(.en) .orig { display: none; }
+  .body.en { color: var(--ink-2); } .body.en :global(p) { margin: 0 0 0.7em; }
+  .tx[data-view="both"] .body.en { border-left: 1px solid var(--rule); padding-left: 28px; }
+  .views { display: inline-flex; gap: 4px; } .views button[aria-pressed="true"] { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+  .rd { margin-top: 22px; font-size: 12.5px; color: var(--ink-3); }
+  #scan { background-size: cover; }
+  @media (min-width: 1100px) { :global(.facing[data-view="both"]) { grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.5fr); } }
+  @media (max-width: 900px) { .tx[data-view="both"] .pair:has(.en) { grid-template-columns: 1fr; } .tx[data-view="both"] .body.en { border-left: 0; padding-left: 0; margin-top: 8px; } }
   .bar { position: sticky; top: 58px; z-index: 20; background: color-mix(in srgb, var(--bg) 94%, transparent); backdrop-filter: blur(10px); border-bottom: 1px solid var(--rule); }
   .bar .wrap { display: flex; align-items: center; gap: 14px; min-height: 46px; }
   .pn { display: inline-grid; place-items: center; width: 32px; height: 32px; border: 1px solid var(--rule); border-radius: 50%; }

@@ -45,6 +45,8 @@ const [w1, ...w2] = SITE_NAME.split(" ");
       <a class="wordmark" href="/"><em>{w1}</em> {w2.join(" ")}</a>
       <nav class="nav" aria-label="Site">
         <a href="/" aria-current={nav === "accounts" ? "page" : undefined}>Accounts</a>
+        <a href="/index-of-names" aria-current={nav === "index" ? "page" : undefined}>Index</a>
+        <a href="/search" aria-current={nav === "search" ? "page" : undefined}>Search</a>
         <a href="/about" aria-current={nav === "about" ? "page" : undefined}>About</a>
       </nav>
       <button class="icon-btn" id="theme-toggle" type="button" aria-label="Switch light or dark theme" title="Light / dark">
@@ -71,7 +73,7 @@ const [w1, ...w2] = SITE_NAME.split(" ");
         </a>
       </div>
       <nav class="foot-nav" aria-label="Footer">
-        <a href="/">Accounts</a><a href="/about">About</a><a href="/about#method">Method</a><a href="/about#corrections">Corrections</a>
+        <a href="/">Accounts</a><a href="/index-of-names">Index of names</a><a href="/search">Search</a><a href="/about">About</a><a href="/about#method">Method</a><a href="/about#corrections">Corrections</a>
       </nav>
       <p class="fine">Transcriptions and notes are offered under CC BY 4.0. Page images belong to the holding institutions named on each account and are shown from their public scans.</p>
     </div>

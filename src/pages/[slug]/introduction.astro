@@ -13,7 +13,7 @@ const intro = introduction(slug!);
       <span class="label">Sections</span>
       {intro.toc.map((t) => <a href={`#${t.id}`}>{t.text}</a>)}
     </nav>
-    <article class="prose" set:html={intro.html} />
+    <article class="prose" data-pagefind-body data-pagefind-filter={`Account:${m.short}`} set:html={intro.html} />
   </div>
 </Base>
 <style>

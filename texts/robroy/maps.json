@@ -12,15 +12,18 @@
    "legend": [
     {
      "vessel": "robroy",
-     "label": "Brig Rob Roy, 1821–1824"
+     "label": "Brig Rob Roy, 1821–1824",
+     "color": "var(--accent)"
     },
     {
      "vessel": "mentor",
-     "label": "Ship Mentor, 1824–1825"
+     "label": "Ship Mentor, 1824–1825",
+     "color": "#3d6a8a"
     },
     {
      "vessel": "lascar",
-     "label": "Brig Lascar, 1825"
+     "label": "Brig Lascar, 1825",
+     "color": "var(--ink)"
     }
    ],
    "labels": {
@@ -186,5 +189,10 @@
    ]
   }
  ],
- "method": "<p>The track is drawn from {n} dated positions. Latitudes are the writer's noon observations, or his dead reckoning where he had no sight of the sun. Longitudes are his own where he gives them, from lunar distances or dead reckoning. On {est} days he wrote a latitude and no longitude; for those days the longitude is estimated by interpolating in time between the nearest longitudes on either side, helped on the outward Atlantic passage by a few fixed points the editor has supplied (the Cape Verde Islands, the Falklands, Cape Horn). Those points are marked “longitude estimated” when you hover over them. The writer's lunar longitudes in October 1824 ran four or five degrees west of his reckoning, as he noted himself, and are plotted as he wrote them.</p><p>On the coast the journal gives places, not positions, so the detail map shows harbours. Each is placed from the writer's bearings and latitudes and from the published identifications cited in the index of people and places; harbours placed only approximately are noted there. Lines between harbours are not drawn, because the vessels' tracks through the channels are not recorded. Coastlines are from Natural Earth.</p>"
+ "method": "<p>The track is drawn from {n} dated positions. Latitudes are the writer's noon observations, or his dead reckoning where he had no sight of the sun. Longitudes are his own where he gives them, from lunar distances or dead reckoning. On {est} days he wrote a latitude and no longitude; for those days the longitude is estimated by interpolating in time between the nearest longitudes on either side, helped on the outward Atlantic passage by a few fixed points the editor has supplied (the Cape Verde Islands, the Falklands, Cape Horn). Those points are marked “longitude estimated” when you hover over them. The writer's lunar longitudes in October 1824 ran four or five degrees west of his reckoning, as he noted himself, and are plotted as he wrote them.</p><p>On the coast the journal gives places, not positions, so the detail map shows harbours. Each is placed from the writer's bearings and latitudes and from the published identifications cited in the index of people and places; harbours placed only approximately are noted there. Lines between harbours are not drawn, because the vessels' tracks through the channels are not recorded. Coastlines are from Natural Earth.</p>",
+ "colors": {
+  "robroy": "var(--accent)",
+  "mentor": "#3d6a8a",
+  "lascar": "var(--ink)"
+ }
 }

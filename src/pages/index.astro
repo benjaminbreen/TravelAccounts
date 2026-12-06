@@ -1,47 +1,114 @@
 ---
 import Base from "../layouts/Base.astro";
-import { allMeta } from "../lib/texts";
-import { SITE_NAME, SITE_TAGLINE } from "../config";
+import { allMeta, route, thumbUrl, READING, century } from "../lib/texts";
+import { drawOverview } from "../lib/maps";
+import { SITE_NAME } from "../config";
 const accounts = allMeta();
+const facet = (f: (m: any) => string[]) => {
+  const c = new Map<string, number>();
+  for (const m of accounts) for (const v of f(m)) c.set(v, (c.get(v) || 0) + 1);
+  return [...c.entries()].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]));
+};
+const cents = (m: any) => { const a = Math.floor(m.years[0] / 100), b = Math.floor(m.years[1] / 100); return Array.from({ length: b - a + 1 }, (_, i) => century((a + i) * 100)); };
+const facets = [
+  { key: "region", label: "Region", vals: facet((m) => m.regions || []) },
+  { key: "century", label: "Period", vals: facet(cents).sort((a, b) => parseInt(a[0]) - parseInt(b[0])) },
+  { key: "language", label: "Language", vals: facet((m) => [m.language]) },
+  { key: "kind", label: "Kind", vals: facet((m) => (m.kind ? [m.kind] : [])) },
+];
+const svg = drawOverview(accounts.map((m) => ({ slug: m.slug, short: m.short, route: route(m.slug), places: (m as any).places })));
 ---
 <Base nav="accounts">
   <section class="wrap hero">
     <div>
       <span class="label">Editions of manuscript travel accounts</span>
       <h1>{SITE_NAME}</h1>
-      <p class="lede">Journals, logs and relations of voyages from the sixteenth to the nineteenth century that have never been printed or translated. Each is transcribed in full from the manuscript, shown beside its page images, annotated and mapped.</p>
+      <p class="lede">Journals, logs and relations of journeys from the sixteenth to the nineteenth century that have never been printed. Each is transcribed in full from the manuscript, translated where it is not in English, shown beside its page images, annotated and mapped.</p>
     </div>
   </section>
+  <section class="wrap ov">
+    <div class="mapbox" set:html={svg} />
+  </section>
   <section class="wrap list">
-    <div class="list-head"><span class="label">Accounts</span><span class="label">{String(accounts.length).padStart(2, "0")}</span></div>
+    <div class="list-head"><span class="label">Accounts</span><span class="label" id="count">{String(accounts.length).padStart(2, "0")}</span></div>
+    <div class="facets">
+      {facets.filter((f) => f.vals.length > 0).map((f) => (
+        <div class="facet" data-facet={f.key}>
+          <span class="label">{f.label}</span>
+          {f.vals.map(([v, n]) => <button type="button" class="chip" data-v={v} aria-pressed="false">{v} <span class="mono">{n}</span></button>)}
+        </div>
+      ))}
+    </div>
     {accounts.map((m, i) => (
-      <a class="acct-row" href={`/${m.slug}`}>
+      <a class="acct-row" href={`/${m.slug}`} data-slug={m.slug} data-region={(m.regions || []).join("|")} data-century={cents(m).join("|")} data-language={m.language} data-kind={m.kind || ""}>
         <span class="num mono">{String(i + 1).padStart(2, "0")}</span>
         <div class="body">
           <h2>{m.title}</h2>
           <p class="meta">{m.keeper} · {m.dates} · {m.repository}, {m.shelfmark}</p>
           <p class="sum">{m.summary}</p>
-          <p class="facts">{m.leaves} leaves · {m.language}{m.status ? ` · ${m.status}` : ""}</p>
+          <p class="facts">{[m.kind, m.language + (m.translated ? ", with English translation" : ""), `${m.leaves} leaves`, m.reading && READING[m.reading].short].filter(Boolean).join(" · ")}</p>
         </div>
-        <img src={`/scans/${m.slug}/${String(m.cover).padStart(4, "0")}-t.webp`} alt="" width="180" loading="lazy" />
+        <img src={thumbUrl(m, m.cover)} alt="" width="180" loading="lazy" />
       </a>
     ))}
+    <p class="none" id="none" hidden>No account matches these filters.</p>
   </section>
+  <script is:inline>
+    const rows = [...document.querySelectorAll(".acct-row")], on = {};
+    const apply = () => {
+      let n = 0;
+      rows.forEach((r) => { const ok = Object.entries(on).every(([k, v]) => !v || (r.dataset[k] || "").split("|").includes(v)); r.hidden = !ok; if (ok) n++; });
+      document.getElementById("count").textContent = String(n).padStart(2, "0");
+      document.getElementById("none").hidden = n > 0;
+      document.querySelectorAll(".m-acct").forEach((a) => a.classList.toggle("dim", !rows.find((r) => r.dataset.slug === a.dataset.slug && !r.hidden)));
+    };
+    document.querySelectorAll(".facet").forEach((f) => f.querySelectorAll(".chip").forEach((b) => b.addEventListener("click", () => {
+      const k = f.dataset.facet, v = b.dataset.v; on[k] = on[k] === v ? null : v;
+      f.querySelectorAll(".chip").forEach((x) => x.setAttribute("aria-pressed", String(on[k] === x.dataset.v))); apply();
+    })));
+    document.querySelectorAll(".m-acct").forEach((a) => {
+      const r = rows.find((x) => x.dataset.slug === a.dataset.slug);
+      a.addEventListener("mouseenter", () => r?.classList.add("hl")); a.addEventListener("mouseleave", () => r?.classList.remove("hl"));
+    });
+    rows.forEach((r) => { const a = document.querySelector(`.m-acct[data-slug="${r.dataset.slug}"]`);
+      r.addEventListener("mouseenter", () => a?.classList.add("on")); r.addEventListener("mouseleave", () => a?.classList.remove("on")); });
+  </script>
 </Base>
+<style is:global>
+  .ov .mapbox { border: 1px solid var(--rule); border-radius: 6px; overflow: hidden; background: var(--surface); }
+  .ov .map { display: block; width: 100%; height: auto; }
+  .ov .m-sphere { fill: var(--sea); } .ov .m-grat { fill: none; stroke: var(--land-line); stroke-width: 0.35; opacity: 0.45; }
+  .ov .m-land { fill: var(--land); stroke: var(--land-line); stroke-width: 0.6; }
+  .ov .m-track { fill: none; stroke: var(--accent); stroke-width: 1.5; stroke-linejoin: round; opacity: 0.85; }
+  .ov .m-dash { stroke-dasharray: 3 4; }
+  .ov .m-place { fill: var(--accent); stroke: var(--surface); stroke-width: 1.2; }
+  .ov .m-acct.on .m-track, .ov .m-acct:hover .m-track { stroke-width: 3; opacity: 1; }
+  .ov .m-acct.on .m-place, .ov .m-acct:hover .m-place { r: 6; }
+  .ov .m-acct.dim { opacity: 0.12; }
+</style>
 <style>
-  .hero { padding-block: clamp(48px, 9vw, 120px) clamp(36px, 6vw, 72px); }
+  .hero { padding-block: clamp(48px, 9vw, 120px) clamp(28px, 5vw, 56px); }
   .hero h1 { font-size: clamp(3rem, 9vw, 6.4rem); line-height: 0.95; margin-top: 18px; letter-spacing: -0.03em; }
   .hero h1::after { content: ""; display: block; width: 72px; height: 2px; background: var(--accent); margin-top: 28px; }
   .lede { margin-top: 26px; max-width: 58ch; font: 400 1.32rem/1.5 var(--f-serif); color: var(--ink-2); }
+  .ov { padding-bottom: clamp(36px, 6vw, 72px); }
   .list-head { display: flex; justify-content: space-between; border-top: 1px solid var(--ink); padding-top: 10px; }
+  .facets { display: grid; gap: 10px; padding-block: 18px; border-bottom: 1px solid var(--rule); }
+  .facet { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+  .facet .label { width: 84px; }
+  .chip { font: 500 12.5px var(--f-ui); padding: 4px 11px; border: 1px solid var(--rule); border-radius: 999px; background: none; color: var(--ink-2); cursor: pointer; }
+  .chip .mono { color: var(--ink-3); font-size: 11px; margin-left: 3px; }
+  .chip:hover { border-color: var(--ink); } .chip[aria-pressed="true"] { background: var(--ink); color: var(--bg); border-color: var(--ink); } .chip[aria-pressed="true"] .mono { color: inherit; }
   .acct-row { display: grid; grid-template-columns: 56px 1fr 180px; gap: 24px; padding-block: 32px; border-bottom: 1px solid var(--rule); align-items: start; }
+  .acct-row[hidden] { display: none; }
   .acct-row:hover { color: inherit; }
-  .acct-row:hover h2 { color: var(--accent); }
+  .acct-row:hover h2, .acct-row.hl h2 { color: var(--accent); }
   .num { color: var(--ink-3); font-size: 13px; padding-top: 10px; }
   .acct-row h2 { font-size: clamp(1.6rem, 3vw, 2.3rem); line-height: 1.1; max-width: 26ch; }
   .meta { margin-top: 10px; font-size: 13.5px; color: var(--ink-2); }
   .sum { margin-top: 14px; max-width: 64ch; font: 400 1.1rem/1.55 var(--f-serif); color: var(--ink-2); }
   .facts { margin-top: 14px; font-size: 12.5px; color: var(--ink-3); }
   .acct-row img { border: 1px solid var(--rule); box-shadow: var(--shadow); transform: rotate(1.2deg); }
-  @media (max-width: 720px) { .acct-row { grid-template-columns: 1fr; } .num { display: none; } .acct-row img { width: 140px; } }
+  .none { padding-block: 32px; color: var(--ink-2); }
+  @media (max-width: 720px) { .acct-row { grid-template-columns: 1fr; } .num { display: none; } .acct-row img { width: 140px; } .facet .label { width: 100%; } }
 </style>

@@ -1,7 +1,7 @@
 """Compare the first reading (tx/) with the independent second reading (tx2/) of the sample leaves.
-Writes work/robroy/compare.json: per leaf, word counts and every point where the readings differ."""
+Writes work/<slug>/compare.json: per leaf, word counts and every point where the readings differ."""
 import json, os, re, difflib, sys
-W = os.path.join(os.path.dirname(__file__), "..", "work", "robroy")
+W = os.path.join(os.path.dirname(__file__), "..", "work", sys.argv[1] if len(sys.argv) > 1 else sys.exit("usage: python3 scripts/compare_readings.py <slug>"))
 def words(p):
     d = json.load(open(p, encoding="utf8"))
     t = "\n".join((e.get("text") or "") for e in d.get("entries", []))

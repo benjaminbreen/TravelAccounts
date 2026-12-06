@@ -1,0 +1,65 @@
+{
+  "leaf": 221,
+  "kind": "sea-log",
+  "running_head": "Brig Lascar from Rio de Janeiro",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "Thursday Friday July 15 1825",
+      "date_iso": "1825-07-15",
+      "place_ms": "",
+      "courses": [],
+      "winds": [],
+      "margin": "",
+      "text": "Begins with moderate breezes from the N N W\n& cloudy all sail out to the N Eastward at 10 P M\nwind veerd to the S W & squally weather with rain took in\nall sail but the Topsails\nlatter part moderate from the S[?] [illegible] & cloudy[?]\nDis 100 Latd Obd 22.18 S\nLong 34 59 W",
+      "lat_ms": "Latd Obd 22.18 S",
+      "lon_ms": "Long 34 59 W",
+      "lat": -22.3,
+      "lon": -34.98
+    },
+    {
+      "continued": false,
+      "date_ms": "Saturday 16th July",
+      "date_iso": "1825-07-16",
+      "place_ms": "",
+      "courses": [],
+      "winds": [],
+      "margin": "",
+      "text": "Begins moderate[?] from S S E[?] & cloudy\nDuring the night [illegible] & cloudy with rain at 4 OC AM\nheavy squalls with rain[?] from the S E day light more\nmoderate. Ends [illegible] breezes from [illegible] & flying clouds\nDis 111 Miles\nCourse N N E Ob Latd 20 28 S\nLong Obs 34.13 W",
+      "lat_ms": "Ob Latd 20 28 S",
+      "lon_ms": "Long Obs 34.13 W",
+      "lat": -20.47,
+      "lon": -34.22
+    },
+    {
+      "continued": false,
+      "date_ms": "Sunday 17 July",
+      "date_iso": "1825-07-17",
+      "place_ms": "",
+      "courses": [],
+      "winds": [],
+      "margin": "",
+      "text": "Commences with stiff breezes from [illegible] S E & cloudy\nwhich continue through the day\nDis 189. Miles\nCourse N E by N Ob Latd 17.45 S\nLong Act 32 22 W",
+      "lat_ms": "Ob Latd 17.45 S",
+      "lon_ms": "Long Act 32 22 W",
+      "lat": -17.75,
+      "lon": -32.37
+    },
+    {
+      "continued": false,
+      "date_ms": "Monday 18 July",
+      "date_iso": "1825-07-18",
+      "place_ms": "",
+      "courses": [],
+      "winds": [],
+      "margin": "",
+      "text": "Fresh breezes from S S E begins the day\n& a heavy swell aft during the night squalls\nof rain & thick weather\nlatter part cloudy & light baffling winds\nfrom the Northd Ob Latd 14.50 S\nDis 193 Miles Long 30 38 W\nCourse N E by N",
+      "lat_ms": "Ob Latd 14.50 S",
+      "lon_ms": "Long 30 38 W",
+      "lat": -14.83,
+      "lon": -30.63
+    }
+  ],
+  "uncertain": "Water stain and mould in the middle of the page, worst over the Saturday entry, where the wind direction in the first line, two words in the night line and the wind at the end of the day are lost or doubtful. The first date line has both 'Thursday' and 'Friday' written (15 July 1825 was a Friday); 'Thursday' may be meant as cancelled. The day numbers of Saturday and Sunday are under the stain and read as 16 and 17 from the sequence. Friday's latter-part wind is lost after 'S'. The Friday and Saturday longitudes (34.59 W, 34.13 W) are copied as written.",
+  "summary": "Brig Lascar homeward from Rio de Janeiro, 15-18 July 1825, running N N E and N E by N from 22.18 S to 14.50 S in south-east winds with squalls of rain, making up to 193 miles a day."
+}

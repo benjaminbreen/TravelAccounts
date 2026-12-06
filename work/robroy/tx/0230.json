@@ -1,0 +1,37 @@
+{
+  "leaf": 230,
+  "kind": "sea-log",
+  "running_head": "Janeiro to Boston",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "21 Aug",
+      "date_iso": "1825-08-21",
+      "place_ms": "",
+      "courses": [],
+      "winds": [],
+      "margin": "",
+      "text": "Latt 37.18 N\nLong DR – 65.55.00",
+      "lat_ms": "Latt 37.18 N",
+      "lon_ms": "Long DR – 65.55.00",
+      "lat": 37.3,
+      "lon": -65.9167
+    },
+    {
+      "continued": false,
+      "date_ms": "August 28th 1825",
+      "date_iso": "1825-08-28",
+      "place_ms": "",
+      "courses": [],
+      "winds": [],
+      "margin": "",
+      "text": "At 11.30 A M made the the land\nof North America, Cape Cod bearing\nW by N 1/2 N dis 8[?] Leagues after a voyage\nof 4 years & 15[?] dys",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "The 28 Aug entry is in pale ink under a leaf-shaped stain. 'North America' and 'Cape' are partly obscured but readable; the distance figure (8?) and the day count (15?) are doubtful. 'the the' is repeated as written. The day in the heading reads 28th; the 2 is clear, the 8 slightly less so. No entries between 21 and 28 August. The 21 Aug entry gives position only. The lower two thirds of the page are blank.",
+  "summary": "Position for 21 August 1825 (37.18 N, 65.55 W by dead reckoning), then the last entry of the passage: on 28 August 1825 at 11.30 A M the Lascar makes the land of North America, Cape Cod bearing W by N 1/2 N, after a voyage of four years and some days."
+}

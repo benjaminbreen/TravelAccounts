@@ -1,0 +1,1840 @@
+[
+ {
+  "type": "person",
+  "key": "cross",
+  "forms": [
+   "Daniel Cross",
+   "Cross"
+  ],
+  "leaves": [
+   0,
+   2,
+   11,
+   33,
+   39,
+   45,
+   49,
+   53,
+   65
+  ],
+  "what": "Daniel Cross, master (\"Commander\") of the brig Rob Roy (0, 2, running heads 33, 49, 53, 65). Named with Dier in a flourish (11); \"the Capt\" vouches for an unfamiliar breakfast dish on Thanksgiving (39); quoted on a vessel sailing against a current (45)."
+ },
+ {
+  "type": "person",
+  "key": "dier",
+  "forms": [
+   "Thomas Dier",
+   "Dier"
+  ],
+  "leaves": [
+   2,
+   11
+  ],
+  "what": "Thomas Dier, first officer of the Rob Roy: \"Thomas Dier 1st offcr\" among the title-page jottings (2); \"Dier Mate\" (11)."
+ },
+ {
+  "type": "person",
+  "key": "newell",
+  "forms": [
+   "George Newell"
+  ],
+  "leaves": [
+   0
+  ],
+  "what": "Master of the ship Mentor, named on the later cover label (0); the reading Newell is marked doubtful in the transcription."
+ },
+ {
+  "type": "person",
+  "key": "harris",
+  "forms": [
+   "Jas. Harris",
+   "Harris"
+  ],
+  "leaves": [
+   0,
+   2
+  ],
+  "what": "Master of the brig Lascar: cover label (0) and the list of vessels and masters on the title page (2)."
+ },
+ {
+  "type": "person",
+  "key": "sturgis-canton",
+  "forms": [
+   "Jas P Sturgis of Canton",
+   "Jas P Sturgis"
+  ],
+  "leaves": [
+   2
+  ],
+  "what": "\"Jas P Sturgis of Canton\", written twice among the title-page jottings (2)."
+ },
+ {
+  "type": "person",
+  "key": "bryant-and-sturgis",
+  "forms": [
+   "Bryant & Sturgis",
+   "D M & W Bryant"
+  ],
+  "leaves": [
+   2
+  ],
+  "what": "The Boston firm, written among the title-page jottings as \"Bryant & Sturgis\" and \"D M & W Bryant\" (2). Probably the owners who put a half pipe of wine on board (19), though they are not named there."
+ },
+ {
+  "type": "person",
+  "key": "wm-bryant",
+  "forms": [
+   "Wm Bryant"
+  ],
+  "leaves": [
+   2
+  ],
+  "what": "\"Wm Bryant 1821\" written in the centre of the title page (2). May be a partner in the firm or the writer of the journal; the text does not say."
+ },
+ {
+  "type": "person",
+  "key": "loring",
+  "forms": [
+   "BENJ. LORING"
+  ],
+  "leaves": [
+   1
+  ],
+  "what": "Stationer, 50 State Street (Boston); his printed label is inside the front cover, with the ink comment \"sells miserable paper\" (1)."
+ },
+ {
+  "type": "person",
+  "key": "rob-roy-mcgregor",
+  "forms": [
+   "Rob Roy McGregor",
+   "R McGregor",
+   "Rob McGregor",
+   "ROB ROY McGregor"
+  ],
+  "leaves": [
+   2,
+   8,
+   10,
+   21
+  ],
+  "what": "The name of Scott's hero, written as a flourish or mock signature by the journal writer (2, 8, 10) and in a running head (21). Not a person on board."
+ },
+ {
+  "type": "person",
+  "key": "suter",
+  "forms": [
+   "Suter"
+  ],
+  "leaves": [
+   2
+  ],
+  "what": "\"C Barge Suter\" in the title-page list of vessels and masters (2): master of Cleopatra's Barge. Reading doubtful."
+ },
+ {
+  "type": "person",
+  "key": "preble",
+  "forms": [
+   "Preble"
+  ],
+  "leaves": [
+   2
+  ],
+  "what": "\"Becket Brig Preble\" in the title-page list (2): master of the brig Becket. Reading doubtful."
+ },
+ {
+  "type": "person",
+  "key": "porter",
+  "forms": [
+   "Porter"
+  ],
+  "leaves": [
+   2
+  ],
+  "what": "\"Mentor Ship Porter\" in the title-page list (2): a master of the ship Mentor (the cover label names George Newell)."
+ },
+ {
+  "type": "person",
+  "key": "turner",
+  "forms": [
+   "Turner"
+  ],
+  "leaves": [
+   2
+  ],
+  "what": "\"Tartar Ship Turner\" in the title-page list (2): master of the ship Tartar. Reading doubtful."
+ },
+ {
+  "type": "person",
+  "key": "bancroft",
+  "forms": [
+   "Bancroft"
+  ],
+  "leaves": [
+   2
+  ],
+  "what": "\"Lachine Bancroft\" in the title-page list of vessels and masters (2); apparently master of a vessel read as Lachine."
+ },
+ {
+  "type": "person",
+  "key": "peabody",
+  "forms": [
+   "Peabody"
+  ],
+  "leaves": [
+   2
+  ],
+  "what": "Struck-out name at the foot of the title-page list of vessels (2). Reading doubtful."
+ },
+ {
+  "type": "person",
+  "key": "conant",
+  "forms": [
+   "Conant"
+  ],
+  "leaves": [
+   2
+  ],
+  "what": "\"Wm G Conant\" among the title-page pen trials (2). Reading doubtful."
+ },
+ {
+  "type": "person",
+  "key": "tinker-and-reed",
+  "forms": [
+   "Tinker & Reed",
+   "Lasskett"
+  ],
+  "leaves": [
+   2
+  ],
+  "what": "\"Tinker & Reed\" among the title-page jottings, preceded by a struck word read \"Lasskett\" (2). Nothing further is said; Lasskett may be a separate name."
+ },
+ {
+  "type": "person",
+  "key": "nelson",
+  "forms": [
+   "Nelson"
+  ],
+  "leaves": [
+   2
+  ],
+  "what": "Name among the title-page jottings (2), under \"Scot Scotts Putnon\"."
+ },
+ {
+  "type": "person",
+  "key": "putnon",
+  "forms": [
+   "Putnon"
+  ],
+  "leaves": [
+   2
+  ],
+  "what": "\"Scot Scotts Putnon\" among the title-page jottings (2). Reading doubtful; possibly Putnam."
+ },
+ {
+  "type": "person",
+  "key": "cosen-tom",
+  "forms": [
+   "Cosen[?] Tom"
+  ],
+  "leaves": [
+   2
+  ],
+  "what": "\"Cosen Tom\" beside a sketch of a man's head on the title page (2); perhaps 'Cousin Tom'. Compare 'couson' (47) and 'Quaw Couson' (66)."
+ },
+ {
+  "type": "person",
+  "key": "kate-s",
+  "forms": [
+   "Kate"
+  ],
+  "leaves": [
+   48
+  ],
+  "what": "\"Kate S\" written under a love quatrain (48). Reading doubtful."
+ },
+ {
+  "type": "person",
+  "key": "chadwick",
+  "forms": [
+   "Chadwick"
+  ],
+  "leaves": [
+   22
+  ],
+  "what": "Capt Chadwick of the whaling brig Urchin, spoken 10 Oct 1821; 15 months out, 300 barrels of oil; reported a strong current setting N.W. (22)."
+ },
+ {
+  "type": "person",
+  "key": "coffin",
+  "forms": [
+   "Capt Coffin"
+  ],
+  "leaves": [
+   32
+  ],
+  "what": "Master of the ship Atlantic of Nantucket, whose boat boarded the Rob Roy off Cape Horn on 9 Nov 1821 (32)."
+ },
+ {
+  "type": "person",
+  "key": "major-warren",
+  "forms": [
+   "Majr Warren"
+  ],
+  "leaves": [
+   41
+  ],
+  "what": "Pencil note: \"Majr Warren 2 Bbls Rum\" (41)."
+ },
+ {
+  "type": "person",
+  "key": "the-jew",
+  "forms": [
+   "The Jew"
+  ],
+  "leaves": [
+   41
+  ],
+  "what": "Pencil note: \"The Jew — 1 do\" (one barrel of rum), between Majr Warren and Capt Sumner (41). Not otherwise named."
+ },
+ {
+  "type": "person",
+  "key": "sumner",
+  "forms": [
+   "Capt Sumner"
+  ],
+  "leaves": [
+   41,
+   45
+  ],
+  "what": "\"At Woahoo Capt Sumner 1 do\" (one barrel of rum) (41); master of the brig Thadeus, one of the King's vessels at Woahoo (45)."
+ },
+ {
+  "type": "person",
+  "key": "henry",
+  "forms": [
+   "Capt Henry"
+  ],
+  "leaves": [
+   45
+  ],
+  "what": "\"Capt Henry in the Brig Owhyhee 1821 went through the Straits of LaMaria\" keeping the eastern side aboard; also \"Paragon Capt Henry\" in the list of vessels left at Woahoo (45). The same list and leaf 56 give Grimes as master of the Owhyhee."
+ },
+ {
+  "type": "person",
+  "key": "grimes",
+  "forms": [
+   "Capt Grimes",
+   "Grimes"
+  ],
+  "leaves": [
+   45,
+   56
+  ],
+  "what": "Master of the brig Owhyhee: \"Owhyhee — Grimes\" in the list of vessels at Woahoo (45); gave the dinner on board on 27 Jan 1822 for the residents, the King and Mr Pitt (56)."
+ },
+ {
+  "type": "person",
+  "key": "beckley",
+  "forms": [
+   "Capt Beckley"
+  ],
+  "leaves": [
+   45
+  ],
+  "what": "Master of the brig Inore, one of the King's vessels left at Woahoo (45)."
+ },
+ {
+  "type": "person",
+  "key": "adams",
+  "forms": [
+   "Capt Adams"
+  ],
+  "leaves": [
+   45
+  ],
+  "what": "Master of Cleopatra's Barge in the list of vessels left at Woahoo (45)."
+ },
+ {
+  "type": "person",
+  "key": "capt-bill",
+  "forms": [
+   "Capt Bill"
+  ],
+  "leaves": [
+   45
+  ],
+  "what": "Master of the King's brig read as Tamahowrafana, in the list of vessels left at Woahoo (45)."
+ },
+ {
+  "type": "person",
+  "key": "horsburgh",
+  "forms": [
+   "Horsburgh"
+  ],
+  "leaves": [
+   45
+  ],
+  "what": "Author of the India Directory, cited for the monsoon seasons in the China Sea (45)."
+ },
+ {
+  "type": "person",
+  "key": "bowditch",
+  "forms": [
+   "Bowditch"
+  ],
+  "leaves": [
+   45
+  ],
+  "what": "Cited as the authority for the position of Grays Island (45)."
+ },
+ {
+  "type": "person",
+  "key": "thomson",
+  "forms": [
+   "Thomson"
+  ],
+  "leaves": [
+   46
+  ],
+  "what": "\"Thomson, Winter\": author of the verse extract 'Father of light & life' (46)."
+ },
+ {
+  "type": "person",
+  "key": "moore",
+  "forms": [
+   "T. Moore",
+   "(moor)"
+  ],
+  "leaves": [
+   48,
+   62
+  ],
+  "what": "Thomas Moore, quoted: 'Friend of my soul this goblet sip', signed \"(moor)\" (48); the couplet 'A wandering bark ...' signed T. Moore (62)."
+ },
+ {
+  "type": "person",
+  "key": "franklin",
+  "forms": [
+   "Doct Franklin"
+  ],
+  "leaves": [
+   47
+  ],
+  "what": "Addressed after a quotation on making two ears of corn grow where one grew before; the writer answers that whoever gave the Cumshewar Indians potatoes did his country no service (47)."
+ },
+ {
+  "type": "person",
+  "key": "cook",
+  "forms": [
+   "Capt Cook"
+  ],
+  "leaves": [
+   55
+  ],
+  "what": "The Sandwich Islands are supposed to have been known to the Spaniards before their discovery by Capt Cook (55)."
+ },
+ {
+  "type": "person",
+  "key": "liholiho",
+  "forms": [
+   "King of the Sandwich Islands",
+   "the King",
+   "his majesty",
+   "Kings",
+   "Rear"
+  ],
+  "leaves": [
+   45,
+   55,
+   56
+  ],
+  "what": "The King of the Sandwich Islands, his name read \"Rear Rear\" (perhaps Reho Reho). Owner of the vessels marked + at Woahoo (45); at Woahoo with all the chiefs when the Rob Roy called at Toeaigh (55); dined on the Owhyhee with two wives and got drunk, then embarked alone in a small schooner for Attoii (56)."
+ },
+ {
+  "type": "person",
+  "key": "kalanimoku",
+  "forms": [
+   "Mr Pitt",
+   "Pitt"
+  ],
+  "leaves": [
+   56
+  ],
+  "what": "\"Mr Pitt prime minister to his majesty\": at the dinner on the Owhyhee, toasted each of about thirty guests and got pretty drunk (56)."
+ },
+ {
+  "type": "person",
+  "key": "friend-unnamed",
+  "forms": [
+   "Friend ——"
+  ],
+  "leaves": [
+   56
+  ],
+  "what": "\"this was probably the sugestion of Friend ——\": name left blank; said to have been intoxicated with the King and blamed for the all-night firing from the Fort (56). The words may read on as 'Friend Pitt'."
+ },
+ {
+  "type": "person",
+  "key": "douglass",
+  "forms": [
+   "Douglass"
+  ],
+  "leaves": [
+   2,
+   65,
+   66
+  ],
+  "what": "Kigarnee chief. Came off in a canoe manned with slaves when the brig anchored in Tatters Key (65); on board at supper and left at 8 with Lemmon (66). The name also stands alone among the title-page jottings (2)."
+ },
+ {
+  "type": "person",
+  "key": "lemmon",
+  "forms": [
+   "Lemmon"
+  ],
+  "leaves": [
+   65,
+   66
+  ],
+  "what": "Kigarnee chief who came off with Douglass (65); became drunk at supper on board and was sick (66). Reading doubtful: Lemmon, Lemmor or Lennox."
+ },
+ {
+  "type": "person",
+  "key": "vancouver",
+  "forms": [
+   "Vancouver"
+  ],
+  "leaves": [
+   67
+  ],
+  "what": "Kigarnee tradition: Vancouver sold them a musket for twenty skins which broke the first time it was fired (67)."
+ },
+ {
+  "type": "person",
+  "key": "martain",
+  "forms": [
+   "Capt Martin"
+  ],
+  "leaves": [
+   67
+  ],
+  "what": "Capt Martin of the ship Hamilton took on board at Kigarnee a female slave who was about to be killed on a chief's death; the Indians have sworn revenge (67)."
+ },
+ {
+  "type": "person",
+  "key": "fox",
+  "forms": [
+   "Mr Fox"
+  ],
+  "leaves": [
+   67
+  ],
+  "what": "Mr Fox of the ship Hamilton, killed on shore at Nass while watering \"about 8 Years since\" (67)."
+ },
+ {
+  "type": "ship",
+  "key": "rob-roy",
+  "forms": [
+   "Rob Roy",
+   "ROB ROY",
+   "R Roy",
+   "_Rob Roy_",
+   "Rob Roys",
+   "R R"
+  ],
+  "leaves": [
+   0,
+   2,
+   4,
+   5,
+   7,
+   9,
+   11,
+   12,
+   13,
+   15,
+   16,
+   17,
+   19,
+   21,
+   23,
+   25,
+   26,
+   27,
+   29,
+   31,
+   33,
+   35,
+   37,
+   38,
+   39,
+   43,
+   45,
+   49,
+   51,
+   53,
+   57,
+   59,
+   61,
+   63,
+   65
+  ],
+  "what": "The brig, Daniel Cross master; sailed from Boston 16 Aug 1821 (0, 5). Deep and dull at first (7); \"the best built Vessel that Ever Sail'd out of Boston\" (12); grounded leaving Honolulu harbour (57); anchored at Tatters Key 26 Feb 1822 (65). In most running heads."
+ },
+ {
+  "type": "ship",
+  "key": "mentor",
+  "forms": [
+   "Mentor"
+  ],
+  "leaves": [
+   0,
+   2,
+   45
+  ],
+  "what": "Ship; George Newell master on the cover label (0), \"Mentor Ship Porter\" and \"Ship Mentor\" on the title page (2); \"Mentor do\" - also went through the Straits of LaMaria on the eastern side (45)."
+ },
+ {
+  "type": "ship",
+  "key": "lascar",
+  "forms": [
+   "Lascar",
+   "Laskar"
+  ],
+  "leaves": [
+   0,
+   2
+  ],
+  "what": "Brig, Jas. Harris master; the journal's last section, Canton to Rio de Janeiro and Boston 1825 (0); name written several times on the title page (2)."
+ },
+ {
+  "type": "ship",
+  "key": "cleopatras-barge",
+  "forms": [
+   "C Barge",
+   "Cleopatra, Barge",
+   "Cleopatrys Barge"
+  ],
+  "leaves": [
+   2,
+   45,
+   56
+  ],
+  "what": "\"C Barge Suter\" on the title page (2). In the Woahoo list, Capt Adams, \"Sold for 28.000 picol Sandal Wood\" (45). \"The Kings Vessel\"; returned the Owhyhee's salutes (56)."
+ },
+ {
+  "type": "ship",
+  "key": "becket",
+  "forms": [
+   "Becket"
+  ],
+  "leaves": [
+   2,
+   45
+  ],
+  "what": "Brig. \"Becket Brig Preble\" (2); one of the King's vessels left at Woahoo, captain's name left blank (45)."
+ },
+ {
+  "type": "ship",
+  "key": "tartar",
+  "forms": [
+   "Tartar"
+  ],
+  "leaves": [
+   2
+  ],
+  "what": "\"Tartar Ship Turner\" in the title-page list (2)."
+ },
+ {
+  "type": "ship",
+  "key": "lachine",
+  "forms": [
+   "Lachine"
+  ],
+  "leaves": [
+   2
+  ],
+  "what": "\"Lachine Bancroft\" in the title-page list of vessels and masters (2). Reading doubtful."
+ },
+ {
+  "type": "ship",
+  "key": "owhyhee",
+  "forms": [
+   "Ow^y^hee",
+   "Brig Owhyhee",
+   "Owhyhee — Grimes",
+   "Owhyhee Capt Grimes"
+  ],
+  "leaves": [
+   9,
+   45,
+   56,
+   57
+  ],
+  "what": "Boston brig. A brig passed 27 Aug 1821 was supposed to be her (9). Went through the Straits of LaMaria in 1821; at Woahoo under Grimes (45). Dinner on board with the King, 27 Jan 1822 (56). Her boats helped haul the Rob Roy off (57)."
+ },
+ {
+  "type": "ship",
+  "key": "urchin",
+  "forms": [
+   "Urchin"
+  ],
+  "leaves": [
+   22
+  ],
+  "what": "Whaling brig, Capt Chadwick, spoken 10 Oct 1821 in 36.08 S; out 15 months with 300 barrels of oil; letters sent home by her (22)."
+ },
+ {
+  "type": "ship",
+  "key": "atlantic",
+  "forms": [
+   "Ship Atlantic",
+   "the Atlantic"
+  ],
+  "leaves": [
+   32
+  ],
+  "what": "Whale ship of Nantucket, Capt Coffin, from the coast of Peru with 2000 barrels of oil; her boat boarded the Rob Roy 9 Nov 1821 and brought news that the Patriots had taken Lima (32)."
+ },
+ {
+  "type": "ship",
+  "key": "ann",
+  "forms": [
+   "Brig Ann",
+   "Anns"
+  ],
+  "leaves": [
+   33,
+   45
+  ],
+  "what": "On her voyage to the coast in 1818 the brig Ann ran close to uncharted breakers and land: in about 48.47 S, 79-80 W (33), given as 49.29 S, 78 W on leaf 45."
+ },
+ {
+  "type": "ship",
+  "key": "paragon",
+  "forms": [
+   "Paragon"
+  ],
+  "leaves": [
+   45,
+   57
+  ],
+  "what": "\"Paragon Capt Henry\" among vessels left at Woahoo (45); the ship Paragon's boats helped haul the Rob Roy off the bank on 29 Jan 1822 (57)."
+ },
+ {
+  "type": "ship",
+  "key": "eanos",
+  "forms": [
+   "Sch Eanos"
+  ],
+  "leaves": [
+   45
+  ],
+  "what": "\"Sch Eanos Attoii\" at the head of the list of vessels left at Woahoo (45). Name doubtful; apparently a schooner of or for Attoii."
+ },
+ {
+  "type": "ship",
+  "key": "eagle",
+  "forms": [
+   "Schr Eagle"
+  ],
+  "leaves": [
+   45
+  ],
+  "what": "Schooner in the list of vessels left at Woahoo (45)."
+ },
+ {
+  "type": "ship",
+  "key": "bordeaux-packet",
+  "forms": [
+   "Bordeaux Packet"
+  ],
+  "leaves": [
+   45
+  ],
+  "what": "Added in pencil to the list of vessels left at Woahoo (45)."
+ },
+ {
+  "type": "ship",
+  "key": "thaddeus",
+  "forms": [
+   "Thadeus"
+  ],
+  "leaves": [
+   45
+  ],
+  "what": "\"Brig Thadeus Capt Sumner\", marked + as one of the King's vessels at Woahoo (45)."
+ },
+ {
+  "type": "ship",
+  "key": "superb",
+  "forms": [
+   "Superb"
+  ],
+  "leaves": [
+   45
+  ],
+  "what": "In the list of vessels left at Woahoo, on one line with \"Sch Inaco\" (45)."
+ },
+ {
+  "type": "ship",
+  "key": "inaco",
+  "forms": [
+   "Sch Inaco"
+  ],
+  "leaves": [
+   45
+  ],
+  "what": "Schooner in the list of vessels left at Woahoo (45). Name doubtful."
+ },
+ {
+  "type": "ship",
+  "key": "inore",
+  "forms": [
+   "Brig Inore"
+  ],
+  "leaves": [
+   45
+  ],
+  "what": "\"Brig Inore Capt Beckley\", marked + as one of the King's vessels at Woahoo (45)."
+ },
+ {
+  "type": "ship",
+  "key": "boston-schooner",
+  "forms": [
+   "Boston . do do"
+  ],
+  "leaves": [
+   45
+  ],
+  "what": "\"Boston . do do\" in the list of vessels left at Woahoo, the ditto marks standing under 'Sch' in the line above (45)."
+ },
+ {
+  "type": "ship",
+  "key": "tamahowrafana",
+  "forms": [
+   "Tamahowrafana"
+  ],
+  "leaves": [
+   45
+  ],
+  "what": "\"Brig Tamahowrafana Capt Bill\", marked + as one of the King's vessels at Woahoo (45). Name doubtful."
+ },
+ {
+  "type": "ship",
+  "key": "hamilton",
+  "forms": [
+   "Ship Hamilton"
+  ],
+  "leaves": [
+   67
+  ],
+  "what": "Capt Martin's ship; carried off a slave woman from Kigarnee; her Mr Fox was killed at Nass about eight years before (67)."
+ },
+ {
+  "type": "place",
+  "key": "boston",
+  "forms": [
+   "Boston"
+  ],
+  "leaves": [
+   0,
+   5,
+   6,
+   7,
+   8,
+   9,
+   11,
+   12,
+   14,
+   17,
+   19,
+   20,
+   21,
+   22,
+   24,
+   25,
+   26,
+   27,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36,
+   37,
+   40,
+   43,
+   45,
+   50,
+   51,
+   52,
+   54,
+   57,
+   58,
+   59,
+   60,
+   65,
+   66
+  ],
+  "what": "Port of departure, 16 Aug 1821 (0, 5); days out are counted \"from Boston\" throughout; 16,678 miles by log to Owhyhee (54). The Lascar's voyage ends there (0). Leaf 45 also has a vessel named Boston."
+ },
+ {
+  "type": "place",
+  "key": "united-states",
+  "forms": [
+   "U S of A",
+   "U S A",
+   "U.S.A",
+   "U.S A",
+   "U.S.",
+   "U S America",
+   "U. S. America",
+   "from America"
+  ],
+  "leaves": [
+   2,
+   7,
+   10,
+   11,
+   24,
+   30,
+   31,
+   36,
+   43,
+   50,
+   61
+  ],
+  "what": "Named in the days-out notes and running heads as an alternative to Boston (7, 10, 11, 24, 30, 31, 36, 43, 50, 61); \"Sailed from the U.S. to better my health fortune & morals\" (2)."
+ },
+ {
+  "type": "place",
+  "key": "springfield",
+  "forms": [
+   "Springfield Mass",
+   "Sp'g"
+  ],
+  "leaves": [
+   1,
+   2
+  ],
+  "what": "\"Springfield Mass\" written inside the front cover (1); \"1 2d Socicty in Sp'g\" among the title-page jottings (2). Readings doubtful."
+ },
+ {
+  "type": "place",
+  "key": "hampden",
+  "forms": [
+   "Hampden"
+  ],
+  "leaves": [
+   2
+  ],
+  "what": "\"Hampden / Guards\" among the title-page jottings (2); apparently the name of a militia company. Type uncertain."
+ },
+ {
+  "type": "place",
+  "key": "cape-cod",
+  "forms": [
+   "Cape Cod"
+  ],
+  "leaves": [
+   6
+  ],
+  "what": "Spoke a Cape Cod fisherman, 19 Aug 1821 (6)."
+ },
+ {
+  "type": "place",
+  "key": "cape-verde-islands",
+  "forms": [
+   "Cape Verd Islands"
+  ],
+  "leaves": [
+   13
+  ],
+  "what": "\"off Cape Verd Islands\" in 17 N, 8 Sept 1821 (13)."
+ },
+ {
+  "type": "place",
+  "key": "equator",
+  "forms": [
+   "Equator",
+   "equator"
+  ],
+  "leaves": [
+   18,
+   49,
+   50
+  ],
+  "what": "Crossed 22 Sept 1821 in the Atlantic (18); recrossed in the Pacific 12 Dec, the note struck out (49); \"hot on the equator\" (50)."
+ },
+ {
+  "type": "place",
+  "key": "atlantic-ocean",
+  "forms": [
+   "Atlantic Ocean",
+   "S.A. Ocean"
+  ],
+  "leaves": [
+   0,
+   5,
+   14,
+   18,
+   24,
+   25,
+   26
+  ],
+  "what": "In the cover label and running heads for the outward passage (0, 5, 14, 18, 24, 25, 26)."
+ },
+ {
+  "type": "place",
+  "key": "southern-ocean",
+  "forms": [
+   "Southern Ocean"
+  ],
+  "leaves": [
+   20,
+   22,
+   29,
+   32
+  ],
+  "what": "Running heads and date lines south of about 22 S and round Cape Horn (20, 22, 29, 32)."
+ },
+ {
+  "type": "place",
+  "key": "pacific-ocean",
+  "forms": [
+   "Pacific Ocean",
+   "South Pacific"
+  ],
+  "leaves": [
+   32,
+   34,
+   36,
+   37,
+   39,
+   40,
+   63,
+   64,
+   65
+  ],
+  "what": "Running heads and date lines: South Pacific (32, 34), Pacific (36-40), North Pacific (63-65)."
+ },
+ {
+  "type": "place",
+  "key": "falkland-islands",
+  "forms": [
+   "Falkland Islands"
+  ],
+  "leaves": [
+   26,
+   27,
+   45
+  ],
+  "what": "Named under the 22 Oct entry (26). The east side of the eastern island made 23 Oct 1821 and run down at 20-30 miles (27); described as barren, sterile and treeless (45)."
+ },
+ {
+  "type": "place",
+  "key": "eddystone-rock",
+  "forms": [
+   "Eddystone rock",
+   "very large Rock"
+  ],
+  "leaves": [
+   27,
+   45
+  ],
+  "what": "A very large rock off the Falklands, supposed to be Eddystone rock, which looks like a ship under full sail (27); placed between the two principal islands, a little to the northward (45)."
+ },
+ {
+  "type": "place",
+  "key": "cape-horn",
+  "forms": [
+   "Cape Horn"
+  ],
+  "leaves": [
+   29,
+   31
+  ],
+  "what": "\"off Cape Horn\" 29 Oct 1821 (29) and \"Cape Horn\" 4 Nov (31), as labels of the region; no land reported seen. Furthest south 59.39 S."
+ },
+ {
+  "type": "place",
+  "key": "le-maire-strait",
+  "forms": [
+   "Straits of LaMaria"
+  ],
+  "leaves": [
+   45
+  ],
+  "what": "Capt Henry in the Owhyhee (1821) went through keeping the eastern side aboard and saw no dangers; the Mentor did the same (45)."
+ },
+ {
+  "type": "place",
+  "key": "nantucket",
+  "forms": [
+   "Nantucket"
+  ],
+  "leaves": [
+   32
+  ],
+  "what": "Home port of the ship Atlantic (32)."
+ },
+ {
+  "type": "place",
+  "key": "peru",
+  "forms": [
+   "Coast of Peru"
+  ],
+  "leaves": [
+   32
+  ],
+  "what": "Whaling ground the Atlantic was returning from (32)."
+ },
+ {
+  "type": "place",
+  "key": "lima",
+  "forms": [
+   "Lima"
+  ],
+  "leaves": [
+   32
+  ],
+  "what": "News by the Atlantic that the Patriots had taken Lima (32)."
+ },
+ {
+  "type": "place",
+  "key": "callao",
+  "forms": [
+   "Carrio"
+  ],
+  "leaves": [
+   32
+  ],
+  "what": "\"Carrio is Blockaded\" (32): Callao; the middle letters are doubtful."
+ },
+ {
+  "type": "place",
+  "key": "ann-breakers",
+  "forms": [
+   "_Breakers and Land_",
+   "breakers and land"
+  ],
+  "leaves": [
+   33,
+   45
+  ],
+  "what": "Uncharted land or island reported by the brig Ann in 1818 off southern Chile: about 48.47 S, 79-80 W (33); 49.29 S, near 78 W, bearing South to N E (45)."
+ },
+ {
+  "type": "place",
+  "key": "grays-island",
+  "forms": [
+   "Grays Island"
+  ],
+  "leaves": [
+   45
+  ],
+  "what": "\"not on our Chart\"; 26.22 S, 92.30 W, on Bowditch's authority (45)."
+ },
+ {
+  "type": "place",
+  "key": "china-sea",
+  "forms": [
+   "China Sea"
+  ],
+  "leaves": [
+   45
+  ],
+  "what": "Monsoon seasons noted from Horsburgh (45)."
+ },
+ {
+  "type": "place",
+  "key": "china",
+  "forms": [
+   "to China"
+  ],
+  "leaves": [
+   0
+  ],
+  "what": "The Mentor sailed from the Sandwich Islands to China, Dec 1824 (0)."
+ },
+ {
+  "type": "place",
+  "key": "canton",
+  "forms": [
+   "Canton"
+  ],
+  "leaves": [
+   0,
+   2
+  ],
+  "what": "The Lascar's voyage from Canton, March 1825 (0); \"Jas P Sturgis of Canton\" (2)."
+ },
+ {
+  "type": "place",
+  "key": "rio-de-janeiro",
+  "forms": [
+   "Rio de Janeiro"
+  ],
+  "leaves": [
+   0
+  ],
+  "what": "On the Lascar's route home from Canton, 1825 (0)."
+ },
+ {
+  "type": "place",
+  "key": "northwest-coast",
+  "forms": [
+   "N. W. Coast of America",
+   "North West Coast of America",
+   "N W Coast",
+   "N West Coast",
+   "Coast of N W America",
+   "Coast of N West America",
+   "N West America",
+   "N W America",
+   "North West AMERICA",
+   "N.W. America",
+   "Coast of North West America",
+   "N W C",
+   "the Coast",
+   "the coast"
+  ],
+  "leaves": [
+   0,
+   1,
+   2,
+   6,
+   8,
+   10,
+   12,
+   16,
+   18,
+   20,
+   22,
+   25,
+   28,
+   30,
+   32,
+   33,
+   34,
+   36,
+   38,
+   40,
+   44,
+   45,
+   47,
+   50,
+   52,
+   54,
+   58,
+   60,
+   62,
+   64,
+   65,
+   66,
+   67
+  ],
+  "what": "The destination, named on the cover and in the running heads throughout. Land feared ahead 20 Feb 1822 (64); Queen Charlotte's Island made 24 Feb (65). Weather warm and rainy since arrival; Indians hold furs for vessels leaving at the close of the season (66)."
+ },
+ {
+  "type": "place",
+  "key": "sandwich-islands",
+  "forms": [
+   "Sandwich Islands",
+   "S Islands",
+   "Sandwich"
+  ],
+  "leaves": [
+   0,
+   12,
+   19,
+   31,
+   44,
+   55,
+   56,
+   57,
+   61,
+   63,
+   65
+  ],
+  "what": "Destination with the Coast in the running heads (12, 31, 44); the wine cannot be got at before the S Islands (19); arrival Dec 1821 and note on Spanish discovery before Cook (55); the King (56); departure 29 Jan 1822 (57). The Mentor sails from them for China (0)."
+ },
+ {
+  "type": "place",
+  "key": "hawaii-island",
+  "forms": [
+   "Island of Owhyhee",
+   "on Owhyhee"
+  ],
+  "leaves": [
+   54,
+   55
+  ],
+  "what": "Eastmost end made 27 Dec 1821 at 10 leagues (54); run down the west side to Toeaigh; tradition of three white people landing there (55)."
+ },
+ {
+  "type": "place",
+  "key": "kawaihae",
+  "forms": [
+   "Toeaigh"
+  ],
+  "leaves": [
+   55
+  ],
+  "what": "Hove to opposite Toeaigh and fired a gun; a chief left in charge said the King and all the chiefs were at Woahoo (55)."
+ },
+ {
+  "type": "place",
+  "key": "kealakekua",
+  "forms": [
+   "Karakakooa"
+  ],
+  "leaves": [
+   55
+  ],
+  "what": "The chief at Toeaigh said there were no vessels at Karakakooa (55)."
+ },
+ {
+  "type": "place",
+  "key": "oahu",
+  "forms": [
+   "Woahoo",
+   "Wohahoo",
+   "Oahoo"
+  ],
+  "leaves": [
+   2,
+   41,
+   45,
+   54,
+   55,
+   56,
+   57,
+   65
+  ],
+  "what": "\"Oahoo\" on the title page (2); Capt Sumner there (41); list of vessels left there (45); \"to Woahoo\" pencilled against the mileage (54); the King there, island made and harbour entered (55); residents dine on the Owhyhee (56); N W point bore N N E 9 leagues, 30 Jan 1822 (57); 25 days from Woahoo (65)."
+ },
+ {
+  "type": "place",
+  "key": "honolulu",
+  "forms": [
+   "Hannar rooah",
+   "outer Harbour",
+   "the Harbour"
+  ],
+  "leaves": [
+   55,
+   57
+  ],
+  "what": "Pilot took the brig into the outer harbour of \"Hannar rooah\" (55). Leaving on 29 Jan 1822 she was driven on the N W side of the channel and hauled off with the Paragon's and Owhyhee's boats (57)."
+ },
+ {
+  "type": "place",
+  "key": "honolulu-fort",
+  "forms": [
+   "the Fort"
+  ],
+  "leaves": [
+   56
+  ],
+  "what": "Returned the Owhyhee's salutes and went on firing at intervals all night, 27 Jan 1822 (56)."
+ },
+ {
+  "type": "place",
+  "key": "kauai",
+  "forms": [
+   "Attoii"
+  ],
+  "leaves": [
+   45,
+   56
+  ],
+  "what": "\"Sch Eanos Attoii\" in the Woahoo list (45); the King embarked alone in a small schooner for Attoii the Tuesday after 27 Jan 1822 (56)."
+ },
+ {
+  "type": "place",
+  "key": "queen-charlotte-islands",
+  "forms": [
+   "Queens Charlottes Island"
+  ],
+  "leaves": [
+   65
+  ],
+  "what": "Landfall on the Coast, 24 Feb 1822, bearing East by North (65)."
+ },
+ {
+  "type": "place",
+  "key": "north-island",
+  "forms": [
+   "point North",
+   "pt North"
+  ],
+  "leaves": [
+   65
+  ],
+  "what": "\"At 12 point North bore N E by E\", with a pencil profile of land marked \"pt North\" (65). Taken as the north point of Queen Charlotte's Island (North Island); the identification is not certain."
+ },
+ {
+  "type": "place",
+  "key": "cape-muzon",
+  "forms": [
+   "Cape De Muzon"
+  ],
+  "leaves": [
+   65
+  ],
+  "what": "Bore N by E at noon, 24 Feb 1822 (65)."
+ },
+ {
+  "type": "place",
+  "key": "cows-point",
+  "forms": [
+   "Cows Point"
+  ],
+  "leaves": [
+   65
+  ],
+  "what": "Bore N by E ½ E at 3 P M, 25 Feb 1822, near Kigarnee (65). Possibly named for the Kaigani chief Cow; the journal does not say."
+ },
+ {
+  "type": "place",
+  "key": "forrester-island",
+  "forms": [
+   "Forresters Island"
+  ],
+  "leaves": [
+   65
+  ],
+  "what": "Bore W N W at 3 P M, 25 Feb 1822 (65)."
+ },
+ {
+  "type": "place",
+  "key": "kaigani",
+  "forms": [
+   "Kigarny",
+   "Kigarnee"
+  ],
+  "leaves": [
+   65,
+   66,
+   67
+  ],
+  "what": "\"Kigarny (or Tatters Key)\": made sail for it 25 Feb 1822 (65); journal entries dated from Kigarnee 26 Feb to 5 March, with little trade (66); Capt Martin on shore there (67)."
+ },
+ {
+  "type": "place",
+  "key": "tattas-key",
+  "forms": [
+   "Tatters Key",
+   "Tauls"
+  ],
+  "leaves": [
+   65,
+   66
+  ],
+  "what": "Harbour at Kigarnee; anchored there 26 Feb 1822 (65). Read \"Tauls Cove\" and \"Tauls Key\" on leaf 66, probably the same name: keep the larboard side aboard on entering, a rock makes off on the starboard side about the centre."
+ },
+ {
+  "type": "place",
+  "key": "washingtons-harbour",
+  "forms": [
+   "Washingtons Harbour"
+  ],
+  "leaves": [
+   66
+  ],
+  "what": "To the north of Tauls Cove; examined 3 March 1822; the entrance will admit only one ship (66)."
+ },
+ {
+  "type": "place",
+  "key": "cocklanes",
+  "forms": [
+   "Cocklanes"
+  ],
+  "leaves": [
+   67
+  ],
+  "what": "Heading of a short account of the tribe; a boat can be sent ashore safely with a head chief on board (67)."
+ },
+ {
+  "type": "place",
+  "key": "nass",
+  "forms": [
+   "Nass"
+  ],
+  "leaves": [
+   67
+  ],
+  "what": "\"at this place Mr Fox of the Ship Hamilton was killed while on shore watering\" (67)."
+ },
+ {
+  "type": "place",
+  "key": "clemencitty",
+  "forms": [
+   "Clemell",
+   "Cemell"
+  ],
+  "leaves": [
+   2
+  ],
+  "what": "\"Cemell Quan\" and \"Clemell C\" among the title-page jottings (2). Taken as Clemell Citty; readings doubtful and 'Quan' unexplained."
+ },
+ {
+  "type": "people",
+  "key": "cumshewa-people",
+  "forms": [
+   "Cumshewar Indians"
+  ],
+  "leaves": [
+   47
+  ],
+  "what": "Whoever gave the Cumshewar Indians potatoes to plant did his country no service, if he was an American (47)."
+ },
+ {
+  "type": "people",
+  "key": "kigarnee-people",
+  "forms": [
+   "the Kigarnee",
+   "Indians of this tribe"
+  ],
+  "leaves": [
+   66,
+   67
+  ],
+  "what": "Scattered trading when the brig arrived; counted the most friendly on the coast but thieves; women wear a large wooden lip; men wear only a blanket; afraid of rats and mice (66). Box burial on poles, a flood tradition, first dealings with vessels, slaves killed on a chief's death, infants plunged in salt water (67)."
+ },
+ {
+  "type": "people",
+  "key": "cocklane-people",
+  "forms": [
+   "Cocklanes"
+  ],
+  "leaves": [
+   67
+  ],
+  "what": "Much like the Kigarnee but with a different language and a better disposition; less lazy, hunt most of their furs; not numerous but connected with other scattered tribes (67)."
+ },
+ {
+  "type": "people",
+  "key": "nass-people",
+  "forms": [
+   "Nass"
+  ],
+  "leaves": [
+   67
+  ],
+  "what": "\"The most powerfull on the Coast and bad disposed\"; language almost impossible to learn; great hunters who sell many skins (67)."
+ },
+ {
+  "type": "people",
+  "key": "spaniards",
+  "forms": [
+   "Spaniards"
+  ],
+  "leaves": [
+   55
+  ],
+  "what": "Supposed to have known the Sandwich Islands before Cook; the islanders' war caps and cloaks resemble those formerly worn by Spaniards (55)."
+ },
+ {
+  "type": "people",
+  "key": "english",
+  "forms": [
+   "English",
+   "Englishmans"
+  ],
+  "leaves": [
+   38
+  ],
+  "what": "A ship showing English colours bore down as if to speak, then hauled her wind within musket shot: \"an Englishmans trick\" (38)."
+ },
+ {
+  "type": "people",
+  "key": "patriots",
+  "forms": [
+   "the Patriots"
+  ],
+  "leaves": [
+   32
+  ],
+  "what": "The South American patriot forces, reported to have taken Lima and blockaded Callao (32)."
+ },
+ {
+  "type": "people",
+  "key": "americans",
+  "forms": [
+   "Americans",
+   "an American"
+  ],
+  "leaves": [
+   47,
+   66
+  ],
+  "what": "The potato-giver \"if he was an American\" (47); the superstitious part of the Americans fear the Devil as the Kigarnee fear rats (66)."
+ },
+ {
+  "type": "word",
+  "key": "primes",
+  "forms": [
+   "Primes",
+   "prime Skins",
+   "Prime Skins"
+  ],
+  "leaves": [
+   66,
+   67
+  ],
+  "what": "Prime sea otter skins: \"few Land furs & no Primes\"; three prime skins bought 1 March 1822 (66); an iron pot sold for ten Prime Skins (67)."
+ },
+ {
+  "type": "word",
+  "key": "quaw-couson",
+  "forms": [
+   "Quaw [?] Couson"
+  ],
+  "leaves": [
+   66
+  ],
+  "what": "Two words squeezed at the end of the 2 March 1822 entry after \"plenty of Indians on board but no trade\" (66). No gloss; reading doubtful. Compare 'couson' (47) and 'Cosen Tom' (2)."
+ },
+ {
+  "type": "word",
+  "key": "couson",
+  "forms": [
+   "eastning[?] couson"
+  ],
+  "leaves": [
+   47
+  ],
+  "what": "\"Come, eastning couson\", the start of a scored-out line under the verse 'My Dream' (47). Reading doubtful; possibly 'cousin'."
+ },
+ {
+  "type": "word",
+  "key": "cagen-quarver",
+  "forms": [
+   "Cagen[?] Quarver"
+  ],
+  "leaves": [
+   2
+  ],
+  "what": "Two words at the top of the title-page pen trials (2). Unexplained; reading doubtful."
+ },
+ {
+  "type": "word",
+  "key": "clue-you-ones",
+  "forms": [
+   "Clue[?] You ones"
+  ],
+  "leaves": [
+   2
+  ],
+  "what": "\"Clue You ones Rob Roys\" among the title-page jottings (2). Unexplained; might be a coast name (compare Coo-you)."
+ },
+ {
+  "type": "word",
+  "key": "who-sinoirs",
+  "forms": [
+   "Who Sinoirs"
+  ],
+  "leaves": [
+   2
+  ],
+  "what": "Among the title-page jottings, above \"Jas P Sturgis of Canton\" (2). Unexplained; reading doubtful."
+ },
+ {
+  "type": "word",
+  "key": "borneos",
+  "forms": [
+   "Borneo's"
+  ],
+  "leaves": [
+   66
+  ],
+  "what": "\"plenty of the Borneo's draw along side for sale\" at Kigarnee (66). Both words are queried in the transcription and the sense is unclear; probably a misreading."
+ },
+ {
+  "type": "word",
+  "key": "picol",
+  "forms": [
+   "picol"
+  ],
+  "leaves": [
+   45
+  ],
+  "what": "Picul, the weight by which sandalwood was sold: Cleopatra's Barge \"Sold for 28.000 picol Sandal Wood\" (45)."
+ },
+ {
+  "type": "word",
+  "key": "sea-account",
+  "forms": [
+   "Sea account",
+   "Sea act"
+  ],
+  "leaves": [
+   8,
+   65
+  ],
+  "what": "Reckoning of the day from noon: \"Feby 26 Sea account\" (65); a doubtful \"No Sea act\" in a date line (8)."
+ },
+ {
+  "type": "goods",
+  "key": "wine",
+  "forms": [
+   "wine",
+   "Wine",
+   "half Pipe"
+  ],
+  "leaves": [
+   19,
+   39
+  ],
+  "what": "The owners put a half pipe on board for stores, stowed in the hold out of reach until the Sandwich Islands (19); \"potent Libations of Wine\" at Thanksgiving (39)."
+ },
+ {
+  "type": "goods",
+  "key": "rum",
+  "forms": [
+   "Rum"
+  ],
+  "leaves": [
+   41
+  ],
+  "what": "Pencil note of barrels: Majr Warren 2, The Jew 1, Capt Sumner at Woahoo 1 (41). 'Rum' is a doubtful reading."
+ },
+ {
+  "type": "goods",
+  "key": "whale-oil",
+  "forms": [
+   "Barrels of oil",
+   "barrels of oil"
+  ],
+  "leaves": [
+   22,
+   32
+  ],
+  "what": "Cargoes of whalers spoken: Urchin 300 barrels (22), Atlantic 2000 barrels (32)."
+ },
+ {
+  "type": "goods",
+  "key": "potatoes",
+  "forms": [
+   "potatoes"
+  ],
+  "leaves": [
+   47,
+   55
+  ],
+  "what": "Given to the Cumshewar Indians to plant (47); bought from a canoe off Owhyhee, 28 Dec 1821 (55)."
+ },
+ {
+  "type": "goods",
+  "key": "sandalwood",
+  "forms": [
+   "Sandal Wood"
+  ],
+  "leaves": [
+   45
+  ],
+  "what": "Cleopatra's Barge sold for 28,000 piculs of sandalwood (45); the figure is doubtful."
+ },
+ {
+  "type": "goods",
+  "key": "feather-caps-and-cloaks",
+  "forms": [
+   "War Caps",
+   "Caps & Cloaks"
+  ],
+  "leaves": [
+   55
+  ],
+  "what": "Hawaiian war caps and cloaks, said to be copied from those of Spaniards who landed on Owhyhee (55)."
+ },
+ {
+  "type": "goods",
+  "key": "furs",
+  "forms": [
+   "fur",
+   "Furs"
+  ],
+  "leaves": [
+   51,
+   66,
+   67
+  ],
+  "what": "\"a little trade in fur\" at Kigarnee, where the Indians keep their furs for vessels leaving at the close of the season (66); the Cocklanes hunt for most of their furs (67). A struck wish that the brig may prove lucky in getting furs (51)."
+ },
+ {
+  "type": "goods",
+  "key": "land-furs",
+  "forms": [
+   "Land furs"
+  ],
+  "leaves": [
+   66
+  ],
+  "what": "\"we have purchased but few Land furs & no Primes\" at Kigarnee (66)."
+ },
+ {
+  "type": "goods",
+  "key": "skins",
+  "forms": [
+   "skins",
+   "Skins"
+  ],
+  "leaves": [
+   66,
+   67
+  ],
+  "what": "Three prime skins bought (66); ten for an iron pot, twenty for a musket; the Nass sell a good many skins (67)."
+ },
+ {
+  "type": "goods",
+  "key": "blankets",
+  "forms": [
+   "Blanket"
+  ],
+  "leaves": [
+   66
+  ],
+  "what": "The Kigarnee men wear nothing in the coldest weather but a blanket over the shoulders (66)."
+ },
+ {
+  "type": "goods",
+  "key": "iron-pots",
+  "forms": [
+   "Iron pot"
+  ],
+  "leaves": [
+   67
+  ],
+  "what": "The first vessel at Kigarnee sold an iron pot for ten prime skins; it broke the first time on the fire (67)."
+ },
+ {
+  "type": "goods",
+  "key": "muskets",
+  "forms": [
+   "a Musket"
+  ],
+  "leaves": [
+   67
+  ],
+  "what": "Vancouver sold the Kigarnee a musket for twenty skins which broke the first time fired (67)."
+ },
+ {
+  "type": "goods",
+  "key": "slaves",
+  "forms": [
+   "Slaves",
+   "slaves",
+   "slave"
+  ],
+  "leaves": [
+   65,
+   67
+  ],
+  "what": "Canoe manned with slaves brings the Kigarnee chiefs off (65); the richest man or owner of most slaves is the greatest chief; slaves are killed on a chief's death; Capt Martin took off a female slave (67)."
+ }
+]

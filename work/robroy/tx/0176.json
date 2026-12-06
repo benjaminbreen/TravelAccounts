@@ -1,0 +1,37 @@
+{
+  "leaf": 176,
+  "kind": "sea-log",
+  "running_head": "West Coast to Sandwich Islands",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "Decr 15 (Sea[?]) 1824",
+      "date_iso": "1824-12-15",
+      "place_ms": "",
+      "courses": [],
+      "winds": [],
+      "margin": "",
+      "text": "At 3. PM[?] went on board Ship Mentor\nGeo Newell master bound for Canton\nat 1/2 past 3 got under weigh with a\nmoderate trade wind & cleard the harbour\nMr Hunewell passenger with me\nfor _particular reasons_ I am under the disagreeable ~~nef[?]~~\nnecessity of omitting the principle[?] occurences[?] of this day\n_On board_\n_Ship Mentor_",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Thursday December 16th 1824",
+      "date_iso": "1824-12-16",
+      "place_ms": "",
+      "courses": [],
+      "winds": [],
+      "margin": "",
+      "text": "Commences with a strong breezes from the N E &\ncloudy all sail out to the Westward\nDuring the night squally\nLatter part strong breezes & squally\nCourse W 1/2[?] S 167[?] Miles Obs Lat 19.35 N\nVariation 1/2 point Long 164.29 West",
+      "lat_ms": "Obs Lat 19.35 N",
+      "lon_ms": "Long 164.29 West",
+      "lat": 19.583,
+      "lon": -164.483
+    }
+  ],
+  "uncertain": "The running head still reads 'West Coast to Sandwich Islands' although the page opens the passage in the Mentor. The journal jumps from 3 November (previous leaf) to 15 December with nothing between on this leaf. The first date has a word in brackets after '15', read as 'Sea' (sea account); doubtful. 'At 3.' is followed by two letters read as PM. The names are read letter by letter as 'Geo Newell' and 'Mr Hunewell'; the middle letters of both are small and could be read 'Newall' / 'Hunnewell'. A smudged, apparently cancelled false start ('nef') stands at the end of the line before 'necessity'. 'particular reasons' is underlined. 'On board / Ship Mentor' is a large ornamental heading in the middle of the page. The ruled columns are empty for both days. 16 Dec: the course fraction and the distance are unclear (W 1/2 S; 167, possibly 107 or 101 miles).",
+  "summary": "On 15 December 1824 the writer leaves the Rob Roy at the Sandwich Islands and goes aboard the ship Mentor, Geo Newell master, bound for Canton, with Mr Hunewell as fellow passenger; he says that for particular reasons he must omit the principal occurrences of the day. On 16 December the Mentor runs west before a strong NE trade, 19.35 N 164.29 W."
+}

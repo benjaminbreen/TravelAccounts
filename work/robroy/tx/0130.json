@@ -1,0 +1,86 @@
+{
+  "leaf": 130,
+  "kind": "journal",
+  "running_head": "Coast of North West America 1823.",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "Ap 19th",
+      "date_iso": "1823-04-19",
+      "place_ms": "Clarences\nStraits\nPort[?]\nNear point\nColpoys",
+      "text": "Yesterdays Anchorage Pt Barrie W.N.W. Pt West of Pt Colpoys\nN.E. by E 1/2 E pt St Johns N.E. we found the Anchorage where we lay\nnot so good as we expected as at low water there is a rock very much in\nthe way at the head of the Bay on the Western side & not seen at high\nwater, 19th Commences calm & ~~still~~ continues through the day\n& warm in the flood tide at 2 PM hove up the Anchor & with the\ntwo Boats ahead towed her up about nine miles to a bay on the\nSouthern shore sent in the Boat & found anchorage & at 7 PM came\nto Anchor in 13 fms good bottom pt Colpoys bearing E.S.E. dis 3/4 Miles\nparticulars here after a rock off the Pt bearing from the Anchorage this morning\nN E by E 1/2 E dis from shore ~~3/4~~ mile covd at high water.",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Ap 20th & 21",
+      "date_iso": "1823-04-20",
+      "place_ms": "Near point\nColpoys",
+      "text": "20 Commences & continues through the day pleasant & warm little or no\ntrade 21 Light airs from the SE & cloudy at sun down arrived the ~~great~~\nChief of the Stickene tribe Shakes & the greatest Chief of[?] the N.W. Coast\nbut little trade to day as the natives have accounts of a competition between\nthe vessels ~~at~~ to the South ends clear",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "22",
+      "date_iso": "1823-04-22",
+      "place_ms": "Near point\nColpoys",
+      "text": "Begins with rain & fog Light brezes from the N W at 10 AM\na sail was seen in the Straits standing in which soon proved to\nbe the Owhyhee Capt Grimes from Henegar & we find it pretty much\nas the natives say. ends fresh squalls from SE\nCapt Grimes says that Stutson[?] ‡ made the proposal by Cross to devide furs\nwhile in port. which was refused ‡ Capt S told me the same to day June 29th 1823",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "23d",
+      "date_iso": "1823-04-23",
+      "place_ms": "Near point\nColpoys",
+      "text": "Commences with rain & fog which continues through the day\nat 1/2 past nine returned from Brig Owhyhee having been on board to take\nan account of Furs bought at this place a litle trade to day",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "24 & 25",
+      "date_iso": "1823-04-24",
+      "place_ms": "Near point\nColpoys",
+      "text": "These two days past has been stiff brezes from the N.W.\nwith squalls of snow & rain some trade in fur on board both vessels\nas they are in division 42 Skins. but for high prices",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "26",
+      "date_iso": "1823-04-26",
+      "place_ms": "Near point\nColpoys",
+      "text": "Begins light brezes from the N W & clear at 10 AM the Brig\nhove up & proceeded out but after getting out in the Sts was\nbe calmed & was in sight all day. at 6 PM light brezes from the\nEastd got under way from the Kedge & with the ebb tide stood[?] out\nof the Harbour after getting out in the Sts becalmed but the tide\nsetting us down at 11 becalmed still sounded but no bottom 60 fms\nput the Boat ahead to tow us in shore to find Anchorage after the\nBrig went out bought 6 Black skins",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "27th",
+      "date_iso": "1823-04-27",
+      "place_ms": "",
+      "text": "At 4 AM this morning took a breze from the N W which\ncarried us round pt Baker up to that time the Boat ahead\nand calm at 8 calm the Brig considerably ahead at 9 light brezes\nfrom N W. set all sail at 11 passed the Brig hove too. to trade\nAfternoon Moderate brezes from the N W At 12 entered the\npassage between Warrins Isld & the Main kept the\nIsld side best aboard it was high water & we saw no dangers\nbut the rocks on the main side",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "The third margin word ('Port') is doubtful. The date 22 is circled with a mark above it. The surname read 'Stutson' in the note added to the 22nd is doubtful; that note is in smaller writing and was added later (it cites June 29th 1823). AM/PM are a ligature read from context. The entry for the 27th may continue on the next leaf.",
+  "summary": "The Mentor is towed up Clarence Strait to an anchorage near Point Colpoys on April 19, 1823. Shakes, chief of the Stickene tribe, arrives on the 21st; the brig Owhyhee, Capt Grimes, comes in from Henegar on the 22nd and the two vessels trade in division. Both leave on the 26th and 27th, the Mentor rounding Point Baker and entering the passage between Warren's Island and the main."
+}

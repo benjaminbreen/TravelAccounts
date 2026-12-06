@@ -1,0 +1,51 @@
+{
+  "leaf": 63,
+  "kind": "sea-log",
+  "running_head": "Brig Rob Roy from the Sandwich Islands",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "Sunday Feby 17th 1822",
+      "date_iso": "1822-02-17",
+      "place_ms": "",
+      "courses": ["up N W", "off N by E", "N N W", "N N E", "N by W", "N by E", "North"],
+      "winds": ["West", "W by N"],
+      "margin": "49[?] 43 Dis[?]",
+      "text": "Begins with a Strong gale and a very high sea\nunder Close reef'd Main Top Sail Laying too\nAt 8 P M Wind and sea more moderate\n12 more moderate Set reef'd Fore Sail\n4 A m Set double reef'd Trysail and Fore top Mast\nStay Sail 1/2 past 4 Set Close reef'd F Top Sail\nEnds fresh breezes with flying Clouds\n186 ds out Obs Lat 47.50\nObs Long (bad) 136.15 West",
+      "lat_ms": "Obs Lat 47.50",
+      "lon_ms": "Obs Long (bad) 136.15 West",
+      "lat": 47.8333,
+      "lon": -136.25
+    },
+    {
+      "continued": false,
+      "date_ms": "Monday Feby 18th 1822",
+      "date_iso": "1822-02-18",
+      "place_ms": "",
+      "courses": ["North", "N W[?]"],
+      "winds": ["West", "S W"],
+      "margin": "131",
+      "text": "Commences with a strong breeze & Cloudy\nAt 3 P M Let one reef out of the M Topsail\n6 P M Moderate\nMiddle part gentle breezes and hazy\n3 A m Let the reef out of the F Sail\nAt 6 A m Close reef'd the Top Sails At 8 Reef'd the\nF Sail and handed the Trysail\nEnds fresh breezes and hazy dirty weather\n187 ds Out\nNo Obs",
+      "lat_ms": "No Obs",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Tuesday 19 Feby 1822 North Pacific Ocean",
+      "date_iso": "1822-02-19",
+      "place_ms": "North Pacific Ocean",
+      "courses": ["North", "N by W", "N by E", "up N N W", "off North", "N by W", "off to", "N by E", "North"],
+      "winds": ["West"],
+      "margin": "59",
+      "text": "Begins with a strong breeze and hazy At 1 P M\ntook in the Fore top Sail 1/2 past 2 took in the Fore Sail\nand hove too under Close reef'd M. Topsail\nFirst part heavy squalls of rain\nAt 1 A m Set the F. Sail At 7 A. m Set double\nreef'd Trysail Fore top M Staysail & F Topsail\nEnds stiff breezes & Cold\n188 ds Out Lat Obs 50.19 North",
+      "lat_ms": "Lat Obs 50.19 North",
+      "lon_ms": "",
+      "lat": 50.3167,
+      "lon": null
+    }
+  ],
+  "uncertain": "On Sunday the page has an extra narrow column of figures (7s, 6 1/2s, 3s) between the K column and the Courses, possibly leeway or drift; not transcribed. Sunday pencil notes read about '49' and '43 Dis' and are faint. Monday's second course is overwritten, 'N W' or 'S W'. Sunday latitude has no hemisphere written (north by context). The courses written 'up ... off ...' record the ship's head while lying to.",
+  "summary": "Rob Roy bound from the Sandwich Islands to the Northwest Coast, 186 to 188 days out, lying to and working north in westerly gales in the North Pacific, from 47.50 N to 50.19 N, longitude (marked bad) 136.15 West."
+}

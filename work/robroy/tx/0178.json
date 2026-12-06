@@ -1,0 +1,51 @@
+{
+  "leaf": 178,
+  "kind": "sea-log",
+  "running_head": "to China George Newell Master",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "Monday Decr 20th 1824",
+      "date_iso": "1824-12-20",
+      "place_ms": "",
+      "courses": [],
+      "winds": [],
+      "margin": "",
+      "text": "Begins moderate breeses from the E N E to E S E with\npassing clouds all sail out & comfortable weather\n175 Miles\nObs Latt 19 46 North\nLongd by Account 176.55 West",
+      "lat_ms": "Obs Latt 19 46 North",
+      "lon_ms": "Longd by Account 176.55 West",
+      "lat": 19.767,
+      "lon": -176.917
+    },
+    {
+      "continued": false,
+      "date_ms": "Tuesday December 21th",
+      "date_iso": "1824-12-21",
+      "place_ms": "",
+      "courses": [],
+      "winds": [],
+      "margin": "",
+      "text": "Commences with a moderate & steady breeze from the\nE N E & clear weather - counting money\n153 Miles Distance\nObs Latt 19.48 N\nby act Longd 179,38 West",
+      "lat_ms": "Obs Latt 19.48 N",
+      "lon_ms": "by act Longd 179,38 West",
+      "lat": 19.8,
+      "lon": -179.633
+    },
+    {
+      "continued": false,
+      "date_ms": "Wednesday December 22d 1824",
+      "date_iso": "1824-12-22",
+      "place_ms": "",
+      "courses": [],
+      "winds": [],
+      "margin": "",
+      "text": "Begins as usual moderate from the Eastward &\npleasant weather all sail out before it\n122 Miles distance\nLatt by Obsd 19°. 35 N\nLongd by act 178.14 East\n[small sum to the right:] Dif Long | 130[?]\n22[?]\n1 08[?]\n180:00\n1 48\n178°. 12' [illegible] East\n\nAs we crossed into East Longitude to day we lose Thursday the\n23d & go on to Friday the 24th",
+      "lat_ms": "Latt by Obsd 19°. 35 N",
+      "lon_ms": "Longd by act 178.14 East",
+      "lat": 19.583,
+      "lon": 178.233
+    }
+  ],
+  "uncertain": "No ruled course/wind columns. Running head begins with a blotted or struck word before 'China', read as 'to'. 'December 21th' is written so. Dec 22: the written longitude line gives 178.14 East, while a small worked sum beside it (difference of longitude subtracted from 180:00) ends 178°.12' East; the small figures in the sum above 180:00 are tiny and doubtful, as is a short word or mark after 12'. The lon value uses the 178.14 line.",
+  "summary": "Ship Mentor, George Newell master, bound to China, running west before the trades about 19.5-19.8 N, 20-22 December 1824; money is counted on the 21st. On the 22nd the ship crosses into East longitude and the writer drops Thursday the 23rd, going on to Friday the 24th."
+}

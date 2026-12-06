@@ -1,0 +1,37 @@
+[
+ {
+  "first": "",
+  "second": "Lat 21 57 Obs",
+  "correct": "Lat 21.57 Obs",
+  "verdict": "equivalent",
+  "note": "the latitude sits at the right between the two lines; only its placement in the text differs"
+ },
+ {
+  "first": "Lat 21 57 Obs",
+  "second": "",
+  "correct": "Lat 21.57 Obs",
+  "verdict": "equivalent",
+  "note": "same placement difference"
+ },
+ {
+  "first": "Lightnings",
+  "second": "Lightning",
+  "correct": "Lightning",
+  "verdict": "second",
+  "note": "final stroke is the g descender, as in \"rushing\" below; no s. Could be spelled Lightening"
+ },
+ {
+  "first": "Battle",
+  "second": "",
+  "correct": "~~Battle~~",
+  "verdict": "second",
+  "note": "word is scored through and smudged; second reader had it as struck text"
+ },
+ {
+  "first": "",
+  "second": "Fine",
+  "correct": "~~Fine~~",
+  "verdict": "neither",
+  "note": "capital F, with a line through the word"
+ }
+]

@@ -1,0 +1,63 @@
+[
+ {
+  "first": "in",
+  "second": "1st",
+  "correct": "1st",
+  "verdict": "second",
+  "note": "a figure with superscript letters, faint pencil; doubtful"
+ },
+ {
+  "first": "but",
+  "second": "",
+  "correct": "~~tho~~",
+  "verdict": "second",
+  "note": "word is struck through; letters doubtful (tho or but)"
+ },
+ {
+  "first": "Nd",
+  "second": "N E",
+  "correct": "Nd",
+  "verdict": "first",
+  "note": "N with a small raised d before the bracket"
+ },
+ {
+  "first": "LaMaria",
+  "second": "LeMaire",
+  "correct": "LaMaria",
+  "verdict": "first",
+  "note": "second letter smudged; ending is clearly -aria"
+ },
+ {
+  "first": "",
+  "second": "Brig",
+  "correct": "^Brig^",
+  "verdict": "second",
+  "note": "small abbreviated insertion above Paragon; doubtful"
+ },
+ {
+  "first": "Schr",
+  "second": "Sch",
+  "correct": "Sch",
+  "verdict": "second",
+  "note": "no r visible"
+ },
+ {
+  "first": "picol",
+  "second": "picul",
+  "correct": "picol",
+  "verdict": "first"
+ },
+ {
+  "first": "Tamahowrafana",
+  "second": "Tamahourafana",
+  "correct": "Tamahowrafana",
+  "verdict": "first"
+ },
+ {
+  "first": "Ships",
+  "second": "& Chiefs",
+  "correct": "& Chiefs",
+  "verdict": "second",
+  "note": "inserted above between Kings and Vessels"
+ }
+]

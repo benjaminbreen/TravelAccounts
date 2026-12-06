@@ -1,0 +1,706 @@
+[
+ {
+  "d": "1822-02-25",
+  "to": "1822-03-09",
+  "stop": "kaigani",
+  "leaf": 65,
+  "vessel": "robroy",
+  "text": "First anchorage on the coast; chiefs Douglass and Lemmon; little trade."
+ },
+ {
+  "d": "1822-03-10",
+  "to": "1822-03-15",
+  "stop": "tongass",
+  "leaf": 79,
+  "vessel": "robroy",
+  "text": "Anchored at Cocklanes; chiefs Jones, Neacoot and Shakes of Stikine aboard; little trade."
+ },
+ {
+  "d": "1822-03-16",
+  "to": "1822-03-18",
+  "stop": "nass",
+  "leaf": 80,
+  "vessel": "robroy",
+  "text": "Ship Sultan, Captain Clark, had already collected the skins; no trade."
+ },
+ {
+  "d": "1822-03-19",
+  "to": "1822-03-19",
+  "stop": "north-island",
+  "leaf": 80,
+  "vessel": "robroy",
+  "text": "Anchor broke; brig drifted within her length of the shore."
+ },
+ {
+  "d": "1822-03-21",
+  "to": "1822-03-21",
+  "stop": "north-island",
+  "leaf": 81,
+  "vessel": "robroy",
+  "text": "Anchored outside the passage; a little trade; left the same evening."
+ },
+ {
+  "d": "1822-03-27",
+  "to": "1822-03-29",
+  "stop": "port-conclusion",
+  "leaf": 81,
+  "vessel": "robroy",
+  "text": "Put in for weather; no Indians; wooding and watering."
+ },
+ {
+  "d": "1822-03-29",
+  "to": "1822-04-04",
+  "stop": "ellicanoo",
+  "leaf": 82,
+  "vessel": "robroy",
+  "text": "Natives mostly away; two skins bought of the chief."
+ },
+ {
+  "d": "1822-04-09",
+  "to": "1822-04-13",
+  "stop": "hudson-hoo",
+  "leaf": 83,
+  "vessel": "robroy",
+  "text": "Met brig Lascar; agreed to divide skins; second mate struck the pilot Cowell."
+ },
+ {
+  "d": "1822-04-16",
+  "to": "1822-04-22",
+  "stop": "nass",
+  "leaf": 84,
+  "vessel": "robroy",
+  "text": "Towed in at midnight; ship Hamilton there; offered six fathoms, 26 skins."
+ },
+ {
+  "d": "1822-04-22",
+  "to": "1822-04-23",
+  "stop": "point-wales-harbour",
+  "leaf": 85,
+  "vessel": "robroy",
+  "text": "Unnamed small harbour near Point Wales; followed the Hamilton in overnight."
+ },
+ {
+  "d": "1822-04-25",
+  "to": "1822-04-29",
+  "stop": "kaigani",
+  "leaf": 85,
+  "vessel": "robroy",
+  "text": "Sultan, Hamilton and Owhyhee in port; no trade; boat's crew threatened ashore."
+ },
+ {
+  "d": "1822-04-30",
+  "to": "1822-05-05",
+  "stop": "sebassa-harbour",
+  "leaf": 86,
+  "vessel": "robroy",
+  "text": "With the Hamilton, which did the trading; three days of gale."
+ },
+ {
+  "d": "1822-05-09",
+  "to": "1822-05-19",
+  "stop": "clemencitty",
+  "leaf": 87,
+  "vessel": "robroy",
+  "text": "Shakes, Jones, Neacoot aboard; second mate Lampher put in irons; little trade."
+ },
+ {
+  "d": "1822-05-19",
+  "to": "1822-05-25",
+  "stop": "nass",
+  "leaf": 88,
+  "vessel": "robroy",
+  "text": "Anchor jammed, brought up in three fathoms; canoes leaving for Pearl Harbour."
+ },
+ {
+  "d": "1822-05-25",
+  "to": "1822-05-28",
+  "stop": "clemencitty",
+  "leaf": 89,
+  "vessel": "robroy",
+  "text": "Found the Hamilton; storm; no trade; Clewer of Cocklanes joined the brig."
+ },
+ {
+  "d": "1822-05-28",
+  "to": "1822-06-02",
+  "stop": "kaigani",
+  "leaf": 90,
+  "vessel": "robroy",
+  "text": "Ship Sultan at anchor; no trade; a few debts collected."
+ },
+ {
+  "d": "1822-06-04",
+  "to": "1822-06-05",
+  "stop": "sebassa-harbour",
+  "leaf": 91,
+  "vessel": "robroy",
+  "text": "Owhyhee had been before; skins carried off over the price."
+ },
+ {
+  "d": "1822-06-08",
+  "to": "1822-06-15",
+  "stop": "stikine",
+  "leaf": 92,
+  "vessel": "robroy",
+  "text": "With Hamilton and Owhyhee; 20 skins; whale boat sold to Shakes."
+ },
+ {
+  "d": "1822-06-20",
+  "to": "1822-06-25",
+  "stop": "sebassa-harbour",
+  "leaf": 93,
+  "vessel": "robroy",
+  "text": "Chiefs Sebastiers and Cockax drunk aboard; upwards of 60 black skins bought."
+ },
+ {
+  "d": "1822-06-27",
+  "to": "1822-07-13",
+  "stop": "tongass",
+  "leaf": 94,
+  "vessel": "robroy",
+  "text": "Five vessels in port; skins divided; Hamilton repairing; brig smoked."
+ },
+ {
+  "d": "1822-07-14",
+  "to": "1822-07-20",
+  "stop": "skidegate",
+  "leaf": 96,
+  "vessel": "robroy",
+  "text": "With the Sultan; chief Easter Connor aboard; little trade."
+ },
+ {
+  "d": "1822-07-21",
+  "to": "1822-07-23",
+  "stop": "cumshewa",
+  "leaf": 97,
+  "vessel": "robroy",
+  "text": "Upper harbour; little trade; new potatoes bought."
+ },
+ {
+  "d": "1822-07-26",
+  "to": "1822-07-31",
+  "stop": "sebassa-harbour",
+  "leaf": 98,
+  "vessel": "robroy",
+  "text": "With the Sultan; Nass chiefs came in; 27 prime skins one day."
+ },
+ {
+  "d": "1822-08-01",
+  "to": "1822-08-09",
+  "stop": "skidegate",
+  "leaf": 99,
+  "vessel": "robroy",
+  "text": "With the Sultan; much talk, little trade; Sultan outbid the brig."
+ },
+ {
+  "d": "1822-08-10",
+  "to": "1822-08-17",
+  "stop": "tongass",
+  "leaf": 100,
+  "vessel": "robroy",
+  "text": "Cocklanes 10th, Tumgass 11th; fleet in port; 44 black skins paid over."
+ },
+ {
+  "d": "1822-08-17",
+  "to": "1822-08-29",
+  "stop": "tongass",
+  "leaf": 101,
+  "vessel": "robroy",
+  "text": "Put back when Owhyhee struck a rock; she was repaired; no trade."
+ },
+ {
+  "d": "1822-08-30",
+  "to": "1822-09-03",
+  "stop": "kaigani",
+  "leaf": 102,
+  "vessel": "robroy",
+  "text": "With Sultan and Owhyhee; no trade; Neacoot drunk aboard."
+ },
+ {
+  "d": "1822-09-05",
+  "to": "1822-09-13",
+  "stop": "skidegate",
+  "leaf": 103,
+  "vessel": "robroy",
+  "text": "Anchored outside the bar 5th, inside 6th; only potatoes; Indian held overnight."
+ },
+ {
+  "d": "1822-09-17",
+  "to": "1822-10-16",
+  "stop": "tongass",
+  "leaf": 105,
+  "vessel": "robroy",
+  "text": "A month of gales; nearly ashore 5 October; twice put back; few skins."
+ },
+ {
+  "d": "1822-10-17",
+  "to": "1822-10-27",
+  "stop": "sebassa-harbour",
+  "leaf": 109,
+  "vessel": "robroy",
+  "text": "Brisk trade; 93 black skins collected."
+ },
+ {
+  "d": "1822-10-28",
+  "to": "1822-12-03",
+  "stop": "skidegate",
+  "leaf": 110,
+  "vessel": "robroy",
+  "text": "Five weeks, few skins; gale 16 November; quarrel with the captain."
+ },
+ {
+  "d": "1822-12-05",
+  "to": "1823-02-11",
+  "stop": "tongass",
+  "leaf": 113,
+  "vessel": "robroy",
+  "text": "Wintered with Sultan and Frederick; gales, cable parted; division of skins ended."
+ },
+ {
+  "d": "1823-02-11",
+  "to": "1823-02-17",
+  "stop": "tongass",
+  "leaf": 119,
+  "vessel": "robroy",
+  "text": "Put back after failing to pass the lone rock; gales; six skins."
+ },
+ {
+  "d": "1823-02-18",
+  "to": "1823-02-23",
+  "stop": "kaigani",
+  "leaf": 120,
+  "vessel": "robroy",
+  "text": "Some trade; Douglass fell overboard drunk; brig drifted onto a reef."
+ },
+ {
+  "d": "1823-02-24",
+  "to": "1823-02-26",
+  "stop": "sebassa-harbour",
+  "leaf": 122,
+  "vessel": "robroy",
+  "text": "Anchor dragged repeatedly; no Indians seen; Sultan's guns heard."
+ },
+ {
+  "d": "1823-02-28",
+  "to": "1823-03-07",
+  "stop": "kaigani",
+  "leaf": 123,
+  "vessel": "robroy",
+  "text": "No trade; ship Mentor arrived 2 March; writer moved to her 7th."
+ },
+ {
+  "d": "1823-03-07",
+  "to": "1823-03-14",
+  "stop": "kaigani",
+  "leaf": 124,
+  "vessel": "mentor",
+  "text": "Writer joined Mentor, Captain Newell; some trade; mutiny on board 11 March."
+ },
+ {
+  "d": "1823-03-14",
+  "to": "1823-03-19",
+  "stop": "kaigani",
+  "leaf": 125,
+  "vessel": "mentor",
+  "text": "Put back in a snow squall; storms; hawser parted 19th."
+ },
+ {
+  "d": "1823-03-21",
+  "to": "1823-03-21",
+  "stop": "north-island",
+  "leaf": 127,
+  "vessel": "mentor",
+  "text": "Anchored a few hours; canoes had no furs; one skin bought."
+ },
+ {
+  "d": "1823-03-24",
+  "to": "1823-04-06",
+  "stop": "henegar",
+  "leaf": 127,
+  "vessel": "mentor",
+  "text": "Little trade; ship dragged and shifted berth several times."
+ },
+ {
+  "d": "1823-04-07",
+  "to": "1823-04-17",
+  "stop": "coo-you",
+  "leaf": 129,
+  "vessel": "mentor",
+  "text": "A little trade; brig Lascar arrived 13th and took goods."
+ },
+ {
+  "d": "1823-04-18",
+  "to": "1823-04-19",
+  "stop": "cove-near-point-baker",
+  "leaf": 129,
+  "vessel": "mentor",
+  "text": "Unnamed cove about 7 miles east of Point Baker; no trade."
+ },
+ {
+  "d": "1823-04-19",
+  "to": "1823-04-26",
+  "stop": "mentors-harbour",
+  "leaf": 130,
+  "vessel": "mentor",
+  "text": "Shakes arrived; Owhyhee joined 22nd; 42 skins between both vessels."
+ },
+ {
+  "d": "1823-04-27",
+  "to": "1823-05-08",
+  "stop": "henegar",
+  "leaf": 131,
+  "vessel": "mentor",
+  "text": "With the Owhyhee; anchored off the bluff, in harbour 29th; ship smoked."
+ },
+ {
+  "d": "1823-05-09",
+  "to": "1823-05-10",
+  "stop": "coo-you",
+  "leaf": 132,
+  "vessel": "owhyhee",
+  "text": "Writer aboard brig Owhyhee, Captain Grimes; Mentor went to Cake."
+ },
+ {
+  "d": "1823-05-09",
+  "to": "1823-05-10",
+  "stop": "cake",
+  "leaf": 132,
+  "vessel": "mentor",
+  "text": "Writer not aboard; Mentor nearly lost among rocks, cut away her kedge."
+ },
+ {
+  "d": "1823-05-10",
+  "to": "1823-05-14",
+  "stop": "coo-you",
+  "leaf": 132,
+  "vessel": "mentor",
+  "text": "Mentor rejoined from Cake; little trade; Owhyhee sailed 13th."
+ },
+ {
+  "d": "1823-05-14",
+  "to": "1823-05-15",
+  "stop": "coo-you",
+  "leaf": 132,
+  "vessel": "mentor",
+  "text": "Put back after failing to gain up the straits; no trade."
+ },
+ {
+  "d": "1823-05-17",
+  "to": "1823-05-19",
+  "stop": "mentors-harbour",
+  "leaf": 133,
+  "vessel": "mentor",
+  "text": "Brisk trade, 32 black skins; first anchored outside a nearby bay."
+ },
+ {
+  "d": "1823-05-21",
+  "to": "1823-05-29",
+  "stop": "henegar",
+  "leaf": 134,
+  "vessel": "mentor",
+  "text": "Owhyhee arrived 23rd; Kigarnee chiefs hindered trade; sailor Fisher struck the captain."
+ },
+ {
+  "d": "1823-05-29",
+  "to": "1823-05-31",
+  "stop": "coo-you",
+  "leaf": 134,
+  "vessel": "mentor",
+  "text": "Few natives, no trade; Owhyhee went up the straits instead."
+ },
+ {
+  "d": "1823-06-03",
+  "to": "1823-06-13",
+  "stop": "stikine",
+  "leaf": 135,
+  "vessel": "mentor",
+  "text": "Anchored off Point Highfield; with Owhyhee, 80 black skins at high prices."
+ },
+ {
+  "d": "1823-06-16",
+  "to": "1823-06-26",
+  "stop": "henegar",
+  "leaf": 136,
+  "vessel": "mentor",
+  "text": "With Owhyhee; slave fired on brig's boat; little trade; new main yard."
+ },
+ {
+  "d": "1823-06-29",
+  "to": "1823-07-11",
+  "stop": "newettee",
+  "leaf": 138,
+  "vessel": "mentor",
+  "text": "Towed in by Frederick's boats; rigging stolen; writer left Mentor 11 July."
+ },
+ {
+  "d": "1823-07-11",
+  "to": "1823-08-26",
+  "stop": "newettee",
+  "leaf": 138,
+  "vessel": "robroy",
+  "text": "Writer rejoined Rob Roy; took cargo from Mentor, which sailed 23 July."
+ },
+ {
+  "d": "1823-09-06",
+  "to": "1823-09-16",
+  "stop": "skidegate",
+  "leaf": 141,
+  "vessel": "robroy",
+  "text": "Rain daily; trade only in potatoes; one skin from a Masset canoe."
+ },
+ {
+  "d": "1823-09-20",
+  "to": "1823-09-30",
+  "stop": "tongass",
+  "leaf": 142,
+  "vessel": "robroy",
+  "text": "Nass Indians there; Lascar arrived 24th, turned over 12 skins and cargo."
+ },
+ {
+  "d": "1823-10-07",
+  "to": "1823-10-12",
+  "stop": "sebassa-harbour",
+  "leaf": 143,
+  "vessel": "robroy",
+  "text": "Natives at Neys harbour; nine black skins bought."
+ },
+ {
+  "d": "1823-10-17",
+  "to": "1823-10-25",
+  "stop": "kaigani",
+  "leaf": 144,
+  "vessel": "robroy",
+  "text": "Village deserted; no trade."
+ },
+ {
+  "d": "1823-10-31",
+  "to": "1823-11-15",
+  "stop": "henegar",
+  "leaf": 145,
+  "vessel": "robroy",
+  "text": "Date approximate; few skins; boat capsized; gale 12 November."
+ },
+ {
+  "d": "1823-11-23",
+  "to": "1823-12-31",
+  "stop": "tongass",
+  "leaf": 146,
+  "vessel": "robroy",
+  "text": "Frederick there, storm-damaged; Indians fighting, four killed; 150 land furs bought."
+ },
+ {
+  "d": "1824-01-04",
+  "to": "1824-02-05",
+  "stop": "tongass",
+  "leaf": 147,
+  "vessel": "robroy",
+  "text": "Put back; Stikine Indians there; hurricanes; anchor lost and recovered."
+ },
+ {
+  "d": "1824-02-06",
+  "to": "1824-02-14",
+  "stop": "skidegate",
+  "leaf": 148,
+  "vessel": "robroy",
+  "text": "Touched bottom entering; Frederick came 7th; few skins sold."
+ },
+ {
+  "d": "1824-02-16",
+  "to": "1824-02-17",
+  "stop": "chucknahoo",
+  "leaf": 149,
+  "vessel": "robroy",
+  "text": "Anchored at night in a small cove; North Island chief Idenso aboard."
+ },
+ {
+  "d": "1824-02-17",
+  "to": "1824-02-19",
+  "stop": "chucknahoo",
+  "leaf": 149,
+  "vessel": "robroy",
+  "text": "Returned after failing to reach Casarn; no trade."
+ },
+ {
+  "d": "1824-02-19",
+  "to": "1824-02-23",
+  "stop": "casarn",
+  "leaf": 150,
+  "vessel": "robroy",
+  "text": "Anchored in Tarkine harbour; natives very hard to deal with."
+ },
+ {
+  "d": "1824-02-23",
+  "to": "1824-02-29",
+  "stop": "tongass",
+  "leaf": 150,
+  "vessel": "robroy",
+  "text": "Cocklanes 23rd, Tumgass 24th; Neacoot came; ice stopped the brig on leaving."
+ },
+ {
+  "d": "1824-03-01",
+  "to": "1824-03-08",
+  "stop": "pearl-harbour",
+  "leaf": 151,
+  "vessel": "robroy",
+  "text": "Near Nass winter village; 17 black skins, 200 land furs; severe cold."
+ },
+ {
+  "d": "1824-03-10",
+  "to": "1824-03-14",
+  "stop": "masset",
+  "leaf": 152,
+  "vessel": "robroy",
+  "text": "Few Indians, no skins; four narrow escapes beating out of the river."
+ },
+ {
+  "d": "1824-03-16",
+  "to": "1824-03-19",
+  "stop": "sebassa-harbour",
+  "leaf": 153,
+  "vessel": "robroy",
+  "text": "Indians scattered; only two cubs bought."
+ },
+ {
+  "d": "1824-03-20",
+  "to": "1824-03-25",
+  "stop": "skidegate",
+  "leaf": 153,
+  "vessel": "robroy",
+  "text": "25 black skins bought; a Hawaiian sailor fell overboard on leaving, saved."
+ },
+ {
+  "d": "1824-03-26",
+  "to": "1824-04-01",
+  "stop": "kaigani",
+  "leaf": 154,
+  "vessel": "robroy",
+  "text": "Indians away at Tucketsarn; gales; 12 black skins at high prices."
+ },
+ {
+  "d": "1824-04-02",
+  "to": "1824-04-08",
+  "stop": "clemencitty",
+  "leaf": 154,
+  "vessel": "robroy",
+  "text": "Outer then inner harbour; seven black skins."
+ },
+ {
+  "d": "1824-04-10",
+  "to": "1824-04-21",
+  "stop": "henegar",
+  "leaf": 155,
+  "vessel": "robroy",
+  "text": "About 30 skins; Shakes paid a debt; rows among the crew."
+ },
+ {
+  "d": "1824-04-22",
+  "to": "1824-05-23",
+  "stop": "coo-you",
+  "leaf": 155,
+  "vessel": "robroy",
+  "text": "Stikine, Cake, Clacanoo and other hunters sold about 200 skins."
+ },
+ {
+  "d": "1824-05-24",
+  "to": "1824-06-08",
+  "stop": "henegar",
+  "leaf": 156,
+  "vessel": "robroy",
+  "text": "About 100 black skins from several tribes; rows among the crew."
+ },
+ {
+  "d": "1824-06-09",
+  "to": "1824-06-21",
+  "stop": "coo-you",
+  "leaf": 156,
+  "vessel": "robroy",
+  "text": "No Indians on arrival; nothing further recorded."
+ },
+ {
+  "d": "1824-06-23",
+  "to": "1824-06-27",
+  "stop": "stikine",
+  "leaf": 157,
+  "vessel": "robroy",
+  "text": "Same berth as 1822; about 50 black skins; Chilkat among the natives."
+ },
+ {
+  "d": "1824-07-01",
+  "to": "1824-07-08",
+  "stop": "five-fathom-hole",
+  "leaf": 157,
+  "vessel": "robroy",
+  "text": "Sheltered from a south-east gale; no Indians seen."
+ },
+ {
+  "d": "1824-07-09",
+  "to": "1824-07-13",
+  "stop": "chucknahoo",
+  "leaf": 158,
+  "vessel": "robroy",
+  "text": "Met Kigarnee canoes; 18 skins bought."
+ },
+ {
+  "d": "1824-07-15",
+  "to": "1824-07-26",
+  "stop": "skidegate",
+  "leaf": 158,
+  "vessel": "robroy",
+  "text": "130 black skins; ship Volunteer, Captain Barker, arrived with letters."
+ },
+ {
+  "d": "1824-08-03",
+  "to": "1824-08-16",
+  "stop": "henegar",
+  "leaf": 159,
+  "vessel": "robroy",
+  "text": "No Indians five days; then 40 skins and salmon bought."
+ },
+ {
+  "d": "1824-08-17",
+  "to": "1824-08-27",
+  "stop": "ellicanoo",
+  "leaf": 159,
+  "vessel": "robroy",
+  "text": "Rain daily; few natives; under ten skins."
+ },
+ {
+  "d": "1824-08-31",
+  "to": "1824-09-02",
+  "stop": "kaigani",
+  "leaf": 160,
+  "vessel": "robroy",
+  "text": "Towed in at 2 a.m.; few natives; ten skins."
+ },
+ {
+  "d": "1824-09-03",
+  "to": "1824-09-07",
+  "stop": "sebassa-harbour",
+  "leaf": 160,
+  "vessel": "robroy",
+  "text": "Chief Shebastiers came off; 65 skins bought."
+ },
+ {
+  "d": "1824-09-08",
+  "to": "1824-09-11",
+  "stop": "skidegate",
+  "leaf": 160,
+  "vessel": "robroy",
+  "text": "Crossed the bar at high tide; no trade recorded."
+ },
+ {
+  "d": "1824-09-12",
+  "to": "1824-10-08",
+  "stop": "tongass",
+  "leaf": 161,
+  "vessel": "robroy",
+  "text": "Brig hauled ashore and repaired; Volunteer's furs taken aboard; parted from Neacoot."
+ },
+ {
+  "d": "1824-10-10",
+  "to": "1824-10-10",
+  "stop": "departure",
+  "leaf": 163,
+  "vessel": "robroy",
+  "text": "Took departure from the north end of Queen Charlotte Islands."
+ }
+]

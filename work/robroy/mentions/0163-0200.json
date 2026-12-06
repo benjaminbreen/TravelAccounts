@@ -1,0 +1,1844 @@
+[
+ {
+  "type": "person",
+  "key": "cross",
+  "forms": [
+   "Cross",
+   "the old man"
+  ],
+  "leaves": [
+   166,
+   177
+  ],
+  "what": "Master of the Rob Roy. 'The old man cracking on her' under sail in a heavy sea (166); named as master in the list of vessels left at Woahoo, Rob Roy bound to the N W Coast, 'uncertain' (177)."
+ },
+ {
+  "type": "person",
+  "key": "dier",
+  "forms": [
+   "the first officer"
+  ],
+  "leaves": [
+   175
+  ],
+  "what": "The first officer of the Rob Roy (not named here; Dier by the seed list) is knocked overboard by the spencer sheet block and saves himself by the main chain plate (175)."
+ },
+ {
+  "type": "person",
+  "key": "newell",
+  "forms": [
+   "Geo Newell",
+   "George Newell"
+  ],
+  "leaves": [
+   176,
+   178,
+   179,
+   183,
+   187
+  ],
+  "what": "Master of the ship Mentor, bound for Canton; the writer joins her at Oahu (176). Named in the running heads (178, 179, 183). As 'the Capt' he goes ashore at Agragan (183) and to Macao with the writer to see Mr Sturgis (187)."
+ },
+ {
+  "type": "person",
+  "key": "hunnewell",
+  "forms": [
+   "Hunewell",
+   "Hunnewell"
+  ],
+  "leaves": [
+   176,
+   179,
+   181,
+   182,
+   183,
+   189
+  ],
+  "what": "James Hunnewell, passenger in the Mentor with the writer (176). Called 'doct Hunnewell', working observations and tending the sick (179); supplies the longitude (181); goes in the whale boat at Agragan and is washed away by the surf (182, 183); sick at Whampoa (189)."
+ },
+ {
+  "type": "person",
+  "key": "harris",
+  "forms": [
+   "Jas Harris",
+   "Capt H"
+  ],
+  "leaves": [
+   192
+  ],
+  "what": "Master of the brig Lascar on the passage from Canton towards Rio de Janeiro (running head, 192). The writer wins a beaver hat from 'Capt H' (192)."
+ },
+ {
+  "type": "person",
+  "key": "sturgis-canton",
+  "forms": [
+   "Mr Sturgis"
+  ],
+  "leaves": [
+   187,
+   188,
+   189
+  ],
+  "what": "Merchant at Macao. The captain and the writer go ashore to see him and visit his 'Elegant house' (187, 188); his letter, brought by Compadore Jack, sends the Mentor up the river (189)."
+ },
+ {
+  "type": "person",
+  "key": "compadore-jack",
+  "forms": [
+   "Compadore Jack"
+  ],
+  "leaves": [
+   187,
+   188,
+   189
+  ],
+  "what": "The comprador who comes off to the Mentor near Macao; his boat takes the captain and writer ashore and back (187, 188). Brings a letter from Mr Sturgis to Lintin (189)."
+ },
+ {
+  "type": "person",
+  "key": "rogers",
+  "forms": [
+   "Rogers"
+  ],
+  "leaves": [
+   177
+  ],
+  "what": "Master of the Parthean[?], left at Oahu, for Canton in 10 days (177)."
+ },
+ {
+  "type": "person",
+  "key": "morley",
+  "forms": [
+   "Morley"
+  ],
+  "leaves": [
+   177
+  ],
+  "what": "Uncertain reading. Master of the English vessel Countress[?] left at Oahu; the note beside the name reads 'Bess[?] crazy' (177)."
+ },
+ {
+  "type": "person",
+  "key": "kemmish",
+  "forms": [
+   "Kemmish"
+  ],
+  "leaves": [
+   177
+  ],
+  "what": "Uncertain reading. Master of the English vessel Eliza Ann, condemned at Oahu (177)."
+ },
+ {
+  "type": "person",
+  "key": "ebbetts",
+  "forms": [
+   "Ebbetts"
+  ],
+  "leaves": [
+   177
+  ],
+  "what": "Master of the Enterprise, left at Oahu (177)."
+ },
+ {
+  "type": "person",
+  "key": "richards",
+  "forms": [
+   "Richards"
+  ],
+  "leaves": [
+   177
+  ],
+  "what": "Master of an unnamed vessel left at Oahu, 'on a cruise' (177)."
+ },
+ {
+  "type": "person",
+  "key": "younker",
+  "forms": [
+   "Younker"
+  ],
+  "leaves": [
+   177
+  ],
+  "what": "Uncertain reading. Master of an unnamed French vessel repairing at Oahu (177)."
+ },
+ {
+  "type": "person",
+  "key": "coffin",
+  "forms": [
+   "Coffin"
+  ],
+  "leaves": [
+   177
+  ],
+  "what": "Two entries in the list of vessels that sailed from Oahu from November to 12 December: the Thomas, Coffin, and an unnamed vessel, Coffin. Possibly two different masters (177)."
+ },
+ {
+  "type": "person",
+  "key": "joy",
+  "forms": [
+   "Joy"
+  ],
+  "leaves": [
+   177
+  ],
+  "what": "Master of the Boston, sailed from Oahu Nov-Dec 1824 (177)."
+ },
+ {
+  "type": "person",
+  "key": "arthur",
+  "forms": [
+   "Arthur"
+  ],
+  "leaves": [
+   177
+  ],
+  "what": "Uncertain reading. Master of the Swift, sailed from Oahu Nov-Dec 1824 (177)."
+ },
+ {
+  "type": "person",
+  "key": "gardner",
+  "forms": [
+   "Gardner"
+  ],
+  "leaves": [
+   177
+  ],
+  "what": "Master of the Maria, sailed from Oahu Nov-Dec 1824 (177)."
+ },
+ {
+  "type": "person",
+  "key": "reed",
+  "forms": [
+   "Reed"
+  ],
+  "leaves": [
+   177
+  ],
+  "what": "Master of the English vessel Mary, sailed from Oahu Nov-Dec 1824 (177)."
+ },
+ {
+  "type": "person",
+  "key": "ford",
+  "forms": [
+   "Ford"
+  ],
+  "leaves": [
+   177
+  ],
+  "what": "Master of the English vessel Favorite, sailed from Oahu Nov-Dec 1824 (177)."
+ },
+ {
+  "type": "person",
+  "key": "eedes",
+  "forms": [
+   "Eedes"
+  ],
+  "leaves": [
+   188
+  ],
+  "what": "Uncertain reading. Capt Robert Eedes of the brig Nile, an opium ship long at Lintin; the writer dines on board (188)."
+ },
+ {
+  "type": "person",
+  "key": "gore",
+  "forms": [
+   "Gore"
+  ],
+  "leaves": [
+   188
+  ],
+  "what": "Capt Gore of the country ship Samarang, an opium ship long at Lintin; the writer has supper on board (188)."
+ },
+ {
+  "type": "person",
+  "key": "horsburgh",
+  "forms": [
+   "Mr Horsburgs"
+  ],
+  "leaves": [
+   196
+  ],
+  "what": "Author of the chart used in Banca Strait; the soundings off the first point show 'Mr Horsburgs chart to be incorrect' (196)."
+ },
+ {
+  "type": "ship",
+  "key": "rob-roy",
+  "forms": [
+   "Rob Roy"
+  ],
+  "leaves": [
+   163,
+   165,
+   167,
+   171,
+   173,
+   175,
+   177
+  ],
+  "what": "The brig, on passage from Tongass to the Sandwich Islands, October to 3 November 1824 (running heads 163-175). Left at Oahu under Cross, bound for the N W Coast, when the writer sails in the Mentor (177)."
+ },
+ {
+  "type": "ship",
+  "key": "mentor",
+  "forms": [
+   "Mentor"
+  ],
+  "leaves": [
+   176,
+   177,
+   179,
+   181,
+   183,
+   185,
+   187,
+   189
+  ],
+  "what": "Ship, George Newell master. The writer goes on board at Oahu on 15 December 1824, bound for Canton (176); journal kept on board to Whampoa (running heads 177-189)."
+ },
+ {
+  "type": "ship",
+  "key": "lascar",
+  "forms": [
+   "Lascar"
+  ],
+  "leaves": [
+   188,
+   190,
+   191,
+   193,
+   195,
+   197,
+   199
+  ],
+  "what": "Brig. Lying at Lintin in January 1825; the Mentor takes sandalwood, specie and skins from her as she will not go to Whampoa (188). Title page of the journal from Canton to Rio de Janeiro and Boston (190); homeward passage under Jas Harris from March 1825 (running heads 191-199)."
+ },
+ {
+  "type": "ship",
+  "key": "parthean",
+  "forms": [
+   "Parthean"
+  ],
+  "leaves": [
+   177
+  ],
+  "what": "Uncertain reading (Parthian?). Vessel left at Oahu, Rogers master, for Canton in 10 days (177)."
+ },
+ {
+  "type": "ship",
+  "key": "countress",
+  "forms": [
+   "Countress"
+  ],
+  "leaves": [
+   177
+  ],
+  "what": "Uncertain reading. English vessel left at Oahu, Morley[?] master, with the note 'Bess[?] crazy' (177)."
+ },
+ {
+  "type": "ship",
+  "key": "eliza-ann",
+  "forms": [
+   "Eliza Ann"
+  ],
+  "leaves": [
+   177
+  ],
+  "what": "English vessel left at Oahu, Kemmish[?] master, condemned (177)."
+ },
+ {
+  "type": "ship",
+  "key": "enterprise",
+  "forms": [
+   "Enterprise"
+  ],
+  "leaves": [
+   177
+  ],
+  "what": "Vessel left at Oahu, Ebbetts master (177)."
+ },
+ {
+  "type": "ship",
+  "key": "thomas",
+  "forms": [
+   "Thomas"
+  ],
+  "leaves": [
+   177
+  ],
+  "what": "Vessel, Coffin master, sailed from Oahu between November and 12 December 1824 (177)."
+ },
+ {
+  "type": "ship",
+  "key": "boston-ship",
+  "forms": [
+   "Boston Joy"
+  ],
+  "leaves": [
+   177
+  ],
+  "what": "Vessel named Boston, Joy master, sailed from Oahu between November and 12 December 1824 (177). The form given includes the master's name to keep it apart from the town."
+ },
+ {
+  "type": "ship",
+  "key": "swift",
+  "forms": [
+   "Swift"
+  ],
+  "leaves": [
+   177
+  ],
+  "what": "Vessel, Arthur[?] master, sailed from Oahu Nov-Dec 1824 (177)."
+ },
+ {
+  "type": "ship",
+  "key": "maria",
+  "forms": [
+   "Maria"
+  ],
+  "leaves": [
+   177
+  ],
+  "what": "Vessel, Gardner master, sailed from Oahu Nov-Dec 1824 (177)."
+ },
+ {
+  "type": "ship",
+  "key": "mary",
+  "forms": [
+   "Mary"
+  ],
+  "leaves": [
+   177
+  ],
+  "what": "English vessel, Reed master, sailed from Oahu Nov-Dec 1824 (177)."
+ },
+ {
+  "type": "ship",
+  "key": "favorite",
+  "forms": [
+   "Favorite"
+  ],
+  "leaves": [
+   177
+  ],
+  "what": "English vessel, Ford master, sailed from Oahu Nov-Dec 1824 (177)."
+ },
+ {
+  "type": "ship",
+  "key": "copernicus",
+  "forms": [
+   "Copernicus"
+  ],
+  "leaves": [
+   182
+  ],
+  "what": "English whaler whose captain (not named) left three Englishmen, Sandwich Islanders and women on Agragan about a year before (182)."
+ },
+ {
+  "type": "ship",
+  "key": "nile",
+  "forms": [
+   "Nile"
+  ],
+  "leaves": [
+   188
+  ],
+  "what": "Brig, Capt Robert Eedes[?], an opium ship lying at Lintin; the writer dines on board (188)."
+ },
+ {
+  "type": "ship",
+  "key": "samarang",
+  "forms": [
+   "Samarang"
+  ],
+  "leaves": [
+   188
+  ],
+  "what": "Country ship, Capt Gore, an opium ship lying at Lintin; supper on board (188)."
+ },
+ {
+  "type": "ship",
+  "key": "splendid",
+  "forms": [
+   "Splendid"
+  ],
+  "leaves": [
+   189
+  ],
+  "what": "Ship at anchor at Whampoa, 26 January 1825 (189)."
+ },
+ {
+  "type": "ship",
+  "key": "benjamin-rush",
+  "forms": [
+   "Benj Rush"
+  ],
+  "leaves": [
+   189
+  ],
+  "what": "Ship at anchor at Whampoa, 26 January 1825 (189)."
+ },
+ {
+  "type": "ship",
+  "key": "packet-of-salem",
+  "forms": [
+   "Packet of Salem"
+  ],
+  "leaves": [
+   189
+  ],
+  "what": "Ship at anchor at Whampoa, 26 January 1825; read as the ship Packet, of Salem (189)."
+ },
+ {
+  "type": "ship",
+  "key": "baltimore-ship-whampoa",
+  "forms": [
+   "Baltimore"
+  ],
+  "leaves": [
+   189
+  ],
+  "what": "An unnamed Baltimore[?] ship at anchor at Whampoa (189)."
+ },
+ {
+  "type": "ship",
+  "key": "dutch-ship-lintin",
+  "forms": [
+   "Dutch Ship"
+  ],
+  "leaves": [
+   188
+  ],
+  "what": "Unnamed Dutch ship at Lintin, come from Batavia loaded with rice to save cumshaw and measurement, not allowed to land her wood; the Mentor takes ebony from her (188)."
+ },
+ {
+  "type": "ship",
+  "key": "arab-ship-canton-river",
+  "forms": [
+   "Arab Ship"
+  ],
+  "leaves": [
+   189
+  ],
+  "what": "A large Arab ship, not named, passes the Mentor bound down the Canton River (189). Not the vessel Arab of the coast."
+ },
+ {
+  "type": "ship",
+  "key": "chinese-junk",
+  "forms": [
+   "Chinese Junk",
+   "the Junk"
+  ],
+  "leaves": [
+   193,
+   194
+  ],
+  "what": "Junk spoken in the China Sea, 23 days from Macao bound to Batavia (193); just in sight astern at sundown next day (194)."
+ },
+ {
+  "type": "place",
+  "key": "tongass",
+  "forms": [
+   "Tumgarse"
+  ],
+  "leaves": [
+   163
+  ],
+  "what": "The Rob Roy weighs and is towed out of the harbour on 8 October 1824, leaving the coast (163)."
+ },
+ {
+  "type": "place",
+  "key": "point-percy",
+  "forms": [
+   "Point Percy"
+  ],
+  "leaves": [
+   163
+  ],
+  "what": "Bears N E by E half a mile at 6 PM on leaving Tongass (163)."
+ },
+ {
+  "type": "place",
+  "key": "queen-charlotte-islands",
+  "forms": [
+   "Charlotts Islands"
+  ],
+  "leaves": [
+   163
+  ],
+  "what": "The northern extremity bears N E by E 8 miles at noon on 10 October 1824; departure taken from it (163)."
+ },
+ {
+  "type": "place",
+  "key": "northwest-coast",
+  "forms": [
+   "N W Coast",
+   "North West America",
+   "North West Coast",
+   "coast of North",
+   "West America",
+   "West Coast",
+   "from the Coast"
+  ],
+  "leaves": [
+   163,
+   164,
+   165,
+   167,
+   168,
+   169,
+   171,
+   172,
+   173,
+   174,
+   175,
+   176,
+   177
+  ],
+  "what": "The coast the Rob Roy leaves for the Sandwich Islands (running heads 163-176). Whole distance from it to the islands 2732 miles by log (175). Rob Roy returning there under Cross (177)."
+ },
+ {
+  "type": "place",
+  "key": "sandwich-islands",
+  "forms": [
+   "Sandwich Islands",
+   "Sandwich Isld",
+   "Sandwich"
+  ],
+  "leaves": [
+   164,
+   166,
+   168,
+   170,
+   172,
+   174,
+   176,
+   177,
+   180,
+   182,
+   183,
+   184,
+   185,
+   187,
+   188
+  ],
+  "what": "Destination of the passage from the coast (running heads 164-176) and point of departure of the Mentor for China (177-187). Sailors from the islands tried to settle Agragan about ten years before (183). Distance from them to Lintin 5400 miles (188)."
+ },
+ {
+  "type": "place",
+  "key": "boston",
+  "forms": [
+   "Boston"
+  ],
+  "leaves": [
+   172,
+   173,
+   175,
+   188,
+   190
+  ],
+  "what": "Home port. Days out from Boston counted, 1167 to 1173 (172-175); whole distance from Boston 22341 miles at the islands (175) and 27741 at Lintin (188). Destination of the Lascar (190)."
+ },
+ {
+  "type": "place",
+  "key": "hawaii-island",
+  "forms": [
+   "Owhyhee"
+  ],
+  "leaves": [
+   175
+  ],
+  "what": "High land made above the clouds, bearing S W about 50 miles, 3 November 1824 (175)."
+ },
+ {
+  "type": "place",
+  "key": "kahoolawe",
+  "forms": [
+   "Tahoorowa"
+  ],
+  "leaves": [
+   175
+  ],
+  "what": "Island abreast at 3 miles at 6 AM on 3 November 1824 (175)."
+ },
+ {
+  "type": "place",
+  "key": "maui",
+  "forms": [
+   "Mowee"
+  ],
+  "leaves": [
+   175
+  ],
+  "what": "A part in range beyond Tahoorowa (175)."
+ },
+ {
+  "type": "place",
+  "key": "lanai",
+  "forms": [
+   "Ranai"
+  ],
+  "leaves": [
+   175
+  ],
+  "what": "Southern point bears N by E 3 miles at the end of the day, 3 November 1824 (175)."
+ },
+ {
+  "type": "place",
+  "key": "oahu",
+  "forms": [
+   "Woahoo"
+  ],
+  "leaves": [
+   177
+  ],
+  "what": "Heading of the list of vessels left there and sailed from there in November-December 1824 (177). The Mentor clears 'the harbour' there on 15 December (176, not named)."
+ },
+ {
+  "type": "place",
+  "key": "canton",
+  "forms": [
+   "Canton"
+  ],
+  "leaves": [
+   176,
+   177,
+   188,
+   189,
+   190,
+   191,
+   193,
+   195
+  ],
+  "what": "Destination of the Mentor (176) and of the Parthean (177); running heads 'to Canton', 'Canton River' (188, 189). Port of departure of the Lascar for Rio de Janeiro and Boston (190-195)."
+ },
+ {
+  "type": "place",
+  "key": "china",
+  "forms": [
+   "China",
+   "CHINA"
+  ],
+  "leaves": [
+   178,
+   180,
+   182,
+   184,
+   186,
+   187
+  ],
+  "what": "Destination of the Mentor, named in the running heads (178-187)."
+ },
+ {
+  "type": "place",
+  "key": "wake-island",
+  "forms": [
+   "Halcyon",
+   "Wakes Isld"
+  ],
+  "leaves": [
+   180
+  ],
+  "what": "'Halcyon or Wakes Isld' made on 29 December 1824: very low, thickly wooded, a reef off the eastern end, 10 or 12 miles long; placed in 19.18 N, 166.23 E (180)."
+ },
+ {
+  "type": "place",
+  "key": "agragan",
+  "forms": [
+   "Agragan"
+  ],
+  "leaves": [
+   182,
+   183,
+   184,
+   185
+  ],
+  "what": "One of the Ladrones, made 5 January 1825 (182). The Mentor lies off, finds three Englishmen and Sandwich Islanders left there, and loads potatoes and coconuts; described as about 15 miles round, high, green, with hogs, fowls and fruit; latitude 18.48 N (182, 183). Left on 7 January (184); current reckoned from it (185)."
+ },
+ {
+  "type": "place",
+  "key": "guam",
+  "forms": [
+   "Guham"
+  ],
+  "leaves": [
+   183
+  ],
+  "what": "Where the Spaniards carried the Sandwich Island settlers taken off Agragan and held them in slavery (183)."
+ },
+ {
+  "type": "place",
+  "key": "ladrones-marianas",
+  "forms": [
+   "Ladrones"
+  ],
+  "leaves": [
+   183
+  ],
+  "what": "The island group to which Agragan belongs (183)."
+ },
+ {
+  "type": "place",
+  "key": "bashee-islands",
+  "forms": [
+   "North Bashees"
+  ],
+  "leaves": [
+   186
+  ],
+  "what": "Land made bearing S W by W 10 leagues, 17 January 1825 (186)."
+ },
+ {
+  "type": "place",
+  "key": "formosa-channel",
+  "forms": [
+   "Formosa Channel"
+  ],
+  "leaves": [
+   186
+  ],
+  "what": "Heading of the entry for 17 January 1825 (186)."
+ },
+ {
+  "type": "place",
+  "key": "north-pacific",
+  "forms": [
+   "North Pacific"
+  ],
+  "leaves": [
+   181
+  ],
+  "what": "Heading of the entries for 31 December 1824 to 3 January 1825 (181)."
+ },
+ {
+  "type": "place",
+  "key": "grand-lema",
+  "forms": [
+   "Grand Lama"
+  ],
+  "leaves": [
+   187
+  ],
+  "what": "Made unexpectedly on 19 January 1825, the current having set the ship 50 miles west; abreast of it at 3 miles on the 20th, where a pilot is taken (187)."
+ },
+ {
+  "type": "place",
+  "key": "nine-islands",
+  "forms": [
+   "Nine Island"
+  ],
+  "leaves": [
+   187
+  ],
+  "what": "The Mentor anchors to the south of 'the Nine Island' off Macao (187)."
+ },
+ {
+  "type": "place",
+  "key": "macao",
+  "forms": [
+   "Macoa"
+  ],
+  "leaves": [
+   187,
+   188,
+   193
+  ],
+  "what": "The captain and writer land opposite the Portuguese factory, pay the mandarins, visit Mr Sturgis and stay the night at the Nutral[?] Hotel (187, 188). The Chinese junk spoken is 23 days from Macao (193)."
+ },
+ {
+  "type": "place",
+  "key": "lintin",
+  "forms": [
+   "Lintin"
+  ],
+  "leaves": [
+   188,
+   189
+  ],
+  "what": "The Mentor anchors there on the night of 20-21 January 1825 near the Lascar, Nile and Samarang and takes cargo from the Lascar (188). 'Lintin Point' passed going up river (189)."
+ },
+ {
+  "type": "place",
+  "key": "whampoa",
+  "forms": [
+   "Wampoa",
+   "Wompoa",
+   "Whampoa"
+  ],
+  "leaves": [
+   188,
+   189,
+   191
+  ],
+  "what": "The Lascar will not go up to it (188). The Mentor anchors there on 26 January 1825 among American, country and Company ships (189). The Lascar sails from it early in March (191)."
+ },
+ {
+  "type": "place",
+  "key": "batavia",
+  "forms": [
+   "Batavia"
+  ],
+  "leaves": [
+   188,
+   193
+  ],
+  "what": "The Dutch ship at Lintin came from there with rice (188); the Chinese junk is bound there (193)."
+ },
+ {
+  "type": "place",
+  "key": "chuenpi",
+  "forms": [
+   "Chin Pee"
+  ],
+  "leaves": [
+   189
+  ],
+  "what": "Abreast of it on 25 January 1825, where the pilot leaves to get his chop (189)."
+ },
+ {
+  "type": "place",
+  "key": "bocca-tigris",
+  "forms": [
+   "Boag"
+  ],
+  "leaves": [
+   189
+  ],
+  "what": "'The Boag': the Mentor anchors 4-5 miles above it; in passing between the forts she backs her mizen topsail 'according to Old Costum' (189)."
+ },
+ {
+  "type": "place",
+  "key": "canton-river-narrows",
+  "forms": [
+   "Narrows"
+  ],
+  "leaves": [
+   189
+  ],
+  "what": "'The Narrows' of the Canton River; the Mentor anchors a few miles above, passing a country ship ashore (189). The 'narrows' on leaf 196 are in Banca Strait."
+ },
+ {
+  "type": "place",
+  "key": "canton-river",
+  "forms": [
+   "Canton River",
+   "the River",
+   "up the River"
+  ],
+  "leaves": [
+   189
+  ],
+  "what": "The Mentor works up from Lintin to Whampoa, 24-26 January 1825 (189)."
+ },
+ {
+  "type": "place",
+  "key": "salem",
+  "forms": [
+   "Salem"
+  ],
+  "leaves": [
+   189
+  ],
+  "what": "Home port of the ship Packet at Whampoa (189)."
+ },
+ {
+  "type": "place",
+  "key": "baltimore",
+  "forms": [
+   "Baltimore"
+  ],
+  "leaves": [
+   189
+  ],
+  "what": "Home port (uncertain reading) of a ship at Whampoa (189)."
+ },
+ {
+  "type": "place",
+  "key": "rio-de-janeiro",
+  "forms": [
+   "Rio de Janeiro",
+   "Rio"
+  ],
+  "leaves": [
+   190,
+   192,
+   194,
+   196,
+   198,
+   200
+  ],
+  "what": "Destination of the Lascar from Canton (190, running heads 192-200). The writer reckons '70 days from this noon at Rio', with hats wagered (198)."
+ },
+ {
+  "type": "place",
+  "key": "taipa",
+  "forms": [
+   "tipee"
+  ],
+  "leaves": [
+   191
+  ],
+  "what": "'The entrance of the tipee', where the Lascar lies at anchor after leaving Whampoa and sails on 7 March 1825 (191)."
+ },
+ {
+  "type": "place",
+  "key": "ladrone-island-china",
+  "forms": [
+   "Ladrone Isld"
+  ],
+  "leaves": [
+   191
+  ],
+  "what": "Passed at 6 PM on 7 March 1825; the Lascar takes her departure from it (191). The island off the Canton River mouth, not the Marianas."
+ },
+ {
+  "type": "place",
+  "key": "china-sea",
+  "forms": [
+   "China Sea"
+  ],
+  "leaves": [
+   191,
+   192,
+   193,
+   194
+  ],
+  "what": "Heading of the entries 7-19 March 1825 (191-194)."
+ },
+ {
+  "type": "place",
+  "key": "macclesfield-bank",
+  "forms": [
+   "Macclesfield Bank"
+  ],
+  "leaves": [
+   192
+  ],
+  "what": "Soundings struck in 40 fathoms, coral rock, and again in 45, 11 March 1825 (192)."
+ },
+ {
+  "type": "place",
+  "key": "pulo-sapata",
+  "forms": [
+   "Pulo Sapata",
+   "Pulo. Sapatra"
+  ],
+  "leaves": [
+   193,
+   196
+  ],
+  "what": "Made bearing S W by W 20 miles on 15 March 1825 (193). 'Pulo. Sapatra[?]' passed 'in the morning' on 23 March in the Java Sea (196) cannot be the same island by position; kept under one key because the spelling is close and the reading is uncertain."
+ },
+ {
+  "type": "place",
+  "key": "pulo-condore",
+  "forms": [
+   "Candore"
+  ],
+  "leaves": [
+   193
+  ],
+  "what": "Appearance of land 'supposed to be Pulo Candore' on 16 March 1825; hove to and sounded in 25 fathoms (193)."
+ },
+ {
+  "type": "place",
+  "key": "pulo-aor",
+  "forms": [
+   "Aor"
+  ],
+  "leaves": [
+   194
+  ],
+  "what": "Bears W by S 12 miles at 6 PM, 18 March 1825 (194)."
+ },
+ {
+  "type": "place",
+  "key": "pulo-pisang",
+  "forms": [
+   "Pulo Pisang"
+  ],
+  "leaves": [
+   194
+  ],
+  "what": "Bears W N W at the same time as Pulo Aor (194)."
+ },
+ {
+  "type": "place",
+  "key": "pulo-toty",
+  "forms": [
+   "Pulo Toty"
+  ],
+  "leaves": [
+   194
+  ],
+  "what": "Made at 6 AM on 19 March 1825 (194)."
+ },
+ {
+  "type": "place",
+  "key": "pulo-docan",
+  "forms": [
+   "Pulo Docan"
+  ],
+  "leaves": [
+   194
+  ],
+  "what": "Made at 6 AM on 19 March 1825 (194)."
+ },
+ {
+  "type": "place",
+  "key": "pulo-taya",
+  "forms": [
+   "Pulo Taya"
+  ],
+  "leaves": [
+   194
+  ],
+  "what": "Made at 6 AM on 19 March 1825 (194)."
+ },
+ {
+  "type": "place",
+  "key": "seven-islands",
+  "forms": [
+   "Seven Islands"
+  ],
+  "leaves": [
+   194
+  ],
+  "what": "Made at 8 AM on 19 March 1825, bearing about west at noon (194)."
+ },
+ {
+  "type": "place",
+  "key": "equator",
+  "forms": [
+   "Equator"
+  ],
+  "leaves": [
+   194
+  ],
+  "what": "Crossed at 6 AM on 19 March 1825 in 20 fathoms, thermometer 90 in the shade (194)."
+ },
+ {
+  "type": "place",
+  "key": "banca-strait",
+  "forms": [
+   "Banca Straits",
+   "Straits of Banca"
+  ],
+  "leaves": [
+   195,
+   196
+  ],
+  "what": "Heading of the entries 20-22 March 1825 (195, 196). The Lascar is clear of the straits at 2 on the 22nd (196)."
+ },
+ {
+  "type": "place",
+  "key": "banca-island",
+  "forms": [
+   "Isld of Banca",
+   "on Banca",
+   "Banca side"
+  ],
+  "leaves": [
+   195
+  ],
+  "what": "Manopin Hill on the island seen at daylight on 20 March 1825; a brig seen over on the Banca side; bearing of its extreme southern point (195)."
+ },
+ {
+  "type": "place",
+  "key": "manopin-hill",
+  "forms": [
+   "Manopin"
+  ],
+  "leaves": [
+   195
+  ],
+  "what": "Hill on Banca, bearing S E at daylight on 20 March 1825 and N by E at noon on the 21st (195)."
+ },
+ {
+  "type": "place",
+  "key": "sumatra",
+  "forms": [
+   "Sumatra",
+   "Sumatry"
+  ],
+  "leaves": [
+   195,
+   196,
+   197
+  ],
+  "what": "In sight on entering Banca Strait; the Lascar keeps over to the Sumatra shore (195). A heavy squall off the Sumatra shore (196); two prows on the Sumatra shore in Sunda Strait (197)."
+ },
+ {
+  "type": "place",
+  "key": "frederick-hendrick-reef",
+  "forms": [
+   "Hendrick Kendrick reef"
+  ],
+  "leaves": [
+   195
+  ],
+  "what": "'Supposed we passed the Hendrick Kendrick reef' in Banca Strait, 21 March 1825, then deepened the water and thought themselves near 'the rock' (195)."
+ },
+ {
+  "type": "place",
+  "key": "palembang-river",
+  "forms": [
+   "Palamban River"
+  ],
+  "leaves": [
+   195
+  ],
+  "what": "Abreast of it at 9 AM on 21 March 1825; a strong reddish tide setting out of it causes some alarm (195)."
+ },
+ {
+  "type": "place",
+  "key": "fourth-point-banca-strait",
+  "forms": [
+   "Fourth Point",
+   "Fourth\nPoint"
+  ],
+  "leaves": [
+   195,
+   196
+  ],
+  "what": "Bears S E by E 4 or 5 miles at noon on 21 March 1825 (195); abreast of it, sounded in deep water (196)."
+ },
+ {
+  "type": "place",
+  "key": "second-point-banca-strait",
+  "forms": [
+   "2d point"
+  ],
+  "leaves": [
+   196
+  ],
+  "what": "The Lascar anchors abreast of it in 11 fathoms on the evening of 22 March 1825 by the sea account (196)."
+ },
+ {
+  "type": "place",
+  "key": "first-point-banca-strait",
+  "forms": [
+   "first point",
+   "1st Point"
+  ],
+  "leaves": [
+   196
+  ],
+  "what": "Doubled at noon in 8 and 9 fathoms; a brig at anchor there hoists Dutch colours (196)."
+ },
+ {
+  "type": "place",
+  "key": "parmasang-hill",
+  "forms": [
+   "Parmasang Hill"
+  ],
+  "leaves": [
+   196
+  ],
+  "what": "In range with the first point when the soundings disagree with Horsburgh's chart (196)."
+ },
+ {
+  "type": "place",
+  "key": "lucipara",
+  "forms": [
+   "Lucespry"
+  ],
+  "leaves": [
+   196
+  ],
+  "what": "Uncertain reading. Island bearing S E by E to S E off the first point of Banca Strait (196)."
+ },
+ {
+  "type": "place",
+  "key": "java-sea",
+  "forms": [
+   "Java Sea"
+  ],
+  "leaves": [
+   196
+  ],
+  "what": "Heading of the entries for 23 and 24 March 1825 (196)."
+ },
+ {
+  "type": "place",
+  "key": "the-brothers",
+  "forms": [
+   "the Brothers"
+  ],
+  "leaves": [
+   196
+  ],
+  "what": "Islands made at 10 AM on 23 March 1825, bearing S S W 1/2 W 10 miles at noon; passed at 1 1/2 miles (196)."
+ },
+ {
+  "type": "place",
+  "key": "north-island-sunda",
+  "forms": [
+   "North Isld",
+   "North Island",
+   "North\nIsland"
+  ],
+  "leaves": [
+   196,
+   197
+  ],
+  "what": "Island at the northern entrance of Sunda Strait, in sight on 24 March 1825 (196); the Lascar anchors with it bearing N by E 1/2 E (197). Not the North Island of the Northwest Coast."
+ },
+ {
+  "type": "place",
+  "key": "java",
+  "forms": [
+   "Java Shore"
+  ],
+  "leaves": [
+   196,
+   197
+  ],
+  "what": "In sight on 24 March 1825 (196); a brig seen over on the Java shore in Sunda Strait (197)."
+ },
+ {
+  "type": "place",
+  "key": "the-sisters",
+  "forms": [
+   "the Sisters"
+  ],
+  "leaves": [
+   197
+  ],
+  "what": "Bear S W 1/2 S 3 miles from the anchorage off North Island (197)."
+ },
+ {
+  "type": "place",
+  "key": "sunda-strait",
+  "forms": [
+   "Sunda Straits",
+   "Straits of Sunda"
+  ],
+  "leaves": [
+   197
+  ],
+  "what": "Entered at 6 AM on 25 March 1825; calms and tides hold the Lascar in the strait until the 27th (197)."
+ },
+ {
+  "type": "place",
+  "key": "hougt-island",
+  "forms": [
+   "Hougt"
+  ],
+  "leaves": [
+   197
+  ],
+  "what": "Uncertain reading. Island passed with Stroom Rock at 8 AM on 25 March 1825 (197)."
+ },
+ {
+  "type": "place",
+  "key": "stroom-rock",
+  "forms": [
+   "Stroom Rock"
+  ],
+  "leaves": [
+   197
+  ],
+  "what": "Passed on 25 March 1825; next day the tide sets the Lascar towards it in a calm (197)."
+ },
+ {
+  "type": "place",
+  "key": "thwart-the-way",
+  "forms": [
+   "Thwart the way"
+  ],
+  "leaves": [
+   197
+  ],
+  "what": "Island in Sunda Strait; its centre bears E by N 1/2 N 4 miles on 25 March 1825, and the Lascar runs round it next day (197)."
+ },
+ {
+  "type": "place",
+  "key": "anger",
+  "forms": [
+   "Anger"
+  ],
+  "leaves": [
+   197
+  ],
+  "what": "Abreast of it at 6 on 26 March 1825, two vessels at anchor; the Lascar anchors east of it near Cap Island, then off the town near a Spanish brig, where Malays come off with fruit (197)."
+ },
+ {
+  "type": "place",
+  "key": "cap-island",
+  "forms": [
+   "Cap\nIsland"
+  ],
+  "leaves": [
+   197
+  ],
+  "what": "Island east of Anger near which the Lascar anchors on 27 March 1825 (197). The name is split across a line break in the transcription."
+ },
+ {
+  "type": "place",
+  "key": "java-head",
+  "forms": [
+   "Java Head"
+  ],
+  "leaves": [
+   198
+  ],
+  "what": "In sight at a distance at noon on 28 March 1825 (198)."
+ },
+ {
+  "type": "place",
+  "key": "princes-island",
+  "forms": [
+   "princes Island"
+  ],
+  "leaves": [
+   198
+  ],
+  "what": "In sight with Java Head at noon on 28 March 1825 (198)."
+ },
+ {
+  "type": "place",
+  "key": "pacific-ocean",
+  "forms": [
+   "Pacific Ocean"
+  ],
+  "leaves": [
+   199,
+   200
+  ],
+  "what": "Heading the writer gives to the entries of 1-9 April 1825 (199, 200), when the Lascar is in the Indian Ocean south-west of Java."
+ },
+ {
+  "type": "people",
+  "key": "kanackers",
+  "forms": [
+   "Kanackers",
+   "Islanders",
+   "Sandwich\nIsland women"
+  ],
+  "leaves": [
+   182,
+   183
+  ],
+  "what": "Sandwich Islanders left on Agragan by the Copernicus: three men and three women by the first report (182), two men, four women and a girl by the count on leaving (183). They had been carried to Guam by the Spaniards and held in slavery; one carries a letter from the English captain (183)."
+ },
+ {
+  "type": "people",
+  "key": "english",
+  "forms": [
+   "Englishmen",
+   "English"
+  ],
+  "leaves": [
+   177,
+   182,
+   183
+  ],
+  "what": "Three Englishmen on Agragan, by the Kanackers' account deserters from two whale ships (182, 183). Vessels at Oahu marked English (177)."
+ },
+ {
+  "type": "people",
+  "key": "spaniards",
+  "forms": [
+   "Spaniards",
+   "Spanish"
+  ],
+  "leaves": [
+   183,
+   197
+  ],
+  "what": "Took the Sandwich Island settlers off Agragan to Guam and held them in slavery (183). A Spanish brig at anchor off Anger with the King's[?] colours flying (197)."
+ },
+ {
+  "type": "people",
+  "key": "french",
+  "forms": [
+   "French"
+  ],
+  "leaves": [
+   177
+  ],
+  "what": "Nationality of a vessel under Younker[?] repairing at Oahu (177)."
+ },
+ {
+  "type": "people",
+  "key": "portuguese",
+  "forms": [
+   "Portegues",
+   "portuguess"
+  ],
+  "leaves": [
+   187,
+   191
+  ],
+  "what": "The Portuguese factory at Macao (187). A 'portuguess Gent' comes on board the Lascar as passenger (191); he is contented (192) and learning English slowly (199), never named."
+ },
+ {
+  "type": "people",
+  "key": "dutch",
+  "forms": [
+   "Dutch",
+   "dutch"
+  ],
+  "leaves": [
+   188,
+   196,
+   197
+  ],
+  "what": "A Dutch ship from Batavia at Lintin (188); a brig at the first point of Banca Strait hoists Dutch colours (196); a Dutch brig to leeward in Sunda Strait (197)."
+ },
+ {
+  "type": "people",
+  "key": "chinese",
+  "forms": [
+   "Chinese"
+  ],
+  "leaves": [
+   193
+  ],
+  "what": "The junk spoken on 16 March 1825 (193). Fishing boats, boatmen and pilots on the coast are not called Chinese by name."
+ },
+ {
+  "type": "people",
+  "key": "mandarines",
+  "forms": [
+   "Mandarines"
+  ],
+  "leaves": [
+   188
+  ],
+  "what": "Officials at Macao who take a dollar each for landing and two more dollars before the boat leaves (188)."
+ },
+ {
+  "type": "people",
+  "key": "malays",
+  "forms": [
+   "Malyes"
+  ],
+  "leaves": [
+   197
+  ],
+  "what": "A number come off with fruit when the Lascar anchors off Anger, 27 March 1825 (197)."
+ },
+ {
+  "type": "word",
+  "key": "compadore",
+  "forms": [
+   "Compadore"
+  ],
+  "leaves": [
+   187,
+   188,
+   189
+  ],
+  "what": "Comprador. 'The Compadore Jack', and 'the Compadores Boat' with a cabin like a hogshead (187, 188, 189)."
+ },
+ {
+  "type": "word",
+  "key": "chin-chin",
+  "forms": [
+   "Chin Chin"
+  ],
+  "leaves": [
+   188
+  ],
+  "what": "On starting from Macao the mandarins 'gave us a Chin Chin' of crackers, gong and a prayer or two: a salute (188)."
+ },
+ {
+  "type": "word",
+  "key": "cumshaw",
+  "forms": [
+   "Cumshaw"
+  ],
+  "leaves": [
+   188
+  ],
+  "what": "The Dutch ship came loaded with rice 'to save Cumshaw & Measurment', the port charges at Whampoa (188)."
+ },
+ {
+  "type": "word",
+  "key": "chop",
+  "forms": [
+   "chop"
+  ],
+  "leaves": [
+   189
+  ],
+  "what": "The pilot leaves at Chin Pee 'to get his chop', the permit to go up the river (189)."
+ },
+ {
+  "type": "word",
+  "key": "pickey",
+  "forms": [
+   "pickey"
+  ],
+  "leaves": [
+   188
+  ],
+  "what": "Uncertain reading, unexplained: at Macao they 'bundle into one with one pickey[?]' of the boats that came alongside (188)."
+ },
+ {
+  "type": "word",
+  "key": "country-ship",
+  "forms": [
+   "Country Ship",
+   "Country\nShips",
+   "Country ship",
+   "Country Ships"
+  ],
+  "leaves": [
+   188,
+   189
+  ],
+  "what": "Trade term for ships of the India-China trade: Capt Gore's opium ship and three large ones at Lintin (188); one ashore above the Narrows and some at Whampoa (189)."
+ },
+ {
+  "type": "word",
+  "key": "company-ship",
+  "forms": [
+   "Company Ship"
+  ],
+  "leaves": [
+   189
+  ],
+  "what": "One very large Company ship at Whampoa (189)."
+ },
+ {
+  "type": "word",
+  "key": "opium-ships",
+  "forms": [
+   "Opium ships"
+  ],
+  "leaves": [
+   188
+  ],
+  "what": "The Lascar, Nile and Samarang at Lintin 'being Opium ships' (188)."
+ },
+ {
+  "type": "word",
+  "key": "prows",
+  "forms": [
+   "Prows"
+  ],
+  "leaves": [
+   194,
+   197
+  ],
+  "what": "Malay craft: three pass ahead standing S E (194); two on the Sumatra shore in Sunda Strait (197)."
+ },
+ {
+  "type": "word",
+  "key": "bonetos",
+  "forms": [
+   "Bonetos"
+  ],
+  "leaves": [
+   200
+  ],
+  "what": "Bonito under the bows, none caught (200)."
+ },
+ {
+  "type": "goods",
+  "key": "sandalwood",
+  "forms": [
+   "Sandle wood"
+  ],
+  "leaves": [
+   188
+  ],
+  "what": "Taken into the Mentor from the Lascar at Lintin (188)."
+ },
+ {
+  "type": "goods",
+  "key": "specie",
+  "forms": [
+   "Specie"
+  ],
+  "leaves": [
+   188
+  ],
+  "what": "Taken from the Lascar at Lintin on two days (188). 'Counting money' on the passage (178)."
+ },
+ {
+  "type": "goods",
+  "key": "money",
+  "forms": [
+   "counting money",
+   "dollar"
+  ],
+  "leaves": [
+   178,
+   188
+  ],
+  "what": "Counting money on board the Mentor (178); a dollar each, then two more dollars, paid to the mandarins at Macao (188)."
+ },
+ {
+  "type": "goods",
+  "key": "skins",
+  "forms": [
+   "Skins"
+  ],
+  "leaves": [
+   188
+  ],
+  "what": "Taken from the Lascar into the Mentor at Lintin (188)."
+ },
+ {
+  "type": "goods",
+  "key": "ebony",
+  "forms": [
+   "Ebony"
+  ],
+  "leaves": [
+   188
+  ],
+  "what": "Some taken from the Dutch ship at Lintin, which was not allowed to land 'his wood' (188)."
+ },
+ {
+  "type": "goods",
+  "key": "rice",
+  "forms": [
+   "Rice"
+  ],
+  "leaves": [
+   188
+  ],
+  "what": "Cargo of the Dutch ship from Batavia, carried to save port charges (188)."
+ },
+ {
+  "type": "goods",
+  "key": "opium",
+  "forms": [
+   "Opium"
+  ],
+  "leaves": [
+   188
+  ],
+  "what": "Trade of the ships lying at Lintin (188)."
+ },
+ {
+  "type": "goods",
+  "key": "potatoes",
+  "forms": [
+   "potatoes",
+   "Potatoes"
+  ],
+  "leaves": [
+   183
+  ],
+  "what": "Boat loads brought off from Agragan (183)."
+ },
+ {
+  "type": "goods",
+  "key": "coconuts",
+  "forms": [
+   "Coco nuts",
+   "Coco Nuts"
+  ],
+  "leaves": [
+   183
+  ],
+  "what": "Grow on Agragan; a boat load brought off (183)."
+ },
+ {
+  "type": "goods",
+  "key": "hogs",
+  "forms": [
+   "hogs",
+   "Pigs"
+  ],
+  "leaves": [
+   181,
+   183
+  ],
+  "what": "Agragan abounds with hogs (183). A litter of 10[?] pigs born on board the Mentor (181)."
+ },
+ {
+  "type": "goods",
+  "key": "fowls",
+  "forms": [
+   "Fowls"
+  ],
+  "leaves": [
+   183
+  ],
+  "what": "Found on Agragan (183)."
+ },
+ {
+  "type": "goods",
+  "key": "breadfruit",
+  "forms": [
+   "Bread fruit"
+  ],
+  "leaves": [
+   183
+  ],
+  "what": "Found on Agragan (183)."
+ },
+ {
+  "type": "goods",
+  "key": "plantain",
+  "forms": [
+   "Plantin"
+  ],
+  "leaves": [
+   183
+  ],
+  "what": "Found on Agragan (183)."
+ },
+ {
+  "type": "goods",
+  "key": "sugar-cane",
+  "forms": [
+   "Sugar Cain"
+  ],
+  "leaves": [
+   183
+  ],
+  "what": "Found on Agragan (183)."
+ },
+ {
+  "type": "goods",
+  "key": "melons",
+  "forms": [
+   "mellons"
+  ],
+  "leaves": [
+   183
+  ],
+  "what": "Found on Agragan (183)."
+ },
+ {
+  "type": "goods",
+  "key": "fruit",
+  "forms": [
+   "fruit"
+  ],
+  "leaves": [
+   197
+  ],
+  "what": "Brought off by Malays at Anger (197)."
+ },
+ {
+  "type": "goods",
+  "key": "crackers",
+  "forms": [
+   "Crackers"
+  ],
+  "leaves": [
+   188
+  ],
+  "what": "Firecrackers let off by the mandarins at Macao as a Chin Chin (188)."
+ },
+ {
+  "type": "goods",
+  "key": "beaver-hat",
+  "forms": [
+   "Beaver hat",
+   "Hats"
+  ],
+  "leaves": [
+   192,
+   198
+  ],
+  "what": "The writer wins a beaver hat of Capt H (192); '2 Hats[?]' beside the reckoning of 70 days to Rio, apparently a wager (198)."
+ }
+]

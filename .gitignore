@@ -1,0 +1,10 @@
+node_modules
+dist
+.astro
+.vercel
+.DS_Store
+work/*/img
+work/*/half
+work/*/jp2
+work/*/jp2.zip
+work/*/dl.log

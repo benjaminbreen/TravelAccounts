@@ -1,0 +1,20 @@
+{
+  "leaf": 239,
+  "kind": "notes",
+  "running_head": "Lunar Observations Brig Rob Roy",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "On board Ship Mentor Apl 17th 1823",
+      "date_iso": "1823-04-17",
+      "place_ms": "",
+      "text": "_Lunar Observations Brig Rob Roy_\nOn board Ship Mentor Apl 17th 1823\n\n[left block]\n☉ Alt 15.32\n12\n15.44\nLatt 56.15 Se 10.25526\nP Dis 79 35 CoSe 10.00722\n1/2 | 151 34\n75 47 CoS 9.39021\nS Alt 15 44\n60.03 Sin 9.93775\n1/2 | 19 59044\n9.79522\nTime h ' \"\nat Ship 5 8 56\nLong 8 54 in time [?]\n14,02 56 Reduced Time\n\n[middle block]\nD 52° 10' Alt | Suns Alt 15° 44' | Dis Sun & D 90° 22' 15\"\n52.16 | 15 32 | 90 22 30\n52 20 | 15 21 | 90 23 15\n3 | 156 46 | 3 | 46.37 | 3 | 271 08 00\n52 . 15 | 15 32 | Obs ~~Alt~~ 90 . 22 , 40 Dis mean\n20 | 12\nCor 52 35 Alt | Suns 15 42 Alt\n\n[second row]\nD S D 17th 16 05 Mid | 59' 03\" | D HP 23 32 Correction | 1907\n18th 16 03 noon | 58 53 | 36 | 11\n2 | 00 . 10 | 4 | 1918 Logm D Alt & HP\n0 | 2 | ~~XIX~~ 24 12\nD Semi Diamiter 16 05 | HP 59 01 | 19 18 2d Cor | 18\nSuns Do 15' 56\" | | 43 30 | 0\n | | | 18 Cor\n\n[third block]\nObs Dis ~~App Dis~~ 90° 22' 40\"\nD S D 16 05\nSuns Do 15 56\nApt Dis 90 54 41 — | 9 9999 | 9 9999\nD Alt 51 55 | 0 0480 | 0 0480\nSuns 15 44 | 0 0089 | 0 7299\n1/2 | 158 33 | 1 4336 1t Cor | 19 18\n1/2 Sum 79 16 | 1 4904 → 5 49 Logm | 1,0 9696 → 19' 18\" 2d Cor\n1t Rem 11 37\n2d Do 63 . 32\n\n18\n0\n18 Cor\n\nApt Dis less 2° 88° 54' 41\"\n5 49 1 Cor\n19 18 2 Do\n~~XX~~ 18\n~~XIX~~ 24.12\n90 39 18 True Distance 90° 39' 18\"\nNA 2d 91 11 04\n1st 89 . 33 20\n2652 ⇐ PL ← 1 37 44\n4359 ⇐ PL ← 1 . 05 58\n1707 – PL → 2h 1' 30\"\n12 Midnight\n14 1 30\n5 8 56\n8 52 34 or in Longde 133° 38' West Longde\n[pencil:] West 3 Miles",
+      "lat_ms": "Latt 56.15",
+      "lon_ms": "133° 38' West Longde",
+      "lat": 56.25,
+      "lon": -133.6333
+    }
+  ],
+  "uncertain": "This page is written upside down relative to the scan (the book was turned and used from the back); read from a rotated copy. It is a worked lunar-distance calculation laid out in loose blocks, so the reading order across blocks is approximate. 'D' is the writer's moon symbol (a crescent), 'D S D' moon's semidiameter, 'HP' horizontal parallax, 'PL' proportional logarithm. The roman numerals beside 24 12 are crossed through and read XIX / XX with doubt. '4359' may be 4354. Under 'Time at Ship' the lines 'Long 8 54 in time' are cramped and partly overwritten. Latitude is given without N; taken as north. The heading names the Brig Rob Roy but the dated line says 'On board Ship Mentor Apl 17th 1823'. The final pencil note reads 'West 3 Miles' with some doubt.",
+  "summary": "Heading 'Lunar Observations Brig Rob Roy', with a worked lunar-distance observation dated on board the ship Mentor, 17 April 1823: sun and moon altitudes, mean observed distance 90° 22' 40\", corrections, true distance 90° 39' 18\", and a resulting longitude of 133° 38' West, using latitude 56.15."
+}

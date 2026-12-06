@@ -1,0 +1,37 @@
+{
+  "leaf": 165,
+  "kind": "sea-log",
+  "running_head": "Rob Roy from the Coast",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "Wednesday Oct 13th 1824",
+      "date_iso": "1824-10-13",
+      "place_ms": "",
+      "courses": ["S by W", "S W by S", "S E", "Calm", "S S W", "S S E"],
+      "winds": [],
+      "margin": "67",
+      "text": "Begins a strong breese from Southd & thick\nAt 1 Took in Flying jib Royals & F. T. G. Sail\nat 3 sent down Royals yards\n\nAt 1/2 past 6 A m took a light breeses from the\nWest sent up Royal yards &c\n\nEnds fresh breeses from the S S W & clear\n\nVariation 1 1/2 points      Obs Latt . 51.40\n                         Long D R . 137.47",
+      "lat_ms": "Obs Latt . 51.40",
+      "lon_ms": "Long D R . 137.47",
+      "lat": 51.6667,
+      "lon": -137.7833
+    },
+    {
+      "continued": false,
+      "date_ms": "Thursday Oct 14 1824",
+      "date_iso": "1824-10-14",
+      "place_ms": "",
+      "courses": ["S E by S", "S S E", "S E", "S S E", "S E by S[?]", "S E 1/2 S[?]"],
+      "winds": [],
+      "margin": "116",
+      "text": "Commences strong breeses from the S W & clear\nAt[?] Bent the new Main Sail\n\nContinues strong breeses & squally\n\nEnds strong breeses & cloudy squally weather\n\n                    Obs Latt 50.02\n                    Long     136 08",
+      "lat_ms": "Obs Latt 50.02",
+      "lon_ms": "Long 136 08",
+      "lat": 50.0333,
+      "lon": -136.1333
+    }
+  ],
+  "uncertain": "On this page only one column of bearings is filled in (the first lettered column); read as courses, winds column empty. 'Calm' is written across the knots column at 1-3 A.M. on the 13th. The last two courses on the 14th are cramped: 'S E by S' could be 'S S by E', and the final one has superscript letters ('S E 1/2 S' or similar). Day's-run figures 67 and 116 are in faint pencil. A mark (possibly a struck stroke) precedes '50.02'. Show-through from the other side of the leaf is visible under the 13th. 'F. T. G. Sail' = fore topgallant sail, letters as written.",
+  "summary": "The Rob Roy at sea from the Northwest Coast, 13-14 October 1824: strong southerly breezes, royal yards sent down and up again, a new mainsail bent; observed latitudes 51.40 and 50.02 N, longitudes 137.47 and 136.08 W."
+}

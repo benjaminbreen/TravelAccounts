@@ -1,0 +1,86 @@
+{
+  "leaf": 98,
+  "kind": "journal",
+  "running_head": "Coast of North West America 1822.",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "23d",
+      "date_iso": "1822-07-23",
+      "place_ms": "",
+      "text": "At 3 OC this morning got under way with fresh breezes from the\nN Wd for Sebastiers at 4 made the Island off the Southern Enterance\nof the Canal and found ourselves about 10 miles to Leeward\nat 5 Tacked Ship to the Westd the Sultan out sails us very\nmuch, as our vessel is out of trim ends fine Breezes from the North",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "24th",
+      "date_iso": "1822-07-24",
+      "place_ms": "",
+      "text": "Begins with light breezes from the Nd & Westd tacking ship all day\nto the North & East but making but little head way the Sultan out\nsailing us very much all day foggy and a strong current against\nus Ends light breezes and more clear.",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "25th",
+      "date_iso": "1822-07-25",
+      "place_ms": "",
+      "text": "Commences with strong breezes from the South East and a\nvery thick fog with rain at 9 made the Islands off Neys Harbour\nat 10 a little Clear at 12 entered the mouth of the Canal which is\nthe narrowest part tacking ship every 15 minuits at 4 strong breezes\nand fog single reefd the Topsails at 7 took in the Trysail and reefd\nthe fore Sail and wore ship down the Straits ~~at 8 OC Cape~~ at 1/2 past\n7 off Neys Harbour strong breezes from the S E with very thick fog and\nheavy rain this ^day^ we have seen nothing of the Sultan",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "26th",
+      "date_iso": "1822-07-26",
+      "place_ms": "",
+      "text": "The past night strong gales with rain untill 12 OC at day light\ncalm the Southern point of the enterance ~~off~~ the Canal bearing\nSouth at 8 OC light breezes from the Westward & Clear the Sultan\nabout 10 miles astern during the forenoon light breezes making the best\nof our way up the Straits at 12 breeze freshens and at 4 OC came to\nAnchor in Sebastiers but as we anchored too [blot] near point Cosack\nwe were obliged to heave up carry out the Kedge and warp her over to the\nNorthern shore at 5 the Sultan came in. The natives are all gone from\nthis place further up the Straits collecting their Salmon 4th time at this\nplace",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "27",
+      "date_iso": "1822-07-27",
+      "place_ms": "Sebastiers",
+      "text": "Commences calm and at 12 Stiff breezes from the Westward this\nmorning the Chief Sebastiers arrived and a few other Indians no trade\nin furs. Ends Cloudy & Cool. This Canal is called on the Chart the\nCanal de Principe",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "28th",
+      "date_iso": "1822-07-28",
+      "place_ms": "Sebastiers",
+      "text": "Begins with fresh breezes from the Westward and clear\nno trade to day but the chief Sebastiers paid us two skins for debts\na number of Nass Canoes came in to day and the Nass chiefs Cockax\nand Neachoot",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "29d",
+      "date_iso": "1822-07-29",
+      "place_ms": "Sebastiers",
+      "text": "Commences clear but during the day squalls of rain\nsome trade in fur to day a number of natives along side\nprincipally Nass Indians — they do not like our paterns[?] better\nthan I do",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "Month is July (continuing from the previous leaf); the running head gives the year 1822. The margin place name 'Sebastiers' is written beside the end of the 26th entry, level with its last lines. 'Sebastiers' could be 'Sebasters'; 'Neys Harbour' could be 'Nyes'/'Neyo'. 'point Cosack' doubtful. Chief names 'Cockax' and 'Neachoot' copied letter by letter; the final letters of each are uncertain. 'Principe' has an overwritten or blotted initial. 'paterns' on the 29th doubtful (could be 'patrens' or 'partner'). The 23 in the margin is overwritten. Ink blots on the 28th entry.",
+  "summary": "The Rob Roy sails from Cumshewa on 23 July 1822 for Sebastiers in the Canal de Principe, beating up in fog and gales and outsailed by the Sultan; she anchors there on the 26th. The chief Sebastiers arrives, and Nass canoes come in with the Nass chiefs Cockax and Neachoot; a little fur trade."
+}

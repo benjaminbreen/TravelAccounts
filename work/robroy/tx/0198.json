@@ -1,0 +1,65 @@
+{
+  "leaf": 198,
+  "kind": "sea-log",
+  "running_head": "Rio de Janeiro 1825",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "Monday 28 Mch",
+      "date_iso": "1825-03-28",
+      "place_ms": "",
+      "courses": [],
+      "winds": [],
+      "margin": "",
+      "text": "Begins moderate breezes from the NE & cloudy all sail out\nto the Westward at 6 more moderate during the night wind\nbaffling & squally At day light saw a ship ahead dis 5 miles\nAt 11 Oc wind veerd to the N W & thick. At meridian Java Head\n& princes Island in Sight at a distance\nNo Obs Latt",
+      "lat_ms": "No Obs Latt",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Tuesday 29th",
+      "date_iso": "1825-03-29",
+      "place_ms": "",
+      "courses": [],
+      "winds": [],
+      "margin": "",
+      "text": "Commences moderate breezes from W N W. & West & a smooth sea\nduring the night squally & heavy rain but not much wind\nends cloudy & warm Obs Latt 8.07 South\nLong D R 104.15 East",
+      "lat_ms": "Obs Latt 8.07 South",
+      "lon_ms": "Long D R 104.15 East",
+      "lat": -8.117,
+      "lon": 104.25
+    },
+    {
+      "continued": false,
+      "date_ms": "Wednesday 30th 1825",
+      "date_iso": "1825-03-30",
+      "place_ms": "",
+      "courses": [],
+      "winds": [],
+      "margin": "",
+      "text": "Begins moderate breezes from West & clear continues the\nsame through the Afternoon during the night heavy squalls with\nrain at 10 A M saw a Brig standing to the Eastward ends\nlight wind & Cloudy - on all Tacks\n70 days from this noon at Rio. - 2 Hats[?] Obs Latt 9.21 S\nLong 104.10 E",
+      "lat_ms": "Obs Latt 9.21 S",
+      "lon_ms": "Long 104.10 E",
+      "lat": -9.35,
+      "lon": 104.167
+    },
+    {
+      "continued": false,
+      "date_ms": "Thursday 31 March",
+      "date_iso": "1825-03-31",
+      "place_ms": "",
+      "courses": [],
+      "winds": [],
+      "margin": "",
+      "text": "Begins light winds from West & W S. W. & pleasant\nduring the night light & baffling winds & torrents of rain\nat day light took moderate breezes from the S.E. which continues\nthrough the day Obs Latt 9.58 S\nLong 103.47 E",
+      "lat_ms": "Obs Latt 9.58 S",
+      "lon_ms": "Long 103.47 E",
+      "lat": -9.967,
+      "lon": 103.783
+    }
+  ],
+  "uncertain": "Running head completes the facing page ('Brig Lascar towards' / 'Rio de Janeiro 1825'). No place heading on this page. 28 Mch: the first word of line 2 is overwritten, read 'to'; a small insertion mark above 'veerd'; 'No Obs Latt' is written just above the Tuesday heading. 30 Mch: 'on all Tacks' is added after a dash; the note '70 days from this noon at Rio. - 2 Hats' is in smaller writing, and the last word (after a heavier '2') is doubtful - it reads like 'Hats', perhaps a wager. Brown stains in the middle of the page do not cover text. 31 Mch: latitude minutes 58, the 8 slightly doubtful. Lower quarter of page blank.",
+  "summary": "Brig Lascar leaves Sunda Strait, 28-31 March 1825: Java Head and Princes Island in sight on the 28th with a ship ahead, then light westerly winds, squalls and rain in about 8-10 S, 104 E, a brig seen standing eastward, and the south-east wind taken on the 31st. A note on the 30th reckons 70 days from that noon to Rio."
+}

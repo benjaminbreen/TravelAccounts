@@ -1,0 +1,51 @@
+{
+  "leaf": 25,
+  "kind": "sea-log",
+  "running_head": "Brig Rob Roy from Boston towards the Coast of N W America",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "Wednesday Oct 17th A 1821",
+      "date_iso": "1821-10-17",
+      "place_ms": "",
+      "courses": ["S W ½ W", "S ½ E", "S S W", "S by W", "S ½ E", "S by E"],
+      "winds": ["S by W", "West"],
+      "margin": "102",
+      "text": "Commences with Moderate (_head_) winds\nand pleasant\nAt 2 P.M Let the reef out of the Trysail and\nTop Sails\nPleasant throughout the Night\nObs Lat 47.35 South\nNo. 2 By Obs dis of [sun symbol] & [moon symbol] Long 49 30 West\nby 6 Sights\n63 ds Out Mean 96.36.30\n[moon symbol] Alt 10 43\n[sun symbol] Alt 25.25",
+      "lat_ms": "Obs Lat 47.35 South",
+      "lon_ms": "Long 49 30 West",
+      "lat": -47.5833,
+      "lon": -49.5
+    },
+    {
+      "continued": false,
+      "date_ms": "Thursday Oct 18th 1821 S.A. Ocean",
+      "date_iso": "1821-10-18",
+      "place_ms": "",
+      "courses": ["South", "S ½ W", "S by W", "S S W ½ W", "S W by S", "S S W"],
+      "winds": ["S W by W", "W by S"],
+      "margin": "96",
+      "text": "Commences with strong breezes and pleasant\nall drawing sail out\nMiddle part pleasant\nAt ^10^ took in F T. G. Sail\nAt 5 unreef the F Top Sail\nEnds Clear and Cool with a head sea\nObs Lat 49.02 South\n3 Long by 3 Obs of [sun symbol] & [moon symbol] 49 57 West",
+      "lat_ms": "Obs Lat 49.02 South",
+      "lon_ms": "Long by 3 Obs of [sun] & [moon] 49 57 West",
+      "lat": -49.0333,
+      "lon": -49.95
+    },
+    {
+      "continued": false,
+      "date_ms": "Friday Oct 19th 1821",
+      "date_iso": "1821-10-19",
+      "place_ms": "",
+      "courses": ["S S W ½ W", "S by W", "S S W", "S by W", "S ½ W[?]"],
+      "winds": ["W S W"],
+      "margin": "97",
+      "text": "Begins with a strong breeze and Clear At 1 P.M\ntook in the F and M Top Gallant sails and\nSpencer Midnight squally Close reef the\nFore top sail At 2 Close reefed the M Top\nSail At 5 AM sent down the F & M Top\nGallant yards and reef the Fore sail\nAt 7 took in the fore top sail\nSqually with hail and snow\nObs Lat 50.37 South\n65 ds Out",
+      "lat_ms": "Obs Lat 50.37 South",
+      "lon_ms": "",
+      "lat": -50.6167,
+      "lon": null
+    }
+  ],
+  "uncertain": "Oct 17: the date has a capital 'A' (or similar flourish) between '17th' and '1821'. Longitude figures on Oct 17 and 18 have a mark under the degrees ('49' with ditto-like strokes below); read as 49 30 and 49 57 West. Lunar-distance working: 'Mean 96.36.30', moon altitude 10 43, sun altitude 25.25. Oct 18 has no days-out note; a '½' is written in the F column near hour 9. Oct 19 last course looks like 'Sp W' or 'Top W', taken as S ½ W. Pencil totals 102, 96, 97.",
+  "summary": "The Rob Roy continues south from 47.35 to 50.37 S at about 49.5 W, with longitude fixed by lunar distances on 17 and 18 October. On the 19th, 65 days out, squalls with hail and snow; topgallant yards sent down and sails close reefed."
+}

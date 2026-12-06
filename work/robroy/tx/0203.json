@@ -1,0 +1,65 @@
+{
+  "leaf": 203,
+  "kind": "sea-log",
+  "running_head": "Lascar towards",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "Sunday Ap 17",
+      "date_iso": "1825-04-17",
+      "place_ms": "",
+      "courses": ["W 1/2 N"],
+      "winds": ["East"],
+      "margin": "",
+      "text": "Commences moderate breezes from East & cloudy\n& a long swell from the S. W. During the night\nsqually with rain latter Part the same\nDis pr Log 167 Miles Obs Latt 24 53 S\nCourse W 1/2 N Var 1 1/4 points West Long DR 58.06 E",
+      "lat_ms": "Obs Latt 24 53 S",
+      "lon_ms": "Long DR 58.06 E",
+      "lat": -24.883,
+      "lon": 58.1
+    },
+    {
+      "continued": false,
+      "date_ms": "Monday 18 April",
+      "date_iso": "1825-04-18",
+      "place_ms": "",
+      "courses": ["W 1/2 N"],
+      "winds": ["East"],
+      "margin": "",
+      "text": "Moderate from East & cloudy at 8 P M sharp\nlightning & distant thunder in the western quarter\nwith squalls of rain middle part clear latter\nthe same Obs Latt 25 24 S\nDis 146 Miles Course W 1/2 N Var 1 1/2 points Longe DR 55.28 E",
+      "lat_ms": "Obs Latt 25 24 S",
+      "lon_ms": "Longe DR 55.28 E",
+      "lat": -25.4,
+      "lon": 55.467
+    },
+    {
+      "continued": false,
+      "date_ms": "Tuesday 19 April",
+      "date_iso": "1825-04-19",
+      "place_ms": "",
+      "courses": ["W 1/2 N"],
+      "winds": ["N E", "East"],
+      "margin": "",
+      "text": "Continuance of moderate weather & a smooth sea\nat 8 P M wind vierd to the N E but soon hauld to East\nagain in the night light [blot]ualls of rain\nDis pr Log 122 Miles Obsd Latt 25° 51' S\nVar 1 1/2 points West Course W 1/2 N Long 53.12 E",
+      "lat_ms": "Obsd Latt 25° 51' S",
+      "lon_ms": "Long 53.12 E",
+      "lat": -25.85,
+      "lon": 53.2
+    },
+    {
+      "continued": false,
+      "date_ms": "Wednesday 20th",
+      "date_iso": "1825-04-20",
+      "place_ms": "",
+      "courses": ["W 1/2 N"],
+      "winds": ["E by N", "N. E"],
+      "margin": "",
+      "text": "Continues very moderate from E by N & hazy\nall drawing sail out during the night clear\nAt 11.30 AM wind vierd to N. E & squally appearances\nDis 127 pr Log Obs Latt 26.25 S\nCourse W 1/2 N Var 2 points West Long DR 51.01 E",
+      "lat_ms": "Obs Latt 26.25 S",
+      "lon_ms": "Long DR 51.01 E",
+      "lat": -26.417,
+      "lon": 51.017
+    }
+  ],
+  "uncertain": "Running head is the left half of a head that continues on the facing page. The course is written as a compact 'W 1/2 N' each day (possibly 'W by N' in places; the fraction is small). Ink blot in the Tuesday entry covers the start of 'squalls' and part of the course. Longitudes are dead reckoning; lat/lon are converted from these. Wednesday longitude read 51.01 (could be 51.07).",
+  "summary": "Brig Lascar running west in the southern Indian Ocean south of Mauritius and Madagascar's latitude, 17-20 April 1825, from about 24.9 S 58 E to 26.4 S 51 E. Moderate easterly winds, some rain squalls, lightning on the 18th; daily runs of 122-167 miles."
+}

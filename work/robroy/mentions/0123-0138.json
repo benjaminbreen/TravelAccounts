@@ -1,0 +1,1289 @@
+[
+ {
+  "type": "person",
+  "key": "clark",
+  "forms": [
+   "Clark"
+  ],
+  "leaves": [
+   123,
+   132
+  ],
+  "what": "Capt Clark. A faint, partly read margin note says Clark 'got the Indians at Neys Harbour' (123). Grimes said on sailing from Coo You that he was going south to see Capt Clark, but went up Chatham Straits instead (132)."
+ },
+ {
+  "type": "person",
+  "key": "newell",
+  "forms": [
+   "Capt Newell",
+   "George Newell",
+   "Capt Geo Newell"
+  ],
+  "leaves": [
+   124,
+   125,
+   128,
+   134,
+   138
+  ],
+  "what": "Capt George Newell, master of the ship Mentor; arrives at Kigarnee from the Sandwich Islands (124). The writer joins his ship on 7 March to take an account of furs (124) and takes leave of him at Newettee with warm thanks (138). As 'the Captain' or 'the Capt' he is threatened with a musket by the sailor Boston and struck by Crawly (125), goes ashore with the writer at Henegar (128), and is struck by Fisher (134)."
+ },
+ {
+  "type": "person",
+  "key": "boston-sailor",
+  "forms": [
+   "Boston"
+  ],
+  "leaves": [
+   125
+  ],
+  "what": "Sailor of the Mentor who took a loaded musket from the arm chest intending to shoot the captain, 11 March 1823 (125). A man's name here, not the town."
+ },
+ {
+  "type": "person",
+  "key": "crawly",
+  "forms": [
+   "Crawly"
+  ],
+  "leaves": [
+   125
+  ],
+  "what": "One of the Mentor's crew; struck the captain once or twice in the mutiny at Kigarnee and swore no man on board should go in irons (125). The name is a doubtful reading."
+ },
+ {
+  "type": "person",
+  "key": "cowell",
+  "forms": [
+   "Coywett"
+  ],
+  "leaves": [
+   129,
+   131
+  ],
+  "what": "Sent off from Coo You to Clak anoo (129). Called 'our passenger' on the Mentor; he left the ship at Henegar on 3 May and his wife the next day (131). The reading is doubtful letter by letter."
+ },
+ {
+  "type": "person",
+  "key": "harris",
+  "forms": [
+   "Capt Harris",
+   "Harris"
+  ],
+  "leaves": [
+   129
+  ],
+  "what": "Capt Harris of the brig Lascar; arrives at Coo You from Clecanoo and is cited for the passage between Coronation Island and Cape Decision being a good one (129)."
+ },
+ {
+  "type": "person",
+  "key": "shakes",
+  "forms": [
+   "Shakes"
+  ],
+  "leaves": [
+   130
+  ],
+  "what": "Chief of the Stickene tribe, 'the greatest Chief of the N.W. Coast'; arrives at the Mentor's anchorage near Point Colpoys at sundown on 21 April (130)."
+ },
+ {
+  "type": "person",
+  "key": "grimes",
+  "forms": [
+   "Capt Grimes",
+   "capt Grimes",
+   "Grimes"
+  ],
+  "leaves": [
+   130,
+   131,
+   132,
+   134,
+   136,
+   137
+  ],
+  "what": "Capt Grimes, master of the brig Owhyhee. Arrives near Point Colpoys from Henegar and trades in division with the Mentor (130); the writer goes on board his brig 'to see fair play' (131); said he was going south to see Capt Clark but went up Chatham Straits 'to fool us' (132); arrives at Henegar with the Kigarnee canoes (134); comes on board the Mentor after the mutiny on his brig (136); his collection of furs is tallied (137)."
+ },
+ {
+  "type": "person",
+  "key": "stetson",
+  "forms": [
+   "Stutson",
+   "Capt S",
+   "Stetson"
+  ],
+  "leaves": [
+   130,
+   138
+  ],
+  "what": "Capt Stetson of the brig Fredrick. Grimes says that 'Stutson' made the proposal through Cross to divide furs while in port, which was refused; 'Capt S' told the writer the same on 29 June 1823 (130). His boats tow the Mentor to her anchorage at Newettee (138). Both readings of the surname are doubtful."
+ },
+ {
+  "type": "person",
+  "key": "cross",
+  "forms": [
+   "Cross"
+  ],
+  "leaves": [
+   130
+  ],
+  "what": "Capt Cross of the Rob Roy; the proposal to divide furs while in port was made 'by Cross' (130)."
+ },
+ {
+  "type": "person",
+  "key": "john-coo-you",
+  "forms": [
+   "John"
+  ],
+  "leaves": [
+   132
+  ],
+  "what": "An Indian on board the Mentor when she left Coo You on 15 May. The writer calls him a clever fellow and the only Indian he ever saw shed tears: he cried at the sight of the Coo you village when coming down from Stickene bound to Henegar (132)."
+ },
+ {
+  "type": "person",
+  "key": "fisher",
+  "forms": [
+   "Fisher"
+  ],
+  "leaves": [
+   134
+  ],
+  "what": "One of the Mentor's crew, 'a damd scoundrel'; struck the captain and pulled off his coat to fight him while the ship was tacking near a lee shore, 20 May (134)."
+ },
+ {
+  "type": "person",
+  "key": "dick-henegar",
+  "forms": [
+   "Dick"
+  ],
+  "leaves": [
+   136
+  ],
+  "what": "Master of the slave who fired on the Owhyhee's boat at Henegar; he arrived the same day 'and soon put things to rights' (136). The name is doubtful (Dick, Lack or Zack)."
+ },
+ {
+  "type": "person",
+  "key": "doctor",
+  "forms": [
+   "the Doctor"
+  ],
+  "leaves": [
+   138
+  ],
+  "what": "'The Doctor (Pax vobiscum)', not named; went back on board the Mentor on 11 July when the writer returned to the Rob Roy (138)."
+ },
+ {
+  "type": "person",
+  "key": "mr-unnamed",
+  "forms": [
+   "Mr — —"
+  ],
+  "leaves": [
+   129
+  ],
+  "what": "Name left as dashes by the writer: 'heard news to day that astonished me of Mr — —', at Coo You, 10-11 April (129)."
+ },
+ {
+  "type": "person",
+  "key": "owhyhee-mate",
+  "forms": [
+   "the Mate of the Brig"
+  ],
+  "leaves": [
+   136
+  ],
+  "what": "Unnamed mate of the Owhyhee; struck a slave for stealing at Henegar, and the slave then fired on the brig's boat (136)."
+ },
+ {
+  "type": "ship",
+  "key": "rob-roy",
+  "forms": [
+   "Rob Roy",
+   "Rob\nRoy",
+   "R. R"
+  ],
+  "leaves": [
+   123,
+   124,
+   125,
+   127,
+   138
+  ],
+  "what": "The writer's brig. Leaves Shebasliers and comes to Kigarnee (123); sails from Kigarnee on 7 March, returns, and sails again on the 10th, leaving the writer on the Mentor (124, 125). The proposal by Cross to divide furs (130). Arrives at Newettee with the Lascar on 9 July; the writer rejoins her on the 11th and she takes cargo from the Mentor; some of her crew go home in the Mentor after refusing further duty (138). Running heads on 125 and 127 have her name struck or bracketed and Mentor substituted."
+ },
+ {
+  "type": "ship",
+  "key": "mentor",
+  "forms": [
+   "Mentor"
+  ],
+  "leaves": [
+   124,
+   125,
+   126,
+   127,
+   128,
+   129,
+   130,
+   131,
+   132,
+   133,
+   134,
+   135,
+   136,
+   137,
+   138
+  ],
+  "what": "Ship, George Newell master. Arrives at Kigarnee from the Sandwich Islands on 2 March 1823 and supplies trade goods to the Rob Roy (124). The writer is on board from 7 March to 11 July, keeping an account of furs: mutiny at Kigarnee (125), Henegar (127-128), Coo You (129), near Point Colpoys (130, 133), nearly lost at Cake (132), Stickene (135), Newettee (138). Her azimuth compass differs four points between taffrail and capstan (128). She sails from Newettee about 23 July (138)."
+ },
+ {
+  "type": "ship",
+  "key": "lascar",
+  "forms": [
+   "Lascar"
+  ],
+  "leaves": [
+   129,
+   138
+  ],
+  "what": "Brig, Capt Harris. Arrives at Coo You from Clecanoo on 13 April, receives goods from the Mentor, and sails in company on the 17th, bearing away for Coronation Island (129). Arrives at Newettee with the Rob Roy on 9 July (138)."
+ },
+ {
+  "type": "ship",
+  "key": "owhyhee",
+  "forms": [
+   "Owhyhee"
+  ],
+  "leaves": [
+   130,
+   131,
+   132,
+   134,
+   135,
+   136,
+   137
+  ],
+  "what": "Brig, Capt Grimes. Arrives near Point Colpoys from Henegar on 22 April and trades in division with the Mentor (130); in company at Henegar and to Coo You, with the writer on board on 8-9 May (131, 132); at Henegar with the Kigarnee chiefs and seen coming out of Hows Lenox (134); in company up to Stickene (135); a mutiny on board on 13 June, a sailor dying of his beating on the 15th, and her boat fired on at Henegar (136); sails with the Mentor on 26 June and is lost sight of under the land (137). Often only 'the Brig'."
+ },
+ {
+  "type": "ship",
+  "key": "frederick",
+  "forms": [
+   "Fredrick"
+  ],
+  "leaves": [
+   138
+  ],
+  "what": "Brig, Capt Stetson, lying at Newettee when the Mentor arrives on 29 June; her boats tow the Mentor in. Her people dine with the Mentor's on 4 July (138)."
+ },
+ {
+  "type": "ship",
+  "key": "ship-neys-harbour",
+  "forms": [
+   "the Ship in Neys Harbour"
+  ],
+  "leaves": [
+   123
+  ],
+  "what": "Unnamed ship; on leaving Shebasliers the Rob Roy 'saw nothing of the Ship in Neys Harbour or any smoke' (123). The margin note mentions Clark, so she may be his vessel."
+ },
+ {
+  "type": "ship",
+  "key": "sail-cape-murry",
+  "forms": [
+   "something like a Sail off Cape Murry"
+  ],
+  "leaves": [
+   124
+  ],
+  "what": "Unnamed sail seen from Kigarnee at noon on 5 March; 'it appeard like a sloop' (124)."
+ },
+ {
+  "type": "place",
+  "key": "sebassa-harbour",
+  "forms": [
+   "Shebasliers"
+  ],
+  "leaves": [
+   123
+  ],
+  "what": "Harbour in the Canal de Principe, named only in the place margin; the brig leaves on 26 February without having seen an Indian (123). The middle letters are doubtful (Shebasliers or Shebastiers)."
+ },
+ {
+  "type": "place",
+  "key": "canal-de-principe",
+  "forms": [
+   "Canal de Principe"
+  ],
+  "leaves": [
+   123
+  ],
+  "what": "In the place margin for 26 February, as the location of Shebasliers (123)."
+ },
+ {
+  "type": "place",
+  "key": "neys-harbour",
+  "forms": [
+   "Neys Harbour",
+   "Neys\nHarbour"
+  ],
+  "leaves": [
+   123
+  ],
+  "what": "A ship had been lying there; nothing seen of her or of any smoke as the brig ran out. The margin note says Clark 'got the Indians at Neys Harbour' (123)."
+ },
+ {
+  "type": "place",
+  "key": "point-ebertson",
+  "forms": [
+   "Point Ebertson"
+  ],
+  "leaves": [
+   123
+  ],
+  "what": "Abreast of it at 11 on 26 February, between Shebasliers and Browns passage (123). Doubtful reading."
+ },
+ {
+  "type": "place",
+  "key": "browns-passage",
+  "forms": [
+   "Browns passage"
+  ],
+  "leaves": [
+   123
+  ],
+  "what": "Bearing about north when two uncharted breakers were seen, 8 or 9 miles south-westerly of it (123)."
+ },
+ {
+  "type": "place",
+  "key": "clarence-strait",
+  "forms": [
+   "Clarences Straits",
+   "Clarences\nStraits",
+   "Duke of\nClarences\nStraits"
+  ],
+  "leaves": [
+   123,
+   129,
+   130,
+   133,
+   134,
+   135,
+   136
+  ],
+  "what": "The lone rock in the straits made on 26 February (123). The Mentor works up and down the straits between Coo You, Point Baker, Point Colpoys and Stickene in April to June (129, 130, 133-136); notes on a dangerous rock south of Point Baker and the wind and tide pattern (133, 135). The margin of 129 has 'Duke of Clarences Straits'."
+ },
+ {
+  "type": "place",
+  "key": "lone-rock",
+  "forms": [
+   "the lone rock"
+  ],
+  "leaves": [
+   123
+  ],
+  "what": "Rock in Clarences Straits, bearing S by W from Cape Northumberland; made at half past 4 on 26 February (123)."
+ },
+ {
+  "type": "place",
+  "key": "cape-northumberland",
+  "forms": [
+   "Cape Northumberland"
+  ],
+  "leaves": [
+   123
+  ],
+  "what": "The lone rock in Clarences Straits bears S by W from it (123)."
+ },
+ {
+  "type": "place",
+  "key": "point-percy",
+  "forms": [
+   "point percy"
+  ],
+  "leaves": [
+   123
+  ],
+  "what": "Could not be distinguished at dark on 26 February (123)."
+ },
+ {
+  "type": "place",
+  "key": "north-island",
+  "forms": [
+   "North Island",
+   "North Isld",
+   "N. Isld",
+   "North point"
+  ],
+  "leaves": [
+   123,
+   126,
+   127
+  ],
+  "what": "Land to the eastward of it made in a gale on 27 February (123); in sight on 20 March (126). The Mentor anchors off it in 15 fathoms on 21 March and buys a skin, a tail and halibut; 'North point' bore south at 6 that evening (127)."
+ },
+ {
+  "type": "place",
+  "key": "kaigani",
+  "forms": [
+   "Kigarnee"
+  ],
+  "leaves": [
+   123,
+   124,
+   125,
+   126,
+   127,
+   134
+  ],
+  "what": "The Rob Roy anchors in Tattas Key on 28 February (123); the Mentor arrives, the writer transfers to her and there is a mutiny on board (124, 125); the Mentor is weatherbound there until 19 March (126). 'Kigarnee point' is used for bearings (123, 126, 127); it may be Cape Muzon, which is named in the margin of 123. Kigarnee canoes and chiefs at Henegar (134)."
+ },
+ {
+  "type": "place",
+  "key": "kaigani-point",
+  "forms": [
+   "Kigarnee point",
+   "Kigarnee pt"
+  ],
+  "leaves": [
+   123,
+   126,
+   127
+  ],
+  "what": "Headland used for bearings off Kigarnee: made bearing N W on 27 February and passed on the 28th (123); cleared on 19 March (126); N by W from the North Island anchorage (127). Possibly the same as Cape De Muzon in the margin of 123."
+ },
+ {
+  "type": "place",
+  "key": "cape-muzon",
+  "forms": [
+   "Cape De Muzon"
+  ],
+  "leaves": [
+   123
+  ],
+  "what": "In the place margin only: 'Kigarnee Near Cape De Muzon', 28 February (123)."
+ },
+ {
+  "type": "place",
+  "key": "tattas-key",
+  "forms": [
+   "Tattas"
+  ],
+  "leaves": [
+   123
+  ],
+  "what": "'Tattas Key', the anchorage at Kigarnee; the Rob Roy anchors there at 10 on 28 February (123). 'Key' is a doubtful reading and falls on the next line."
+ },
+ {
+  "type": "place",
+  "key": "forrester-island",
+  "forms": [
+   "Forresters",
+   "Forresters Isld"
+  ],
+  "leaves": [
+   123,
+   126,
+   137
+  ],
+  "what": "Could not be cleared in the gale of 27 February (123); bore west on leaving Kigarnee (126); bore east 15 miles on 26 June (137)."
+ },
+ {
+  "type": "place",
+  "key": "sandwich-islands",
+  "forms": [
+   "Sandwich Islands"
+  ],
+  "leaves": [
+   124
+  ],
+  "what": "The Mentor arrived at Kigarnee from the Sandwich Islands (124)."
+ },
+ {
+  "type": "place",
+  "key": "cape-murry",
+  "forms": [
+   "Cape Murry"
+  ],
+  "leaves": [
+   124
+  ],
+  "what": "Something like a sail, appearing to be a sloop, seen off it from Kigarnee on 5 March (124)."
+ },
+ {
+  "type": "place",
+  "key": "cape-addington",
+  "forms": [
+   "Cape Addington",
+   "cape Addington",
+   "Cape Add",
+   "cape Adding"
+  ],
+  "leaves": [
+   127,
+   129,
+   137
+  ],
+  "what": "The Mentor stands in for it on 22-23 March; bearings and a sketch of the cape (127). Bore south on 7 April (129). Passed on 26 June bound south (137)."
+ },
+ {
+  "type": "place",
+  "key": "coronation-island",
+  "forms": [
+   "Corination Isld",
+   "Corination Island",
+   "Coronation",
+   "Coronation Isld"
+  ],
+  "leaves": [
+   127,
+   129,
+   136,
+   137
+  ],
+  "what": "Bearing taken off Cape Addington and made again on 24 March (127); the Lascar came between it and Cape Decision, a good passage according to Harris (129); steered for on 15 June (136); the Owhyhee hauled up for it on 26 June (137)."
+ },
+ {
+  "type": "place",
+  "key": "warrens-island",
+  "forms": [
+   "Warrens Isld",
+   "Warrin Island",
+   "Warrins",
+   "Warrins Isld",
+   "Warrin Isld",
+   "warrens Isld"
+  ],
+  "leaves": [
+   127,
+   129,
+   130,
+   131,
+   132,
+   134,
+   136
+  ],
+  "what": "Marks the entrance to Henegar (127). Weathered on the way to Coo You, with advice to keep it 'best a board' (129); the passage between it and the main (130, 134, 136); both vessels south of it on 8 May (131); the Mentor nearly gets ashore near it on 14 May (132)."
+ },
+ {
+  "type": "place",
+  "key": "henegar",
+  "forms": [
+   "Henegar"
+  ],
+  "leaves": [
+   127,
+   128,
+   129,
+   130,
+   131,
+   132,
+   134,
+   136,
+   137
+  ],
+  "what": "Harbour entered by the Mentor on 24 March, 'the Best Harbour I have seen'; the Book of directions found right about the sunken rock (127). There to 6 April with little trade, latitude 56° 3' N (128); again 27 April to 8 May with the Owhyhee (131), 21-29 May (134) and 16-26 June, when the brig's boat is fired on by a slave (136, 137). A Henegar canoe at Coo You (129); the Owhyhee comes from Henegar (130); John bound to Henegar (132)."
+ },
+ {
+  "type": "place",
+  "key": "meeden-point",
+  "forms": [
+   "Meeden"
+  ],
+  "leaves": [
+   127
+  ],
+  "what": "'Meeden point' bore E.N.E. from the Mentor's anchorage at North Island (127). Doubtful reading; could be Meaden or Masden."
+ },
+ {
+  "type": "place",
+  "key": "elephant-island",
+  "forms": [
+   "Elephant",
+   "Eleph"
+  ],
+  "leaves": [
+   128
+  ],
+  "what": "Island outside Henegar; the Mentor beating out on 6 April was not up with it by dark; it bore south 3 miles at 6 (128). Doubtful reading, in text and margin."
+ },
+ {
+  "type": "place",
+  "key": "coo-you",
+  "forms": [
+   "Coo.you",
+   "Coo You",
+   "Coo you",
+   "Cooyou"
+  ],
+  "leaves": [
+   129,
+   131,
+   132,
+   134
+  ],
+  "what": "A bay west of the western point of entrance to Aflecks Canal, 'cannot be called a harbour'. The Mentor lies there 7-17 April and meets the Lascar (129); the Owhyhee is bound there (131); both vessels there 9-15 May, with a village mentioned (132); the Mentor there again 29-31 May (134)."
+ },
+ {
+  "type": "place",
+  "key": "affleck-canal",
+  "forms": [
+   "Aflecks Canal"
+  ],
+  "leaves": [
+   129
+  ],
+  "what": "Coo You is a bay to the westward of the west point of its entrance (129)."
+ },
+ {
+  "type": "place",
+  "key": "ellicanoo",
+  "forms": [
+   "Clak anoo",
+   "Clecanoo"
+  ],
+  "leaves": [
+   129
+  ],
+  "what": "Coywett is sent off to 'Clak anoo'; the Lascar arrives at Coo You from 'Clecanoo' (129). Both readings doubtful; taken as the same place."
+ },
+ {
+  "type": "place",
+  "key": "cape-decision",
+  "forms": [
+   "Cape Descision"
+  ],
+  "leaves": [
+   129
+  ],
+  "what": "The Lascar came between it and Coronation Island; the writer leaves the name blank ('Cape —') when repeating Harris's remark that the passage is a good one (129)."
+ },
+ {
+  "type": "place",
+  "key": "point-baker",
+  "forms": [
+   "pt Baker",
+   "point Baker",
+   "Pt Baker",
+   "Point Baker"
+  ],
+  "leaves": [
+   129,
+   130,
+   133,
+   134,
+   135,
+   136
+  ],
+  "what": "Point at the turn of Clarences Straits; passed or weathered on each run up and down (129, 130, 133, 134, 135, 136). A dangerous rock lies 7 or 8 miles south of it (133)."
+ },
+ {
+  "type": "place",
+  "key": "port-protection",
+  "forms": [
+   "Port protection",
+   "Port Protection"
+  ],
+  "leaves": [
+   129,
+   135
+  ],
+  "what": "Abreast of it on 18 April (129) and again becalmed off it on 1 June (135)."
+ },
+ {
+  "type": "place",
+  "key": "northwest-coast",
+  "forms": [
+   "N.W.C.",
+   "N.W. Coast",
+   "North West America",
+   "N W America"
+  ],
+  "leaves": [
+   124,
+   126,
+   128,
+   129,
+   130,
+   132,
+   134,
+   136,
+   138
+  ],
+  "what": "The coast in general: weather remarkably pleasant 'for the N.W.C.' (129); Shakes the greatest chief of the N.W. Coast (130). In the running heads of the right-hand leaves (124-138)."
+ },
+ {
+  "type": "place",
+  "key": "point-colpoys",
+  "forms": [
+   "Pt Colpoys",
+   "pt Colpoys",
+   "point\nColpoys",
+   "Colpoys"
+  ],
+  "leaves": [
+   130,
+   133
+  ],
+  "what": "The Mentor anchors in a bay on the southern shore with the point bearing E.S.E. three quarters of a mile, 19-26 April (130), and returns 17-19 May; directions for knowing the point by the rock off it (133)."
+ },
+ {
+  "type": "place",
+  "key": "mentors-harbour",
+  "forms": [
+   "Mentors\nHarbour"
+  ],
+  "leaves": [
+   133
+  ],
+  "what": "The writer's name, in the place margin, for the anchorage near Point Colpoys on the Mentor's second visit, 17-19 May; 32 black skins bought there (133). The same anchorage as on 130."
+ },
+ {
+  "type": "place",
+  "key": "point-barrie",
+  "forms": [
+   "Pt Barrie"
+  ],
+  "leaves": [
+   130
+  ],
+  "what": "Bore W.N.W. from the anchorage of 18 April (130)."
+ },
+ {
+  "type": "place",
+  "key": "point-st-john",
+  "forms": [
+   "pt St Johns",
+   "Pt St Johns",
+   "point St Johns",
+   "Johns"
+  ],
+  "leaves": [
+   130,
+   135,
+   136
+  ],
+  "what": "Bore N.E. from the anchorage of 18 April (130); the Mentor becalmed off it on 2 June, with a note of good anchorage among small islands near it (135); abreast of it on 14 June (136)."
+ },
+ {
+  "type": "place",
+  "key": "cake",
+  "forms": [
+   "Cake",
+   "Hows Lenox"
+  ],
+  "leaves": [
+   131,
+   132,
+   134,
+   136
+  ],
+  "what": "'A place a little to the North of Pt St Albans', the Mentor's destination on 8 May (131). She anchored there among rocks and came out with the loss of a kedge and hawser; the Indians were thought to have meant her to get ashore; the writer gives 'Hows Lenox' as another name for it (132). Canoes off Hows Lenox on 20 May and the Owhyhee seen coming out of it on the 31st (134); three skins bought from canoes off it on 15 June (136). 'Hows Lenox' is a doubtful reading (could be Lenor)."
+ },
+ {
+  "type": "place",
+  "key": "point-st-albans",
+  "forms": [
+   "Pt St Albans"
+  ],
+  "leaves": [
+   131
+  ],
+  "what": "Cake is a little to the north of it (131)."
+ },
+ {
+  "type": "place",
+  "key": "cape-pole",
+  "forms": [
+   "Cape Pole"
+  ],
+  "leaves": [
+   132
+  ],
+  "what": "The Owhyhee between Warrins Island and Cape Pole at daylight on 9 May (132)."
+ },
+ {
+  "type": "place",
+  "key": "chatham-strait",
+  "forms": [
+   "Chatham Straits"
+  ],
+  "leaves": [
+   132
+  ],
+  "what": "Grimes went immediately up Chatham Straits after saying he was going south (132)."
+ },
+ {
+  "type": "place",
+  "key": "stikine",
+  "forms": [
+   "Stickene"
+  ],
+  "leaves": [
+   132,
+   135,
+   136
+  ],
+  "what": "John was coming down from Stickene bound to Henegar (132). The Mentor and Owhyhee lie there 4-13 June, anchored by Point Highfield, and buy 80 black skins with much trouble (135); they leave on 13 June (136). See also the Stickene tribe (130)."
+ },
+ {
+  "type": "place",
+  "key": "point-howe",
+  "forms": [
+   "pt Howe",
+   "Howe"
+  ],
+  "leaves": [
+   133,
+   135
+  ],
+  "what": "A long low island lies to the east of it, used for the bearing of a sunken rock (133); the Owhyhee anchors inside a small island east of it on 2 June (135)."
+ },
+ {
+  "type": "place",
+  "key": "point-mitchel",
+  "forms": [
+   "point Mitchel"
+  ],
+  "leaves": [
+   135
+  ],
+  "what": "The rock 'very much in the way' in the straits bears S by W 1/2 W from the western point of the small island east of it (135)."
+ },
+ {
+  "type": "place",
+  "key": "point-craig",
+  "forms": [
+   "point Craig",
+   "pt Craig"
+  ],
+  "leaves": [
+   135,
+   136
+  ],
+  "what": "A small island lies off it; the Mentor clears it bound for Point Highfield on 3 June (135) and doubles it coming away on 13 June (136)."
+ },
+ {
+  "type": "place",
+  "key": "point-highfield",
+  "forms": [
+   "point Highfield"
+  ],
+  "leaves": [
+   135
+  ],
+  "what": "The Mentor anchors in 17 fathoms between a small island and the point, which bears south three hawsers' length; this is the Stickene anchorage (135)."
+ },
+ {
+  "type": "place",
+  "key": "port-beauclerc",
+  "forms": [
+   "Port Beauclerc"
+  ],
+  "leaves": [
+   134
+  ],
+  "what": "The Mentor abreast of it at 6 PM on 31 May, working up the straits from Coo You (134). Doubtful spelling."
+ },
+ {
+  "type": "place",
+  "key": "hasser-island",
+  "forms": [
+   "Hasser"
+  ],
+  "leaves": [
+   137
+  ],
+  "what": "'Hasser Isld' bore east 15 miles at noon on 27 June, latitude 53.26 N, on the run from Forresters Island to Cape St James (137). Doubtful reading; the position suggests an island on the west side of the Queen Charlotte Islands."
+ },
+ {
+  "type": "place",
+  "key": "cape-st-james",
+  "forms": [
+   "Cape St James"
+  ],
+  "leaves": [
+   137
+  ],
+  "what": "Made at 4 PM on 28 June bearing N N W, 50 miles (137)."
+ },
+ {
+  "type": "place",
+  "key": "scotts-islands",
+  "forms": [
+   "Scotts Islands",
+   "the Western Isld"
+  ],
+  "leaves": [
+   138
+  ],
+  "what": "Made at 6 on the morning of 29 June bearing E by N; abreast of the western island at noon (138)."
+ },
+ {
+  "type": "place",
+  "key": "cape-scott",
+  "forms": [
+   "Cape Scott"
+  ],
+  "leaves": [
+   138
+  ],
+  "what": "Made soon after noon on 29 June before entering the sound for Newettee (138)."
+ },
+ {
+  "type": "place",
+  "key": "newettee",
+  "forms": [
+   "Newettee"
+  ],
+  "leaves": [
+   138
+  ],
+  "what": "Harbour on 'Quadra & Vancouvers Island', latitude 50 53; the Mentor arrives on 29 June and lies with the Fredrick, joined by the Rob Roy and Lascar on 9 July; the writer returns to the Rob Roy there (138). Named in the place margin; the text has 'Newittee' for the people."
+ },
+ {
+  "type": "place",
+  "key": "vancouver-island",
+  "forms": [
+   "Quadra &\nVancouvers\nIsland"
+  ],
+  "leaves": [
+   138
+  ],
+  "what": "In the place margin for Newettee (138)."
+ },
+ {
+  "type": "place",
+  "key": "united-states",
+  "forms": [
+   "U. S. A"
+  ],
+  "leaves": [
+   138
+  ],
+  "what": "4 July kept at Newettee as the anniversary of independence, 'in whose territorys we are south of 51' (138)."
+ },
+ {
+  "type": "people",
+  "key": "kigarnee-people",
+  "forms": [
+   "Kigarnee canoes",
+   "Kigarnee fellows"
+  ],
+  "leaves": [
+   123,
+   124,
+   125,
+   134
+  ],
+  "what": "Three large Kigarnee canoes come in to Henegar on 23 May with most of the chiefs of that place; the 'Kigarnee fellows will not sell themselves nor let any body else if they can prevent it' (134). Natives on board at Kigarnee itself with little trade (123-125)."
+ },
+ {
+  "type": "people",
+  "key": "stickene-people",
+  "forms": [
+   "Stickene tribe"
+  ],
+  "leaves": [
+   130,
+   135
+  ],
+  "what": "Shakes is chief of the Stickene tribe (130). At Stickene the Indians are harder to trade with than the writer has known, because of high prices given to the south (135)."
+ },
+ {
+  "type": "people",
+  "key": "henegar-people",
+  "forms": [
+   "Henegar Canoe"
+  ],
+  "leaves": [
+   129,
+   136
+  ],
+  "what": "A Henegar canoe arrives at Coo You on 10-11 April (129). At Henegar, natives put up fish huts and a slave fires on the brig's boat (136)."
+ },
+ {
+  "type": "people",
+  "key": "coo-you-people",
+  "forms": [
+   "Coo you village"
+  ],
+  "leaves": [
+   132,
+   134
+  ],
+  "what": "The Coo you village, at the sight of which the Indian John cried (132); the 'Village Point' at Coo You (134)."
+ },
+ {
+  "type": "people",
+  "key": "cake-people",
+  "forms": [
+   "the Indians had an intention"
+  ],
+  "leaves": [
+   132
+  ],
+  "what": "At Cake, 'it appears the Indians had an intention to have her get ashore but were luckily disapointed' (132). Not named as a tribe."
+ },
+ {
+  "type": "people",
+  "key": "hudson-hoo-people",
+  "forms": [
+   "Hoodson Hoo"
+  ],
+  "leaves": [
+   136
+  ],
+  "what": "The 'Hoodson Hoo tribe' have been down to Henegar and there has been a battle, with 3 or 4 killed (136). Could be read 'Hoodsnow Hoo'."
+ },
+ {
+  "type": "people",
+  "key": "newettee-people",
+  "forms": [
+   "Newittee"
+  ],
+  "leaves": [
+   138
+  ],
+  "what": "The greatest thieves on the coast; they cut away and stole running rigging. Tribes from up the sound speak a different language from the Newittee, and the tribe itself is said to have been mostly killed off and to be very small (138)."
+ },
+ {
+  "type": "word",
+  "key": "hayu",
+  "forms": [
+   "Hayu"
+  ],
+  "leaves": [
+   124
+  ],
+  "what": "'a number of natives on board but no trade the Old thing Hayu Hayu' (124). No gloss; a repeated native or jargon word, doubtful reading (possibly Hargu)."
+ },
+ {
+  "type": "word",
+  "key": "black-skins",
+  "forms": [
+   "Blacks",
+   "black",
+   "Black skins",
+   "Black\nskins"
+  ],
+  "leaves": [
+   124,
+   127,
+   130,
+   133,
+   135,
+   137
+  ],
+  "what": "Trade term for sea otter skins: '11 Blacks' (124), '1 black' bought at North Island (127), 6 black skins (130), 32 at Mentors Harbour (133), 80 at Stickene (135), 209 Blacks in the Mentor's tally (137). 'Blacks' on 124 and 'black' on 127 are doubtful readings."
+ },
+ {
+  "type": "word",
+  "key": "reds",
+  "forms": [
+   "Reds"
+  ],
+  "leaves": [
+   137
+  ],
+  "what": "'5 Reds', last item in the Mentor's fur tally; unexplained (137)."
+ },
+ {
+  "type": "word",
+  "key": "small",
+  "forms": [
+   "Small"
+  ],
+  "leaves": [
+   137
+  ],
+  "what": "'40 Small' in the Mentor's fur tally, between beaver and land otter; unexplained, perhaps small skins (137)."
+ },
+ {
+  "type": "word",
+  "key": "division",
+  "forms": [
+   "in division",
+   "devide furs"
+  ],
+  "leaves": [
+   130
+  ],
+  "what": "Trade arrangement between vessels in the same port: Stetson's proposal by Cross 'to devide furs while in port' was refused; the Mentor and Owhyhee trade 'in division', 42 skins between them (130)."
+ },
+ {
+  "type": "word",
+  "key": "coolesh",
+  "forms": [
+   "Coolesh"
+  ],
+  "leaves": [
+   129
+  ],
+  "what": "Margin note on 18 April: '& I see there is a Coolesh water to the South' (129). No gloss; doubtful reading."
+ },
+ {
+  "type": "word",
+  "key": "great-tie",
+  "forms": [
+   "Great tie"
+  ],
+  "leaves": [
+   129
+  ],
+  "what": "'Great tie came along side at dark' at the cove east of Point Baker (129). Doubtful reading; perhaps a chief's title or name."
+ },
+ {
+  "type": "word",
+  "key": "pax-vobiscum",
+  "forms": [
+   "Pax vobiscum"
+  ],
+  "leaves": [
+   138
+  ],
+  "what": "Latin tag written in brackets after 'the Doctor' (138)."
+ },
+ {
+  "type": "word",
+  "key": "twiged",
+  "forms": [
+   "twiged"
+  ],
+  "leaves": [
+   132
+  ],
+  "what": "Slang: Grimes went up Chatham Straits to fool the Mentor, 'but we twiged him compleatly' (132)."
+ },
+ {
+  "type": "goods",
+  "key": "furs",
+  "forms": [
+   "Furs",
+   "furs",
+   "fur",
+   "Skins",
+   "skins"
+  ],
+  "leaves": [
+   124,
+   125,
+   127,
+   128,
+   129,
+   130,
+   131,
+   133,
+   134,
+   135,
+   136,
+   137
+  ],
+  "what": "Little or no trade in fur at Kigarnee and Henegar (124-128); the writer takes accounts of furs on the Mentor and Owhyhee (124, 130); skins bought at Coo You are 'just Killed' (129); 42 skins for high prices (130); brisk trade at Henegar on 22 May (134); 3 skins from canoes off Hows Lenox (136); Grimes's collection tallied (137)."
+ },
+ {
+  "type": "goods",
+  "key": "sea-otter-tails",
+  "forms": [
+   "Tail",
+   "Tails"
+  ],
+  "leaves": [
+   127,
+   137
+  ],
+  "what": "One tail bought at North Island (127); '130 Large & small Tails (small 30)' in the tally (137)."
+ },
+ {
+  "type": "goods",
+  "key": "halibut",
+  "forms": [
+   "hallibutt"
+  ],
+  "leaves": [
+   127
+  ],
+  "what": "Some halibut bought from canoes at North Island (127)."
+ },
+ {
+  "type": "goods",
+  "key": "beaver",
+  "forms": [
+   "Beaver"
+  ],
+  "leaves": [
+   137
+  ],
+  "what": "'111 P Beaver' in the Mentor's fur tally; the figure and 'P' are doubtful (137)."
+ },
+ {
+  "type": "goods",
+  "key": "land-otter",
+  "forms": [
+   "Ld otter"
+  ],
+  "leaves": [
+   137
+  ],
+  "what": "'52 Ld otter' in the Mentor's fur tally (137)."
+ },
+ {
+  "type": "goods",
+  "key": "trade-goods",
+  "forms": [
+   "trade from the Mentor",
+   "goods",
+   "Cargo"
+  ],
+  "leaves": [
+   124,
+   129,
+   138
+  ],
+  "what": "The Rob Roy receives 'some trade' from the Mentor at Kigarnee (124); goods delivered to the Lascar at Coo You (129); the Rob Roy takes supplies of cargo from the Mentor at Newettee (138)."
+ },
+ {
+  "type": "goods",
+  "key": "muskets",
+  "forms": [
+   "musket"
+  ],
+  "leaves": [
+   125
+  ],
+  "what": "A loaded musket taken from the Mentor's arm chest by the sailor Boston (125)."
+ },
+ {
+  "type": "goods",
+  "key": "powder",
+  "forms": [
+   "Powder"
+  ],
+  "leaves": [
+   131
+  ],
+  "what": "The Mentor's powder was veered astern in the long boat while the ship was smoked, then stowed back in the magazine (131)."
+ },
+ {
+  "type": "goods",
+  "key": "charcoal",
+  "forms": [
+   "charcoal"
+  ],
+  "leaves": [
+   131
+  ],
+  "what": "Four pots of charcoal burned to smoke the Mentor at Henegar on 6 May; the writer was nearly overcome by the fumes in the magazine (131)."
+ },
+ {
+  "type": "goods",
+  "key": "pigs",
+  "forms": [
+   "Rost pigs"
+  ],
+  "leaves": [
+   138
+  ],
+  "what": "Roast pigs for the 4 July dinner at Newettee (138)."
+ }
+]

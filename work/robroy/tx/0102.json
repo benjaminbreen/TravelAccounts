@@ -1,0 +1,108 @@
+{
+  "leaf": 102,
+  "kind": "journal",
+  "running_head": "of North West America",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "Aug 21th",
+      "date_iso": "1822-08-21",
+      "place_ms": "Tumgass",
+      "text": "Begins with stiff breezes from the N W & Clear painting\nthe masts &c the Owhyhee yet ashore no natives along side & of\nCourse no trade ends pleasant.",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "22",
+      "date_iso": "1822-08-22",
+      "place_ms": "Tumgass",
+      "text": "Commences pleasant & warm last night the Owhyhee hauld\noff employed painting the vessel &c but few natives on\nboard and no trade",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "23",
+      "date_iso": "1822-08-23",
+      "place_ms": "Tumgass",
+      "text": "Begins cloudy with fog and cool no trade and no Indians",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "24",
+      "date_iso": "1822-08-24",
+      "place_ms": "Tumgass",
+      "text": "Commences with rain & fog & fresh breezes from the S E\nand cold bought 1 Skin to day and caught plenty of Hallibut\nCod &c &c end with heavy rain & fog",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "25 & 26",
+      "date_iso": "1822-08-25",
+      "place_ms": "Tumgass",
+      "text": "These two days past we have been doing nothing no trade in\nfurs with pleasant weather — expect to sail tomorrow N B to\nwhom it may concern something in the wind! 26 this after noon\nthe chief Neacoot came on board & is going a trip with us. he is a\ngrate drunkard but the cleverest indian on the coast",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "27",
+      "date_iso": "1822-08-27",
+      "place_ms": "Tumgass",
+      "text": "Commences pleasant & warm light breezes from the South\nthe Sultan & Owhyhee warped out ~~in~~ ^near^ the enterance of the\nharbour, Capt Grimes I understand to day has withdrawn himself\nfrom the Division — and says he is going from the North\n— very good — but If I am not very much mistaken there is\nsome foul play a going on",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "28",
+      "date_iso": "1822-08-28",
+      "place_ms": "Tumgass",
+      "text": "Commences with rain & thick fog wind at South East &\ncontinues throughout the day no trade & no natives",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "29",
+      "date_iso": "1822-08-29",
+      "place_ms": "Tumgass",
+      "text": "Commences with light breezes from the North with\nrain & fog at 5 OC unmoord ~~and~~ with the Sultan & Owhyhee\nafter getting under way becalmed the two other vessels ~~being~~ laying\nfurther out took a breeze and got out of the Harbour but we\ndid not clear point percy untill 12 OC & the other vessels about 6 Miles\nahead at 4 P M passed the Sultan & Brig at 8 off Cape Murry\nmoderate breezes from the S E & cloudy bound for Kigarnee where Capt\nC— is going to put his Girl ashore",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "30th",
+      "date_iso": "1822-08-30",
+      "place_ms": "Kigarnee",
+      "text": "Begins with good Breezes from N E & Clear beating into the Harbour\nof Tattas Key[?] in Co with the Ship & Owhyhee at 10 OC came to anchor\nScots Couson \"I was a damd fool for coming with a bill of Lading in that way\" \"you would not\nbe in so good a situation but out of regard to your connections ^with^ of the firm\" \"you do not promote\nthe owners interest\". — Cagen Kisket Eska Cagen Kisket Cagen [blot] O-eye\nEnds rainy & stiff breezes",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "The 25th and 26th share one entry (date_iso gives the 25th). Chief's name read 'Neacoot' here (leaf 98 has 'Neachoot'). Margin 'Kigarnee' is written beside the end of the 29th entry, above '30th'. Harbour name on the 30th is doubtful: 'Tattas Key', possibly 'Tattaskey' or 'Tattas Kiy'. 'Scots Couson' recurs (see leaf 97) and here introduces quoted remarks, apparently words spoken to the writer; the reading of the two words is still uncertain. The quoted lines are in a smaller cramped hand. The words after the dash ('Cagen Kisket Eska Cagen Kisket Cagen ... O-eye') look like native or trade-jargon words and are copied letter by letter with low confidence; a smudge covers one short word before 'O-eye'. Ink blots on the 22nd and 27th entries. A pencil folio number '101' is at the lower right corner.",
+  "summary": "At Tumgass, 21-28 August 1822: the Owhyhee is hauled off after repairs, there is almost no trade, the chief Neacoot joins the vessel for a trip, and Capt Grimes withdraws from the division of skins. On the 29th the Rob Roy sails with the Sultan and Owhyhee past Point Percy and Cape Murry, and on the 30th anchors at Kigarnee, where the writer records sharp words said to him about his position on board."
+}

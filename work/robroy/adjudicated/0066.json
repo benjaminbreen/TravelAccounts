@@ -1,0 +1,58 @@
+[
+ {
+  "first": "heave",
+  "second": "leave",
+  "correct": "heave[?]",
+  "verdict": "unreadable",
+  "note": "first letter is a tall loop that can be h or l; one letter too few for a clear heave"
+ },
+ {
+  "first": "Primes",
+  "second": "Prime",
+  "correct": "Primes",
+  "verdict": "first",
+  "note": "final s present"
+ },
+ {
+  "first": "",
+  "second": "th",
+  "correct": "~~29th~~",
+  "verdict": "equivalent",
+  "note": "struck-out date; second reader kept its superscript th as a word"
+ },
+ {
+  "first": "1st",
+  "second": "1th",
+  "correct": "1th",
+  "verdict": "second",
+  "note": "superscript is two crossed tall strokes (th or tt), not a round st; doubtful"
+ },
+ {
+  "first": "Quaw",
+  "second": "Quan",
+  "correct": "Quaw",
+  "verdict": "first",
+  "note": "doubtful"
+ },
+ {
+  "first": "s draw",
+  "second": "drow",
+  "correct": "drow",
+  "verdict": "second",
+  "note": "closed o after r; mark after Borneo reads as a comma; both doubtful"
+ },
+ {
+  "first": "all",
+  "second": "",
+  "correct": "~~all~~",
+  "verdict": "second",
+  "note": "a stroke crosses the word, joining the struck line that follows"
+ },
+ {
+  "first": "",
+  "second": "Smoket",
+  "correct": "Smoket",
+  "verdict": "second",
+  "note": "word is written before the blotted deletion"
+ }
+]

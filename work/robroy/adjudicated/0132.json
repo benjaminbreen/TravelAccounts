@@ -1,0 +1,175 @@
+[
+ {
+  "first": "Warrins",
+  "second": "Warrens",
+  "correct": "Warrins",
+  "verdict": "first",
+  "note": "dotted i"
+ },
+ {
+  "first": "brezes",
+  "second": "breezes",
+  "correct": "breeses",
+  "verdict": "neither",
+  "note": "written with s, no z"
+ },
+ {
+  "first": "cleared",
+  "second": "cleard",
+  "correct": "cleard",
+  "verdict": "second",
+  "note": "superscript d, no e"
+ },
+ {
+  "first": "close",
+  "second": "",
+  "correct": "close",
+  "verdict": "first",
+  "note": "overwritten but not a different struck word"
+ },
+ {
+  "first": "brezes",
+  "second": "breezes",
+  "correct": "breeses",
+  "verdict": "neither",
+  "note": "written with s, no z"
+ },
+ {
+  "first": "PM",
+  "second": "OC",
+  "correct": "OC",
+  "verdict": "second"
+ },
+ {
+  "first": "Warrins",
+  "second": "Warrens",
+  "correct": "Warrins",
+  "verdict": "first"
+ },
+ {
+  "first": "brezes",
+  "second": "breezes",
+  "correct": "breeses",
+  "verdict": "neither",
+  "note": "written with s, no z"
+ },
+ {
+  "first": "PM",
+  "second": "OC",
+  "correct": "OC",
+  "verdict": "second"
+ },
+ {
+  "first": "AM",
+  "second": "OC",
+  "correct": "OC",
+  "verdict": "second"
+ },
+ {
+  "first": "three Boats",
+  "second": "Whale Boat",
+  "correct": "three Boats",
+  "verdict": "first",
+  "note": "begins with crossed th; final s at page edge not certain"
+ },
+ {
+  "first": "PM",
+  "second": "OC",
+  "correct": "OC",
+  "verdict": "second"
+ },
+ {
+  "first": "June",
+  "second": "Since",
+  "correct": "June",
+  "verdict": "first",
+  "note": "no i-dot or c"
+ },
+ {
+  "first": "Capt",
+  "second": "Cpt",
+  "correct": "Cpt",
+  "verdict": "second",
+  "note": "no a"
+ },
+ {
+  "first": "AM",
+  "second": "OC",
+  "correct": "OC",
+  "verdict": "second"
+ },
+ {
+  "first": "brezes",
+  "second": "breezes",
+  "correct": "breeses",
+  "verdict": "neither",
+  "note": "written with s, no z"
+ },
+ {
+  "first": "AM",
+  "second": "OC",
+  "correct": "OC",
+  "verdict": "second"
+ },
+ {
+  "first": "difficulty",
+  "second": "dificulty",
+  "correct": "deficulty",
+  "verdict": "neither",
+  "note": "de-, one f"
+ },
+ {
+  "first": "hauling round to",
+  "second": "suddenly sprung up at",
+  "correct": "hauld round to",
+  "verdict": "neither",
+  "note": "haul with superscript d, 'round', then 'to' written over another word"
+ },
+ {
+  "first": "brezes",
+  "second": "breezes",
+  "correct": "breeses",
+  "verdict": "neither",
+  "note": "written with s, no z"
+ },
+ {
+  "first": "brezes",
+  "second": "breezes",
+  "correct": "breeses",
+  "verdict": "neither",
+  "note": "written with s, no z"
+ },
+ {
+  "first": "PM",
+  "second": "OC",
+  "correct": "OC",
+  "verdict": "second"
+ },
+ {
+  "first": "brezes",
+  "second": "breezes",
+  "correct": "breeses",
+  "verdict": "neither",
+  "note": "written with s, no z"
+ },
+ {
+  "first": "PS",
+  "second": "P S",
+  "correct": "PS",
+  "verdict": "equivalent",
+  "note": "word division"
+ },
+ {
+  "first": "Henegar",
+  "second": "Hengar",
+  "correct": "Henegar",
+  "verdict": "first"
+ },
+ {
+  "first": "John",
+  "second": "",
+  "correct": "",
+  "verdict": "second",
+  "note": "the second 'John' is smeared out"
+ }
+]

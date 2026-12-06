@@ -1,0 +1,96 @@
+[
+ {
+  "first": "",
+  "second": "a",
+  "correct": "",
+  "verdict": "first",
+  "note": "no 'a' between 'and' and 'stiff'"
+ },
+ {
+  "first": "breezes",
+  "second": "breeze",
+  "correct": "breezes",
+  "verdict": "first",
+  "note": "plural ending is clear"
+ },
+ {
+  "first": "across",
+  "second": "acrost",
+  "correct": "acrost",
+  "verdict": "second"
+ },
+ {
+  "first": "evry",
+  "second": "every",
+  "correct": "evry",
+  "verdict": "first"
+ },
+ {
+  "first": "fired",
+  "second": "",
+  "correct": "fired",
+  "verdict": "first",
+  "note": "the bar is the cross-stroke of the f, over 'fir' only; not a deletion"
+ },
+ {
+  "first": "OC",
+  "second": "Ok",
+  "correct": "OC",
+  "verdict": "first"
+ },
+ {
+  "first": "Hoods now Hoo",
+  "second": "",
+  "correct": "Hoods now Hoo",
+  "verdict": "equivalent",
+  "note": "note written at the right between two entries; placed differently"
+ },
+ {
+  "first": "",
+  "second": "Hoods now Hoo",
+  "correct": "Hoods now Hoo",
+  "verdict": "equivalent",
+  "note": "same note"
+ },
+ {
+  "first": "d",
+  "second": "",
+  "correct": "d",
+  "verdict": "first",
+  "note": "superscript d: 'happend' (no apostrophe; tx changed from happen'd)"
+ },
+ {
+  "first": "",
+  "second": "&",
+  "correct": "",
+  "verdict": "first",
+  "note": "a pen stroke with ink spatter after Cowell, not an ampersand"
+ },
+ {
+  "first": "2d",
+  "second": "2",
+  "correct": "2d",
+  "verdict": "first",
+  "note": "superscript d over the 2"
+ },
+ {
+  "first": "sd",
+  "second": "and",
+  "correct": "and",
+  "verdict": "second"
+ },
+ {
+  "first": "their",
+  "second": "there",
+  "correct": "their",
+  "verdict": "first",
+  "note": "ends in the same r as 'hair'"
+ },
+ {
+  "first": "&c",
+  "second": "&&c",
+  "correct": "&&c",
+  "verdict": "second",
+  "note": "two ampersand forms before the c"
+ }
+]

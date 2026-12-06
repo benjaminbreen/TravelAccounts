@@ -1,0 +1,51 @@
+{
+  "leaf": 39,
+  "kind": "sea-log",
+  "running_head": "Brig Rob Roy From",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "Wednesday Nov 28th 1821 Pacific Ocean",
+      "date_iso": "1821-11-28",
+      "place_ms": "Pacific Ocean",
+      "courses": ["N W"],
+      "winds": ["N E", "Variable", "E N E"],
+      "margin": "118",
+      "text": "Commences with light breezes from the\nN E and pleasant\nAt 11 P M Set the Spencer\nPleasant through the Night\nEnds moderate breezes and warm pleasant\nweather\n165[?] ds Out Obs Lat 22.38",
+      "lat_ms": "Obs Lat 22.38",
+      "lon_ms": "",
+      "lat": -22.6333,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Thursday Nov 29th 1821",
+      "date_iso": "1821-11-29",
+      "place_ms": "Pacific Ocean",
+      "courses": ["N W by W", "N W", "N W by W"],
+      "winds": ["N E by N", "E N E"],
+      "margin": "86[?]",
+      "text": "Commences with Light breezes and\npleasant all drawing sail out\nMiddle part light airs and rain\nEnds Light breezes and cloudy\n106 ds out\nNo Obs Lat\nLong ~~Obs~~[?] at 4 P M by Obs dis\nof Sun & Moon -- 95.35 1/2 West\nthis day we had for ^Breakfast^ ~~Break fast~~ what I never saw cook before\nbut as the Capt said they were very nice I can have no doubt they were\nthis day according to the custom of our Country was observed\n~~but~~[?] a day of Thanksgiving (the religious ceremonies excepted)\nby the officers of the Brig Rob Roy we Breakfasted on\nand Dined on Fresh pork and Turtle Soup ^after which the^ drank health\nof our absent friends & Drown'd our sorrows ^in potent Libations of Wine^ forgave our enemies\nforgot our friends and",
+      "lat_ms": "No Obs Lat",
+      "lon_ms": "95.35 1/2 West",
+      "lat": null,
+      "lon": -95.5917
+    },
+    {
+      "continued": false,
+      "date_ms": "",
+      "date_iso": "1821-11-30",
+      "place_ms": "Pacific Ocean",
+      "courses": ["N W by W", "N W"],
+      "winds": ["N E", "East", "S E", "E N E"],
+      "margin": "124[?]",
+      "text": "Begins with light Variable breezes and Cloudy\nAt 1/2 past 1 Am Set Larboard Steeringsail and furl'd\nthe Trysail At 6 took in Studdingsail and Set the Spencer\nTrysail[?] Ends with fine Breezes and pleasant\nall sail set\n107 ds. Out Obs Lat 20.06 S",
+      "lat_ms": "Obs Lat 20.06 S",
+      "lon_ms": "",
+      "lat": -20.1,
+      "lon": null
+    }
+  ],
+  "uncertain": "The third day has no date heading; the Thanksgiving note of the 29th runs down into its space and a ruled line separates it from the remarks. Dated 30 Nov by sequence. The first day's 'days out' figure looks like 165 but the following days read 106 and 107, so 105 is probably meant. Wednesday latitude has no hemisphere written (south by context). The Thanksgiving passage is small, crowded and partly interlined: what was eaten for breakfast is not named ('we Breakfasted on' is left without an object); 'after which the' and 'in potent Libations of Wine' are interlineations and the exact order is my reading; the first word of the fourth line is struck or overwritten ('but' / 'as'). Pencil distance figures are faint: 118, then a figure like 86, then about 124. A course 'N W by W' with a stroke under it sits at the head of the third day and may be partly cancelled. 'Trysail' at the start of the fourth remarks line of the last day is doubtful.",
+  "summary": "Rob Roy in the Pacific, 105 to 107 days out, steering north-west in light north-east and easterly winds from 22.38 S to 20.06 S; longitude by lunar distance 95.35 1/2 West on 29 Nov. The 29th is kept as Thanksgiving by the brig's officers, with fresh pork and turtle soup and healths drunk to absent friends."
+}

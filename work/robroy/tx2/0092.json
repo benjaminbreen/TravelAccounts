@@ -1,0 +1,86 @@
+{
+  "leaf": 92,
+  "kind": "journal",
+  "running_head": "of N West America 1822",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "",
+      "date_iso": null,
+      "place_ms": "",
+      "text": "and a favorable Squall struck up and sent us pretty well ahead\npassed the ~~Island~~ ^(in the Entrance of the Straits) Larboard side of the\nIsland^ in 22, 11. & 10 fathoms water, after passing the Island took fresh breeses\nfrom the N West^d^ & S West^d^. after passing the Island met the tides which runs\ntremendously and with a 10 Nott breese could hardly stem it at 1/2 past 8\ncame to Anchor in 19 fathoms abrest of a hill that resembles a Sugar Loaf\npayed out 70 fathoms cable, the Hamilton parted her Cable and lost her\nsmall Bower ~~an~~ anchor. fired several guns to let the natives know of our\narrival",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "9 June 1822",
+      "date_iso": "1822-06-09",
+      "place_ms": "Stickene",
+      "text": "Commences with rain & fog this morning fired 2\nGuns which was answered by a vessell round a point. to the North of\nus soon after a Canoe came to us and informed us the Vessell was the\nOwhyhee Capt Grimes and ^he^ came here through the N W passage from\nHenigar; - Ends pleasant but Cool a few natives on board and but\nlittle trade",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "10th",
+      "date_iso": "1822-06-10",
+      "place_ms": "Stickene",
+      "text": "Begins Pleasant and Calm a number of natives on board\nand some trade at about 4 Ok the Owhyhee hove round the point\nbut being becalmed the Hamilton & ourselves sent two Boats and towed her\nin; and at about 12 at night she came to anchor; Mr Hogsworth died at\nNorth Island a few days sence",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "11th",
+      "date_iso": "1822-06-11",
+      "place_ms": "Stickene",
+      "text": "Commences pleasant wind S. W. a good many skins along side\nbut little trade at 5 Ok the Owhyhee hove up and beat out of the\nHarbour into the N W passage to Henegar the warmest day we have had this\nseason ~~employ~~[?] Crew painting the Vessell",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "12th",
+      "date_iso": "1822-06-12",
+      "place_ms": "Stickene",
+      "text": "Begins with heavy rain and fog wind S. E. but few Indians on\nboard and Shakes, the Chief but little trade in fur; 4 prime\nends rainy and cool",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "13",
+      "date_iso": "1822-06-13",
+      "place_ms": "Stickene",
+      "text": "Commences with heavy rain & rain and the usual Wind ie S E\nbut few Indians on board and but little trade, at this place we have\npurchased 20 Blk Skins the Ship 30. Grimes purchased 40 in all 90. Ends clear and\nrather Cool Shakes on board",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "14th",
+      "date_iso": "1822-06-14",
+      "place_ms": "Stickene",
+      "text": "Begins as usual with rain & fog but few natives on board\nand but ~~little~~ trade sold Shakes our Whale Boat for 14 prime\nSkins. Course up the Straits and after ~~passing~~ Entering the passage to\nStickene North ~~this pla~~[?] this place is called by Vancouver ^Island^\nbut there is a passage through it and ~~to~~ at the Northern part is Stickene\nthe Tide at this place runs tremendously",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "Right-hand page; top entry continues from the previous leaf (probably 8 June 1822). In line 2 'Island' is struck and a parenthesis plus 'Larboard side of the Island' inserted. 'Henigar' in the 9th entry and 'Henegar' in the 11th are the same place, spelled as seen but letters uncertain. 'Mr Hogsworth' doubtful (could be 'Hoysworth'/'Hagsworth'). Struck word before 'Crew painting' unclear. 13th: 'Blk Skins' abbreviation doubtful; numbers 20, 30, 40, 90 as written. 14th: ink blots over 'rain'; several struck words; the name Vancouver gave the place is not written, only 'Island' added above the line end. Ditto-like marks (\") sit on each ruled divider between entries. Long s rendered as ss.",
+  "summary": "June 1822 at Stickene: the Rob Roy and the Hamilton come through the strait entrance against a strong tide and anchor off a sugar-loaf hill, the Hamilton losing her small bower anchor. The Owhyhee (Capt Grimes) arrives from Henigar by the N W passage and leaves again on the 11th; news that Mr Hogsworth died at North Island. Trade is slight; the chief Shakes is on board and buys the whale boat for 14 prime skins."
+}

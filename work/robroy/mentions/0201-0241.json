@@ -1,0 +1,609 @@
+[
+ {
+  "type": "person",
+  "key": "harris",
+  "forms": [
+   "Jas Harris",
+   "Capt Harris",
+   "Harris master",
+   "Capt H",
+   "James"
+  ],
+  "leaves": [
+   202,
+   207,
+   208,
+   210,
+   213,
+   240
+  ],
+  "what": "Capt James Harris, master of the brig Lascar on the passage from Canton to Rio de Janeiro and Boston; named in the running heads (202, 207, 208). The writer calls him 'the commander of the Man of war Brig Lascar' (210) and records that 'the Capt' gave him a Spruce Beaver hat after he lost his own overboard (213). Memoranda of hat bets with him on the Lascar's passage and her detention at Rio (240)."
+ },
+ {
+  "type": "person",
+  "key": "martain",
+  "forms": [
+   "Capn Martain"
+  ],
+  "leaves": [
+   240
+  ],
+  "what": "Pencil draft of cruising instructions: no furs are to be bought on the Southern Station, 'to annul the agreement heretofore made with Capn Martain' (240)."
+ },
+ {
+  "type": "person",
+  "key": "hing",
+  "forms": [
+   "Hing's"
+  ],
+  "leaves": [
+   238
+  ],
+  "what": "'Mr Hing's[?]' put freight to the amount of $25,000 on board the Sultan, which had been received from the Lascar (238). The name is a doubtful reading."
+ },
+ {
+  "type": "ship",
+  "key": "lascar",
+  "forms": [
+   "LASCAR",
+   "Lascar"
+  ],
+  "leaves": [
+   201,
+   203,
+   205,
+   207,
+   209,
+   210,
+   211,
+   213,
+   215,
+   217,
+   221,
+   225,
+   227,
+   229,
+   235,
+   238,
+   240
+  ],
+  "what": "Brig, James Harris master, in which the writer goes home from Canton to Rio de Janeiro (arrives 16 June 1825, 219) and on to Boston, making Cape Cod 28 August 1825 (230). Jokingly called a 'Man of war Brig' mounting 6 iron guns and 8 quakers (210, 212). Canton to Rio 11138 miles (219, 235); her passage from the Sandwich Islands 31 days, a year at the Islands, expenses given (238); hat bets on her passage (240)."
+ },
+ {
+  "type": "ship",
+  "key": "mentor",
+  "forms": [
+   "Mentor"
+  ],
+  "leaves": [
+   235,
+   238,
+   239,
+   240
+  ],
+  "what": "Ship in which the writer went from the Islands to Canton, 5400 miles (235); her passage from the Sandwich Islands 35 days against the Lascar's 31 (238). Lunar observation taken on board her 17 April 1823 in lat 56.15 (239). Bet that the Lascar would be home before her (240)."
+ },
+ {
+  "type": "ship",
+  "key": "rob-roy",
+  "forms": [
+   "Rob Roy"
+  ],
+  "leaves": [
+   235,
+   239
+  ],
+  "what": "Brig; distance by log from Boston to the Sandwich Islands in her 16678 miles (235). Heading 'Lunar Observations Brig Rob Roy' (239)."
+ },
+ {
+  "type": "ship",
+  "key": "sultan",
+  "forms": [
+   "Sultan"
+  ],
+  "leaves": [
+   238
+  ],
+  "what": "Freight worth $25,000, received from the Lascar, was put on board the Sultan (238)."
+ },
+ {
+  "type": "ship",
+  "key": "champion",
+  "forms": [
+   "Champions"
+  ],
+  "leaves": [
+   238
+  ],
+  "what": "Vessel named only in a note of expenses at the Islands: 'Champions 5500 in 8 months' against the Lascar's 5000 in a year (238)."
+ },
+ {
+  "type": "ship",
+  "key": "hannibal",
+  "forms": [
+   "Hannabal"
+  ],
+  "leaves": [
+   229
+  ],
+  "what": "Brig Hannabal from Bath, 9 days out, bound for St Thomas; spoken 17 August 1825 in lat 34.30 N (229)."
+ },
+ {
+  "type": "place",
+  "key": "canton",
+  "forms": [
+   "Canton"
+  ],
+  "leaves": [
+   201,
+   206,
+   208,
+   209,
+   210,
+   211,
+   213,
+   215,
+   217,
+   219,
+   226,
+   235
+  ],
+  "what": "Port of departure of the Lascar, named in the running heads throughout. Whole distance from Canton 7344 miles on 9 May (210) and 11138 miles to Rio (219, 235); the Mentor's run from the Islands to Canton 5400 miles (235)."
+ },
+ {
+  "type": "place",
+  "key": "rio-de-janeiro",
+  "forms": [
+   "Rio de Janeiro",
+   "Rio Janeiro",
+   "de Janeiro",
+   "Janeiro",
+   "Rio"
+  ],
+  "leaves": [
+   201,
+   202,
+   204,
+   206,
+   208,
+   210,
+   212,
+   214,
+   216,
+   218,
+   219,
+   220,
+   221,
+   223,
+   226,
+   227,
+   229,
+   230,
+   235,
+   240
+  ],
+  "what": "Destination of the first leg, named in the running heads. Arrives off the harbour 15-16 June 1825, is hailed from the fourth fort, boarded by three boats, guarded and sealed up (219-220). Sails 12 July after more than twenty days' detention under new custom house regulations; the writer calls it the worst place he was ever in (220). Bets on the length of the detention (240); distance table (235)."
+ },
+ {
+  "type": "place",
+  "key": "boston",
+  "forms": [
+   "Boston"
+  ],
+  "leaves": [
+   206,
+   210,
+   222,
+   224,
+   228,
+   230,
+   235
+  ],
+  "what": "Home port and final destination, in the running heads from 206. '37[?] to Boston' (222); distance table from Boston (235). Possibly also in the doubtful end of the 9 May entry (210)."
+ },
+ {
+  "type": "place",
+  "key": "pacific-ocean",
+  "forms": [
+   "Pacific Ocean",
+   "Pacific"
+  ],
+  "leaves": [
+   201
+  ],
+  "what": "Written in the running head of 201 although the positions are in the Indian Ocean."
+ },
+ {
+  "type": "place",
+  "key": "south-atlantic-ocean",
+  "forms": [
+   "South Atlantic Ocean"
+  ],
+  "leaves": [
+   214
+  ],
+  "what": "Running head (214); 'South ... Atlantic' is also written either side of the date on 217 and 'North ... Atlantic' on 224 (date lines, not in the text)."
+ },
+ {
+  "type": "place",
+  "key": "africa",
+  "forms": [
+   "African coast"
+  ],
+  "leaves": [
+   206,
+   207,
+   209
+  ],
+  "what": "Supposing themselves near the African coast, jibe ship 30 April (206); make the coast 1 May (207), later judged a mistake (208); a long extent of the coast in sight 6 May (209)."
+ },
+ {
+  "type": "place",
+  "key": "algoa-bay",
+  "forms": [
+   "Algoa Bay",
+   "Algoa"
+  ],
+  "leaves": [
+   207,
+   208
+  ],
+  "what": "Land seen 1 May supposed to be near Algoa Bay (207, name split over a line break); land made on 5 May again supposed to be Algoa Bay, the vessel being 3 1/2 degrees east of her reckoning (208)."
+ },
+ {
+  "type": "place",
+  "key": "madagascar",
+  "forms": [
+   "Madagascar"
+  ],
+  "leaves": [
+   208
+  ],
+  "what": "A strong current setting to the eastward 'since passing Madagascar' has put the brig 3 1/2 degrees astern (208)."
+ },
+ {
+  "type": "place",
+  "key": "cape-flyaway",
+  "forms": [
+   "Cape Flyaway"
+  ],
+  "leaves": [
+   208
+  ],
+  "what": "Sailors' name for imaginary land: the coast they thought they saw on 1 May is put down as 'Cape Flyaway' (208). Not a real place."
+ },
+ {
+  "type": "place",
+  "key": "cape-of-good-hope",
+  "forms": [
+   "the cape"
+  ],
+  "leaves": [
+   210
+  ],
+  "what": "A sail supposed to be an English ship 'bound round the cape', 9 May 1825 in 35.44 S 19.23 E (210). The Cape is not otherwise named."
+ },
+ {
+  "type": "place",
+  "key": "java-head",
+  "forms": [
+   "Java head"
+  ],
+  "leaves": [
+   210
+  ],
+  "what": "From Java head 39 days out and 5292 miles, 136 miles a day (210)."
+ },
+ {
+  "type": "place",
+  "key": "sugar-loaf",
+  "forms": [
+   "Loaf"
+  ],
+  "leaves": [
+   220
+  ],
+  "what": "Leaving Rio 12 July, the wind dies away abreast '[illegible] Loaf[?]' and the brig runs foul of another ship (220). Presumably the Sugar Loaf; the first word is illegible."
+ },
+ {
+  "type": "place",
+  "key": "palace-square-rio",
+  "forms": [
+   "palace square"
+  ],
+  "leaves": [
+   220
+  ],
+  "what": "Square at Rio where the writer finds himself on the third day after being left by the guards; thronged with people, and a stench (220)."
+ },
+ {
+  "type": "place",
+  "key": "bath",
+  "forms": [
+   "Bath"
+  ],
+  "leaves": [
+   229
+  ],
+  "what": "Port from which the brig Hannabal had sailed 9 days before (229). Presumably Bath, Maine."
+ },
+ {
+  "type": "place",
+  "key": "st-thomas",
+  "forms": [
+   "St Thomas"
+  ],
+  "leaves": [
+   229
+  ],
+  "what": "Destination of the brig Hannabal (229)."
+ },
+ {
+  "type": "place",
+  "key": "north-america",
+  "forms": [
+   "North America"
+  ],
+  "leaves": [
+   230
+  ],
+  "what": "'Made the land of North America', 28 August 1825 (230)."
+ },
+ {
+  "type": "place",
+  "key": "cape-cod",
+  "forms": [
+   "Cape Cod"
+  ],
+  "leaves": [
+   230
+  ],
+  "what": "Landfall 28 August 1825 at 11.30 AM, bearing W by N 1/2 N, 8[?] leagues, 'after a voyage of 4 years & 15[?] dys' (230)."
+ },
+ {
+  "type": "place",
+  "key": "usa",
+  "forms": [
+   "U S A"
+  ],
+  "leaves": [
+   212
+  ],
+  "what": "Written at the foot of the 19 May entry beside a small sketch of a face (212)."
+ },
+ {
+  "type": "place",
+  "key": "sandwich-islands",
+  "forms": [
+   "Sandwich\nIslands",
+   "Sd Islands",
+   "S Islands",
+   "the Islands",
+   "Sdch Isls"
+  ],
+  "leaves": [
+   235,
+   238
+  ],
+  "what": "The Sandwich Islands as a group, in the table of distances: Boston to the Islands 16678 miles, to the N W Coast 2931, back 2732, Islands to Canton 5400 (235). Passages of the Lascar (31 days) and Mentor (35) from the Islands; the Lascar a year there (238)."
+ },
+ {
+  "type": "place",
+  "key": "northwest-coast",
+  "forms": [
+   "Coast of N W America",
+   "N W Coast"
+  ],
+  "leaves": [
+   235
+  ],
+  "what": "In the table of distances: Sandwich Islands to the Coast of N W America 2931 miles, N W Coast back to the Islands 2732 (235)."
+ },
+ {
+  "type": "place",
+  "key": "surat",
+  "forms": [
+   "Surat"
+  ],
+  "leaves": [
+   240
+  ],
+  "what": "Memorandum 'Capt Harris Dr 1 Hat Bet Surat & Bombay' (240); the subject of the bet is not stated."
+ },
+ {
+  "type": "place",
+  "key": "bombay",
+  "forms": [
+   "Bombay"
+  ],
+  "leaves": [
+   240
+  ],
+  "what": "Memorandum 'Capt Harris Dr 1 Hat Bet Surat & Bombay' (240)."
+ },
+ {
+  "type": "place",
+  "key": "greenwich",
+  "forms": [
+   "Greenwch"
+  ],
+  "leaves": [
+   240
+  ],
+  "what": "Time 'at Greenwch' in a longitude calculation giving 171.32 East (240)."
+ },
+ {
+  "type": "place",
+  "key": "neacoon",
+  "forms": [
+   "_Nou_",
+   "Roon"
+  ],
+  "leaves": [
+   240
+  ],
+  "what": "Pencil draft of cruising instructions: 'the first cruise, to cruise along Nou[?] Roon[?] to Skitig[?] and Kigarnee' (240). Both words are doubtful readings; assigned to Neacoon as the nearest known name, but it may be another place."
+ },
+ {
+  "type": "place",
+  "key": "skidegate",
+  "forms": [
+   "Skitig"
+  ],
+  "leaves": [
+   240
+  ],
+  "what": "Doubtful reading 'Skitig[?]' in the pencil cruising instructions, between Nou Roon and Kigarnee (240). Probably Skidegate, not certain."
+ },
+ {
+  "type": "place",
+  "key": "kaigani",
+  "forms": [
+   "Kigarnee"
+  ],
+  "leaves": [
+   240
+  ],
+  "what": "In the pencil cruising instructions the first cruise runs to Kigarnee; on arrival at 'the latter port' (or at Tumgass, added above the line) the cruise is considered up (240)."
+ },
+ {
+  "type": "place",
+  "key": "tongass",
+  "forms": [
+   "Tumgass"
+  ],
+  "leaves": [
+   240
+  ],
+  "what": "'or at Tumgass[?]' interlined in the pencil cruising instructions as an alternative end of the first cruise (240)."
+ },
+ {
+  "type": "place",
+  "key": "southern-station",
+  "forms": [
+   "Southern Station"
+  ],
+  "leaves": [
+   240
+  ],
+  "what": "Cruising ground on the coast: 'you are to buy no furs on the Southern Station', to annul the agreement with Capn Martain (240). Not further defined."
+ },
+ {
+  "type": "people",
+  "key": "english",
+  "forms": [
+   "english",
+   "English"
+  ],
+  "leaves": [
+   202,
+   210,
+   227
+  ],
+  "what": "The passenger is learning english (202); a sail supposed to be an english ship bound round the cape (210); an English Bark seen 12 August (227)."
+ },
+ {
+  "type": "people",
+  "key": "french",
+  "forms": [
+   "french"
+  ],
+  "leaves": [
+   219
+  ],
+  "what": "A brig met off Rio 15 June hoists 'french collors' (219)."
+ },
+ {
+  "type": "word",
+  "key": "quakers",
+  "forms": [
+   "quakers"
+  ],
+  "leaves": [
+   210
+  ],
+  "what": "Sham wooden guns: the Lascar is jokingly described as a man of war brig 'mounting 6 Iron guns & 8 quakers' (210)."
+ },
+ {
+  "type": "word",
+  "key": "flogging-the-monkey",
+  "forms": [
+   "flogging the monkey"
+  ],
+  "leaves": [
+   202
+  ],
+  "what": "Sailors' phrase for idling: the passenger learning english, 'the rest employed flogging the monkey[?] & spining long yarns' (202). Reading marked doubtful."
+ },
+ {
+  "type": "goods",
+  "key": "beaver-hat",
+  "forms": [
+   "Spruce Beaver",
+   "Beaver Hat",
+   "Hats",
+   "Hat"
+  ],
+  "leaves": [
+   213,
+   240
+  ],
+  "what": "The Capt gives the writer 'a very nice Spruce Beaver' after his hat goes overboard (213). Hats are the stakes in bets with Capt Harris: 1 hat, 2 hats at $7 each, one Beaver Hat (240)."
+ },
+ {
+  "type": "goods",
+  "key": "white-cordial",
+  "forms": [
+   "White cordial"
+  ],
+  "leaves": [
+   214
+  ],
+  "what": "'White cordial[?] in demand', 24 May 1825 (214). Doubtful reading; a drink on board, not trade goods."
+ },
+ {
+  "type": "goods",
+  "key": "furs",
+  "forms": [
+   "furs"
+  ],
+  "leaves": [
+   240
+  ],
+  "what": "'You are to buy no furs on the Southern Station' (240)."
+ },
+ {
+  "type": "goods",
+  "key": "salt-provisions",
+  "forms": [
+   "Salt provisions"
+  ],
+  "leaves": [
+   238
+  ],
+  "what": "Included in the Lascar's expenses at the Islands, with bread, $4500 (238)."
+ },
+ {
+  "type": "goods",
+  "key": "bread",
+  "forms": [
+   "Bread"
+  ],
+  "leaves": [
+   238
+  ],
+  "what": "Included with salt provisions in the Lascar's expenses, $4500 (238)."
+ },
+ {
+  "type": "goods",
+  "key": "freight",
+  "forms": [
+   "Freight"
+  ],
+  "leaves": [
+   220,
+   238
+  ],
+  "what": "Freight to the amount of $25,000 put on board the Sultan, received from the Lascar (238). 'Our freighter & passenger' at Rio is praised but not named (220)."
+ }
+]

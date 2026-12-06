@@ -1,0 +1,20 @@
+{
+  "leaf": 77,
+  "kind": "notes",
+  "running_head": "",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "",
+      "date_iso": null,
+      "place_ms": "",
+      "text": "Variation of the Compass | Latt 53°. 18' North | Vars 21° 17' East\n | 55. 15 – | 25 18 –\n | 56. 20 | 26. 27\n | 47 or | 18° East\n | 37. or | 15 \"\n | 33 or | 11 \" | near shore\nVancouver",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "A short table at the top right; the rest of the page is blank. The first three rows give latitude and variation in two columns; the last three rows give a latitude followed by a small word read as 'or' (possibly 'on' or a ditto mark) and the variation in a middle column. 'Vancouver' is written at the right, level with the 37 row, and 'near shore' level with the 33 row. In the second row the variation reads '25 18' with a stroke between the figures. The latitudes are reference values, not the ship's position, so lat is left null.",
+  "summary": "A small table of the variation of the compass at different latitudes on the coast (53.18 N to 56.20 N, and 47, 37 and 33), the latter values marked as from Vancouver and near shore."
+}

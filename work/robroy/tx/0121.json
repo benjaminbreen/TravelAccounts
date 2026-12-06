@@ -1,0 +1,42 @@
+{
+  "leaf": 121,
+  "kind": "journal",
+  "running_head": "1823 Journal on board the Brig Rob Roy",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "Feby 19th",
+      "date_iso": "1823-02-19",
+      "place_ms": "Kigarnee",
+      "text": "Begins calm which continues (in the harbour) all day\na good many Indians on board and some trade Cogwett[?]\npaid his debts. & Douglass got drunk & fell over board\nends a thick fog & rain Wind[?] High[?]",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "20th 21th",
+      "date_iso": "1823-02-20",
+      "place_ms": "Kigarnee",
+      "text": "20th light breezes from the S.W. with light\nshowers of rain some trade in fur 11 Blacks[?] 21th\nlight & variable winds a thick fog outside &\nshowers of rain a number of natives on board\n& a little trade in fur ends calm with fog & rain",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "22d",
+      "date_iso": "1823-02-22",
+      "place_ms": "Kigarnee",
+      "text": "The past night calm untill ~~tow~~ 2 OC from this time\nto morning stiff breezes in squalls with heavy rain\nAt about 4 OC found the vessel had struck adrift\n& drifted across the harbour without the watch knowing\nit & her stern in 2½[?] fms water on a reef of rocks on\nthe North^n^ side of the harbour. sent down top Gallant yards\n& bent on a warp out. the hawser & carried on the\nopposite shore after having got out the pinace (as our boats\nare ^to^ small with a hawser in cannot pull but 2 ~~oars~~[?] ~~[illegible]~~ oars)\nto give them a pull after some dificulty got the hawser\nfast on shore. while this was doing the brig swung\nand struck on the reef twice or three times. ~~but~~[?] did\nnot fasten hove in the cable & up anchor & warped her over\nas to the other side to near her former anchorage. luckily for\nus the time we were warping her over the wind died away\nfor had it breezed up & our warp parted we must have\ngone for it as we have not a boat in the vessel that would\nhave carried out an anchor & chain cable & to let go a second\nanchor was of no use as her stern was already on the reef\n& it shewed itself about an hour afterwards  N B not an anchor\nin the vessel over 13 cwt & but one hemp hawser. all day very heavy\nrain with fog & stiff ~~br~~ squalls from the SW but few natives\non board & no trade  ends the same. the natives say Clark[?]\nalmost went on shore here with 3 Anchor ahead — he left\nhere the day after we arrived",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "A small mark or short word is written above 'Roy' in the running head, not read. Feb 19: the name read 'Cogwett' is doubtful, and the last two words ('Wind High') are doubtful. Feb 20: '11 Blacks' doubtful (a count of skins). The 20th and 21st share one entry; date_iso gives the first day. Feb 22: depth '2½' may be another fraction; two struck words before 'oars'; a struck word before 'did not fasten'; 'Clark' doubtful. Several lines in this entry run on awkwardly ('luckily for / us ... for had it'), copied as written.",
+  "summary": "At Kigarnee, 19 to 22 February 1823: calm and fog, some fur trade, Douglass falls overboard drunk. In the early hours of the 22nd the brig drags across the harbour and her stern strikes a reef on the northern side; the crew warp her back to near her former anchorage. The natives report that Clark nearly went ashore here too."
+}

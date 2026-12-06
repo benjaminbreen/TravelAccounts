@@ -1,0 +1,51 @@
+{
+  "leaf": 206,
+  "kind": "sea-log",
+  "running_head": "from Canton to Boston in Rio Janeiro",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "Thursday Ap 28th",
+      "date_iso": "1825-04-28",
+      "place_ms": "",
+      "courses": ["W 1/2 N", "W by N"],
+      "winds": [],
+      "margin": "",
+      "text": "Begins with a fresh breeze from the S S W &\npleasant At 3 P M the Mate struck a porpoise & I having\nsomething to do with it stepped very carelessly into the Coil\nof the rope which fetched a round turn round my leg & came\nvery near breaking it. Midnight wind veerd round to\nthe Eastd & fresh breezes. ends the same\nDis 182 [?] Var 25° W Obs Latt 30.44\nCourse W 1/2 N & W by N\n35 08 Long",
+      "lat_ms": "Obs Latt 30.44",
+      "lon_ms": "35 08 Long",
+      "lat": -30.7333,
+      "lon": 35.1333
+    },
+    {
+      "continued": false,
+      "date_ms": "Friday 29 Ap",
+      "date_iso": "1825-04-29",
+      "place_ms": "",
+      "courses": ["W N W"],
+      "winds": [],
+      "margin": "",
+      "text": "Commences strong breezes from E & cloudy\nat 8 took in T. G. Stunsails during the night fresh breezes\nmiddle part lightning in the North Ends brisk breezes from ENE\n& Cloudy & hazy in the Westward\nObs Latt 30 56 S\nCourse W N W no currant as yet\nDis 190 Miles pr Log Long 31.29 E\n5\n31 34\nVar 2 1/2 points Westerly",
+      "lat_ms": "Obs Latt 30 56 S",
+      "lon_ms": "Long 31.29 E",
+      "lat": -30.9333,
+      "lon": 31.4833
+    },
+    {
+      "continued": false,
+      "date_ms": "Saturday 30 Ap",
+      "date_iso": "1825-04-30",
+      "place_ms": "",
+      "courses": ["W N W", "S W by W"],
+      "winds": [],
+      "margin": "",
+      "text": "A fresh gale from E N E & cloudy under a press of sail\nat sun down thick & hazy & supposing ourselves near the\nAfrican coast jibed Ship to the south of West during\nthe night fresh gales & a rough tumbling sea\nlatter part cloudy & Wind the same Obs Latt. 32.52\nLong 29. ~~40~~ ^17^ E\nDis 191 Miles\nCourse to 6 W N W\nremainder S W by W\nVar 2 1/2 points\n13 Miles S W Current",
+      "lat_ms": "Obs Latt. 32.52",
+      "lon_ms": "Long 29. ~~40~~ ^17^ E",
+      "lat": -32.8667,
+      "lon": 29.2833
+    }
+  ],
+  "uncertain": "Prose log with no ruled course and wind columns; courses are taken from the 'Course' lines in the text. In the Thursday entry a small mark or symbol stands between 'Dis 182' and 'Var 25° W'. Latitudes for Thursday and Saturday have no hemisphere written; taken as South from Friday's '30 56 S' and the position off south-east Africa; Thursday's longitude has no hemisphere written, taken as East. Friday's longitude: '31.29 E' with a small '5' written beneath the 29 and '31 34' under a rule (29 + 5 = 34, a correction); the value as first written is used for the decimal. Saturday's longitude minutes: '40' struck out and '17' written above. Fractions in 'W 1/2 N' and '2 1/2 points' are the usual fraction sign. Brown stain in the centre of the page does not affect the text. Year taken as 1825 from context.",
+  "summary": "Brig Lascar homeward from Canton, running west toward the south-east coast of Africa, 28-30 April 1825. The writer steps into the coil of the line when the mate strikes a porpoise and nearly breaks his leg; fresh easterly breezes and gales, the ship jibed to the south of west on supposing the African coast near."
+}

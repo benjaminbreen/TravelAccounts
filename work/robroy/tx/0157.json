@@ -1,0 +1,53 @@
+{
+  "leaf": 157,
+  "kind": "journal",
+  "running_head": "1824 JOURNAL ON BOARD THE BRIG. ROB",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "Wednesday June 23",
+      "date_iso": "1824-06-23",
+      "place_ms": "Stickene",
+      "text": "Staying or backing astern; however we got off & this\nmorning at 9 Oc came to anchor in the Place where we\nlay with the Hamilton two years since\nBut few natives along side but plenty of them at the village\n& a good many ChilKatt[?] amoung them",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Sunday June 27th & 28th",
+      "date_iso": "1824-06-27",
+      "place_ms": "Duke of Clarences Straits Sea",
+      "text": "During the time we have laid here nothing has occured of importance\nor that will do as Capt Davis says, for a Log Book insertion.\nWe have bought about 50[?] Blacks Skins & some Ld furs, the natives we\nfound more peacable than we expected, & at 3 Oc this, after noon\ngot under weigh with a fresh breeze from the S.W. which soon\nhowever died away and we were all night & untill 9 Oc this morning\npulling at the sweeps to keep her off shore as the tide set runs\nvery strong & in every direction, & at 9 Oc this morning we had\nnot got 5 Miles from our anchorage to day we have been more\nfortunate as we have had a little wind although it has been ahead\n& we have worked down through the S Western passage (not explored\nby Vancouver) so as to bring Pt Herrington at 9 Oc to bear E.S.E\nabout 5 miles distant ends light breezes from the S.W. & cloudy",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "to July 1st ~~Monday~~ Thursday",
+      "date_iso": "1824-07-01",
+      "place_ms": "Duke of Clarences Straits Sea",
+      "text": "The night of the 28 we worked down about 15 miles below\nPt Herrington but the 29 was calm & we made but little head\nway at 6 Oc however we took the wind @ S.E. & moderate\nthe 30th the wind still @ S.E. which continued through the day\n& we worked down to about 10 Miles of pt Grindall at 5 this morning\nit came on to rain & with a thick fog & stiff breezes, at\n12 Oc finding we gained nothing and it began to blow heavy\nreefd topsails & fore sail & bore away up the Straits and at 4 Oc\nCame to Anchor in a place I think they call it 5 fathom Hole\nthe entrance to this place is between two ledges of rocks the one on\nthe Larboard hand (entering) is covered at high water but will\nwhelm so as to be seen the Starboard one is never entirely covd\nthe distance between these rocks is about a cables length\nif high water Keep the Starboard one best on board ¼ hawsers length\n& run in when past them haul up S E & let go your anchor where you\nplease 14 fms good bottom where we lay.\nThere is nothing for a mark for this place only the point above the\nharbour has a bunch of trees on it which at a distance makes it\nappear like an Island and abrest the Entrance there are two high\ndry trees trimmed up",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "to 4th",
+      "date_iso": "1824-07-03",
+      "place_ms": "Duke of Clarences Straits Sea",
+      "text": "These two days has been a hard gale from S.E. & heavy rain\n& fog not a solitary Indian to be seen",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "Offset stain across the upper centre. The first entry continues the 22 June entry from the previous leaf; the margin beside it reads 'Stickene / Wednesday June 23'. The margin then reads 'Duke of Clarences Straits', 'Sunday June 27th & 28th', and lower 'Sea', all beside the second entry. 'ChilKatt' doubtful in its middle letters. The skin count ('50', possibly 60) is in the stain. 'Ld furs' (land furs) as abbreviated. 'Pt Herrington' is spelled with e. 'entirely' may have a stroke through it. The last margin date reads 'to 4th' and covers 2-3 July (the next leaf opens with 4 July); date_iso set to the 3rd. A diagonal pen stroke crosses the rule above the last entry.",
+  "summary": "23 June to 3 July 1824: the Rob Roy anchors at Stickene where she lay with the Hamilton two years before; many Chilkat people are at the village and about 50 black skins and some land furs are bought. From 27 June she works down Clarence Strait by a south-western passage not explored by Vancouver, past Point Harrington toward Point Grindall, and on 1 July runs back from a gale into a place the writer calls 5 fathom Hole, for which he gives sailing directions."
+}

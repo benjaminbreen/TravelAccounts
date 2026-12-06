@@ -1,0 +1,51 @@
+{
+  "leaf": 163,
+  "kind": "sea-log",
+  "running_head": "Brig Rob Roy from the coast of North",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "Friday October 8th 1824",
+      "date_iso": "1824-10-08",
+      "place_ms": "",
+      "courses": [],
+      "winds": [],
+      "margin": "",
+      "text": "Commences calm & cloudy at 12. OC weighed anchor\n& towed out of the harbour ^of Tumgarse^ at 1/4 took moderate\nbreeses from the N W.\nAt 6 OC P.M. Point Percy bore pr Compass N E by E\ndistant 1/2 mile",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Oct 9",
+      "date_iso": "1824-10-09",
+      "place_ms": "",
+      "courses": [],
+      "winds": [],
+      "margin": "",
+      "text": "this day moderate & drifting about with\nthe tide all land in sight",
+      "lat_ms": "yesterdays Latt 54.15 N",
+      "lon_ms": "Long 133 15 W",
+      "lat": 54.25,
+      "lon": -133.25
+    },
+    {
+      "continued": false,
+      "date_ms": "Sunday October 10th 1824",
+      "date_iso": "1824-10-10",
+      "place_ms": "",
+      "courses": ["South", "E S E", "W S W", "W by S", "W S W"],
+      "winds": ["East", "South", "South"],
+      "margin": "",
+      "text": "Commences with light breeses from the N E. all\ndrawing sail out.\nAt Meridian the Northern extremity of Queen\nCharlotts Islands bore pr Compass N. E. by E dis 8 M\nfrom which I take my departure\nAfternoon unbent the best Bower cable & got the stream\n^Anchor^ in on deck\nAt 3 P.M jibed Ship\nAt 10 Tacked Ship to the Westward light breeses & foggy\n\nMiddle light & Variable winds & cloudy\n\nEnds moderate breeses from the South &\ncloudy & cool.          yesterdays Latt 54.15 N\n                                  Long 133 15 W\n\nVariation 2 points    Latt D Reckoning .54.01 N\n     East                  Long   do.  134.17 West",
+      "lat_ms": "Latt D Reckoning .54.01 N",
+      "lon_ms": "Long do. 134.17 West",
+      "lat": 54.0167,
+      "lon": -134.2833
+    }
+  ],
+  "uncertain": "The 8 and 9 October entries have ruled columns but no courses or winds entered. The position labelled 'yesterdays Latt 54.15 N Long 133 15 W' is written in the 10 October remarks; it is recorded in the lat/lon fields of the 9 October entry and left in the text of the 10th. 'at 1/4 took moderate breeses' is as written (hour not given). The inserted place name reads Tumgarse (Tongass); final letters could be -se or -ss. A symbol follows the date heading of the 10th (flourish or Sunday sign). Knots column for the 10th totals 48.",
+  "summary": "The Rob Roy tows out of Tumgarse harbour on 8 October 1824 and passes Point Percy, drifts with the tide on the 9th, and on the 10th takes her departure from the northern extremity of the Queen Charlotte Islands, standing to the westward."
+}

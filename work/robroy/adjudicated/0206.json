@@ -1,0 +1,65 @@
+[
+ {
+  "first": "vierd",
+  "second": "veerd",
+  "correct": "veerd",
+  "verdict": "second",
+  "note": "no dot for an i; final d is superscript"
+ },
+ {
+  "first": "Longe",
+  "second": "Long",
+  "correct": "Longd",
+  "verdict": "neither",
+  "note": "Long with a superscript d (same curl as in Eastd, Northd); first read it as e, second left it out"
+ },
+ {
+  "first": "Stearing sails",
+  "second": "Stunsails",
+  "correct": "Stearing sails",
+  "verdict": "first",
+  "note": "has a dotted i and a g before sails; not Stunsails; ea or ee not certain"
+ },
+ {
+  "first": "lightening",
+  "second": "lightning",
+  "correct": "lightening",
+  "verdict": "first",
+  "note": "an e and an n stand between t and -ing"
+ },
+ {
+  "first": "Northd",
+  "second": "North",
+  "correct": "Northd",
+  "verdict": "first",
+  "note": "superscript d, underlined"
+ },
+ {
+  "first": "E N E",
+  "second": "ENE",
+  "correct": "E N E",
+  "verdict": "equivalent",
+  "note": "word division"
+ },
+ {
+  "first": "Longe",
+  "second": "Long",
+  "correct": "Longd",
+  "verdict": "neither",
+  "note": "Long with a superscript d (same curl as in Eastd, Northd); first read it as e, second left it out"
+ },
+ {
+  "first": "",
+  "second": "Long 29 17 E",
+  "correct": "Longd 29 17 E",
+  "verdict": "equivalent",
+  "note": "same text; the readers put the longitude line and the Dis line in different order. Superscript is d, not e"
+ },
+ {
+  "first": "Longe 29 17 E",
+  "second": "",
+  "correct": "Longd 29 17 E",
+  "verdict": "equivalent",
+  "note": "same text, different line order"
+ }
+]

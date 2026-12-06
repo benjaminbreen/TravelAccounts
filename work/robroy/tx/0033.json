@@ -1,0 +1,51 @@
+{
+  "leaf": 33,
+  "kind": "sea-log",
+  "running_head": "Brig Rob Roy Daniel Cross Commander from",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "Saturday Nov 10th 1821",
+      "date_iso": "1821-11-10",
+      "place_ms": "",
+      "courses": ["N by W 1/2 W", "N by W", "N N W", "N W 1/2 N", "N N W", "N W 1/2 W"],
+      "winds": ["W by S"],
+      "margin": "143 [?]",
+      "text": "Commences with fresh breezes and Cloudy\nAt 3 P M took in T. G. Sails and Gib\nAt 4 Single Reefd the Top Sails and furld the Spencer\nAt 11 Set M. T. Gallant Sail\nAt 6 A M Let the Reef out of the M Sail\nand Set the Gib. At 11 Took in the Gib\n87 ds from Boston\nObs Lat 52.59\n+",
+      "lat_ms": "Obs Lat 52.59",
+      "lon_ms": "",
+      "lat": -52.983,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Sunday Nov 11th 1821",
+      "date_iso": "1821-11-11",
+      "place_ms": "",
+      "courses": ["N N W", "N by W", "N N W", "N W", "N W by W", "W N W"],
+      "winds": ["West", "S S W", "South"],
+      "margin": "126",
+      "text": "Begins with a Strong breeze from the Westward\nand Squally At 1 P M Took in F. and M Top\nGallant Sails At 2 Set them\nAt 12 Out all Reefs\nDay light Set F. T. M. Steeringsail and Spencer\nAt 11 A M Set Fore and M Top Gallant\nSteeringsails\nEnds pleasant but Cloudy\n(88 Days from Boston Obs Lat 51.13 S",
+      "lat_ms": "Obs Lat 51.13 S",
+      "lon_ms": "",
+      "lat": -51.217,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Monday Nov 12th 1821",
+      "date_iso": "1821-11-12",
+      "place_ms": "",
+      "courses": ["W N W", "N W by W", "W N W", "W N W 1/2 N", "Calm", "W by N"],
+      "winds": ["S E", "North"],
+      "margin": "105",
+      "text": "Commences with Pleasant breezes and Clear\nPleasant throughout the Night\nEnds Cloudy Obs Lat 50.01 S\n(Memo) The Brig Ann in her Voyage in 1818 to the Coast\nin the Long of about 80° ^79°^ West and Lat 48°.47' & 52'[?] made\n_Breakers and Land_ which was Supposed to be an Island\nand is not ~~la~~ down in the Charts",
+      "lat_ms": "Obs Lat 50.01 S",
+      "lon_ms": "",
+      "lat": -50.017,
+      "lon": null
+    }
+  ],
+  "uncertain": "Margin figures are faint pencil; the first may be '143 P' or '143'. Latitude on 10 Nov has no hemisphere written; south assumed. In the memorandum the latitude figures read '48°.47' & 52'' but the sense of '& 52'' is unclear (perhaps 48.47 to 48.52); '79°' is written above the line after '80°'. A short struck word, apparently 'la' (for 'laid'), before 'down'. A cross (+) is drawn below the 10 Nov entry.",
+  "summary": "The Rob Roy runs north-north-west up the Pacific from 53 to 50 S, 10-12 November 1821, 87-88 days from Boston, in fresh then pleasant weather. A memorandum notes that the brig Ann on her 1818 voyage to the Coast saw breakers and land, supposed an uncharted island, in about 79-80 W and 48.47 S."
+}

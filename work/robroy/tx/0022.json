@@ -1,0 +1,65 @@
+{
+  "leaf": 22,
+  "kind": "sea-log",
+  "running_head": "Boston towards the N W Coast Southern Ocean",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "Sunday Oct 7th 1821",
+      "date_iso": "1821-10-07",
+      "place_ms": "",
+      "courses": ["W S W", "W by S", "W S W", "S S W", "S W 1/2 W"],
+      "winds": ["South"],
+      "margin": "118",
+      "text": "Commences moderate & Cloudy\nAt 5 P M Set the royals & flying Gib\nAt 4 A M Single reef the Top Sails\nand took in the T Gallant Sails\nEnds Stiff Breeses & Cool\n53 ds Out. Lat Obs 30.,09",
+      "lat_ms": "Lat Obs 30.,09",
+      "lon_ms": "",
+      "lat": -30.15,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Monday Oct 8th 1821",
+      "date_iso": "1821-10-08",
+      "place_ms": "",
+      "courses": ["S W by S", "S S W 1/2 S"],
+      "winds": ["South"],
+      "margin": "121",
+      "text": "Commences Stiff breeses from the southward\nand Clear under single reef Topsails & Courses\nAt 8 Set the Gib\nAt 2 A M Let the reefs from the Topsails and\nset the T. G. Sails\nObs Lat 31.33",
+      "lat_ms": "Obs Lat 31.33",
+      "lon_ms": "",
+      "lat": -31.55,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Tuesday Oct. 9th 1821",
+      "date_iso": "1821-10-09",
+      "place_ms": "",
+      "courses": ["S W by S", "S S W", "S W by S"],
+      "winds": ["S E"],
+      "margin": "135 ~~127~~",
+      "text": "This day Begins with a wind from the South\nward and Cloudy\nAt 2 P M set the F T Mast Lower & T G Steeringsails\nAt 9 A M Took in the Royals & flying Gib\nAt 5 Set them again\n55 ds. Out Lat 33.24",
+      "lat_ms": "Lat 33.24",
+      "lon_ms": "",
+      "lat": -33.4,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Wednesday Oct 10th 1821",
+      "date_iso": "1821-10-10",
+      "place_ms": "",
+      "courses": ["S S W"],
+      "winds": ["E S E", "N. E"],
+      "margin": "171",
+      "text": "Begins with a fresh breese and Clear all\ndrawing sail out\nAt 1/4 past 5 P M Spoke the Brig Urchin Capt Chadwick +\non a Whaling Voyage out 15 Months sent letters home\n300 Barrels of oil\nEnds with a fresh breese & pleasant\n56 ds Out Lat Obs 36.08\n+ the Captain said their was a strong current setting\nthe N. W.",
+      "lat_ms": "Lat Obs 36.08",
+      "lon_ms": "",
+      "lat": -36.133,
+      "lon": null
+    }
+  ],
+  "uncertain": "Latitudes have no hemisphere written; south by sequence. Four days on this page. Oct 8 has no days-out note. 'At 8 Set the Gib' on Oct 8 is in fainter ink. On Oct 9 the pencil distance is 135 written above a struck figure (127?), and the order of events (9 A M before 'At 5') is as written. The brig's name was checked on an enlarged crop and reads Urchin, master Chadwick; a cross after Chadwick keys to the note at the foot of the page. '56 ds Out' could be read 51 but is 56 by sequence.",
+  "summary": "Rob Roy works south-south-west from 30.09 S to 36.08 S, 53 to 56 days out, reefing topsails in stiff southerly breezes on 7 and 8 Oct. On 10 Oct they speak the whaling brig Urchin, Capt Chadwick, 15 months out with 300 barrels of oil, and send letters home by her; her captain reports a strong current setting to the N W."
+}

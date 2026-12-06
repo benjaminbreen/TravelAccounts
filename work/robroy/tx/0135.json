@@ -1,0 +1,64 @@
+{
+  "leaf": 135,
+  "kind": "journal",
+  "running_head": "1823 Journal on board the Ship Mentor.",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "June 1th",
+      "date_iso": "1823-06-01",
+      "place_ms": "Clarences\nStraits",
+      "text": "Morning commences calm - abrest of Port Protection. but\nthe ebb tide began to make at 6 AM & at 12 PM[?] we were 5 miles\nbelow it although we had moderate brezes from the North Westd\nduring the fore noon after noon calm untill 3 PM at 1/2 past 3 moderate\nbrezes from the S.E. out Stearing sails & at 5 passed point Baker\n& run up the Eastern straits about 2 Miles & then lost the breze from\n1/2 past 5 untill 9 light & variable brezes & ^the^ ebb tide setting us back\nagain we came too with the Kedge on the Southern shore about 2 M\nfrom pt Baker in 45 fms water. In the morning foggy at 10 Clear saw\nthe Brig on the Northn shore becalmed she kept ahead all day & at 9 PM\nis about 6 miles ahead. this is the 3d time we have been up here\n& we have found it invariably the case that on the ebb tide there is\na breze from the N.W. & on the flood light & variable winds Latt Obs 56.22 N",
+      "lat_ms": "Latt Obs 56.22 N",
+      "lon_ms": "",
+      "lat": 56.3667,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "June 2",
+      "date_iso": "1823-06-02",
+      "place_ms": "Clarences\nStraits",
+      "text": "At 2 AM this morning weighed the Kedge & got under way\nput the Boat Ahead but a day light had made nothing the Brig\nin sight at 9 off pt St Johns at 10 took fresh brezes from the South\n& West set all sail but the wind being baffling in the middle of the day\nit was 1/2 past 6 before we reached point St ~~Jhns~~ Johns & then be calmed\nat 1/2 past 7 light brezes from the [illegible] W made sail but it soon left us\n& we were all night becalmed the Brig came to anchor inside ~~& to the East~~\n& to the East of a small Island to the Eastd of point ~~Howe~~ Howe\n~~to the East~~ of point St Johns is ~~two~~ or three small Islands to the West of\nthem. & between them & the point is good anchorage 14 fms soft bottom\nThe Rock very (much in the way) -in these straits) bears S by W 1/2 W by Com from the\nwestern point of the small Island to the East of point Mitchel",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "3d",
+      "date_iso": "1823-06-03",
+      "place_ms": "Clarences\nStraits",
+      "text": "Morning commences with stiff brezes from the N E & clear during\nthe forenoon plying with short tacks to the East the Brig ahead - at\nnoon the wind light & variable at 4 passed the Brig who was going astern\nwith her sails all full at 1/2 past 4. took fresh Brezes from the S E\nthe Brig astern about 1/4 mile could not get to it after clearing the small\nIsld off point Craig bore away for point Highfield and at 1/2 past 8 came\nto anchor in 17 fms soft bottom between a small Isld & point Highfield\nthe latter bearing south distant 3 Hawsers Length ends fresh brezes from\nthe S.E. (outside) & cloudy the Brig not in sight",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "June 4 to 7\n1823",
+      "date_iso": "1823-06-04",
+      "place_ms": "Stickene",
+      "text": "have been tolerably plesant but showers of rain a number\nof natives along side the vessels & to day some trade in Black\nskins",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "7 to 13th",
+      "date_iso": "1823-06-07",
+      "place_ms": "Stickene",
+      "text": "have been tolerably plesant & warm to day the Indians finish\ned trading ~~boath~~ both vessels have purchased at this place\n80 Black skins after a great deal of trouble as they are more\ndificult to trade with than I have ever known them owing in\na great measure to the high prices given to the south\nends plesant",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "The entry for June 2 is heavily corrected in its last five lines (several struck phrases about the islands east of Point Howe and Point St Johns); the order of the corrections is partly a judgment. One compass letter before 'W' in that entry is unreadable under a stain. In 'June 4 to 7' the 4 is written over another figure. '80 Black skins' could be read '50'. AM/PM are a ligature read from context.",
+  "summary": "On June 1-3, 1823 the Mentor, with the brig Owhyhee ahead, works up Clarence Strait past Port Protection, Point Baker, Point St Johns and Point Craig (Latt Obs 56.22 N on the 1st) and anchors by Point Highfield. At Stickene from June 4 to 13 both vessels buy 80 black skins with much trouble, the Indians being hard to trade with because of high prices given to the south."
+}

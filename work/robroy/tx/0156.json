@@ -1,0 +1,64 @@
+{
+  "leaf": 156,
+  "kind": "journal",
+  "running_head": "on the Coast of N West AMERICA",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "Sunday May 23d & 24th",
+      "date_iso": "1824-05-23",
+      "place_ms": "Coo You",
+      "text": "Commences with stiff breezes from the N West & clear at\n4 Oc in the morning attempted to get under weigh from the\nKedge (there not being room with the Anchor) which we carried out\ntwice but the wind blowing fresh it came home as soon as the anchor\nwas away in the after noon more moderate warped up to the Kedge\nweighed it when she cast the wrong way wore her round with the Jib\n& got sail on her very handsomly & went out at 5 Oc rounded the North\npt of Warrens Isld when the wind became light, and at 8 Oc it came\non fresh from S.E. we beat off the South pt untill 11 Oc. at night when\nit came on thick & we were forced to run up back of the Isld again\nthe 24th commences clear with fresh breezes from S.E. all the Forenoon\nworking down between the Isld and the main. at 12 light breezes from\nthe S.W. at 2 Oc passed the Bluff of Henegar and after a baffling\nugly time came to anchor at 11 Oc in the middle of the Harbour\na row among the crew to night. Hall. & the carpenter the principals",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Tuesday May 25th",
+      "date_iso": "1824-05-25",
+      "place_ms": "Henegar",
+      "text": "Begins fresh breezes from the Eastd with heavy rain at 9 hove up\nthe Anchor & run up to the usual anchorage. another row\namong the crew Carpenter, Scribner[?], Fisher, the principal\nsome natives ashore but no trade",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "June 8th",
+      "date_iso": "1824-06-08",
+      "place_ms": "Clarences Straits",
+      "text": "Since we have been here we have bought about One\nhundred black skins from the different tribes & the weather\nhas been tolerable good at 3 Oc this afternoon got under weigh\nfrom the Kedge with the Wind @ N.W. & fresh breezes which\nsoon carried us out clear of the Bluff during the remainder\nof the afternoon working up between Warrens Isld.\nbut the ebb tide set in & carried us down faster than we came up\nall night tacking ship in the passage every 15 minutes at 4 AM\nflood tide weathered the Isld & took the wind @ S.W.\nrun over to Cooyou without much difficulty & came to\nanchor in 20 fms at 3 Oc no indians here & we see none\nbut expect some Tomorrow",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "June 21th",
+      "date_iso": "1824-06-21",
+      "place_ms": "Coo You Afflecks Canal",
+      "text": "This morning weighed anchor & proceeded out of the\nharbour with light breezes or rather none at all but after getting\nout in the straits had light breezes from the N E. run over to\nWarrens Isld & run two thirds down it but saw no Indians &\nwore ship & beat up again at 6 Oc weathered the Isld & moderate\nbreezes from S. Wd & cloudy course up the straits ends do do",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "22d",
+      "date_iso": "1824-06-22",
+      "place_ms": "Coo You Afflecks Canal",
+      "text": "Begins with light winds from S E & clear Cape Pt Baker bearing N by E dis\n10 Miles at 9 breezes freshens but ebb tide & not making much headway\nat One passed Pt Baker the Wind following us round at 4 passed Pt St Johns\nfrom that to 11 Oc light breezes & calms when we entered the Sound but\nowing to the tide &c could not reach the anchorage & we were all night\nknocking about in the sound. & in the morning came very near getting on shore\nowing to the tide which prevented the Brig from either wearing",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "Offset stain over the centre of the upper half. The 8 June entry runs on into the following day (anchoring at Cooyou) without a new date. In the margin 'Coo You' is written at the foot of the 8 June entry and directly above 'Afflecks Canal June 21th'; both are given as place_ms for the 21st and 22d. 'Scribner' doubtful. The 22d entry breaks off at the foot of the page and continues on the next leaf.",
+  "summary": "23 May to 22 June 1824: the Rob Roy leaves Coo You, works round Warrens Island to Henegar (24-25 May; more rows among the crew, naming Hall, the carpenter, Scribner and Fisher), buys about 100 black skins there, returns to Coo You on 9 June, and on 21-22 June sails up the straits past Point Baker and Point St Johns toward a sound."
+}

@@ -1,0 +1,57 @@
+[
+ {
+  "first": "is it",
+  "second": "",
+  "correct": "is it",
+  "verdict": "neither",
+  "note": "line 1 ends that is (is squeezed in at the edge); line 2 begins it we have, with no second is"
+ },
+ {
+  "first": "2/3 pd",
+  "second": "2 1/2 p ct",
+  "correct": "2½ p ct",
+  "verdict": "second",
+  "note": "2 with the 1/2 sign, then crossed p and ct"
+ },
+ {
+  "first": "eustoch",
+  "second": "eustock",
+  "correct": "eustock",
+  "verdict": "second",
+  "note": "ends ck"
+ },
+ {
+  "first": "wrka",
+  "second": "arka",
+  "correct": "arka",
+  "verdict": "second",
+  "note": "first letter is a"
+ },
+ {
+  "first": "sharwot I yars",
+  "second": "& harwot Iyars",
+  "correct": "",
+  "verdict": "unreadable",
+  "note": "first character before harwot is a small cross-shaped mark (s, t, x or &); Iyars is written as one word"
+ },
+ {
+  "first": "cougeene warner",
+  "second": "cougeine warnew",
+  "correct": "cougeene warner",
+  "verdict": "first",
+  "note": "no dotted i in cougeene; the ending of warner matches that of tier"
+ },
+ {
+  "first": "Owhyhees",
+  "second": "Owhyhee",
+  "correct": "Owhyhees",
+  "verdict": "first"
+ },
+ {
+  "first": "Copack",
+  "second": "Cossack",
+  "correct": "Cossack",
+  "verdict": "second",
+  "note": "the p-like letter is this hand's ss ligature, as in passed"
+ }
+]

@@ -1,0 +1,242 @@
+[
+ {
+  "first": "Southd",
+  "second": "South",
+  "correct": "Southd",
+  "verdict": "first",
+  "note": "superscript d is written"
+ },
+ {
+  "first": "Chucknehoo",
+  "second": "Chucknahoo",
+  "correct": "Chucknehoo",
+  "verdict": "first"
+ },
+ {
+  "first": "to",
+  "second": "",
+  "correct": "to",
+  "verdict": "first",
+  "note": "the strike covers day only"
+ },
+ {
+  "first": "Ok",
+  "second": "OC",
+  "correct": "OC",
+  "verdict": "second"
+ },
+ {
+  "first": "Southd",
+  "second": "South",
+  "correct": "Southd",
+  "verdict": "first",
+  "note": "superscript d is written"
+ },
+ {
+  "first": "Casarn",
+  "second": "Casarne",
+  "correct": "Casarn",
+  "verdict": "first",
+  "note": "ends in a short upstroke and a point after n; a final e is possible"
+ },
+ {
+  "first": "Ok",
+  "second": "OC",
+  "correct": "OC",
+  "verdict": "second"
+ },
+ {
+  "first": "Ok",
+  "second": "OC",
+  "correct": "OC",
+  "verdict": "second"
+ },
+ {
+  "first": "their",
+  "second": "this",
+  "correct": "their",
+  "verdict": "first"
+ },
+ {
+  "first": "Rocks",
+  "second": "Rocky",
+  "correct": "Rocks",
+  "verdict": "first"
+ },
+ {
+  "first": "Southd",
+  "second": "South",
+  "correct": "Southd",
+  "verdict": "first",
+  "note": "superscript d is written"
+ },
+ {
+  "first": "Westd",
+  "second": "West",
+  "correct": "Westd",
+  "verdict": "first",
+  "note": "superscript d is written"
+ },
+ {
+  "first": "clost",
+  "second": "close",
+  "correct": "clost",
+  "verdict": "first"
+ },
+ {
+  "first": "the Main",
+  "second": "",
+  "correct": "the Main",
+  "verdict": "first",
+  "note": "faint under the stain"
+ },
+ {
+  "first": "by E",
+  "second": "pr C",
+  "correct": "pr C",
+  "verdict": "second",
+  "note": "crossed p and C, for pr Compass"
+ },
+ {
+  "first": "Isld",
+  "second": "Isl",
+  "correct": "Isld",
+  "verdict": "first",
+  "note": "superscript d is written"
+ },
+ {
+  "first": "of it",
+  "second": "oft",
+  "correct": "oft",
+  "verdict": "second",
+  "note": "written as one word oft"
+ },
+ {
+  "first": "Tents",
+  "second": "Forts",
+  "correct": "Forts",
+  "verdict": "second",
+  "note": "second letter is o; Forts"
+ },
+ {
+  "first": "Ok",
+  "second": "OC",
+  "correct": "OC",
+  "verdict": "second"
+ },
+ {
+  "first": "N W",
+  "second": "NW",
+  "correct": "N W",
+  "verdict": "equivalent",
+  "note": "spacing of compass letters"
+ },
+ {
+  "first": "freshend",
+  "second": "freshened",
+  "correct": "freshend",
+  "verdict": "first",
+  "note": "final d as a raised curl"
+ },
+ {
+  "first": "Ok",
+  "second": "OC",
+  "correct": "OC",
+  "verdict": "second"
+ },
+ {
+  "first": "Chucknehoo",
+  "second": "Chucknahoo",
+  "correct": "Chucknehoo",
+  "verdict": "first"
+ },
+ {
+  "first": "Ok",
+  "second": "OC",
+  "correct": "OC",
+  "verdict": "second"
+ },
+ {
+  "first": "",
+  "second": "we",
+  "correct": "we",
+  "verdict": "second"
+ },
+ {
+  "first": "drawd",
+  "second": "drew",
+  "correct": "drawd",
+  "verdict": "first",
+  "note": "draw with superscript d"
+ },
+ {
+  "first": "½",
+  "second": "1/2",
+  "correct": "½",
+  "verdict": "equivalent",
+  "note": "fraction notation"
+ },
+ {
+  "first": "come",
+  "second": "came",
+  "correct": "come",
+  "verdict": "first"
+ },
+ {
+  "first": "Ciedy",
+  "second": "Citty",
+  "correct": "Ciedy",
+  "verdict": "first"
+ },
+ {
+  "first": "Tumgass River",
+  "second": "Tumgarse Ruins",
+  "correct": "Tumgass Ruins",
+  "verdict": "neither",
+  "note": "first word ends -ass; second word has no v and ends in s"
+ },
+ {
+  "first": "½",
+  "second": "1/2",
+  "correct": "½",
+  "verdict": "equivalent",
+  "note": "fraction notation"
+ },
+ {
+  "first": "pt",
+  "second": "pr C",
+  "correct": "",
+  "verdict": "unreadable",
+  "note": "crossed p followed by a stain before the struck Eastern; pt, pr or pr C"
+ },
+ {
+  "first": "NB",
+  "second": "",
+  "correct": "NB",
+  "verdict": "first"
+ },
+ {
+  "first": "Ok",
+  "second": "OC",
+  "correct": "OC",
+  "verdict": "second"
+ },
+ {
+  "first": "Ok",
+  "second": "OC",
+  "correct": "OC",
+  "verdict": "second"
+ },
+ {
+  "first": "Ok",
+  "second": "OC",
+  "correct": "OC",
+  "verdict": "second"
+ },
+ {
+  "first": "Ok",
+  "second": "OC",
+  "correct": "OC",
+  "verdict": "second"
+ }
+]

@@ -1,0 +1,51 @@
+{
+  "leaf": 202,
+  "kind": "sea-log",
+  "running_head": "de Janeiro Jas Harris Master AD 1825",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "Thursday 14th April 1825",
+      "date_iso": "1825-04-14",
+      "place_ms": "",
+      "courses": ["West"],
+      "winds": ["W by N[?] to W by S[?]"],
+      "margin": "",
+      "text": "Throughout this 24 hours Moderate breezes from W by N[?] to\nW by S[?] & plesant weather, as every thing else upon the whole\ntime passes very agreeably the passenger learning[?] english the rest\nemployed flogging the monkey[?] & spining long yarns &c &c\nCourse West Obs Latt 23.31\nDis 144 Var 3/4 pt West\nAt 9.30 AM Observd dis of Sun & Moon gave Longitude\n— 65.48 East Longe in 65 34 East.",
+      "lat_ms": "Obs Latt 23.31",
+      "lon_ms": "Longe in 65 34 East",
+      "lat": -23.517,
+      "lon": 65.567
+    },
+    {
+      "continued": false,
+      "date_ms": "Friday 15 Ap 1825",
+      "date_iso": "1825-04-15",
+      "place_ms": "",
+      "courses": ["West"],
+      "winds": ["East"],
+      "margin": "",
+      "text": "Moderate from East which continues through\nthe day At sun down the suns Magnetic\nAmplitude was W 20° 00 S\nTrue Amplitude W 9.52 N[?]\n10 08 West Variation\nDis 114 Miles Course West Obs Latt 24.00 S\nVar 1 point West Longe in 63.32 East",
+      "lat_ms": "Obs Latt 24.00 S",
+      "lon_ms": "Longe in 63.32 East",
+      "lat": -24.0,
+      "lon": 63.533
+    },
+    {
+      "continued": false,
+      "date_ms": "Saturday 16 Ap",
+      "date_iso": "1825-04-16",
+      "place_ms": "",
+      "courses": [],
+      "winds": ["E by N to E by S"],
+      "margin": "",
+      "text": "Throughout the day moderate from the E by N to\nE by S & passing clouds during the night squalls of\nrain\nDis pr Log 134 Obs Latt 24.27 S\nVar 1 1/4 point Longe 61.07",
+      "lat_ms": "Obs Latt 24.27 S",
+      "lon_ms": "Longe 61.07",
+      "lat": -24.45,
+      "lon": 61.117
+    }
+  ],
+  "uncertain": "Running head continues from the facing page ('Brig LASCAR from Canton to Rio / de Janeiro Jas Harris Master'). Thursday: the wind letters look like 'W by N to W by S', but with a westerly course in the trades 'E by N to E by S' (as on Saturday) may be meant. 'the passenger learning english' - the verb is doubtful (looks like 'beinning'/'learning'). 'flogging the monkey' is the apparent reading. Thursday latitude has no N/S letter (south assumed). Friday: the true amplitude letter looks like 'N', though the sum (20.00 less 9.52 = 10.08) implies S. Saturday: date numeral partly under an ink blot, read 16; longitude degrees overwritten, read 61.07; no E written. Foliation '201' pencilled at lower right. The master's forename in the head is a superscript abbreviation read 'Jas' in light of 'James' written out in the head of leaf 207.",
+  "summary": "Brig Lascar (James Harris, master) steering west across the Indian Ocean, 14-16 April 1825, from about 23.5 S 65.5 E to 24.5 S 61 E in moderate easterly winds. The writer notes time passing agreeably, a passenger apparently learning English, and the rest spinning yarns; an amplitude observation gives 10.08 West variation."
+}

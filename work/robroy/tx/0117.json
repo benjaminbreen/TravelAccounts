@@ -1,0 +1,42 @@
+{
+  "leaf": 117,
+  "kind": "journal",
+  "running_head": "1823 Journal on board Brig Rob Roy",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "Jany 2 to 4",
+      "date_iso": "1823-01-02",
+      "place_ms": "Tumgass",
+      "text": "The 2d of this month pleasant & cool the 3 more mild with a southerly\nwind & cloudy in the afternoon fresh breezes from the S E & a\nthick snow at about 9 in the evening the wind hauled more to\nthe Eastd and blew in heavy squalls at midnight ~~the~~ it blew\na heavy Gale at 2 OC in the morning we parted Our Small\nChain Cable & lost the Stream Anchor. we brought up with\nthe large Chain cable. immediately let go the best Bower anchor\n& sent down the Fore Yard at day light Struck a drift but\nfetching a little strain on the Best Bower. checked her morning\ncommences with very heavy squalls from S E to N E & squalls of\nsnow, ^sent down M. Yard^ which continues throughout the day. at night wind more\nsteady ^but^ blowing hard",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "5th Jany",
+      "date_iso": "1823-01-05",
+      "place_ms": "Tumgass",
+      "text": "During the night the same heavy squalls and untill Eleven\nOclock ~~and~~ then moderate hove up the Best Bower & triped\nthe Larboard bower Anchor made the hawser fast to the Ship\nSultan and warped up to our old Anchorage and droped the\nLarboard chain anchor ~~and~~ made a grapling and draged for our lost\nAnchor. got hold of ^the chain^ it the first time & got it in board and\nrepaired it without starting the anchor. N B the devil to pay\nabout what other folks think & say. ends moderate",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "6 to 12",
+      "date_iso": "1823-01-06",
+      "place_ms": "Tumgass",
+      "text": "During this time it has been almost continual gales of\nwind from the S E with snow the eleventh; hard gales from S E\nwith snow & rain to wards night the gale increased & at 12\nin the night struck adrift and went foul ^of^ the Brig\nFredrick that was moored astern of us; but they giving\nher more cable. did her no damage let go the Best Bower\nanchor but could bring no strain on it on account of the\nBrig being so near at 6 ~~the~~ very heavy squalls from the S E\nwent adrift ~~again~~ and run foul of the Fredrick again\n& carried away her martangill. she got out of the way by shear\ning in shore & letting go another anchor. during the fore noon\nit blew almost a hurricane and at 12 suddinly died away\nalmost calm hove up the best bower ~~and~~ without any strain\nas the chain of the other cable ^had tipped[?]^ lifted it ~~up~~ & it had no hold\nthe Fredrick found our small chain foul of her cable\nand cut badly in one place by our ruder ends moderate\n& with squalls of snow, strung[?] muskets[?] shotts[?]",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "Margin date of the third entry reads '6 t. 12' (the first figure could be 5 or 6); taken as 6 to 12 January. In the first entry 'Struck a drift' and the inserted 'sent down M. Yard' are fairly clear; 'N E' in 'S E to N E' has only a faint E. In the 5th: 'N B' before 'the devil to pay' is cramped. Third entry: two ink blots over 'astern' and after 'foul'; the small insertion above 'lifted' reads 'had tipped' doubtfully; the final words after 'squalls of snow' are doubtful. The lines of this entry slope upward to the right.",
+  "summary": "Tumgass, 2 to 12 January 1823. In a gale on the night of the 3rd/4th the Rob Roy parts her small chain cable and loses the stream anchor; on the 5th she warps back to her anchorage using a hawser to the Ship Sultan and recovers the chain and anchor by grappling. On the 11th/12th in a near hurricane she drags twice and fouls the Brig Fredrick, carrying away the Fredrick's martingale."
+}

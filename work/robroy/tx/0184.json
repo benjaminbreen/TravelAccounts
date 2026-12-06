@@ -1,0 +1,65 @@
+{
+  "leaf": 184,
+  "kind": "sea-log",
+  "running_head": "from the Sandwich Islands to China 1825",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "Friday January 7th",
+      "date_iso": "1825-01-07",
+      "place_ms": "",
+      "courses": [],
+      "winds": [],
+      "margin": "",
+      "text": "Commences moderate from the N E & clear laying off & on the\nIsland. at 3 PM[?] bore away to the Westward & made all sail\nduring the night & Latter Part light breeses from the S E. & East\nand a smooth sea. at meridian Agragan in sight but very low\nObsd Latt 18. 53 N Long by account 145. 38 East",
+      "lat_ms": "Obsd Latt 18. 53 N",
+      "lon_ms": "Long by account 145. 38 East",
+      "lat": 18.883,
+      "lon": 145.633
+    },
+    {
+      "continued": false,
+      "date_ms": "Saturday Jany 8th 1825",
+      "date_iso": "1825-01-08",
+      "place_ms": "",
+      "courses": [],
+      "winds": [],
+      "margin": "",
+      "text": "Begins with light airs from the Eastward and very baffling\nship making but little head way - latter part the same\nLatt by Observation 18. 59 N Longd by account 144°. 52' E",
+      "lat_ms": "Latt by Observation 18. 59 N",
+      "lon_ms": "Longd by account 144°. 52' E",
+      "lat": 18.983,
+      "lon": 144.867
+    },
+    {
+      "continued": false,
+      "date_ms": "Sunday Jany 9th 1825",
+      "date_iso": "1825-01-09",
+      "place_ms": "",
+      "courses": ["W 1/2 S[?]"],
+      "winds": [],
+      "margin": "",
+      "text": "Commences very light breeses from the Westward ^East^ very warm and\na smooth sea\nLatter Part wind veerd to the W by N. and fresh breeses & squally\nwith rain\nCourse W 1/2[?] S 53 Miles\nNo Obs\nby act 18. 54 N\nLongd by Act 143 55. E",
+      "lat_ms": "No Obs by act 18. 54 N",
+      "lon_ms": "Longd by Act 143 55. E",
+      "lat": 18.9,
+      "lon": 143.917
+    },
+    {
+      "continued": false,
+      "date_ms": "Monday Jany 10th 1825",
+      "date_iso": "1825-01-10",
+      "place_ms": "",
+      "courses": [],
+      "winds": [],
+      "margin": "",
+      "text": "Begins fresh breeses from the Northd & squally with rain\nduring the night cloudy & fresh breeses\nDis 175 Miles\nObs Latt 17. 51 N\nLongd by Act 141.00",
+      "lat_ms": "Obs Latt 17. 51 N",
+      "lon_ms": "Longd by Act 141.00",
+      "lat": 17.85,
+      "lon": 141.0
+    }
+  ],
+  "uncertain": "No ruled course/wind columns; the one course given (9 Jan) is in the remarks. Jan 7: the time mark after 3 is the small looped abbreviation, read PM. Jan 9: 'East' is written above 'Westward' as a correction, the word below not struck; the course fraction (W 1/2 S or W 1/4 S) is doubtful; 'W by N' for the later wind could be 'N by N'-like scrawl but W seems right, though the next day's wind is northerly. Jan 9 latitude is by account (no observation). Jan 10 longitude has no East written; 'by Act' is blotted. Fine ink spatter across the Sunday heading.",
+  "summary": "Ship Mentor leaves Agragan on the afternoon of 7 January 1825 and stands west toward China; light baffling airs on the 8th and 9th, then fresh northerly breezes and squalls, reaching 17.51 N 141.00 E on the 10th."
+}

@@ -1,0 +1,53 @@
+{
+  "leaf": 148,
+  "kind": "journal",
+  "running_head": "Coast of North West America 1824",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "to Saturday Jany 17",
+      "date_iso": "1824-01-17",
+      "place_ms": "Tumgarse",
+      "text": "These 4 days 3 of the first have been blowing a hurricain but we\nonly brought home our stream Anchor with which we were moord\nto day has been tolerable. not much wind but plenty of rain our boat\narrived with the 3d officer who has been gone three days after Spars\na row with the crew to night. about wood.",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "to Tuesday 20th",
+      "date_iso": "1824-01-20",
+      "place_ms": "Tumgarse",
+      "text": "Sunday hard gale all day from the S.E. & rain Monday comme\nncd the same & blew a very heavy gale all day but between 7 & 9 oc\nin the evening it blew the hardest I ever saw the harbour appeared\nlike a [illegible] during the night more moderate this morning found\nwe had parted our small chain Cable & lost the Anchor.\nall day squally with rain & ends more moderate & pretty clear\nno trade this week past.",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "to Thursday Feby 5th",
+      "date_iso": "1824-02-05",
+      "place_ms": "Tumgarse",
+      "text": "During this time nothing has occured of any notice excepting\nwithin these 3 days the Frederick[?] & got up new F & M yards\n& bent sails. dragd for our lost Anchor & found it\nThis morning at 4 OC unmoord & proceeded out of the harbour\nwith light breezes from the N.W. & clear bought 7 skins\ncoming out at 10 OC cleared pt Percy & made sail for pt Rose\nsteerd S.E. & at 4 OC in the afternoon found ourselves considerably\nto the Eastd of the pt & it bearing about S S W. hauld up for\nSkitegates at 8 shortened sail course S by E land dis 5 Miles\nsounding 9 fms ends cloudy & fresh breezes from N W",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Friday Feby 6th",
+      "date_iso": "1824-02-06",
+      "place_ms": "Sea",
+      "text": "(During) the night fresh breezes from the N.W at    Ok wore\nship in 4 fms water to the Eastd[?] [illegible] at day light breeze the same\nfound ourselves to Leeward of the passage tackd ship to\nthe North at ½ past 11 bore away for the passage crossed\nthe outer bar or rather struck soundings 3½[?] fms opposite the sand\nhill, ^then^ steerd a course for the small Island & no bottom\nwhen nearly up with Carlers[?] point the Brig suddenly\nstruck ~~bottom~~ but ^not heavy &^ did not stop the next cast of\nthe Lead ¼ less 3 fms. N B the fellow in the chains was\nprobably careless or did not know when he had bottom\nbefore she struck as she struck only with the swell\n& but lightly it has not probably hurt her - ^started the\nCopper a little^",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "Water stain and mould over the left centre of the page. In the 20 January entry the word after 'the harbour appeared like a' is not read (snow? foam?). In the 5 February entry the passage about the Frederick is partly under the stain; some words may be missing between 'Frederick' and '& got up'. 'Sea' is written in the margin below 'Feby 5th', beside the lines where the brig leaves harbour. In the 6 February entry the hour is left blank by the writer, the words after 'water to the' are stained, the sounding '3½' could be read otherwise, and the point name 'Carlers' is doubtful (Carters?). The final words 'started the Copper a little' are added small at the end of the last line.",
+  "summary": "More hurricane weather at Tumgarse in mid January 1824; the Rob Roy parts her small chain cable and loses an anchor, later dragged for and recovered; a row with the crew about wood. On 5 February she sails past Point Percy and Point Rose for Skitegates, and on the 6th, entering the passage, touches bottom lightly near a point, starting the copper a little."
+}

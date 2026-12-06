@@ -1,0 +1,51 @@
+[
+ {
+  "first": "PM",
+  "second": "OC",
+  "correct": "Oc",
+  "verdict": "second",
+  "note": "written Oc (o'clock)"
+ },
+ {
+  "first": "Englishmen",
+  "second": "Englishman",
+  "correct": "Englishman",
+  "verdict": "second",
+  "note": "ending reads -man here; compare Englishmen lower on the page"
+ },
+ {
+  "first": "AM",
+  "second": "OC",
+  "correct": "Oc",
+  "verdict": "second",
+  "note": "written Oc"
+ },
+ {
+  "first": "AM",
+  "second": "OC",
+  "correct": "Oc",
+  "verdict": "second",
+  "note": "written Oc"
+ },
+ {
+  "first": "surf",
+  "second": "serf",
+  "correct": "serf",
+  "verdict": "second",
+  "note": "s-e-r-f"
+ },
+ {
+  "first": "There",
+  "second": "Their",
+  "correct": "Their",
+  "verdict": "second",
+  "note": "Thei- with dotted i, then r"
+ },
+ {
+  "first": "Longd",
+  "second": "Long",
+  "correct": "Longd",
+  "verdict": "equivalent",
+  "note": "small superscript d above the g"
+ }
+]

@@ -1,0 +1,37 @@
+{
+  "leaf": 170,
+  "kind": "sea-log",
+  "running_head": "to the Sandwich Islands 1824",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "Saturday October 23d 1824",
+      "date_iso": "1824-10-23",
+      "place_ms": "",
+      "courses": ["S S W"],
+      "winds": ["WNW", "NW", "NNW", "NE"],
+      "margin": "~~148~~ 159",
+      "text": "Commences fresh breezes from the Westward\n& squally\nAt 5 Pett[?] took in Royals\nAt 9 set Royals & T. Gallant Studdingsails\nAt 10 set Lower Studdingsail\nEnds moderate from the NE & Clear\n1 1/4 points Variation\nObs Latd 37. 13 N\nLongd pr Dead Reckoning ~~137. 24~~ West\n137. 34\nCourse S W 3/4 S | Latd\n148 miles | 118.9. | Dept 88..2\nYesterdays Latd 39.30 | yestd Long 135.34\nLatd in 37 13 | dept 112[?] 1 52\n76.43 | 137. 26\nmiddle Latd 38.21 | [illegible] 112",
+      "lat_ms": "Obs Latd 37. 13 N",
+      "lon_ms": "Longd pr Dead Reckoning 137. 34 West",
+      "lat": 37.2167,
+      "lon": -137.5667
+    },
+    {
+      "continued": false,
+      "date_ms": "Sunday 24 OCTOBER",
+      "date_iso": "1824-10-24",
+      "place_ms": "",
+      "courses": ["S S W", "S W by S 1/2 S[?]"],
+      "winds": ["NE", "East", "S E"],
+      "margin": "105 1/2",
+      "text": "Begins these 24 hours moderate breezes from\nNE & clear all drawing sail out\nAt 1/2 past 4 AM took in Studdingsails\n1/2 past 7 set them again\nEnds a moderate breeze from S E & clear\n1 1/4 Var\nObs Latd 35.57 North\nby Dead Reckoning 138 47 Longd\nWest",
+      "lat_ms": "Obs Latd 35.57 North",
+      "lon_ms": "by Dead Reckoning 138 47 Longd West",
+      "lat": 35.95,
+      "lon": -138.7833
+    }
+  ],
+  "uncertain": "Clear page with a brown stain over the working sums. 'At 5 Pett took in Royals': the word after 5 is doubtful (there is a small mark above it; may be a name or 'PM' miswritten). The struck longitude reads about '137. 24' and is replaced by '137. 34' below. The day's-work sums under the first entry are small and partly under the stain: the figure '76.43' (sum of latitudes), the 'dept 112' labels and the last line are doubtful. The margin totals are the sums of the knots column: '148' struck and '159' in pencil for the 23rd, '105 1/2' in pencil for the 24th. Second course on the 24th is cramped ('SW by S 1/2 S' or similar). Variation on the 24th may read '1/4 Var' or '1 1/4 Var'.",
+  "summary": "Passage toward the Sandwich Islands, 23-24 October 1824: fresh westerly then north-east breezes, steering SSW under studdingsails. Observed latitude 37.13 N, longitude by dead reckoning 137.34 W on the 23rd; 35.57 N, 138.47 W on the 24th."
+}

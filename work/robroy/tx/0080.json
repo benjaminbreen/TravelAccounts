@@ -1,0 +1,53 @@
+{
+  "leaf": 80,
+  "kind": "journal",
+  "running_head": "",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "15 March 1822",
+      "date_iso": "1822-03-15",
+      "place_ms": "",
+      "text": "15 March 1822 At 3 AM hove up the anchor and got under way\nfor Narse at 7 AM we are in the straits with light winds making the\nbest of our way for the harbour the wind very Baffling",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "16th",
+      "date_iso": "1822-03-16",
+      "place_ms": "",
+      "text": "At 2 AM we were becalmed at the entrance of the harbour and were\n[margin: 16th] obliged to tow & Sweep the Brig in soon after clearing the passage\nfired a gun which was answered immediately and we were\nboarded by Capt Clark of the Ship Sultan who had been in the\n[margin: 16th] harbour 3 or four days. and has collected all the Skins Cagen[?] [blot] Shaeger[?]\nThis day a fresh Breese from the Westward and Cool but few\nIndians on board and no trade",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Mch 17th & 18 / 18th",
+      "date_iso": "1822-03-18",
+      "place_ms": "Narse",
+      "text": "Narse Mch 17th & 18\n18th Commences with a light breese down the Straits and plesant at\n5 AM hove up the anchor and proceeded down the Straits ~~the~~ Compay\nwith the Ship Sultan the wind being light the Sultan Shot ahead\nof us after having cleared the Straits saw the Sultan luff to the wind\nand soon after we saw a ship at anchor in Clemell City he immediately\nhove up and came out and the Sultan making for him we sailed ahead\nand hove too for them when within distance he proved to be the Ship\nHammilton Capt Martin (in his own words _what there was left of him_) he ~~soon~~ came\non board and dined as we were all becalmed together at 12 OC a fresh\nbreese Springing up made all sail & the Ships the same we kept the Sultan\nalongside & left the H astern at 4 P M saw the _rock_ between Cape\nMurry & Cape Northumberland we were within half a mile of it and\nit showed itself very plain at sun down altered our course for North\nIsland.",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "19th",
+      "date_iso": "1822-03-19",
+      "place_ms": "Narse",
+      "text": "19th Begins with a fresh breese & Clear North Island but little\ndistance off at 9 OC Came to Anchor outside of the Harbour in 13 fths\na number of Canoes came off they informed us they had plenty of furs\nbut ~~it blew~~ the wind was so fresh they could not Come off and as there\nwas some appearance of their having some furs we hove up our anchor &\nwent into the Harbour and let go the best Bower Anchor in 13 fths Hard\nBottom here we lay with a moderate breese untill about 12 OClock when\nthe 2d officer informed the Capt the Vessil was a drift & we found She was\nwithin her length of the shore (at this time there was about 50 Indians alongside)\nimmediately let go another anchor and carried out 2 Kedges hove at the\nwindlass and warp her off a short distance soon after we found she was\nagain a drift we soon hove up the Bower and got under way and found\nour Anchor _broken off_ ^the Shank^ and bouth flukes gone. ~~thus we very narrowly\nescaped~~. at this time our situation was very dangerous and had the wind\nfreshend we must inevitably gone ashore and undoutitly been massacred\nthere was a number of Indians a board & 2 Chiefs U, den, so and Chin Josh[?]\nthe Indians did not appear to know our situation nor care as those on board\nvery redily took hold of the hawser and ~~[illegible]~~ ^work^ as well as our own men\nuntill they ~~[illegible]~~ got tired. another day like this may I never see. NB there was a flaw\nin our anchor about half way through",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "The lines slope and the ends of lines run up into the line above, so line breaks in the 18th entry follow the sense where the page is staggered (for example 'when within distance he proved to be the Ship / Hammilton Capt Martin' and 'saw the rock between Cape / Murry & Cape Northumberland'). The opening date is overwritten and reads '15'. Two marginal marks, both read '16th' (the second may be '16' or '17'), stand against the 5th and 8th lines; lines 4 to 10 are given as one entry dated the 16th. At the end of the line 'has collected all the Skins' two words are partly covered by a smear: read 'Cagen' or 'Capn' and 'Shaeger' or 'Thayer'; unresolved. The centred heading 'Narse Mch 17th & 18' covers the stay; no separate 17th entry is written. 'Compay' for Company. 'Clemell City' is clear. 'the H' is an abbreviation for the Hammilton. In the 19th entry the chiefs' names read 'U, den, so' (written with commas or dots between syllables) and 'Chin Josh' or 'Chin Jash'; 'the Shank' is inserted above 'broken off'; 'place_ms' for the 19th is carried forward from the heading although the ship is by then at North Island.",
+  "summary": "15 to 19 March 1822: the Rob Roy leaves Cocklanes for Narse and is towed into the harbour, finding Capt Clark of the ship Sultan already there with the skins collected. On the 18th both vessels sail down the straits and meet the ship Hammilton, Capt Martin, coming out of Clemell City; they pass the rock between Cape Murry and Cape Northumberland and steer for North Island. On the 19th at North Island the brig drags her anchor to within her length of the shore with about 50 Indians alongside; the best bower is found broken at the shank. Chiefs U-den-so and Chin Josh were on board."
+}

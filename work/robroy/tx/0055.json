@@ -1,0 +1,32 @@
+{
+  "leaf": 55,
+  "kind": "journal",
+  "running_head": "Sandwich Islands 1821",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "December 28th 1821",
+      "date_iso": "1821-12-28",
+      "place_ms": "",
+      "courses": [],
+      "winds": [],
+      "margin": "",
+      "text": "Begins with light breeses from N E all sail out\nAt 2 P M bent the Cables. At 5 P M took in the Royals ^and light sails^\nthe Island in sight\nAt Midnight hove too at 2 Wore ship to the\nS E Daylight made sail ~~[blot]~~ the land bearing S E\nAt 10 ^Calm^ was Visited by a Canoe with a Chief and 4 men\nwith some potatoes bought them - A very nice[?] 1/2 past 10\nthe breese springing up we proceeded down the West\nside of the Island ~~at~~ to[?] the Bay and hove too\nopposite Toeaigh after fireing a Gun and waiting\nsome time a Canoe with a Chief and his Son (a came\noff and told us that the King was at Wohahoo[?]\nand all the Chiefs and that he was left to take\ncare of the place - he also said that two Brig and\none ship had passed here for Woahoo and their was no\nVessels at Karakakooa At 1 P M made sail for\nthe Island of Woahoo with light winds at day\nlight made the Island of Woahoo; at 3 the Pilot came on board\nand took us into the outer Harbour of Hannar rooah[?] anchored\nand went on shore [flourish]",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "",
+      "date_iso": null,
+      "place_ms": "",
+      "text": "~~[smeared word]~~ The Sandwich Islands are supposed to have been known\nto the Spaniards some time before their discovery by Capt Cook as the\nIndians have a tradition ~~that~~ of three white peoples landing on Owhyhee\nfrom a vessel and their War Caps ^and Cloaks^ are taken from them and they resemble the\n~~Spanish Caps exactly[?] [illegible]~~ Caps & Cloaks formaly worn by the Spaniards",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "The page has short ruled columns at the top left but they are empty; the text runs across them. One dated heading covers the run down Owhyhee, the passage to Woahoo and anchoring, which by the text extends over the following day or two (arrival at daylight and the pilot at 3 are not separately dated). 'A very nice' before '1/2 past 10' is doubtful. A struck word before 'the Bay' (at/to). The first spelling of the island reads 'Wohahoo' or 'Wofahoo'; later 'Woahoo' three times. Harbour name reads 'Hannar rooah' with the middle letters blotted (Honolulu). 'Toeaigh' and 'Karakakooa' are clear. '(a' after 'his Son' is an unclosed bracket as written. The note on the Spaniards begins with a smeared-out word and has a struck phrase in its last line read doubtfully as 'Spanish Caps exactly'. Lower third of the page blank.",
+  "summary": "Arrival at the Sandwich Islands, 28 December 1821 and after: the Rob Roy runs down the west side of Owhyhee, is visited by canoes, heaves to off Toeaigh where a chief reports the King and chiefs are at Woahoo and no vessels at Karakakooa, then sails to Woahoo and is piloted into the outer harbour of Honolulu ('Hannar rooah'). A note follows on the tradition that Spaniards reached the islands before Cook."
+}

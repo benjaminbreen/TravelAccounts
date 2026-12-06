@@ -1,0 +1,64 @@
+---
+import Base from "../../layouts/Base.astro";
+import { slugs, meta, leaves, entities, route, pad } from "../../lib/texts";
+export function getStaticPaths() { return slugs().map((slug) => ({ params: { slug } })); }
+const { slug } = Astro.params;
+const m = meta(slug!);
+const L = leaves(slug!);
+const E = entities(slug!);
+const R = route(slug!);
+const count = (t: string) => E.filter((e) => e.type === t).length;
+---
+<Base title={m.short} description={m.summary} slug={slug} sub="overview" image={`/scans/${slug}/${pad(m.cover)}.webp`}>
+  <header class="wrap page-head top">
+    <div>
+      <span class="label">{m.repository} · {m.shelfmark}</span>
+      <h1>{m.title}</h1>
+      <p class="lede">{m.summary}</p>
+      <p class="acts">
+        <a class="btn solid" href={`/${slug}/text`}>Read the text</a>
+        <a class="btn" href={`/${slug}/introduction`}>Introduction</a>
+        {route(slug!).track.length > 0 && <a class="btn" href={`/${slug}/map`}>Maps</a>}
+      </p>
+    </div>
+    <a class="cover" href={`/${slug}/text/${m.cover}`}><img src={`/scans/${slug}/${pad(m.cover)}.webp`} alt={`Title page of the manuscript`} width="420" /></a>
+  </header>
+  <section class="wrap grid">
+    <dl class="facts">
+      {m.facts.map(([k, v]) => (<><dt class="label">{k}</dt><dd set:html={v} /></>))}
+      <dt class="label">In this edition</dt>
+      <dd>{L.length} leaves transcribed · {R.track.length} dated positions · {count("person")} people · {count("place")} places · {count("ship")} vessels</dd>
+    </dl>
+    <div class="sections">
+      <span class="label">Contents</span>
+      <ol>
+        {m.sections.map((s) => (
+          <li><a href={`/${slug}/text/${s.from}`}>
+            <span class="t">{s.title}</span>
+            <span class="d">{s.dates} · leaves {s.from}–{s.to}</span>
+            <span class="b">{s.blurb}</span>
+          </a></li>
+        ))}
+      </ol>
+    </div>
+  </section>
+</Base>
+<style>
+  .top { display: grid; grid-template-columns: 1fr minmax(200px, 340px); gap: clamp(24px, 6vw, 80px); align-items: start; }
+  .top h1 { max-width: 20ch; }
+  .acts { margin-top: 26px; display: flex; flex-wrap: wrap; gap: 10px; }
+  .cover img { border: 1px solid var(--rule); box-shadow: var(--shadow); transform: rotate(1.5deg); }
+  .grid { display: grid; grid-template-columns: minmax(260px, 380px) 1fr; gap: clamp(28px, 6vw, 80px); padding-top: 40px; }
+  .facts { margin: 0; display: grid; gap: 4px; align-content: start; }
+  .facts dt { margin-top: 16px; }
+  .facts dd { margin: 0; font: 400 1.05rem/1.5 var(--f-serif); }
+  .facts dd :global(a) { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
+  .sections ol { list-style: none; margin: 12px 0 0; padding: 0; border-top: 1px solid var(--ink); counter-reset: s; }
+  .sections li a { display: grid; gap: 4px; padding: 16px 0 16px 44px; border-bottom: 1px solid var(--rule); position: relative; }
+  .sections li a::before { counter-increment: s; content: counter(s, decimal-leading-zero); position: absolute; left: 0; top: 21px; font: 12px var(--f-mono); color: var(--ink-3); }
+  .sections .t { font: 400 1.35rem/1.2 var(--f-serif); }
+  .sections .d { font-size: 12.5px; color: var(--ink-3); }
+  .sections .b { font: 400 1.02rem/1.5 var(--f-serif); color: var(--ink-2); max-width: 62ch; }
+  .sections a:hover { color: inherit; } .sections a:hover .t { color: var(--accent); }
+  @media (max-width: 800px) { .top, .grid { grid-template-columns: 1fr; } .cover img { width: 200px; } }
+</style>

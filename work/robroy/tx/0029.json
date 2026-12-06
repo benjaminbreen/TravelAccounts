@@ -1,0 +1,51 @@
+{
+  "leaf": 29,
+  "kind": "sea-log",
+  "running_head": "Rob Roy from Boston",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "Monday Oct 29 1821",
+      "date_iso": "1821-10-29",
+      "place_ms": "",
+      "courses": ["S S W ½ W", "S by W ½ W", "S.S.W."],
+      "winds": [],
+      "margin": "94½",
+      "text": "Commences Gentle breezes and clear and\na heavy swell from the South West\nAt 4 P.M Strong gales; Close reef the\nTop Sails and Main Sail\nAt 4 AM Out all reefs and set the Gib\nthick and Cloudy At 8 AM Sent up\nFore and Main Top Gallant yards\nEnds thick and rainy\nNo. Obs\n75 from Boston\noff Cape Horn",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Tuesday Oct 30th 1821",
+      "date_iso": "1821-10-30",
+      "place_ms": "",
+      "courses": ["S W. by W", "S W", "S S W", "S ½ W", "N W. ½ W."],
+      "winds": ["W N W", "S W by W"],
+      "margin": "90",
+      "text": "Begins with a heavy breeze from the W N W and\nthick & rainy weather with a heavy swell from\nthe S W. P.M At 7 Reefd the F Sail and Double reef\nthe Trysail furld the Main Sail and Sent down\nFore and Main Top Gallant Yards. Midnight\ntook in the Fore Top Sail At 8 Wore Ship to\nN W let the reefs out of the F Sail and Set\nClose reefd Fore Top Sail and M. Sail moderate\nAt 10 AM let the reefs out of the Top Sails\nand M. Sail and set the Gib\nEnds thick and rainy Obs Lat 59.39 South\n76 ds from Boston",
+      "lat_ms": "Obs Lat 59.39 South",
+      "lon_ms": "",
+      "lat": -59.65,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Wednesday Oct 31st 1821 Southern Ocean",
+      "date_iso": "1821-10-31",
+      "place_ms": "",
+      "courses": ["N W", "W by N", "W N W", "N W by W", "N by E", "W ½ S[?]"],
+      "winds": ["S S W", "S W"],
+      "margin": "72 Dis",
+      "text": "Begins with light breezes and Cloudy\nweather with snow and rain and Snow\nAt 2 P.M. Strong breezes from the S W. Single Reefd\nthe Topsails Hauld up the M. Sail. furld the Gib\nand Spencer. At 6 Let the reefs out of the\nTopsails and Trysail\nEnds light breezes with rain and Snow\n77 ds out No Obs to Day",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "Oct 29: 'off Cape Horn' is written with a flourish under '75 from Boston'. The second course is 'S b W ½ W' as written. Oct 30: a heavy first letter in 'thick'; 'Wore' is partly overwritten. Oct 31: 'with snow and rain and Snow' is as written (the first word may be 'snow' or 'mow'); the fifth course reads 'N by E', which is odd beside the others, and the last reads 'W ½ S' or 'W by S'. The date ordinal on Oct 31 is unclear ('31st'). Columns of '4' are entered in the F column on Oct 29 and 30. Pencil totals 94½, 90, '72 Dis'.",
+  "summary": "The Rob Roy is off Cape Horn, 75 to 77 days from Boston, in thick rainy weather with gales, a heavy south-west swell and snow. She reaches 59.39 S on 30 October, wears ship to the north-west, and has no observation on the 29th or 31st."
+}

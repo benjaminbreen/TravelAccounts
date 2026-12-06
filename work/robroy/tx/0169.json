@@ -1,0 +1,37 @@
+{
+  "leaf": 169,
+  "kind": "sea-log",
+  "running_head": "From the North West Coast",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "Thursday October 21st 1824",
+      "date_iso": "1824-10-21",
+      "place_ms": "",
+      "courses": ["S by W", "S S W", "South p W[?]"],
+      "winds": ["N W", "N E", "N W", "N b W"],
+      "margin": "108",
+      "text": "Commences moderate from SW & hazy\nat 3 Wind veerd to the NW\nset all sail fore & aft\nMidnight cloudy & the wind baffling\nEnds moderate & cloudy\n[illegible] came [illegible] [illegible]\n1 1/2 points Variation East Obs 41.55 North\nby D Reckoning 133.53 West",
+      "lat_ms": "Obs 41.55 North",
+      "lon_ms": "by D Reckoning 133.53 West",
+      "lat": 41.917,
+      "lon": -133.883
+    },
+    {
+      "continued": false,
+      "date_ms": "Friday Sea account October 22d 1824",
+      "date_iso": "1824-10-22",
+      "place_ms": "",
+      "courses": ["S by W", "S S W", "S by W", "S S W", "S by W p W[?]"],
+      "winds": ["N b W", "West"],
+      "margin": "153",
+      "text": "Commences light breezes from the Westd\n& Cloudy\nAt 1 AM set F. T. M Studdingsail & F & Main\ndo\nEnds strong breezes from N W & squally\n1 1/4 Varn Obs Lat 39.30 North\n135 34 West",
+      "lat_ms": "Obs Lat 39.30 North",
+      "lon_ms": "135 34 West",
+      "lat": 39.5,
+      "lon": -135.567
+    }
+  ],
+  "uncertain": "Entry for 21 Oct: a small, faint line after 'Ends moderate & cloudy' could not be read with confidence (looks like 'close came cockerstern kit' or similar); left as illegible. The first figure in the top left column head is unclear. Pencil figures 108 and 153 at the foot of each day are probably the day's run in miles. Course abbreviations with 'p' (e.g. 'South p W') are doubtful. Stains in the middle of the page do not cover text.",
+  "summary": "The vessel is at sea southbound from the Northwest Coast, 21-22 October 1824, between about 42 N and 39.30 N, 134-136 W. Routine wind and sail remarks; variation noted."
+}

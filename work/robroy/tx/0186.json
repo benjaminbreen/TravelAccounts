@@ -1,0 +1,51 @@
+{
+  "leaf": 186,
+  "kind": "sea-log",
+  "running_head": "Islands to China 1825",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "Saturday Jany 15th",
+      "date_iso": "1825-01-15",
+      "place_ms": "",
+      "courses": [],
+      "winds": [],
+      "margin": "",
+      "text": "Commences moderate from the N E & clear all sail out\nlatter part breeze freshens & veerd to E S E & cloudy\n31 Days out\nNo Variation } Strong Westerly currant }\nLatt Obs 21.27 N\nLong by Obsd dis [sketch of sun with face] & [sketch of crescent moon with face] 125.45 E",
+      "lat_ms": "Latt Obs 21.27 N",
+      "lon_ms": "Long by Obsd dis [sun] & [moon] 125.45 E",
+      "lat": 21.45,
+      "lon": 125.75
+    },
+    {
+      "continued": false,
+      "date_ms": "Sunday Jany 16th",
+      "date_iso": "1825-01-16",
+      "place_ms": "",
+      "courses": [],
+      "winds": [],
+      "margin": "",
+      "text": "Begins a brisk breeze from the E. S. E & pleasant\nweather\nLatter Part wind veerd to the Southd. ends light &\nbaffling airs from the Westward & cloudy Obs Latt 21.34 N\n32 days out 123 06 East",
+      "lat_ms": "Obs Latt 21.34 N",
+      "lon_ms": "123 06 East",
+      "lat": 21.567,
+      "lon": 123.1
+    },
+    {
+      "continued": false,
+      "date_ms": "Monday 17 Jany",
+      "date_iso": "1825-01-17",
+      "place_ms": "Formosa Channel",
+      "courses": [],
+      "winds": [],
+      "margin": "",
+      "text": "Begins a ~~fresh~~ ^light^ breeze from the E S E & cloudy\nat 4 Wind veerd to ~~S E~~ ^W N W^ & cloudy & light breezes\nduring the night light & baffling winds At 8 A M made the\nLand - North Bashees bearing S W by W distant 10 Leagues\nat 9 Squally from the N E took in all Studding sails & light sails\nat 1/2 past nine stiff breezes from East & a very heavy rain\nends a fresh gale & thick dirty weather with rain & fog\nNo Observation\nLatt Dead Reckoning 21.30 N\nLongd 121.50 00",
+      "lat_ms": "Latt Dead Reckoning 21.30 N",
+      "lon_ms": "Longd 121.50 00",
+      "lat": 21.5,
+      "lon": 121.833
+    }
+  ],
+  "uncertain": "No ruled columns; prose day entries. Jan 15: the words 'Obs' and '&' are circled, and small faces of the sun and moon are drawn in place of the words. Jan 16 longitude has overwritten digits: reads 123 06, the 3 and the 06 both written over earlier figures. Jan 17: 'fresh' struck out with 'light' above; 'S E' struck out with 'W N W' above; 'with' in the last line is smudged or lightly struck. 'Formosa Channel' is written in the date line. '1/2 past nine' is written as a fraction-like mark.",
+  "summary": "Ship Mentor, 31 and 32 days out from the Sandwich Islands, nearing the Bashi Channel between Formosa and Luzon. On 17 January 1825 at 8 A M they make the North Bashees bearing S W by W, 10 leagues, then meet a fresh easterly gale with rain and fog."
+}

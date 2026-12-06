@@ -1,0 +1,984 @@
+[
+ {
+  "id": "rob-roy",
+  "type": "ship",
+  "name": "Rob Roy (brig)",
+  "forms": [
+   "Rob Roy",
+   "ROB ROY",
+   "R Roy",
+   "R R",
+   "R. R",
+   "our Brig"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The writer's vessel, Daniel Cross master, which left Boston on 16 August 1821 and traded on the Northwest Coast from 1822 to 1825, wintering there and at Oahu. A brig of 201 tons, built at Boston in 1821 for John Bryant, William Sturgis, Lemuel Porter and John Suter; sold in 1827 and lost on the California coast in 1830.",
+  "sources": [
+   "Wikipedia, \"List of historical ships in British Columbia\" (entry drawn from Malloy, <i>\"Boston Men\" on the Northwest Coast</i>, 1998), https://en.wikipedia.org/wiki/List_of_historical_ships_in_British_Columbia",
+   "Richards, <i>Honolulu: Centre of Trans-Pacific Trade. Shipping Arrivals and Departures, 1820 to 1840</i> (2000)",
+   "Gibson, <i>Otter Skins, Boston Ships, and China Goods</i> (1992)"
+  ],
+  "checked": true
+ },
+ {
+  "id": "mentor",
+  "type": "ship",
+  "name": "Mentor (ship)",
+  "forms": [
+   "Mentor"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Bryant & Sturgis ship, George Newell master. The writer was aboard her on the coast from March to July 1823 and from Oahu to Whampoa in December 1824 and January 1825. A ship of 213 tons, built at Salem in 1812; this was her third coast voyage, begun at Boston in June 1822. Lemuel Porter commanded her on the second.",
+  "sources": [
+   "Wikipedia, \"List of historical ships in British Columbia\" (entry drawn from Malloy, <i>\"Boston Men\" on the Northwest Coast</i>, 1998), https://en.wikipedia.org/wiki/List_of_historical_ships_in_British_Columbia",
+   "Richards, <i>Honolulu: Centre of Trans-Pacific Trade. Shipping Arrivals and Departures, 1820 to 1840</i> (2000)"
+  ],
+  "checked": true
+ },
+ {
+  "id": "lascar",
+  "type": "ship",
+  "name": "Lascar (brig)",
+  "forms": [
+   "Lascar",
+   "Laskar",
+   "LASCAR"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Brig, James Harris master, a consort of the Rob Roy on the coast from 1822 to 1824; the writer went home in her from Canton to Boston in 1825. Of 217 tons, built at Medford in 1817 and owned by John Bryant, William Sturgis, Lemuel Porter and John Suter. She left Boston in July 1820 and was sold in 1825.",
+  "sources": [
+   "Wikipedia, \"List of historical ships in British Columbia\" (entry drawn from Malloy, <i>\"Boston Men\" on the Northwest Coast</i>, 1998), https://en.wikipedia.org/wiki/List_of_historical_ships_in_British_Columbia",
+   "Morison, \"Boston Traders in Hawaiian Islands, 1789–1823,\" <i>Washington Historical Quarterly</i> 12 (1921), pp. 178–81",
+   "Gibson, <i>Otter Skins, Boston Ships, and China Goods</i> (1992)"
+  ],
+  "checked": true
+ },
+ {
+  "id": "owhyhee",
+  "type": "ship",
+  "name": "Owhyhee (brig)",
+  "forms": [
+   "Owhyhee"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Boston brig, Eliah Grimes master, at Oahu in January 1822 and on the coast in 1822 and 1823; under Capt Kelly in 1824. Of 166 tons, built at Boston in 1821 for Josiah Marshall and Dixey Wildes. William Henry brought her out, reaching Oahu in December 1821. On some leaves the same spelling is the island of Hawaiʻi.",
+  "sources": [
+   "Wikipedia, \"List of historical ships in British Columbia\" (entry drawn from Malloy, <i>\"Boston Men\" on the Northwest Coast</i>, 1998), https://en.wikipedia.org/wiki/List_of_historical_ships_in_British_Columbia",
+   "Morison, \"Boston Traders in Hawaiian Islands, 1789–1823,\" <i>Washington Historical Quarterly</i> 12 (1921), p. 191",
+   "Gibson, <i>Otter Skins, Boston Ships, and China Goods</i> (1992)"
+  ],
+  "checked": true
+ },
+ {
+  "id": "hamilton",
+  "type": "ship",
+  "name": "Hamilton (ship)",
+  "forms": [
+   "Hamilton",
+   "Hammilton",
+   "the H astern"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Boston ship, William Martain master, which shared skins with the Rob Roy in 1822, was damaged going to the relief of the Sultan at Pearl Harbour, and sailed for home on 17 August 1822. Of 233 tons; this was her fourth coast voyage (1820–22). Lemuel Porter commanded her on the first two; crew were killed at Nass on the second (1809–11), which fits the story of Mr Fox.",
+  "sources": [
+   "Wikipedia, \"List of historical ships in British Columbia\" (entry drawn from Malloy, <i>\"Boston Men\" on the Northwest Coast</i>, 1998), https://en.wikipedia.org/wiki/List_of_historical_ships_in_British_Columbia",
+   "Gibson, <i>Otter Skins, Boston Ships, and China Goods</i> (1992)"
+  ],
+  "checked": true
+ },
+ {
+  "id": "sultan",
+  "type": "ship",
+  "name": "Sultan (ship)",
+  "forms": [
+   "Sultan",
+   "sultan"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Boston ship, George Clark master, on the coast in 1822 and 1823, often in company with the Rob Roy. She struck a rock at Pearl Harbour in June 1822 and wintered at Tumgass. Of 274 tons, built at Charlestown in 1815 and owned by Boardman & Pope; this was her second coast voyage, begun at Boston in 1821.",
+  "sources": [
+   "Wikipedia, \"List of historical ships in British Columbia\" (entry drawn from Malloy, <i>\"Boston Men\" on the Northwest Coast</i>, 1998), https://en.wikipedia.org/wiki/List_of_historical_ships_in_British_Columbia",
+   "Richards, <i>Honolulu: Centre of Trans-Pacific Trade. Shipping Arrivals and Departures, 1820 to 1840</i> (2000)"
+  ],
+  "checked": true
+ },
+ {
+  "id": "frederick",
+  "type": "ship",
+  "name": "Frederick (brig)",
+  "forms": [
+   "Fredrick",
+   "Frederick"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Boston brig, Capt Stetson, on the coast from 1822 to early 1824; she ran ashore north of Cape Murry in January 1823 and was damaged by a sea that November. In December 1821 she left Oahu for the coast with about twenty men shipped for herself and Capt Clark of the Sultan. Owners not found.",
+  "sources": [
+   "Morison, \"Boston Traders in Hawaiian Islands, 1789–1823,\" <i>Washington Historical Quarterly</i> 12 (1921), p. 193",
+   "Gibson, <i>Otter Skins, Boston Ships, and China Goods</i> (1992)",
+   "Richards, <i>Honolulu: Centre of Trans-Pacific Trade. Shipping Arrivals and Departures, 1820 to 1840</i> (2000)"
+  ],
+  "checked": true,
+  "leaves": [
+   [
+    95,
+    101
+   ],
+   [
+    114,
+    118
+   ],
+   [
+    138,
+    149
+   ]
+  ]
+ },
+ {
+  "id": "volunteer",
+  "type": "ship",
+  "name": "Volunteer (ship)",
+  "forms": [
+   "Volunteer"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Boston vessel, Capt Barker, on the coast in 1824; her furs were put aboard the Rob Roy at Tumgass that September. Under James Bennett on her earlier voyage (1817–21) the Sebassa people tried to trap her by felling a tree across a harbour mouth. Of 226 tons, built at Stonington in 1815; she reached Honolulu from Boston in March 1824.",
+  "sources": [
+   "Wikipedia, \"List of historical ships in British Columbia\" (entry drawn from Malloy, <i>\"Boston Men\" on the Northwest Coast</i>, 1998), https://en.wikipedia.org/wiki/List_of_historical_ships_in_British_Columbia",
+   "Richards, <i>Honolulu: Centre of Trans-Pacific Trade. Shipping Arrivals and Departures, 1820 to 1840</i> (2000)",
+   "Gibson, <i>Otter Skins, Boston Ships, and China Goods</i> (1992)"
+  ],
+  "checked": true
+ },
+ {
+  "id": "arab",
+  "type": "ship",
+  "name": "Arab (brig)",
+  "forms": [
+   "Brig Arab"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Boston brig, Thomas Meek master, reported at Norfolk Sound in 1822, bound for the Islands with timber. She cleared Boston late in 1820, reached Oahu from China in June 1822, sailed for Norfolk Sound in July and was back at Honolulu from Sitka at the end of October. Owners not found.",
+  "sources": [
+   "Morison, \"Boston Traders in Hawaiian Islands, 1789–1823,\" <i>Washington Historical Quarterly</i> 12 (1921), pp. 195–96",
+   "Gibson, <i>Otter Skins, Boston Ships, and China Goods</i> (1992)",
+   "Richards, <i>Honolulu: Centre of Trans-Pacific Trade. Shipping Arrivals and Departures, 1820 to 1840</i> (2000)"
+  ],
+  "checked": true
+ },
+ {
+  "id": "pearl",
+  "type": "ship",
+  "name": "Pearl (brig)",
+  "forms": [
+   "Brig Pearl"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Boston brig, brought out in 1822 by Samuel Chandler, who gave her to Capt Stevens at the Islands; the writer says she belonged to Baker & Sargeant. She lay about twenty days at Sitka in autumn 1822, was ordered off by the Russians under the ukase of 1821, returned to Oahu on 22 November and went home in March 1823.",
+  "sources": [
+   "Morison, \"Boston Traders in Hawaiian Islands, 1789–1823,\" <i>Washington Historical Quarterly</i> 12 (1921), pp. 198–200",
+   "Wikipedia, \"List of historical ships in British Columbia\" (entry drawn from Malloy, <i>\"Boston Men\" on the Northwest Coast</i>, 1998), https://en.wikipedia.org/wiki/List_of_historical_ships_in_British_Columbia"
+  ],
+  "checked": true
+ },
+ {
+  "id": "otter",
+  "type": "ship",
+  "name": "Otter (brig)",
+  "forms": [
+   "Brig Otter"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Brig of Capt Hill, who killed the father-in-law of Shakes. Samuel Hill's Otter, 238 tons, built at Newburyport in 1806, traded on the coast from 1809 to 1811 and fought a battle with the Chilkat Tlingit.",
+  "sources": [
+   "Wikipedia, \"List of historical ships in British Columbia\" (entry drawn from Malloy, <i>\"Boston Men\" on the Northwest Coast</i>, 1998), https://en.wikipedia.org/wiki/List_of_historical_ships_in_British_Columbia"
+  ],
+  "checked": true
+ },
+ {
+  "id": "ann",
+  "type": "ship",
+  "name": "Ann (brig)",
+  "forms": [
+   "Brig Ann",
+   "Anns"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Brig, Capt Hale, which met uncharted breakers off southern Chile on her way to the coast in 1818 and once ran into a harbour in Clarence Strait in a gale. Of 204 tons, built at Pembroke in 1816 for Bryant & Sturgis and Boardman & Pope; James Hale commanded her from 1818 to 1821. She was sold to the Russians at Bodega Bay in 1823.",
+  "sources": [
+   "Wikipedia, \"List of historical ships in British Columbia\" (entry drawn from Malloy, <i>\"Boston Men\" on the Northwest Coast</i>, 1998), https://en.wikipedia.org/wiki/List_of_historical_ships_in_British_Columbia",
+   "Gibson, <i>Otter Skins, Boston Ships, and China Goods</i> (1992)"
+  ],
+  "checked": true
+ },
+ {
+  "id": "cleopatras-barge",
+  "type": "ship",
+  "name": "Cleopatra's Barge (Haʻaheo o Hawaiʻi)",
+  "forms": [
+   "C Barge",
+   "Cleopatra, Barge",
+   "Cleopatrys Barge"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Liholiho's yacht, Capt Adams, which answered the Owhyhee's salutes in January 1822. A hermaphrodite brig of 192 tons built at Salem in 1816 for George Crowninshield; Bryant & Sturgis sent her out under John Suter and sold her to the king in November 1820 for 8,000 piculs of sandalwood, so the doubtful figure in the list is 8.000. Wrecked at Hanalei in April 1824.",
+  "sources": [
+   "Wikipedia, \"Cleopatra's Barge\", https://en.wikipedia.org/wiki/Cleopatra%27s_Barge",
+   "Johnston, \"A Million Pounds of Sandalwood: The History of Cleopatra's Barge in Hawaii\" (2002), https://amhistory.si.edu/docs/Johnston_Million_Pounds_of_Sandalwood_2002.pdf",
+   "Morison, \"Boston Traders in Hawaiian Islands, 1789–1823,\" <i>Washington Historical Quarterly</i> 12 (1921), pp. 178–79, 195"
+  ],
+  "checked": true
+ },
+ {
+  "id": "becket",
+  "type": "ship",
+  "name": "Becket (brig)",
+  "forms": [
+   "Becket"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Brig, listed as one of the king's vessels at Oahu in January 1822, the master's name left blank. A Bryant & Sturgis brig that reached Honolulu from Boston in March 1821 and was sold with her cargo to Kaumualiʻi of Kauaʻi for 3,200 piculs of sandalwood. The title page pairs her with a name read as Preble.",
+  "sources": [
+   "Morison, \"Boston Traders in Hawaiian Islands, 1789–1823,\" <i>Washington Historical Quarterly</i> 12 (1921), pp. 178, 186–87",
+   "Richards, <i>Honolulu: Centre of Trans-Pacific Trade. Shipping Arrivals and Departures, 1820 to 1840</i> (2000)",
+   "Hammatt, <i>Ships, Furs, and Sandalwood: A Yankee Trader in Hawaiʻi, 1823–1825</i>, ed. Wagner-Wright (1999)"
+  ],
+  "checked": true
+ },
+ {
+  "id": "thaddeus",
+  "type": "ship",
+  "name": "Thaddeus (brig)",
+  "forms": [
+   "Thadeus"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Brig, Capt Sumner, one of the king's vessels at Oahu in January 1822. The Boston brig of 241 tons that brought the first missionaries in 1820 under Andrew Blanchard and was sold at the Islands that year. Under Sumner she returned from Kamchatka in November 1821 with fish, cordage and axes.",
+  "sources": [
+   "Wikipedia, \"List of historical ships in British Columbia\" (entry drawn from Malloy, <i>\"Boston Men\" on the Northwest Coast</i>, 1998), https://en.wikipedia.org/wiki/List_of_historical_ships_in_British_Columbia",
+   "Morison, \"Boston Traders in Hawaiian Islands, 1789–1823,\" <i>Washington Historical Quarterly</i> 12 (1921), p. 191"
+  ],
+  "checked": true
+ },
+ {
+  "id": "inore",
+  "type": "ship",
+  "name": "Inore (brig)",
+  "forms": [
+   "Brig Inore"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Brig, Capt Beckley, one of the king's vessels at Oahu in January 1822. Built by Thatcher Magoun at Medford in 1820 for Josiah Marshall, about 163 tons, and sailed out by Eliah Grimes; sold to the king in December 1821 for 3,700 piculs of sandalwood.",
+  "sources": [
+   "Morison, \"Boston Traders in Hawaiian Islands, 1789–1823,\" <i>Washington Historical Quarterly</i> 12 (1921), pp. 184, 192",
+   "Richards, <i>Honolulu: Centre of Trans-Pacific Trade. Shipping Arrivals and Departures, 1820 to 1840</i> (2000)"
+  ],
+  "checked": true
+ },
+ {
+  "id": "tamahowrafana",
+  "type": "ship",
+  "name": "Tamahourelanne (brig)",
+  "forms": [
+   "Tamahowrafana"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Brig, 'Capt Bill', one of the king's vessels at Oahu in January 1822. The name is the brig Tamahourelanne, 162 tons, built at Medford in 1820 for Josiah Marshall; John C. Jones sold her with her cargo to Kaumualiʻi at Kauaʻi in May 1821 for 7,700 piculs of sandalwood. Later lists spell her Tamoriolani and the like. Capt Bill is not identified.",
+  "sources": [
+   "Morison, \"Boston Traders in Hawaiian Islands, 1789–1823,\" <i>Washington Historical Quarterly</i> 12 (1921), pp. 184, 186–87, 197",
+   "Richards, <i>Honolulu: Centre of Trans-Pacific Trade. Shipping Arrivals and Departures, 1820 to 1840</i> (2000)"
+  ],
+  "checked": true
+ },
+ {
+  "id": "bordeaux-packet",
+  "type": "ship",
+  "name": "Bordeaux Packet (brig)",
+  "forms": [
+   "Bordeaux Packet"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Added in pencil to the list of vessels at Oahu in January 1822. A hermaphrodite brig of 180 tons in which James Hunnewell came out from Boston in 1816; she was sold to Kamehameha I for sandalwood and remained a chiefs' vessel, carrying Kalanimoku to Hawaiʻi in 1821.",
+  "sources": [
+   "Morison, \"Boston Traders in Hawaiian Islands, 1789–1823,\" <i>Washington Historical Quarterly</i> 12 (1921), pp. 174, 188, 190"
+  ],
+  "checked": true
+ },
+ {
+  "id": "boston-schooner",
+  "type": "ship",
+  "name": "Boston (schooner)",
+  "forms": [
+   "Boston . do do"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Schooner in the list of vessels at Oahu in January 1822. The small schooner brought out in frame in the Inore by Marshall & Wildes's agents, launched at Honolulu on 4 November 1821 and named Boston, to be sold to the chiefs.",
+  "sources": [
+   "Morison, \"Boston Traders in Hawaiian Islands, 1789–1823,\" <i>Washington Historical Quarterly</i> 12 (1921), p. 191",
+   "Hammatt, <i>Ships, Furs, and Sandalwood: A Yankee Trader in Hawaiʻi, 1823–1825</i>, ed. Wagner-Wright (1999)"
+  ],
+  "checked": true
+ },
+ {
+  "id": "eagle",
+  "type": "ship",
+  "name": "Eagle (schooner)",
+  "forms": [
+   "Sch Eagle"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Schooner in the list of vessels at Oahu in January 1822. A Marshall & Wildes schooner in which Eliah Grimes traded to California in 1821. Chartered in 1822, she was lost at Santa Barbara under Capt Rogers after seizing the brig Cossack, the 'Cossack affair' mentioned later in the journal.",
+  "sources": [
+   "Morison, \"Boston Traders in Hawaiian Islands, 1789–1823,\" <i>Washington Historical Quarterly</i> 12 (1921), pp. 185–86, 192, 195–97",
+   "Richards, <i>Honolulu: Centre of Trans-Pacific Trade. Shipping Arrivals and Departures, 1820 to 1840</i> (2000)"
+  ],
+  "checked": true
+ },
+ {
+  "id": "paragon",
+  "type": "ship",
+  "name": "Paragon (ship)",
+  "forms": [
+   "Paragon"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Capt Henry's vessel, whose boats helped haul the Rob Roy off the bank at Honolulu on 29 January 1822. Josiah Marshall's Boston ship, at the Islands through 1821 under Capt Brown, and in January 1822 nearly loaded with sandalwood for Canton. William Henry, who had just brought out the Owhyhee, apparently took her on.",
+  "sources": [
+   "Morison, \"Boston Traders in Hawaiian Islands, 1789–1823,\" <i>Washington Historical Quarterly</i> 12 (1921), pp. 186, 191–94",
+   "Richards, <i>Honolulu: Centre of Trans-Pacific Trade. Shipping Arrivals and Departures, 1820 to 1840</i> (2000)"
+  ],
+  "checked": true
+ },
+ {
+  "id": "superb",
+  "type": "ship",
+  "name": "Superb (schooner)",
+  "forms": [
+   "Superb"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Named in the list of vessels at Oahu in January 1822. A schooner Superb was in the inter-island trade in 1823 and 1824, running to Lahaina and Kauaʻi.",
+  "sources": [
+   "Hammatt, <i>Ships, Furs, and Sandalwood: A Yankee Trader in Hawaiʻi, 1823–1825</i>, ed. Wagner-Wright (1999)",
+   "Richards, <i>Honolulu: Centre of Trans-Pacific Trade. Shipping Arrivals and Departures, 1820 to 1840</i> (2000)"
+  ],
+  "checked": true
+ },
+ {
+  "id": "inaco",
+  "type": "ship",
+  "name": "Inaco (schooner)",
+  "forms": [
+   "Sch Inaco"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Schooner in the list of vessels at Oahu in January 1822, written on the line with the Superb. The reading is doubtful. Not identified.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "eanos",
+  "type": "ship",
+  "name": "Eanos (schooner)",
+  "forms": [
+   "Sch Eanos"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Schooner at the head of the list of vessels at Oahu in January 1822, with 'Attoii' (Kauaʻi) after the name. The reading is doubtful. Perhaps the schooner Eos, which ran between Honolulu and Kauaʻi in 1824.",
+  "sources": [
+   "Richards, <i>Honolulu: Centre of Trans-Pacific Trade. Shipping Arrivals and Departures, 1820 to 1840</i> (2000)"
+  ],
+  "checked": false
+ },
+ {
+  "id": "tartar",
+  "type": "ship",
+  "name": "Tartar (ship)",
+  "forms": [
+   "Tartar"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Ship, Capt Bursley, reported in December 1822 to have returned to the Islands, loaded sandalwood and sailed for Canton; the title page pairs her with a name read as Turner. A Bryant & Sturgis ship sent out after Cleopatra's Barge to carry the sandalwood to Canton; she came back to Oahu from Canton in May 1822.",
+  "sources": [
+   "Morison, \"Boston Traders in Hawaiian Islands, 1789–1823,\" <i>Washington Historical Quarterly</i> 12 (1921), pp. 178, 195",
+   "Hammatt, <i>Ships, Furs, and Sandalwood: A Yankee Trader in Hawaiʻi, 1823–1825</i>, ed. Wagner-Wright (1999)"
+  ],
+  "checked": true
+ },
+ {
+  "id": "lachine",
+  "type": "ship",
+  "name": "Lachine",
+  "forms": [
+   "Lachine"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "'Lachine Bancroft' in the list of vessels and masters jotted on the title page. The reading is doubtful. Not identified.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "quill",
+  "type": "ship",
+  "name": "Quill (brig)",
+  "forms": [
+   "Quill"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Brig, reported in December 1822 to have reached the Islands, where Capt Davis spent her cargo. She lay at Oahu through the summer of 1822; her people failed to sell brig and cargo and meant to take her to China for a cargo for the Spanish Main. Home port and owners not found.",
+  "sources": [
+   "Morison, \"Boston Traders in Hawaiian Islands, 1789–1823,\" <i>Washington Historical Quarterly</i> 12 (1921), p. 195"
+  ],
+  "checked": true
+ },
+ {
+  "id": "franklin",
+  "type": "ship",
+  "name": "Franklin (United States ship of the line)",
+  "forms": [
+   "Franklin 74",
+   "_74_"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The 74 with which the Pearl was said to have left Boston, and whose carpenters were building schooners for Capt Chandler. USS Franklin, 74 guns, flagship of the Pacific Squadron under Commodore Charles Stewart from October 1821 to August 1824.",
+  "sources": [
+   "Wikipedia, \"USS Franklin (1815)\", https://en.wikipedia.org/wiki/USS_Franklin_(1815)"
+  ],
+  "checked": true
+ },
+ {
+  "id": "ocain",
+  "type": "ship",
+  "name": "O'Cain (ship)",
+  "forms": [
+   "O'Cain"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Ship reported in December 1822 to have been struck by a sea off Cape Horn and lost with all hands. The Winship family's Boston ship of 280 tons, on the coast and in the California sea-otter trade from 1803; she sank off Cape Horn with no survivors, probably in 1822.",
+  "sources": [
+   "Wikipedia, \"List of historical ships in British Columbia\" (entry drawn from Malloy, <i>\"Boston Men\" on the Northwest Coast</i>, 1998), https://en.wikipedia.org/wiki/List_of_historical_ships_in_British_Columbia"
+  ],
+  "checked": true
+ },
+ {
+  "id": "ontario",
+  "type": "ship",
+  "name": "Ontario (ship)",
+  "forms": [
+   "Ontario"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Ship reported lost in the news from the Islands of December 1822. Not identified.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "houqua",
+  "type": "ship",
+  "name": "Houqua (ship)",
+  "forms": [
+   "Houqua"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Ship reported to have reached the Islands from the Columbia River in 1822; Mr Conant was to leave in her. A Boston ship counted among the American vessels on the coast in 1822. She left Oahu before 10 October 1822, carrying letters of John C. Jones. Master and owners not found.",
+  "sources": [
+   "Gibson, <i>Otter Skins, Boston Ships, and China Goods</i> (1992)",
+   "Morison, \"Boston Traders in Hawaiian Islands, 1789–1823,\" <i>Washington Historical Quarterly</i> 12 (1921), p. 196",
+   "Richards, <i>Honolulu: Centre of Trans-Pacific Trade. Shipping Arrivals and Departures, 1820 to 1840</i> (2000)"
+  ],
+  "checked": true
+ },
+ {
+  "id": "sachem",
+  "type": "ship",
+  "name": "Sachem (ship)",
+  "forms": [
+   "Sachem"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Ship said in December 1822 to be fitting out for the coast, which the writer calls lies. Bryant & Sturgis's ship Sachem did sail from Boston in 1822, for California, where William A. Gale opened the firm's hide and tallow trade.",
+  "sources": [
+   "\"On Liberal Terms: The Boston Hide Merchants in California,\" https://typeset.io/pdf/on-liberal-terms-the-boston-hide-merchants-in-california-2pwvwame5i.pdf"
+  ],
+  "checked": false
+ },
+ {
+  "id": "san-martan",
+  "type": "ship",
+  "name": "St Martin (schooner)",
+  "forms": [
+   "San Martan"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Schooner, Capt Picket, said to be lost after sailing from the 'New discovered Islands' south of Oahu; a later hand adds 'true'. Capt Pigot, formerly of Astor's Forester, took the St Martin from Oahu in 1821 with several Americans to settle Fanning Island and gather bêche-de-mer.",
+  "sources": [
+   "Morison, \"Boston Traders in Hawaiian Islands, 1789–1823,\" <i>Washington Historical Quarterly</i> 12 (1921), p. 189",
+   "Porter, <i>John Jacob Astor, Business Man</i> (1931), vol. 2"
+  ],
+  "checked": true
+ },
+ {
+  "id": "emily",
+  "type": "ship",
+  "name": "Emily (ship)",
+  "forms": [
+   "N Y ship"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The unnamed 'N Y ship' at Canton whose seaman was strangled by the Chinese after a woman drowned. This is the Terranova case of 1821: the ship was the Emily, of Baltimore, and the sailor Francesco Terranova was executed on 28 October 1821 after American trade had been stopped.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "topaze",
+  "type": "ship",
+  "name": "Topaze (British frigate)",
+  "forms": [
+   "English Frigate"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The unnamed English frigate said to have fired on the Chinese, so that the English vessels had to leave Macao. Probably HMS Topaze, whose men killed two Chinese in an affray at Lintin in December 1821, after which British trade at Canton was suspended.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "urchin",
+  "type": "ship",
+  "name": "Urchin (brig)",
+  "forms": [
+   "Urchin"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Whaling brig, Capt Chadwick, spoken on 10 October 1821 in about 36° S, fifteen months out with 300 barrels; letters were sent home by her. Starbuck lists the brig Urchin of Nantucket among the vessels that sailed in 1820.",
+  "sources": [
+   "Starbuck, <i>History of the American Whale Fishery</i> (1878), pp. 232, 236"
+  ],
+  "checked": true
+ },
+ {
+  "id": "atlantic",
+  "type": "ship",
+  "name": "Atlantic (ship)",
+  "forms": [
+   "Ship Atlantic",
+   "the Atlantic"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Whaleship of Nantucket, Capt Coffin, from the coast of Peru with 2,000 barrels of oil; her boat boarded the Rob Roy on 9 November 1821 with news that the Patriots had taken Lima. The voyage was not traced in the whaling lists.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "parthean",
+  "type": "ship",
+  "name": "Parthian (ship)",
+  "forms": [
+   "Parthean"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Vessel left at Oahu in December 1824, Rogers master, to sail for Canton in ten days. Marshall & Wildes's Boston ship Parthian; she first came out in 1822 under Martin Brewster, arrived again from Boston under Rogers on 9 March 1824, and sailed for Canton on 12 January 1825.",
+  "sources": [
+   "Hammatt, <i>Ships, Furs, and Sandalwood: A Yankee Trader in Hawaiʻi, 1823–1825</i>, ed. Wagner-Wright (1999)",
+   "Morison, \"Boston Traders in Hawaiian Islands, 1789–1823,\" <i>Washington Historical Quarterly</i> 12 (1921), pp. 197–98",
+   "Richards, <i>Honolulu: Centre of Trans-Pacific Trade. Shipping Arrivals and Departures, 1820 to 1840</i> (2000)"
+  ],
+  "checked": true
+ },
+ {
+  "id": "countress",
+  "type": "ship",
+  "name": "Countess of Morley (ship)",
+  "forms": [
+   "Countress"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "English vessel left at Oahu in December 1824. The three doubtful columns read together give the London whaleship Countess of Morley, Capt Best, 'crazy': the Honolulu shipping record for late 1824 notes that her captain went mad.",
+  "sources": [
+   "Richards, <i>Honolulu: Centre of Trans-Pacific Trade. Shipping Arrivals and Departures, 1820 to 1840</i> (2000)"
+  ],
+  "checked": true
+ },
+ {
+  "id": "eliza-ann",
+  "type": "ship",
+  "name": "Eliza Ann",
+  "forms": [
+   "Eliza Ann"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "English vessel left at Oahu in December 1824, condemned. The Eliza Ann, Kemist master, reached Honolulu from Tahiti in 32 days on 20 September 1824 and lay in port afterwards as a hulk.",
+  "sources": [
+   "Richards, <i>Honolulu: Centre of Trans-Pacific Trade. Shipping Arrivals and Departures, 1820 to 1840</i> (2000)"
+  ],
+  "checked": true
+ },
+ {
+  "id": "enterprise",
+  "type": "ship",
+  "name": "Enterprise (ship)",
+  "forms": [
+   "Enterprise"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Vessel left at Oahu in December 1824, Ebbetts master. John Ebbets of New York, John Jacob Astor's captain and agent in the Pacific; the Honolulu shipping record has the Enterprise under him, of New York. Probably Astor's ship Enterprise of 291 tons, built at Philadelphia in 1807.",
+  "sources": [
+   "Richards, <i>Honolulu: Centre of Trans-Pacific Trade. Shipping Arrivals and Departures, 1820 to 1840</i> (2000)",
+   "Wikipedia, \"List of historical ships in British Columbia\" (entry drawn from Malloy, <i>\"Boston Men\" on the Northwest Coast</i>, 1998), https://en.wikipedia.org/wiki/List_of_historical_ships_in_British_Columbia"
+  ],
+  "checked": true
+ },
+ {
+  "id": "thomas",
+  "type": "ship",
+  "name": "Thomas (ship)",
+  "forms": [
+   "Thomas Coffin"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Whaleship, Coffin master, among those that sailed from Oahu between November and 12 December 1824. The Honolulu shipping record has the Thomas, Coffin, back in port on 15 December 1824, leaking. Home port not found.",
+  "sources": [
+   "Richards, <i>Honolulu: Centre of Trans-Pacific Trade. Shipping Arrivals and Departures, 1820 to 1840</i> (2000)"
+  ],
+  "checked": true
+ },
+ {
+  "id": "boston-ship",
+  "type": "ship",
+  "name": "Boston (ship)",
+  "forms": [
+   "Boston Joy"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Whaleship, Joy master, among those that sailed from Oahu between November and 12 December 1824. The ship Boston of Nantucket, George Joy.",
+  "sources": [
+   "Richards, <i>Honolulu: Centre of Trans-Pacific Trade. Shipping Arrivals and Departures, 1820 to 1840</i> (2000)"
+  ],
+  "checked": true
+ },
+ {
+  "id": "swift",
+  "type": "ship",
+  "name": "Swift (ship)",
+  "forms": [
+   "Swift Arthur"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Whaleship among those that sailed from Oahu between November and 12 December 1824. The ship Swift of Nantucket, Frederick Arthur master, which confirms the doubtful reading of his name.",
+  "sources": [
+   "Richards, <i>Honolulu: Centre of Trans-Pacific Trade. Shipping Arrivals and Departures, 1820 to 1840</i> (2000)"
+  ],
+  "checked": true
+ },
+ {
+  "id": "maria",
+  "type": "ship",
+  "name": "Maria (ship)",
+  "forms": [
+   "Maria Gardner"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Whaleship among those that sailed from Oahu between November and 12 December 1824. The Maria of Nantucket, George Gardner master.",
+  "sources": [
+   "Richards, <i>Honolulu: Centre of Trans-Pacific Trade. Shipping Arrivals and Departures, 1820 to 1840</i> (2000)"
+  ],
+  "checked": true
+ },
+ {
+  "id": "mary",
+  "type": "ship",
+  "name": "Mary (ship)",
+  "forms": [
+   "Mary Reed"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "English whaleship among those that sailed from Oahu between November and 12 December 1824. The Mary of London, Capt Reed, which had come in on 6 November with her crew down with scurvy.",
+  "sources": [
+   "Richards, <i>Honolulu: Centre of Trans-Pacific Trade. Shipping Arrivals and Departures, 1820 to 1840</i> (2000)"
+  ],
+  "checked": true
+ },
+ {
+  "id": "favorite",
+  "type": "ship",
+  "name": "Favorite (ship)",
+  "forms": [
+   "Favorite Ford"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "English whaleship among those that sailed from Oahu between November and 12 December 1824. The Favorite of London, Capt Ford.",
+  "sources": [
+   "Richards, <i>Honolulu: Centre of Trans-Pacific Trade. Shipping Arrivals and Departures, 1820 to 1840</i> (2000)"
+  ],
+  "checked": true
+ },
+ {
+  "id": "champion",
+  "type": "ship",
+  "name": "Champion (ship)",
+  "forms": [
+   "Champions"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Named in a note of expenses at the Islands: the Champion's were $5,500 in eight months. A Bryant & Sturgis ship, Charles Preble master, which came out in 1823 with Charles H. Hammatt as supercargo and with orders to sell her at the Islands if a good price offered.",
+  "sources": [
+   "Hammatt, <i>Ships, Furs, and Sandalwood: A Yankee Trader in Hawaiʻi, 1823–1825</i>, ed. Wagner-Wright (1999)"
+  ],
+  "checked": true
+ },
+ {
+  "id": "copernicus",
+  "type": "ship",
+  "name": "Copernicus (ship)",
+  "forms": [
+   "Copernicus"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "English whaler whose captain had left three Englishmen, three Hawaiian men and three Hawaiian women on Agrihan about a year before the Mentor called in January 1825. Lévesque's index of Micronesian sources has an English whaler Copernicus, Capt Charles McGregor, under 1823.",
+  "sources": [
+   "Lévesque, <i>History of Micronesia</i>, vol. 21, index entry for 1823, https://habeleinstitute.org/w/images/e/e9/HOM.21.pdf"
+  ],
+  "checked": false
+ },
+ {
+  "id": "nile",
+  "type": "ship",
+  "name": "Nile (brig)",
+  "forms": [
+   "Nile"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Brig, Capt Robert Edes, an opium ship long at Lintin, where the writer dined on board on 23 January 1825. A Boston brig of 193 tons, Robert Edes commander, in the Perkins letters. R. B. Forbes writes of her and Edes at Lintin, and Hunnewell, who was in the Mentor, also names Capt Edes of the Nile there.",
+  "sources": [
+   "Forbes, <i>Personal Reminiscences</i> (1878)",
+   "Briggs, <i>History and Genealogy of the Cabot Family, 1475–1927</i> (1927)",
+   "Hunnewell, <i>Journal of the Voyage of the \"Missionary Packet\"</i> (1880)"
+  ],
+  "checked": true
+ },
+ {
+  "id": "samarang",
+  "type": "ship",
+  "name": "Samarang (ship)",
+  "forms": [
+   "Samarang"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Country ship, Capt Gore, an opium ship long at Lintin; the writer supped on board on 23 January 1825. A country ship Samarang carrying opium for Bombay houses appears in the literature on the Lintin trade. Capt Gore was not traced.",
+  "sources": [
+   "Bulley, <i>The Bombay Country Ships, 1790–1833</i> (2000)"
+  ],
+  "checked": true
+ },
+ {
+  "id": "splendid",
+  "type": "ship",
+  "name": "Splendid (ship)",
+  "forms": [
+   "Splendid"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Ship at anchor at Whampoa on 26 January 1825. Not identified.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "benjamin-rush",
+  "type": "ship",
+  "name": "Benjamin Rush (ship)",
+  "forms": [
+   "Benj Rush"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Ship at anchor at Whampoa on 26 January 1825. Probably the Philadelphia China trader of that name. Not verified.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "packet-of-salem",
+  "type": "ship",
+  "name": "Packet (ship)",
+  "forms": [
+   "Packet of Salem"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Ship of Salem at anchor at Whampoa on 26 January 1825. Not identified.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "hannibal",
+  "type": "ship",
+  "name": "Hannibal (brig)",
+  "forms": [
+   "Hannabal"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Brig from Bath, Maine, nine days out and bound for St Thomas, spoken on 17 August 1825 in 34°30′ N on the Lascar's passage home. Not identified further.",
+  "sources": [],
+  "checked": false
+ }
+]

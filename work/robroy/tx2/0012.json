@@ -1,0 +1,51 @@
+{
+  "leaf": 12,
+  "kind": "sea-log",
+  "running_head": "Sandwich Islands & North West AMERICA",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "Tuesday Sept 4th 1821",
+      "date_iso": "1821-09-04",
+      "place_ms": "",
+      "courses": ["S by W", "S", "South", "S by W"],
+      "winds": ["E by S", "N N E", "N E Trades"],
+      "margin": "137 M",
+      "text": "Begins Gentle breezes all sail out\nMiddle part pleasant at 8 A M took in the Lower\nS. S.\nLat Obs 27.48 C\n27.53 B N\nEnds Pleasant\nthis day the Cook lost my Silver spoon overboard ^very carelessly^ cost 20/\n20 ds from Boston",
+      "lat_ms": "Lat Obs 27.48 C / 27.53 B N",
+      "lon_ms": "",
+      "lat": 27.8,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Wednesday Sept 5 1821",
+      "date_iso": "1821-09-05",
+      "place_ms": "",
+      "courses": ["S by W"],
+      "winds": ["N N E", "E N E"],
+      "margin": "159 M[?]",
+      "text": "Commences & Ends pleasant\nat 7 P M saw a Sloop standing to the N N E\n21 ds Out Lat 25.03 N",
+      "lat_ms": "Lat 25.03 N",
+      "lon_ms": "",
+      "lat": 25.05,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Thursday Sept 6 1821",
+      "date_iso": "1821-09-06",
+      "place_ms": "",
+      "courses": ["S by W 1/2 W"],
+      "winds": ["N N E", "N E by E"],
+      "margin": "172",
+      "text": "Begins & Ends Pleasant\nLat 21.57 Obs\n22 days from Boston\nWhen the clouds came and the Tempest gathered and the\nLightning of Heaven flash'd in Sheets wide as the banners of\nan host~~s~~[?] What saw I! Dead Corpses and wounded horses\nthe rushing together of ~~Battle~~[?] and Garments roll'd in Blood\nthe Fine[?] Brig R Roy is the best built Vessel\nthat Ever Sail'd out of Boston\nvide papers of the Day",
+      "lat_ms": "Lat 21.57 Obs",
+      "lon_ms": "",
+      "lat": 21.95,
+      "lon": null
+    }
+  ],
+  "uncertain": "Sept 4 latitude is written as two stacked values, 27.48 with a small letter (C or e) over 27.53 B, then a large N. Pencil distance figures in the Courses column: 137 M clear, the second (159 M) overwritten and doubtful, the third 172. In the Sept 6 passage 'host' has a struck or blotted ending and the word after 'together of' is struck through, probably 'Battle'. 'Fine' before 'Brig' is doubtful. Sept 6 year has a blotted final digit.",
+  "summary": "Rob Roy 20 to 22 days out of Boston, running south in the north-east trades from 27.48 N to 21.57 N in pleasant weather. The cook loses the writer's silver spoon overboard; a sloop is seen on 5 Sept; the 6 Sept entry ends with a rhetorical passage about a tempest and battle and a boast about the brig."
+}

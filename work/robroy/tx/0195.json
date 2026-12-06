@@ -1,0 +1,37 @@
+{
+  "leaf": 195,
+  "kind": "sea-log",
+  "running_head": "Lascar from Canton",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "Sunday Mch 20th",
+      "date_iso": "1825-03-20",
+      "place_ms": "Banca Straits",
+      "courses": [],
+      "winds": [],
+      "margin": "",
+      "text": "Commences with light breeses from the N N E & very warm\nweather first part of the night sounding - bottom from 10 to 11 fms\ncourse from noon S S W 1/2 W at 12 Oc struck sounding in\n7 fms Water clued up & came too with the stream anchor\nlatter part squally with sharp lightning. At day light Manopin\nHill on the Isld of Banca bore S.E. & the part of the Isld\nof Sumatry[?] Sumatra in Sight. At 1/2 past 9 got under\nweigh with light breezes from the NE. with a strong tide or\ncurrent setting to the South. Steerd S W 1/2 S for the Sumatra Shore\nsoundings during the fore noon on the course 7 & 1/4 less 7 fms\nwind very light and making but little head way\nObsd Latt 1.44 South",
+      "lat_ms": "Obsd Latt 1.44 South",
+      "lon_ms": "",
+      "lat": -1.733,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Monday Mch 21st",
+      "date_iso": "1825-03-21",
+      "place_ms": "Banca Straits",
+      "courses": [],
+      "winds": [],
+      "margin": "",
+      "text": "Begins very light airs from the NE and clear course S. S. W 1/2 S\nover for the Sumatra shore. 7 & 1/4 less 7 fms at 4 Oc 6 fms at 5 Oc\nsupposed we passed the Hendrick Kendrick reef and soon deepend\nour water to 12. 13 & 14 fms & we thought ourselves near the rock. let go\nAnchor in 14 1/2 fms at 1/2 past 5 Oc the Hill East & the point opposite West\nthrough the night pleasant at 6 Oc in the morning got under weigh\nagain with moderate breezes from. NE & cloudy. at 9 Oc abrest of\nPalamban River from which there was a strong tide setting of a\nReddish cast which alarmed us a little during the forenoon light\nbreezes from the NE and a strong tide setting to the North ~~steering~~ ^steering^ between\nS & S E by S. saw a Brig over on the Banca side.\nat Meridian Manopin Hill bore N by E Extreem Southern point\non Banca N E by E. the _Fourth Point_ S. E. by. E dis 4 or 5\nmiles ends very Warm Thermometer 104 in the Sun",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "The page head has 'Banca' at left and 'Straits' at right of the date, read together as the place. 20 Mch: 'Manopin Hill' (Monopin Hill, Banka) letter by letter is M-a-n-o-p-i-n; a first attempt at 'Sumatra' (looks like 'Sumatry') is followed by the word written again, not clearly struck; small ink blot in the middle of line 5 over 'squally'. No longitude given. 21 Mch: 'Hendrick Kendrick reef' - the name is written twice in two spellings, neither clearly struck (the Frederick Hendrick rocks); 'Palamban River' could be 'Palamban' or 'Palambam'; 'steering' appears struck on the line with the continuation squeezed in at the line end and below; ink blot after 'rock'. No latitude or longitude for the 21st.",
+  "summary": "Brig Lascar enters Banca Straits, 20-21 March 1825: anchors with the stream anchor in 7 fathoms, sights Manopin Hill on Banca and the Sumatra shore, works down the strait sounding, anchors again near the supposed Hendrick reef, and passes Palamban River, where a reddish tide alarms the crew. A brig is seen on the Banca side."
+}

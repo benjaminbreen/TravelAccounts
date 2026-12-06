@@ -1,0 +1,51 @@
+{
+  "leaf": 209,
+  "kind": "sea-log",
+  "running_head": "Lascar from Canton",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "Friday 6 May 1825",
+      "date_iso": "1825-05-06",
+      "place_ms": "",
+      "courses": [],
+      "winds": [],
+      "margin": "",
+      "text": "Commences light airs from W by N[?] & fine weather\nduring the night clear weather & very light winds\nfrom the Eastward At 11 Ob sounded 80 fms coarse\nsand & shells the A long extent of the African coast\nin sight ends calm & clear\nVar 2¼[?] points Dis 48 miles Obs Latt 34.53 S\nLong 21.37 E",
+      "lat_ms": "Obs Latt 34.53 S",
+      "lon_ms": "Long 21.37 E",
+      "lat": -34.883,
+      "lon": 21.617
+    },
+    {
+      "continued": false,
+      "date_ms": "Saturday May 7th",
+      "date_iso": "1825-05-07",
+      "place_ms": "",
+      "courses": [],
+      "winds": [],
+      "margin": "",
+      "text": "Begins very light airs from the Eastward & clear\npleasant weather through the night the same saw\nsome hump back Whale the first time the passage\n-day light moderate breezes from the E S E & clear the\nland in sight. At 10 AM the mean of 13 setts of\nobservations of the Obsd Dis of Sun & Moon gave Long\n21.37 East Obs Latt 35.04 S\nVar 2¼[?] points Dis 78 miles Long 21.23 E",
+      "lat_ms": "Obs Latt 35.04 S",
+      "lon_ms": "Long 21.23 E",
+      "lat": -35.067,
+      "lon": 21.383
+    },
+    {
+      "continued": false,
+      "date_ms": "Sunday 8th May",
+      "date_iso": "1825-05-08",
+      "place_ms": "",
+      "courses": [],
+      "winds": [],
+      "margin": "",
+      "text": "Continuance of moderate winds from the East & clear\n-plesant weather all drawing sail out —\nsoon after Midnight calm which continued until\n4 Ob when we took a moderate breeze from S S W which\nsoon haul'd to the N W & ends the same & pleasant\nweather at 3 AM sounded 75 fms Blk & grey sand\nVar 2¼[?] points Obsd Latt 35.39 S\nDis 89 miles Long 19 52 Long",
+      "lat_ms": "Obsd Latt 35.39 S",
+      "lon_ms": "Long 19 52 Long",
+      "lat": -35.65,
+      "lon": 19.867
+    }
+  ],
+  "uncertain": "Prose log without ruled columns. The fraction in the Var figure is cramped; read as 2¼ by comparison with the next leaf, but could be 2½. 'W by N' in the first line is doubtful. In the 7 May entry the lunar longitude '21.37 East' is written at the left of the latitude line. Sunday's longitude has no E and the word 'Long' is repeated after the figure. Water stain across the middle of the page, text still readable.",
+  "summary": "The Lascar, homeward from Canton, is off the south coast of Africa near Cape Agulhas, 6-8 May 1825, with light easterly airs, soundings of 80 and 75 fathoms and the African coast in sight. Humpback whales are seen for the first time on the passage and a lunar observation gives the longitude."
+}

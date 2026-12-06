@@ -1,0 +1,53 @@
+{
+  "leaf": 127,
+  "kind": "journal",
+  "running_head": "1823 Journal on board the ~~Brig~~ ^Ship^ (Rob Roy) Mentor",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "March 21th",
+      "date_iso": "1823-03-21",
+      "place_ms": "Ship Mentor North Island",
+      "text": "During the past night untill 2 OC very heavy gales from\nthe S.W. & West at 4 clear & moderate breezes from the\nS.W. North Island bearing west at 7 OC distant 3 Miles\nat ½ past 8 tacked ship to the N & Westd at 9 tacked again ^wind at West^ to the Southd\n& came to Anchor in 15 fms hard sandy bottom a few canoes &\nnatives came off but had no furs bought 1 black[?] & 1 Tail & some\nhallibutt at 3 OC light winds from S W & S hove up and set all sail to the\nWest at 6 OC North point bore South at 8 OC heavy breezes from the\nSouth took in Top G Sails M.T. Staysail reefd Top Sails & Spanker\ntook in M Sail & Gib & set F. T. M Staysail ends heavy breezes from\nthe South & thick dirty weather Course West\nfrom our Anchorage the N. Easternmost part of N. Isld bore pr Comps\nN.N.W. Meeden[?] point E.N.E Kigarnee pt N by W.",
+      "lat_ms": "", "lon_ms": "", "lat": null, "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "22d",
+      "date_iso": "1823-03-22",
+      "place_ms": "At Sea",
+      "text": "Morning commences with light breezes from the S W & thick weather\nno land in sight at 9 OC bore away N E for the Land & at ½ past 10 made it to\nthe South of Cape Addington ~~so~~ throughout the Forenoon wind the same\nat 12 made cape Addington bearing N.W. stood for it & into the Bay but owing to\nlight winds made but little progress at 6 P.M thick & hazy hauld off on the\nWind Corination[?] Isld bore pr Compass N.W. by W Warrens Isld N.N. W entrance\nto Henegar[?] N ½ E Cape Addington S.E. by E.\nFrom Cape Addington the Small Isld bear N N W ~~with~~[?] —— Isds\n[sketch of two coastal profiles in outline, the right-hand one labelled] Cape Addington",
+      "lat_ms": "", "lon_ms": "", "lat": null, "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "23d",
+      "date_iso": "1823-03-23",
+      "place_ms": "At Sea",
+      "text": "During the night ~~light~~ fresh breezes from the S Ed & pretty\nclear standing off & on. at day light stood in for Cape Add\nington but the breezes freshening & a thick fog coming on tacked\nship to the Westd at 8 heavy breezes from the S Ed close reefd F\nTopsail took in Mizen Top Sail & Spanker hauld up M S. took\nin Gib &c &c at 11 took in F Topsail & reefd Fore sail at 5 OC\nmore moderate & clear wore ship to the Eastd & made a little\nmore sail ends thick & foggy & stiff breezes from S E",
+      "lat_ms": "", "lon_ms": "", "lat": null, "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "24th",
+      "date_iso": "1823-03-24",
+      "place_ms": "Henegar",
+      "margin": "Latt 55° 57' N\nLong 130",
+      "text": "Commences with stiff breezes & heavy squalls from the West\nAt 5 Wore ship to the Northd & reefd the F Sail At 6 took in the\nM.T. Sail at 10 more moderate & clear - made sail At 11 Made Coronation\nIsld & soon after Warrens Isld & the Entrance to Henegar & at\n4 P.M came to anchor with stiff breezes from the West\nIn ~~entring~~ entering this Harbour found the Book of directions\nperfectly right the sunken rock off the Bluff Pt of entrance\nwhen[?] very high. the ledges on the Starboard side shew themselves at\nhigh water this appears to be the Best Harbour I have seen\nAnchord in 7 fms & Tailed[?] into 15 soft Bottom",
+      "lat_ms": "Latt 55° 57' N",
+      "lon_ms": "Long 130",
+      "lat": 55.95,
+      "lon": -130.0
+    },
+    {
+      "continued": false,
+      "date_ms": "25 & 6th",
+      "date_iso": "1823-03-25",
+      "place_ms": "Henegar",
+      "text": "These 2 Days Past ~~has been~~ heavy rain & snow\nwith the wind at S East & S S W & light breezes\nbut few natives alongside & but little trade\n26th ends pleasant &c",
+      "lat_ms": "", "lon_ms": "", "lat": null, "lon": null
+    }
+  ],
+  "uncertain": "Running head: 'Brig' struck with 'Ship' above; 'Rob Roy' is in block capitals and enclosed in brackets, with 'Mentor' added after. The first three entries are in a small cramped hand. March 21: 'bought 1 black & 1 Tail' is read with some doubt on 'black'; 'Meeden point' is doubtful (could be 'Meaden' or 'Mcaden'); '^wind at West^' is inserted above the line and its exact place in the sentence is uncertain. March 22: the island name looks like 'Corination' here and 'Coronation' on the 24th; 'Henegar' is clear in the margin on the 24th but in the text of the 22nd and 24th could be read 'Heinegar' or 'Heneyar'; a struck or scribbled word before 'Isds' in the last line; below it are small pen sketches of land profiles, one labelled Cape Addington. March 24: 'when very high' doubtful (the sense of the clause about the sunken rock is unclear); 'Tailed into 15' could be 'Failed'. The longitude is written 'Long 130' with no letter; taken as west. The 25th and 26th share one entry; date_iso gives the first day.",
+  "summary": "Ship Mentor, 21 to 26 March 1823. On the 21st she anchors briefly off North Island, buys one skin, a tail and some halibut from a few canoes, and sails west. On the 22nd and 23rd she stands in for Cape Addington in fog and south-east gales, with bearings on Coronation Island and Warrens Island. On the 24th she anchors at Henegar (Latt 55° 57' N, Long 130), which the writer calls the best harbour he has seen; little trade over the next two days."
+}

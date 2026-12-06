@@ -1,0 +1,51 @@
+{
+  "leaf": 7,
+  "kind": "sea-log",
+  "running_head": "Brig Rob Roy from Boston",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "Monday ~~Sunday~~ Aug 20th 1821",
+      "date_iso": "1821-08-20",
+      "place_ms": "",
+      "courses": ["S E", "S E by E", "S E", "S E by E"],
+      "winds": ["Variable", "N W"],
+      "margin": "[pencil, below the columns:] 147",
+      "text": "Begins Gentle breezes from the S E. flying Clouds &\nhazy At ½ past 6 took in the Royals F Gib & Top G Sails\nsqually and heavy rain at 8 More moderate set\nthe T G Sails at 3 A M Jibed ship and set the\nLower F Top & M Top G Steeringsails\nAt 6 Set the M T mast steering sail & fore royal\nEnds Moderate & pleasant\nthis night left open the Dead light (Starbord) and ship^d^\na small sea which wet my bed Clothes. & drench^d^ my\nCoat pantaloons &c &c\n5 days from America Lat Obs 41,,06",
+      "lat_ms": "Lat Obs 41,,06",
+      "lon_ms": "",
+      "lat": 41.1,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "~~Monday~~ ^Tuesday^ Aug 21 1821",
+      "date_iso": "1821-08-21",
+      "place_ms": "",
+      "courses": ["S E by E", "S by E", "S B W[?]", "S by W"],
+      "winds": ["E S E"],
+      "margin": "[pencil, below the columns:] 55",
+      "text": "Commences light breezes & pleasant weather\nMiddle part calm took in the L. T. & F. T. G\nSteeringsails\nEnds pleasant\n~~[illegible line]~~\n~~[illegible]~~\nLat 39.50 N^o^\n6 days from Boston",
+      "lat_ms": "Lat 39.50 N",
+      "lon_ms": "",
+      "lat": 39.833,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Wednesday ~~Tuesday~~ Aug 22^d^ 1821",
+      "date_iso": "1821-08-22",
+      "place_ms": "",
+      "courses": ["S E by E ½ E", "E S E", "E", "E ½ S", "E", "E S E", "S E by E", "E S E"],
+      "winds": ["S by W", "S S E", "S by W"],
+      "margin": "[pencil, below the columns:] 114½",
+      "text": "Commences Moderate & Showers of rain\nat 7 P M Squally & heavy showers of rain took in the\nSteering sails Royals. T G Sails & F Gib at 9 Set the T G Sail\nat 2 heavy squalls from the southward & tremendous\nshowers of rain\nat 4. Moderate made sail\nEnds moderate a long swell from the S E\n7 Days Out Lat 39,,59\nour Brig _deep_ & sails dull too Strong",
+      "lat_ms": "Lat 39,,59",
+      "lon_ms": "",
+      "lat": 39.983,
+      "lon": null
+    }
+  ],
+  "uncertain": "Three days on the page; the hand is smaller and the ink paler than on the previous pages but mostly readable. In each date line the weekday first written (one day early) is struck out and the correct one written beside or above it; in the Aug 22 line \"Wednes\" is written over the start of the struck \"Tuesday\". Aug 21: one full line and a short following line after \"Ends pleasant\" are heavily struck through and cannot be read (the line seems to begin \"Sent[?] from\" and the short line may be \"to my\"); the third course that day is \"S B W\" or \"S S W\". Aug 22: the last line reads \"our Brig deep & sails dull too Strong\"; \"deep\" is underlined, and the final words \"too Strong\" are doubtful in sense though the letters look so. \"Jibed\" (Aug 20) could be \"Gibed\". Hemisphere letters are not written on the Aug 20 and Aug 22 latitudes (north). Latitudes on Aug 21 and 22 are not marked as observed.",
+  "summary": "20-22 August 1821, five to seven days out of Boston, steering south-east and east from about 41 N to 40 N. On the night of the 20th the writer leaves the starboard dead light open and a sea wets his bedclothes and drenches his coat and pantaloons; squalls and heavy rain on the 22nd, and he notes that the brig is deep and sails dull."
+}

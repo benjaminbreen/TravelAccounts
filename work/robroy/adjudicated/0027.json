@@ -1,0 +1,65 @@
+[
+ {
+  "first": "&c AM",
+  "second": "A M",
+  "correct": "&c Am",
+  "verdict": "first",
+  "note": "a short \"&c\"-like mark stands between the blot and Am; M is small"
+ },
+ {
+  "first": "memo",
+  "second": "Mem",
+  "correct": "memo",
+  "verdict": "first",
+  "note": "mem with superscript o"
+ },
+ {
+  "first": "",
+  "second": "d",
+  "correct": "Reefd",
+  "verdict": "second",
+  "note": "superscript d present"
+ },
+ {
+  "first": "",
+  "second": "d",
+  "correct": "Reefd",
+  "verdict": "second",
+  "note": "superscript d present"
+ },
+ {
+  "first": "",
+  "second": "d",
+  "correct": "furld",
+  "verdict": "second",
+  "note": "superscript d present"
+ },
+ {
+  "first": "AM",
+  "second": "A m",
+  "correct": "Am",
+  "verdict": "equivalent",
+  "note": "spacing and case of m only"
+ },
+ {
+  "first": "AM",
+  "second": "A M",
+  "correct": "AM",
+  "verdict": "equivalent",
+  "note": "spacing only"
+ },
+ {
+  "first": "",
+  "second": "d",
+  "correct": "Reefd",
+  "verdict": "second",
+  "note": "superscript d present"
+ },
+ {
+  "first": "",
+  "second": "d",
+  "correct": "Reefd",
+  "verdict": "second",
+  "note": "superscript d present"
+ }
+]

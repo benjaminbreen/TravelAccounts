@@ -1,0 +1,70 @@
+{
+  "leaf": 51,
+  "kind": "sea-log",
+  "running_head": "Brig Rob Roy from Boston",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "Sunday 16 Decr 1821",
+      "date_iso": "1821-12-16",
+      "place_ms": "",
+      "courses": [
+        "N W by W",
+        "N W",
+        "N W by W"
+      ],
+      "winds": [
+        "South"
+      ],
+      "margin": "151 [pencil]",
+      "text": "Begins with fresh breeses and Clear hot\nweather\nEnds pleasant and a heavy swell from\nthe Northward our Brig rolls Nobly\nObs Lat 7.24\nLong Obs 127 07\ndo. x ~~125 46~~\n123 ds out",
+      "lat_ms": "Obs Lat 7.24",
+      "lon_ms": "Long Obs 127 07",
+      "lat": 7.4,
+      "lon": -127.117
+    },
+    {
+      "continued": false,
+      "date_ms": "Monday 17 Decr 1821",
+      "date_iso": "1821-12-17",
+      "place_ms": "",
+      "courses": [
+        "N W by W",
+        "North",
+        "N E",
+        "N W by W"
+      ],
+      "winds": [
+        "W N W",
+        "N N W"
+      ],
+      "margin": "107 [pencil]",
+      "text": "Commences with a moderate breese and pleasant\nall sail out\nMidnight Light Variable winds and Cloudy\nAt 1/2 past 12 A M Squally - took in the\nlight sails at day light made sail at 7\nSqually shortend Sail\nAt 1/2 past 8 Tackd Ship to the N W\nthis Squally weather is supposd to be the beginning of the\nN E trades Ends Cloudy\n124 Obs Long 8.50 N",
+      "lat_ms": "Obs Long 8.50 N",
+      "lon_ms": "",
+      "lat": 8.833,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Tuesday 18 Decr 1821",
+      "date_iso": "1821-12-18",
+      "place_ms": "",
+      "courses": [
+        "N W by N[?]",
+        "N W"
+      ],
+      "winds": [
+        "N E"
+      ],
+      "margin": "Trades\n149[?] [pencil]",
+      "text": "Begins with light breeses and Cloudy\nAt 2 P M Set the Royals and flying Gib\nAt 7 P M Set F Top M & M T Gall\nSteeringsails\nEnds as usual pleasant never was there[?] a vessel\non a Voyage like this that has so little bad weather as\nthe Rob Roy - hope she may ~~prove~~ ^prove^ as lucky in ~~Getting[?]~~\n~~Furs[?]~~ [flourish or signature, blotted]\nObs Lat 10.17\nLong By My Obs 129[?] 50\n~~[illegible] 29.40[?]~~",
+      "lat_ms": "Obs Lat 10.17",
+      "lon_ms": "Long By My Obs 129[?] 50",
+      "lat": 10.283,
+      "lon": -129.833
+    }
+  ],
+  "uncertain": "Column heads H K F Courses Winds are written on this page. 16 Dec: a second longitude '125 46' is struck out and marked with a cross; no N/S or E/W letters given (taken as N and W). 17 Dec: the latitude line is written 'Obs Long 8.50 N', evidently a slip for Lat; '124' stands alone for days out. 18 Dec: the degree figure of the longitude is overwritten (129 or 128); the last line of the remarks has struck and blotted words, read doubtfully as 'Getting' and 'Furs', followed by a large flourish that may be initials; a struck line under the longitude is not legible. Faint pencil notes in the courses column near the foot (149? and another word) are not legible.",
+  "summary": "Rob Roy at 7-10 N, 16-18 December 1821, 123-125 days out, steering north-west. Squalls on the 17th are taken as the start of the north-east trades, and on the 18th the writer remarks how little bad weather the brig has had and hopes she will be as lucky in trade."
+}

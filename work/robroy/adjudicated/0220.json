@@ -1,0 +1,156 @@
+[
+ {
+  "first": "",
+  "second": "at",
+  "correct": "~~at~~",
+  "verdict": "first",
+  "note": "a stroke runs through both letters; read as struck out, doubtful"
+ },
+ {
+  "first": "Hulk",
+  "second": "",
+  "correct": "Hulk",
+  "verdict": "first",
+  "note": "H-u-l-k, faint but readable"
+ },
+ {
+  "first": "eventualy",
+  "second": "eventually",
+  "correct": "eventualy",
+  "verdict": "first",
+  "note": "one l before the y; in the stain, doubtful"
+ },
+ {
+  "first": "both",
+  "second": "bouth",
+  "correct": "bouth",
+  "verdict": "second",
+  "note": "b-o-u-t-h"
+ },
+ {
+  "first": "the killing",
+  "second": "it killed",
+  "correct": "it killing[?]",
+  "verdict": "neither",
+  "note": "the word after although is 'it', not 'the'; the ending of kill- is lost at a hole, -ing or -ed not decidable"
+ },
+ {
+  "first": "",
+  "second": "&",
+  "correct": "&",
+  "verdict": "second",
+  "note": "a small & follows the struck 'the'; doubtful"
+ },
+ {
+  "first": "",
+  "second": "watered",
+  "correct": "watered",
+  "verdict": "second",
+  "note": "w-a-t-e-r-e-d at the end of the line"
+ },
+ {
+  "first": "&",
+  "second": "I",
+  "correct": "I",
+  "verdict": "second",
+  "note": "reads I before 'was glad'; stained"
+ },
+ {
+  "first": "",
+  "second": "From Rio de Janeiro towards July 12",
+  "correct": "From Rio de Janeiro towards July 12",
+  "verdict": "equivalent",
+  "note": "heading; first reader put it in date_ms, second in the text"
+ },
+ {
+  "first": "6",
+  "second": "8",
+  "correct": "6",
+  "verdict": "first",
+  "note": "open-topped 6 as elsewhere in this hand"
+ },
+ {
+  "first": "way",
+  "second": "weigh",
+  "correct": "weigh",
+  "verdict": "second",
+  "note": "g descender and final h visible"
+ },
+ {
+  "first": "moderate",
+  "second": "",
+  "correct": "moderate[?]",
+  "verdict": "unreadable",
+  "note": "only the ending -te shows through the stain"
+ },
+ {
+  "first": "abreast",
+  "second": "abrest the Sugar",
+  "correct": "abrest[?] the Sugar[?]",
+  "verdict": "second",
+  "note": "abrest has no second a; 'the Sugar' is faint in the stain, doubtful"
+ },
+ {
+  "first": "out with us &",
+  "second": "",
+  "correct": "out with us &",
+  "verdict": "first",
+  "note": "'out with us' can be made out before 'carried away'"
+ },
+ {
+  "first": "&",
+  "second": "T G",
+  "correct": "T G",
+  "verdict": "second",
+  "note": "T G stands before 'back stay'"
+ },
+ {
+  "first": "tis",
+  "second": "it is",
+  "correct": "tis[?]",
+  "verdict": "unreadable",
+  "note": "under mould; one short word before 'the worst' seems more likely than two"
+ },
+ {
+  "first": "tends",
+  "second": "tend",
+  "correct": "tends",
+  "verdict": "first",
+  "note": "a trace of s after the d; doubtful"
+ },
+ {
+  "first": "honour",
+  "second": "honor",
+  "correct": "honour",
+  "verdict": "first",
+  "note": "-our ending"
+ },
+ {
+  "first": "northward",
+  "second": "southward",
+  "correct": "northward",
+  "verdict": "first",
+  "note": "one stroke (r) between o and th"
+ },
+ {
+  "first": "breeze",
+  "second": "breezes",
+  "correct": "breezes",
+  "verdict": "second",
+  "note": "ends in s"
+ },
+ {
+  "first": "Latd",
+  "second": "Latt",
+  "correct": "Latd",
+  "verdict": "first",
+  "note": "last letter round (raised d), unlike the tt of Latt on other leaves"
+ },
+ {
+  "first": "acct",
+  "second": "act",
+  "correct": "act",
+  "verdict": "second",
+  "note": "a, one c, t"
+ }
+]

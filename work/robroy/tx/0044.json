@@ -1,0 +1,51 @@
+{
+  "leaf": 44,
+  "kind": "sea-log",
+  "running_head": "to the Sandwich Islands & N W America",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "Friday Decr 7th 1821",
+      "date_iso": "1821-12-07",
+      "place_ms": "",
+      "courses": ["N W"],
+      "winds": ["E N E"],
+      "margin": "139",
+      "text": "Begins with moderate breezes and\npleasant At 2 P.M. Bent the F. Gib\nMiddle part with a light breeze\nEnds moderate and pleasant\n114 ds Out\nObs Lat 6.55 S",
+      "lat_ms": "Obs Lat 6.55 S",
+      "lon_ms": "",
+      "lat": -6.917,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Saturday Decr 8th 1821.",
+      "date_iso": "1821-12-08",
+      "place_ms": "",
+      "courses": ["N W"],
+      "winds": ["East"],
+      "margin": "151",
+      "text": "Commences with moderate breezes\nall drawing sail out\nAt 9 PM Set the M. T. G. Steeringsail\nModerate & pleasant through the night\nEnds pleasant\nObs Lat 4.55[?] S\n115 ds out",
+      "lat_ms": "Obs Lat 4.55[?] S",
+      "lon_ms": "",
+      "lat": -4.917,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Sunday Decr 9th 1821",
+      "date_iso": "1821-12-09",
+      "place_ms": "",
+      "courses": ["N W", "N W by W"],
+      "winds": ["E S E", "S E"],
+      "margin": "128",
+      "text": "This 24 hours Begins with moderate breezes\n~~and pleasant~~ from S E Cloudy\nAt 1 PM Set L. Lower Steeringsail\nAt 11 PM Set the M Sail\nEnds moderate and very warm\nObs Lat 3.34 S.\n116 ds out",
+      "lat_ms": "Obs Lat 3.34 S.",
+      "lon_ms": "",
+      "lat": -3.567,
+      "lon": null
+    }
+  ],
+  "uncertain": "8 Dec latitude is faint and enclosed in a flourish; read 4.55 S, the minutes could be 50. A small pencil '14' sits in the winds column beside 8 Dec. 'East' on 8 Dec has a line through it that looks like the ruling. No longitudes on this page.",
+  "summary": "Sea log, 7 to 9 December 1821, steering north-west in moderate easterly and south-easterly breezes from 6.55 S to 3.34 S, weather pleasant and very warm. 114 to 116 days out."
+}

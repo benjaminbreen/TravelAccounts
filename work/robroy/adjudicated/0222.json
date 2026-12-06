@@ -1,0 +1,79 @@
+[
+ {
+  "first": "Latd",
+  "second": "Latt",
+  "correct": "Latt",
+  "verdict": "second",
+  "note": "two crossed uprights, tt; no d"
+ },
+ {
+  "first": "East",
+  "second": "Eastd",
+  "correct": "East",
+  "verdict": "first",
+  "note": "no superscript d visible after the t; stained"
+ },
+ {
+  "first": "Ob Latd",
+  "second": "Obs Latt",
+  "correct": "Obs Latt",
+  "verdict": "second",
+  "note": "Ob with the same final s curl as the other Obs on the page; Latt has two crossed uprights, tt; no d"
+ },
+ {
+  "first": "Latd",
+  "second": "Latt",
+  "correct": "Latt",
+  "verdict": "second",
+  "note": "two crossed uprights, tt; no d"
+ },
+ {
+  "first": "PM",
+  "second": "P M",
+  "correct": "P M",
+  "verdict": "equivalent",
+  "note": "word division"
+ },
+ {
+  "first": "N E",
+  "second": "NE",
+  "correct": "N E",
+  "verdict": "equivalent",
+  "note": "word division"
+ },
+ {
+  "first": "Ob Latd",
+  "second": "Obs Latt",
+  "correct": "Obs Latt",
+  "verdict": "second",
+  "note": "Obs with final s; two crossed uprights, tt; no d"
+ },
+ {
+  "first": "current",
+  "second": "currant",
+  "correct": "currant",
+  "verdict": "second",
+  "note": "a before nt"
+ },
+ {
+  "first": "Ob Latd",
+  "second": "Obs Latt",
+  "correct": "Obs Latt",
+  "verdict": "second",
+  "note": "Obs with final s; two crossed uprights, tt; no d"
+ },
+ {
+  "first": "Long Obs 33 16",
+  "second": "S",
+  "correct": "Long Obs 33 16",
+  "verdict": "equivalent",
+  "note": "same line placed in different order by the two readers; the small mark after 1 27 that the second reads S[?] cannot be decided"
+ },
+ {
+  "first": "",
+  "second": "Long Obs 33 16",
+  "correct": "Long Obs 33 16",
+  "verdict": "equivalent",
+  "note": "same line, different order"
+ }
+]

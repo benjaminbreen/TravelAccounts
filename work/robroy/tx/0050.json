@@ -1,0 +1,51 @@
+{
+  "leaf": 50,
+  "kind": "sea-log",
+  "running_head": "from Boston U S A to the Coast of N W America",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "Thursday Decr 13th 1821",
+      "date_iso": "1821-12-13",
+      "place_ms": "",
+      "courses": ["N W", "N W by W", "N W"],
+      "winds": ["South", "S E"],
+      "margin": "62 1/2[?] [pencil]",
+      "text": "Commences with light airs from the Southward\nand very warm\nAt 7 took in the Lower Sturingsails\nAt 8 Set them again\nPleasant through the Night\nEnds warm or rather hot on the equator and\nno prospect of more wind\n120 ds out Lat 1.44 North",
+      "lat_ms": "Lat 1.44 North",
+      "lon_ms": "",
+      "lat": 1.733,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Friday Decr 14th 1821",
+      "date_iso": "1821-12-14",
+      "place_ms": "",
+      "courses": ["N W by N"],
+      "winds": ["S E", "S E by S"],
+      "margin": "141 1/2[?] [pencil]",
+      "text": "This 24 hours Commences with light\nbreeses from the S E and pleasant\nMidnight Cloudy\nEnds fresh breeses and Cloudy\n121 ds Out Obs Lat 3.28 N",
+      "lat_ms": "Obs Lat 3.28 N",
+      "lon_ms": "",
+      "lat": 3.467,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Saturday 15th Decr 1821",
+      "date_iso": "1821-12-15",
+      "place_ms": "",
+      "courses": ["N W by N", "N W", "N W 1/2 W"],
+      "winds": ["S E by S", "S S E", "South"],
+      "margin": "159[?] [pencil]",
+      "text": "Begins with a fine breese from the Southward\nand Cloudy\nAt 4 P M Bent a new Main Sail\nMidnight Cloudy with showers of Rain\nEnds pleasant and very warm\nObs Lat 5.34\nLong by Obs Dis of [sun symbol] & [moon symbol] 124°. 19' 1/2 W\nalias[?] 125. 55\n122 ds out",
+      "lat_ms": "Obs Lat 5.34",
+      "lon_ms": "Long by Obs Dis of [sun] & [moon] 124°. 19' 1/2 W",
+      "lat": 5.567,
+      "lon": -124.325
+    }
+  ],
+  "uncertain": "Pencil distance figures in the courses column are faint (62 1/2?, 141 1/2?, 159?). The latitude on 15 Dec has no N/S letter; taken as north from the sequence. Below the lunar longitude a small note reads 'alias[?] 125. 55', probably a second longitude value. Sun and moon are drawn as small faces.",
+  "summary": "Rob Roy heading north-west just north of the equator, 13-15 December 1821, 120-122 days out, light southerly and south-east winds and great heat. A new mainsail is bent on the 15th and a lunar-distance longitude of 124.19 1/2 W is taken."
+}

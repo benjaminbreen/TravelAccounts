@@ -1,0 +1,48 @@
+[
+ {
+  "first": "Enterance",
+  "second": "Entrance",
+  "correct": "Enterance",
+  "verdict": "first"
+ },
+ {
+  "first": "",
+  "second": "d",
+  "correct": "d",
+  "verdict": "second",
+  "note": "superscript d: Westd"
+ },
+ {
+  "first": "",
+  "second": "d",
+  "correct": "d",
+  "verdict": "second",
+  "note": "superscript d: Westd"
+ },
+ {
+  "first": "OC",
+  "second": "Ok",
+  "correct": "OC",
+  "verdict": "first"
+ },
+ {
+  "first": "since",
+  "second": "sence",
+  "correct": "sence",
+  "verdict": "second",
+  "note": "no i-dot"
+ },
+ {
+  "first": "OC",
+  "second": "Ok",
+  "correct": "OC",
+  "verdict": "first"
+ },
+ {
+  "first": "little",
+  "second": "",
+  "correct": "little",
+  "verdict": "first",
+  "note": "the line over 'but little' is at t-bar height and continues as the bar of 'trade'; read as cross-strokes, not a deletion; doubtful"
+ }
+]

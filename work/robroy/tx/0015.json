@@ -1,0 +1,51 @@
+{
+  "leaf": 15,
+  "kind": "sea-log",
+  "running_head": "Brig Rob Roy round the World",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "Thursday Sept 13 1821",
+      "date_iso": "1821-09-13",
+      "place_ms": "",
+      "courses": ["S S E", "S ½ E", "South", "S by W"],
+      "winds": ["West", "W by S"],
+      "margin": "111[?] [pencil]",
+      "text": "Begins Light Breezes from the Westward\nand a Smooth sea all sail out\nMidnight pleasant & Clear\nDay light Clear & pleasant a ship in Sight\n29 ds Out\nLat 7. 23 N",
+      "lat_ms": "Lat 7. 23 N",
+      "lon_ms": "",
+      "lat": 7.383,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Friday Sept 14 1821",
+      "date_iso": "1821-09-14",
+      "place_ms": "",
+      "courses": ["S S E", "S by E", "S S W", "S by W", "S by E"],
+      "winds": ["S W", "W by S"],
+      "margin": "97 [pencil]",
+      "text": "Begins Light Winds from S West\nAt 7 P M heavy squalls of rain took in\nF T G Sails and M Royal\nMiddle part Cloudy\nEnds Moderate & Cloudy\n30 ds Out\nLat Obs 5.55 N",
+      "lat_ms": "Lat Obs 5.55 N",
+      "lon_ms": "",
+      "lat": 5.917,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Saturday 15 1821",
+      "date_iso": "1821-09-15",
+      "place_ms": "",
+      "courses": ["S S E", "S", "S ½ W", "S S E [pencil]", "S E by S"],
+      "winds": ["W S W", "S S W"],
+      "margin": "99½[?] [pencil, smudged]",
+      "text": "Commences with heavy showers of rain\nall sail out on the wind\nAt 6 Squally took in the F T G Sail\nAt 7 hauled up the Mainsail & took in the\nM T G Sail\nAt 2 Set the Mainsail & Trysail\nDaylight squally and a head sea from the\nS E At 9 a Brig to Windward\n31 ds Out\nNo Obs [flourish]",
+      "lat_ms": "No Obs",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "Thursday's latitude: the first minutes figure is overwritten; read 7.23. Pencil distance for Thursday is 111 or 101; Saturday's pencil figure is smudged (99½ doubtful). The Saturday heading has no month. The fourth Saturday course 'S S E' is in pencil. Knots are left blank for much of Thursday and Saturday (ditto marks or dots).",
+  "summary": "Rob Roy 29 to 31 days out, working south from 7.23 N to 5.55 N against light westerly and south-westerly winds with heavy rain squalls and a head sea; a ship seen on 13 September and a brig to windward on the 15th, when no observation was had."
+}

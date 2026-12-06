@@ -1,0 +1,65 @@
+{
+  "leaf": 224,
+  "kind": "sea-log",
+  "running_head": "to Boston",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "North 30 July 1825 Atlantic",
+      "date_iso": "1825-07-30",
+      "place_ms": "",
+      "courses": [],
+      "winds": [],
+      "margin": "",
+      "text": "Begins light & variable winds from the southd\na number of tide rips. very strong during the day\n& appear like shoals Ob Latd\n8.21\ndis 61 Miles Long DR 38.45",
+      "lat_ms": "Ob Latd 8.21",
+      "lon_ms": "Long DR 38.45",
+      "lat": 8.35,
+      "lon": -38.75
+    },
+    {
+      "continued": false,
+      "date_ms": "31 July",
+      "date_iso": "1825-07-31",
+      "place_ms": "",
+      "courses": [],
+      "winds": [],
+      "margin": "",
+      "text": "Commences with light winds from S S W\n& cloudy during the night heavy[?] rain\nduring the day appearances of strong currents\nCourse N by W[?]\nDis 110 Miles Obs Latd 9.39 N\nLong DR 39 38 West",
+      "lat_ms": "Obs Latd 9.39 N",
+      "lon_ms": "Long DR 39 38 West",
+      "lat": 9.65,
+      "lon": -39.63
+    },
+    {
+      "continued": false,
+      "date_ms": "Monday 1 August 1825",
+      "date_iso": "1825-08-01",
+      "place_ms": "",
+      "courses": [],
+      "winds": [],
+      "margin": "",
+      "text": "Light & baffling winds from all part of the\ncompass & during the night heavy showers of rain\nAt 4 AM wind became steady at West which\nends the day Ob Latd 10.50 N\nDis 87 Miles Long 39.57 W",
+      "lat_ms": "Ob Latd 10.50 N",
+      "lon_ms": "Long 39.57 W",
+      "lat": 10.83,
+      "lon": -39.95
+    },
+    {
+      "continued": false,
+      "date_ms": "Tuesday 2 Aug",
+      "date_iso": "1825-08-02",
+      "place_ms": "",
+      "courses": [],
+      "winds": [],
+      "margin": "",
+      "text": "Begins moderate breezes from the Westward & cloudy\nduring the night calm & light variable winds\nthick squally weather with heavy thunder & lightning\n& torrents of rain - day light clear wind at west\nwhich by 12 OC veerd to the N N E\nObs Latd 11.40 N\nLong 40.12 W",
+      "lat_ms": "Obs Latd 11.40 N",
+      "lon_ms": "Long 40.12 W",
+      "lat": 11.67,
+      "lon": -40.2
+    }
+  ],
+  "uncertain": "Water stain and mould in the middle of the page, worst over the 31 July and 1 August entries; the words there are read through the stain but the numbers at the right edge are clear. In the first date line 'July' is circled. The 30 July latitude 8.21 has no N beside it (the date line says North Atlantic). The 31 July course is 'N by W' or possibly 'N N W'. '1825' in the Monday heading is partly lost. A long ink smear runs diagonally across the lower right corner and there are two blots over the Tuesday entry; nothing is lost to them.",
+  "summary": "Brig Lascar bound for Boston in the North Atlantic, 30 July to 2 August 1825, working north from 8.21 N to 11.40 N near 40 W in the doldrums: light baffling winds, tide rips that look like shoals, strong currents, heavy rain, thunder and lightning, the wind coming round to N N E on 2 August."
+}

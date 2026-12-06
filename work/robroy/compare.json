@@ -1,0 +1,2854 @@
+[
+ {
+  "leaf": 12,
+  "words": 147,
+  "words2": 147,
+  "differing_words": 11,
+  "diffs": [
+   {
+    "first": "",
+    "second": "Lat 21 57 Obs",
+    "before": "N Begins & Ends Pleasant",
+    "after": "22 days from Boston Lat"
+   },
+   {
+    "first": "Lat 21 57 Obs",
+    "second": "",
+    "before": "Pleasant 22 days from Boston",
+    "after": "When the clouds came and"
+   },
+   {
+    "first": "Lightnings",
+    "second": "Lightning",
+    "before": "the Tempest gathered and the",
+    "after": "of Heaven flash d in"
+   },
+   {
+    "first": "Battle",
+    "second": "",
+    "before": "horses the rushing together of",
+    "after": "and Garments roll d in"
+   },
+   {
+    "first": "",
+    "second": "Fine",
+    "before": "roll d in Blood the",
+    "after": "Brig R Roy is the"
+   }
+  ]
+ },
+ {
+  "leaf": 27,
+  "words": 269,
+  "words2": 276,
+  "differing_words": 12,
+  "diffs": [
+   {
+    "first": "&c AM",
+    "second": "A M",
+    "before": "the breeze freshens At 6",
+    "after": "Made the East Side of"
+   },
+   {
+    "first": "memo",
+    "second": "Mem",
+    "before": "distant 15 or 10 Miles",
+    "after": "this rock when first seen"
+   },
+   {
+    "first": "",
+    "second": "d",
+    "before": "3 P M Single Reef",
+    "after": "the Topsails At 7 P"
+   },
+   {
+    "first": "",
+    "second": "d",
+    "before": "At 7 P M Reef",
+    "after": "the Trysail and took in"
+   },
+   {
+    "first": "",
+    "second": "d",
+    "before": "Top Gallant Yards and furl",
+    "after": "the Main Sail At 7"
+   },
+   {
+    "first": "AM",
+    "second": "A m",
+    "before": "the Main Sail At 7",
+    "after": "took in the Trysail at"
+   },
+   {
+    "first": "AM",
+    "second": "A M",
+    "before": "took them in At 2",
+    "after": "Set M Sail Trysail Spencer"
+   },
+   {
+    "first": "",
+    "second": "d",
+    "before": "Top Gallant Sails Single Reef",
+    "after": "the Topsails and Double Reef"
+   },
+   {
+    "first": "",
+    "second": "d",
+    "before": "the Topsails and Double Reef",
+    "after": "the Trysail 71 Ds Out"
+   }
+  ]
+ },
+ {
+  "leaf": 39,
+  "words": 217,
+  "words2": 217,
+  "differing_words": 9,
+  "diffs": [
+   {
+    "first": "105",
+    "second": "165",
+    "before": "breezes and warm pleasant weather",
+    "after": "ds Out Obs Lat 22"
+   },
+   {
+    "first": "the",
+    "second": "",
+    "before": "Soup after which the drank",
+    "after": "health of our absent friends"
+   },
+   {
+    "first": "Drownded",
+    "second": "Drown d",
+    "before": "of our absent friends &",
+    "after": "our sorrows in potent Libations"
+   },
+   {
+    "first": "A M",
+    "second": "Am",
+    "before": "Cloudy At 1/2 past 1",
+    "after": "Set Larbourd Steeringsail and furld"
+   },
+   {
+    "first": "Larbourd",
+    "second": "Larboard",
+    "before": "past 1 A M Set",
+    "after": "Steeringsail and furld the Trysail"
+   },
+   {
+    "first": "furld",
+    "second": "furl d",
+    "before": "M Set Larbourd Steeringsail and",
+    "after": "the Trysail At 6 took"
+   }
+  ]
+ },
+ {
+  "leaf": 45,
+  "words": 322,
+  "words2": 324,
+  "differing_words": 11,
+  "diffs": [
+   {
+    "first": "in",
+    "second": "1st",
+    "before": "E monsoon sets in steady",
+    "after": "November equinox should be avoided"
+   },
+   {
+    "first": "but",
+    "second": "",
+    "before": "November equinox should be avoided",
+    "after": "it sets in with a"
+   },
+   {
+    "first": "Nd",
+    "second": "N E",
+    "before": "Rock a little to the",
+    "after": "which appears at a distance"
+   },
+   {
+    "first": "LaMaria",
+    "second": "LeMaire",
+    "before": "went through the Straits of",
+    "after": "kept the Eastern side aboard"
+   },
+   {
+    "first": "",
+    "second": "Brig",
+    "before": "Woahoo | Sch Eanos Attoii",
+    "after": "Paragon Capt Henry | Owhyhee"
+   },
+   {
+    "first": "Schr",
+    "second": "Sch",
+    "before": "Capt Henry | Owhyhee Grimes",
+    "after": "Eagle | Bordeaux Packet +"
+   },
+   {
+    "first": "picol",
+    "second": "picul",
+    "before": "Adams Sold for 28 000",
+    "after": "Sandal Wood + Brig Tamahowrafana"
+   },
+   {
+    "first": "Tamahowrafana",
+    "second": "Tamahourafana",
+    "before": "picol Sandal Wood + Brig",
+    "after": "Capt Bill + Brig Becket"
+   },
+   {
+    "first": "Ships",
+    "second": "& Chiefs",
+    "before": "& Small Craft + Kings",
+    "after": "Vessels"
+   }
+  ]
+ },
+ {
+  "leaf": 51,
+  "words": 174,
+  "words2": 177,
+  "differing_words": 16,
+  "diffs": [
+   {
+    "first": "breeses",
+    "second": "breezes",
+    "before": "Begins with fresh",
+    "after": "and Clear hot weather Ends"
+   },
+   {
+    "first": "do x",
+    "second": "",
+    "before": "24 Long Obs 127 07",
+    "after": "123 ds out Commences with"
+   },
+   {
+    "first": "",
+    "second": "do x",
+    "before": "do x 123 ds out",
+    "after": "Commences with a moderate breese"
+   },
+   {
+    "first": "breese",
+    "second": "breeze",
+    "before": "out Commences with a moderate",
+    "after": "and pleasant all sail out"
+   },
+   {
+    "first": "shortend",
+    "second": "shorten d",
+    "before": "made sail at 7 Squally",
+    "after": "Sail At 1/2 past 8"
+   },
+   {
+    "first": "Tackd",
+    "second": "Tack d",
+    "before": "Sail At 1/2 past 8",
+    "after": "Ship to the N W"
+   },
+   {
+    "first": "suppose",
+    "second": "suppos d",
+    "before": "W this Squally weather is",
+    "after": "to be the beginning of"
+   },
+   {
+    "first": "breeses",
+    "second": "breezes",
+    "before": "50 N Begins with light",
+    "after": "and Cloudy At 2 P"
+   },
+   {
+    "first": "Jib",
+    "second": "Gib",
+    "before": "Set the Royals and flying",
+    "after": "At 7 P M Set"
+   },
+   {
+    "first": "Sturingsails",
+    "second": "Steeringsails",
+    "before": "M & M T Gall",
+    "after": "Ends as usual pleasant never"
+   },
+   {
+    "first": "their",
+    "second": "there",
+    "before": "as usual pleasant never was",
+    "after": "a vessel on a Voyage"
+   }
+  ]
+ },
+ {
+  "leaf": 63,
+  "words": 221,
+  "words2": 229,
+  "differing_words": 17,
+  "diffs": [
+   {
+    "first": "reefd",
+    "second": "reef d",
+    "before": "very high sea under Close",
+    "after": "Main Top Sail Laying too"
+   },
+   {
+    "first": "reefd",
+    "second": "reef d",
+    "before": "moderate 12 more moderate Set",
+    "after": "Fore Sail 4 A M"
+   },
+   {
+    "first": "reefd",
+    "second": "reef d",
+    "before": "4 A M Set double",
+    "after": "Trysail and Fore top Mast"
+   },
+   {
+    "first": "½",
+    "second": "1/2",
+    "before": "Fore top Mast Stay Sail",
+    "after": "past 4 Set Close reefd"
+   },
+   {
+    "first": "reefd",
+    "second": "reef d",
+    "before": "½ past 4 Set Close",
+    "after": "F Top Sail Ends fresh"
+   },
+   {
+    "first": "",
+    "second": "d",
+    "before": "6 A M Close reef",
+    "after": "the Top Sails At 8"
+   },
+   {
+    "first": "Reefd",
+    "second": "Reef d",
+    "before": "the Top Sails At 8",
+    "after": "the F Sail and handed"
+   },
+   {
+    "first": "½",
+    "second": "1/2",
+    "before": "in the Fore top Sail",
+    "after": "past 2 took in the"
+   },
+   {
+    "first": "reefd",
+    "second": "reef d",
+    "before": "and hove too under Close",
+    "after": "M Topsail First part heavy"
+   },
+   {
+    "first": "reefd",
+    "second": "reef d",
+    "before": "7 A M Set double",
+    "after": "Trysail Fore top M Staysail"
+   }
+  ]
+ },
+ {
+  "leaf": 66,
+  "words": 438,
+  "words2": 438,
+  "differing_words": 9,
+  "diffs": [
+   {
+    "first": "heave",
+    "second": "leave",
+    "before": "obliged to lie down and",
+    "after": "up his accounts at 8"
+   },
+   {
+    "first": "Primes",
+    "second": "Prime",
+    "before": "few Land furs & no",
+    "after": "the Chiefs say they will"
+   },
+   {
+    "first": "",
+    "second": "th",
+    "before": "tomorrow heavy rain & wind",
+    "after": "March Mch 1st This day"
+   },
+   {
+    "first": "1st",
+    "second": "1th",
+    "before": "rain & wind March Mch",
+    "after": "This day Begins & Ends"
+   },
+   {
+    "first": "Quaw",
+    "second": "Quan",
+    "before": "on board but no trade",
+    "after": "Couson 4 Mch 3d 1822"
+   },
+   {
+    "first": "s draw",
+    "second": "drow",
+    "before": "conveniently plenty of the Borneo",
+    "after": "along side for sale the"
+   },
+   {
+    "first": "all",
+    "second": "",
+    "before": "makes them look most horribly",
+    "after": "the men are Cloathed with"
+   },
+   {
+    "first": "",
+    "second": "Smoket",
+    "before": "the same light When a",
+    "after": "Chief dies"
+   }
+  ]
+ },
+ {
+  "leaf": 67,
+  "words": 430,
+  "words2": 430,
+  "differing_words": 8,
+  "diffs": [
+   {
+    "first": "is",
+    "second": "his",
+    "before": "it exposed to the winds",
+    "after": "tribe have a tradition that"
+   },
+   {
+    "first": "kinds",
+    "second": "kind",
+    "before": "large noe and took all",
+    "after": "of animals in to and"
+   },
+   {
+    "first": "they",
+    "second": "the",
+    "before": "left him high & Dry",
+    "after": "first vessel that come re"
+   },
+   {
+    "first": "come re",
+    "second": "came ew",
+    "before": "Dry they first vessel that",
+    "after": "sold them a Iron pot"
+   },
+   {
+    "first": "n",
+    "second": "on",
+    "before": "that there was any inhabitants",
+    "after": "the Globe except themselves was"
+   },
+   {
+    "first": "deminishing",
+    "second": "diminishing",
+    "before": "are continually fighting and are",
+    "after": "very fast Cocklanes this tribe"
+   },
+   {
+    "first": "in",
+    "second": "of",
+    "before": "there is not much danger",
+    "after": "sending a Boat a shore"
+   }
+  ]
+ },
+ {
+  "leaf": 75,
+  "words": 322,
+  "words2": 331,
+  "differing_words": 20,
+  "diffs": [
+   {
+    "first": "to",
+    "second": "",
+    "before": "in thick weather Stand over",
+    "after": "the Eastward & keep the"
+   },
+   {
+    "first": "Eastd",
+    "second": "East d",
+    "before": "shure you are to the",
+    "after": "of the pt when you"
+   },
+   {
+    "first": "",
+    "second": "the",
+    "before": "can go round and round",
+    "after": "East off the rocks in"
+   },
+   {
+    "first": "off",
+    "second": "of",
+    "before": "go round and round East",
+    "after": "the rocks in safety by"
+   },
+   {
+    "first": "",
+    "second": "do",
+    "before": "of water which you can",
+    "after": "by when you deepen your"
+   },
+   {
+    "first": "Isld",
+    "second": "Isl d",
+    "before": "weather the rocks off Stephens",
+    "after": "are often taken for that"
+   },
+   {
+    "first": "Isld",
+    "second": "Isl d",
+    "before": "one rocks & off the",
+    "after": "two in a N N"
+   },
+   {
+    "first": "SSE",
+    "second": "S S E",
+    "before": "a N N W &",
+    "after": "direction from each other and"
+   },
+   {
+    "first": "Isld Esyas",
+    "second": "Isl d Ezyas",
+    "before": "I saw the breaker off",
+    "after": "the N Eastern pt of"
+   },
+   {
+    "first": "Isld",
+    "second": "Isl d",
+    "before": "N Eastern pt of the",
+    "after": "in range with the rock"
+   },
+   {
+    "first": "Northd",
+    "second": "North d",
+    "before": "Rose & bound to the",
+    "after": "the tide flood sets very"
+   }
+  ]
+ },
+ {
+  "leaf": 83,
+  "words": 374,
+  "words2": 374,
+  "differing_words": 18,
+  "diffs": [
+   {
+    "first": "",
+    "second": "a",
+    "before": "still to the North and",
+    "after": "stiff breezes standing across the"
+   },
+   {
+    "first": "breezes",
+    "second": "breeze",
+    "before": "to the North and stiff",
+    "after": "standing across the straits tacking"
+   },
+   {
+    "first": "across",
+    "second": "acrost",
+    "before": "North and stiff breezes standing",
+    "after": "the straits tacking ship evry"
+   },
+   {
+    "first": "evry",
+    "second": "every",
+    "before": "across the straits tacking ship",
+    "after": "hour at sun down opposite"
+   },
+   {
+    "first": "fired",
+    "second": "",
+    "before": "along side purchased One Otter",
+    "after": "a number of Guns the"
+   },
+   {
+    "first": "OC",
+    "second": "Ok",
+    "before": "of Hudson Hoo about 9",
+    "after": "opened the Harbour and saw"
+   },
+   {
+    "first": "Hoods now Hoo",
+    "second": "",
+    "before": "Capt Harris came on board",
+    "after": "This pleasant and remarkably warm"
+   },
+   {
+    "first": "",
+    "second": "Hoods now Hoo",
+    "before": "remarkably warm a little trade",
+    "after": "this day entered into an"
+   },
+   {
+    "first": "d",
+    "second": "",
+    "before": "day an unfortunate affair happen",
+    "after": "on board our Brig it"
+   },
+   {
+    "first": "",
+    "second": "&",
+    "before": "Brig it was this Cowell",
+    "after": "was leaning over the side"
+   },
+   {
+    "first": "2d",
+    "second": "2",
+    "before": "fellow in a Canoe the",
+    "after": "Mate Lampher was standing by"
+   },
+   {
+    "first": "sd",
+    "second": "and",
+    "before": "offered too much when he",
+    "after": "Cowell said to him Chi"
+   },
+   {
+    "first": "their",
+    "second": "there",
+    "before": "and struck him the pulling",
+    "after": "hair is a thing they"
+   },
+   {
+    "first": "&c",
+    "second": "&&c",
+    "before": "board if he forgot Mirso",
+    "after": "he now tells him frankly"
+   }
+  ]
+ },
+ {
+  "leaf": 87,
+  "words": 329,
+  "words2": 336,
+  "differing_words": 29,
+  "diffs": [
+   {
+    "first": "",
+    "second": "Shebashers May 4th 1822",
+    "before": "",
+    "after": "Commences pleasant with light breezes"
+   },
+   {
+    "first": "breezes",
+    "second": "breeses",
+    "before": "Commences pleasant with light",
+    "after": "from the Eastward a number"
+   },
+   {
+    "first": "furs",
+    "second": "fur",
+    "before": "side some small trade in",
+    "after": "At 8 OC this morning"
+   },
+   {
+    "first": "OC",
+    "second": "Ok",
+    "before": "trade in furs At 8",
+    "after": "this morning unmoored with light"
+   },
+   {
+    "first": "breezes",
+    "second": "breeses",
+    "before": "this morning unmoored with light",
+    "after": "from the Eastward but were"
+   },
+   {
+    "first": "breeze",
+    "second": "breese",
+    "before": "the Straits took a stiff",
+    "after": "from the Westward Clost reeft"
+   },
+   {
+    "first": "Clost reeft",
+    "second": "Close reef",
+    "before": "stiff breeze from the Westward",
+    "after": "the Topsails all day and"
+   },
+   {
+    "first": "breezes",
+    "second": "breeses",
+    "before": "to the Northward and fresh",
+    "after": "off the South and West"
+   },
+   {
+    "first": "hauld",
+    "second": "haul d",
+    "before": "trade at sundown the wind",
+    "after": "to the Westward ends at"
+   },
+   {
+    "first": "ends",
+    "second": "and",
+    "before": "wind hauld to the Westward",
+    "after": "at 11 OC past Point"
+   },
+   {
+    "first": "OC",
+    "second": "Ok",
+    "before": "the Westward ends at 11",
+    "after": "past Point rose At day"
+   },
+   {
+    "first": "breezes",
+    "second": "breeses",
+    "before": "again becalmed at 3 fresh",
+    "after": "from the Westward made sail"
+   },
+   {
+    "first": "Esaas",
+    "second": "d Ezeas",
+    "before": "down again becalmed off Isl",
+    "after": "& Dundas In the Night"
+   },
+   {
+    "first": "Esaas",
+    "second": "Ezeas",
+    "before": "Night passed between Dundas and",
+    "after": "Islands the wind Dying towed"
+   },
+   {
+    "first": "swep",
+    "second": "swept",
+    "before": "the wind Dying towed &",
+    "after": "through the passage In the"
+   },
+   {
+    "first": "OC",
+    "second": "Ok",
+    "before": "the morning calm at 9",
+    "after": "light winds & variable the"
+   },
+   {
+    "first": "OC",
+    "second": "Ok",
+    "before": "Citty and at about 4",
+    "after": "we also came to Anchor"
+   },
+   {
+    "first": "2d",
+    "second": "2",
+    "before": "Necoot on board Lamphier our",
+    "after": "Mate put off duty for"
+   },
+   {
+    "first": "can Crow",
+    "second": "with Coon Cow",
+    "before": "&c the Divil to pay",
+    "after": "in this passage if bound"
+   },
+   {
+    "first": "Larbgard",
+    "second": "Larboard",
+    "before": "in the passage on the",
+    "after": "hand During the Night weighed"
+   },
+   {
+    "first": "Starbord",
+    "second": "Starboard",
+    "before": "the Small Island on the",
+    "after": "hand"
+   }
+  ]
+ },
+ {
+  "leaf": 92,
+  "words": 422,
+  "words2": 423,
+  "differing_words": 7,
+  "diffs": [
+   {
+    "first": "Enterance",
+    "second": "Entrance",
+    "before": "ahead passed the in the",
+    "after": "of the Straits Larboard side"
+   },
+   {
+    "first": "",
+    "second": "d",
+    "before": "breeses from the N West",
+    "after": "& S West after passing"
+   },
+   {
+    "first": "",
+    "second": "d",
+    "before": "N West & S West",
+    "after": "after passing the Island met"
+   },
+   {
+    "first": "OC",
+    "second": "Ok",
+    "before": "some trade at about 4",
+    "after": "the Owhyhee hove round the"
+   },
+   {
+    "first": "since",
+    "second": "sence",
+    "before": "North Island a few days",
+    "after": "Commences pleasant wind S W"
+   },
+   {
+    "first": "OC",
+    "second": "Ok",
+    "before": "but little trade at 5",
+    "after": "the Owhyhee hove up and"
+   },
+   {
+    "first": "little",
+    "second": "",
+    "before": "natives on board and but",
+    "after": "trade sold Shakes our Whale"
+   }
+  ]
+ },
+ {
+  "leaf": 99,
+  "words": 465,
+  "words2": 470,
+  "differing_words": 23,
+  "diffs": [
+   {
+    "first": "prims",
+    "second": "prime",
+    "before": "side and some trade 27",
+    "after": "there is a good many"
+   },
+   {
+    "first": "OC",
+    "second": "Ok",
+    "before": "board of him At 6",
+    "after": "this morning unmoord and proceeded"
+   },
+   {
+    "first": "breezes",
+    "second": "breeses",
+    "before": "of the harbour with light",
+    "after": "from the Eastd at 12"
+   },
+   {
+    "first": "Eastd",
+    "second": "East d",
+    "before": "with light breezes from the",
+    "after": "at 12 off pt Ebertson"
+   },
+   {
+    "first": "breezes",
+    "second": "breeses",
+    "before": "with thick fog and stiff",
+    "after": "took in Top Gallant Sails"
+   },
+   {
+    "first": "reefd",
+    "second": "reif d",
+    "before": "Top Gallant Sails & Single",
+    "after": "the Top Sails after noon"
+   },
+   {
+    "first": "OC Tackd",
+    "second": "Ok Tack d",
+    "before": "moderate made sail at 8",
+    "after": "Ship to the Eastd thick"
+   },
+   {
+    "first": "Eastd",
+    "second": "East d",
+    "before": "OC Tackd Ship to the",
+    "after": "thick & dark gloomy weather"
+   },
+   {
+    "first": "Enors",
+    "second": "Cubs",
+    "before": "Black Skins at Sebastiers principly",
+    "after": "for 5 fathom as we"
+   },
+   {
+    "first": "fathom",
+    "second": "fathoms",
+    "before": "Sebastiers principly Enors for 5",
+    "after": "as we would give them"
+   },
+   {
+    "first": "breezes",
+    "second": "breeses",
+    "before": "commences calm at 8 light",
+    "after": "from the S E and"
+   },
+   {
+    "first": "breezes",
+    "second": "breeses",
+    "before": "and clear at 12 stiff",
+    "after": "Skitegates bearing South at 4"
+   },
+   {
+    "first": "OC",
+    "second": "Ok",
+    "before": "Skitegates bearing South at 4",
+    "after": "Crossed the Bar 5 fathoms"
+   },
+   {
+    "first": "Breezes",
+    "second": "Breeses",
+    "before": "and in the afternoon stiff",
+    "after": "from the Westward a number"
+   },
+   {
+    "first": "",
+    "second": "he",
+    "before": "same number of fathoms that",
+    "after": "Capt Clark does we should"
+   },
+   {
+    "first": "breezes",
+    "second": "breeses",
+    "before": "miserable trade Commences with stiff",
+    "after": "from the Westward with fog"
+   },
+   {
+    "first": "Breezes",
+    "second": "Breeses",
+    "before": "rain Afternoon Clear and light",
+    "after": "but few natives on board"
+   },
+   {
+    "first": "greatest",
+    "second": "gratest",
+    "before": "Conner on board and the",
+    "after": "begger I ever saw without"
+   }
+  ]
+ },
+ {
+  "leaf": 103,
+  "words": 522,
+  "words2": 534,
+  "differing_words": 43,
+  "diffs": [
+   {
+    "first": "breezes",
+    "second": "breeses",
+    "before": "& Cool at noon fresh",
+    "after": "from the S E &"
+   },
+   {
+    "first": "Sum",
+    "second": "sun",
+    "before": "usual with this tribe U",
+    "after": "Harger Commences & ends with"
+   },
+   {
+    "first": "Enors",
+    "second": "Enoes",
+    "before": "this day got the principal",
+    "after": "most pintorably drunk Morning calm"
+   },
+   {
+    "first": "pintorably",
+    "second": "ably",
+    "before": "got the principal Enors most",
+    "after": "drunk Morning calm & cloudy"
+   },
+   {
+    "first": "breezes",
+    "second": "breeses",
+    "before": "& cloudy at 11 Light",
+    "after": "from the S E and"
+   },
+   {
+    "first": "OC",
+    "second": "Ok",
+    "before": "calm & Cloudy At 8",
+    "after": "the Owhyhee towed out of"
+   },
+   {
+    "first": "Northd",
+    "second": "North d",
+    "before": "Capt Grimes for to the",
+    "after": "of Norfolk Sound but Cagen"
+   },
+   {
+    "first": "OC",
+    "second": "Ok",
+    "before": "Henegar & Stickene at 3",
+    "after": "light breezes from the West"
+   },
+   {
+    "first": "breezes",
+    "second": "breeses",
+    "before": "Stickene at 3 OC light",
+    "after": "from the West hove up"
+   },
+   {
+    "first": "",
+    "second": "d",
+    "before": "light breezes from the West",
+    "after": "hove up & in Co"
+   },
+   {
+    "first": "breezes",
+    "second": "breeses",
+    "before": "the Harbour at 8 fresh",
+    "after": "from the S W Cape"
+   },
+   {
+    "first": "breezes",
+    "second": "breeses",
+    "before": "out & out Begins fresh",
+    "after": "from the S E &"
+   },
+   {
+    "first": "Nth",
+    "second": "N th",
+    "before": "E & Cloudy to the",
+    "after": "& Westd of Pt Rose"
+   },
+   {
+    "first": "Westd",
+    "second": "West d",
+    "before": "Cloudy to the Nth &",
+    "after": "of Pt Rose at 10"
+   },
+   {
+    "first": "OC",
+    "second": "Ok",
+    "before": "of Pt Rose at 10",
+    "after": "Weathered the Point at 11"
+   },
+   {
+    "first": "OC",
+    "second": "Ok",
+    "before": "followed him round at 12",
+    "after": "spoke him Capt C said"
+   },
+   {
+    "first": "Northd",
+    "second": "North d",
+    "before": "he should steer for the",
+    "after": "ie N Sound and accordingly"
+   },
+   {
+    "first": "hauld",
+    "second": "haul d",
+    "before": "for Masset at 4 wind",
+    "after": "to the West got caught"
+   },
+   {
+    "first": "Eastd",
+    "second": "East d",
+    "before": "the sultan standing to the",
+    "after": "for pt Rose 1/2 past"
+   },
+   {
+    "first": "Eastd",
+    "second": "East d",
+    "before": "5 Wore ship to the",
+    "after": "at 6 doubled the point"
+   },
+   {
+    "first": "breezes",
+    "second": "breeses",
+    "before": "doubled the point again stiff",
+    "after": "from the West with squalls"
+   },
+   {
+    "first": "",
+    "second": "d",
+    "before": "stiff breezes from the West",
+    "after": "with squalls of rain at"
+   },
+   {
+    "first": "breezes",
+    "second": "breeses",
+    "before": "Rose Morning Begins with light",
+    "after": "from the S East off"
+   },
+   {
+    "first": "Bald",
+    "second": "Ball",
+    "before": "the S East off Cape",
+    "after": "and Clear during the forenoon"
+   },
+   {
+    "first": "breezes",
+    "second": "breeses",
+    "before": "weather moderately warm Begins light",
+    "after": "from the Westd at 1"
+   },
+   {
+    "first": "Westd",
+    "second": "West d",
+    "before": "Begins light breezes from the",
+    "after": "at 1 A M hove"
+   },
+   {
+    "first": "breezes",
+    "second": "breeses",
+    "before": "& during the forenoon light",
+    "after": "from all parts of the"
+   },
+   {
+    "first": "OC",
+    "second": "Ok",
+    "before": "to no Sounding at 1",
+    "after": "P M fresh breezes from"
+   },
+   {
+    "first": "breezes",
+    "second": "breeses",
+    "before": "1 OC P M fresh",
+    "after": "from the Westd tacking ship"
+   },
+   {
+    "first": "Westd",
+    "second": "West d",
+    "before": "M fresh breezes from the",
+    "after": "tacking ship & making the"
+   },
+   {
+    "first": "OC",
+    "second": "Ok",
+    "before": "to the anchorage at 10",
+    "after": "light breezes from the North"
+   },
+   {
+    "first": "breezes",
+    "second": "breeses",
+    "before": "anchorage at 10 OC light",
+    "after": "from the North and at"
+   },
+   {
+    "first": "",
+    "second": "d",
+    "before": "light breezes from the North",
+    "after": "and at 12 OC came"
+   },
+   {
+    "first": "OC",
+    "second": "Ok",
+    "before": "the North and at 12",
+    "after": "came to anchor in 13"
+   }
+  ]
+ },
+ {
+  "leaf": 110,
+  "words": 384,
+  "words2": 381,
+  "differing_words": 31,
+  "diffs": [
+   {
+    "first": "breeses",
+    "second": "breezes",
+    "before": "cloudy & cool with moderate",
+    "after": "from the N E no"
+   },
+   {
+    "first": "N E",
+    "second": "NE",
+    "before": "with moderate breeses from the",
+    "after": "no Indians in sight to"
+   },
+   {
+    "first": "to",
+    "second": "t",
+    "before": "E no Indians in sight",
+    "after": "day Afternoon heavy breeses from"
+   },
+   {
+    "first": "breeses",
+    "second": "breezes",
+    "before": "sight to day Afternoon heavy",
+    "after": "from N E with heavy"
+   },
+   {
+    "first": "breeses",
+    "second": "breezes",
+    "before": "two Anchors ahead ends strong",
+    "after": "dark & rainy Begins with"
+   },
+   {
+    "first": "breeses",
+    "second": "breezes",
+    "before": "& rainy Begins with moderate",
+    "after": "from the Northd & cloudy"
+   },
+   {
+    "first": "breeses",
+    "second": "breezes",
+    "before": "cloudy in the Forenoon fresh",
+    "after": "from S W with light"
+   },
+   {
+    "first": "Sebastiers",
+    "second": "Sebastiens",
+    "before": "or three Canoes alongside &",
+    "after": "the Chief a little trade"
+   },
+   {
+    "first": "a",
+    "second": "",
+    "before": "alongside & Sebastiers the Chief",
+    "after": "little trade 5 Skins Commences"
+   },
+   {
+    "first": "breeses",
+    "second": "breezes",
+    "before": "5 Skins Commences with stiff",
+    "after": "from the N E with"
+   },
+   {
+    "first": "breeses",
+    "second": "breezes",
+    "before": "& no Indians Begins moderate",
+    "after": "from the N E with"
+   },
+   {
+    "first": "Sebastiers",
+    "second": "Sebastiens",
+    "before": "four Indians on board with",
+    "after": "the Chief half drunk ends"
+   },
+   {
+    "first": "breeses",
+    "second": "breezes",
+    "before": "got under way with moderate",
+    "after": "from the N E at"
+   },
+   {
+    "first": "breeses",
+    "second": "breezes",
+    "before": "the Canal & took stiff",
+    "after": "from the S E with"
+   },
+   {
+    "first": "s",
+    "second": "",
+    "before": "More moderate standing for Skidegates",
+    "after": "at 5 OC made the"
+   },
+   {
+    "first": "ahead",
+    "second": "",
+    "before": "5 OC made the Land",
+    "after": "and the southern point which"
+   },
+   {
+    "first": "hauld",
+    "second": "ahead haul",
+    "before": "point which forms the enterance",
+    "after": "up to the Northd &"
+   },
+   {
+    "first": "Pt",
+    "second": "lite",
+    "before": "to the Northd & West",
+    "after": "foggy at 6 took in"
+   },
+   {
+    "first": "hauld up",
+    "second": "haul d",
+    "before": "G Sails & Foresail &",
+    "after": "to the Eastd off shore"
+   },
+   {
+    "first": "on",
+    "second": "or",
+    "before": "home & saw Mrs B",
+    "after": "very sick Commences with moderate"
+   },
+   {
+    "first": "breeses",
+    "second": "breezes",
+    "before": "very sick Commences with moderate",
+    "after": "from the N W &"
+   },
+   {
+    "first": "tackd",
+    "second": "tack d",
+    "before": "the way during the night",
+    "after": "Ship to the West found"
+   },
+   {
+    "first": "breeses",
+    "second": "breezes",
+    "before": "Skitegates s Bar with light",
+    "after": "from the Eastd at 12"
+   },
+   {
+    "first": "the",
+    "second": "",
+    "before": "Bar with light breeses from",
+    "after": "Eastd at 12 Came to"
+   },
+   {
+    "first": "prime",
+    "second": "primes",
+    "before": "alongside & little trade 2",
+    "after": "of old Chuks Begins calm"
+   },
+   {
+    "first": "breeses",
+    "second": "breezes",
+    "before": "the day very light variable",
+    "after": "& warm bought 1 prime"
+   },
+   {
+    "first": "breeses",
+    "second": "breezes",
+    "before": "calm & cloudy Afternoon moderate",
+    "after": "from N W with heavy"
+   }
+  ]
+ },
+ {
+  "leaf": 116,
+  "words": 374,
+  "words2": 377,
+  "differing_words": 9,
+  "diffs": [
+   {
+    "first": "their",
+    "second": "there",
+    "before": "suppose there will be as",
+    "after": "generaly is a good many"
+   },
+   {
+    "first": "",
+    "second": "to",
+    "before": "send a young man here",
+    "after": "the coast that is a"
+   },
+   {
+    "first": "Fredrick",
+    "second": "Frederick",
+    "before": "Stetson arrived here in the",
+    "after": "to night beat through the"
+   },
+   {
+    "first": "Fredrick",
+    "second": "Frederick",
+    "before": "still here I understand the",
+    "after": "lay in Tuck et sarn"
+   },
+   {
+    "first": "Clark",
+    "second": "Clerk girl to",
+    "before": "sarn about a month for",
+    "after": "& folks that have been"
+   },
+   {
+    "first": "Norfork",
+    "second": "Norfolk",
+    "before": "part of their cargo at",
+    "after": "sound & lay there three"
+   },
+   {
+    "first": "in",
+    "second": "&",
+    "before": "complain of our not cruseing",
+    "after": "the cursed division"
+   }
+  ]
+ },
+ {
+  "leaf": 119,
+  "words": 505,
+  "words2": 510,
+  "differing_words": 17,
+  "diffs": [
+   {
+    "first": "house warming N B",
+    "second": "housewarming NB",
+    "before": "& more Expected to Neacoots",
+    "after": "Capt Clark told me the"
+   },
+   {
+    "first": "coming",
+    "second": "comeing",
+    "before": "Capt Cross said about his",
+    "after": "aboard Capt Cross told the"
+   },
+   {
+    "first": "card",
+    "second": "car d",
+    "before": "one Anchor to day and",
+    "after": "out a Kedge to the"
+   },
+   {
+    "first": "card",
+    "second": "car d",
+    "before": "up our two anchors and",
+    "after": "out the Kedge and got"
+   },
+   {
+    "first": "unmoord",
+    "second": "unmoor d",
+    "before": "the Nd the Ship having",
+    "after": "last night had the start"
+   },
+   {
+    "first": "",
+    "second": "do much",
+    "before": "tacks found we could not",
+    "after": "get to the Eastd of"
+   },
+   {
+    "first": "Tumgs",
+    "second": "Tum G",
+    "before": "up to the entrance to",
+    "after": "becalmed swept through and at"
+   },
+   {
+    "first": "7",
+    "second": "½ 6",
+    "before": "becalmed swept through and at",
+    "after": "OC & came to Anchor"
+   }
+  ]
+ },
+ {
+  "leaf": 125,
+  "words": 336,
+  "words2": 337,
+  "differing_words": 3,
+  "diffs": [
+   {
+    "first": "",
+    "second": "language",
+    "before": "forward used very thretning language",
+    "after": "which would hang the whole"
+   },
+   {
+    "first": "Crawly",
+    "second": "Crawley",
+    "before": "light breezes from N W",
+    "after": "struck the Capt once or"
+   },
+   {
+    "first": "entering",
+    "second": "entring",
+    "before": "& very thick snow after",
+    "after": "the passage and 1/4 of"
+   }
+  ]
+ },
+ {
+  "leaf": 132,
+  "words": 548,
+  "words2": 548,
+  "differing_words": 31,
+  "diffs": [
+   {
+    "first": "Warrins",
+    "second": "Warrens",
+    "before": "day light this morning between",
+    "after": "Isld & Cape Pole having"
+   },
+   {
+    "first": "brezes",
+    "second": "breezes",
+    "before": "& tide at 7 Light",
+    "after": "from the N W the"
+   },
+   {
+    "first": "cleared",
+    "second": "cleard",
+    "before": "very fast & at 9",
+    "after": "the passage & stood over"
+   },
+   {
+    "first": "close",
+    "second": "",
+    "before": "for Coo You the Ship",
+    "after": "hauld for Cake at 12"
+   },
+   {
+    "first": "brezes",
+    "second": "breezes",
+    "before": "for Cake at 12 light",
+    "after": "from the S E at"
+   },
+   {
+    "first": "PM",
+    "second": "OC",
+    "before": "the S E at 3",
+    "after": "came to anchor in Coo"
+   },
+   {
+    "first": "Warrins",
+    "second": "Warrens",
+    "before": "from the north part of",
+    "after": "Isld to Coo You W"
+   },
+   {
+    "first": "brezes",
+    "second": "breezes",
+    "before": "N W Commences with light",
+    "after": "from the S E &"
+   },
+   {
+    "first": "PM",
+    "second": "OC",
+    "before": "in the afternoon at 3",
+    "after": "saw a sail off in"
+   },
+   {
+    "first": "AM",
+    "second": "OC",
+    "before": "very near shore at 10",
+    "after": "in the morning at low"
+   },
+   {
+    "first": "three Boats",
+    "second": "Whale Boat",
+    "before": "come very near loosing the",
+    "after": "by some circumstances it appears"
+   },
+   {
+    "first": "PM",
+    "second": "OC",
+    "before": "but little trade at 8",
+    "after": "this evening the Brig got"
+   },
+   {
+    "first": "June",
+    "second": "Since",
+    "before": "South ends calm P S",
+    "after": "Capt Grimes said when he"
+   },
+   {
+    "first": "Capt",
+    "second": "Cpt",
+    "before": "to the South to see",
+    "after": "Clark but went immediately up"
+   },
+   {
+    "first": "AM",
+    "second": "OC",
+    "before": "twiged him compleatly At 2",
+    "after": "last night got under way"
+   },
+   {
+    "first": "brezes",
+    "second": "breezes",
+    "before": "under way with very light",
+    "after": "from the N W &"
+   },
+   {
+    "first": "AM",
+    "second": "OC",
+    "before": "reach Warrens Isld untill 7",
+    "after": "having stood over pretty near"
+   },
+   {
+    "first": "difficulty",
+    "second": "dificulty",
+    "before": "pretty near it had some",
+    "after": "in getting the ship round"
+   },
+   {
+    "first": "hauling round to",
+    "second": "suddenly sprung up at",
+    "before": "getting ashore but the wind",
+    "after": "the N E & stiff"
+   },
+   {
+    "first": "brezes",
+    "second": "breezes",
+    "before": "the N E & stiff",
+    "after": "she went off during the"
+   },
+   {
+    "first": "brezes",
+    "second": "breezes",
+    "before": "N E Commences with moderate",
+    "after": "from the N W &"
+   },
+   {
+    "first": "PM",
+    "second": "OC",
+    "before": "& no trade at 7",
+    "after": "hove up & proceeded out"
+   },
+   {
+    "first": "brezes",
+    "second": "breezes",
+    "before": "John ends cloudy & moderate",
+    "after": "from N E PS John"
+   },
+   {
+    "first": "PS",
+    "second": "P S",
+    "before": "moderate brezes from N E",
+    "after": "John is a clever fellow"
+   },
+   {
+    "first": "Henegar",
+    "second": "Hengar",
+    "before": "down from Stickene bound to",
+    "after": "John at the sight of"
+   },
+   {
+    "first": "John",
+    "second": "",
+    "before": "of the Coo you village",
+    "after": "actualy cried"
+   }
+  ]
+ },
+ {
+  "leaf": 136,
+  "words": 462,
+  "words2": 462,
+  "differing_words": 22,
+  "diffs": [
+   {
+    "first": "brezes",
+    "second": "breezes",
+    "before": "Commences with light",
+    "after": "from the S W &"
+   },
+   {
+    "first": "PM",
+    "second": "OC",
+    "before": "W & clear at 4",
+    "after": "in the After noon Got"
+   },
+   {
+    "first": "brezes",
+    "second": "breezes",
+    "before": "two or three took fresh",
+    "after": "from the same quarter took"
+   },
+   {
+    "first": "PM",
+    "second": "OC",
+    "before": "&c &c &c at 8",
+    "after": "doubled round the Isld off"
+   },
+   {
+    "first": "breze",
+    "second": "breeze",
+    "before": "soon shot out of the",
+    "after": "& were becalmed the Brig"
+   },
+   {
+    "first": "AM",
+    "second": "OC",
+    "before": "of the Compass at 6",
+    "after": "we were abrest of Pt"
+   },
+   {
+    "first": "brezes",
+    "second": "breezes",
+    "before": "Pt St Johns & light",
+    "after": "from the Westd & continue"
+   },
+   {
+    "first": "PM",
+    "second": "OC",
+    "before": "through the day at 6",
+    "after": "capt Grimes came on board"
+   },
+   {
+    "first": "PM",
+    "second": "OC",
+    "before": "board the Brig At 12",
+    "after": "last night doubled point Baker"
+   },
+   {
+    "first": "brezes",
+    "second": "breezes",
+    "before": "doubled point Baker with light",
+    "after": "from the N W but"
+   },
+   {
+    "first": "AM",
+    "second": "OC",
+    "before": "at S W at 8",
+    "after": "hove too for some canoes"
+   },
+   {
+    "first": "brezes",
+    "second": "breezes",
+    "before": "Skins during the day moderate",
+    "after": "from the S W &"
+   },
+   {
+    "first": "PM",
+    "second": "OC",
+    "before": "with light rain at 9",
+    "after": "moderate brezes from North hauld"
+   },
+   {
+    "first": "brezes",
+    "second": "breezes",
+    "before": "rain at 9 PM moderate",
+    "after": "from North hauld on the"
+   },
+   {
+    "first": "North",
+    "second": "Northd",
+    "before": "9 PM moderate brezes from",
+    "after": "hauld on the wind for"
+   },
+   {
+    "first": "north",
+    "second": "Northd",
+    "before": "at day light to the",
+    "after": "of Warrins Isld at 7"
+   },
+   {
+    "first": "Warrins",
+    "second": "Warrens",
+    "before": "light to the north of",
+    "after": "Isld at 7 AM light"
+   },
+   {
+    "first": "AM",
+    "second": "OC",
+    "before": "of Warrins Isld at 7",
+    "after": "light brezes from the S"
+   },
+   {
+    "first": "brezes",
+    "second": "breezes",
+    "before": "Isld at 7 AM light",
+    "after": "from the S W run"
+   },
+   {
+    "first": "AM",
+    "second": "OC",
+    "before": "& the Main at 11",
+    "after": "passed the Bluff & with"
+   },
+   {
+    "first": "PM",
+    "second": "OC",
+    "before": "of the Harbour at 3",
+    "after": "took the wind at N"
+   },
+   {
+    "first": "PM",
+    "second": "OC",
+    "before": "reachd the anchorage at 5",
+    "after": "the Brig arrived soon after"
+   }
+  ]
+ },
+ {
+  "leaf": 139,
+  "words": 418,
+  "words2": 414,
+  "differing_words": 11,
+  "diffs": [
+   {
+    "first": "Brigs",
+    "second": "Brig",
+    "before": "from Boston to day the",
+    "after": "Lascar & Fredrick Sailed &"
+   },
+   {
+    "first": "Fredrick",
+    "second": "Frederick",
+    "before": "day the Brigs Lascar &",
+    "after": "Sailed & beat out of"
+   },
+   {
+    "first": "every",
+    "second": "evry",
+    "before": "breezes from the Westd but",
+    "after": "night since we have been"
+   },
+   {
+    "first": "off",
+    "second": "",
+    "before": "taken great pains to copy",
+    "after": "have been plesant 24 fresh"
+   },
+   {
+    "first": "head way",
+    "second": "headway",
+    "before": "breezes & not making much",
+    "after": "being at 7 OC about"
+   },
+   {
+    "first": "2 1/2",
+    "second": "2½",
+    "before": "Straits to the dis of",
+    "after": "& 3 Miles 10 to"
+   },
+   {
+    "first": "N E",
+    "second": "NE",
+    "before": "which bore at 4 OC",
+    "after": "dis 15 Miles ends moderate"
+   },
+   {
+    "first": "t",
+    "second": "top",
+    "before": "& squally appearances took in",
+    "after": "Gallant Sails & reefd Top"
+   }
+  ]
+ },
+ {
+  "leaf": 146,
+  "words": 483,
+  "words2": 483,
+  "differing_words": 14,
+  "diffs": [
+   {
+    "first": "N E",
+    "second": "NE",
+    "before": "morning made Forresters Island bearing",
+    "after": "dis 15 Miles during the"
+   },
+   {
+    "first": "Ok",
+    "second": "OC",
+    "before": "Cape Murry & at 6",
+    "after": "the Cape bore pr Compass"
+   },
+   {
+    "first": "ballancd",
+    "second": "ballanced",
+    "before": "F & M Topsails &",
+    "after": "Trysail the next day the"
+   },
+   {
+    "first": "Ok",
+    "second": "OC",
+    "before": "S W & at One",
+    "after": "at night passed Cape Murry"
+   },
+   {
+    "first": "",
+    "second": "=",
+    "before": "veerd to the S E",
+    "after": "bore up for Pt Percy"
+   },
+   {
+    "first": "land",
+    "second": "lone",
+    "before": "getting nearly up with the",
+    "after": "rock the wind veerd to"
+   },
+   {
+    "first": "Eastd",
+    "second": "East",
+    "before": "the wind veerd to the",
+    "after": "& we were forced to"
+   },
+   {
+    "first": "Ok",
+    "second": "OC",
+    "before": "came to anchor at 12",
+    "after": "23 & found the Brig"
+   },
+   {
+    "first": "Bullworks",
+    "second": "Bullwarks",
+    "before": "6 weeks ago had his",
+    "after": "stove in & part of"
+   },
+   {
+    "first": "it",
+    "second": "",
+    "before": "& part of his side",
+    "after": "having broke his water ways"
+   },
+   {
+    "first": "",
+    "second": "it",
+    "before": "& the stantions which support",
+    "after": "the Plank Shires & came"
+   },
+   {
+    "first": "Shires",
+    "second": "Shiers",
+    "before": "stantions which support the Plank",
+    "after": "& came very near foundering"
+   },
+   {
+    "first": "22",
+    "second": "25",
+    "before": "of Wind & rain the",
+    "after": "three Kigarnee canoes came in"
+   }
+  ]
+ },
+ {
+  "leaf": 150,
+  "words": 542,
+  "words2": 538,
+  "differing_words": 43,
+  "diffs": [
+   {
+    "first": "Southd",
+    "second": "South",
+    "before": "Main or rather to the",
+    "after": "of Hog Island the Anchorage"
+   },
+   {
+    "first": "Chucknehoo",
+    "second": "Chucknahoo",
+    "before": "with the village Isld of",
+    "after": "to Nd & East less"
+   },
+   {
+    "first": "to",
+    "second": "",
+    "before": "A few Indians came down",
+    "after": "yesterday but no trade this"
+   },
+   {
+    "first": "Ok",
+    "second": "OC",
+    "before": "W & snow at 10",
+    "after": "the wind veerd to the"
+   },
+   {
+    "first": "Southd",
+    "second": "South",
+    "before": "the wind veerd to the",
+    "after": "got under weigh for Casarn"
+   },
+   {
+    "first": "Casarn",
+    "second": "Casarne",
+    "before": "Southd got under weigh for",
+    "after": "at 1 Ok passed Hog"
+   },
+   {
+    "first": "Ok",
+    "second": "OC",
+    "before": "weigh for Casarn at 1",
+    "after": "passed Hog Isld to the"
+   },
+   {
+    "first": "Ok",
+    "second": "OC",
+    "before": "the Anchor again at 5",
+    "after": "& hauld more in shore"
+   },
+   {
+    "first": "their",
+    "second": "this",
+    "before": "number of natives on board",
+    "after": "is Rocks the Indians say"
+   },
+   {
+    "first": "Rocks",
+    "second": "Rocky",
+    "before": "natives on board their is",
+    "after": "the Indians say to the"
+   },
+   {
+    "first": "Southd",
+    "second": "South",
+    "before": "the Indians say to the",
+    "after": "& Westd of Hog Isld"
+   },
+   {
+    "first": "Westd",
+    "second": "West",
+    "before": "say to the Southd &",
+    "after": "of Hog Isld but we"
+   },
+   {
+    "first": "clost",
+    "second": "close",
+    "before": "clear of wind 18 fms",
+    "after": "in shore This harbour is"
+   },
+   {
+    "first": "the Main",
+    "second": "",
+    "before": "from Casarn Village about West",
+    "after": "land of Pt Grindal N"
+   },
+   {
+    "first": "by E",
+    "second": "pr C",
+    "before": "of Pt Grindal N E",
+    "after": "the entrance is between two"
+   },
+   {
+    "first": "Isld",
+    "second": "Isl",
+    "before": "East & a very small",
+    "after": "to the S W of"
+   },
+   {
+    "first": "of it",
+    "second": "oft",
+    "before": "Isld to the S W",
+    "after": "with old Tents on it"
+   },
+   {
+    "first": "Tents",
+    "second": "Forts",
+    "before": "W of it with old",
+    "after": "on it the hardest fellows"
+   },
+   {
+    "first": "Ok",
+    "second": "OC",
+    "before": "I ever saw At 7",
+    "after": "this morning weighed anchor with"
+   },
+   {
+    "first": "N W",
+    "second": "NW",
+    "before": "with fresh breezes from the",
+    "after": "& squally after getting out"
+   },
+   {
+    "first": "freshend",
+    "second": "freshened",
+    "before": "in the sound the wind",
+    "after": "at 10 Ok passed Chucknehoo"
+   },
+   {
+    "first": "Ok",
+    "second": "OC",
+    "before": "the wind freshend at 10",
+    "after": "passed Chucknehoo point at 12"
+   },
+   {
+    "first": "Chucknehoo",
+    "second": "Chucknahoo",
+    "before": "freshend at 10 Ok passed",
+    "after": "point at 12 Jibed ship"
+   },
+   {
+    "first": "Ok",
+    "second": "OC",
+    "before": "for Pt Percy at One",
+    "after": "passed it having had the"
+   },
+   {
+    "first": "",
+    "second": "we",
+    "before": "run we have had since",
+    "after": "have been on the coast"
+   },
+   {
+    "first": "drawd",
+    "second": "drew",
+    "before": "into the sound the wind",
+    "after": "out made four or five"
+   },
+   {
+    "first": "½",
+    "second": "1/2",
+    "before": "or five tacks and at",
+    "after": "past 4 come to Anchor"
+   },
+   {
+    "first": "come",
+    "second": "came",
+    "before": "and at ½ past 4",
+    "after": "to Anchor in the Outer"
+   },
+   {
+    "first": "Ciedy",
+    "second": "Citty",
+    "before": "indians here all to Clemel",
+    "after": "I suppose Tumgass River N"
+   },
+   {
+    "first": "Tumgass River",
+    "second": "Tumgarse Ruins",
+    "before": "to Clemel Ciedy I suppose",
+    "after": "N E ½ N pt"
+   },
+   {
+    "first": "½",
+    "second": "1/2",
+    "before": "suppose Tumgass River N E",
+    "after": "N pt Western pt of"
+   },
+   {
+    "first": "pt",
+    "second": "pr C",
+    "before": "River N E ½ N",
+    "after": "Western pt of entrance to"
+   },
+   {
+    "first": "NB",
+    "second": "",
+    "before": "Outer harbour S S E",
+    "after": "low water At 5 Ok"
+   },
+   {
+    "first": "Ok",
+    "second": "OC",
+    "before": "NB low water At 5",
+    "after": "clear calm at 6 Ok"
+   },
+   {
+    "first": "Ok",
+    "second": "OC",
+    "before": "Ok clear calm at 6",
+    "after": "light Breeze from the S"
+   },
+   {
+    "first": "Ok",
+    "second": "OC",
+    "before": "here To day at 6",
+    "after": "unmoord & got under way"
+   },
+   {
+    "first": "Ok",
+    "second": "OC",
+    "before": "go the Anchor at 10",
+    "after": "hove it up again &"
+   }
+  ]
+ },
+ {
+  "leaf": 155,
+  "words": 433,
+  "words2": 435,
+  "differing_words": 8,
+  "diffs": [
+   {
+    "first": "S E",
+    "second": "SE",
+    "before": "very heavy swell from the",
+    "after": "at 5 Oc made Coronation"
+   },
+   {
+    "first": "Coronation",
+    "second": "Corination",
+    "before": "E at 5 Oc made",
+    "after": "Isld & soon after Warrens"
+   },
+   {
+    "first": "",
+    "second": "at",
+    "before": "in the harbour 15 fms",
+    "after": "a little row among the"
+   },
+   {
+    "first": "ashore",
+    "second": "as hore",
+    "before": "row amoungs the crew going",
+    "after": "in the Boat & another"
+   },
+   {
+    "first": "Hoodson",
+    "second": "Hoods on",
+    "before": "in from Clacanoe & some",
+    "after": "hoo which together with the"
+   }
+  ]
+ },
+ {
+  "leaf": 158,
+  "words": 480,
+  "words2": 480,
+  "differing_words": 9,
+  "diffs": [
+   {
+    "first": "celabrate",
+    "second": "celebrate",
+    "before": "We have not attempted to",
+    "after": "this day for in the"
+   },
+   {
+    "first": "nat",
+    "second": "nature",
+    "before": "glass of wine to give",
+    "after": "a joy hope my friends"
+   },
+   {
+    "first": "@",
+    "second": "a",
+    "before": "time the wind has been",
+    "after": "S E & moderate to"
+   },
+   {
+    "first": "there",
+    "second": "here",
+    "before": "found the Volunteer had left",
+    "after": "5 days wore ship &"
+   },
+   {
+    "first": "Bald",
+    "second": "Ball",
+    "before": "us at 8 Oc Cape",
+    "after": "bore N W during the"
+   },
+   {
+    "first": "seen",
+    "second": "saw",
+    "before": "ship & at 4 Oc",
+    "after": "nothing of him suppose he"
+   },
+   {
+    "first": "Shebasters",
+    "second": "Shebashers",
+    "before": "suppose he bore away for",
+    "after": "Morning commences with fresh breezes"
+   },
+   {
+    "first": "½ E",
+    "second": "pr C",
+    "before": "Hill bore S by E",
+    "after": "course W N W at"
+   }
+  ]
+ },
+ {
+  "leaf": 162,
+  "words": 117,
+  "words2": 117,
+  "differing_words": 15,
+  "diffs": [
+   {
+    "first": "is it",
+    "second": "",
+    "before": "weather has been tolerable that",
+    "after": "is we have had no"
+   },
+   {
+    "first": "2/3 pd",
+    "second": "2 1/2 p ct",
+    "before": "Volunteers furs on board &",
+    "after": "on the sales for this"
+   },
+   {
+    "first": "eustoch",
+    "second": "eustock",
+    "before": "I have ever seen Hut",
+    "after": "Carpenter cha clake cooke cotunuck"
+   },
+   {
+    "first": "wrka",
+    "second": "arka",
+    "before": "Carpenter cha clake cooke cotunuck",
+    "after": "carpenter clakeluska sharwot I yars"
+   },
+   {
+    "first": "sharwot I yars",
+    "second": "& harwot Iyars",
+    "before": "cooke cotunuck wrka carpenter clakeluska",
+    "after": "potshittle cougeene warner tier seir"
+   },
+   {
+    "first": "cougeene warner",
+    "second": "cougeine warnew",
+    "before": "clakeluska sharwot I yars potshittle",
+    "after": "tier seir nimscum Heard of"
+   },
+   {
+    "first": "Owhyhees",
+    "second": "Owhyhee",
+    "before": "seir nimscum Heard of the",
+    "after": "being on the Coast 3"
+   },
+   {
+    "first": "Copack",
+    "second": "Cossack",
+    "before": "Rogers engaged in the Cosack",
+    "after": "affair"
+   }
+  ]
+ },
+ {
+  "leaf": 170,
+  "words": 140,
+  "words2": 147,
+  "differing_words": 18,
+  "diffs": [
+   {
+    "first": "",
+    "second": "Pett",
+    "before": "Westward & squally At 5",
+    "after": "took in Royals At 9"
+   },
+   {
+    "first": "Lat",
+    "second": "Latd",
+    "before": "1 1/4 points Variation Obs",
+    "after": "37 13 N Longd pr"
+   },
+   {
+    "first": "Lat",
+    "second": "| Latd",
+    "before": "Course S W 3/4 S",
+    "after": "148 miles 118 9 Dept"
+   },
+   {
+    "first": "",
+    "second": "|",
+    "before": "3/4 S Lat 148 miles",
+    "after": "118 9 Dept 88 2"
+   },
+   {
+    "first": "",
+    "second": "|",
+    "before": "Lat 148 miles 118 9",
+    "after": "Dept 88 2 Yesterday Lat"
+   },
+   {
+    "first": "Yesterday Lat",
+    "second": "Yesterdays Latd",
+    "before": "118 9 Dept 88 2",
+    "after": "39 30 yestd Long 135"
+   },
+   {
+    "first": "",
+    "second": "|",
+    "before": "2 Yesterday Lat 39 30",
+    "after": "yestd Long 135 34 Lat"
+   },
+   {
+    "first": "Lat",
+    "second": "Latd",
+    "before": "30 yestd Long 135 34",
+    "after": "in 37 13 diff 112"
+   },
+   {
+    "first": "diff",
+    "second": "| dept",
+    "before": "34 Lat in 37 13",
+    "after": "112 1 52 76 43"
+   },
+   {
+    "first": "",
+    "second": "|",
+    "before": "112 1 52 76 43",
+    "after": "137 26 middle Lat 38"
+   },
+   {
+    "first": "Lat",
+    "second": "Latd",
+    "before": "76 43 137 26 middle",
+    "after": "38 21 1/2 112 Begins"
+   },
+   {
+    "first": "1/2",
+    "second": "|",
+    "before": "26 middle Lat 38 21",
+    "after": "112 Begins these 24 hours"
+   },
+   {
+    "first": "Lat",
+    "second": "Latd",
+    "before": "Clear 1 1/4 Var Obs",
+    "after": "35 57 North pr Dead"
+   },
+   {
+    "first": "pr",
+    "second": "by",
+    "before": "Obs Lat 35 57 North",
+    "after": "Dead Reckoning 138 47 Long"
+   },
+   {
+    "first": "Long",
+    "second": "Longd",
+    "before": "pr Dead Reckoning 138 47",
+    "after": "West"
+   }
+  ]
+ },
+ {
+  "leaf": 182,
+  "words": 242,
+  "words2": 240,
+  "differing_words": 11,
+  "diffs": [
+   {
+    "first": "breeses",
+    "second": "breezes",
+    "before": "Begins fresh",
+    "after": "from the N E &"
+   },
+   {
+    "first": "161",
+    "second": "",
+    "before": "sail out to the Westward",
+    "after": "Obs Latt 18 34 N"
+   },
+   {
+    "first": "Latt",
+    "second": "Latd",
+    "before": "to the Westward 161 Obs",
+    "after": "18 34 N Longd by"
+   },
+   {
+    "first": "",
+    "second": "161",
+    "before": "Obs Latt 18 34 N",
+    "after": "Longd by Acc East 149"
+   },
+   {
+    "first": "Acc",
+    "second": "acct",
+    "before": "18 34 N Longd by",
+    "after": "East 149 42 Commences moderate"
+   },
+   {
+    "first": "Latt",
+    "second": "Latd",
+    "before": "variation in this Longd the",
+    "after": "to day must be that"
+   },
+   {
+    "first": "Latt",
+    "second": "Latd",
+    "before": "that of the Isld Obs",
+    "after": "18 44 North dis 147"
+   },
+   {
+    "first": "P M",
+    "second": "PM",
+    "before": "Eastward & clear at 2",
+    "after": "made three other small Islands"
+   },
+   {
+    "first": "PM",
+    "second": "OC",
+    "before": "dis 15 leagues at 7",
+    "after": "up with the West point"
+   },
+   {
+    "first": "Sandwich",
+    "second": "",
+    "before": "here 3 Kanackers & 3",
+    "after": "Island women the Boat went"
+   }
+  ]
+ },
+ {
+  "leaf": 183,
+  "words": 282,
+  "words2": 282,
+  "differing_words": 7,
+  "diffs": [
+   {
+    "first": "PM",
+    "second": "OC",
+    "before": "at 12",
+    "after": "loaded with potatoes in the"
+   },
+   {
+    "first": "Englishmen",
+    "second": "Englishman",
+    "before": "potatoes in the morning the",
+    "after": "& Kanackers came off again"
+   },
+   {
+    "first": "AM",
+    "second": "OC",
+    "before": "delightful a spot at 7",
+    "after": "the Capt & Hunnewell in"
+   },
+   {
+    "first": "AM",
+    "second": "OC",
+    "before": "two whale ships At 11",
+    "after": "the Boats returned laden with"
+   },
+   {
+    "first": "surf",
+    "second": "serf",
+    "before": "been washed away with the",
+    "after": "&c There 2 men Kanackers"
+   },
+   {
+    "first": "There",
+    "second": "Their",
+    "before": "away with the surf &c",
+    "after": "2 men Kanackers 4 Women"
+   },
+   {
+    "first": "Longd",
+    "second": "Long",
+    "before": "of Agragan 18 48 North",
+    "after": "by Account 146 29 East"
+   }
+  ]
+ },
+ {
+  "leaf": 188,
+  "words": 318,
+  "words2": 319,
+  "differing_words": 15,
+  "diffs": [
+   {
+    "first": "one pickey",
+    "second": "our package",
+    "before": "to bundle into one with",
+    "after": "& landed we were immediately"
+   },
+   {
+    "first": "Sturgis",
+    "second": "Hays",
+    "before": "the Elegant house of Mr",
+    "after": "came down & put hove"
+   },
+   {
+    "first": "Nutral",
+    "second": "Neutral",
+    "before": "for the night at the",
+    "after": "Hotel In the morning took"
+   },
+   {
+    "first": "veerd",
+    "second": "vered",
+    "before": "6 in the evening wind",
+    "after": "to the N W &"
+   },
+   {
+    "first": "N W",
+    "second": "NW",
+    "before": "evening wind veerd to the",
+    "after": "& fresh hove up &"
+   },
+   {
+    "first": "Eedes",
+    "second": "Eeds",
+    "before": "Lascar & Brig Nile Capt",
+    "after": "& a Country Ship Capt"
+   },
+   {
+    "first": "N W",
+    "second": "NW",
+    "before": "day strong breezes from the",
+    "after": "with rain & cool weather"
+   },
+   {
+    "first": "",
+    "second": "23 January 1825",
+    "before": "will not go to Wampoa",
+    "after": "Employed taking Skins & Specie"
+   },
+   {
+    "first": "Eedes",
+    "second": "Eeds",
+    "before": "board the Nile Capt Robert",
+    "after": "& supper on board the"
+   },
+   {
+    "first": "Isld",
+    "second": "Islds",
+    "before": "Whole dis from the Sandwich",
+    "after": "90° 5400 Miles 22341 27741"
+   }
+  ]
+ },
+ {
+  "leaf": 197,
+  "words": 348,
+  "words2": 348,
+  "differing_words": 4,
+  "diffs": [
+   {
+    "first": "Hougt",
+    "second": "Hough",
+    "before": "at 8 Oc passed the",
+    "after": "Island & Stroom Rock nearly"
+   },
+   {
+    "first": "East",
+    "second": "Eastd",
+    "before": "the tide setting to the",
+    "after": "a Brig in Sight over"
+   },
+   {
+    "first": "Centre",
+    "second": "Center",
+    "before": "tide setting us back again",
+    "after": "Thwart the way bore E"
+   },
+   {
+    "first": "mils",
+    "second": "mls",
+    "before": "in to the Eastd 3",
+    "after": "pr Hour at 4 Oc"
+   }
+  ]
+ },
+ {
+  "leaf": 206,
+  "words": 237,
+  "words2": 234,
+  "differing_words": 18,
+  "diffs": [
+   {
+    "first": "vierd",
+    "second": "veerd",
+    "before": "near breaking it Midnight wind",
+    "after": "round to the Eastd &"
+   },
+   {
+    "first": "Longe",
+    "second": "Long",
+    "before": "W by N 35 08",
+    "after": "Commences strong breezes from E"
+   },
+   {
+    "first": "Stearing sails",
+    "second": "Stunsails",
+    "before": "8 took in T G",
+    "after": "during the night fresh breezes"
+   },
+   {
+    "first": "lightening",
+    "second": "lightning",
+    "before": "night fresh breezes middle part",
+    "after": "in the Northd Ends brisk"
+   },
+   {
+    "first": "Northd",
+    "second": "North",
+    "before": "middle part lightening in the",
+    "after": "Ends brisk breezes from E"
+   },
+   {
+    "first": "E N E",
+    "second": "ENE",
+    "before": "Northd Ends brisk breezes from",
+    "after": "& Cloudy & hazy in"
+   },
+   {
+    "first": "Longe",
+    "second": "Long",
+    "before": "Dis 190 Miles pr Log",
+    "after": "31 29 E 5 31"
+   },
+   {
+    "first": "",
+    "second": "Long 29 17 E",
+    "before": "same Obs Latt 32 52",
+    "after": "Dis 191 Miles Longe 29"
+   },
+   {
+    "first": "Longe 29 17 E",
+    "second": "",
+    "before": "32 52 Dis 191 Miles",
+    "after": "Course to 6 W N"
+   }
+  ]
+ },
+ {
+  "leaf": 220,
+  "words": 290,
+  "words2": 298,
+  "differing_words": 36,
+  "diffs": [
+   {
+    "first": "",
+    "second": "at",
+    "before": "one to seal us up",
+    "after": "the third day we were"
+   },
+   {
+    "first": "Hulk",
+    "second": "",
+    "before": "us round to an old",
+    "after": "in the navy to report"
+   },
+   {
+    "first": "eventualy",
+    "second": "eventually",
+    "before": "as we could which we",
+    "after": "& found our selves in"
+   },
+   {
+    "first": "both",
+    "second": "bouth",
+    "before": "square which was thronged of",
+    "after": "sexes some naked some laying"
+   },
+   {
+    "first": "the killing",
+    "second": "it killed",
+    "before": "thick woolen jacket on although",
+    "after": "there were all round the"
+   },
+   {
+    "first": "",
+    "second": "&",
+    "before": "killing there were all round",
+    "after": "the & the stench &"
+   },
+   {
+    "first": "",
+    "second": "watered",
+    "before": "were all round the &",
+    "after": "the stench & was glad"
+   },
+   {
+    "first": "&",
+    "second": "I",
+    "before": "round the & the stench",
+    "after": "was glad to get on"
+   },
+   {
+    "first": "",
+    "second": "From Rio de Janeiro towards July 12",
+    "before": "glad to get on board",
+    "after": "At 6 AM got under"
+   },
+   {
+    "first": "6",
+    "second": "8",
+    "before": "to get on board At",
+    "after": "AM got under way with"
+   },
+   {
+    "first": "way",
+    "second": "weigh",
+    "before": "At 6 AM got under",
+    "after": "with moderate breezes & clear"
+   },
+   {
+    "first": "moderate",
+    "second": "",
+    "before": "AM got under way with",
+    "after": "breezes & clear weather abreast"
+   },
+   {
+    "first": "abreast",
+    "second": "abrest the Sugar",
+    "before": "moderate breezes & clear weather",
+    "after": "Loaf the wind died away"
+   },
+   {
+    "first": "out with us &",
+    "second": "",
+    "before": "run foul of a ship",
+    "after": "carried away of our flying"
+   },
+   {
+    "first": "&",
+    "second": "T G",
+    "before": "carried away of our flying",
+    "after": "back stay soon after a"
+   },
+   {
+    "first": "tis",
+    "second": "it is",
+    "before": "house regulations upon the whole",
+    "after": "the worst place I was"
+   },
+   {
+    "first": "tends",
+    "second": "tend",
+    "before": "& regulations of the government",
+    "after": "to nothing but robbery the"
+   },
+   {
+    "first": "honour",
+    "second": "honor",
+    "before": "is the only man of",
+    "after": "I have seen among them"
+   },
+   {
+    "first": "northward",
+    "second": "southward",
+    "before": "time the wind at the",
+    "after": "and a fresh breeze at"
+   },
+   {
+    "first": "breeze",
+    "second": "breezes",
+    "before": "the northward and a fresh",
+    "after": "at 6 P M 14"
+   },
+   {
+    "first": "Latd",
+    "second": "Latt",
+    "before": "E & squally dark weather",
+    "after": "by acct Long from Chronometer"
+   },
+   {
+    "first": "acct",
+    "second": "act",
+    "before": "squally dark weather Latd by",
+    "after": "Long from Chronometer"
+   }
+  ]
+ },
+ {
+  "leaf": 222,
+  "words": 153,
+  "words2": 154,
+  "differing_words": 22,
+  "diffs": [
+   {
+    "first": "Latd",
+    "second": "Latt",
+    "before": "have had 3° Westerly current",
+    "after": "Obs 10 52 Long 29"
+   },
+   {
+    "first": "East",
+    "second": "Eastd",
+    "before": "29 Begins fresh breezes from",
+    "after": "& clear under topsails ends"
+   },
+   {
+    "first": "Ob Latd",
+    "second": "Obs Latt",
+    "before": "under topsails ends the same",
+    "after": "8 29 S Long 32"
+   },
+   {
+    "first": "Latd",
+    "second": "Latt",
+    "before": "squally with rain bad Obs",
+    "after": "6 09 S still a"
+   },
+   {
+    "first": "PM",
+    "second": "P M",
+    "before": "strong Westerly current at 2",
+    "after": "23 Long Obs 30 40"
+   },
+   {
+    "first": "N E",
+    "second": "NE",
+    "before": "press of sail to the",
+    "after": "ends more moderate & clear"
+   },
+   {
+    "first": "Ob Latd",
+    "second": "Obs Latt",
+    "before": "ends more moderate & clear",
+    "after": "3 42 S a strong"
+   },
+   {
+    "first": "current",
+    "second": "currant",
+    "before": "42 S a strong Westerly",
+    "after": "Long Obs 31 49 Begins"
+   },
+   {
+    "first": "Ob Latd",
+    "second": "Obs Latt",
+    "before": "S E painting the vessel",
+    "after": "1 27 Long Obs 33"
+   },
+   {
+    "first": "Long Obs 33 16",
+    "second": "S",
+    "before": "vessel Ob Latd 1 27",
+    "after": "At 6 P M 37"
+   },
+   {
+    "first": "",
+    "second": "Long Obs 33 16",
+    "before": "P M 37 to Boston",
+    "after": ""
+   }
+  ]
+ }
+]

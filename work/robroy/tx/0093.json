@@ -1,0 +1,86 @@
+{
+  "leaf": 93,
+  "kind": "journal",
+  "running_head": "Brig Rob Roy on the Coast",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "June 15th 1822",
+      "date_iso": "1822-06-15",
+      "place_ms": "Clarences Straits",
+      "text": "Commences cloudy and cool with light breeses\nfrom the South But few natives on board and no trade At 2 P.M\nhove up and got under way with light breeses from the North, soon after\nthe wind changed to the South; during the after noon plying with short\ntacks and sweeps down the passage ~~till~~ making but little progress on account of\nthe tide which runs tremendous strong and with it ahead & a six knot\nbreese a vessell cannot be steered",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "16th",
+      "date_iso": "1822-06-16",
+      "place_ms": "Clarences Straits",
+      "text": "During the past night calm and the Brig drifting about with the tide\nmorning commences calm which continues untill 12 OC then light breeses from all parts of\nthe compass at 3 OC Cleared the passage; after getting out in the straits took heavy breeses in\nsqualls from the South and obliged to tack Ship very often ends with stiff breeses\nfrom the South",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "17th",
+      "date_iso": "1822-06-17",
+      "place_ms": "Clarences Straits",
+      "text": "Begins with fresh breeses \" from the South and clear making the best of\nour way down the Straits at 12 Calm but soon after fresh breeses from the\nWest ^with rain^ & made considerable progress down the Straits at 6 nearly calm at 8 Light\nbreeses from the South ends moderate the Ship in Company",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "18",
+      "date_iso": "1822-06-18",
+      "place_ms": "Clarences Straits",
+      "text": "Commences with fresh breeses \" from the South with heavy squalls of rain\nthe past night made but little progress At 4 P.M calm 1/2 past light\nbreeses from the Westward off the harbour formaly spoken of sent a boat to\nsound the enterance, in entering keep the Rock on the Starboard side best on\nboard as a ledge makes off on the Larboard hand. in the enterance is 13 fms\nat high water. [sketch of a shoreline in profile with rocks or hummocks] about a mile to the North is a point that makes like an Island\n[sketch continues: low shore and trees] at sun down moderate with very light airs\nfrom the West and cloudy the Hamilton out of sight astern",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "19th",
+      "date_iso": "1822-06-19",
+      "place_ms": "Clarences Straits",
+      "text": "Commences with light breeses \" from the North West & Clear\nat 10 Breese freshens but variable At 2 abrest of Chucknahoo and almost\nCalm two or three Canoes came off bought one Prime, one Deer, Hallibout &c\nat three fresh breeses from the N W and pleasant under all sail at 7 OC\nabrest of Tumgass all sail out [blot] before the Wind",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "20th",
+      "date_iso": "1822-06-20",
+      "place_ms": "",
+      "text": "At sun rise this morning abrest of Browns Passage with fine\nbreeses from the Westward & Clear at ~~two~~ OC hove too off Stephens Island and\npurchased 8 Skins of the Nass hunters. at 3 fill^d^ away and proceeded up the Canal\nat 5 Came to anchor in Sebastiers[?] in coming in, it was high water and we\nshaved the sunken rock pretty close no trade as yet with these Indians",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "21st",
+      "date_iso": "1822-06-21",
+      "place_ms": "Sebastiers[?]",
+      "text": "Commences with stiff breeses from the Westward and cool\nthe Chief Sebastiers[?] & Cockax[?] on board and drunk both of ~~them~~\nthem no trade as they want 7 fathom\nthe Indians very saucy",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "'Clarences Straits' is written small in the top left margin. 'Sebastiers' appears three times on this leaf (entry of the 20th, centred heading before the 21st, and as the chief's name); the ending could be '-ters' or '-tiers'. 'Cockax' (21st) is doubtful, possibly the same name as 'Coxax' on leaf 89; the first letter could be H. 'Chucknahoo' (19th) is written here without commas, and the vowel after 'n' is unclear (a or e). 'Tumgass' (19th) could be 'Tungass'. On the 20th the hour before 'OC' is struck (looks like 'two') and not replaced. The pen sketch in the entry for the 18th sits inside two lines of text and shows a coast profile. Several ink blots; one covers a word or nothing between 'all sail out' and 'before'.",
+  "summary": "15–21 June 1822: the brig leaves Stickene and works down Clarence Strait against strong tides, with the Hamilton in company until the 18th. Sailing directions and a small sketch for the harbour mentioned earlier; she passes Chucknahoo and Tumgass on the 19th, buys 8 skins from Nass hunters off Stephens Island on the 20th and anchors at Sebastiers[?], where the chiefs come on board drunk and ask 7 fathom."
+}

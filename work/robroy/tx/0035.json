@@ -1,0 +1,51 @@
+{
+  "leaf": 35,
+  "kind": "sea-log",
+  "running_head": "Brig Rob Roy from Boston",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "Friday Nov 16th 1821",
+      "date_iso": "1821-11-16",
+      "place_ms": "",
+      "courses": ["N by W", "N N W", "N W by N", "N W by W", "N W"],
+      "winds": ["West", "S W"],
+      "margin": "80\n24\n104\n44[?]\n160[?]",
+      "text": "Commences with strong breezes from the\nWestward and Cloudy At 2 P M Took in the\nF and M Top Gallant Sails At 4 Reefd the\nTopsails At 5 Reefd the M Sail and Trysail\nAt 7 P M Close reefd the F Topsail and furld the\nGib\nAt 11 Let the Reefs out of the Topsails At 5\nA M set F and M Top Gallant Sails and Gib\nEnds pleasant\nObs Lat 44.38\n93 ds Out By Obs dis of S & M Long 82 27 W",
+      "lat_ms": "Obs Lat 44.38",
+      "lon_ms": "By Obs dis of S & M Long 82 27 W",
+      "lat": -44.633,
+      "lon": -82.45
+    },
+    {
+      "continued": false,
+      "date_ms": "Saturday Nov 17th 1821",
+      "date_iso": "1821-11-17",
+      "place_ms": "",
+      "courses": ["N W 1/2 N", "N W by N", "N N W", "N by W 1/2 W", "N by W", "N 1/2 W"],
+      "winds": ["West"],
+      "margin": "126",
+      "text": "Begins with Moderate breezes and clear\nall drawing sail out on the Wind\nAt 8 P M Took in the Spencer\nAt 2 A M took in Top Gallant Sails\nAt 4 Set them and the Spencer\nEnds pleasant Obs Lat 42.22\n94 ds Out",
+      "lat_ms": "Obs Lat 42.22",
+      "lon_ms": "",
+      "lat": -42.367,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Sunday Nov 18 1821",
+      "date_iso": "1821-11-18",
+      "place_ms": "",
+      "courses": ["N by W", "N 1/2 W", "N by W", "North", "N by W", "S W", "North"],
+      "winds": [],
+      "margin": "128",
+      "text": "Begins pleasant – all Sail out on the wind\nAt 8 A M Took in T. G. Sails Furld the Spencer\nand Single reefd the F Top Sails\nAt 9 A M Reefd the M Topsail Trysail\n& M Sail\nAt 2 A M Let the reefs out of the M Sail and\nset the Gib.\nAt 8 A M Tackd Ship to the Westward\nAt 9 Tackd Ship to the North\nObs Lat 40,21 South\n95 ds Out Long by Obs 83.\" 30 West",
+      "lat_ms": "Obs Lat 40,21 South",
+      "lon_ms": "Long by Obs 83.\" 30 West",
+      "lat": -40.35,
+      "lon": -83.5
+    }
+  ],
+  "uncertain": "A small pencil sum in the winds column on 16 Nov reads roughly 80 / 24 / 104 / 44, with a pencil figure (160 or 168) lower down; both faint. Latitudes on 16 and 17 Nov have no hemisphere written; south assumed. On 18 Nov the manuscript writes 'At 8 A M' and 'At 9 A M' for the first sail changes where P M would be expected; copied as written. No winds entered for 18 Nov. An ink blot at the foot of the hour column.",
+  "summary": "The Rob Roy sails north on the wind in the South Pacific, 16-18 November 1821, 93-95 days from Boston, from 44.38 S to 40.21 S, with westerly winds. Longitudes by lunar observation are 82.27 W on the 16th and 83.30 W on the 18th."
+}

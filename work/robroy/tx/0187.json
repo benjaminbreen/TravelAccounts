@@ -1,0 +1,37 @@
+{
+  "leaf": 187,
+  "kind": "sea-log",
+  "running_head": "Ship Mentor from Sandwich { China",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "Tuesday 18 Jany 1825",
+      "date_iso": "1825-01-18",
+      "place_ms": "",
+      "courses": [],
+      "winds": [],
+      "margin": "",
+      "text": "Commences a fresh gale from East & very thick weather with rain\nat 2 P M split the Lower Sturing sail took in Top Gallant sails\nSpanker hauld up the Main Sail & doble reefd the Mizen Top sail\nat 4 P M double reefd the F & Main. Top Sails Course West\nAt 8 P M handed the Mizen Top Sail fresh breezes but a tolerable\nsmooth sea\nat 10 A M more moderate made sail - reefd Spanker. & Mizen Top Sail\nends fresh breezes & cloudy Course W N W. Obsd Latt 21.49 N\ndis 179 miles Long 118,00",
+      "lat_ms": "Obsd Latt 21.49 N",
+      "lon_ms": "Long 118,00",
+      "lat": 21.817,
+      "lon": 118.0
+    },
+    {
+      "continued": false,
+      "date_ms": "Wednesday 19 Jany 1825 & 20th",
+      "date_iso": "1825-01-19",
+      "place_ms": "",
+      "courses": [],
+      "winds": [],
+      "margin": "20th",
+      "text": "Begins fresh breezes & thick weather which continues\nthrough the night day light cloudy a great number\nof fishing boats in sight At 10 ^Am^ made the Land bearing\nNorth distant 20 miles At 11 made the Grand Lama\nvery unexpectedly as the currant had set us more than 50 miles\nsince the last observation - to the Westward\n^20th^ At 1 OC abrest the Grand Lama bearing South dis 3 miles\nweather thick & cloudy a fresh breeze from the Eastward at 1.30\ntook a pilot & continued our course - West.\nAt 3 OC abrest of the Western most Isld & the Wind light from\nthe N E. the Compadore Jack came off continued our course\nand at 8 OC came to Anchor to the South of the Nine Island\nWishing to see Mr Sturgis the Capt & myself went in the\nCompadores Boat ashore after being stived up in a thing resem\nbling a hogshead (the Cabin of their Boat) for about 2 hours\nwe ~~a~~ arrived opposite the Portegues factory in Macoa\nimmediately a half a dozen Boats shoved a long side",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "No ruled columns; prose entries. Jan 18 longitude: reads 118,00 with the third digit overwritten (8 over 9 or the reverse). 'Sturing sail' as written (studding sail). The entry headed 'Wednesday 19 Jany 1825 & 20th' covers both days; a small '20th' in the left margin marks where the 20th begins (date_iso given as the 19th). 'from' in 'fresh breeze from the Eastward' is blotted. 'Mr Sturgis' fairly clear; 'Nine Island' fairly clear. 'Macoa' as written. A false start is struck before 'arrived'. The entry runs on to the next leaf.",
+  "summary": "Ship Mentor runs before an easterly gale on 18 January 1825, then on the 19th makes the China coast and the Grand Lama, set 50 miles west by the current. On the 20th they take a pilot, the comprador Jack comes off, and they anchor south of the Nine Islands; the captain and the writer go ashore in the comprador's boat to Macao to see Mr Sturgis."
+}

@@ -1,0 +1,37 @@
+{
+  "leaf": 171,
+  "kind": "sea-log",
+  "running_head": "Brig Rob Roy homeward passage from the Coast",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "Monday the 25 Oct 1824",
+      "date_iso": "1824-10-25",
+      "place_ms": "",
+      "courses": ["S W by S", "S S W", "S W by S"],
+      "winds": ["S E"],
+      "margin": "157",
+      "text": "Moderate breezes from the ~~Westward~~ S E\n& a smooth sea\nAll sail out on the wind\nMidnight strong breezes took in Royals\nAt 12 took in F. T. M Studdingsail & furld Jib\nEnds fresh from SE\n1 1/4 with Lee Way\nObs Lat 34.11 North\n140 58 West",
+      "lat_ms": "Obs Lat 34.11 North",
+      "lon_ms": "140 58 West",
+      "lat": 34.183,
+      "lon": -140.967
+    },
+    {
+      "continued": false,
+      "date_ms": "Tuesday October 26th 1824",
+      "date_iso": "1824-10-26",
+      "place_ms": "",
+      "courses": ["S S W", "S W by S", "S S W"],
+      "winds": ["E S E", "S E"],
+      "margin": "S W[?] 1/4 1/4 ; 140 1/2",
+      "text": "Begins a strong breeze from Southd & East\n& pretty Clear\nAt 6 PM set the Royals\nAt 10 F. T. M. Studdingsail\nMiddle part squally\nEnds Moderate & Cloudy\nVariation\n1 Point East\nObs Lat 32.26 N\nLong 142 35 1/2 West",
+      "lat_ms": "Obs Lat 32.26 N",
+      "lon_ms": "Long 142 35 1/2 West",
+      "lat": 32.433,
+      "lon": -142.592
+    }
+  ],
+  "uncertain": "25 Oct: 'Westward' is struck through and 'S E' written after it. '1 1/4 with Lee Way' is preceded by a row of dots. 26 Oct: small notes between the winds column and the remarks ('S W' above the rule, then '1/4', '1/4' and a '=' sign) are probably leeway allowances; reading of 'S W' doubtful. Pencil 157 and 140 1/2 at the foot of each day. The first wind on 26 Oct reads E S E with a heavy first letter.",
+  "summary": "Brig Rob Roy on the passage from the Coast toward the Sandwich Islands, 25-26 October 1824, on the wind with south-easterly breezes, from 34.11 N 140.58 W to 32.26 N 142.35 W."
+}

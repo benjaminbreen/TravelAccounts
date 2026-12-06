@@ -1,0 +1,51 @@
+{
+  "leaf": 27,
+  "kind": "sea-log",
+  "running_head": "Rob Roy from Boston",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "Tuesday 23d Oct 1821",
+      "date_iso": "1821-10-23",
+      "place_ms": "",
+      "courses": ["S W by W", "Calm", "N W", "South", "S W", "S W by W"],
+      "winds": ["S by W", "W. S. W."],
+      "margin": "97",
+      "text": "Begins with light winds and pleasant\nwith all drawing sail out on the wind\n5 Calm [sketch of two land outlines with arrows, labelled R R at left and + Rock, + East, West at right]\nAt 10 P M light breezes from the Westward\nMidnight ^the^ breeze freshens\nAt 6 [blot] A M Made the East _Side_ of the\nEastern[?] of the Falkland Islands. which bore\nS. S. West ^&^ at 8 Abrest of the land ^distant about 30 Miles^ and running\nit down. at 11 Took in F T. G. Sail\nAt 12 Abrest of a very large rock supposed to be\nEddystone rock distant 15 or 10 Miles - Mem this rock when\nfirst seen appears like a large ship under full sail\n69 ds out Lat Observed 51.04 South",
+      "lat_ms": "Lat Observed 51.04 South",
+      "lon_ms": "",
+      "lat": -51.0667,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Wednesday 24",
+      "date_iso": "1821-10-24",
+      "place_ms": "",
+      "courses": ["W by S", "West", "W by N", "W 3/4 N", "W N W", "W by N", "W S W"],
+      "winds": ["N N W", "North", "N 1/2 E", "N by E"],
+      "margin": "159",
+      "text": "This 24 hours Commences with a strong breeze\nfrom the N. N. W and under a press of sail\nthe Islands in sight\nat 3 P M Single Reef'd the Topsails\nAt 7 P M Reef'd the Trysail and took in the\nGib and sent down ^F & M^ Top Gallant Yards\nand furl'd the Main Sail\nAt 7 A m took in the Trysail\nat day light hazy\nEnds More Moderate and Clear\n70 ds Out Obs Lat 50.45 S",
+      "lat_ms": "Obs Lat 50.45 S",
+      "lon_ms": "",
+      "lat": -50.75,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Thursday Oct 25. 1821",
+      "date_iso": "1821-10-25",
+      "place_ms": "",
+      "courses": ["S W", "South", "Calm", "S E by S", "S by E 1/2 E", "S S E"],
+      "winds": ["N W", "West", "S W"],
+      "margin": "150",
+      "text": "Commences with Gentle breezes and pleasant\nAt 1 P M Let the reefs out of the Top sails and sent\nup Fore and M Top Gallant Yards. At 5 P M\nSet fore top Mast and lower Steeringsails\nAt 10 P M took them in\nAt 2 A M Set M. Sail Trysail Spencer\nAt 11. Took in Top Gallant Sails Single Reef'd\nthe Topsails and Double Reef'd the Trysail\n71 Ds Out\nLat Obs 52.57",
+      "lat_ms": "Lat Obs 52.57",
+      "lon_ms": "",
+      "lat": -52.95,
+      "lon": null
+    }
+  ],
+  "uncertain": "The line '69 ds out ... Lat Observed 51.04 South' is written on the same line as the heading 'Wednesday 24'; I have assigned it to the Tuesday entry because Wednesday has its own '70 ds Out' and latitude. The word before 'of the Falkland Islands' looks like 'Eastern' but could be 'Easter'[n] or 'Center'. 'Side' is written over or underlined heavily. A blot covers the hour of first sighting; '6' is probable. 'Eddystone rock' is fairly clear; 'distant 15 or 10 Miles' as written. The Tuesday wind 'S by W' is written partly inside the course column and could be 'S. by. W'. The small sketch labels are cramped ('+ Rock', '+ East', 'West'). Pencil distance figures 97, 159, 150 in the Courses column. Thursday latitude has no hemisphere written; south by context.",
+  "summary": "Rob Roy 69 to 71 days from Boston. On 23 Oct 1821 she makes the east side of the Falkland Islands and passes a large rock supposed to be Eddystone rock; on the 24th she works westward under reduced sail with the islands in sight, and on the 25th stands south to 52.57 S."
+}

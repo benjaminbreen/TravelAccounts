@@ -1,0 +1,51 @@
+{
+  "leaf": 23,
+  "kind": "sea-log",
+  "running_head": "Brig Rob Roy",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "Thursday Oct 11th 1821",
+      "date_iso": "1821-10-11",
+      "place_ms": "",
+      "courses": ["S S W"],
+      "winds": ["N N E", "N N W"],
+      "margin": "64 81 9 [sum] 194; 194",
+      "text": "Begins with a fresh[?] breese & Cloudy all drawing sail\nout At 1 P M furled the M Sail At 6 took in\nthe Trysail at 7 saw two bright lights supposed\nthem to be Whalemen At 11 P.M. Set the Lower\nand Top Mast Steeringsails and Fore Top\nGallant sail At 1 A M took in the Lower and\nTop M Steeringsails Gib & Flying Gib At 6 A m\nsent down the ^F[?]^ Royal and Top Gallant yards\nAt 8 A m sent down Fore Royal and Top\nGall~~ant~~ Masts and sent up a stump Top\nG. Mast Lat 38.58\n57 Ds Out ^N.B.^ fine sport drawing Stewards teeth",
+      "lat_ms": "Lat 38.58",
+      "lon_ms": "",
+      "lat": -38.967,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Friday Oct 12. 1821",
+      "date_iso": "1821-10-12",
+      "place_ms": "",
+      "courses": ["S S W", "S by W", "S 1/2 E", "S by E"],
+      "winds": ["W by N", "W S W"],
+      "margin": "140",
+      "text": "Commences with a strong breese from the westward\nand hazy. At 7 Double reefd the Topsails and\nTrysail took in the Gib & Spencer and furld the\nMain sail & sent down the Steeringsails Booms.\nAt 2 A m set the Main sail\nAt 10 A m sent down the Main Top Gallant yard\nand royal and Top Gallant Masts\nEnds strong Breeses from the Westward\nObs Lat 40.,51\n58 Ds out",
+      "lat_ms": "Obs Lat 40.,51",
+      "lon_ms": "",
+      "lat": -40.85,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Saturday Oct 13th 1821",
+      "date_iso": "1821-10-13",
+      "place_ms": "",
+      "courses": ["S E by S", "S S E", "S E", "S S W"],
+      "winds": [],
+      "margin": "76",
+      "text": "Begins Stiff Gales & Cloudy with a\nheavy swell\nfirst ^part^ light squalls of rain\nDay light moderate sent up the M Top G Mast\nand Fore and Main Top Gallant yards\nand Let the reefs out of the Main sail\n59 ds Out\nLat Obs 41.42",
+      "lat_ms": "Lat Obs 41.42",
+      "lon_ms": "",
+      "lat": -41.7,
+      "lon": null
+    }
+  ],
+  "uncertain": "Latitudes have no hemisphere written; south by sequence. The Oct 11 entry is closely written; its first line is in paler ink and the word before 'breese' is overwritten (fresh or fine). The small letter inserted before 'Royal' at 6 A m is F or M. 'Gallant' in 'Top Gallant Masts' is partly struck or smudged. A small pencil sum in the Winds column on Oct 11 (64, 81, 9, total 194) gives the day's run, repeated as 194 at the foot; pencil 140 and 76 at the foot of the other days. The course S S W on Oct 11 is faint. '58 Ds out' is in pencil or pale ink. On Oct 13 the wind column is empty.",
+  "summary": "Rob Roy runs south from 38.58 S to 41.42 S, 57 to 59 days out, preparing for Cape Horn: royal and topgallant yards and masts are sent down on 11 and 12 Oct and a stump topgallant mast sent up, topsails double reefed in strong westerly breezes. Two lights supposed to be whalemen are seen on the 11th, and the writer notes 'fine sport drawing Stewards teeth'. On the 13th the weather moderates and the main topgallant mast and yards go back up."
+}

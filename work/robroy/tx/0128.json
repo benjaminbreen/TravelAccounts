@@ -1,0 +1,78 @@
+{
+  "leaf": 128,
+  "kind": "journal",
+  "running_head": "on the Coast of N W America AD 1823",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "Mch 27th",
+      "date_iso": "1823-03-27",
+      "place_ms": "Henegar Ship Mentor",
+      "text": "Commences with light breezes from the Eastd & in the\nafternoon rain & light spits of snow but few natives on board\nand but very little trade",
+      "lat_ms": "", "lon_ms": "", "lat": null, "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "28 & 29",
+      "date_iso": "1823-03-28",
+      "place_ms": "Henegar Ship Mentor",
+      "text": "28th Light breezes from the S.E. in the morning and rain through\nthe day ~~towards night~~ at 2 OC breezes freshens from the S.E. &\nat 4 OC heavy squalls of rain. at which time we struck adrift\nfrom off the Bank where we [blot] let go the Anchor. Let go the Sheet\nanchor which brought her up 29th light breezes from S E at 4 OC\nhove up the Sheet Anchor ^& Bower^ and droped to the Kedge & let go\nthe anchor again in a much better place at ~~the~~ near the head of\nthe Cove on the N W side 15 fms good Bottom",
+      "lat_ms": "", "lon_ms": "", "lat": null, "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "30 & 31th",
+      "date_iso": "1823-03-30",
+      "place_ms": "Henegar Ship Mentor",
+      "text": "30th fresh breezes from the S.E. with rain & spits of snow\nall the day 31th tolerably pleasant with the Wind variable but generaly\nto the Southd went on shore with the Capt no trade & no Indians",
+      "lat_ms": "", "lon_ms": "", "lat": null, "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "April 1th",
+      "date_iso": "1823-04-01",
+      "place_ms": "Henegar Ship Mentor",
+      "text": "Commences cloudy & cool with light & variable breezes from\nthe North & East at 8 OC hove up the Anchor & got under way\nfrom the Kedge & endeavoured to work out of the Harbour\nbut owing to the wind being so baffling ^we could make no head way^ ~~could not get out~~\n& let go our anchor within 1/4 hawsers length of the shore ^35 fms^ whither\nthe tide had set us in the Afternoon Kedgd up to a small\ncove on the Starbord side ^of the harbour^ & let go our anchor in 30 fms hard\nbottom ends thick & cloudy weather but calm",
+      "lat_ms": "", "lon_ms": "", "lat": null, "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "2d",
+      "date_iso": "1823-04-02",
+      "place_ms": "Henegar Ship Mentor",
+      "text": "Commences with light breezes from S.E. & Cloudy\nat 9 OC hove up the Anchor & warpd out from shore\nhoisted Gib & Spanker & run up to our former Anchorage\na little trade in fur ends rainy & dirty weather",
+      "lat_ms": "", "lon_ms": "", "lat": null, "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "3d",
+      "date_iso": "1823-04-03",
+      "place_ms": "Henegar Harbour",
+      "margin": "Latt 56° 3' N",
+      "text": "Commences tolerably pleasant & continues throughout the\nday without rain. which is the only one without it we have\nhad since I have been on board. ends calm",
+      "lat_ms": "Latt 56° 3' N",
+      "lon_ms": "",
+      "lat": 56.05,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "4 & 5",
+      "date_iso": "1823-04-04",
+      "place_ms": "Henegar Harbour",
+      "text": "These two days light breezes from the South East and thick\ndirty weather with heavy rain but little trade in fur\nN B the Azmuth Compass of the Ship Mentor differs 4 points\nby taking it from the Taffrell to the Capsin or 45°. viz a point\nof land bears North by the Compass when on the Taffrell & N E\nwhen on the Capsin",
+      "lat_ms": "", "lon_ms": "", "lat": null, "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "6",
+      "date_iso": "1823-04-06",
+      "place_ms": "Henegar Harbour",
+      "margin": "& dark dirty\nweather Eleph[?]t\nIsld 2 points Lew[?]",
+      "text": "Commences with light breezes from the N W at 7 OC hove up &\ngot under way but before getting out of the Passage the Wind headed\nus off tackd ship twice & went out after clearing the Passage to the\nharbour the Wind hauld to the West & we were forced to beat out\nat 12 OC in the Passage to the Sound the Sunken Rock foaming very\nhigh & tacking ship every 10 Minuts during the After noon plying to\nwindward but making but little progress & at ~~dark~~[?] are not up with\nElephant[?] Isld at 6 OC it Bore S 3 Miles at 8 stiff breezes from W by N",
+      "lat_ms": "", "lon_ms": "", "lat": null, "lon": null
+    }
+  ],
+  "uncertain": "Running head has 'N W A' in large outlined capitals and 'AD 1823'. March 28: a blot after 'where we'. The paired days (28 & 29, 30 & 31, 4 & 5) each share one entry; date_iso gives the first day. April 1: the inserted '35 fms' sits above 'shore' and may belong with the anchoring depth. The latitude 'Latt 56° 3' N' is in the margin under 'Henegar Harbour' beside 3 April; it differs from the 55° 57' given on the previous leaf. April 4-5: 'Capsin' (capstan) and 'Taffrell' as spelled. April 6: the last three lines are cramped at the foot of the page; a struck word (perhaps 'dark') after '& at'; the island name looks like 'Clephant' or 'Elephant' in the text and is abbreviated in the margin note; the last word of the margin note ('Lew', perhaps for leeward) is doubtful. The margin note at the bottom left seems to continue the last line. The entry may continue on the next leaf.",
+  "summary": "Ship Mentor at Henegar harbour, 27 March to 6 April 1823: rain, snow and very little trade. The ship drags off the bank on the 28th and is re-anchored near the head of the cove; an attempt to leave on 1 April fails for baffling winds. The writer notes that the Mentor's azimuth compass differs four points between taffrail and capstan. On 6 April she beats out through the passage past the sunken rock toward the sound."
+}

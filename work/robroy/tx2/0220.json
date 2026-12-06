@@ -1,0 +1,42 @@
+{
+  "leaf": 220,
+  "kind": "journal",
+  "running_head": "towards Rio de Janeiro 1825",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "",
+      "date_iso": null,
+      "place_ms": "",
+      "text": "the first one put two soldiers on board of us\nthe second the health officer & the third one to seal us up\nat the third day we were allowed to go on shore with our\nguards who escorted us round to an old [illegible] in the navy to report\nour selves & then left us to find the way back as we could\nwhich we eventually [illegible] & found[?] our selves in the palace square\nwhich was thronged[?] [illegible] of bouth sexes some naked\nsome laying [illegible] with a thick woolen jacket on\nalthough it [illegible] killed[?] [illegible] there were all\nround ~~the~~ & [illegible] the [illegible] & watered\nthe stench [illegible] I was glad[?] to get on board",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "[illegible] July 12[?] [illegible]",
+      "date_iso": "1825-07-12",
+      "place_ms": "",
+      "text": "From Rio de Janeiro towards [illegible]\n[illegible] July 12[?] [illegible]\nAt 8 AM got under weigh with [illegible] breezes & clear\nweather - abrest[?] the Sugar[?] Loaf the wind died away & we run\nfoul of a ship [illegible] carried away\nof our flying [illegible] T G back stay\nsoon after a breeze sprung[?] up[?] & we got clear of the cursed place\nwhere we have been detained upwards of twenty days\nowing to the new custom house regulations\nupon the whole it is the worst place I was ever in there is\nneither law nor justice[?] & the whole system & regulations of\nthe government tend to nothing but robbery the custom house\nhas no regularity or system at all & what a man cannot get\ndone by justice must be done by bribery our freighter & passenger\nis the only man of honor I have seen among them\nor god only knows when we should have got clear of them",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "to July 14th",
+      "date_iso": "1825-07-14",
+      "place_ms": "",
+      "text": "During this time the wind at the southward and a\nfresh breezes at 6 P M (14) wind veerd to the S E & squally\ndark weather\nLatt by act\nLong from Chronometer",
+      "lat_ms": "Latt by act",
+      "lon_ms": "Long from Chronometer",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "A large mould and water stain covers the centre of the page from about line 5 to line 22, with small holes; I enlarged and contrast-stretched crops of the stained area to read it, but much of the middle of each affected line is lost and is marked [illegible]. The word after 'an old' (line 4) looks like 'Knut' or 'Hulk'; not read. The sub-heading 'From Rio de Janeiro towards ...' is mostly under the stain; the destination word is not legible (Boston would be expected but I could not read it). The date line beneath it is almost wholly lost: 'July' and a numeral that may be 12 are faintly visible, so date_iso 1825-07-12 is doubtful; it rests partly on the next entry's heading 'to July 14th'. 'abrest the Sugar Loaf' is partly read through the stain. 'sprung up' and 'justice' (after 'neither law nor') are under the stain and doubtful. The last entry's latitude and longitude lines are left without figures in the manuscript.",
+  "summary": "End of the account of arrival at Rio de Janeiro in 1825: guard boats put soldiers on board, the health officer visits and the vessel is sealed; on the third day the writer goes ashore under guard to report to a naval officer and finds his way back through the palace square. The brig then gets under way from Rio at 8 AM, fouls a ship off the Sugar Loaf when the wind dies and loses a back stay, and gets clear after upwards of twenty days' detention under the new custom house regulations, which the writer condemns as robbery and bribery. To 14 July: southerly winds, then SE and squally."
+}

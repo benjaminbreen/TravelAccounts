@@ -1,0 +1,42 @@
+{
+  "leaf": 220,
+  "kind": "journal",
+  "running_head": "towards Rio de Janeiro 1825",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "",
+      "date_iso": "1825-06-16",
+      "place_ms": "",
+      "text": "the first one put two soldiers on board of us\nthe second the health officer & the third one to seal us up\n~~at~~ the third day we were allowed to go on shore with our\nguards who escorted us round to an old Hulk in the navy to report\nour selves & then left us to find the way back as we could\nwhich we eventualy [illegible] & found our selves in the palace square\nwhich was thronged[?] [illegible] of bouth sexes some naked\nsome laying [illegible] with a thick woolen jacket on\nalthough it [illegible] killing[?] [illegible] there were all\nround ~~the~~ & [illegible] the [illegible] & watered\nthe stench [illegible] I was glad[?] to get on board",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "From Rio de Janeiro towards [illegible]\n[illegible] 12[?] [illegible]",
+      "date_iso": "1825-07-12",
+      "place_ms": "",
+      "text": "At 6 AM got under weigh with moderate[?] breezes & clear\nweather - abrest[?] the Sugar[?] Loaf[?] the wind died away & we run\nfoul of a ship [illegible] out with us & carried away\nof our flying [illegible] T G back stay\nsoon after a breeze sprung[?] up[?] & we got clear of the cursed place\nwhere we have been detained upwards of twenty days\nowing to the new custom house regulations\nupon the whole tis[?] the worst place I was ever in there is\nneither law nor justice[?] & the whole system & regulations of\nthe government tends to nothing but robbery the custom house\nhas no regularity or system at all & what a man cannot get\ndone by justice must be done by bribery our freighter & passenger\nis the only man of honour I have seen among them\nor god only knows when we should have got clear of them",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "to July 14th",
+      "date_iso": "1825-07-14",
+      "place_ms": "",
+      "text": "During this time the wind at the northward and a\nfresh breezes at 6 P M (14) wind veerd to the S E & squally\ndark weather Latd by act\nLong from Chronometer",
+      "lat_ms": "Latd by act",
+      "lon_ms": "Long from Chronometer",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "Heavy water stain, mould and small holes across the middle of the page; lines 6-11 of the first entry (the palace square at Rio) and the heading and first four lines of the sailing entry are partly lost. The sailing heading reads 'From Rio de Janeiro towards' and then a lost word; the date line under it shows what may be '12' but neither the weekday nor month can be read. The date 1825-07-12 is inferred from that and from the next heading 'to July 14th', and is not certain. 'abreast ... Loaf' is probably the Sugar Loaf but the middle is not legible. What was carried away in the collision ('of our flying ... & back stay') is partly lost. The 14 July entry has 'Latd by act' and 'Long from Chronometer' with no figures written after them. The first entry continues the 16 June entry from leaf 219 and covers several days ('the third day').",
+  "summary": "At Rio de Janeiro the Lascar has soldiers put on board, is visited by the health officer and sealed up; on the third day the writer goes ashore under guard to report at an old hulk and walks back through the palace square. The brig sails after more than twenty days' detention under new custom house regulations, fouling a ship on the way out and losing some head gear and a back stay; the writer calls Rio the worst place he was ever in. To 14 July northerly winds, then S E and squally."
+}

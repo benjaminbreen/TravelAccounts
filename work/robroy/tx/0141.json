@@ -1,0 +1,75 @@
+{
+  "leaf": 141,
+  "kind": "journal",
+  "running_head": "1823 Brig Rob Roy on the Coast",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "September 5th",
+      "date_iso": "1823-09-05",
+      "place_ms": "",
+      "text": "This day we have been off Skitegates but owing to light winds\n& calms could not get in. at night moderate breezes from S. W. hauld off",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "September 6th",
+      "date_iso": "1823-09-06",
+      "place_ms": "",
+      "text": "Commences with light winds from the N. W. at 10 reachd the\nBar & were becalmed at 11 light breezes from the Southd & with\nthe assistance of the tide reachd the anchorage at two in the after\nnoon. a number of natives along side but no trade. ends Calm",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Sept 6 to 13",
+      "date_iso": "1823-09-06",
+      "place_ms": "Skitegates.",
+      "text": "Every day showers of rain and but very little trade excepting\nin Potatoes on the 10th the natives reported a sail outside 10. 11th 12.\nmoderate breezes from the S. W. with showers of rain & fog 13.\nbegins & ends with rain in the fore noon wind at S. W. at night\na Masset Canoe along side & one Skin",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "to 16",
+      "date_iso": "1823-09-16",
+      "place_ms": "Sea",
+      "text": "14 & 15th have been plesant & warm 16th at 1/2 past 11 hove up with\nmoderate breezes from the S. W. & clear at one OC crossed the Bar\nor rather the shoal Water. easier than we have ever done before\ncontinues through the after noon moderate breezes from the S. W.\nat 7 sent down Royal & T. G. Yards. at 8 moderate winds & ~~the~~ an\nappearance of a South Easter.",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "17",
+      "date_iso": "1823-09-17",
+      "place_ms": "Sea",
+      "text": "Commences with a ~~severe~~ heavy breeze from the S. E & thick\n~~at 6~~ under Close reefd Top Sails & F Sail at 6 Wore Ship\nto the Eastd continues the same untill 4 OC then more moderate\n& clear wore ship to the Westd with moderate breezes from the S W\nat 6 saw the Land to the Southd of Pt Rose ends ~~the same~~\nmoderate & pretty clear",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "18th",
+      "date_iso": "1823-09-18",
+      "place_ms": "Sea",
+      "text": "Begins with moderate breezes from the S. E. but thick at 6 OC\nbore away And set Steeringsails at one OC stiff breezes from the\nS.E. made pt rose and the rock off it passed to the N Ed of it\n14 fms the Rock bearing S W. to S S. W dis 1 or 1 1/2 miles at 6 OC\nmore moderate and a very thick fog took in Steeringsails\n& hauld upon the Wind. S. W. soon after it clearing up a little\nsaw Cape Murry bearing N. W & the Breakers off it dis 1 1/2 or\n2 Miles. at 7 dead calm. & ~~&~~ untill half past 9 the same\na circumstance took place to day which I consider will\nput an ~~end~~ end to nearly all discipline on board",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "A brown stain covers the centre of the upper half; text under it is still readable. The struck words on the 17th ('severe', 'at 6', 'the same') and on the 18th are read through the cancelling strokes and are not certain. The 'Sept 6 to 13' and 'to 16' entries are multi-day; the first is dated to its first day and the second to the 16th, the day it mostly describes. The 18th entry stops at the foot of the page without saying what the circumstance was; it may continue on the next leaf.",
+  "summary": "Brig Rob Roy gets into Skitegates on 6 September 1823 and lies there until the 16th with rain and little trade except potatoes; a Masset canoe brings one skin. She sails on the 16th, meets a south-east gale, passes Point Rose and its rock on the 18th and sights Cape Murry; the writer notes an incident that day that he thinks will end discipline on board."
+}

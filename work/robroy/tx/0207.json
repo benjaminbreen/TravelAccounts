@@ -1,0 +1,37 @@
+{
+  "leaf": 207,
+  "kind": "sea-log",
+  "running_head": "Journal on board the Brig Lascar James",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "Sunday May 1th 1825",
+      "date_iso": "1825-05-01",
+      "place_ms": "",
+      "courses": ["to 2 AM ~~S W by W~~ W by S", "from that Various"],
+      "winds": ["E N E", "N. W.", "variable"],
+      "margin": "",
+      "text": "Continues a fresh gale from E N E & cloudy\nat 3 took in Lower & T M Stearing sails at 3.30 in T. G Sail\nat 4 P M saw a sail nearly ahead of us at 6 set M. T. G. Sail\nMiddle part fresh gales & a high tumbling sea thunder &\nlightning in the N Westward the Brig straining considerable\nAt 2 AM. was struck aback by the Wind at N. W. took in T. G.\nsail & hauld up the Foresail sharp lightning & heavy thunder\nwith torrents of rain filld up our empty water casks\nAt 7 AM. made the African coast supposed to be near Algoa\nBay bearing from W N W to N. N. W ^dis 10 Leagues^ to 12 heavy showers of\nrain & very thick dirty weather ends variable winds & thick\nCourse to 2 AM ~~S W by W~~ W by S No Obs\nfrom that Various Latt by Act 34 26 S\nDis 150 Miles Longe do 27.01 East",
+      "lat_ms": "Latt by Act 34 26 S",
+      "lon_ms": "Longe do 27.01 East",
+      "lat": -34.433,
+      "lon": 27.017
+    },
+    {
+      "continued": false,
+      "date_ms": "Monday 2d May",
+      "date_iso": "1825-05-02",
+      "place_ms": "",
+      "courses": [],
+      "winds": ["E N E", "N W", "Eastward", "S S W", "W S W"],
+      "margin": "",
+      "text": "Begins with fresh breezes from E N E & thick\nweather At 8 P. M wind struck us aback from the N W\nbut soon hauld round to the Eastward again latter part of\nthe Night light & baffling winds At Day light took a\nbreeze from S S W which ~~he~~ soon hauld to W S W\nthis forenoon found our Channels on the Larboard side\nstarted considerable Saw a sail from the mast head to\nLeeward\nDis pr Log 110 Miles Obs Latt 34.54 S\nLonge 25 01 East",
+      "lat_ms": "Obs Latt 34.54 S",
+      "lon_ms": "Longe 25 01 East",
+      "lat": -34.9,
+      "lon": 25.017
+    }
+  ],
+  "uncertain": "Running head is the left half of a head continued on the facing page; the last word reads 'James' (the master's forename). Sunday: 'Algoa Bay' is split across two lines (Algoa / Bay); the last letters of 'Algoa' run into the edge and are slightly doubtful. 'dis 10 Leagues' is inserted above the line, so the sense is 'dis 10 Leagues ... to 12 [noon] heavy showers'. The struck-out course before 'W by S' is read 'S W by W'. No observation on 1 May; latitude and longitude are by account. Monday: a struck-out word ('he'?) before 'soon'. Water staining in the middle of the page but the text is readable.",
+  "summary": "Brig Lascar off the south-east coast of Africa, 1-2 May 1825. In a fresh ENE gale with thunder, lightning and torrents of rain (the empty water casks filled), the brig was taken aback from the NW at 2 AM and at 7 AM made the African coast, supposed near Algoa Bay, about 10 leagues off; by account 34.26 S 27.01 E. Next day baffling winds, the larboard channels found started, a sail seen to leeward; observed 34.54 S 25.01 E."
+}

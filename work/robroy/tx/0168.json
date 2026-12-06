@@ -1,0 +1,37 @@
+{
+  "leaf": 168,
+  "kind": "sea-log",
+  "running_head": "West America to the Sandwich Islands",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "Tuesday October 19th AD 1824",
+      "date_iso": "1824-10-19",
+      "place_ms": "",
+      "courses": ["S by W", "S E by S", "South", "Calm"],
+      "winds": ["S by W", "W S W"],
+      "margin": "25",
+      "text": "Commences light airs from the South\n& Cloudy\n\nAt 4 P.M moderate & a thick fog\nwhich continues through the night & calm\n\nLatter part thick fog & calm\n\n                          Latt &\n1/2[?] points Variation   Long by Dead } 44.24 North\n     East                 Reckoning    } 132.18 West",
+      "lat_ms": "Latt & Long by Dead Reckoning 44.24 North",
+      "lon_ms": "132.18 West",
+      "lat": 44.4,
+      "lon": -132.3
+    },
+    {
+      "continued": false,
+      "date_ms": "Wednesday October 20th",
+      "date_iso": "1824-10-20",
+      "place_ms": "",
+      "courses": ["Calm", "S by E", "S S E", "West", "S E", "South", "S by W", "South", "S by E", "S S E"],
+      "winds": ["S W by W", "S W"],
+      "margin": "65 dis pr Log",
+      "text": "Begins this day calm & a thick fog\n\nAt 10 Tackd Ship to the Westward\nAt 11 Tacked to the Eastward\n\nLatter part clear & moderate\n\nEnds moderate & Cloudy\n\n                              Latt 43.23 North\n1 pt Variation         D R    132 22 West\n1/2",
+      "lat_ms": "Latt 43.23 North",
+      "lon_ms": "D R 132 22 West",
+      "lat": 43.3833,
+      "lon": -132.3667
+    }
+  ],
+  "uncertain": "19 October: 'Calm' is bracketed against hours 3-12 A.M.; the variation figure before 'points' is small and unclear (1/2 or 1 1/2); both latitude and longitude are by dead reckoning. 20 October: 'Calm' bracketed against hours 1-5; the variation is written '1 pt Variation' with '1/2' beneath (1 1/2 points); the knots figure at hour 10 P.M. is overwritten; the pencil note under the columns reads '65 dis pr Log' (65 miles distance per log), 'dis' doubtful. Heavy foxing and an offset stain across the centre of the page do not hide the writing.",
+  "summary": "The Rob Roy at sea bound for the Sandwich Islands, 19-20 October 1824: light airs, thick fog and calm on the 19th (25 miles run); on the 20th calm and fog, then tacking and standing south with a south-west wind. Positions by dead reckoning 44.24 N 132.18 W and 43.23 N 132.22 W."
+}

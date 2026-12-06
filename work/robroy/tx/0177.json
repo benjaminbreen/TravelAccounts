@@ -1,0 +1,62 @@
+{
+  "leaf": 177,
+  "kind": "sea-log",
+  "running_head": "Ship Mentor from the Sandwich Islands",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "Friday December 17th 1824",
+      "date_iso": "1824-12-17",
+      "place_ms": "",
+      "courses": [],
+      "winds": [],
+      "margin": "",
+      "text": "Commences fresh breezes from the N E & cloudy all sail\nout to the Westward. Latter part Cloudy & squalls of rain\nDis 204 Miles\nVar 1/2 pt\nLong 168. ~~2[?]~~ ^07^ West\nObs Latt 19.34 North",
+      "lat_ms": "Obs Latt 19.34 North",
+      "lon_ms": "Long 168. 07 West",
+      "lat": 19.567,
+      "lon": -168.117
+    },
+    {
+      "continued": false,
+      "date_ms": "Saturday Decr 18th 1824",
+      "date_iso": "1824-12-18",
+      "place_ms": "",
+      "courses": [],
+      "winds": [],
+      "margin": "",
+      "text": "Begins with a fresh trade & pleasant at sun down squally\nwith rain At 8 AM wind veerd to East & fresh gales\nDis 190 Miles\nVar 1/2 point\nObs Latt 19.42 North\nLongd by account 171.22 West",
+      "lat_ms": "Obs Latt 19.42 North",
+      "lon_ms": "Longd by account 171.22 West",
+      "lat": 19.7,
+      "lon": -171.367
+    },
+    {
+      "continued": false,
+      "date_ms": "Sunday December 19th 1824",
+      "date_iso": "1824-12-19",
+      "place_ms": "",
+      "courses": [],
+      "winds": [],
+      "margin": "",
+      "text": "Commences this 24 hours with a fresh breeze from the Eastward\n& passing clouds & a smooth sea. Through the night plesant\nwind veerd to E N E.\nDistance 150 Miles\nVar 1/2 pt\nObs Latt 19 56 North\nLongd by account 174 01 West",
+      "lat_ms": "Obs Latt 19 56 North",
+      "lon_ms": "Longd by account 174 01 West",
+      "lat": 19.933,
+      "lon": -174.017
+    },
+    {
+      "continued": false,
+      "date_ms": "",
+      "date_iso": null,
+      "place_ms": "",
+      "text": "Vessels left at Woahoo\nParthean[?] - Rogers for Canton 10 Days\nRob Roy Cross N W Coast uncertain\nCountress[?] | Morley[?] | Bess[?] crazy English\nEliza Ann | Kemmish[?] | \" Condemd\nEnterprise Ebbetts\n— Richards \" on a cruise\n— Younker[?] French repairing\n\n[right-hand column]\nSailed in all Nov to Decr 12th\nThomas Coffin\nBoston Joy\nSwift Arthur[?]\nMaria Gardner\n— Coffin\n& a number of others\nMary Reed English\nFavorite Ford do",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "No ruled course/wind columns on this page; plain daily entries. Dec 17 longitude minutes corrected: original figure overwritten/struck and 07 written above. In the list of vessels at the foot, several names are doubtful: 'Parthean' (could be Parthian/Partheon), 'Countress' (perhaps Countess), 'Morley', 'Bess crazy' (third word looks like 'crazy'), 'Kemmish', 'Younker', 'Arthur' (master of the Swift; could be Apthor/Arther). The name 'Mentor' in the running head has an ink blot over the M.",
+  "summary": "Ship Mentor running west from the Sandwich Islands before the trades, 17-19 December 1824, about 19.5-20 N, 168-174 W. At the foot is a list of vessels left at Woahoo (including Rob Roy, Cross, for the N W Coast) and of vessels that sailed from November to 12 December."
+}

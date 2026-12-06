@@ -1,0 +1,51 @@
+{
+  "leaf": 180,
+  "kind": "sea-log",
+  "running_head": "Master from the Sandwich Islands to CHINA",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "Tuesday Decr 28th 1824",
+      "date_iso": "1824-12-28",
+      "place_ms": "",
+      "courses": [],
+      "winds": [],
+      "margin": "",
+      "text": "Commences moderate from the E N E & passing clouds and warm\nweather latter part cloudy\nDistance 135\nVar 1 point\nObs Latt 19.08 North\nLongd by Account 166.45 East",
+      "lat_ms": "Obs Latt 19.08 North",
+      "lon_ms": "Longd by Account 166.45 East",
+      "lat": 19.133,
+      "lon": 166.75
+    },
+    {
+      "continued": false,
+      "date_ms": "Wednesday Decr 29th 1824",
+      "date_iso": "1824-12-29",
+      "place_ms": "",
+      "courses": [],
+      "winds": [],
+      "margin": "",
+      "text": "Commences moderate breeses from the East & cloudy\nat 1/2 past 4 P M made the land bearing N N W. which proved\nto be Halcyon or Wakes Isld. this Isld is very dangerous as it is\nvery low land no part of it higher than a ships Mast head\nand cannot be seen more than 10 Miles. it is thickly wooded\nand off the Eastern End has a reef running parallel with the\nIsld. which we saw break very plain. the Isld runs ^in^ about an\nEast & West direction & a has a fine sand beach. It is I should\nthink about 10 or 12 Miles in length. The Latt is 19.18 ^North^ & the Longitude\nby yesterdays & this days Observation (the Eastern extremity) is 166.23 East\n~~[illegible]~~ the night squally with rain\nVar 1 point 132\nLatt 18°. 59' N\nLongd by act 166°. 23' East\n^Mistake error in Longd sets down^ here as this is the Longd of the Isld instead of the Long this\nnoon",
+      "lat_ms": "Latt 18°. 59' N",
+      "lon_ms": "Longd by act 166°. 23' East",
+      "lat": 18.983,
+      "lon": 166.383
+    },
+    {
+      "continued": false,
+      "date_ms": "Thursday 29th December 30th",
+      "date_iso": "1824-12-30",
+      "place_ms": "",
+      "courses": [],
+      "winds": [],
+      "margin": "",
+      "text": "Begins with moderate breeses from the East & pretty clear\na long swell from the N E all sail out ends do do\nDis 117 Miles\nVarn 12° East\n117\nObs Latt 19° 01' North\ndif Long 2° 04'\nLong in[?] [illegible] 164. 19 East",
+      "lat_ms": "Obs Latt 19° 01' North",
+      "lon_ms": "Long in 164. 19 East",
+      "lat": 19.017,
+      "lon": 164.317
+    }
+  ],
+  "uncertain": "No ruled course/wind columns. Running head: last word in ornamental capitals, read as CHINA. Dec 28 longitude reads 166.45 East. Dec 29: the name reads 'Halcyon or Wakes Isld' (Wake Island); a struck word (perhaps 'through' or 'during') precedes 'the night squally'. A small interlined note under the Dec 29 longitude says the 166.23 set down is the island's longitude, not the noon position, so the lon value for that day is not the ship's noon longitude; the note's wording is cramped and partly doubtful ('Mistake error in Longd sets down here as this is the Longd of the Isld instead of the Long this noon'). The Thursday heading reads '29th December' with '30th' added to the right as a correction. In the last longitude line a small word after 'Long in' is unread.",
+  "summary": "Ship Mentor bound to China, 28-30 December 1824, about 19 N, 166.75 to 164.3 E. On the afternoon of the 29th they make Halcyon or Wakes Island, described as very low, thickly wooded, with a reef off the eastern end and a sand beach, 10 or 12 miles long, placed at 19.18 N 166.23 E."
+}

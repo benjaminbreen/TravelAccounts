@@ -1,0 +1,3083 @@
+{
+"tables": [
+{
+"id": "robroy_haida",
+"wtl": "WTL-0060a",
+"title": "Kygarnee: Haida as used in trade",
+"language": "Haida (Kaigani, trade register)",
+"href": "https://wordsoftheirlanguage.vercel.app/t/robroy_haida",
+"entries": [
+{
+"n": 1,
+"hw": "Couson",
+"gloss": "Speak",
+"note": "",
+"leaf": 68
+},
+{
+"n": 2,
+"hw": "Cosew Clough",
+"gloss": "what for, or why not",
+"note": "",
+"leaf": 68
+},
+{
+"n": 3,
+"hw": "Sha halagat",
+"gloss": "Fathom",
+"note": "",
+"leaf": 68
+},
+{
+"n": 4,
+"hw": "Lux",
+"gloss": "Good",
+"note": "",
+"leaf": 68
+},
+{
+"n": 5,
+"hw": "Lugen",
+"gloss": "Good",
+"note": "",
+"leaf": 68
+},
+{
+"n": 6,
+"hw": "O",
+"gloss": "Yes",
+"note": "",
+"leaf": 68
+},
+{
+"n": 7,
+"hw": "Come",
+"gloss": "no",
+"note": "",
+"leaf": 68
+},
+{
+"n": 8,
+"hw": "Tanger",
+"gloss": "Dirty of Salt water",
+"note": "gloss as written; 'of' may be 'or'; leaf 70 gives Tanger 'Dirty or Bad' and Tung.er 'Salt Water'",
+"leaf": 68
+},
+{
+"n": 9,
+"hw": "Hootler",
+"gloss": "Drink",
+"note": "",
+"leaf": 68
+},
+{
+"n": 10,
+"hw": "Deceter",
+"gloss": "Eat",
+"note": "",
+"leaf": 68
+},
+{
+"n": 11,
+"hw": "Hater",
+"gloss": "White",
+"note": "",
+"leaf": 68
+},
+{
+"n": 12,
+"hw": "Unguòr",
+"gloss": "Is it not",
+"note": "mark over o",
+"leaf": 68
+},
+{
+"n": 13,
+"hw": "I, yar",
+"gloss": "I do not know",
+"note": "",
+"leaf": 68
+},
+{
+"n": 14,
+"hw": "Linnor",
+"gloss": "Land",
+"note": "could be Lennor",
+"leaf": 68
+},
+{
+"n": 15,
+"hw": "Cla har",
+"gloss": "Rock",
+"note": "",
+"leaf": 68
+},
+{
+"n": 16,
+"hw": "Cluto",
+"gloss": "Go",
+"note": "",
+"leaf": 68
+},
+{
+"n": 17,
+"hw": "Aller",
+"gloss": "Come here",
+"note": "",
+"leaf": 68
+},
+{
+"n": 18,
+"hw": "Squark",
+"gloss": "Afraid",
+"note": "",
+"leaf": 68
+},
+{
+"n": 19,
+"hw": "Quan",
+"gloss": "Plenty",
+"note": "",
+"leaf": 68
+},
+{
+"n": 20,
+"hw": "Awartle",
+"gloss": "some time since",
+"note": "",
+"leaf": 68
+},
+{
+"n": 21,
+"hw": "Cloutley",
+"gloss": "Work",
+"note": "ending uncertain: Cloutley / Clouttey",
+"leaf": 68
+},
+{
+"n": 22,
+"hw": "Pishack",
+"gloss": "Not good",
+"note": "",
+"leaf": 68
+},
+{
+"n": 23,
+"hw": "Cuttow",
+"gloss": "Frolick",
+"note": "",
+"leaf": 68
+},
+{
+"n": 24,
+"hw": "Cunge",
+"gloss": "Tobacco",
+"note": "",
+"leaf": 68
+},
+{
+"n": 25,
+"hw": "Shin, e, ker, war, gen,",
+"gloss": "Axe",
+"note": "",
+"leaf": 68
+},
+{
+"n": 26,
+"hw": "Armor",
+"gloss": "Webbing",
+"note": "gloss uncertain",
+"leaf": 68
+},
+{
+"n": 27,
+"hw": "Chickeltow",
+"gloss": "Files",
+"note": "",
+"leaf": 68
+},
+{
+"n": 28,
+"hw": "Tou",
+"gloss": "Oil",
+"note": "Tou / Tow",
+"leaf": 68
+},
+{
+"n": 29,
+"hw": "Yactts",
+"gloss": "Iron or knife",
+"note": "Yactts / Yaetts",
+"leaf": 68
+},
+{
+"n": 30,
+"hw": "muskets",
+"gloss": "do",
+"note": "'muskets — do': English word, 'do' = ditto",
+"leaf": 68
+},
+{
+"n": 31,
+"hw": "Blanket",
+"gloss": "do",
+"note": "'Blanket do': English word, 'do' = ditto",
+"leaf": 68
+},
+{
+"n": 32,
+"hw": "Chartle",
+"gloss": "Come on board",
+"note": "",
+"leaf": 68
+},
+{
+"n": 33,
+"hw": "Stick",
+"gloss": "Sick",
+"note": "",
+"leaf": 68
+},
+{
+"n": 34,
+"hw": "Good Kernong",
+"gloss": "the same",
+"note": "",
+"leaf": 68
+},
+{
+"n": 35,
+"hw": "Sty",
+"gloss": "not good",
+"note": "",
+"leaf": 68
+},
+{
+"n": 36,
+"hw": "Kear Sett down",
+"gloss": "on deck",
+"note": "",
+"leaf": 68
+},
+{
+"n": 37,
+"hw": "Smokett house",
+"gloss": "Cabin",
+"note": "",
+"leaf": 68
+},
+{
+"n": 38,
+"hw": "Kisitt house",
+"gloss": "Forecastle",
+"note": "",
+"leaf": 68
+},
+{
+"n": 39,
+"hw": "Qug house",
+"gloss": "Steerage",
+"note": "Qug / Quy",
+"leaf": 68
+},
+{
+"n": 40,
+"hw": "Kunger",
+"gloss": "Thick",
+"note": "",
+"leaf": 68
+},
+{
+"n": 41,
+"hw": "Archcoost",
+"gloss": "the other side",
+"note": "",
+"leaf": 68
+},
+{
+"n": 42,
+"hw": "Lapu",
+"gloss": "Good",
+"note": "",
+"leaf": 68
+},
+{
+"n": 43,
+"hw": "Shinder",
+"gloss": "Steer",
+"note": "last line, added after Lapu Good",
+"leaf": 68
+},
+{
+"n": 44,
+"hw": "Cyl,de,der",
+"gloss": "Lend or Trust",
+"note": "",
+"leaf": 68
+},
+{
+"n": 45,
+"hw": "Que",
+"gloss": "Tide",
+"note": "gloss uncertain: Tide / Side",
+"leaf": 68
+},
+{
+"n": 46,
+"hw": "Teder sett down",
+"gloss": "on shore",
+"note": "",
+"leaf": 68
+},
+{
+"n": 47,
+"hw": "Teder",
+"gloss": "Shore",
+"note": "",
+"leaf": 68
+},
+{
+"n": 48,
+"hw": "Cochiner",
+"gloss": "distant",
+"note": "",
+"leaf": 68
+},
+{
+"n": 49,
+"hw": "Kilk",
+"gloss": "Bread",
+"note": "",
+"leaf": 68
+},
+{
+"n": 50,
+"hw": "Tea pot",
+"gloss": "paper",
+"note": "",
+"leaf": 68
+},
+{
+"n": 51,
+"hw": "Har",
+"gloss": "dog",
+"note": "",
+"leaf": 68
+},
+{
+"n": 52,
+"hw": "Tea pot Cloutler",
+"gloss": "To write",
+"note": "",
+"leaf": 68
+},
+{
+"n": 53,
+"hw": "Cowetts",
+"gloss": "Beads",
+"note": "",
+"leaf": 68
+},
+{
+"n": 54,
+"hw": "Clan",
+"gloss": "Stop",
+"note": "",
+"leaf": 68
+},
+{
+"n": 55,
+"hw": "Clan Couson",
+"gloss": "Hold your Tongue",
+"note": "",
+"leaf": 68
+},
+{
+"n": 56,
+"hw": "Hower",
+"gloss": "Harbour",
+"note": "gloss uncertain (looks like 'Hubom')",
+"leaf": 68
+},
+{
+"n": 57,
+"hw": "Chuckemar",
+"gloss": "Change",
+"note": "Chuckemar / Chuckenar",
+"leaf": 68
+},
+{
+"n": 58,
+"hw": "Tatson",
+"gloss": "Wind",
+"note": "",
+"leaf": 68
+},
+{
+"n": 59,
+"hw": "Quandow",
+"gloss": "Cannon",
+"note": "",
+"leaf": 68
+},
+{
+"n": 60,
+"hw": "Cartey",
+"gloss": "dead",
+"note": "",
+"leaf": 68
+},
+{
+"n": 61,
+"hw": "Slin",
+"gloss": "Needle",
+"note": "",
+"leaf": 68
+},
+{
+"n": 62,
+"hw": "Squargen",
+"gloss": "Salmon",
+"note": "",
+"leaf": 68
+},
+{
+"n": 63,
+"hw": "Cotsack",
+"gloss": "Clothing",
+"note": "",
+"leaf": 68
+},
+{
+"n": 64,
+"hw": "Stan",
+"gloss": "Now",
+"note": "",
+"leaf": 68
+},
+{
+"n": 65,
+"hw": "Statt Senior",
+"gloss": "Tomorrow Night",
+"note": "",
+"leaf": 68
+},
+{
+"n": 66,
+"hw": "Stan Senior",
+"gloss": "To Night",
+"note": "",
+"leaf": 68
+},
+{
+"n": 67,
+"hw": "Char",
+"gloss": "You, or I say",
+"note": "",
+"leaf": 68
+},
+{
+"n": 68,
+"hw": "Sharger",
+"gloss": "Think",
+"note": "",
+"leaf": 68
+},
+{
+"n": 69,
+"hw": "Kugen",
+"gloss": "Rat",
+"note": "",
+"leaf": 68
+},
+{
+"n": 70,
+"hw": "Quaver",
+"gloss": "Lazy",
+"note": "",
+"leaf": 68
+},
+{
+"n": 71,
+"hw": "Aller",
+"gloss": "Come here",
+"note": "second occurrence on the page",
+"leaf": 68
+},
+{
+"n": 72,
+"hw": "Coyer",
+"gloss": "Good Trade",
+"note": "",
+"leaf": 68
+},
+{
+"n": 73,
+"hw": "Quyender",
+"gloss": "Count",
+"note": "",
+"leaf": 68
+},
+{
+"n": 74,
+"hw": "Enor Skitka",
+"gloss": "India Cotton",
+"note": "'Cotton' overwritten",
+"leaf": 68
+},
+{
+"n": 75,
+"hw": "Sisenong",
+"gloss": "Iron Pot",
+"note": "",
+"leaf": 68
+},
+{
+"n": 76,
+"hw": "Scuttong",
+"gloss": "Earthan Ware",
+"note": "",
+"leaf": 68
+},
+{
+"n": 77,
+"hw": "Eliew",
+"gloss": "All gone",
+"note": "",
+"leaf": 68
+},
+{
+"n": 78,
+"hw": "Waterly one",
+"gloss": "The whole",
+"note": "",
+"leaf": 68
+},
+{
+"n": 79,
+"hw": "Tatsow",
+"gloss": "Hat",
+"note": "",
+"leaf": 68
+},
+{
+"n": 80,
+"hw": "You One",
+"gloss": "Large",
+"note": "",
+"leaf": 68
+},
+{
+"n": 81,
+"hw": "Salmon",
+"gloss": "Small",
+"note": "reads Salmon; leaf 70 has 'Sam now' for Small",
+"leaf": 68
+},
+{
+"n": 82,
+"hw": "Stungall",
+"gloss": "Black",
+"note": "",
+"leaf": 68
+},
+{
+"n": 83,
+"hw": "Enoiwy",
+"gloss": "Half",
+"note": "middle letters uncertain; leaf 71 has En e - way",
+"leaf": 68
+},
+{
+"n": 84,
+"hw": "Mush",
+"gloss": "Red",
+"note": "",
+"leaf": 68
+},
+{
+"n": 85,
+"hw": "Tull",
+"gloss": "Rain",
+"note": "",
+"leaf": 68
+},
+{
+"n": 86,
+"hw": "Tull Hatter",
+"gloss": "Snow",
+"note": "a letter overwritten at the start of Hatter",
+"leaf": 68
+},
+{
+"n": 87,
+"hw": "Zui",
+"gloss": "Sun",
+"note": "",
+"leaf": 68
+},
+{
+"n": 88,
+"hw": "Killsly",
+"gloss": "how do you do",
+"note": "",
+"leaf": 68
+},
+{
+"n": 89,
+"hw": "Smokett",
+"gloss": "Chief",
+"note": "",
+"leaf": 68
+},
+{
+"n": 90,
+"hw": "Enor",
+"gloss": "Woman",
+"note": "",
+"leaf": 68
+},
+{
+"n": 91,
+"hw": "Kisett",
+"gloss": "Man",
+"note": "",
+"leaf": 68
+},
+{
+"n": 92,
+"hw": "Tinker de Tie",
+"gloss": "Child",
+"note": "",
+"leaf": 68
+},
+{
+"n": 93,
+"hw": "Cagin",
+"gloss": "I",
+"note": "",
+"leaf": 68
+},
+{
+"n": 94,
+"hw": "Tinker",
+"gloss": "2d person",
+"note": "",
+"leaf": 68
+},
+{
+"n": 95,
+"hw": "Annis",
+"gloss": "3d do",
+"note": "",
+"leaf": 68
+},
+{
+"n": 96,
+"hw": "Eska",
+"gloss": "this or that",
+"note": "'this' altered",
+"leaf": 68
+},
+{
+"n": 97,
+"hw": "Tuni",
+"gloss": "Brother",
+"note": "",
+"leaf": 68
+},
+{
+"n": 98,
+"hw": "Chesi",
+"gloss": "Sister",
+"note": "",
+"leaf": 68
+},
+{
+"n": 99,
+"hw": "Water",
+"gloss": "Trade",
+"note": "",
+"leaf": 68
+},
+{
+"n": 100,
+"hw": "King",
+"gloss": "see",
+"note": "",
+"leaf": 68
+},
+{
+"n": 101,
+"hw": "Couson",
+"gloss": "Speak or talk",
+"note": "",
+"leaf": 69
+},
+{
+"n": 102,
+"hw": "Kislow",
+"gloss": "how many or how much",
+"note": "",
+"leaf": 69
+},
+{
+"n": 103,
+"hw": "Aller",
+"gloss": "Come here",
+"note": "",
+"leaf": 69
+},
+{
+"n": 104,
+"hw": "Cluto",
+"gloss": "go",
+"note": "",
+"leaf": 69
+},
+{
+"n": 105,
+"hw": "Squonson",
+"gloss": "One",
+"note": "",
+"leaf": 69
+},
+{
+"n": 106,
+"hw": "Stung",
+"gloss": "2",
+"note": "",
+"leaf": 69
+},
+{
+"n": 107,
+"hw": "Sconsult",
+"gloss": "3",
+"note": "fifth letter is a long-s or f shape: Sconsult / Sconfult",
+"leaf": 69
+},
+{
+"n": 108,
+"hw": "Stun-son",
+"gloss": "4",
+"note": "",
+"leaf": 69
+},
+{
+"n": 109,
+"hw": "Claith",
+"gloss": "5",
+"note": "",
+"leaf": 69
+},
+{
+"n": 110,
+"hw": "Clunalt",
+"gloss": "6",
+"note": "",
+"leaf": 69
+},
+{
+"n": 111,
+"hw": "Sequor",
+"gloss": "7",
+"note": "",
+"leaf": 69
+},
+{
+"n": 112,
+"hw": "Stan Tang er",
+"gloss": "8",
+"note": "T written over another letter",
+"leaf": 69
+},
+{
+"n": 113,
+"hw": "Clarth Squanson Guarh",
+"gloss": "9",
+"note": "two lines joined by a brace; a first attempt at the last word ('Goal'?) struck",
+"leaf": 69
+},
+{
+"n": 114,
+"hw": "Clarth",
+"gloss": "10",
+"note": "",
+"leaf": 69
+},
+{
+"n": 115,
+"hw": "Water",
+"gloss": "Trade",
+"note": "English word",
+"leaf": 69
+},
+{
+"n": 116,
+"hw": "How yet",
+"gloss": "Quick quick",
+"note": "",
+"leaf": 69
+},
+{
+"n": 117,
+"hw": "Clu ull Uns",
+"gloss": "Vessel",
+"note": "middle word uncertain",
+"leaf": 69
+},
+{
+"n": 118,
+"hw": "U-un or You.one",
+"gloss": "Large",
+"note": "",
+"leaf": 69
+},
+{
+"n": 119,
+"hw": "Nuckey",
+"gloss": "Prime Sea Otter",
+"note": "",
+"leaf": 69
+},
+{
+"n": 120,
+"hw": "Slick",
+"gloss": "Ld otter",
+"note": "a tail after k: perhaps Slicks; gloss written L with superscript d",
+"leaf": 69
+},
+{
+"n": 121,
+"hw": "Kiscow",
+"gloss": "Prime Tail",
+"note": "",
+"leaf": 69
+},
+{
+"n": 122,
+"hw": "Sincull",
+"gloss": "Beaver",
+"note": "",
+"leaf": 69
+},
+{
+"n": 123,
+"hw": "Enor",
+"gloss": "Woman",
+"note": "",
+"leaf": 69
+},
+{
+"n": 124,
+"hw": "Kissett",
+"gloss": "Man",
+"note": "written with long s + s",
+"leaf": 69
+},
+{
+"n": 125,
+"hw": "Tinker de tie",
+"gloss": "Child",
+"note": "",
+"leaf": 69
+},
+{
+"n": 126,
+"hw": "Kerdoung",
+"gloss": "Understand",
+"note": "",
+"leaf": 69
+},
+{
+"n": 127,
+"hw": "Cagin",
+"gloss": "1st Person",
+"note": "",
+"leaf": 69
+},
+{
+"n": 128,
+"hw": "Tinker",
+"gloss": "2d \"",
+"note": "",
+"leaf": 69
+},
+{
+"n": 129,
+"hw": "Annis",
+"gloss": "3d",
+"note": "",
+"leaf": 69
+},
+{
+"n": 130,
+"hw": "Smoket",
+"gloss": "Chief",
+"note": "",
+"leaf": 69
+},
+{
+"n": 131,
+"hw": "Shin, er, ker, wog, ing",
+"gloss": "Axe",
+"note": "",
+"leaf": 69
+},
+{
+"n": 132,
+"hw": "Musket",
+"gloss": "Musket",
+"note": "English word; 'Ouner' struck before it",
+"leaf": 69
+},
+{
+"n": 133,
+"hw": "Huckeltow",
+"gloss": "Powder",
+"note": "",
+"leaf": 69
+},
+{
+"n": 134,
+"hw": "Shot",
+"gloss": "Shot",
+"note": "English word",
+"leaf": 69
+},
+{
+"n": 135,
+"hw": "Enor Skit ga",
+"gloss": "India Cott",
+"note": "",
+"leaf": 69
+},
+{
+"n": 136,
+"hw": "Rice",
+"gloss": "Rice",
+"note": "English word",
+"leaf": 69
+},
+{
+"n": 137,
+"hw": "Molss",
+"gloss": "Molss",
+"note": "English word",
+"leaf": 69
+},
+{
+"n": 138,
+"hw": "Scy luter",
+"gloss": "Callico",
+"note": "",
+"leaf": 69
+},
+{
+"n": 139,
+"hw": "Sipernong",
+"gloss": "Iron Pott",
+"note": "",
+"leaf": 69
+},
+{
+"n": 140,
+"hw": "Cildider",
+"gloss": "lend or trust",
+"note": "",
+"leaf": 69
+},
+{
+"n": 141,
+"hw": "Howen ny",
+"gloss": "by & by",
+"note": "",
+"leaf": 69
+},
+{
+"n": 142,
+"hw": "Kiski",
+"gloss": "What",
+"note": "",
+"leaf": 69
+},
+{
+"n": 143,
+"hw": "Cosew Clough",
+"gloss": "Why for",
+"note": "",
+"leaf": 69
+},
+{
+"n": 144,
+"hw": "Come guagh",
+"gloss": "Why not",
+"note": "",
+"leaf": 69
+},
+{
+"n": 145,
+"hw": "Cosew Kian Tinker",
+"gloss": "What is your name",
+"note": "",
+"leaf": 69
+},
+{
+"n": 146,
+"hw": "Eliew",
+"gloss": "All gone",
+"note": "",
+"leaf": 69
+},
+{
+"n": 147,
+"hw": "Unguor",
+"gloss": "Is it not",
+"note": "initial written with a flourish, looks like Inguor",
+"leaf": 70
+},
+{
+"n": 148,
+"hw": "Coyer",
+"gloss": "Good Trade",
+"note": "",
+"leaf": 70
+},
+{
+"n": 149,
+"hw": "Teder",
+"gloss": "Shore or land",
+"note": "",
+"leaf": 70
+},
+{
+"n": 150,
+"hw": "Hootler",
+"gloss": "Drink",
+"note": "",
+"leaf": 70
+},
+{
+"n": 151,
+"hw": "I, yar",
+"gloss": "I dont know",
+"note": "",
+"leaf": 70
+},
+{
+"n": 152,
+"hw": "Ung",
+"gloss": "yes",
+"note": "",
+"leaf": 70
+},
+{
+"n": 153,
+"hw": "Come",
+"gloss": "no",
+"note": "",
+"leaf": 70
+},
+{
+"n": 154,
+"hw": "Lux",
+"gloss": "good",
+"note": "",
+"leaf": 70
+},
+{
+"n": 155,
+"hw": "Quan",
+"gloss": "plenty",
+"note": "",
+"leaf": 70
+},
+{
+"n": 156,
+"hw": "Shehaligat",
+"gloss": "fathom",
+"note": "",
+"leaf": 70
+},
+{
+"n": 157,
+"hw": "Tinker-stong",
+"gloss": "give or Present",
+"note": "",
+"leaf": 70
+},
+{
+"n": 158,
+"hw": "Tanger",
+"gloss": "Dirty or Bad",
+"note": "gloss: a struck 'do' between Dirty and or",
+"leaf": 70
+},
+{
+"n": 159,
+"hw": "Tung.er",
+"gloss": "Salt Water",
+"note": "",
+"leaf": 70
+},
+{
+"n": 160,
+"hw": "Hantle",
+"gloss": "Water",
+"note": "",
+"leaf": 70
+},
+{
+"n": 161,
+"hw": "Hatter",
+"gloss": "White",
+"note": "",
+"leaf": 70
+},
+{
+"n": 162,
+"hw": "Cla har",
+"gloss": "Rock",
+"note": "a letter struck after Cla",
+"leaf": 70
+},
+{
+"n": 163,
+"hw": "Squark",
+"gloss": "Afraid",
+"note": "",
+"leaf": 70
+},
+{
+"n": 164,
+"hw": "Awoortal",
+"gloss": "Sometime ago",
+"note": "",
+"leaf": 70
+},
+{
+"n": 165,
+"hw": "Cloutler",
+"gloss": "Work",
+"note": "",
+"leaf": 70
+},
+{
+"n": 166,
+"hw": "Pish-ac",
+"gloss": "not good",
+"note": "",
+"leaf": 70
+},
+{
+"n": 167,
+"hw": "Tobacco",
+"gloss": "Tobacco",
+"note": "English word",
+"leaf": 70
+},
+{
+"n": 168,
+"hw": "Chickeltow",
+"gloss": "file",
+"note": "",
+"leaf": 70
+},
+{
+"n": 169,
+"hw": "Tow",
+"gloss": "Oil",
+"note": "",
+"leaf": 70
+},
+{
+"n": 170,
+"hw": "Yay yates",
+"gloss": "Iron",
+"note": "a struck 'ates' between Yay and yates",
+"leaf": 70
+},
+{
+"n": 171,
+"hw": "Cartlo",
+"gloss": "Come on board",
+"note": "second letter overwritten",
+"leaf": 70
+},
+{
+"n": 172,
+"hw": "Good Kernong",
+"gloss": "all the same",
+"note": "",
+"leaf": 70
+},
+{
+"n": 173,
+"hw": "Sty",
+"gloss": "not good",
+"note": "",
+"leaf": 70
+},
+{
+"n": 174,
+"hw": "Kear set down",
+"gloss": "on deck",
+"note": "",
+"leaf": 70
+},
+{
+"n": 175,
+"hw": "Kung er",
+"gloss": "Thick",
+"note": "",
+"leaf": 70
+},
+{
+"n": 176,
+"hw": "Arch coost",
+"gloss": "The other side",
+"note": "",
+"leaf": 70
+},
+{
+"n": 177,
+"hw": "Lapu",
+"gloss": "very nice",
+"note": "",
+"leaf": 70
+},
+{
+"n": 178,
+"hw": "Lugen",
+"gloss": "Good",
+"note": "",
+"leaf": 70
+},
+{
+"n": 179,
+"hw": "Kilk",
+"gloss": "Bread",
+"note": "",
+"leaf": 70
+},
+{
+"n": 180,
+"hw": "Har",
+"gloss": "Dog",
+"note": "",
+"leaf": 70
+},
+{
+"n": 181,
+"hw": "Cowetts",
+"gloss": "Beads",
+"note": "",
+"leaf": 70
+},
+{
+"n": 182,
+"hw": "Clan couson",
+"gloss": "Hold your Toungue",
+"note": "",
+"leaf": 70
+},
+{
+"n": 183,
+"hw": "Tat sou",
+"gloss": "Wind",
+"note": "",
+"leaf": 70
+},
+{
+"n": 184,
+"hw": "Hugh",
+"gloss": "S Easter",
+"note": "",
+"leaf": 70
+},
+{
+"n": 185,
+"hw": "Cartey",
+"gloss": "Dead",
+"note": "",
+"leaf": 70
+},
+{
+"n": 186,
+"hw": "Stan",
+"gloss": "now",
+"note": "",
+"leaf": 70
+},
+{
+"n": 187,
+"hw": "Sharger",
+"gloss": "Think",
+"note": "",
+"leaf": 70
+},
+{
+"n": 188,
+"hw": "Quor ver",
+"gloss": "Lazy",
+"note": "",
+"leaf": 70
+},
+{
+"n": 189,
+"hw": "Water le one",
+"gloss": "the Whole – all",
+"note": "",
+"leaf": 70
+},
+{
+"n": 190,
+"hw": "Sam now",
+"gloss": "Small",
+"note": "",
+"leaf": 70
+},
+{
+"n": 191,
+"hw": "Stung all",
+"gloss": "Black or Blue",
+"note": "",
+"leaf": 70
+},
+{
+"n": 192,
+"hw": "Mush",
+"gloss": "Red coller or Vermillion",
+"note": "",
+"leaf": 70
+},
+{
+"n": 193,
+"hw": "Cotsack",
+"gloss": "Blankets or Cloth",
+"note": "gloss: 'pr of Duffil' struck after Blankets",
+"leaf": 70
+},
+{
+"n": 194,
+"hw": "Cotetts",
+"gloss": "Surtout",
+"note": "",
+"leaf": 70
+},
+{
+"n": 195,
+"hw": "Tull",
+"gloss": "Rain",
+"note": "",
+"leaf": 70
+},
+{
+"n": 196,
+"hw": "Tull Hatter",
+"gloss": "Snow",
+"note": "",
+"leaf": 70
+},
+{
+"n": 197,
+"hw": "Kil sly",
+"gloss": "friendship or how do you do",
+"note": "",
+"leaf": 70
+},
+{
+"n": 198,
+"hw": "Slin",
+"gloss": "Needle",
+"note": "",
+"leaf": 71
+},
+{
+"n": 199,
+"hw": "Eska",
+"gloss": "this or that",
+"note": "",
+"leaf": 71
+},
+{
+"n": 200,
+"hw": "Cochener",
+"gloss": "distant or far off",
+"note": "",
+"leaf": 71
+},
+{
+"n": 201,
+"hw": "Lenor",
+"gloss": "Land or country",
+"note": "fourth letter uncertain: Lenor / Lengr",
+"leaf": 71
+},
+{
+"n": 202,
+"hw": "Tea pott or Coog.ene",
+"gloss": "Paper",
+"note": "",
+"leaf": 71
+},
+{
+"n": 203,
+"hw": "Clan",
+"gloss": "Stop",
+"note": "",
+"leaf": 71
+},
+{
+"n": 204,
+"hw": "Chuckenar",
+"gloss": "Change",
+"note": "middle letters overwritten",
+"leaf": 71
+},
+{
+"n": 205,
+"hw": "Quon dow",
+"gloss": "Cannon",
+"note": "",
+"leaf": 71
+},
+{
+"n": 206,
+"hw": "Senior",
+"gloss": "Night",
+"note": "",
+"leaf": 71
+},
+{
+"n": 207,
+"hw": "Char",
+"gloss": "you or I say",
+"note": "",
+"leaf": 71
+},
+{
+"n": 208,
+"hw": "Kugen",
+"gloss": "Rat or Mouse",
+"note": "",
+"leaf": 71
+},
+{
+"n": 209,
+"hw": "Quyen der",
+"gloss": "Count",
+"note": "",
+"leaf": 71
+},
+{
+"n": 210,
+"hw": "Tatson",
+"gloss": "Hat",
+"note": "",
+"leaf": 71
+},
+{
+"n": 211,
+"hw": "En e - way",
+"gloss": "half",
+"note": "",
+"leaf": 71
+},
+{
+"n": 212,
+"hw": "Zino",
+"gloss": "fire",
+"note": "",
+"leaf": 71
+},
+{
+"n": 213,
+"hw": "Coong",
+"gloss": "Moon",
+"note": "",
+"leaf": 71
+},
+{
+"n": 214,
+"hw": "Chesi",
+"gloss": "Sister",
+"note": "",
+"leaf": 71
+},
+{
+"n": 215,
+"hw": "Tuni",
+"gloss": "Brother",
+"note": "",
+"leaf": 71
+},
+{
+"n": 216,
+"hw": "King",
+"gloss": "See",
+"note": "",
+"leaf": 71
+},
+{
+"n": 217,
+"hw": "Stick",
+"gloss": "Sick",
+"note": "",
+"leaf": 71
+},
+{
+"n": 218,
+"hw": "Cook",
+"gloss": "Wood",
+"note": "",
+"leaf": 71
+},
+{
+"n": 219,
+"hw": "Whee",
+"gloss": "Cold",
+"note": "",
+"leaf": 71
+},
+{
+"n": 220,
+"hw": "Deceter",
+"gloss": "Eat",
+"note": "",
+"leaf": 71
+},
+{
+"n": 221,
+"hw": "Kilk",
+"gloss": "Bread",
+"note": "row struck through (word and gloss)",
+"leaf": 71
+},
+{
+"n": 222,
+"hw": "Yayates hard eye",
+"gloss": "Americans",
+"note": "",
+"leaf": 71
+},
+{
+"n": 223,
+"hw": "Clemell",
+"gloss": "Deer",
+"note": "preceded by a struck 'Dee'",
+"leaf": 71
+},
+{
+"n": 224,
+"hw": "Sharger-er",
+"gloss": "Preast or prophet",
+"note": "third-last letters uncertain: Sharger-er / Sharyer-er",
+"leaf": 71
+},
+{
+"n": 225,
+"hw": "Stattle",
+"gloss": "Love or like",
+"note": "",
+"leaf": 71
+},
+{
+"n": 226,
+"hw": "Towell",
+"gloss": "Fish Hook",
+"note": "",
+"leaf": 71
+},
+{
+"n": 227,
+"hw": "Sweetker or Sheut ker",
+"gloss": "Stingey",
+"note": "two lines joined by a brace; a struck 'Sweet' before; second form uncertain",
+"leaf": 71
+},
+{
+"n": 228,
+"hw": "Zue or Zu e",
+"gloss": "Sun",
+"note": "a line runs through the gloss 'Sun', perhaps a deletion",
+"leaf": 71
+},
+{
+"n": 229,
+"hw": "Kisket",
+"gloss": "forget",
+"note": "",
+"leaf": 71
+},
+{
+"n": 230,
+"hw": "Tull",
+"gloss": "Rain",
+"note": "row struck through (all three cells)",
+"leaf": 71
+},
+{
+"n": 231,
+"hw": "Scoots",
+"gloss": "Strong",
+"note": "",
+"leaf": 71
+},
+{
+"n": 232,
+"hw": "Quy",
+"gloss": "Rope",
+"note": "",
+"leaf": 71
+},
+{
+"n": 233,
+"hw": "Ee shaw.e.w (or Eshang",
+"gloss": "Poor",
+"note": "as written, bracket not closed",
+"leaf": 71
+},
+{
+"n": 234,
+"hw": "Chi ee",
+"gloss": "a word of Contempt",
+"note": "ee underlined",
+"leaf": 71
+},
+{
+"n": 235,
+"hw": "Shotts",
+"gloss": "Mad",
+"note": "",
+"leaf": 71
+},
+{
+"n": 236,
+"hw": "Eska sett down",
+"gloss": "This Place, or that",
+"note": "",
+"leaf": 71
+},
+{
+"n": 237,
+"hw": "O eye",
+"gloss": "Mother",
+"note": "",
+"leaf": 71
+},
+{
+"n": 238,
+"hw": "Hung eye",
+"gloss": "Father",
+"note": "",
+"leaf": 71
+},
+{
+"n": 239,
+"hw": "Guagh",
+"gloss": "What",
+"note": "",
+"leaf": 71
+},
+{
+"n": 240,
+"hw": "Kilt Kerdong",
+"gloss": "You lie",
+"note": "",
+"leaf": 71
+},
+{
+"n": 241,
+"hw": "Sharger",
+"gloss": "Think",
+"note": "",
+"leaf": 71
+},
+{
+"n": 242,
+"hw": "Yayater or Yay yates",
+"gloss": "Iron",
+"note": "row struck through (word and gloss)",
+"leaf": 71
+},
+{
+"n": 243,
+"hw": "Allego or Helldong",
+"gloss": "Slave",
+"note": "two lines joined by a brace",
+"leaf": 71
+},
+{
+"n": 244,
+"hw": "Squonson Curty",
+"gloss": "tomorrow",
+"note": "",
+"leaf": 71
+},
+{
+"n": 245,
+"hw": "Kitts",
+"gloss": "Heart",
+"note": "",
+"leaf": 72
+},
+{
+"n": 246,
+"hw": "Blanket",
+"gloss": "Blanket",
+"note": "English word",
+"leaf": 72
+},
+{
+"n": 247,
+"hw": "Duffil Touch",
+"gloss": "Duffil",
+"note": "runs into the second column; marked with a cross in the margin",
+"leaf": 72
+},
+{
+"n": 248,
+"hw": "Colt",
+"gloss": "Steal",
+"note": "struck through",
+"leaf": 72
+},
+{
+"n": 249,
+"hw": "Starger",
+"gloss": "full",
+"note": "",
+"leaf": 72
+},
+{
+"n": 250,
+"hw": "Tout",
+"gloss": "Box or Bucket",
+"note": "Tout / Tont",
+"leaf": 72
+},
+{
+"n": 251,
+"hw": "Cask",
+"gloss": "Cask",
+"note": "English word",
+"leaf": 72
+},
+{
+"n": 252,
+"hw": "Kilk",
+"gloss": "Bread",
+"note": "",
+"leaf": 72
+},
+{
+"n": 253,
+"hw": "Mush Cotsack",
+"gloss": "Red cloth",
+"note": "",
+"leaf": 72
+}
+]
+},
+{
+"id": "robroy_tlingit",
+"wtl": "WTL-0060b",
+"title": "Chatham Straits, Stickeen, Henegar: Tlingit",
+"language": "Tlingit",
+"href": "https://wordsoftheirlanguage.vercel.app/t/robroy_tlingit",
+"entries": [
+{
+"n": 1,
+"hw": "Tas-zu-a",
+"gloss": "Speak or talk",
+"note": "",
+"leaf": 69
+},
+{
+"n": 2,
+"hw": "Coun-cer",
+"gloss": "how many or how much",
+"note": "",
+"leaf": 69
+},
+{
+"n": 3,
+"hw": "Har.coo",
+"gloss": "Come here",
+"note": "",
+"leaf": 69
+},
+{
+"n": 4,
+"hw": "Couch ta",
+"gloss": "go",
+"note": "final a altered",
+"leaf": 69
+},
+{
+"n": 5,
+"hw": "Cha Clake",
+"gloss": "One",
+"note": "",
+"leaf": 69
+},
+{
+"n": 6,
+"hw": "Ta-er",
+"gloss": "2",
+"note": "",
+"leaf": 69
+},
+{
+"n": 7,
+"hw": "Nutchk",
+"gloss": "3",
+"note": "",
+"leaf": 69
+},
+{
+"n": 8,
+"hw": "Tarcoon",
+"gloss": "4",
+"note": "",
+"leaf": 69
+},
+{
+"n": 9,
+"hw": "Cha Chin",
+"gloss": "5",
+"note": "",
+"leaf": 69
+},
+{
+"n": 10,
+"hw": "Clu too sou",
+"gloss": "6",
+"note": "",
+"leaf": 69
+},
+{
+"n": 11,
+"hw": "Tock-a too sou",
+"gloss": "7",
+"note": "",
+"leaf": 69
+},
+{
+"n": 12,
+"hw": "Nutchk a too sou",
+"gloss": "8",
+"note": "",
+"leaf": 69
+},
+{
+"n": 13,
+"hw": "Coo Shock",
+"gloss": "9",
+"note": "",
+"leaf": 69
+},
+{
+"n": 14,
+"hw": "Chin Cart",
+"gloss": "10",
+"note": "",
+"leaf": 69
+},
+{
+"n": 15,
+"hw": "Ter hoon",
+"gloss": "Trade",
+"note": "",
+"leaf": 69
+},
+{
+"n": 16,
+"hw": "Ci-uke & clock yock",
+"gloss": "Quick quick",
+"note": "",
+"leaf": 69
+},
+{
+"n": 17,
+"hw": "Ocklain Yock",
+"gloss": "Vessel",
+"note": "",
+"leaf": 69
+},
+{
+"n": 18,
+"hw": "Ocklain",
+"gloss": "Large",
+"note": "",
+"leaf": 69
+},
+{
+"n": 19,
+"hw": "Euch",
+"gloss": "Prime Sea Otter",
+"note": "",
+"leaf": 69
+},
+{
+"n": 20,
+"hw": "Coust er",
+"gloss": "Ld otter",
+"note": "",
+"leaf": 69
+},
+{
+"n": 21,
+"hw": "Euch lit te",
+"gloss": "Prime Tail",
+"note": "",
+"leaf": 69
+},
+{
+"n": 22,
+"hw": "Sicata",
+"gloss": "Beaver",
+"note": "in fainter ink, added",
+"leaf": 69
+},
+{
+"n": 23,
+"hw": "Shar wott",
+"gloss": "Woman",
+"note": "",
+"leaf": 69
+},
+{
+"n": 24,
+"hw": "Clinket",
+"gloss": "Man",
+"note": "",
+"leaf": 69
+},
+{
+"n": 25,
+"hw": "Ee yartch ka",
+"gloss": "Understand",
+"note": "",
+"leaf": 69
+},
+{
+"n": 26,
+"hw": "Hut",
+"gloss": "1st Person",
+"note": "",
+"leaf": 69
+},
+{
+"n": 27,
+"hw": "Wier",
+"gloss": "2d \"",
+"note": "",
+"leaf": 69
+},
+{
+"n": 28,
+"hw": "An,cow",
+"gloss": "Chief",
+"note": "",
+"leaf": 69
+},
+{
+"n": 29,
+"hw": "the Same",
+"gloss": "Axe",
+"note": "English: same as the Kigarnee word",
+"leaf": 69
+},
+{
+"n": 30,
+"hw": "Ouner",
+"gloss": "Musket",
+"note": "",
+"leaf": 69
+},
+{
+"n": 31,
+"hw": "Ouner tuck en, ee",
+"gloss": "Powder",
+"note": "",
+"leaf": 69
+},
+{
+"n": 32,
+"hw": "Ouner tuck en, ee",
+"gloss": "Shot",
+"note": "",
+"leaf": 69
+},
+{
+"n": 33,
+"hw": "Siper",
+"gloss": "India Cott",
+"note": "",
+"leaf": 69
+},
+{
+"n": 34,
+"hw": "Coo",
+"gloss": "Rice",
+"note": "",
+"leaf": 69
+},
+{
+"n": 35,
+"hw": "Molss Hean",
+"gloss": "Molss",
+"note": "",
+"leaf": 69
+},
+{
+"n": 36,
+"hw": "Say",
+"gloss": "by & by",
+"note": "",
+"leaf": 69
+},
+{
+"n": 37,
+"hw": "Washer too sack",
+"gloss": "What is your name",
+"note": "",
+"leaf": 69
+},
+{
+"n": 38,
+"hw": "Cous kee",
+"gloss": "Is it not",
+"note": "",
+"leaf": 70
+},
+{
+"n": 39,
+"hw": "Tarck",
+"gloss": "Shore or land",
+"note": "",
+"leaf": 70
+},
+{
+"n": 40,
+"hw": "Cow sha",
+"gloss": "I dont know",
+"note": "",
+"leaf": 70
+},
+{
+"n": 41,
+"hw": "O",
+"gloss": "yes",
+"note": "",
+"leaf": 70
+},
+{
+"n": 42,
+"hw": "Claik",
+"gloss": "no",
+"note": "",
+"leaf": 70
+},
+{
+"n": 43,
+"hw": "Ar kar",
+"gloss": "good",
+"note": "",
+"leaf": 70
+},
+{
+"n": 44,
+"hw": "Chick er to hen",
+"gloss": "plenty",
+"note": "",
+"leaf": 70
+},
+{
+"n": 45,
+"hw": "Eastack",
+"gloss": "give or Present",
+"note": "Eastack / Eastock",
+"leaf": 70
+},
+{
+"n": 46,
+"hw": "Hean",
+"gloss": "Water",
+"note": "",
+"leaf": 70
+},
+{
+"n": 47,
+"hw": "catch er",
+"gloss": "Rock",
+"note": "stands level with Cla har; could belong to White or Afraid",
+"leaf": 70
+},
+{
+"n": 48,
+"hw": "chark",
+"gloss": "Sometime ago",
+"note": "stands level with Awoortal, opposite 'Afraid' in the English column, which runs a line low here",
+"leaf": 70
+},
+{
+"n": 49,
+"hw": "Pishac!",
+"gloss": "not good",
+"note": "",
+"leaf": 70
+},
+{
+"n": 50,
+"hw": "Cunge",
+"gloss": "Tobacco",
+"note": "",
+"leaf": 70
+},
+{
+"n": 51,
+"hw": "Clicker",
+"gloss": "file",
+"note": "",
+"leaf": 70
+},
+{
+"n": 52,
+"hw": "Chuck ta cut",
+"gloss": "all the same",
+"note": "whole form struck through; reading uncertain",
+"leaf": 70
+},
+{
+"n": 53,
+"hw": "Hain er",
+"gloss": "The other side",
+"note": "",
+"leaf": 70
+},
+{
+"n": 54,
+"hw": "Catarnah",
+"gloss": "very nice",
+"note": "",
+"leaf": 70
+},
+{
+"n": 55,
+"hw": "Cartal",
+"gloss": "Bread",
+"note": "",
+"leaf": 70
+},
+{
+"n": 56,
+"hw": "Cowwoot",
+"gloss": "Beads",
+"note": "",
+"leaf": 70
+},
+{
+"n": 57,
+"hw": "Kill char",
+"gloss": "Wind",
+"note": "",
+"leaf": 70
+},
+{
+"n": 58,
+"hw": "Sar nack",
+"gloss": "S Easter",
+"note": "",
+"leaf": 70
+},
+{
+"n": 59,
+"hw": "Tom Diu",
+"gloss": "Small Pox",
+"note": "",
+"leaf": 70
+},
+{
+"n": 60,
+"hw": "E, tut",
+"gloss": "now",
+"note": "preceded by a struck letter (D?)",
+"leaf": 70
+},
+{
+"n": 61,
+"hw": "Chib ta cut",
+"gloss": "the Whole – all",
+"note": "",
+"leaf": 70
+},
+{
+"n": 62,
+"hw": "Ark wetts cg",
+"gloss": "Small",
+"note": "ending uncertain; letters struck after wetts",
+"leaf": 70
+},
+{
+"n": 63,
+"hw": "Toutch",
+"gloss": "Black or Blue",
+"note": "preceded by 'Touch', underlined or struck",
+"leaf": 70
+},
+{
+"n": 64,
+"hw": "do",
+"gloss": "Surtout",
+"note": "ditto: same as the Kigarnee word",
+"leaf": 70
+},
+{
+"n": 65,
+"hw": "Seam",
+"gloss": "Rain",
+"note": "",
+"leaf": 70
+},
+{
+"n": 66,
+"hw": "Clate",
+"gloss": "Snow",
+"note": "",
+"leaf": 70
+},
+{
+"n": 67,
+"hw": "Tar Kittle",
+"gloss": "Needle",
+"note": "",
+"leaf": 71
+},
+{
+"n": 68,
+"hw": "Yar tar or you too",
+"gloss": "this or that",
+"note": "",
+"leaf": 71
+},
+{
+"n": 69,
+"hw": "he — he — he",
+"gloss": "distant or far off",
+"note": "",
+"leaf": 71
+},
+{
+"n": 70,
+"hw": "Cooke",
+"gloss": "Paper",
+"note": "",
+"leaf": 71
+},
+{
+"n": 71,
+"hw": "Cle",
+"gloss": "Stop",
+"note": "",
+"leaf": 71
+},
+{
+"n": 72,
+"hw": "do",
+"gloss": "Change",
+"note": "ditto: same as the Kigarnee word",
+"leaf": 71
+},
+{
+"n": 73,
+"hw": "Ouner Oclain",
+"gloss": "Cannon",
+"note": "first letter of second word overwritten: O / A",
+"leaf": 71
+},
+{
+"n": 74,
+"hw": "Tart",
+"gloss": "Night",
+"note": "",
+"leaf": 71
+},
+{
+"n": 75,
+"hw": "Neas, or na",
+"gloss": "you or I say",
+"note": "first word uncertain",
+"leaf": 71
+},
+{
+"n": 76,
+"hw": "Sark",
+"gloss": "Hat",
+"note": "",
+"leaf": 71
+},
+{
+"n": 77,
+"hw": "Carne",
+"gloss": "fire",
+"note": "",
+"leaf": 71
+},
+{
+"n": 78,
+"hw": "Tiss",
+"gloss": "Moon",
+"note": "",
+"leaf": 71
+},
+{
+"n": 79,
+"hw": "Arkeek",
+"gloss": "Brother",
+"note": "",
+"leaf": 71
+},
+{
+"n": 80,
+"hw": "Cock se teen",
+"gloss": "See",
+"note": "'se' written above a struck 'ter'",
+"leaf": 71
+},
+{
+"n": 81,
+"hw": "Ar neeke",
+"gloss": "Sick",
+"note": "",
+"leaf": 71
+},
+{
+"n": 82,
+"hw": "Se, wot",
+"gloss": "Cold",
+"note": "",
+"leaf": 71
+},
+{
+"n": 83,
+"hw": "At kar",
+"gloss": "Eat",
+"note": "",
+"leaf": 71
+},
+{
+"n": 84,
+"hw": "Boston quarn-a",
+"gloss": "Americans",
+"note": "",
+"leaf": 71
+},
+{
+"n": 85,
+"hw": "Cogurin",
+"gloss": "Deer",
+"note": "middle letters uncertain: Cogurin / Coquin",
+"leaf": 71
+},
+{
+"n": 86,
+"hw": "Cock let seen",
+"gloss": "Stingey",
+"note": "preceded by a struck form (Cluck let seen?)",
+"leaf": 71
+},
+{
+"n": 87,
+"hw": "Seam",
+"gloss": "Rain",
+"note": "row struck through (all three cells)",
+"leaf": 71
+},
+{
+"n": 88,
+"hw": "Tick",
+"gloss": "Rope",
+"note": "",
+"leaf": 71
+},
+{
+"n": 89,
+"hw": "do . do",
+"gloss": "Poor",
+"note": "ditto marks",
+"leaf": 71
+},
+{
+"n": 90,
+"hw": "ee",
+"gloss": "a word of Contempt",
+"note": "",
+"leaf": 71
+},
+{
+"n": 91,
+"hw": "Carne",
+"gloss": "Mad",
+"note": "small, written between this line and the next; may belong with 'sha too' below",
+"leaf": 71
+},
+{
+"n": 92,
+"hw": "sha too,",
+"gloss": "This Place, or that",
+"note": "followed by a struck 'cut'",
+"leaf": 71
+},
+{
+"n": 93,
+"hw": "Ease Ere",
+"gloss": "Father",
+"note": "",
+"leaf": 71
+},
+{
+"n": 94,
+"hw": "Cock le syeatt",
+"gloss": "You lie",
+"note": "",
+"leaf": 71
+},
+{
+"n": 95,
+"hw": "Cuss",
+"gloss": "Slave",
+"note": "",
+"leaf": 71
+},
+{
+"n": 96,
+"hw": "Secund",
+"gloss": "tomorrow",
+"note": "second letter e / a",
+"leaf": 71
+},
+{
+"n": 97,
+"hw": "Shan Coom",
+"gloss": "Blanket",
+"note": "first word uncertain",
+"leaf": 72
+},
+{
+"n": 98,
+"hw": "Cous Cum",
+"gloss": "Duffil",
+"note": "",
+"leaf": 72
+},
+{
+"n": 99,
+"hw": "tow",
+"gloss": "Steal",
+"note": "preceded by a struck 'tow'",
+"leaf": 72
+},
+{
+"n": 100,
+"hw": "Show why le",
+"gloss": "full",
+"note": "",
+"leaf": 72
+},
+{
+"n": 101,
+"hw": "Nassar",
+"gloss": "Box or Bucket",
+"note": "ending uncertain (Nassar / Nassart)",
+"leaf": 72
+},
+{
+"n": 102,
+"hw": "Use de hi",
+"gloss": "Cask",
+"note": "",
+"leaf": 72
+},
+{
+"n": 103,
+"hw": "Klitter",
+"gloss": "Knife",
+"note": "",
+"leaf": 72
+},
+{
+"n": 104,
+"hw": "Cartle",
+"gloss": "Bread",
+"note": "",
+"leaf": 72
+},
+{
+"n": 105,
+"hw": "Carn Clee",
+"gloss": "Red cloth",
+"note": "",
+"leaf": 72
+}
+]
+},
+{
+"id": "robroy_newettee",
+"wtl": "WTL-0060c",
+"title": "Newettee",
+"language": "Nahwitti (Wakashan numerals with trade-jargon words)",
+"href": "https://wordsoftheirlanguage.vercel.app/t/robroy_newettee",
+"entries": [
+{
+"n": 1,
+"hw": "She, char . nee",
+"gloss": "Speak or talk",
+"note": "",
+"leaf": 69
+},
+{
+"n": 2,
+"hw": "Kin sey",
+"gloss": "how many or how much",
+"note": "",
+"leaf": 69
+},
+{
+"n": 3,
+"hw": "Chu M. koo",
+"gloss": "Come here",
+"note": "",
+"leaf": 69
+},
+{
+"n": 4,
+"hw": "Chat-a-war",
+"gloss": "go",
+"note": "",
+"leaf": 69
+},
+{
+"n": 5,
+"hw": "Nim Skum",
+"gloss": "One",
+"note": "",
+"leaf": 69
+},
+{
+"n": 6,
+"hw": "Atlee",
+"gloss": "2",
+"note": "",
+"leaf": 69
+},
+{
+"n": 7,
+"hw": "You ter",
+"gloss": "3",
+"note": "",
+"leaf": 69
+},
+{
+"n": 8,
+"hw": "Moos, cum",
+"gloss": "4",
+"note": "",
+"leaf": 69
+},
+{
+"n": 9,
+"hw": "Se, garte, cum",
+"gloss": "5",
+"note": "first letter S / L",
+"leaf": 69
+},
+{
+"n": 10,
+"hw": "Kittescum",
+"gloss": "6",
+"note": "",
+"leaf": 69
+},
+{
+"n": 11,
+"hw": "Atler pooscum",
+"gloss": "7",
+"note": "",
+"leaf": 69
+},
+{
+"n": 12,
+"hw": "Mutt, co, nascum",
+"gloss": "8",
+"note": "",
+"leaf": 69
+},
+{
+"n": 13,
+"hw": "Nar nimscum",
+"gloss": "9",
+"note": "",
+"leaf": 69
+},
+{
+"n": 14,
+"hw": "Hi,u",
+"gloss": "10",
+"note": "",
+"leaf": 69
+},
+{
+"n": 15,
+"hw": "Mar cook",
+"gloss": "Trade",
+"note": "",
+"leaf": 69
+},
+{
+"n": 16,
+"hw": "Use nick",
+"gloss": "Quick quick",
+"note": "",
+"leaf": 69
+},
+{
+"n": 17,
+"hw": "Mar mot tel",
+"gloss": "Vessel",
+"note": "",
+"leaf": 69
+},
+{
+"n": 18,
+"hw": "Quot luck",
+"gloss": "Prime Sea Otter",
+"note": "",
+"leaf": 69
+},
+{
+"n": 19,
+"hw": "Hoom too mer",
+"gloss": "Ld otter",
+"note": "",
+"leaf": 69
+},
+{
+"n": 20,
+"hw": "Watchee",
+"gloss": "Beaver",
+"note": "",
+"leaf": 69
+},
+{
+"n": 21,
+"hw": "Cushmer or Clush a mer",
+"gloss": "Woman",
+"note": "'or' uncertain",
+"leaf": 69
+},
+{
+"n": 22,
+"hw": "Tinker de Tie",
+"gloss": "Child",
+"note": "",
+"leaf": 69
+},
+{
+"n": 23,
+"hw": "Cumetax",
+"gloss": "Understand",
+"note": "",
+"leaf": 69
+},
+{
+"n": 24,
+"hw": "Seer",
+"gloss": "1st Person",
+"note": "",
+"leaf": 69
+},
+{
+"n": 25,
+"hw": "Sire",
+"gloss": "2d \"",
+"note": "preceded by struck 'Seer'",
+"leaf": 69
+},
+{
+"n": 26,
+"hw": "Ti,ee",
+"gloss": "Chief",
+"note": "",
+"leaf": 69
+},
+{
+"n": 27,
+"hw": "Supy you Supi You",
+"gloss": "Axe",
+"note": "a struck 'Supi' before, and a struck word between 'Supy' and 'you'; two attempts at the same word",
+"leaf": 69
+},
+{
+"n": 28,
+"hw": "poo",
+"gloss": "Musket",
+"note": "",
+"leaf": 69
+},
+{
+"n": 29,
+"hw": "Paul-al,ly",
+"gloss": "Powder",
+"note": "letters after al uncertain",
+"leaf": 69
+},
+{
+"n": 30,
+"hw": "Han, ac, claw, so you",
+"gloss": "Iron Pott",
+"note": "'so' may be struck",
+"leaf": 69
+},
+{
+"n": 31,
+"hw": "Win e pee",
+"gloss": "by & by",
+"note": "",
+"leaf": 69
+},
+{
+"n": 32,
+"hw": "Awasher",
+"gloss": "What",
+"note": "",
+"leaf": 69
+},
+{
+"n": 33,
+"hw": "A washer am i ty seer",
+"gloss": "What is your name",
+"note": "",
+"leaf": 69
+},
+{
+"n": 34,
+"hw": "Le Whuler",
+"gloss": "All gone",
+"note": "'Le' written in the margin of the English column",
+"leaf": 69
+},
+{
+"n": 35,
+"hw": "Mars",
+"gloss": "Shore or land",
+"note": "",
+"leaf": 70
+},
+{
+"n": 36,
+"hw": "O",
+"gloss": "yes",
+"note": "",
+"leaf": 70
+},
+{
+"n": 37,
+"hw": "Week",
+"gloss": "no",
+"note": "",
+"leaf": 70
+},
+{
+"n": 38,
+"hw": "Clush",
+"gloss": "good",
+"note": "",
+"leaf": 70
+},
+{
+"n": 39,
+"hw": "Iyah,",
+"gloss": "plenty",
+"note": "first letter I / S",
+"leaf": 70
+},
+{
+"n": 40,
+"hw": "Pote Shittle",
+"gloss": "give or Present",
+"note": "",
+"leaf": 70
+},
+{
+"n": 41,
+"hw": "Pishack",
+"gloss": "Dirty or Bad",
+"note": "gloss: a struck 'do' between Dirty and or",
+"leaf": 70
+},
+{
+"n": 42,
+"hw": "Warp",
+"gloss": "Water",
+"note": "",
+"leaf": 70
+},
+{
+"n": 43,
+"hw": "Mar.mook",
+"gloss": "Work",
+"note": "",
+"leaf": 70
+},
+{
+"n": 44,
+"hw": "Pishack",
+"gloss": "not good",
+"note": "",
+"leaf": 70
+},
+{
+"n": 45,
+"hw": "Cluck a mish",
+"gloss": "Oil",
+"note": "",
+"leaf": 70
+},
+{
+"n": 46,
+"hw": "Cock a guah",
+"gloss": "all the same",
+"note": "last word uncertain",
+"leaf": 70
+},
+{
+"n": 47,
+"hw": "Clush",
+"gloss": "very nice",
+"note": "",
+"leaf": 70
+},
+{
+"n": 48,
+"hw": "do",
+"gloss": "Good",
+"note": "ditto: same as the line above (Clush)",
+"leaf": 70
+},
+{
+"n": 49,
+"hw": "Co, cook, sum",
+"gloss": "Bread",
+"note": "preceded by a struck 'Coo'",
+"leaf": 70
+},
+{
+"n": 50,
+"hw": "Watch.er",
+"gloss": "Dog",
+"note": "",
+"leaf": 70
+},
+{
+"n": 51,
+"hw": "yer yawl er",
+"gloss": "Wind",
+"note": "preceded by a struck 'Yaul'",
+"leaf": 70
+},
+{
+"n": 52,
+"hw": "Cock shittle",
+"gloss": "Dead",
+"note": "",
+"leaf": 70
+},
+{
+"n": 53,
+"hw": "Le Weeler",
+"gloss": "the Whole – all",
+"note": "second word uncertain; cf. 'Le Whuler' All gone on leaf 69",
+"leaf": 70
+},
+{
+"n": 54,
+"hw": "Ike, nar ch.es",
+"gloss": "Small",
+"note": "first letter uncertain (I / T / S)",
+"leaf": 70
+},
+{
+"n": 55,
+"hw": "Ee Qualms",
+"gloss": "Red coller or Vermillion",
+"note": "first word uncertain",
+"leaf": 70
+},
+{
+"n": 56,
+"hw": "Poo, ler, ker, las, cum",
+"gloss": "Blankets or Cloth",
+"note": "gloss: 'pr of Duffil' struck after Blankets",
+"leaf": 70
+},
+{
+"n": 57,
+"hw": "War cash",
+"gloss": "friendship or how do you do",
+"note": "",
+"leaf": 70
+},
+{
+"n": 58,
+"hw": "Ke ni you",
+"gloss": "Needle",
+"note": "",
+"leaf": 71
+},
+{
+"n": 59,
+"hw": "Si, ah",
+"gloss": "distant or far off",
+"note": "",
+"leaf": 71
+},
+{
+"n": 60,
+"hw": "Mars",
+"gloss": "Land or country",
+"note": "preceded by struck words ('some time ago') running over from the English column",
+"leaf": 71
+},
+{
+"n": 61,
+"hw": "Worner",
+"gloss": "Change",
+"note": "",
+"leaf": 71
+},
+{
+"n": 62,
+"hw": "tice poo",
+"gloss": "Cannon",
+"note": "preceded by a struck 'po'",
+"leaf": 71
+},
+{
+"n": 63,
+"hw": "Why, ee, chey",
+"gloss": "Night",
+"note": "",
+"leaf": 71
+},
+{
+"n": 64,
+"hw": "Nan.a, nich",
+"gloss": "See",
+"note": "",
+"leaf": 71
+},
+{
+"n": 65,
+"hw": "Muck a muck",
+"gloss": "Eat",
+"note": "",
+"leaf": 71
+},
+{
+"n": 66,
+"hw": "watcha",
+"gloss": "Deer",
+"note": "",
+"leaf": 71
+},
+{
+"n": 67,
+"hw": "Chim, er",
+"gloss": "Fish Hook",
+"note": "",
+"leaf": 71
+},
+{
+"n": 68,
+"hw": "Nor, carty",
+"gloss": "Stingey",
+"note": "",
+"leaf": 71
+},
+{
+"n": 69,
+"hw": "tin um",
+"gloss": "Rope",
+"note": "uncertain",
+"leaf": 71
+},
+{
+"n": 70,
+"hw": "Hi titte",
+"gloss": "You lie",
+"note": "",
+"leaf": 71
+},
+{
+"n": 71,
+"hw": "Mish, chim, ish",
+"gloss": "Slave",
+"note": "",
+"leaf": 71
+},
+{
+"n": 72,
+"hw": "Nim skum Why ee, che",
+"gloss": "tomorrow",
+"note": "",
+"leaf": 71
+},
+{
+"n": 73,
+"hw": "Poo, ler, ker, las, cum",
+"gloss": "Blanket",
+"note": "",
+"leaf": 72
+},
+{
+"n": 74,
+"hw": "Coo, ler, ka, las, cum",
+"gloss": "Duffil",
+"note": "",
+"leaf": 72
+},
+{
+"n": 75,
+"hw": "Pox, a, wall, er",
+"gloss": "Steal",
+"note": "",
+"leaf": 72
+},
+{
+"n": 76,
+"hw": "Woxes tattow",
+"gloss": "Box or Bucket",
+"note": "",
+"leaf": 72
+},
+{
+"n": 77,
+"hw": "coot um",
+"gloss": "Bread",
+"note": "preceded by a struck 'Coo'; coot / cook uncertain",
+"leaf": 72
+}
+]
+}
+],
+"leaf_summaries": {
+"68": "Headed \"Kygarnee Language\": a list of words and phrases of the Haida used in trade at Kaigani, with English meanings.",
+"69": "Comparative vocabulary in four columns: \"Kigarnee, Skitegates, Cumshewas &c\" (Haida), \"Chatham Straits, Stickeen, Henegar &c\" (Tlingit), English, and \"Newettee\".",
+"70": "Comparative vocabulary continued: Haida, Tlingit, English and Newettee columns.",
+"71": "Comparative vocabulary continued: Haida, Tlingit, English and Newettee columns.",
+"72": "Comparative vocabulary concluded."
+}
+}

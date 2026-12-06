@@ -1,0 +1,51 @@
+{
+  "leaf": 13,
+  "kind": "sea-log",
+  "running_head": "Rob Roy in the",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "Friday Sept 7th 1821",
+      "date_iso": "1821-09-07",
+      "place_ms": "",
+      "courses": ["S by W ½ W"],
+      "winds": ["N E"],
+      "margin": "182 [pencil]",
+      "text": "Commences Stiff Breezes & Clear weather\nAt 9 P M took in the lower and T. G\nSteeringsails\nat 11 Set the Lower S. S.\nDay Light set the Fore & M T. G. Steeringsails\n23 ds Out Lat 19.03 N",
+      "lat_ms": "Lat 19.03 N",
+      "lon_ms": "",
+      "lat": 19.05,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Saturday Sept 8 1821",
+      "date_iso": "1821-09-08",
+      "place_ms": "",
+      "courses": ["S S W", "S W"],
+      "winds": ["N E"],
+      "margin": "145 [pencil]",
+      "text": "Begins Pleasant all sail out\n12 Light Winds & very Warm\nAt 11 Took in the Lower & M. Top M\nSteeringsail\noff Cape Verd Islands Lat Obs 16.59 N\n24 ds in Lat 17..1",
+      "lat_ms": "Lat Obs 16.59 N",
+      "lon_ms": "",
+      "lat": 16.983,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Sunday Sept 9th 1821",
+      "date_iso": "1821-09-09",
+      "place_ms": "",
+      "courses": ["S S W", "S by W"],
+      "winds": ["Variable [written sideways up the Winds column]"],
+      "margin": "49½ [pencil]",
+      "text": "Commences Light Winds almost Calm\nAt 10 Took in the Fore and Main\nTop Mast Steeringsails\nAt 2 Set Lower Steeringsail\n25 ds Out Lat 15.54 N",
+      "lat_ms": "Lat 15.54 N",
+      "lon_ms": "",
+      "lat": 15.9,
+      "lon": null
+    }
+  ],
+  "uncertain": "Saturday's observed latitude is read 16.59; the last figure runs into a flourish and could be 0 (16.50). 'off Cape Verd Islands' and, beneath it, 'in Lat 17..1' are a smaller addition squeezed in before the latitude; 'Verd' may be 'Verde' and 'in' is doubtful. The Sunday date after 'Sunday' is in fainter ink or pencil. Pencil 49½ for Sunday may be 49½ or 40½.",
+  "summary": "Rob Roy 23 to 25 days out, running south-south-west in the north-east trades from 19.03 N to 15.54 N; noted as off the Cape Verd Islands on 8 September, then light variable airs and near calm."
+}

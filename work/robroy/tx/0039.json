@@ -1,0 +1,86 @@
+{
+  "leaf": 39,
+  "kind": "sea-log",
+  "running_head": "Brig Rob Roy From",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "Wednesday Nov 28th 1821 ) Pacific Ocean",
+      "date_iso": "1821-11-28",
+      "place_ms": "",
+      "courses": [
+        "N W"
+      ],
+      "winds": [
+        "N E",
+        "Variable",
+        "E N E"
+      ],
+      "margin": "118",
+      "text": "Commences with light breezes from the\nN E and pleasant\nAt 11 P M Set the Spencer\nPleasant through the Night\nEnds moderate breezes and warm pleasant\nweather\n165 ds Out Obs Lat 22.38",
+      "lat_ms": "Obs Lat 22.38",
+      "lon_ms": "",
+      "lat": -22.633,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Thursday Nov 29th 1821",
+      "date_iso": "1821-11-29",
+      "place_ms": "",
+      "courses": [
+        "N W by W",
+        "N W",
+        "N W by W"
+      ],
+      "winds": [
+        "N E by N",
+        "E N E"
+      ],
+      "margin": "86[?]",
+      "text": "Commences with Light breezes and\npleasant all drawing sail out\nMiddle part light airs and rain\nEnds Light breezes and cloudy\n106 ds Out\nNo Obs Lat\nLong ~~Obs~~ at 4 P M by Obs dis\nof Sun & Moon — 95,35 1/2 West",
+      "lat_ms": "No Obs Lat",
+      "lon_ms": "Long at 4 P M by Obs dis of Sun & Moon 95,35 1/2 West",
+      "lat": null,
+      "lon": -95.592
+    },
+    {
+      "continued": false,
+      "date_ms": "",
+      "date_iso": "1821-11-29",
+      "place_ms": "",
+      "courses": [],
+      "winds": [],
+      "margin": "",
+      "text": "this day we had for ^Breakfast^ ~~Break~~ [blot] what I never saw cook before\nbut as the Capt said they were very nice I can have no doubt they were\nthis day according to the custom of our Country was observed\n~~but~~[?] a day of Thanksgiving, (the religious ceremonies excepted)\nby the officers of the Brig Rob Roy we Breakfasted on\nand Dined on Fresh pork and Turtle Soup, ^after which the^ drank health\nof our absent friends, & Drownded[?] our sorrows ^in potent Libations of Wine^ forgave our enemies\nforgot our friends and",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "",
+      "date_iso": "1821-11-30",
+      "place_ms": "",
+      "courses": [
+        "N W by W",
+        "N W"
+      ],
+      "winds": [
+        "N E",
+        "East",
+        "S E",
+        "E N E"
+      ],
+      "margin": "124 P[?]",
+      "text": "Begins with light Variable breezes and Cloudy\nAt 1/2 past 1 A M Set Larbourd Steeringsail and furld\nthe Trysail At 6 took in Studdingsail and Set the Spencer\nTrysail[?] Ends with fine Breezes and pleasant\nall sail set\n107 ds Out Obs Lat 20,06 S",
+      "lat_ms": "Obs Lat 20,06 S",
+      "lon_ms": "",
+      "lat": -20.1,
+      "lon": null
+    }
+  ],
+  "uncertain": "Column headings H K F Courses Winds at the top. The third day on the page has no date heading: the space where it would stand is filled by a Thanksgiving note in a small cramped hand, ruled off from the log remarks below. The date 1821-11-30 for that day is inferred from the sequence ('107 ds Out' after '106 ds Out'). The note is given as a separate entry and dated 29 Nov because it follows that day's entry, but it could belong to the 30th. In the note: the word after the struck 'Break' is blotted and unread (the thing eaten for breakfast is not legible, and 'we Breakfasted on' is also left without an object); the struck word before 'a day of Thanksgiving' is 'but' or 'as'; the placing of the interlined 'after which' and 'the' around 'drank ... health' is doubtful; 'Drownded' may be 'Drown'd'; the note breaks off at 'forgot our friends and'. Latitude on 28 Nov has no hemisphere written; south assumed. Margin figures are faint pencil (118, 86?, 124 P?). The word at the start of the fourth remarks line on the last day (read 'Trysail') is doubtful.",
+  "summary": "The Rob Roy sails north-west in the Pacific, 28-30 November 1821, 105-107 days from Boston, from 22.38 S to 20.06 S; a lunar on the 29th gives longitude 95.35 1/2 W. A note records that the officers kept the day as Thanksgiving, without the religious ceremonies, dining on fresh pork and turtle soup and drinking the health of absent friends in wine."
+}

@@ -1,0 +1,22 @@
+[
+ {
+  "first": "",
+  "second": "language",
+  "correct": "language",
+  "verdict": "second",
+  "note": "the word is written twice and neither is struck"
+ },
+ {
+  "first": "Crawly",
+  "second": "Crawley",
+  "correct": "Crawly",
+  "verdict": "first",
+  "note": "no e"
+ },
+ {
+  "first": "entering",
+  "second": "entring",
+  "correct": "entring",
+  "verdict": "second"
+ }
+]

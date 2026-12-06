@@ -1,0 +1,79 @@
+{
+ "leaf": 112,
+ "kind": "journal",
+ "running_head": "Coast of N. West. America AD 1822",
+ "entries": [
+  {
+   "continued": false,
+   "date_ms": "Novr 14 & 15",
+   "date_iso": "1822-11-14",
+   "place_ms": "Queen Charlotts Island Skitegates.s",
+   "courses": [],
+   "winds": [],
+   "margin": "",
+   "text": "These two days past has been mostly fog & rain\nwith but few natives & no trade 15 ends light breeses & pretty\nclear",
+   "lat_ms": "",
+   "lon_ms": "",
+   "lat": null,
+   "lon": null
+  },
+  {
+   "continued": false,
+   "date_ms": "16th",
+   "date_iso": "1822-11-16",
+   "place_ms": "Queen Charlotts Island Skitegates.s",
+   "courses": [],
+   "winds": [],
+   "margin": "",
+   "text": "At 9 last night fresh breeses from the Eastd with heavy rain\nat 11 OC very heavy squalls from the Eastd with rain sent down\nTop Gallant Masts & Lower yards at 3 in the morning\na very squall struck us & ~~we~~ the Brig struck adrift and\nbrought the stream anchor which we were moored with\nahead. let go the Best Bower; morning nearly calm. hove\nup the Best Bower & stream anchors. found the stream\nanchor foul with a half turn round the stock & a turn\nround the flenk[?] with the small Bower. during the day\nlight & variable breeses with heavy showers of rain at 3 OC\nmoord ship again with the Stream anchor ends cloudy",
+   "lat_ms": "",
+   "lon_ms": "",
+   "lat": null,
+   "lon": null
+  },
+  {
+   "continued": false,
+   "date_ms": "17 to 23",
+   "date_iso": "1822-11-17",
+   "place_ms": "Queen Charlotts Island Skitegates.s",
+   "courses": [],
+   "winds": [],
+   "margin": "",
+   "text": "This week past it has rained every day. during this time\nOld Cheeks[?] has been on board to purchase Snow Tow[?] having\nlost all he bought in the gale that sent down our Lower Yards\nwe have not bought but one skin in this time 23d ends with light\nspits of snow for the first time the season & pretty cold.",
+   "lat_ms": "",
+   "lon_ms": "",
+   "lat": null,
+   "lon": null
+  },
+  {
+   "continued": false,
+   "date_ms": "23 to 30th",
+   "date_iso": "1822-11-23",
+   "place_ms": "Queen Charlotts Island Skitegates.s",
+   "courses": [],
+   "winds": [],
+   "margin": "",
+   "text": "These past days have been colder than we have had it\nthis winter but no snow as yet. ~~a~~ 30th this day an affair happen\nthat I shall set down for my own gratiffication. a fellow wanted\na keg of Powder and the Capt called for one I handed it up\nand he asked me if it had been fixed I told him it had\nhe said he did not think it had. & I again told him it had.\nhe swore it had not. & ~~said~~ ^swore^ I should not contradict him. ~~&~~ & that\nhe would make me walk. I told him when I knew a thing\nI should contradict him or any body else. I opened the Keg\nand he was convinced it had been fixed, ^(ie some taken out)^ & some taken out\nwe must have a talk about walking yet. & I must know what it is",
+   "lat_ms": "",
+   "lon_ms": "",
+   "lat": null,
+   "lon": null
+  },
+  {
+   "continued": false,
+   "date_ms": "December 1th & 2",
+   "date_iso": "1822-12-01",
+   "place_ms": "Queen Charlotts Island Skitegates.s",
+   "courses": [],
+   "winds": [],
+   "margin": "",
+   "text": "The month commences cool & cloudy light breeses\nfrom all points of the compass 2d light rain with\nfog. The past ~~twenty~~ fifteen days has been the pleasantest\nweather as to the wind that I have seen on the Coast. it has\nbeen almost calm the whole time we have bought but few\nskins during the time ~~&~~ these fellows are the hardest\nto deal with of any on the Coast but have been partic-\n-ulary so since we have been here this time. the Chief\nEaster Connor[?] is a _fool_ & a hog in his disposition & ~~in~~ ^countenance[?] in his^\nCorporeal system. Long nights & short days & rainy weather\npeople tired & jealous of each other & &c &c &c\nthis begins the month",
+   "lat_ms": "",
+   "lon_ms": "",
+   "lat": null,
+   "lon": null
+  }
+ ],
+ "uncertain": "Entries cover spans of days; date_iso gives the first day of each. The margin heading is on three lines: 'Queen Charlotts / Island / Skitegates.s'. 'Old Cheeks' (17-23) is probably the same person as 'old Chuks' on leaf 110; the vowels are uncertain (Cheeks / Chuks / Cheuks). The goods he buys read 'Snow Tow' or 'Srow Tow', a trade term I could not confirm (the same words seem to occur on leaf 108, 10 Oct). The chief's name in the December entry reads 'Easter Connor' or 'Eastee Connor' / 'Castee Connor'; initial letter and ending uncertain. 'flenk' in the 16th may be 'fluke' miswritten. The interlined word before 'in his' in the last entry is cramped, probably 'countenance'.",
+ "summary": "At Skidegate, Queen Charlotte Island, 14 Nov - 2 Dec 1822. A gale on the 15th-16th sets the brig adrift and fouls the anchors; rain all week, first snow on the 23rd, almost no trade. On the 30th the writer quarrels with the captain over whether a keg of powder had been 'fixed' (some taken out) and is threatened with being made to 'walk'. He calls the Skidegate people the hardest to deal with on the coast and abuses the chief, Easter Connor(?)."
+}

@@ -1,0 +1,51 @@
+{
+  "leaf": 43,
+  "kind": "sea-log",
+  "running_head": "Brig Rob Roy from Boston U.S.A",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "Tuesday Decr 4th 1821",
+      "date_iso": "1821-12-04",
+      "place_ms": "",
+      "courses": ["N W"],
+      "winds": ["East"],
+      "margin": "186",
+      "text": "Commences with strong breezes and\npleasant all drawing sail out\nMidnight Clear\nEnds with pleasant breezes Clear\nObs Lat 12.12 S\nObs Long. 105.16 W",
+      "lat_ms": "Obs Lat 12.12 S",
+      "lon_ms": "Obs Long. 105.16 W",
+      "lat": -12.2,
+      "lon": -105.267
+    },
+    {
+      "continued": false,
+      "date_ms": "Wednesday Decr 5th 1821",
+      "date_iso": "1821-12-05",
+      "place_ms": "",
+      "courses": ["N W by W", "N W"],
+      "winds": ["N E", "E N E"],
+      "margin": "150",
+      "text": "This 24 hours commences with a fresh\nBreeze from the N E and Clear all drawing\nsail out\nAt 2 AM Set the Spencer\nEnds Pleasant with steady breezes\n112 ds from Boston\nObs Lat 10.30",
+      "lat_ms": "Obs Lat 10.30",
+      "lon_ms": "",
+      "lat": -10.5,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Thursday Dec 6th 1821",
+      "date_iso": "1821-12-06",
+      "place_ms": "",
+      "courses": ["N W"],
+      "winds": ["E N E"],
+      "margin": "149",
+      "text": "Commences moderate breezes and pleasant\nAt 6 AM Sent down F. & M Stump T. G\nMasts and sent up the Royal Masts and\nset the sails\n8 AM Set Flying Gib-boom\n113 ds\nLat Obs 8.37",
+      "lat_ms": "Lat Obs 8.37",
+      "lon_ms": "",
+      "lat": -8.617,
+      "lon": null
+    }
+  ],
+  "uncertain": "Latitudes on 5 and 6 Dec are written without N or S; taken as south from the run of the voyage. Pencil sums in the winds column beside 4 Dec (figures roughly 127, 84, 82, 10, totals 170 and 176) and a small pencil '32' beside 5 Dec are distance workings, not transcribed as entries. A '3' sits under the flourish below '112 ds from Boston'. '1' of 12.12 S is clear; the longitude 105.16 W has a flourish under it.",
+  "summary": "Sea log, 4 to 6 December 1821, the Rob Roy running north-west in steady easterly and north-easterly trades from 12 S to about 8.5 S, 105 W. On the 6th the stump topgallant masts are sent down and royal masts sent up. 112 to 113 days from Boston."
+}

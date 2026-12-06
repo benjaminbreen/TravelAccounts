@@ -1,0 +1,88 @@
+---
+import "../styles/global.css";
+import { SITE_NAME, SITE_TAGLINE } from "../config";
+import { meta, vocabulary, route } from "../lib/texts";
+
+interface Props { title?: string; description?: string; nav?: string; slug?: string; sub?: string; image?: string }
+const { title, description = SITE_TAGLINE, nav = "", slug, sub = "", image } = Astro.props;
+const full = title ? `${title} · ${SITE_NAME}` : SITE_NAME;
+const canonical = new URL(Astro.url.pathname, Astro.site);
+const og = image ? new URL(image, Astro.site).href : undefined;
+const m = slug ? meta(slug) : null;
+const subs = m ? [
+  ["overview", `/${slug}`, "Overview"],
+  ["introduction", `/${slug}/introduction`, "Introduction"],
+  ["text", `/${slug}/text`, "Text"],
+  ["map", `/${slug}/map`, "Maps"],
+  ["index", `/${slug}/people-and-places`, "People and places"],
+  ["vocabulary", `/${slug}/vocabulary`, "Vocabulary"],
+].filter(([k]) => (k !== "vocabulary" || vocabulary(slug!)) && (k !== "map" || route(slug!).track.length > 0)) : [];
+const [w1, ...w2] = SITE_NAME.split(" ");
+---
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>{full}</title>
+  <meta name="description" content={description} />
+  <link rel="canonical" href={canonical} />
+  <meta property="og:title" content={full} />
+  <meta property="og:description" content={description} />
+  <meta property="og:type" content="website" />
+  {og && <meta property="og:image" content={og} />}
+  <meta name="twitter:card" content={og ? "summary_large_image" : "summary"} />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <script is:inline>
+    try { const t = localStorage.getItem("theme"); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
+  </script>
+  <slot name="head" />
+</head>
+<body>
+  <a class="sr-only" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="wordmark" href="/"><em>{w1}</em> {w2.join(" ")}</a>
+      <nav class="nav" aria-label="Site">
+        <a href="/" aria-current={nav === "accounts" ? "page" : undefined}>Accounts</a>
+        <a href="/about" aria-current={nav === "about" ? "page" : undefined}>About</a>
+      </nav>
+      <button class="icon-btn" id="theme-toggle" type="button" aria-label="Switch light or dark theme" title="Light / dark">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 0 0 16z" fill="currentColor"/></svg>
+      </button>
+    </div>
+  </header>
+  {m && (
+    <nav class="subnav" aria-label={m.short}>
+      <div class="wrap">
+        <a class="acct" href={`/${slug}`}>{m.short}</a>
+        {subs.slice(1).map(([k, href, label]) => <a href={href} aria-current={sub === k ? "page" : undefined}>{label}</a>)}
+      </div>
+    </nav>
+  )}
+  <main id="main"><slot /></main>
+  <footer class="site-footer">
+    <div class="wrap foot">
+      <div class="made">
+        <span>Made by</span>
+        <a class="made-name" href="https://benjaminpbreen.com" rel="author">Benjamin Breen</a>
+        <a class="made-badge" href="https://resobscura.substack.com" aria-label="Res Obscura" title="Res Obscura">
+          <img src="/res-obscura.webp" alt="" width="28" height="28" />
+        </a>
+      </div>
+      <nav class="foot-nav" aria-label="Footer">
+        <a href="/">Accounts</a><a href="/about">About</a><a href="/about#method">Method</a><a href="/about#corrections">Corrections</a>
+      </nav>
+      <p class="fine">Transcriptions and notes are offered under CC BY 4.0. Page images belong to the holding institutions named on each account and are shown from their public scans.</p>
+    </div>
+  </footer>
+  <script is:inline>
+    document.getElementById("theme-toggle")?.addEventListener("click", () => {
+      const r = document.documentElement;
+      const dark = r.dataset.theme ? r.dataset.theme === "dark" : matchMedia("(prefers-color-scheme: dark)").matches;
+      r.dataset.theme = dark ? "light" : "dark";
+      try { localStorage.setItem("theme", r.dataset.theme); } catch (e) {}
+    });
+  </script>
+</body>
+</html>

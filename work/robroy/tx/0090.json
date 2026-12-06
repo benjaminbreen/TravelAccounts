@@ -1,0 +1,86 @@
+{
+  "leaf": 90,
+  "kind": "journal",
+  "running_head": "Coast of N West America 1822",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "28 May 1822",
+      "date_iso": "1822-05-28",
+      "place_ms": "",
+      "text": "Begins as usual with fog and heavy rain\nat 8 OC got under way and towed out the N W passage this\npassage should never be ventured except at high water, after\nclearing the Narrows give the point on the larboard Side a good\nbirth as it is shoal and rocky heavy wind untill 4 OC at this time\noff Cape Murry with light breeses making the best of our way\nfor Kigarnee fird several guns the Ship in Company at 11 OC at\nnight came to anchor in Kigarnee and found the Ship Sultan\nat anchor",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "29",
+      "date_iso": "1822-05-29",
+      "place_ms": "Kigarnee",
+      "text": "Commences rainy and no wind at 12 OC Clear a number of\nCanoes along side but no trade; collected two or three debts Ends pleasant\n[illegible] Wind at SE and stiff Breeses",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "30th",
+      "date_iso": "1822-05-30",
+      "place_ms": "Kigarnee",
+      "text": "Begins pleasant but \" cool with stiff breeses from\nthe Eastward and cool but few natives on board and\nno trade Ends with fog & rain",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "31 May 1822",
+      "date_iso": "1822-05-31",
+      "place_ms": "Kigarnee",
+      "text": "Begins with \" a thick South Easter with\nfog & rain and heavy rain At 1 OC let go our Small Bower as\nwe found the Ship had drifted considerable, no trade & but few\nnatives on board ~~ends~~ at night the storm continues",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "June 1st 1822",
+      "date_iso": "1822-06-01",
+      "place_ms": "Kigarnee",
+      "text": "Begins pleasant \" and warm a number of\nnatives on board but no trade wind at the Southward and\nlight breeses – hove up the anchor and found it foul",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "June 2d",
+      "date_iso": "1822-06-02",
+      "place_ms": "Kigarnee",
+      "text": "Commences Pleasant \" with light winds from the\nEastward a number of natives on board but no trade at 5 OC\nunmoord and swept out of the harbour after getting clear of the point\nlight breeses from the westward. the Sultan & Hamilton in Co",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "June 3d",
+      "date_iso": "1822-06-03",
+      "place_ms": "",
+      "text": "During the night ~~so~~ very little wind and made but little progress\nthe morning commences with a thick fog and a good breese from the\nWestward at 1 P.M passed point Rose (pretty near) and hove too under\nNeacoon. a few natives came off but having no trade bore away for\nSebastiers[?] at 8 P.M off the enterance of the Canal fired a number of\nguns. as it was thick & foggy thought it not prudent to venture up the\nStraits but stand off & on light breeses during the night",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "'Kigarnee' is a centred heading above the entry for the 29th. 'Cape Murry' (28th) fairly clear. 'Sultan' could be read 'Sutton' but the second occurrence (June 2d) supports 'Sultan'. A short smudged word or false start precedes 'Wind at SE' on the 29th. 'Sebastiers' (June 3d) is doubtful in its ending. 'breeses'/'breezes' cannot be told apart in this hand. Ditto-like marks (\") stand above several first lines; their meaning is unclear.",
+  "summary": "28 May 1822 the brig is towed out of the N W passage from Clemel Ceede and sails with the Hamilton to Kigarnee, finding the ship Sultan there. Little or no trade to 2 June, when she leaves with the Sultan and Hamilton; on 3 June she passes point Rose, heaves to under Neacoon and bears away for Sebastiers[?]."
+}

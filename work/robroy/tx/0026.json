@@ -1,0 +1,51 @@
+{
+  "leaf": 26,
+  "kind": "sea-log",
+  "running_head": "Rob Roy from Boston (South Atlantic Ocean)",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "Saturday Oct 20th 1821",
+      "date_iso": "1821-10-20",
+      "place_ms": "",
+      "courses": ["S by W", "S ½ W", "South", "S E by S", "W N W", "W N W ½ N"],
+      "winds": ["W S W"],
+      "margin": "73",
+      "text": "Commences with a fresh breeze from the\nWestward under Close reefd M. top Sail\nand Fore Sail and Trysail\nAt 12 Midnight Wore ship to the Westward\nand set the M & fore Top sail\nAt 9 AM unreef the Fore and M Top\nsails and Trysail and set the Gib\nEnds Moderate & Clear Obs Lat 51.00 South\nNo 4th Long by Obs dis of S & M 49 - 54 West\n66 49.54",
+      "lat_ms": "Obs Lat 51.00 South",
+      "lon_ms": "Long by Obs dis of S & M 49 - 54 West",
+      "lat": -51.0,
+      "lon": -49.9
+    },
+    {
+      "continued": false,
+      "date_ms": "Sunday Oct 21th AD 1821",
+      "date_iso": "1821-10-21",
+      "place_ms": "",
+      "courses": ["W.S.W.", "S.W. ½ W", "S W by W", "W by S"],
+      "winds": ["S E", "S by W"],
+      "margin": "129",
+      "text": "Commences with light breezes & pleasant\nat 10 P.M sent up M Top. Gallant Yard\nand set the sail\nSqualls of snow during the night\nAt 3 took in the M. T. G Sail\nat 10 Set it again\nEnds Stiff breezes and Clear\n67\nLat Obs 51[?].37 South\nNo. 5 Long by Obs Dis of Sun & Moon 54[?] 42. 45\" West\nMore 54[?].42 30\"",
+      "lat_ms": "Lat Obs 51[?].37 South",
+      "lon_ms": "Long by Obs Dis of Sun & Moon 54[?] 42. 45\" West",
+      "lat": -51.6167,
+      "lon": -54.7125
+    },
+    {
+      "continued": false,
+      "date_ms": "Monday Oct 22 1821 &c",
+      "date_iso": "1821-10-22",
+      "place_ms": "",
+      "courses": ["W by S ½ S", "W S W ½ S", "S W by W", "W S W", "S W by W"],
+      "winds": ["S by W", "S by E", "S W"],
+      "margin": "119",
+      "text": "Begins strong breezes and Clear\nAt 2 P.M set the Fore and Main Top\nGallant sails and spencer\nMidnight moderate and Clear\nAt 1 AM Squally took in T. G Sails & Spencer\nat 2 Set them again\nEnds Moderate and pleasant\n68 ds Out Lat Obs 50.32 S\n4\nFalkland Islands",
+      "lat_ms": "Lat Obs 50.32 S",
+      "lon_ms": "",
+      "lat": -50.5333,
+      "lon": null
+    }
+  ],
+  "uncertain": "Oct 20: the longitude degrees are overwritten and blotted, then repeated clearly below as 49.54. Oct 21: the latitude's second digit is overwritten (51.37 or 50.37); the longitude degrees are also overwritten (54, possibly 52 or 56), and 'Sun' is written over a smudge; a second line 'More' (or 'Moon') gives 5?.42 30\". Lat and lon numbers for Oct 21 are therefore doubtful. Oct 21 has '4 4' entered twice in the F column. Oct 22: a small '4' is written under the latitude; 'Falkland Islands' is written with a flourish at the foot of the entry, with no statement that land was seen. Pencil totals 73, 129, 119.",
+  "summary": "The Rob Roy works west and south-west at about 50.5 to 51.5 S, 66 to 68 days out, with snow squalls on the night of 21 October and longitudes taken by lunar distance. The entry for 22 October ends with the words Falkland Islands."
+}

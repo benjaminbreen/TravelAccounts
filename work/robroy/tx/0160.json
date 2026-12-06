@@ -1,0 +1,75 @@
+{
+  "leaf": 160,
+  "kind": "journal",
+  "running_head": "of North West America 1823",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "Aug 29",
+      "date_iso": "1824-08-29",
+      "place_ms": "Sea",
+      "text": "Morning commences clear & light breezes from the Northd abrest Cape\nOmmany at 9 freshen ~~breezes~~ ^a little^ run down between the Hazy Isld & Coronation\nIsld during the After noon fresh from the N.W. at 9 Oc abrest Forristers\nIsland & to the Eastd of it. ends clear",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "30th",
+      "date_iso": "1824-08-30",
+      "place_ms": "Sea",
+      "text": "Untill 12 Oc last night moderate breezes from the North after that time\nlight & baffling. at 7 officer on deck reported the tide was setting the\nship fast ashore. — on deck — & sure enough we were within ½ pistol\nshot of the shore about 4 miles from cape de Muzon. it being a start[?]\ncalm manned the sweeps & puff[?] after pulling 3 hours she kept the\nsame distance off & had not a very light breeze sprung up\nwould inevitably have gone ashore. However as good luck would\nhave it we got clear. & the wind freshening at 2 Oc we hauld round\nKigarnee point when we were becalmed again — turned too upon\nthe sweeps & endeavoured to get her in but after getting within\n¼ mile of the entrance the wind breezed up from the N.W. & we\nstood out again > at 9 becalmed again between Citty Coon & the\npoint. 3 mate sick. head, back, & side, ache, [illegible] come coutou[?]",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "31th to Septr 2d",
+      "date_iso": "1824-09-02",
+      "place_ms": "Kigarnee",
+      "text": "Last night first part calm towed & swept into the\nharbour & came to anchor at 2 OClock but few natives\nhere. & the two days have bought but 10 Skins at 5 Oc to\nnight got under weigh moderate breezes from the N.W\n& clear, Scotts[?] coutou[?] to dry trees[?]",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "3d",
+      "date_iso": "1824-09-03",
+      "place_ms": "Sebastiers",
+      "text": "during the night fresh breezes from N W untill at 4 Oc wind\nveerd to the S.W. at day light off Dundas Island at 6 hauld up\nfor Shebastiers during the day fresh gales from S W & clear &\nwithout any difficulty came to Anchor at 3 OClock. In the Canal\nShebastiers came off. to night One canoe came in, & say the rest\nwill come tomorrow & have some skins.",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "to 7",
+      "date_iso": "1824-09-07",
+      "place_ms": "Sebastiers",
+      "text": "Since laying here the weather foggy but no rain\nwe have bought 65 Skins but with a Stone[?] skin\nof 2 Rum[?] at 12 Oc to day got under weigh\nmoderate from S.E. & pretty clear at 8 cloudy\nclear of the land moderate from South",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "8th",
+      "date_iso": "1824-09-08",
+      "place_ms": "Skitegates",
+      "text": "Morning begins moderate breezes from S.E & foggy\nat 9 more clear made the Skitegates shore, & at one Oc\ncrossed the _Bar_ to the southd of the rock with\nnothing less than quarter less 4 fms. it was the highest\ntide however & there would have been but 4 or 5 feet at\nlow water, at 5 Oc came to anchor at the usual\nplace 10 fms good bottom",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "The running head gives the year as 1823, but the sequence of entries is August-September 1824 (the facing leaf 0159 has the same). The closing words of the 30 August entry (after 'ache,') and of the 2 September entry (after '& clear,') are short phrases I cannot make sense of; they look like '... come coutou' and 'Scotts coutou to dry trees' and may be private or trade-jargon remarks. 'start calm' (for stark?) and 'puff' doubtful. In the 7 September entry 'with a Stone skin of 2 Rum' is doubtful. The margin spells 'Sebastiers' while the text has 'Shebastiers'. The small mark over '7' in the margin is taken as 'to'.",
+  "summary": "29 August to 8 September 1824: the Rob Roy runs down past Cape Ommaney and Forrester Island, is nearly set ashore by the tide in a calm near Cape de Muzon on the 30th, and is swept into Kigarnee, where only 10 skins are bought. She goes on to Shebastiers (3-7 September; 65 skins) and crosses the bar at Skitegates on the 8th."
+}

@@ -1,0 +1,144 @@
+[
+ {
+  "first": "brezes",
+  "second": "breezes",
+  "correct": "breezes",
+  "verdict": "second",
+  "note": "two e's are written; the z has no descender"
+ },
+ {
+  "first": "PM",
+  "second": "OC",
+  "correct": "OC",
+  "verdict": "second"
+ },
+ {
+  "first": "brezes",
+  "second": "breezes",
+  "correct": "breezes",
+  "verdict": "second",
+  "note": "two e's are written; the z has no descender"
+ },
+ {
+  "first": "PM",
+  "second": "OC",
+  "correct": "OC",
+  "verdict": "second"
+ },
+ {
+  "first": "breze",
+  "second": "breeze",
+  "correct": "breeze",
+  "verdict": "second",
+  "note": "two e's are written; the z has no descender"
+ },
+ {
+  "first": "AM",
+  "second": "OC",
+  "correct": "OC",
+  "verdict": "second"
+ },
+ {
+  "first": "brezes",
+  "second": "breezes",
+  "correct": "breezes",
+  "verdict": "second",
+  "note": "two e's are written; the z has no descender"
+ },
+ {
+  "first": "PM",
+  "second": "OC",
+  "correct": "OC",
+  "verdict": "second"
+ },
+ {
+  "first": "PM",
+  "second": "OC",
+  "correct": "OC",
+  "verdict": "second"
+ },
+ {
+  "first": "brezes",
+  "second": "breezes",
+  "correct": "breezes",
+  "verdict": "second",
+  "note": "two e's are written; the z has no descender"
+ },
+ {
+  "first": "AM",
+  "second": "OC",
+  "correct": "OC",
+  "verdict": "second"
+ },
+ {
+  "first": "brezes",
+  "second": "breezes",
+  "correct": "breezes",
+  "verdict": "second",
+  "note": "two e's are written; the z has no descender"
+ },
+ {
+  "first": "PM",
+  "second": "OC",
+  "correct": "OC",
+  "verdict": "second"
+ },
+ {
+  "first": "brezes",
+  "second": "breezes",
+  "correct": "breezes",
+  "verdict": "second",
+  "note": "two e's are written; the z has no descender"
+ },
+ {
+  "first": "North",
+  "second": "Northd",
+  "correct": "North",
+  "verdict": "first"
+ },
+ {
+  "first": "north",
+  "second": "Northd",
+  "correct": "northd",
+  "verdict": "neither",
+  "note": "lower-case n with superscript d"
+ },
+ {
+  "first": "Warrins",
+  "second": "Warrens",
+  "correct": "Warrins",
+  "verdict": "first",
+  "note": "i is dotted"
+ },
+ {
+  "first": "AM",
+  "second": "OC",
+  "correct": "OC",
+  "verdict": "second"
+ },
+ {
+  "first": "brezes",
+  "second": "breezes",
+  "correct": "breezes",
+  "verdict": "second",
+  "note": "two e's are written; the z has no descender"
+ },
+ {
+  "first": "AM",
+  "second": "OC",
+  "correct": "OC",
+  "verdict": "second"
+ },
+ {
+  "first": "PM",
+  "second": "OC",
+  "correct": "OC",
+  "verdict": "second"
+ },
+ {
+  "first": "PM",
+  "second": "OC",
+  "correct": "OC",
+  "verdict": "second"
+ }
+]

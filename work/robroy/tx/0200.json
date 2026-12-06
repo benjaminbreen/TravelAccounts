@@ -1,0 +1,65 @@
+{
+  "leaf": 200,
+  "kind": "sea-log",
+  "running_head": "Rio de Janeiro 1825",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "Wednesday 6 April",
+      "date_iso": "1825-04-06",
+      "place_ms": "Pacific Ocean",
+      "courses": [],
+      "winds": [],
+      "margin": "",
+      "text": "Begins fresh breezes from S & S by E & cloudy under a press of\nsail during the night squally with rain took in & made sail\nas required Obs Latt 16° 40' S\nCourse S by W Dis 197 Miles Varn 1/4 pt West Lon D R 88. 48 East\n[written below 'S by W' in another ink:] W by S",
+      "lat_ms": "Obs Latt 16° 40' S",
+      "lon_ms": "Lon D R 88. 48 East",
+      "lat": -16.667,
+      "lon": 88.8
+    },
+    {
+      "continued": false,
+      "date_ms": "Thursday 7 Ap 1825",
+      "date_iso": "1825-04-07",
+      "place_ms": "Pacific Ocean",
+      "courses": [],
+      "winds": [],
+      "margin": "",
+      "text": "Continues a fresh breeze with Black flying clouds\nAt 6 P.M wind veered to the E. S. E. & became light with fog & rain.\nTook in light sail & bracd up on the wind at midnight as the wind\nhauld round to the old quarter South latter part pleasant. Bonetos under the\nBows but could catch none. Latt 17. 11 S\nCourse S by W dis 118 miles Var 3° West Long - 86. 48 E\n[written below 'S by W', faint:] W by S",
+      "lat_ms": "Latt 17. 11 S",
+      "lon_ms": "Long - 86. 48 E",
+      "lat": -17.183,
+      "lon": 86.8
+    },
+    {
+      "continued": false,
+      "date_ms": "Friday 7th Ap 1825 Ap 8th",
+      "date_iso": "1825-04-08",
+      "place_ms": "Pacific Ocean",
+      "courses": [],
+      "winds": [],
+      "margin": "",
+      "text": "Light breezes from S by W & cloudy At 8 P.M. took a fresh\nbreeze from South & squally furld Royals & Flying gib latter part\nthe same & clear Obsd Latt 17. 55 S\nCourse S by W 161 Miles dis Var 1/4 West Long in 84. 04 E\n[written below 'S by W', faint:] W by S",
+      "lat_ms": "Obsd Latt 17. 55 S",
+      "lon_ms": "Long in 84. 04 E",
+      "lat": -17.917,
+      "lon": 84.067
+    },
+    {
+      "continued": false,
+      "date_ms": "Saturday 8th April 9",
+      "date_iso": "1825-04-09",
+      "place_ms": "Pacific Ocean",
+      "courses": [],
+      "winds": [],
+      "margin": "",
+      "text": "Continuance of fresh breeses & cloudy weather. under a press of\nsail at 9 P.M. very fresh from S by E & a high tumbling sea\ntook in Steeringsails & T. G. Sails & single reefd the Topsail during the\nnight fresh Gales and a high sea from the S. S. W\nAt meridian cloudy & thick wind & sea the same\nCourse S by W. [written beside it, faint:] W by S Obs Latt 18. 50 S\nDistance 207 Miles\n6° ~~1/4 point~~ Variation 1/2 point Lon D Reckoning 80. 35 E",
+      "lat_ms": "Obs Latt 18. 50 S",
+      "lon_ms": "Lon D Reckoning 80. 35 E",
+      "lat": -18.833,
+      "lon": 80.583
+    }
+  ],
+  "uncertain": "Heading again 'Pacific ... Ocean' although the brig is in the Indian Ocean; copied as written. In all four entries the course is written 'S by W' and 'W by S' has been added below or beside it, faintly (pencil or pale ink) in three of them; given the westing made each day, W by S is the true course. The Friday heading is misdated '7th Ap' and corrected by the added 'Ap 8th'; the Saturday heading '8th April' is corrected by an added '9'. 7 Apr: 'Bonetos' could be 'Bonetes'; 'Var 3° West' could be '3/4 West'. 9 Apr: the variation line begins '6°' followed by struck '1/4 point' then 'Variation 1/2 point'. A large brown stain in the middle of the Friday entry does not hide any text.",
+  "summary": "Brig Lascar, 6-9 April 1825, running west by south across the Indian Ocean (headed 'Pacific Ocean') from about 16.7 S 88.8 E to 18.8 S 80.6 E in fresh southerly winds, with fog and rain on the 7th, bonitos under the bows, and fresh gales with a high sea on the 9th; daily runs of 118 to 207 miles."
+}

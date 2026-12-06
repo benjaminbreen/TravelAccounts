@@ -1,0 +1,51 @@
+{
+  "leaf": 9,
+  "kind": "sea-log",
+  "running_head": "Brig ROB ROY",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "Sunday Aug 26 1821",
+      "date_iso": "1821-08-26",
+      "place_ms": "",
+      "courses": ["S E by S", "S E by S"],
+      "winds": ["Variable"],
+      "margin": "Calm [across K/F columns at hour 9]; Calm [at hour 11, second half]; 40½ [pencil]",
+      "text": "Commences Gentle breezes & smooth sea\nMeridian light Breezes & Clear\nMiddle part Light breezes set the steering sails\nEnds calm & pleasant very warm\n& Caught four Dolphin\n11 days Out Lat 39.27",
+      "lat_ms": "Lat 39.27",
+      "lon_ms": "",
+      "lat": 39.45,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Monday Aug 27 1821.",
+      "date_iso": "1821-08-27",
+      "place_ms": "",
+      "courses": ["S E by S", "South", "S E"],
+      "winds": ["West", "S W"],
+      "margin": "Calm [across K/F columns at hour 10]; 111 [pencil]",
+      "text": "Commences pleasant & very warm\nat 2 Set the Top M & Lower & T G Steering sails\nLatter part squally took in the steering sails &\nroyals\nat 6 A M passed a Brig supposed to be\nthe Ow^y^hee[?]\nAt 12 Saw the Eclipse of the sun[?]\nLat 38.33\n12 Days from Boston",
+      "lat_ms": "Lat 38.33",
+      "lon_ms": "",
+      "lat": 38.55,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Tuesday Aug 28 1821",
+      "date_iso": "1821-08-28",
+      "place_ms": "",
+      "courses": ["S E ½ S[?]", "E. S. E", "S. E", "S. E ½ E", "S. E"],
+      "winds": ["N N E"],
+      "margin": "190½ pr Log; 190½ [pencil]",
+      "text": "Begins Fresh breezes and Pleasant at 1 P M\nsaw a ship Standing to the S & Eastward\nSet Main T. M Steeringsails on both sides at 4\npassed the ship. Fresh breezes & Cloudy\nAt 10 took in the Royals Cloudy under a press of\nsail\nMidnight Fresh breezes took in the trysail\nEnds pleasant\nLat 37.08 N\n13 Days out\nLet Storms of life upon me press\nMisfortune make me reel\nMy",
+      "lat_ms": "Lat 37.08 N",
+      "lon_ms": "",
+      "lat": 37.133,
+      "lon": null
+    }
+  ],
+  "uncertain": "The brig's name is written small with a letter inserted above the line; read 'Owyhee' (the Boston brig Owhyhee), doubtful. 'sun' after 'Eclipse of the' is cramped. The second digit of the minutes in 'Lat 38.33' is smudged. First Tuesday course is very small, read 'S E ½ S'. In the couplet at the foot, 'Storms' and 'Misfortune' have a line through them that may be a strike-through or only long t-crossings; the third line breaks off after 'My'.",
+  "summary": "Rob Roy 11 to 13 days from Boston, running south-east from 39.27 N to 37.08 N; four dolphin caught, a brig supposed to be the Owhyhee passed, a ship overtaken, and an eclipse of the sun seen at noon on 27 August. An unfinished couplet is written at the foot."
+}

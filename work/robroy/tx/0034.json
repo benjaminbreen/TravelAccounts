@@ -1,0 +1,51 @@
+{
+  "leaf": 34,
+  "kind": "sea-log",
+  "running_head": "Boston to the Coast of N West America South Pacific Ocean",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "Tuesday Nov 13th 1821",
+      "date_iso": "1821-11-13",
+      "place_ms": "",
+      "courses": ["W by N", "West", "W S W", "S W by W", "S W 1/2 W", "S W"],
+      "winds": ["N by W"],
+      "margin": "96.",
+      "text": "Begins with strong breezes and hazy\nAt 2 P M Sent down the Top Gallant Yards\nAt 5 Took in the Spencer and Single Reefd the Topsails\nAt 7 P M Reefd the Trysail and took in the Gib\nAt 11 Close reefd the F Top Sail and M. Sail\nEnds more Moderate and Rainy\n90 ds from Boston Obs Lat (bad) 50.13",
+      "lat_ms": "Obs Lat (bad) 50.13",
+      "lon_ms": "",
+      "lat": -50.217,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Wednesday Nov 14th 1821",
+      "date_iso": "1821-11-14",
+      "place_ms": "",
+      "courses": ["S W 1/2 W", "N 1/2 W", "North", "N by W", "N N W", "N W by N", "N W", "N N W"],
+      "winds": ["W N W", "W S W", "West"],
+      "margin": "108",
+      "text": "Commences with stiff breezes and Rainy\nAt 2 P M Close reefd the Topsails furld the Spencer\nand Wore ship to the Northward\nAt 10 P M furld the M Sail and reefd the F Sail\nAt 1 A M Set reef out of the F Sail and M\nTopsail and set reefd M Sail\nAt 10 A M Out all reefs and set Spencer\nand Gib Obs Lat 48.42 South\n91 ds Out",
+      "lat_ms": "Obs Lat 48.42 South",
+      "lon_ms": "",
+      "lat": -48.7,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Thursday Nov 15. 1821",
+      "date_iso": "1821-11-15",
+      "place_ms": "",
+      "courses": ["N by W", "North", "N by E", "S W", "S S W", "N N W 1/2 W[?]"],
+      "winds": ["W by N[?]", "West", "W by S[?]"],
+      "margin": "103",
+      "text": "Begins with a Strong breezes and squalls of Rain\nunder a press of Sail At 5 P M furld the Spencer &\nSingle Reefd the Topsails At Midnight Wore\nShip to the Westward\nAt 4 A M Wore ship to the N West At 5 A M\nLet the Reefs out of the Topsails set Gib and Spencer\nand sent aloft Top Gallant Yards and set the\nSails\nEnds fresh breezes and Clear Obs Lat 47.17 S\nBy Obs Dis of Sun and Moon Long 81.30 W\n92 ds Out",
+      "lat_ms": "Obs Lat 47.17 S",
+      "lon_ms": "By Obs Dis of Sun and Moon Long 81.30 W",
+      "lat": -47.283,
+      "lon": -81.5
+    }
+  ],
+  "uncertain": "Column headings H K F Courses Winds are written at the top of this page. The 13 Nov latitude is marked '(bad)' by the writer and its first figures may be overwritten; no hemisphere written. The degrees in the 14 Nov latitude are written over an earlier figure; read as 48. Courses and winds for 15 Nov are in very faint ink and several are doubtful, especially the last pair. Margin figures in pencil.",
+  "summary": "The Rob Roy beats north-west in the South Pacific off southern Chile, 13-15 November 1821, 90-92 days from Boston, in strong breezes and rain, wearing ship several times. On the 15th a lunar distance gives longitude 81.30 W at latitude 47.17 S."
+}

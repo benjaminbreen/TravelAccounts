@@ -1,0 +1,64 @@
+{
+  "leaf": 136,
+  "kind": "journal",
+  "running_head": "Coast of North West America 1823",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "June 13th",
+      "date_iso": "1823-06-13",
+      "place_ms": "Stickene\nClarences\nStraits",
+      "text": "Commences with light breezes from the S W & clear at 4 OC in\nthe After noon Got under way from the Kedge with the wind at S W\n& N W after making two or three took fresh breezes from the Same quarter\ntook in Royals &c &c &c at 8 OC doubled round the Isld off pt Craig[?] and soon shot\nout of the breeze & were becalmed the Brig near to us ends calm.",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "14",
+      "date_iso": "1823-06-14",
+      "place_ms": "Clarences\nStraits",
+      "text": "During the past night light & variable winds from all\npoints of the Compass at 6 OC we were abrest of Pt St Johns\n& light breezes from the Westd & continue the same through the\nday at 6 OC capt Grimes came on board. his brig about 3 Miles\nastern at 8 light airs from the N W & cloudy yesterday there was\na serious mutiny on board the Brig",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "15",
+      "date_iso": "1823-06-15",
+      "place_ms": "Clarences\nStraits",
+      "text": "At 12 OC last night doubled point Baker with light breezes\nfrom the N.W. but after getting round took the Wind at S. W. at 8 OC\nhove too for some canoes off Hows Lenox[?] bought 3 Skins during the\nday moderate breezes from the S W & S E & foggy with light rain\nat 9 OC moderate breezes from Northd hauld on the Wind for Coronation\nIsld the Brig in company ends foggy. Nth pt of warrens Isld bearing\nE. S E 2 Miles",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "16",
+      "date_iso": "1823-06-16",
+      "place_ms": "Clarences\nStraits",
+      "text": "During the night light & baffling airs from all points\nof the Compass. at day light to the Northd of Warrens Isld\nat 7 OC light breezes from the S.W. run down between the Isld\n& the Main. at 11 OC passed the Bluff & with light winds, sweeps\n& Boats reachd the entrance of the Harbour at 3 OC took the wind at\nN.E. & in a half a dozen tacks reachd the anchorage at 5 OC.\nthe Brig arrived soon after. ends calm & clear yesterday a sailor\ndied on board the Brig (that was engaged in the mutiny) in consequence\nof the banging he received.",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "17 & 18",
+      "date_iso": "1823-06-17",
+      "place_ms": "Henegar",
+      "text": "17th Commences with light N W winds & pleasant this morning the\nBrigs Boat was fired upon by [blot] a slave who was struck by\nthe Mate of the Brig for stealing &c. we directly knew that something\nwas to pay by the Womens screaching. but the Boat being some\ndistance from shore the Ball did not strike near her. to day the\nfellows master (Dick[?]) arrived & soon put things to rights\n18th natives coming in & putting up their fish ~~huts~~[?] [blot] huts\n& do not appear to have many skins. the Hoodson Hoo[?] tribe\nhave been down & there has been a battle but not attended\nwith very serious consequences as but 3 or 4 were killed",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "The margin beside the first entry reads Stickene / June 13th / Clarences / Straits; I have carried 'Clarences Straits' forward to the 14th-16th and 'Henegar' (written beside the end of the 16th entry, above '17 & 18') to the last entry. 13th: the name after 'off pt' is doubtful (Craig? it resembles the word 'Brig'). 15th: 'Hows Lenox' doubtful (Hows/Hoods, Lenox/Lenor), stained area. 17th: the slave's master's name in brackets is doubtful (Dick/Lack). 18th: a struck word and ink blot before 'huts'; tribe name read as 'Hoodson Hoo', letters uncertain. Two ink blots in the last entry.",
+  "summary": "13-18 June 1823: the vessel leaves Stikine, works down Clarence Strait past Point St John's and Point Baker with Capt Grimes's brig in company, and anchors at Henegar on the 16th. There has been a mutiny aboard the brig and a sailor involved dies of the beating he received; at Henegar a slave fires on the brig's boat, and a recent battle with the Hoodsnoo people is reported."
+}

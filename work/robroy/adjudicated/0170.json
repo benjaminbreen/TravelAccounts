@@ -1,0 +1,107 @@
+[
+ {
+  "first": "",
+  "second": "Pett",
+  "correct": "Pett",
+  "verdict": "second",
+  "note": "letters read P-e-t-t, with a small mark above; first left it illegible"
+ },
+ {
+  "first": "Lat",
+  "second": "Latd",
+  "correct": "Latd",
+  "verdict": "equivalent",
+  "note": "superscript d written inline or dropped"
+ },
+ {
+  "first": "Lat",
+  "second": "| Latd",
+  "correct": "Latd",
+  "verdict": "equivalent",
+  "note": "superscript d written inline or dropped; table column bar"
+ },
+ {
+  "first": "",
+  "second": "|",
+  "correct": "",
+  "verdict": "equivalent",
+  "note": "table column bar"
+ },
+ {
+  "first": "",
+  "second": "|",
+  "correct": "",
+  "verdict": "equivalent",
+  "note": "table column bar"
+ },
+ {
+  "first": "Yesterday Lat",
+  "second": "Yesterdays Latd",
+  "correct": "Yesterdays Latd",
+  "verdict": "second",
+  "note": "final s present; Lat/Latd is the superscript convention"
+ },
+ {
+  "first": "",
+  "second": "|",
+  "correct": "",
+  "verdict": "equivalent",
+  "note": "table column bar"
+ },
+ {
+  "first": "Lat",
+  "second": "Latd",
+  "correct": "Latd",
+  "verdict": "equivalent",
+  "note": "superscript d written inline or dropped"
+ },
+ {
+  "first": "diff",
+  "second": "| dept",
+  "correct": "dept",
+  "verdict": "second",
+  "note": "small and partly smudged; reads dept, no f strokes; doubtful"
+ },
+ {
+  "first": "",
+  "second": "|",
+  "correct": "",
+  "verdict": "equivalent",
+  "note": "table column bar"
+ },
+ {
+  "first": "Lat",
+  "second": "Latd",
+  "correct": "Latd",
+  "verdict": "equivalent",
+  "note": "superscript d written inline or dropped"
+ },
+ {
+  "first": "1/2",
+  "second": "|",
+  "correct": "1/2",
+  "verdict": "first",
+  "note": "a small half sign follows 38.21; second left it out and put a column bar"
+ },
+ {
+  "first": "Lat",
+  "second": "Latd",
+  "correct": "Latd",
+  "verdict": "equivalent",
+  "note": "superscript d written inline or dropped"
+ },
+ {
+  "first": "pr",
+  "second": "by",
+  "correct": "pr",
+  "verdict": "first",
+  "note": "long p descending below the line with raised r, same form as in the entry above"
+ },
+ {
+  "first": "Long",
+  "second": "Longd",
+  "correct": "Longd",
+  "verdict": "equivalent",
+  "note": "superscript d written inline or dropped"
+ }
+]

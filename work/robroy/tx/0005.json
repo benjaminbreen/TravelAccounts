@@ -1,0 +1,37 @@
+{
+  "leaf": 5,
+  "kind": "sea-log",
+  "running_head": "Brig Rob Roy (Atlantic Ocean)",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "Wednesday ^Thursday^ Aug 16th 1821",
+      "date_iso": "1821-08-16",
+      "place_ms": "",
+      "courses": ["E ½ S", "East", "East", "E by S"],
+      "winds": ["West", "S by E", "West"],
+      "margin": "[pencil, below the K and F columns:] 110½",
+      "text": "Commences very light Winds & plesant\nat Meridian the pilot came on board\nat 1 P M hove up and proceeded down the\nHarbour at 3 P M discharged the pilot\n6 P M\nMy native land Good Night\n6 Am no land in Sight\nHasey Weather. Moderate breezes\nEnds these 24 hours moderate hasey\nweather wind hauling to N E took in\nSteeringsails.\nNo Sea sickness yet\n1 Day out Obs Lat 42.22 N",
+      "lat_ms": "Obs Lat 42.22 N",
+      "lon_ms": "",
+      "lat": 42.367,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Thursday ^Friday^ Aug 17th 1821",
+      "date_iso": "1821-08-17",
+      "place_ms": "",
+      "courses": ["E. S. E", "Calm", "S E ½ E", "S B E", "N E", "N E B N", "N E"],
+      "winds": ["N E", "N E by E", "E S E", "E S E"],
+      "margin": "[L W column:] ½",
+      "text": "Commences Moderate\nat 10 P M L B from N E\nat 1 Took in the Royals and F & M\nT G Sails and tack^d^ Ship to the N E\nat day Light more moderate\nLat Obs 43.04 N\n2. days from Boston",
+      "lat_ms": "Lat Obs 43.04 N",
+      "lon_ms": "",
+      "lat": 43.067,
+      "lon": null
+    }
+  ],
+  "uncertain": "First page of the sea log; clear. In both date lines the weekday was first written one day early (Wednesday, Thursday) and the correct weekday (Thursday, Friday) written above; the first-written word does not look struck out. Column headings are H, K, F, Courses, Winds, L W. The mark in the L W column on Aug 17 looks like \"1/2\" or \"1/-\". \"Calm\" is written across the K/F columns against hours 6-9 on Aug 17 and is given here in the courses list. \"2. days from Boston\" is partly smudged. A faint pencil word between the lines of the Aug 17 remarks (near \"at day Light\") is not legible. Mirror-image set-off from the title page crosses the remarks column.",
+  "summary": "The Rob Roy leaves Boston on Thursday 16 August 1821: the pilot comes aboard at noon, they proceed down the harbour and discharge him at 3 PM, and by morning no land is in sight. On the 17th light breezes from the north-east, sail reduced and the brig tacked to the NE; latitude 43.04 N."
+}

@@ -1,0 +1,37 @@
+{
+  "leaf": 173,
+  "kind": "sea-log",
+  "running_head": "Journal Brig Rob Roy from the Coast",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "Friday October 29th 1824",
+      "date_iso": "1824-10-29",
+      "place_ms": "",
+      "courses": ["S S E", "South", "S by W 1/2 W", "S S W"],
+      "winds": ["S W", "North", "N W"],
+      "margin": "150 1/2[?]",
+      "text": "Commences moderate breeze from the S W and a\nsmooth sea all drawing sail out on the wind\nAt 10 Wind veerd to the Northd set Lower, Top Mast &\nTop Gallant Studdingsails\nMidnight rain\nMiddle part squally & fine rain\nEnds fresh breezes from N W & cloudy\n1169 days from Boston Obs Lat 27.59 North\n1 point Variation East Long 148.05 West\ndo D R 143.53",
+      "lat_ms": "Obs Lat 27.59 North",
+      "lon_ms": "Long 148.05 West ; do D R 143.53",
+      "lat": 27.983,
+      "lon": -148.083
+    },
+    {
+      "continued": false,
+      "date_ms": "Saturday October 30th 1824",
+      "date_iso": "1824-10-30",
+      "place_ms": "",
+      "courses": ["S S W"],
+      "winds": ["N W"],
+      "margin": "179",
+      "text": "These 24 hours Commences with strong breezes from\nthe N W & flying clouds all sail out\nMiddle part squally\nEnds with a moderate Fation[?] from N W & cloudy\n1170 days out\n1 point Variation Obs Lat 25.26 North\nLong from Obs 149. 56[?]\nDead\nReckoning 145. ~~31[?]~~ 44[?]",
+      "lat_ms": "Obs Lat 25.26 North",
+      "lon_ms": "Long from Obs 149. 56[?] ; Dead Reckoning 145. 44[?]",
+      "lat": 25.433,
+      "lon": -149.933
+    }
+  ],
+  "uncertain": "The column heads 'Course' and 'Winds' are written out on this page. 29 Oct: the pencil figure at the foot is faint (150 1/2?). 30 Oct: the word after 'moderate' looks like 'Fation' or 'Sation' and is not understood. The minutes of both longitudes are overwritten: the observed reads 149.56 (possibly 54 or 51 altered), and the dead-reckoning minutes have a struck figure followed by what looks like 44. The lon value for 30 Oct therefore rests on a doubtful reading. As on the previous leaf, the observed longitude runs about four degrees west of the dead reckoning; the observed value is used in lon.",
+  "summary": "Brig Rob Roy running S S W from the Coast toward the Sandwich Islands, 29-30 October 1824, with the wind coming round to the north and north-west; from 27.59 N to 25.26 N near 148-150 W by observation. 1169 and 1170 days from Boston."
+}

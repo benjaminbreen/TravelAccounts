@@ -1,0 +1,51 @@
+{
+  "leaf": 64,
+  "kind": "sea-log",
+  "running_head": "to the Coast of North West America",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "Wednesday Feby 20th 1822",
+      "date_iso": "1822-02-20",
+      "place_ms": "",
+      "courses": ["North", "~~N~~ N W", "S E by E", "W by N"],
+      "winds": ["W by N", "W S W", "S E", "S by W", "S S W"],
+      "margin": "96",
+      "text": "Commences with a strong breese from the Westward\n& Squally\nAt ½ past 8 P M Let one reef out of the Topsails &\nSet the Gib & Trysail — thick & Cloudy At 10 P M\ntook them in\n3 A M Close reefd the Topsails\nAt ½ past 7 A M very thick & rainy saw the appear\nance of land ahead instantly wore ship to the S E\nAt ½ past 10 Saw _breakers_ Close ahead wore ship\nagain to the Westward ^+ and got the Trysail [?]^ ~~H~~ It is to be hoped this seeming\nLand is an illusion for if it is really the Land it must\nbe the Main which places us in a very dangerous situa\ntion At 12 appears more moderate ^& clear^ Obs Lat 51.38\n189",
+      "lat_ms": "Obs Lat 51.38",
+      "lon_ms": "",
+      "lat": 51.633,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Thursday Feby 21st 1822",
+      "date_iso": "1822-02-21",
+      "place_ms": "",
+      "courses": ["N W by N", "N N W", "S S W", "South", "N by W [?]"],
+      "winds": ["West", "S S W"],
+      "margin": "72",
+      "text": "Begins with strong Gales and Cloudy under Close\nreef Top Sails & Fore Sail & Double reefd Trysail\nAt 3 pretty Clear - see no Land.\nAt 4 Sounded & found no bottom in 100 fathoms\nAt ½ past 4 Wore ship to the S S W at 5 Took in the\nF Topsail & Trysail and hove too under reef F Sail\nand Close reef M. Topsail\nAt 9 Set Trysail & F Topsail\nMidnight Squally took in F Topsail\nAt ½ past 7 A M Wore Ship to the N W\nEnds Strong Gales & passing Clouds Lat d [?]\n190 ds Out No Obs\nthis day an Eclypse of the sun was visible",
+      "lat_ms": "No Obs",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "North Pacific Ocean Friday Feby 22d 1822",
+      "date_iso": "1822-02-22",
+      "place_ms": "",
+      "courses": ["N N W", "N W", "W by N", "West"],
+      "winds": ["West", "South"],
+      "margin": "2 points\nVariation\nin this Lat\n95",
+      "text": "Commences with strong breeses & snow squalls\nunder snug sail\nMidnight thick rainy weather\nMiddle part squally took in the F Top Sail\nDay light Set the F Topsail\nEnds with a strong breese & squalls of snow\na heavy swell from the Westward\n191 ds Out Obs Lat 52.20 North",
+      "lat_ms": "Obs Lat 52.20 North",
+      "lon_ms": "",
+      "lat": 52.333,
+      "lon": null
+    }
+  ],
+  "uncertain": "20 Feb: the insertion above the line after 'Westward' is partly struck and hard to read ('+ and got the Trysail' doubtful); a struck letter or two before 'It is to be hoped'. A course 'N W' on 20 Feb has a struck letter before it. '189' under the entry is the days-out count without 'ds Out'. 21 Feb: last word of 'Ends Strong Gales & passing Clouds ...' reads 'Lat d' or similar, doubtful; the last course (N by W / N W by W, overwritten) is doubtful.",
+  "summary": "Rob Roy in the North Pacific approaching the Northwest Coast, 20-22 February 1822, in gales and snow squalls. On the 20th they saw what looked like land and then breakers close ahead and wore ship; the writer hopes it was an illusion. A solar eclipse was visible on the 21st. Observed latitude 51.38 N then 52.20 N."
+}

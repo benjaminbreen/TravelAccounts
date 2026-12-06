@@ -1,0 +1,65 @@
+{
+  "leaf": 185,
+  "kind": "sea-log",
+  "running_head": "Mentor from the Sandwich",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "Tuesday Jany 11th",
+      "date_iso": "1825-01-11",
+      "place_ms": "",
+      "courses": [],
+      "winds": [],
+      "margin": "",
+      "text": "First & middle part fresh breezes & cloudy latter part\nmore moderate & clear all sail out. Obs Latt 17.59 N\n171 Miles dis Longd by Act 138,00 E",
+      "lat_ms": "Obs Latt 17.59 N",
+      "lon_ms": "Longd by Act 138,00 E",
+      "lat": 17.983,
+      "lon": 138.0
+    },
+    {
+      "continued": false,
+      "date_ms": "Wednesday 12 Jany 1825",
+      "date_iso": "1825-01-12",
+      "place_ms": "",
+      "courses": [],
+      "winds": [],
+      "margin": "",
+      "text": "Begins fresh breezes from the North & clear\nwhich continues through the day Obs Latt 18.46 N\nLong by Obsd 132.52 East",
+      "lat_ms": "Obs Latt 18.46 N",
+      "lon_ms": "Long by Obsd 132.52 East",
+      "lat": 18.767,
+      "lon": 132.867
+    },
+    {
+      "continued": false,
+      "date_ms": "Thursday 13 Jany",
+      "date_iso": "1825-01-13",
+      "place_ms": "",
+      "courses": [],
+      "winds": [],
+      "margin": "",
+      "text": "Commences fresh breezes from the N N E & cloudy\nat 7 P.M. stiff breezes & squally took in T.G. Sails & single\nreefd the Top Sails. Latter Part moderate & clear\na Strong current setting S.W. Obs Latt 19.48 N\n1 mile pr Hour Long by Obsd\nCourse W.N.W. dis Sun & Moon } 130 19 East",
+      "lat_ms": "Obs Latt 19.48 N",
+      "lon_ms": "Long by Obsd dis Sun & Moon } 130 19 East",
+      "lat": 19.8,
+      "lon": 130.317
+    },
+    {
+      "continued": false,
+      "date_ms": "Friday 14 Jany 1825",
+      "date_iso": "1825-01-14",
+      "place_ms": "",
+      "courses": [],
+      "winds": [],
+      "margin": "",
+      "text": "Begins moderate from the N.E. & plesant all sail out\nmidnight wind veerd to East\nlatter part more moderate\nCurrent the Same Latt by Observation 20.34 N\nfrom Agragan[?] Longde by Lunar Observation 127.28 E",
+      "lat_ms": "Latt by Observation 20.34 N",
+      "lon_ms": "Longde by Lunar Observation 127.28 E",
+      "lat": 20.567,
+      "lon": 127.467
+    }
+  ],
+  "uncertain": "No ruled columns on this page; prose day entries only. Jan 11 longitude reads 138,00 E, which sits oddly against 132.52 the next day (possibly 135 or 136; the digit looks like 8). 'Agragan' (Agrihan, Marianas) final letters uncertain: could be 'Agragon' or 'Agragam'. 'Obsd' on the 12th has a blot above it.",
+  "summary": "Ship Mentor running west-north-west across the Philippine Sea from the Marianas, 11 to 14 January 1825, with fresh northerly and north-east winds. A strong south-west current of 1 mile per hour is noted since leaving Agrigan; longitudes by lunar observation."
+}

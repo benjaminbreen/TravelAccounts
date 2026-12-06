@@ -1,0 +1,53 @@
+{
+  "leaf": 133,
+  "kind": "journal",
+  "running_head": "1823 Journal on board the Ship Mentor",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "May 16",
+      "date_iso": "1823-05-16",
+      "place_ms": "Clarences\nStraits",
+      "text": "During the past night moderate brezes from the N W\n& morning commences with the same during the day untill\n4 PM plying with moderate brezes up the straits at 4 PM\nin the After noon weathered point Baker & soon after it\nbecame calm got out the sweeps but the tide against us\nmade but little head way at 8 PM cloudy with light airs\nfrom the Eastward, but soon after calm continued sweeping untill\none AM then having struck a bank with 23 fms line let go the Kedge\nhove it up with the flood tide at 3 AM but at day light had made\nlittle or no progress",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "17th & 18",
+      "date_iso": "1823-05-17",
+      "place_ms": "Mentors\nHarbour",
+      "text": "Begins calm & clear working the best of our way up the Straits with\nsweeps at 12 PM[?] came to anchor in ^outside of a^ small Bay on the southern side of\nthe Straits about 6 Miles from Pt Colpoys in 13 fms this is a snug little Bay\nfor a S. Easter but has a rock off the Eastern point of entrance about 3\ncables length at the flood tide 2 PM hove up & with very light winds\nfrom N W run up to our former anchorage when here last and at\n5 PM came to Anchor in 14 fms excellent Bottom ends calm & clear",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "",
+      "date_iso": null,
+      "place_ms": "Mentors\nHarbour",
+      "text": "A dangerous rock in Clarences Straits 3 Miles off shore (eastern) and to the\nsouthd of Pt Baker. bears from said Point S 1/4 E pr Compass. and 7 or 8\nmiles from it. It has also another inside of it\nThe sunken Rock between pt Colpoys & pt [blank space] bears from ~~a long low~~\n~~Isld~~ the Western point of a long low Isld to the East of pt Howe - S S W\nby compass from the Anchorage to. pt Colpoys bears N E by E 1/2 E 1 M[?]\n^Another Rock to the Westd of this^",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "19th",
+      "date_iso": "1823-05-19",
+      "place_ms": "Mentors\nHarbour",
+      "text": "Commences with light brezes from the N.W & clear a brisk trade\nin fur this morning at this place we have bought 32 Black skins\nat 11 AM got under way from the Kedge & swept out ^the Harbour^ during the after\nnoon light & variable winds towing & sweeping the vessel down the\nstraits. went in the Boat this afternoon & found good anchorage in\na bay with a sand beach about ^3 or^ 4 Miles from the Harbour.\nthis _Harbour_ is about 3 or 4[?] 3/4 miles ^West^ from pt Colpoys in coming\nfrom the Westd you will see the Point (Colpoys) & may be known by having\na rock off it a short distance & and another low point to the Westd\nof it this ~~point makes~~ ^is^ the ~~Western~~ ^Eastern^ point of entrance but must\nnot be approached too near nor the shore ~~that~~ up the Bay to the south\nof this pt",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "The undated block between the 17-18th and the 19th is a set of sailing notes on rocks in Clarence Strait; the second point name is left blank in the manuscript. The distance at the end of that block ('1 M') and the figure '3 or 4 3/4 miles' in the 19th are doubtful. The lower third of the page is blank. AM/PM are a ligature read from context.",
+  "summary": "The Mentor works up Clarence Strait past Point Baker with sweeps on May 16-18, 1823 and anchors again at her former anchorage near Point Colpoys, here called Mentors Harbour. Notes describe dangerous rocks in the strait; on the 19th 32 black skins are bought and the ship sweeps out and down the straits."
+}

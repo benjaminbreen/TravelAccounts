@@ -1,0 +1,37 @@
+[
+ {
+  "first": "S E",
+  "second": "SE",
+  "correct": "S E",
+  "verdict": "equivalent",
+  "note": "spacing of compass letters"
+ },
+ {
+  "first": "Coronation",
+  "second": "Corination",
+  "correct": "Corination",
+  "verdict": "second",
+  "note": "a single minim between r and n, no o"
+ },
+ {
+  "first": "",
+  "second": "at",
+  "correct": "at",
+  "verdict": "second",
+  "note": "the bar is the cross of the t, not a strike"
+ },
+ {
+  "first": "ashore",
+  "second": "as hore",
+  "correct": "as hore",
+  "verdict": "equivalent",
+  "note": "word division: written with a gap after as"
+ },
+ {
+  "first": "Hoodson",
+  "second": "Hoods on",
+  "correct": "Hoods on hoo",
+  "verdict": "equivalent",
+  "note": "word division: written with gaps"
+ }
+]

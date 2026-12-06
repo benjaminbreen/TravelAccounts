@@ -1,0 +1,65 @@
+{
+  "leaf": 214,
+  "kind": "sea-log",
+  "running_head": "towards Rio de Janeiro\nSouth Atlantic Ocean",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "Tuesday 24",
+      "date_iso": "1825-05-24",
+      "place_ms": "",
+      "courses": [],
+      "winds": [],
+      "margin": "",
+      "text": "Begins Moderate from the. S E & clear\nall sail out to the Westd\nCourse W N W Obs Latt 21.32 S\nDis 157 1¾ pts Var Long 1.45 West Long\nWhite cordial[?] in demand",
+      "lat_ms": "Obs Latt 21.32 S",
+      "lon_ms": "Long 1.45 West Long",
+      "lat": -21.533,
+      "lon": -1.75
+    },
+    {
+      "continued": false,
+      "date_ms": "Wednesday 25 May",
+      "date_iso": "1825-05-25",
+      "place_ms": "",
+      "courses": [],
+      "winds": [],
+      "margin": "",
+      "text": "Continues fresh[?] [illegible] & clear weather all sail out\nto the Westward at [illegible] P M the Obsd Dis of Sun & Moon gave\nLong 4.37 West Longitude.\nlatter part clear & pleasant weather\nDis 155 Miles Obs Latt 21. 41\nVar 1½ points Long Obs. 7.01\nSince the last Lunar Observations there has been 2°.40' Westerly\ncurrent.",
+      "lat_ms": "Obs Latt 21. 41",
+      "lon_ms": "Long Obs. 7.01",
+      "lat": -21.683,
+      "lon": -7.017
+    },
+    {
+      "continued": false,
+      "date_ms": "Thursday 26 May",
+      "date_iso": "1825-05-26",
+      "place_ms": "",
+      "courses": [],
+      "winds": [],
+      "margin": "",
+      "text": "Continuance of fresh[?] breezes[?] & pleasant weather\nall drawing sail out[?] at[?] 1 PM Obs dis of Sun & Moon\ngave Long — 7.38 West\nlatter part wind veerd[?] to the N E & cloudy\nDis 149 Miles Obs Latt 21.48\nCourse W N W Obs 10.06 Long",
+      "lat_ms": "Obs Latt 21.48",
+      "lon_ms": "Obs 10.06 Long",
+      "lat": -21.8,
+      "lon": -10.1
+    },
+    {
+      "continued": false,
+      "date_ms": "Friday 27 May",
+      "date_iso": "1825-05-27",
+      "place_ms": "",
+      "courses": [],
+      "winds": [],
+      "margin": "1212\n206\n1418",
+      "text": "Moderate breezes from the N E & clear\nweather during the night the same.\nlatter part the wind veerd to the S.W & heavy rain\nDis 128 Miles Obs Latt 21.50\nLong 12 00",
+      "lat_ms": "Obs Latt 21.50",
+      "lon_ms": "Long 12 00",
+      "lat": -21.833,
+      "lon": -12.0
+    }
+  ],
+  "uncertain": "The heading is on two lines: 'towards Rio de Janeiro' and, on the date line, 'South' at the left and 'Atlantic Ocean' after 'Tuesday 24'. A large water stain with mould spotting covers the Wednesday and Thursday entries. In Wednesday's first line the words after 'Continues' (probably 'fresh breezes') and the hour of the lunar observation are lost. Thursday's first two lines are partly washed out. 'White cordial in demand' is a doubtful reading of the last line of Tuesday. Latitudes after Tuesday have no S and longitudes after Wednesday no W; the ship has crossed into west longitude, so they are taken as south and west. A small addition sum (1212 + 206 = 1418) is written in the left margin beside Friday's distance.",
+  "summary": "The Lascar crosses the Greenwich meridian and runs west along about 21.5 S towards Rio de Janeiro, 24-27 May 1825, making 128 to 157 miles a day. Lunar observations on the 25th and 26th show 2 degrees 40 minutes of westerly current since the last lunars."
+}

@@ -1,0 +1,51 @@
+{
+  "leaf": 197,
+  "kind": "sea-log",
+  "running_head": "Brig Lascar towards",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "Friday Mch 25",
+      "date_iso": "1825-03-25",
+      "place_ms": "Sunda Straits",
+      "courses": [],
+      "winds": [],
+      "margin": "",
+      "text": "Commences moderate breezes from the NE & cloudy weather\nstanding in for North Island. at 5 Oc came to Anchor in 15 fms North\nIsland bearing N by E 1/2 E the Sisters S W 1/2 S dis 3 Miles. heavy thunder & sharp\nlightning & torrents of rain through the night clear & calm at day light\ngot under weigh and at 6 Oc entered the Straits of Sunda moderate breezes\nfrom the N W and Cloudy at 8 Oc passed the Hough[?] Island & Stroom Rock nearly\ncalm & a strong tide setting to the Westward At 10 Oc becalmed & the tide\nsetting to the Eastd a Brig in Sight over on the Java Shore and two\nProws on the Sumatra shore and at Meridian calm & the tide setting us\nback again. Center Thwart the way bore E by N 1/2 N & dis 4 Miles",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Saturday Mch 26th",
+      "date_iso": "1825-03-26",
+      "place_ms": "Sunda Straits",
+      "courses": [],
+      "winds": [],
+      "margin": "",
+      "text": "Begins calm and cloudy at 2 P M took a strong from the Westward\nat 3 calm again and the tide setting us up on to Stroom Rock. squared away\nand run round the Island Thwart the way with a strong breeze from the N. W\nat 6 Oc abrest Anger saw two vessels at Anchor. during the night\nbaffling winds. and the vessel making but little progress at day\nlight strong breezes from the Westward. during the forenoon working\nout of the straits. Meridian nearly calm a dutch brig to Leeward of us",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Sunday 27 Mch",
+      "date_iso": "1825-03-27",
+      "place_ms": "Sunda Straits",
+      "courses": [],
+      "winds": [],
+      "margin": "",
+      "text": "Begins calm & hot weather & the tide drifting in to the Eastd 3 mils\npr Hour at 4 Oc we came to Anchor to the Eastd of Anger near Cap\nIsland. during the night calm untill 4 Oc when we took a light breeze\nfrom the N.E. hove up & stood out but the wind dying away came to\noff the town near a Spanish Brig having the King[?] Collors flying\na number of Malyes came off with fruit &c &c\nat 8 Oc hove up Again & made all sail to the Westd ends light\nbreezes from the North & clear",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "The running head 'Brig Lascar towards' continues on the facing page. The place heading is 'Sunda' left and 'Straits' right of the first date. No latitudes or longitudes on this page. 25 Mch: the island passed with Stroom Rock is read 'Hougt' or 'Hough' Island, doubtful (probably Houts Island); 'Center Thwart the way' is clear. 26 Mch: 'took a strong from the Westward' has no noun (as written); the first line is faint at the right edge. 27 Mch: 'King Collors' doubtful (could be 'Kings'); 'Malyes' as spelled; 'Cap Island' as written; 'dying' doubtful.",
+  "summary": "Brig Lascar, 25-27 March 1825: anchors off North Island and the Sisters, enters the Straits of Sunda, is becalmed and set by the tides near Stroom Rock and Thwart the way, passes Anger with two vessels at anchor, and anchors off the town near a Spanish brig, where Malays come off with fruit, before making sail to the westward."
+}

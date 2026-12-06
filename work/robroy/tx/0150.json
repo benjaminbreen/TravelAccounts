@@ -1,0 +1,64 @@
+{
+  "leaf": 150,
+  "kind": "journal",
+  "running_head": "Coast of N West America 1824",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "",
+      "date_iso": "1824-02-17",
+      "place_ms": "Duke of Clarances Straits",
+      "text": "Hog[?] Island and the Main or rather to the Southd of Hog[?] Island.\nthe Anchorage where we are now is a small cove with the village\nIsld of Chucknehoo to Nd & East ^less than 1/4 Mile dis^ and a point to the West round which\nthe land tends to the S W.",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "19th",
+      "date_iso": "1824-02-19",
+      "place_ms": "Casarne",
+      "text": "A few Indians came down to ~~day~~ yesterday but no trade\nthis morning begins with light breezes from the S W. & snow at\n10 OC the wind veerd to the Southd got under weigh for Casarn. at 1 OC\npassed Hog[?] Isld to the South, after some difficulty in finding a harbour\nCame to Anchor in what is Called Tarkine[?] in 26 fms water weighed\nthe Anchor again at 5 OC & hauld more in shore to 18 fms water\na number of natives on board.\ntheir is Rocks the Indians say to the Southd & Westd of Hog[?] Isld\nbut we passed safe & saw no rocks but 2 in the Narrows on\nthe larboard side & some on the Larboard shore further up the sound\nthis Tarkine[?] is a nasty place but they say clear of wind 18 fms\nclost in shore\nThis harbour is free from winds & to run up to the head of it\nI presume is a good one it bears from Casarn Village about\nWest. the Main land of Pt Grindal N E pr C the entrance is between\ntwo Islands the Westernmost has some dead trees on the West end\nof it & on the East & a very small Isld to the S W oft with old Forts[?]\non it. - the hardest fellows to deal with I ever saw",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Monday Feby 23d",
+      "date_iso": "1824-02-23",
+      "place_ms": "Cocklains Tumgarse",
+      "text": "At 7 OC this morning weighed anchor with fresh breezes from\nthe N W & squally after getting out in the sound the wind freshend\nat 10 OC passed Chucknehoo point at 12 Jibed ship & bore up for\nPt Percy at One OC passed it having had the best run we have had\nsince we have been on the coast after getting into the sound the\nwind drawd out. made four or five tacks and at ½ past 4 come\nto Anchor in the Outer harbour in 10 fms ^good bottom^ find no indians here all to Clemel\nCiedy I suppose. Tumgass Ruins[?] N.E. ½ N. pt[?] ~~Eastern~~ ^Western^ pt of entrance to Tumgarse\nN.W. by W. Western pt of Outer harbour S S E. NB low water",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "",
+      "date_iso": "1824-02-24",
+      "place_ms": "Tumgarse",
+      "text": "At 5 OC clear calm at 6 OC light Breeze from the S.E. weighd\nanchor & run up to Tumgarse where at 8 oc we anchored in the\nusual place 8 fms. at 9 A canoe came along side with Neacoot",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "to 29",
+      "date_iso": "1824-02-29",
+      "place_ms": "Tumgarse",
+      "text": "The 24th during the night we struck adrift by heavy squalls\nfrom the East which is the only thing that has occured worth\nnotice since we have been here.\nTo day at 6 OC unmoord & got under way with light breezes\nfrom the N.W. but had not proceeded 1/4 of a mile before\nwe were stopped by the ice which ^was^ a half inch thick\nlet go the Anchor. - at 10 OC hove it up again & after\na good deal of trouble got through the passage",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "The left centre of the page is badly stained and mouldy; several words of the 19 February entry under the stain are tentative (especially lines 4-12 of that entry). The island is Hog or Hoy Island throughout. The harbour name near Casarn reads 'Tarkine' or 'Farkine' in both places. 'old Forts' could be 'old Tents'. In the 23 February entry the bearings line is cramped, with 'Western' written over struck 'Eastern'; the abbreviation before the struck word (pt, pr or pr C) is under a stain; 'Tumgass Ruins' is doubtful; 'Clemel Ciedy' is copied as it appears, split over the line. Margin of that entry has 'Cocklains' and below it 'Tumgarse'. The short entry between 23 February and 'to 29' has no date in the margin; the ISO date 24 February is inferred. The last entry probably continues on the next leaf.",
+  "summary": "Describes the cove anchorage at Chucknehoo village island in Clarence Strait, then on 19 February 1824 the Rob Roy moves to a harbour called Tarkine near Casarn village, with sailing notes on rocks and bearings from Point Grindal; the natives are hard to deal with. On 23 February she runs back past Chucknehoo point and Point Percy to the outer harbour (Cocklains), then up to Tumgarse, where Neacoot comes alongside. On the 29th she gets under way and is stopped for a time by ice."
+}

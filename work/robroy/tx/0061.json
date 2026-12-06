@@ -1,0 +1,51 @@
+{
+  "leaf": 61,
+  "kind": "sea-log",
+  "running_head": "Brig Rob Roy from the Sandwich",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "Monday Feby 10th 1822",
+      "date_iso": "1822-02-11",
+      "place_ms": "",
+      "courses": ["N N E ½ E", "N N E", "N by E"],
+      "winds": ["S S W", "S by W", "S S W"],
+      "margin": "173 [pencil, foot of the Courses column]",
+      "text": "Commences with a fresh breeze & pleasant\nAt 3 P M Set the Jib & Spencer\n½ past 7 Took in Jib & Spencer thick & Cloudy\nFirst part Gentle breezes and heavy showers of rain\nEnds Stiff Breezes & hazy\n180 days from U S A\nLat Obs 37.26",
+      "lat_ms": "Lat Obs 37.26",
+      "lon_ms": "",
+      "lat": 37.433,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Tuesday Feby 12th 1822",
+      "date_iso": "1822-02-12",
+      "place_ms": "",
+      "courses": ["N by E", "North", "N by E"],
+      "winds": ["S S W", "West", "East", "E N E", "West"],
+      "margin": "133 [pencil, foot of the Courses column]",
+      "text": "Begins with a strong breeze from S S W and thick\ndirty weather\nMidnight took in the Fore & Main Top G Sails\nand single reef the Topsails At 5 took in the\nJib and hauld up the M Sail At 7 sent down\nT. Gallant Yards At 10 heavy squalls of rain and\nwind from all points of the Compass At ½ past 11\nClose reef the Top Sails and furld the M Sail &\nFore Sail At 12 took in F & M Top Sail and\nhove too under double reefd Trysail\n181 ds out\nNo Obs",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Wednesday Feby 13th 1822",
+      "date_iso": "1822-02-13",
+      "place_ms": "",
+      "courses": ["Laying too", "W N W", "S W", "N by E", "N by E ½ E", "North"],
+      "winds": ["N W by W", "N W"],
+      "margin": "97 [pencil, foot of the Courses column]",
+      "text": "Begins with a heavy Gale ~~[illegible]~~ and a heavy Sea\nLaying too under double Reefd Trysail At 3 P M\nSet Close reefd M Topsail & reefd F Sail and\nFore top Mast Staysail At 6 P M Set Close reefd\nF Top Sail\nAt 10 P M moderate made Sail\nAt 4 A M sent up F & M T Gallant Yards\nEnds strong breezes & hazy\n182 ds out\nLat Obs 40.29",
+      "lat_ms": "Lat Obs 40.29",
+      "lon_ms": "",
+      "lat": 40.483,
+      "lon": null
+    }
+  ],
+  "uncertain": "The first heading reads 'Monday Feby 10th 1822', but the previous leaf has Sunday Feby 10th and the next entry is Tuesday 12th, so the day is the 11th (date_iso set to 1822-02-11); the numeral could also be a poorly formed 11. The day count in that entry is read as 180 (third digit unclear). Feb 12 wind 'East' is written small and could be 'Cast'. Feb 13: 'Laying too' is written across the K/F columns for the first hours; 'W N W' and 'S W' stand in the Courses column while lying to and may be the ship's head. One word after 'Gale' is heavily struck. No longitudes on this page.",
+  "summary": "11 to 13 February 1822, Rob Roy bound north from the Sandwich Islands. A gale with wind from all points on the 12th forces her to heave to under a double-reefed trysail, with topgallant yards sent down; she makes sail again on the 13th. Latitude 37.26 N on the 11th and 40.29 N on the 13th; 180 to 182 days out."
+}

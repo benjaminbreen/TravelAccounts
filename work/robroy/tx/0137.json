@@ -1,0 +1,76 @@
+{
+  "leaf": 137,
+  "kind": "journal",
+  "running_head": "1823 Journal on board the Ship Mentor",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "June 19 & 20th",
+      "date_iso": "1823-06-19",
+      "place_ms": "Henegar",
+      "text": "These two days past have been rainy with fog & the\nwind at S.E. but little trade in fur 20th ends foggy with light\nrain. to day got on board a new M. Yard. & the Carpenter making\na Top Mast.",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "21 to 23",
+      "date_iso": "1823-06-21",
+      "place_ms": "Henegar",
+      "text": "These 3 days have been rainy & foggy with the Wind at\nS.E. but very little trade in fur every thing on board ready\nfor sailing Grimes collection Ship [?] Mentor 209 Blacks 111 P[?]\nBeaver 40 Small 52 Ld otter 130 Large & small Tails (small 30) 5 Reds",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "24 & 5",
+      "date_iso": "1823-06-24",
+      "place_ms": "Henegar",
+      "text": "have been Cold rainy & uncomfortable weather no Indians\nalong side, & of course no trade ends calm & a prospect\nof a Northerly wind the Brig in Co",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "26",
+      "date_iso": "1823-06-26",
+      "place_ms": "Sea",
+      "text": "At 4 OC this morning got under way in Co with the\nBrig with light breezes from the N W & clear but owing to\nlight & variable winds did not reach the narrows untill 10 OC & then\nit ~~came~~ became calm & a thick fog that continued untill 12 OC\nthen took a fresh breese from the N W the Brig 4 Miles ahead\nset all sail for Cape Addington the Brig which had before haul'd up\nfor Coronation Isld bore away to the South at 1/2 3 abrest of cape Adding\nton the Brig abrest of us to Leeward she soon after pass'd Ship & run\ndown ~~the~~ close in ^with^ the shore at 7 Lost sight of her under the Land through\nthe after noon moderate breezes & clear at 8 Forresters Isld bore p Compass\nEast dis 15 Miles - course S.S.E ends moderate breezes from N W & cloudy",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "June 27",
+      "date_iso": "1823-06-27",
+      "place_ms": "Sea",
+      "text": "Middle part fresh breezes from N W & cloudy At 2 AM\nthe Wind haul'd to the S W took in Steering sails & braced up\nat day light fresh breezes from S.W. foggy & cloudy which\ncontinues through the Fore noon At 12 Hasser[?] Isld bore true Bearing[?]\nEast dis 15 Miles After noon fresh breezes from S W. & West\nwith squalls of rain & fog at 6 Set F. T. M Steering sail.\nCourse S.E. at 9 fresh breezes from S.W. & rainy foggy & dirty weather\nLatt 53.26 N at noon",
+      "lat_ms": "Latt 53.26 N at noon",
+      "lon_ms": "",
+      "lat": 53.433,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "28",
+      "date_iso": "1823-06-28",
+      "place_ms": "Sea",
+      "margin": "Latt by Obs\n51.35 N",
+      "text": "First part of the night moderate breezes but cloudy At 11 Squally\nwith heavy rain took in light Sails & F & Mizen T G Sails\nmiddle part fresh breezes & heavy rain latter part Light & variable\nWinds Day light fresh breezes from N E & cloudy made Sail\nat 12 fresh breezes from the N. W under a press of Sail\nat 4 P M made Cape St James bearing N N W p Compass dis 50 Miles\nat 8 moderate breezes & pretty clear under this sail - Lower Steering Sail F. T. M do\nF & M. T. G. do F & M Sail. F. M & Mizen Top do F. M. & Miz T. G. do F. M. & Miz Royals do Stay Sail Jib &\nFlying do. Spanker. F & M. Trysails & Middle Stay sails",
+      "lat_ms": "Latt by Obs 51.35 N",
+      "lon_ms": "",
+      "lat": 51.583,
+      "lon": null
+    }
+  ],
+  "uncertain": "Multi-day entries (19 & 20th, 21 to 23, 24 & 5) are given the ISO date of their first day. In the 21 to 23 entry the fur tally is cramped: the word or sign between 'Ship' and 'Mentor', and '111 P' before 'Beaver', are doubtful. In the June 27 entry the island name read 'Hasser' is doubtful (written with what looks like a long s; could be Hippa/Happa Island, which fits the latitude), and the last word of that line ('Bearing') is cramped at the page edge. The sail list at the foot of the page is in small crowded writing; abbreviations copied as best seen.",
+  "summary": "Ship Mentor at Henegar (Prince of Wales archipelago), 19-25 June 1823: rain and fog, little fur trade; Grimes's collection of furs tallied. On 26 June she sails in company with the brig, passes Cape Addington and Forresters Island, and runs south-east, sighting Cape St James on the 28th."
+}

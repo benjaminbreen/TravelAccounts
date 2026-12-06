@@ -1,0 +1,2250 @@
+[
+ {
+  "id": "boston",
+  "type": "place",
+  "name": "Boston",
+  "forms": [
+   "Boston"
+  ],
+  "modern": "Boston, Massachusetts",
+  "lat": 42.36,
+  "lon": -71.06,
+  "approx": false,
+  "note": "Home port of the Rob Roy and of her owners Bryant & Sturgis. The brig sailed on 16 August 1821 and the writer counts his days and miles from Boston throughout; the Lascar brought him back there in August 1825. On one leaf Boston is also a vessel's name.",
+  "sources": [],
+  "checked": false,
+  "leaves": [
+   [
+    0,
+    44
+   ],
+   [
+    46,
+    124
+   ],
+   [
+    126,
+    176
+   ],
+   [
+    178,
+    240
+   ]
+  ]
+ },
+ {
+  "id": "cape-horn",
+  "type": "place",
+  "name": "Cape Horn",
+  "forms": [
+   "Cape Horn"
+  ],
+  "modern": "Cape Horn, Chile",
+  "lat": -55.98,
+  "lon": -67.27,
+  "approx": false,
+  "note": "Named as the region the brig was passing at the end of October and the start of November 1821, when she reached 59° 39' S; no land was seen. The O'Cain is later reported lost off it.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "canton",
+  "type": "place",
+  "name": "Canton",
+  "forms": [
+   "Canton",
+   "canton"
+  ],
+  "modern": "Guangzhou, China",
+  "lat": 23.11,
+  "lon": 113.26,
+  "approx": false,
+  "note": "Market for the furs and sandalwood, where James P. Sturgis was the owners' correspondent. The Mentor carried the writer there from Oahu and the Lascar sailed from it for Rio de Janeiro and Boston in March 1825. Clark's news of 1822 reports trade stopped there for two months.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "rio-de-janeiro",
+  "type": "place",
+  "name": "Rio de Janeiro",
+  "forms": [
+   "Rio de Janeiro",
+   "Rio Janeiro",
+   "Rio"
+  ],
+  "modern": "Rio de Janeiro, Brazil",
+  "lat": -22.9,
+  "lon": -43.17,
+  "approx": false,
+  "note": "Port of call of the Lascar on the passage home. She arrived on 15-16 June 1825, was guarded and sealed by the custom house, and was detained more than twenty days, sailing on 12 July. The writer calls it the worst place he was ever in.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "northwest-coast",
+  "type": "place",
+  "name": "North West Coast of America",
+  "forms": [
+   "N. W. Coast of America",
+   "North West Coast of America",
+   "N W Coast",
+   "N West Coast",
+   "Coast of N W America",
+   "Coast of N West America",
+   "Coast of North West America",
+   "N West America",
+   "N W America",
+   "North West AMERICA",
+   "N West AMERICA",
+   "NORTH WEST. AMERICA",
+   "N.W. America",
+   "N. W. America",
+   "North West America",
+   "N. West. America",
+   "N W C",
+   "N.W.C.",
+   "N.W. Coast",
+   "North West Coast",
+   "West America",
+   "West Coast"
+  ],
+  "modern": "Coast of south-east Alaska and British Columbia",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The trading coast, named on the cover and in the running heads. For the Rob Roy it ran from Chatham Strait in the north to Newettee at the north end of Vancouver Island; the writer usually calls it simply the Coast.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "sandwich-islands",
+  "type": "place",
+  "name": "Sandwich Islands",
+  "forms": [
+   "Sandwich Islands",
+   "Sandwich Island",
+   "Sandwich Isld",
+   "S Islands",
+   "Sd Islands",
+   "Sdch Isls"
+  ],
+  "modern": "Hawaiian Islands",
+  "lat": 20.8,
+  "lon": -157.0,
+  "approx": true,
+  "note": "Where the coasting vessels refitted and wintered. The Rob Roy called there in December 1821 and January 1822 on her way out and returned in the autumn of 1824; the writer left in the Mentor for Canton that December. He reckons 2,732 miles by log from the Coast.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "oahu",
+  "type": "place",
+  "name": "Woahoo",
+  "forms": [
+   "Woahoo",
+   "Wohahoo",
+   "Oahoo"
+  ],
+  "modern": "Oʻahu, Hawaiʻi",
+  "lat": 21.47,
+  "lon": -157.98,
+  "approx": false,
+  "note": "The island of the harbour of Honolulu, where the vessels lay, the King was found in December 1821, and the writer lists the shipping left there in 1821 and 1824.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "macao",
+  "type": "place",
+  "name": "Macoa",
+  "forms": [
+   "Macoa"
+  ],
+  "modern": "Macau, China",
+  "lat": 22.19,
+  "lon": 113.54,
+  "approx": false,
+  "note": "The captain and the writer landed there from the Mentor, paid the mandarins, called on Mr Sturgis and spent the night. Clark's news of 1822 has all English vessels ordered away after a frigate fired on the Chinese.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "columbia-river",
+  "type": "place",
+  "name": "Columbia River",
+  "forms": [
+   "Columbia River"
+  ],
+  "modern": "Columbia River, Oregon and Washington",
+  "lat": 46.25,
+  "lon": -124.05,
+  "approx": false,
+  "note": "The Houqua is reported to have reached the Islands from there in 1822.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "new-york",
+  "type": "place",
+  "name": "New York",
+  "forms": [
+   "N Y"
+  ],
+  "modern": "New York",
+  "lat": 40.71,
+  "lon": -74.01,
+  "approx": false,
+  "note": "Home port of the ship whose seaman was strangled at Canton in the affair Clark reported in December 1822.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "galapagos",
+  "type": "place",
+  "name": "Gallapagos Islands",
+  "forms": [
+   "Gallapagos Islands"
+  ],
+  "modern": "Galápagos Islands, Ecuador",
+  "lat": -0.6,
+  "lon": -90.5,
+  "approx": true,
+  "note": "Capt Chandler is said to have set some mutineers ashore there.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "central-wharf",
+  "type": "place",
+  "name": "Central Wharf",
+  "forms": [
+   "Central Whf"
+  ],
+  "modern": "Central Wharf, Boston",
+  "lat": 42.359,
+  "lon": -71.05,
+  "approx": false,
+  "note": "Address of Baker & Sargeant, owners of the Pearl. The number before it is not legible.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "new-discovered-islands",
+  "type": "place",
+  "name": "New discovered Islands",
+  "forms": [
+   "New discovered Islands"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Islands 'to the Southd off Woahoo' from which the San Martan sailed and was lost, in Clark's news of December 1822. Not identified.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "surat",
+  "type": "place",
+  "name": "Surat",
+  "forms": [
+   "Surat"
+  ],
+  "modern": "Surat, Gujarat, India",
+  "lat": 21.17,
+  "lon": 72.83,
+  "approx": false,
+  "note": "Named with Bombay in a memorandum of a hat bet with Capt Harris of the Lascar; the subject of the bet is not stated.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "bombay",
+  "type": "place",
+  "name": "Bombay",
+  "forms": [
+   "Bombay"
+  ],
+  "modern": "Mumbai, India",
+  "lat": 18.94,
+  "lon": 72.84,
+  "approx": false,
+  "note": "Named with Surat in a memorandum of a hat bet with Capt Harris of the Lascar.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "greenwich",
+  "type": "place",
+  "name": "Greenwich",
+  "forms": [
+   "Greenwch"
+  ],
+  "modern": "Greenwich, London",
+  "lat": 51.4769,
+  "lon": 0.0,
+  "approx": false,
+  "note": "Meridian of the time used in a longitude calculation at the end of the volume.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "southern-station",
+  "type": "place",
+  "name": "Southern Station",
+  "forms": [
+   "Southern Station"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "A cruising ground named in a pencil draft of instructions: no furs to be bought 'on the Southern Station', so as to annul the agreement with Capt Martain. The draft's first cruise runs from Skidegate to Kigarnee, so the southern station lay below that, probably Sebastiers and Newettee. Not further defined.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "queen-charlotte-islands",
+  "type": "place",
+  "name": "Queen Charlotts Island",
+  "forms": [
+   "Queens Charlottes Island",
+   "Queen Charlotts Island",
+   "Charlotts Isld",
+   "Charlotts Island",
+   "Queen C Isld",
+   "Q. C Islds",
+   "Charlotts Islands"
+  ],
+  "modern": "Haida Gwaii, British Columbia",
+  "lat": 53.25,
+  "lon": -132.25,
+  "approx": false,
+  "note": "The brig's landfall on the Coast on 24 February 1822, and the home of the Skidegate, Cumshewa, Masset and North Island Haida. The writer thought it the pleasantest part of the Coast and lower than the rest. The Rob Roy took her departure for the Sandwich Islands from its northern end on 10 October 1824.",
+  "sources": [
+   "https://apps.gov.bc.ca/pub/bcgnws/names/61561.html"
+  ],
+  "checked": true
+ },
+ {
+  "id": "north-island",
+  "type": "place",
+  "name": "North Island",
+  "forms": [
+   "North Island",
+   "North Isld",
+   "N Island",
+   "N. Isld",
+   "Nth Isld",
+   "point North",
+   "pt North",
+   "North point"
+  ],
+  "modern": "Langara Island, Haida Gwaii",
+  "lat": 54.2297,
+  "lon": -133.0178,
+  "approx": false,
+  "note": "Dixon's name for the island off the north-west corner of Haida Gwaii, and the traders' name for the Haida harbour there, in Cloak Bay and Parry Passage. The brig broke an anchor and nearly went ashore there on 19 March 1822. Idenso is its chief. 'Point North' is its northern end.",
+  "sources": [
+   "https://apps.gov.bc.ca/pub/bcgnws/names/35479.html"
+  ],
+  "checked": true,
+  "leaves": [
+   [
+    65,
+    160
+   ]
+  ]
+ },
+ {
+  "id": "masset",
+  "type": "place",
+  "name": "Massett",
+  "forms": [
+   "Massett",
+   "Masset",
+   "Measset"
+  ],
+  "modern": "Masset, Haida Gwaii",
+  "lat": 54.0111,
+  "lon": -132.1467,
+  "approx": false,
+  "note": "Haida harbour on the north coast of Graham Island. The brig lay 'in the river', that is Masset Harbour, on 10-14 March 1824, found few people and no skins, and had four narrow escapes beating out.",
+  "sources": [
+   "https://apps.gov.bc.ca/pub/bcgnws/names/35755.html"
+  ],
+  "checked": true
+ },
+ {
+  "id": "neacoon",
+  "type": "place",
+  "name": "Neacoon",
+  "forms": [
+   "Neacoon hill",
+   "Neacoon Hill",
+   "Neacoon"
+  ],
+  "modern": "Naikoon; the hill is probably Tow Hill, Haida Gwaii",
+  "lat": 54.0744,
+  "lon": -131.7986,
+  "approx": true,
+  "note": "The north-east corner of Graham Island (Haida Naikun, the long point). The brig hove to or ran 'under Neacoon' for canoes. Neacoon hill in line with Woody point gave the bearing of the rock off Point Rose, north by east by compass; Tow Hill lies on that line and is probably the hill.",
+  "sources": [
+   "https://apps.gov.bc.ca/pub/bcgnws/names/35294.html"
+  ],
+  "checked": false
+ },
+ {
+  "id": "point-rose",
+  "type": "place",
+  "name": "Point Rose",
+  "forms": [
+   "Point Rose",
+   "Point rose",
+   "point Rose",
+   "Pt Rose",
+   "pt Rose",
+   "pt rose"
+  ],
+  "modern": "Rose Point and Rose Spit, Haida Gwaii",
+  "lat": 54.1542,
+  "lon": -131.6661,
+  "approx": false,
+  "note": "The north-east point of Graham Island, rounded on nearly every passage between Skidegate, Tumgass and Kigarnee. The writer gives directions for rounding it by the lead and insists that 'the rock' or breaker five miles off it is a sand hill: the outer end of Rose Spit.",
+  "sources": [
+   "https://apps.gov.bc.ca/pub/bcgnws/names/37241.html",
+   "https://apps.gov.bc.ca/pub/bcgnws/names/37240.html"
+  ],
+  "checked": true
+ },
+ {
+  "id": "woody-point",
+  "type": "place",
+  "name": "Woody point",
+  "forms": [
+   "Woody point",
+   "Woody"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "In line with Neacoon hill it gave the bearing of the rock off Point Rose, which makes it the wooded end of Rose Point. In 1824 a Woody point bears west a few hours after the brig leaves Skidegate, so the name may also have been used for a point on the east coast of Graham Island. Not identified.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "cape-bald",
+  "type": "place",
+  "name": "Cape Bald",
+  "forms": [
+   "Cape Bald",
+   "cape Bald",
+   "Bold hill"
+  ],
+  "modern": "perhaps Cape Ball, Haida Gwaii",
+  "lat": 53.7094,
+  "lon": -131.875,
+  "approx": true,
+  "note": "A headland on the east coast of Graham Island between Skidegate and Point Rose, used for bearings; a canoe came off 'Bold hill' on the same stretch in July 1822 and fired a ball past the brig. Perhaps Cape Ball, the white cliff about half way along that shore, but the reading is doubtful in most places.",
+  "sources": [
+   "https://apps.gov.bc.ca/pub/bcgnws/names/28147.html"
+  ],
+  "checked": false
+ },
+ {
+  "id": "skidegate",
+  "type": "place",
+  "name": "Skitegates",
+  "forms": [
+   "Skitegates",
+   "Skidegatess",
+   "Skilegates",
+   "Skitegats",
+   "Skedegates",
+   "Skidegates",
+   "Skidegates.s",
+   "SKITEGATES,s",
+   "Skitigates"
+  ],
+  "modern": "Skidegate Inlet and Skidegate village, Haida Gwaii",
+  "lat": 53.2664,
+  "lon": -131.992,
+  "approx": false,
+  "note": "Haida harbour behind a long bar, entered by the lead; the anchorage was off the village in 10 to 14 fathoms. The brig lay here many times between July 1822 and September 1824 and bought potatoes as well as skins. The Lascar and Hamilton fought the people here in 1821. The writer also uses the name for the people and their chief.",
+  "sources": [
+   "https://apps.gov.bc.ca/pub/bcgnws/names/53254.html",
+   "https://apps.gov.bc.ca/pub/bcgnws/names/31132.html"
+  ],
+  "checked": true
+ },
+ {
+  "id": "haystack-island",
+  "type": "place",
+  "name": "Hay stack Island",
+  "forms": [
+   "Hay stack"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "A mark for entering Skidegate: with the Skitegates Islands bearing south half east and the Hay stack between them, a vessel goes in in 15 fathoms. One of the islets in Skidegate Inlet. Not identified.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "village-islands-skidegate",
+  "type": "place",
+  "name": "Village Islands",
+  "forms": [
+   "Village Islands"
+  ],
+  "modern": "probably Torrens Island and the islets off Skidegate village",
+  "lat": 53.2569,
+  "lon": -131.9772,
+  "approx": true,
+  "note": "Islands passed just before the Skidegate anchorage, where the wind usually failed. Probably Torrens Island and its neighbours, which lie off the village.",
+  "sources": [
+   "https://apps.gov.bc.ca/pub/bcgnws/names/31399.html"
+  ],
+  "checked": false
+ },
+ {
+  "id": "village-point-skidegate",
+  "type": "place",
+  "name": "Village Pt",
+  "forms": [
+   "Village Pt"
+  ],
+  "modern": "point at Skidegate village, Haida Gwaii",
+  "lat": 53.262,
+  "lon": -131.99,
+  "approx": true,
+  "note": "Point at Skidegate round which the Frederick was seen coming out on 3 September 1823. The point on which the village stood, or Image Point just south of it.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "custers-point",
+  "type": "place",
+  "name": "Custers point",
+  "forms": [
+   "Custers",
+   "Carlers"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Point inside the Skidegate bar, named in the sounding notes of December 1822; the brig touched the ground when nearly up with it in February 1824. Read once as Custers and once as Carlers. Not identified.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "cumshewa",
+  "type": "place",
+  "name": "Cumshewars",
+  "forms": [
+   "Cumshewars"
+  ],
+  "modern": "Cumshewa Inlet, Haida Gwaii",
+  "lat": 53.0425,
+  "lon": -131.7786,
+  "approx": false,
+  "note": "Haida harbour south of Skidegate, named for its chief. The brig anchored in the upper harbour in 13 fathoms on 21-22 July 1822; skins were offered at too high a price and new potatoes were bought.",
+  "sources": [
+   "https://apps.gov.bc.ca/pub/bcgnws/names/29720.html"
+  ],
+  "checked": true
+ },
+ {
+  "id": "hasser-island",
+  "type": "place",
+  "name": "Hasser Island",
+  "forms": [
+   "Hasser"
+  ],
+  "modern": "probably Hippa Island, Haida Gwaii",
+  "lat": 53.5336,
+  "lon": -132.9775,
+  "approx": true,
+  "note": "Bore true east fifteen miles at noon on 27 June 1823, in latitude 53° 26' N, as the Mentor ran down the west side of the Queen Charlotte Islands. Probably Dixon's Hippa Island, which lies six miles north of that latitude; the reading is doubtful.",
+  "sources": [
+   "https://apps.gov.bc.ca/pub/bcgnws/names/29327.html"
+  ],
+  "checked": false
+ },
+ {
+  "id": "cape-st-james",
+  "type": "place",
+  "name": "Cape St James",
+  "forms": [
+   "Cape St James"
+  ],
+  "modern": "Cape St. James, Haida Gwaii",
+  "lat": 51.935,
+  "lon": -131.0175,
+  "approx": false,
+  "note": "The southern point of the Queen Charlotte Islands, made by the Mentor on 28 June 1823 bearing north-north-west, fifty miles.",
+  "sources": [
+   "https://apps.gov.bc.ca/pub/bcgnws/names/31107.html"
+  ],
+  "checked": true
+ },
+ {
+  "id": "meeden-point",
+  "type": "place",
+  "name": "Meeden point",
+  "forms": [
+   "Meeden"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Bore east-north-east by compass from the Mentor's anchorage off North Island on 21 March 1823, which puts it on the north coast of Graham Island east of Langara Island. The reading is doubtful and could be Masden, a point towards Masset. Not identified.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "scotts-islands",
+  "type": "place",
+  "name": "Scotts Islands",
+  "forms": [
+   "Scotts Islands"
+  ],
+  "modern": "Scott Islands, British Columbia",
+  "lat": 50.8025,
+  "lon": -128.7794,
+  "approx": false,
+  "note": "Made on the morning of 29 June 1823 bearing east by north; the Mentor was abreast of the western island at noon.",
+  "sources": [
+   "https://apps.gov.bc.ca/pub/bcgnws/names/36181.html"
+  ],
+  "checked": true
+ },
+ {
+  "id": "cape-scott",
+  "type": "place",
+  "name": "Cape Scott",
+  "forms": [
+   "Cape Scott"
+  ],
+  "modern": "Cape Scott, Vancouver Island",
+  "lat": 50.7856,
+  "lon": -128.4297,
+  "approx": false,
+  "note": "The north-west point of Vancouver Island, made soon after noon on 29 June 1823 before the Mentor entered the sound for Newettee.",
+  "sources": [
+   "https://apps.gov.bc.ca/pub/bcgnws/names/40836.html"
+  ],
+  "checked": true
+ },
+ {
+  "id": "newettee",
+  "type": "place",
+  "name": "Newettee",
+  "forms": [
+   "Newettee"
+  ],
+  "modern": "Nahwitti, near Cape Sutil, Vancouver Island",
+  "lat": 50.875,
+  "lon": -128.02,
+  "approx": true,
+  "note": "The traders' harbour at the north end of Vancouver Island, in latitude 50° 53' by the journal. The Mentor crossed the bar in 7 and 10 fathoms and was towed to an anchorage in 30 fathoms; the Rob Roy lay there from July to 26 August 1823. Nahwitti was the Kwakwaka'wakw town at Cape Sutil; the anchorage was inside Nahwitti Bar, perhaps Shushartie Bay.",
+  "sources": [
+   "https://apps.gov.bc.ca/pub/bcgnws/names/30854.html",
+   "https://apps.gov.bc.ca/pub/bcgnws/names/24088.html",
+   "Wikipedia, 'Nahwitti (trading site)', citing Malloy, <i>\"Boston Men\" on the Northwest Coast</i> (1998), pp. 187, 194-195, and Gibson, <i>Otter Skins, Boston Ships, and China Goods</i>, p. 207"
+  ],
+  "checked": true
+ },
+ {
+  "id": "vancouver-island",
+  "type": "place",
+  "name": "Quadra & Vancouvers Island",
+  "forms": [
+   "Quadra",
+   "Vancouvers"
+  ],
+  "modern": "Vancouver Island, British Columbia",
+  "lat": 49.6333,
+  "lon": -125.7,
+  "approx": false,
+  "note": "Vancouver's name for the island, written under Newettee in the margin in 1823.",
+  "sources": [
+   "https://apps.gov.bc.ca/pub/bcgnws/names/24321.html"
+  ],
+  "checked": true
+ },
+ {
+  "id": "canal-de-principe",
+  "type": "place",
+  "name": "Canal de Principe",
+  "forms": [
+   "Canal de Principe",
+   "the Canal"
+  ],
+  "modern": "Principe Channel, British Columbia",
+  "lat": 53.62,
+  "lon": -130.35,
+  "approx": true,
+  "note": "The strait leading to Sebastiers, 'called on the Chart the Canal de Principe'. The brig always entered at its north-west mouth, between Cape Ibbetson and Bonilla Island, and ran east by compass up it. The mouth is the present Browning Entrance; the name now belongs to the channel between Banks Island and Pitt and McCauley Islands.",
+  "sources": [
+   "https://apps.gov.bc.ca/pub/bcgnws/names/30982.html"
+  ],
+  "checked": true
+ },
+ {
+  "id": "sebassa-harbour",
+  "type": "place",
+  "name": "Sebastiers",
+  "forms": [
+   "Sebastiers",
+   "Shebashers",
+   "Shebasties",
+   "Sebasties",
+   "Sebastiens",
+   "Shebasliers",
+   "Sebasliers",
+   "Shebasters",
+   "Shebastiers"
+  ],
+  "modern": "Sebassa's harbour, north end of Principe Channel, British Columbia",
+  "lat": 53.57,
+  "lon": -130.17,
+  "approx": true,
+  "note": "Harbour of Sebassa (Ts'ibasaa), chief of the Kitkatla Tsimshian, whose name the writer also uses for the man. It lay about two hours' sail inside the north-west mouth of the canal, with a north and a south shore, poor holding ground, and a sunken rock off the entrance. The brig called at least ten times from April 1822. Perhaps Port Canaveral; not identified more closely.",
+  "sources": [
+   "Journal bearings and latitudes (leaves cited in the index)"
+  ],
+  "checked": false
+ },
+ {
+  "id": "neys-harbour",
+  "type": "place",
+  "name": "Neys Harbour",
+  "forms": [
+   "Neys",
+   "Skegs"
+  ],
+  "modern": "",
+  "lat": 53.68,
+  "lon": -130.5,
+  "approx": true,
+  "note": "Harbour at the mouth of the Canal de Principe, with islands off it, to which Sebassa's people moved from their winter village about 1 March and where they were in autumn; the Sultan traded there in February 1823. 'Skegs Harbour', off which guns were fired in 1824, is probably the same name. Larsen Harbour on Banks Island and Kitkatla Inlet both fit. Not identified.",
+  "sources": [
+   "Journal bearings and latitudes (leaves cited in the index)"
+  ],
+  "checked": false
+ },
+ {
+  "id": "point-cosack",
+  "type": "place",
+  "name": "point Cosack",
+  "forms": [
+   "point Cosack"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "A point in Sebastiers harbour; the brig anchored too near it in July 1822 and warped over to the northern shore. Not identified.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "cape-ibbetson",
+  "type": "place",
+  "name": "Cape Ibbetson",
+  "forms": [
+   "Cape Ibbetson",
+   "Cape Ebertson",
+   "Point Ebertson",
+   "point Ebertson",
+   "point Ebbetson",
+   "pt Ebertson"
+  ],
+  "modern": "Ibbetson Point, Porcher Island, British Columbia",
+  "lat": 54.0436,
+  "lon": -130.7053,
+  "approx": false,
+  "note": "Vancouver's Cape Ibbetson, the northern point of the approach to the Canal de Principe. The brig was usually off it five or six hours after leaving Sebastiers, and plied between it and Bonilla Island to get into the canal.",
+  "sources": [
+   "https://apps.gov.bc.ca/pub/bcgnws/names/36315.html"
+  ],
+  "checked": true
+ },
+ {
+  "id": "bonilla-island",
+  "type": "place",
+  "name": "Bonilla Island",
+  "forms": [
+   "Bonilla Island",
+   "Island of Bonilla",
+   "Bonilla Isld",
+   "bonilla"
+  ],
+  "modern": "Bonilla Island, British Columbia",
+  "lat": 53.4875,
+  "lon": -130.61,
+  "approx": false,
+  "note": "Island off the north-west coast of Banks Island, the landmark for the mouth of the Canal de Principe; it bears north-east by east by compass from Skidegate. Probably also 'the Island off the Southern Enterance of the Canal'.",
+  "sources": [
+   "https://apps.gov.bc.ca/pub/bcgnws/names/28655.html"
+  ],
+  "checked": true
+ },
+ {
+  "id": "archipalago",
+  "type": "place",
+  "name": "Archipalago",
+  "forms": [
+   "Island of Archipalago",
+   "Archipalago point"
+  ],
+  "modern": "Vancouver's Prince of Wales's Archipelago and Pitt's Archipelago",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Two uses of Vancouver's chart names. The 'Island of Archipalago' beside Douglass (Forrester) Island is the outer coast of the Prince of Wales Archipelago, here Dall Island. 'Archipalago point', weathered at the mouth of the straits below Shebashers, is a point of Pitt's Archipelago at the entrance of the Canal de Principe.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "stephens-island",
+  "type": "place",
+  "name": "Stephens Island",
+  "forms": [
+   "Stephens Island",
+   "Stephens Isld"
+  ],
+  "modern": "Stephens Island, British Columbia",
+  "lat": 54.1578,
+  "lon": -130.7317,
+  "approx": false,
+  "note": "Island on the south side of Brown Passage. Two rocks lying north-north-west and south-south-east of each other off it were often taken for the one off Point Rose. The brig bought eight skins from Nass hunters off it in June 1822.",
+  "sources": [
+   "https://apps.gov.bc.ca/pub/bcgnws/names/37397.html"
+  ],
+  "checked": true
+ },
+ {
+  "id": "browns-passage",
+  "type": "place",
+  "name": "Browns Passage",
+  "forms": [
+   "Browns Passage",
+   "Browns passage"
+  ],
+  "modern": "Brown Passage, British Columbia",
+  "lat": 54.3236,
+  "lon": -130.8117,
+  "approx": false,
+  "note": "Passage into Chatham Sound between Stephens Island and the Dundas group; the flood sets strongly east through it. In February 1823 the brig found two uncharted breakers eight or nine miles south-west of it.",
+  "sources": [
+   "https://apps.gov.bc.ca/pub/bcgnws/names/36436.html"
+  ],
+  "checked": true
+ },
+ {
+  "id": "dundas-island",
+  "type": "place",
+  "name": "Dundas Island",
+  "forms": [
+   "Dundas Island",
+   "Dundas"
+  ],
+  "modern": "Dundas Island, British Columbia",
+  "lat": 54.5631,
+  "lon": -130.8728,
+  "approx": false,
+  "note": "Vancouver's name. The brig passed between it and Zayas Island at night in May 1822, leaving a rock in the passage to larboard, and thought the passage east of it dangerous in fog.",
+  "sources": [
+   "https://apps.gov.bc.ca/pub/bcgnws/names/40558.html"
+  ],
+  "checked": true
+ },
+ {
+  "id": "zayas-island",
+  "type": "place",
+  "name": "Isld Zeyas",
+  "forms": [
+   "Isld Zeyas",
+   "Isl de Zeyas",
+   "Isle Ewas",
+   "Isl Ewas",
+   "Esyas",
+   "Ezaas",
+   "Ezeas"
+  ],
+  "modern": "Zayas Island, British Columbia",
+  "lat": 54.6042,
+  "lon": -131.0767,
+  "approx": false,
+  "note": "Island west of Dundas Island, with a large rock and breaker a mile and a half off it. The brig stood off and on it before entering Clemel Cedee. The name is Caamaño's; the writer spells it several ways and most readings are doubtful.",
+  "sources": [
+   "https://apps.gov.bc.ca/pub/bcgnws/names/35634.html"
+  ],
+  "checked": true
+ },
+ {
+  "id": "chatham-sound",
+  "type": "place",
+  "name": "Chathams Sound",
+  "forms": [
+   "Chathams Sound"
+  ],
+  "modern": "Chatham Sound, British Columbia",
+  "lat": 54.375,
+  "lon": -130.5917,
+  "approx": false,
+  "note": "Margin heading over Pearl Harbour, March 1824.",
+  "sources": [
+   "https://apps.gov.bc.ca/pub/bcgnws/names/36511.html"
+  ],
+  "checked": true
+ },
+ {
+  "id": "pearl-harbour",
+  "type": "place",
+  "name": "Pearl Harbour",
+  "forms": [
+   "Pearl Harbour",
+   "Pearl, Harbour"
+  ],
+  "modern": "Pearl Harbour, near Lax Kw'alaams (Port Simpson), British Columbia",
+  "lat": 54.5067,
+  "lon": -130.4444,
+  "approx": false,
+  "note": "Harbour on the east side of Chatham Sound 'not far from the Winter residence of the Nass tribe'. Hundreds of canoes left Nass for it in May 1822; the Sultan struck a rock there and was surrounded. The brig lay there on 1-8 March 1824 in severe cold and bought 17 sea otter skins and about two hundred land furs.",
+  "sources": [
+   "https://apps.gov.bc.ca/pub/bcgnws/names/36952.html"
+  ],
+  "checked": true
+ },
+ {
+  "id": "lena-coons",
+  "type": "place",
+  "name": "Lenna Coons",
+  "forms": [
+   "Lenna Coons",
+   "Lena Coons"
+  ],
+  "modern": "perhaps the Tsimshian winter villages at Metlakatla Pass, British Columbia",
+  "lat": 54.337,
+  "lon": -130.445,
+  "approx": true,
+  "note": "Where the Nass tribe lived in winter: they left it at the end of February for Observatory Inlet, returned on 1 May and left again in June. About 400 canoes from it passed Pearl Harbour for Nass in March 1824. Perhaps the Coast Tsimshian winter villages at Metlakatla Pass, south of Pearl Harbour. Not identified.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "point-wales",
+  "type": "place",
+  "name": "Point Wales",
+  "forms": [
+   "Point Wales",
+   "point Wales",
+   "point wales",
+   "point Whaly"
+  ],
+  "modern": "Wales Point, Wales Island, British Columbia",
+  "lat": 54.7042,
+  "lon": -130.4778,
+  "approx": false,
+  "note": "Vancouver's name for the point at the mouth of the straits leading to Nass (Portland Inlet). A small harbour near it is good in a south-easter.",
+  "sources": [
+   "https://apps.gov.bc.ca/pub/bcgnws/names/35545.html"
+  ],
+  "checked": true
+ },
+ {
+  "id": "nass",
+  "type": "place",
+  "name": "Nass",
+  "forms": [
+   "Nass",
+   "Narse",
+   "Nasse"
+  ],
+  "modern": "mouth of the Nass River, British Columbia",
+  "lat": 54.97,
+  "lon": -129.93,
+  "approx": true,
+  "note": "The harbour at the head of 'the Straits' (Portland Inlet) where the Nass tribe gathered in spring; the brig lay there in March, April and May 1822 and saw at least 500 canoes. Mr Fox of the Hamilton was killed there while watering. The writer's Nass tribe are the Coast Tsimshian who came to the Nass fishery. Position approximate, at Nass Bay.",
+  "sources": [
+   "https://apps.gov.bc.ca/pub/bcgnws/names/27570.html"
+  ],
+  "checked": false
+ },
+ {
+  "id": "observatory-inlet",
+  "type": "place",
+  "name": "Observatory Inlet",
+  "forms": [
+   "observatory Inlet"
+  ],
+  "modern": "Observatory Inlet, British Columbia",
+  "lat": 55.2903,
+  "lon": -129.7831,
+  "approx": false,
+  "note": "Vancouver's name. The Nass tribe moved to a harbour in it at the end of February.",
+  "sources": [
+   "https://apps.gov.bc.ca/pub/bcgnws/names/36897.html"
+  ],
+  "checked": true
+ },
+ {
+  "id": "low-harbour",
+  "type": "place",
+  "name": "Low Harbour",
+  "forms": [
+   "Harbour (observatory Inlet)"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Harbour in Observatory Inlet to which the Nass tribe went from Lenna Coons at the end of February, returning on 1 May; the first word may be Low or Bow. The season is that of the eulachon fishery on the lower Nass, so it is probably at or near Nass Bay. Not identified.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "lynayen-lenor",
+  "type": "place",
+  "name": "Lynayen Lenor",
+  "forms": [
+   "Lenor"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Where the Nass tribe went from Lenna Coons in June. The reading is very uncertain. 'Lenor' recurs in 'Hows Lenox' and in a doubtful phrase at Pearl Harbour, and may be a native word and not a place. Not identified.",
+  "sources": [],
+  "checked": false,
+  "leaves": [
+   [
+    76,
+    76
+   ]
+  ]
+ },
+ {
+  "id": "cape-murry",
+  "type": "place",
+  "name": "Cape Murry",
+  "forms": [
+   "Cape Murry",
+   "cape Murry",
+   "Murry",
+   "murry"
+  ],
+  "modern": "probably Cape Chacon, Prince of Wales Island, Alaska",
+  "lat": 54.6922,
+  "lon": -132.0145,
+  "approx": true,
+  "note": "The cape the brig steered for from Point Rose, with breakers one to two miles off it; the mark for Clarence Strait and for the run west to Kigarnee, from which it could be seen. With the cape bearing south, north by compass led to Cocklanes. Every bearing fits Cape Chacon, the south point of Prince of Wales Island. The name is not Vancouver's.",
+  "sources": [
+   "https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/1420841",
+   "Journal bearings and latitudes (leaves cited in the index)"
+  ],
+  "checked": false
+ },
+ {
+  "id": "cape-northumberland",
+  "type": "place",
+  "name": "Cape Northumberland",
+  "forms": [
+   "Cape Northumberland",
+   "Cape Northumbaland"
+  ],
+  "modern": "Cape Northumberland, Duke Island, Alaska",
+  "lat": 54.8617,
+  "lon": -131.3431,
+  "approx": false,
+  "note": "Vancouver's name for the south point of Duke Island, made on the way to Tumgass and to Nass. A rock lies west of it, and the lone rock in the straits bears south by west from it.",
+  "sources": [
+   "https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/1420867"
+  ],
+  "checked": true
+ },
+ {
+  "id": "lone-rock-dixon",
+  "type": "place",
+  "name": "Lone rock (Clarence Straits)",
+  "forms": [
+   "the lone rock",
+   "the lone Rock",
+   "lone rock",
+   "lone Rock"
+  ],
+  "modern": "probably West Devil Rock, Dixon Entrance, Alaska",
+  "lat": 54.68,
+  "lon": -131.61,
+  "approx": true,
+  "note": "A rock high out of water at the entrance of Clarence Strait, bearing south by west by compass from Cape Northumberland, passed between Seal Rock and Cape Murry. Probably also 'the rock between Cape Murry and Cape Northumberland' of 1822. The bearing points to West Devil Rock.",
+  "sources": [
+   "Journal bearings and latitudes (leaves cited in the index)"
+  ],
+  "checked": false,
+  "leaves": [
+   [
+    123,
+    142
+   ],
+   [
+    151,
+    154
+   ]
+  ]
+ },
+ {
+  "id": "lone-rock-tamgas",
+  "type": "place",
+  "name": "Lone rock (Tumgass)",
+  "forms": [
+   "the lone rock",
+   "lone rock",
+   "the Rock in the passage"
+  ],
+  "modern": "rock in the entrance of Tamgas Harbor, Annette Island, Alaska",
+  "lat": 55.005,
+  "lon": -131.53,
+  "approx": true,
+  "note": "Rock in the entrance to Cocklanes, passed to the westward; a shoal with kelp runs off nearly half way across the passage a little west of it. A different 'lone rock' lies off the larboard point of Sebastiers.",
+  "sources": [
+   "Journal bearings and latitudes (leaves cited in the index)"
+  ],
+  "checked": false,
+  "leaves": [
+   [
+    96,
+    119
+   ],
+   [
+    146,
+    146
+   ]
+  ]
+ },
+ {
+  "id": "seal-rock",
+  "type": "place",
+  "name": "Seal Rock",
+  "forms": [
+   "Seal Rock",
+   "Seal rock",
+   "seal Rock"
+  ],
+  "modern": "perhaps Barren Island, south of Duke Island, Alaska",
+  "lat": 54.7431,
+  "lon": -131.3561,
+  "approx": true,
+  "note": "A rock between Dundas Island and Cape Northumberland, passed to the south on the runs from Point Percy to Clemel Ciedy and from Pearl Harbour towards Cape Murry, two hours before the lone rock; a patch of kelp a mile long lies near the track. Perhaps Barren Island or the Yellow Rocks. Not identified with certainty.",
+  "sources": [
+   "https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/1420241",
+   "Journal bearings and latitudes (leaves cited in the index)"
+  ],
+  "checked": false
+ },
+ {
+  "id": "point-percy",
+  "type": "place",
+  "name": "Point Percy",
+  "forms": [
+   "Point Percy",
+   "point Percy",
+   "point percy",
+   "point Percey",
+   "Pt Percy",
+   "pt Percy"
+  ],
+  "modern": "Point Percy, Percy Islands, Alaska",
+  "lat": 54.9467,
+  "lon": -131.6161,
+  "approx": false,
+  "note": "Vancouver's name for the western point of the Percy Islands, off Duke Island. It was the turning mark for Tumgass, passed on every arrival and departure; guns were fired off it to learn what vessels were inside.",
+  "sources": [
+   "https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/1424449"
+  ],
+  "checked": true
+ },
+ {
+  "id": "point-davison",
+  "type": "place",
+  "name": "Point Davison",
+  "forms": [
+   "point Davison",
+   "pt Davison",
+   "point Davidson"
+  ],
+  "modern": "Point Davison, Annette Island, Alaska",
+  "lat": 55.0044,
+  "lon": -131.6009,
+  "approx": false,
+  "note": "Vancouver's name for the south point of Annette Island, passed in entering Cocklanes; beyond it lay a rock always seen and a sunken rock a pistol shot south of it.",
+  "sources": [
+   "https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/1424359"
+  ],
+  "checked": true
+ },
+ {
+  "id": "cocklanes",
+  "type": "place",
+  "name": "Cocklanes",
+  "forms": [
+   "Cocklanes",
+   "Cacklanes",
+   "Cocklains"
+  ],
+  "modern": "outer part of Tamgas Harbor, Annette Island, Alaska",
+  "lat": 55.02,
+  "lon": -131.53,
+  "approx": true,
+  "note": "The outer harbour of Tumgass, named for a chief, and the writer's name for the Tongass Tlingit. Not a good harbour: anchorage in 13, 10 and 8 fathoms on the west side. The journal's latitude of 55° 03' N and the entrance past Point Davison fix it as the outer reach of Tamgas Harbor.",
+  "sources": [
+   "https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/1415177",
+   "Journal bearings and latitudes (leaves cited in the index)"
+  ],
+  "checked": true
+ },
+ {
+  "id": "tongass",
+  "type": "place",
+  "name": "Tumgass",
+  "forms": [
+   "Tumgass",
+   "Tamgass",
+   "TumGarse",
+   "Tumgarse",
+   "Tumgs"
+  ],
+  "modern": "Tamgas Harbor, Annette Island, Alaska",
+  "lat": 55.0453,
+  "lon": -131.5206,
+  "approx": false,
+  "note": "The brig's main harbour and winter quarters, a basin opening north out of Cocklanes, surrounded by high trees and safe in any wind. She lay there with up to five other vessels in 1822 and wintered there in 1822-23 and 1823-24. The traders' Tongass is Tamgas Harbor, named for the Tongass Tlingit, and not Tongass Island near Cape Fox.",
+  "sources": [
+   "https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/1415177",
+   "Wikipedia, 'Maritime fur trade' (trading sites, after Gibson, <i>Otter Skins, Boston Ships, and China Goods</i>)",
+   "Journal bearings and latitudes (leaves cited in the index)"
+  ],
+  "checked": true
+ },
+ {
+  "id": "clemencitty",
+  "type": "place",
+  "name": "Clemel Citty",
+  "forms": [
+   "Clemell Citty",
+   "Clemell City",
+   "Clemel Ceede",
+   "Clemel Ciedy",
+   "Clemel Cedee",
+   "Clemell",
+   "Cemell"
+  ],
+  "modern": "Port Tongass, Tongass Island, Alaska",
+  "lat": 54.7739,
+  "lon": -130.7272,
+  "approx": false,
+  "note": "Harbour with an outer and an inner anchorage at the mouth of the straits from Nass, six miles from Cape Fox, to which the Cocklane people moved from their winter village about 1 March. The traders' Clemencitty; the Russians called Port Tongass 'Tlehonsiti'. The brig lay there in May 1822 and April 1824.",
+  "sources": [
+   "https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/1424598",
+   "Wikipedia, 'Maritime fur trade' (trading sites)"
+  ],
+  "checked": true
+ },
+ {
+  "id": "cape-fox",
+  "type": "place",
+  "name": "Cape Fox",
+  "forms": [
+   "Cape Fox"
+  ],
+  "modern": "Cape Fox, Alaska",
+  "lat": 54.7706,
+  "lon": -130.8439,
+  "approx": false,
+  "note": "Vancouver's name. It bore north-north-west six miles as the brig ran for Clemel Ciedy on 29 February 1824.",
+  "sources": [
+   "https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/1420856"
+  ],
+  "checked": true
+ },
+ {
+  "id": "kaigani",
+  "type": "place",
+  "name": "Kigarnee",
+  "forms": [
+   "Kigarnee",
+   "Kigarny"
+  ],
+  "modern": "Kaigani, south-east Dall Island, Alaska",
+  "lat": 54.7583,
+  "lon": -132.7167,
+  "approx": false,
+  "note": "The Kaigani Haida trading place inside Cape Muzon, the first harbour the brig made on the Coast and one she returned to in every season; the writer joined the Mentor there in March 1823. He notes that Kigarnee proper is the summer village at the cape and the harbour is Tattas Key. He uses the name for the people too.",
+  "sources": [
+   "https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/1895000",
+   "Wikipedia, 'Kaigani (trading site)'"
+  ],
+  "checked": true
+ },
+ {
+  "id": "tattas-key",
+  "type": "place",
+  "name": "Tattas Key",
+  "forms": [
+   "Tattas Key",
+   "Tattas Kee",
+   "Tatters Key",
+   "Tattes Key",
+   "Tatter skie",
+   "Tattas",
+   "Tauls"
+  ],
+  "modern": "Datzkoo Harbor, Dall Island, Alaska",
+  "lat": 54.7439,
+  "lon": -132.7453,
+  "approx": false,
+  "note": "The anchorage at Kigarnee, in 7 to 10 fathoms on clay; the rocks on the larboard side are kept close aboard on entering. The traders' Taddiskey or Taddy's Cove is the southern of the Kaigani harbours, now Datzkoo Harbor. 'Tauls Cove' is probably the same name.",
+  "sources": [
+   "https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/1421360"
+  ],
+  "checked": true
+ },
+ {
+  "id": "washingtons-harbour",
+  "type": "place",
+  "name": "Washingtons Harbour",
+  "forms": [
+   "Washingtons Harbour"
+  ],
+  "modern": "probably South Kaigani Harbor, Dall Island, Alaska",
+  "lat": 54.757,
+  "lon": -132.725,
+  "approx": true,
+  "note": "Harbour north of Tauls Cove which the writer examined on 3 March 1822; its entrance would admit only one ship. Probably the next of the Kaigani harbours north of Datzkoo Harbor.",
+  "sources": [
+   "https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/1895000"
+  ],
+  "checked": false
+ },
+ {
+  "id": "cape-muzon",
+  "type": "place",
+  "name": "Cape De Muzon",
+  "forms": [
+   "Cape De Muzon",
+   "Cape de Muzon",
+   "cape de Muzon",
+   "Kigarnee point",
+   "Kigarnee pt"
+  ],
+  "modern": "Cape Muzon, Dall Island, Alaska",
+  "lat": 54.6678,
+  "lon": -132.6889,
+  "approx": false,
+  "note": "Caamaño's name for the south point of Dall Island. The writer equates it with 'Kigarnee point', the headland rounded to reach the harbour, and says the Kaigani summer village stood there. The Indians lit a fire on the point to answer the brig's gun in March 1824.",
+  "sources": [
+   "https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/1420865"
+  ],
+  "checked": true
+ },
+ {
+  "id": "citty-coon",
+  "type": "place",
+  "name": "Citty Coon",
+  "forms": [
+   "Citty Coon",
+   "City Coon"
+  ],
+  "modern": "",
+  "lat": 54.73,
+  "lon": -132.7,
+  "approx": true,
+  "note": "A mark inside Kigarnee bay, made two hours before anchoring in Tattas Key; the brig was once becalmed 'between Citty Coon & the point'. It lay between Kigarnee point and the harbour, about where Datzkoo Point is. The reading is doubtful. Not identified.",
+  "sources": [
+   "Journal bearings and latitudes (leaves cited in the index)"
+  ],
+  "checked": false
+ },
+ {
+  "id": "hoyeene",
+  "type": "place",
+  "name": "Hoyeene",
+  "forms": [
+   "Hoyeene"
+  ],
+  "modern": "perhaps Howkan, Long Island, Alaska",
+  "lat": 54.8711,
+  "lon": -132.8034,
+  "approx": true,
+  "note": "Where most of the Kigarnee tribe were in October 1823, 'a place about 10 miles from this'. The Haida town of Howkan lies at about that distance up Kaigani Strait, but the reading is doubtful.",
+  "sources": [
+   "https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/1422672"
+  ],
+  "checked": false
+ },
+ {
+  "id": "tucketsarn",
+  "type": "place",
+  "name": "Tucketsarn",
+  "forms": [
+   "Tuck-et-sarn",
+   "Tucketsarn"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Where the Kigarnee Indians had 'all' gone in March 1824, and where the Fredrick is said to have lain about a month in the winter of 1822-23. The ending is the Tlingit word for town, as in Casarn. Perhaps Tuxekan, the Henya town, but nothing in the text fixes it. Not identified.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "clickass",
+  "type": "place",
+  "name": "Clickass",
+  "forms": [
+   "Clickass",
+   "Clickarse"
+  ],
+  "modern": "Klakas Inlet and Klinkwan, Prince of Wales Island, Alaska",
+  "lat": 54.8903,
+  "lon": -132.3642,
+  "approx": true,
+  "note": "Canoes came in to Kigarnee from Clickass in October 1823 and from 'Clickarse sound' in March 1824. The name survives in Klakas Inlet, on Cordova Bay, where the Haida town of Klinkwan stood.",
+  "sources": [
+   "https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/1423106",
+   "https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/1423096"
+  ],
+  "checked": true
+ },
+ {
+  "id": "forrester-island",
+  "type": "place",
+  "name": "Forresters Island",
+  "forms": [
+   "Douglass or Forresters Island",
+   "Forresters Island",
+   "Forresters Isld",
+   "Forrester Isld",
+   "Douglass Island",
+   "Forresters"
+  ],
+  "modern": "Forrester Island, Alaska",
+  "lat": 54.8031,
+  "lon": -133.5272,
+  "approx": false,
+  "note": "Island off the west coast of Dall Island, a mark for vessels working north from Kigarnee. The writer calls it dangerous, with a strong tide and rocks a mile and a half off its west side; in November 1823 the tide set the brig thirty miles back to it in a gale.",
+  "sources": [
+   "https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/1422006"
+  ],
+  "checked": true
+ },
+ {
+  "id": "wolf-rock",
+  "type": "place",
+  "name": "Wolf Rock",
+  "forms": [
+   "Wolf Rock"
+  ],
+  "modern": "Wolf Rock, off Dall Island, Alaska",
+  "lat": 55.0208,
+  "lon": -133.4875,
+  "approx": false,
+  "note": "Vancouver's name; seen before dark on 14 April 1822 north of Forrester Island.",
+  "sources": [
+   "https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/1897337"
+  ],
+  "checked": true
+ },
+ {
+  "id": "cape-addington",
+  "type": "place",
+  "name": "Cape Addington",
+  "forms": [
+   "Cape Addington",
+   "cape Addington",
+   "Cape Add",
+   "cape Adding"
+  ],
+  "modern": "Cape Addington, Noyes Island, Alaska",
+  "lat": 55.4386,
+  "lon": -133.8217,
+  "approx": false,
+  "note": "Vancouver's name. The landfall for Henegar from the south; the writer sketched it from the Mentor in March 1823.",
+  "sources": [
+   "https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/1420835"
+  ],
+  "checked": true
+ },
+ {
+  "id": "henegar",
+  "type": "place",
+  "name": "Henegar",
+  "forms": [
+   "Henegar",
+   "Henigar"
+  ],
+  "modern": "Henya Tlingit harbour, probably Edna Bay, Kosciusko Island, Alaska",
+  "lat": 55.9467,
+  "lon": -133.6336,
+  "approx": true,
+  "note": "Harbour of the Henya Tlingit behind 'the Bluff', east of Warren Island, 'the Best Harbour I have seen'. The Mentor lay there four times in 1823 and the Rob Roy three times after. The observed latitude of 55° 57' N, the approach through the passage inside Warren Island and the bearings from Cape Addington point to Edna Bay; a second observation gave 56° 03'.",
+  "sources": [
+   "https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/1421657",
+   "Journal bearings and latitudes (leaves cited in the index)"
+  ],
+  "checked": false
+ },
+ {
+  "id": "elephant-island",
+  "type": "place",
+  "name": "Elephant Island",
+  "forms": [
+   "Elephant"
+  ],
+  "modern": "perhaps Whale Head Island, Alaska",
+  "lat": 55.8628,
+  "lon": -133.6803,
+  "approx": true,
+  "note": "Island outside Henegar. It bore south three miles as the Mentor beat out on 6 April 1823, and south 30° east six miles in the table of bearings from which a chart was made. Whale Head Island lies in that direction from Edna Bay. The reading is doubtful.",
+  "sources": [
+   "https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/1415701"
+  ],
+  "checked": false
+ },
+ {
+  "id": "clem-ack",
+  "type": "place",
+  "name": "Clem Ack",
+  "forms": [
+   "Clem Ack"
+  ],
+  "modern": "probably Klawock, Prince of Wales Island, Alaska",
+  "lat": 55.5522,
+  "lon": -133.0959,
+  "approx": true,
+  "note": "The Henegar tribe were 'all away down to Clem Ack' in November 1823. Probably Klawock, the Henya town south of Henegar.",
+  "sources": [
+   "https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/1423100"
+  ],
+  "checked": false
+ },
+ {
+  "id": "warrens-island",
+  "type": "place",
+  "name": "Warrens Island",
+  "forms": [
+   "Warrens Island",
+   "Warrins Island",
+   "Warrin Island",
+   "Warrens Isld",
+   "Warrins Isld",
+   "Warrin Isld",
+   "warrens Isld",
+   "Warrins"
+  ],
+  "modern": "Warren Island, Alaska",
+  "lat": 55.8928,
+  "lon": -133.8928,
+  "approx": false,
+  "note": "Vancouver's name. The island marks the entrance to Henegar; the passage between it and the main (Warren Channel) has a strong tide, and vessels are warned off its north-west point in light winds. Coo You lies west-north-west by compass from its north point.",
+  "sources": [
+   "https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/1415623"
+  ],
+  "checked": true
+ },
+ {
+  "id": "cape-pole",
+  "type": "place",
+  "name": "Cape Pole",
+  "forms": [
+   "Cape Pole"
+  ],
+  "modern": "Cape Pole, Kosciusko Island, Alaska",
+  "lat": 55.9533,
+  "lon": -133.8134,
+  "approx": false,
+  "note": "Vancouver's name for the point opposite Warren Island; the Owhyhee was between the two at daylight on 9 May 1823.",
+  "sources": [
+   "https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/1420869"
+  ],
+  "checked": true
+ },
+ {
+  "id": "coronation-island",
+  "type": "place",
+  "name": "Coronation Island",
+  "forms": [
+   "Corination Island",
+   "Coronation Isld",
+   "Corination Isld",
+   "Coronation"
+  ],
+  "modern": "Coronation Island, Alaska",
+  "lat": 55.8794,
+  "lon": -134.2461,
+  "approx": false,
+  "note": "Vancouver's name. Capt Harris found the passage between it and Cape Decision a good one; in August 1824 the brig took it for Cape Addington in fog and passed between it and the Hazy Islands.",
+  "sources": [
+   "https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/1421226"
+  ],
+  "checked": true
+ },
+ {
+  "id": "hazy-islands",
+  "type": "place",
+  "name": "Hazy Islands",
+  "forms": [
+   "Hazy Islands",
+   "Hazy Isles",
+   "Hazy Isld"
+  ],
+  "modern": "Hazy Islands, Alaska",
+  "lat": 55.8761,
+  "lon": -134.5922,
+  "approx": false,
+  "note": "Vancouver's name for the islets west of Coronation Island; the writer notes there are more of them than the charts show.",
+  "sources": [
+   "https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/1422500"
+  ],
+  "checked": true
+ },
+ {
+  "id": "cape-decision",
+  "type": "place",
+  "name": "Cape Decision",
+  "forms": [
+   "Cape Decision",
+   "Cape Descision"
+  ],
+  "modern": "Cape Decision, Kuiu Island, Alaska",
+  "lat": 56.0056,
+  "lon": -134.1325,
+  "approx": false,
+  "note": "Vancouver's name for the south point of Kuiu Island. The Lascar came between it and Coronation Island in April 1823.",
+  "sources": [
+   "https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/1420846"
+  ],
+  "checked": true
+ },
+ {
+  "id": "coo-you",
+  "type": "place",
+  "name": "Coo You",
+  "forms": [
+   "Coo You",
+   "Coo you",
+   "Coo.you",
+   "Cooyou",
+   "Cov you"
+  ],
+  "modern": "Kuiu Tlingit anchorage, probably Port McArthur, Kuiu Island, Alaska",
+  "lat": 56.0667,
+  "lon": -134.125,
+  "approx": true,
+  "note": "An open bay 'to the Westd of the West point of entrance to Aflecks Canal', with a village on a rocky point, where the Mentor traded in April and May 1823 and the Rob Roy bought about 310 skins in April-May 1824. The course from the north point of Warren Island, west-north-west by compass, leads to Port McArthur. The name is that of the Kuiu Tlingit.",
+  "sources": [
+   "https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/1895628",
+   "Journal bearings and latitudes (leaves cited in the index)"
+  ],
+  "checked": false
+ },
+ {
+  "id": "affleck-canal",
+  "type": "place",
+  "name": "Aflecks Canal",
+  "forms": [
+   "Aflecks Canal",
+   "Afflecks Canal"
+  ],
+  "modern": "Affleck Canal, Kuiu Island, Alaska",
+  "lat": 56.1,
+  "lon": -134.03,
+  "approx": true,
+  "note": "Vancouver's name for the inlet in the south end of Kuiu Island; Coo You lies just west of its entrance.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "point-st-albans",
+  "type": "place",
+  "name": "Point St Albans",
+  "forms": [
+   "Pt St Albans"
+  ],
+  "modern": "Point Saint Albans, Kuiu Island, Alaska",
+  "lat": 56.0825,
+  "lon": -133.97,
+  "approx": false,
+  "note": "Vancouver's name for the point between Affleck Canal and Sumner Strait. Cake is a little north of it.",
+  "sources": [
+   "https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/1424463"
+  ],
+  "checked": true
+ },
+ {
+  "id": "cake",
+  "type": "place",
+  "name": "Cake",
+  "forms": [
+   "Cake",
+   "Hows Lenox"
+  ],
+  "modern": "anchorage of the Kake Tlingit on the east shore of Kuiu Island, Alaska",
+  "lat": 56.19,
+  "lon": -133.96,
+  "approx": true,
+  "note": "'A place a little to the North of Pt St Albans', which the writer also calls Hows Lenox. The Mentor anchored there on 9 May 1823, found herself among rocks at low water and left a kedge and hawser behind. It is on the Sumner Strait shore of Kuiu Island, not at the present Kake. The name is that of the Kake Tlingit.",
+  "sources": [
+   "Journal bearings and latitudes (leaves cited in the index)"
+  ],
+  "checked": false
+ },
+ {
+  "id": "port-beauclerc",
+  "type": "place",
+  "name": "Port Beauclerc",
+  "forms": [
+   "Port Beauclerc"
+  ],
+  "modern": "Port Beauclerc, Kuiu Island, Alaska",
+  "lat": 56.3231,
+  "lon": -133.9439,
+  "approx": false,
+  "note": "Vancouver's name. The Mentor was abreast of it on 31 May 1823, working up the straits from Coo You.",
+  "sources": [
+   "https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/1424562"
+  ],
+  "checked": true
+ },
+ {
+  "id": "point-baker",
+  "type": "place",
+  "name": "Point Baker",
+  "forms": [
+   "Point Baker",
+   "point Baker",
+   "Pt Baker",
+   "pt Baker"
+  ],
+  "modern": "Point Baker, Prince of Wales Island, Alaska",
+  "lat": 56.3581,
+  "lon": -133.6242,
+  "approx": false,
+  "note": "Vancouver's name for the north-west point of Prince of Wales Island, where the straits turn east. A dangerous rock lies seven or eight miles south of it, three miles off the eastern shore.",
+  "sources": [
+   "https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/1424322"
+  ],
+  "checked": true
+ },
+ {
+  "id": "port-protection",
+  "type": "place",
+  "name": "Port Protection",
+  "forms": [
+   "Port Protection",
+   "Port protection"
+  ],
+  "modern": "Port Protection, Prince of Wales Island, Alaska",
+  "lat": 56.3283,
+  "lon": -133.627,
+  "approx": false,
+  "note": "Vancouver's harbour south of Point Baker; the Mentor was twice becalmed off it in 1823.",
+  "sources": [
+   "https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/1424590"
+  ],
+  "checked": true
+ },
+ {
+  "id": "point-barrie",
+  "type": "place",
+  "name": "Point Barrie",
+  "forms": [
+   "Pt Barrie"
+  ],
+  "modern": "Point Barrie, Kupreanof Island, Alaska",
+  "lat": 56.4397,
+  "lon": -133.6503,
+  "approx": false,
+  "note": "Vancouver's name; it bore west-north-west from the Mentor's anchorage of 18 April 1823.",
+  "sources": [
+   "https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/1424326"
+  ],
+  "checked": true
+ },
+ {
+  "id": "point-colpoys",
+  "type": "place",
+  "name": "Point Colpoys",
+  "forms": [
+   "Pt Colpoys",
+   "pt Colpoys",
+   "Colpoys"
+  ],
+  "modern": "Point Colpoys, Prince of Wales Island, Alaska",
+  "lat": 56.3353,
+  "lon": -133.1978,
+  "approx": false,
+  "note": "Vancouver's name for the point on the south shore of Sumner Strait, known by a rock a short distance off it. The Mentor's anchorage of April and May 1823 lay just west of it.",
+  "sources": [
+   "https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/1424348"
+  ],
+  "checked": true
+ },
+ {
+  "id": "mentors-harbour",
+  "type": "place",
+  "name": "Mentors Harbour",
+  "forms": [
+   "Mentors"
+  ],
+  "modern": "bay west of Point Colpoys, Prince of Wales Island, Alaska",
+  "lat": 56.333,
+  "lon": -133.22,
+  "approx": true,
+  "note": "The writer's name for the bay where the Mentor anchored on 19-26 April and 17-19 May 1823, in 13 or 14 fathoms with Point Colpoys bearing east-south-east three quarters of a mile. Shakes and the Stikine hunters came there to trade and 32 sea otter skins were bought on the second visit.",
+  "sources": [
+   "Journal bearings and latitudes (leaves cited in the index)"
+  ],
+  "checked": false,
+  "leaves": [
+   [
+    133,
+    133
+   ]
+  ]
+ },
+ {
+  "id": "point-mitchel",
+  "type": "place",
+  "name": "Point Mitchel",
+  "forms": [
+   "Point Mitchel",
+   "point Mitchel"
+  ],
+  "modern": "Mitchell Point, Kupreanof Island, Alaska",
+  "lat": 56.4503,
+  "lon": -133.2022,
+  "approx": false,
+  "note": "Vancouver's name. A sunken rock 'very much in the way' in the straits bears south by west half west by compass from the end of the small island beside it.",
+  "sources": [
+   "https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/1423747"
+  ],
+  "checked": true
+ },
+ {
+  "id": "point-st-johns",
+  "type": "place",
+  "name": "Point St Johns",
+  "forms": [
+   "point St Johns",
+   "Pt St Johns",
+   "pt St Johns",
+   "pt St John"
+  ],
+  "modern": "Point Saint John, Zarembo Island, Alaska",
+  "lat": 56.4242,
+  "lon": -133.0078,
+  "approx": false,
+  "note": "Vancouver's name for the north-west point of Zarembo Island, at what the writer calls the northern entrance of Clarence Strait. A rock lies half a mile off it, and east of it two or three small islands shelter an anchorage in 14 fathoms.",
+  "sources": [
+   "https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/1424466"
+  ],
+  "checked": true
+ },
+ {
+  "id": "point-howe",
+  "type": "place",
+  "name": "Point Howe",
+  "forms": [
+   "pt Howe"
+  ],
+  "modern": "Point Howe, Mitkof Island, Alaska",
+  "lat": 56.4961,
+  "lon": -132.8161,
+  "approx": false,
+  "note": "Vancouver's name. A long low island lies east of it, used for the bearing of a sunken rock; the Owhyhee anchored inside a small island there on 2 June 1823.",
+  "sources": [
+   "https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/1424403"
+  ],
+  "checked": true
+ },
+ {
+  "id": "point-craig",
+  "type": "place",
+  "name": "Point Craig",
+  "forms": [
+   "point Craig",
+   "pt Craig"
+  ],
+  "modern": "Craig Point, Zarembo Island, Alaska",
+  "lat": 56.4567,
+  "lon": -132.7322,
+  "approx": false,
+  "note": "Vancouver's name for the north-east point of Zarembo Island, with a small island off it, doubled on the way to and from Point Highfield.",
+  "sources": [
+   "https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/1421261"
+  ],
+  "checked": true
+ },
+ {
+  "id": "point-highfield",
+  "type": "place",
+  "name": "Point Highfield",
+  "forms": [
+   "point Highfield"
+  ],
+  "modern": "Point Highfield, Wrangell Island, Alaska",
+  "lat": 56.4869,
+  "lon": -132.385,
+  "approx": false,
+  "note": "Vancouver's name for the north point of Wrangell Island. The Mentor anchored in 17 fathoms between a small island and the point, which bore south three hawsers' length: the Stickene anchorage.",
+  "sources": [
+   "https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/1424396"
+  ],
+  "checked": true
+ },
+ {
+  "id": "stikine",
+  "type": "place",
+  "name": "Stickene",
+  "forms": [
+   "Stickene"
+  ],
+  "modern": "Stikine Tlingit anchorage by Point Highfield, Wrangell, Alaska",
+  "lat": 56.487,
+  "lon": -132.39,
+  "approx": true,
+  "note": "The trading place of Shakes's people near the mouth of the Stikine. The Rob Roy lay there with the Hamilton on 8-14 June 1822 and again in June 1824, the Mentor and Owhyhee in June 1823; the tides ran 'tremendously'. The writer notes the passage to it through Vancouver's island and a south-western passage Vancouver did not explore. Also the name of the people.",
+  "sources": [
+   "https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/1424396",
+   "Journal bearings and latitudes (leaves cited in the index)"
+  ],
+  "checked": true
+ },
+ {
+  "id": "point-harrington",
+  "type": "place",
+  "name": "Point Harrington",
+  "forms": [
+   "Pt Herrington"
+  ],
+  "modern": "Point Harrington, Etolin Island, Alaska",
+  "lat": 56.17,
+  "lon": -132.7253,
+  "approx": false,
+  "note": "Vancouver's name. It bore east-south-east five miles on 28 June 1824 as the brig worked down from Stickene by the south-western passage.",
+  "sources": [
+   "https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/1424389"
+  ],
+  "checked": true
+ },
+ {
+  "id": "clarence-strait",
+  "type": "place",
+  "name": "Duke of Clarences Straits",
+  "forms": [
+   "Duke of Clarences Straits",
+   "Clarences Straits",
+   "Clarances Straits",
+   "C Straits",
+   "Duke of Clarances"
+  ],
+  "modern": "Clarence Strait, with Sumner Strait, Alaska",
+  "lat": 55.6,
+  "lon": -132.3,
+  "approx": true,
+  "note": "Vancouver's name. The writer extends it to the whole passage from Dixon Entrance up to Point Baker and round to Stickene, so that his 'Clarences Straits' between Coo You and Point Highfield are the present Sumner Strait.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "point-onslow",
+  "type": "place",
+  "name": "Point Onslow",
+  "forms": [
+   "Point Onslow"
+  ],
+  "modern": "Onslow Point, Onslow Island, Alaska",
+  "lat": 55.84,
+  "lon": -132.3097,
+  "approx": false,
+  "note": "Vancouver's name. The brig was off it on 8 June 1822, near a harbour that Capt Hale of the brig Ann once ran into in a gale, marked by a trimmed tree on its north-west point.",
+  "sources": [
+   "https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/1424080"
+  ],
+  "checked": true
+ },
+ {
+  "id": "five-fathom-hole",
+  "type": "place",
+  "name": "5 fathom Hole",
+  "forms": [
+   "5 fathom Hole"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Anchorage in Clarence Strait where the brig rode out a gale on 1-8 July 1824, some hours' run above a position ten miles north of Point Grindall. The entrance is between two ledges a cable apart; inside there are 14 fathoms. Not identified.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "point-grindall",
+  "type": "place",
+  "name": "Point Grindal",
+  "forms": [
+   "Point Grindal",
+   "Point Grindle",
+   "Pt Grindal",
+   "pt Grindal",
+   "pt Grindall"
+  ],
+  "modern": "Grindall Point, Kasaan Peninsula, Alaska",
+  "lat": 55.4561,
+  "lon": -132.1584,
+  "approx": false,
+  "note": "Vancouver's name for the point at the north side of the entrance to Casarn.",
+  "sources": [
+   "https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/1422340"
+  ],
+  "checked": true
+ },
+ {
+  "id": "hog-island",
+  "type": "place",
+  "name": "Hog Island",
+  "forms": [],
+  "modern": "probably Grindall Island, Alaska",
+  "lat": 55.4439,
+  "lon": -132.1289,
+  "approx": true,
+  "note": "Island in the approach to Casarn. In February 1824 the brig went up between it and Point Grindal and came out south of it; the Indians reported rocks to the south and west. Probably Grindall Island. The name is a doubtful reading throughout. No clean spelling survives to link.",
+  "sources": [
+   "https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/1422338"
+  ],
+  "checked": false
+ },
+ {
+  "id": "casarn",
+  "type": "place",
+  "name": "Casarn",
+  "forms": [
+   "Casarn",
+   "Casarne"
+  ],
+  "modern": "Old Kasaan, Skowl Arm, Prince of Wales Island, Alaska",
+  "lat": 55.4333,
+  "lon": -132.3834,
+  "approx": false,
+  "note": "Kaigani Haida town. Part of the Kigarnee tribe was there in 1823, and Lemor, their principal chief, died there early in 1824. The brig anchored near it in Tarkine in February 1824 and found the people 'the hardest fellows to deal with I ever saw'.",
+  "sources": [
+   "https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/1896044"
+  ],
+  "checked": true
+ },
+ {
+  "id": "tarkine",
+  "type": "place",
+  "name": "Tarkine",
+  "forms": [
+   "Tarkine"
+  ],
+  "modern": "",
+  "lat": 55.41,
+  "lon": -132.43,
+  "approx": true,
+  "note": "Harbour where the brig lay on 19-23 February 1824, in 18 fathoms close inshore. It bore about west from Casarn village, with the land of Point Grindal north-east by compass, and was entered between two islands; a very small island to the south-west had old forts on it. An arm of Skowl Arm west of Old Kasaan. Not identified.",
+  "sources": [
+   "Journal bearings and latitudes (leaves cited in the index)"
+  ],
+  "checked": false
+ },
+ {
+  "id": "chucknahoo",
+  "type": "place",
+  "name": "Chucknahoo",
+  "forms": [
+   "Chuck,na,hoo",
+   "Char,sena",
+   "Chucknahoo",
+   "Chucknehoo",
+   "Chasena"
+  ],
+  "modern": "Chasina Point and Chasina Anchorage, Prince of Wales Island, Alaska",
+  "lat": 55.2783,
+  "lon": -132.0239,
+  "approx": false,
+  "note": "A point, a village island and a small cove on the west side of Clarence Strait, 'Called by the Indians Char,sena'; its people are 'of the same stamp' as the Kigarnee. The brig lay in the cove on 16-19 February and 9-13 July 1824, 'a little dirty place'. The point is known by a tree trimmed like an umbrella.",
+  "sources": [
+   "https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/1420993",
+   "https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/1420991"
+  ],
+  "checked": true
+ },
+ {
+  "id": "chatham-strait",
+  "type": "place",
+  "name": "Chatham Straits",
+  "forms": [
+   "Chatham Straits",
+   "Chatham straits"
+  ],
+  "modern": "Chatham Strait, Alaska",
+  "lat": 57.0,
+  "lon": -134.55,
+  "approx": true,
+  "note": "Vancouver's name. The brig beat up it in March and April 1822 on the owners' orders to join the Lascar, which the writer reckoned cost thirty or forty skins, and went up again in August 1824.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "cape-ommaney",
+  "type": "place",
+  "name": "Cape Ommany",
+  "forms": [
+   "Cape Ommany"
+  ],
+  "modern": "Cape Ommaney, Baranof Island, Alaska",
+  "lat": 56.1672,
+  "lon": -134.6695,
+  "approx": false,
+  "note": "Vancouver's name for the south point of Baranof Island, at the entrance of Chatham Strait.",
+  "sources": [
+   "https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/1420868"
+  ],
+  "checked": true
+ },
+ {
+  "id": "port-conclusion",
+  "type": "place",
+  "name": "Port Conclusion",
+  "forms": [
+   "Port Conclusion",
+   "port Conclusion"
+  ],
+  "modern": "Port Conclusion, Baranof Island, Alaska",
+  "lat": 56.26,
+  "lon": -134.66,
+  "approx": true,
+  "note": "'A harbour Called by Vancouver port Conclusion', where the brig anchored on 27-29 March 1822 within pistol shot of the shore in 25 fathoms, among mountains about 2,000 feet high, and took in wood and water. No Indians were there.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "ellicanoo",
+  "type": "place",
+  "name": "Ellicanoo",
+  "forms": [
+   "Ellicanoo",
+   "Clacanoo"
+  ],
+  "modern": "harbour on the west coast of Kuiu Island near Point Ellis, Alaska",
+  "lat": 56.56,
+  "lon": -134.3,
+  "approx": true,
+  "note": "Harbour of a Kuiu Island tribe, steered for north-east by east from Port Conclusion, with a bar off a small island at the entrance. The brig lay there on 29 March-4 April 1822 and 17-27 August 1824, when she anchored soon after reaching Point Ellis. It is in Tebenkof Bay or the Bay of Pillars. Not identified more closely.",
+  "sources": [
+   "https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/1424366",
+   "Journal bearings and latitudes (leaves cited in the index)"
+  ],
+  "checked": false
+ },
+ {
+  "id": "point-ellis",
+  "type": "place",
+  "name": "Point Ellis",
+  "forms": [
+   "Pt Ellis"
+  ],
+  "modern": "Point Ellis, Kuiu Island, Alaska",
+  "lat": 56.5628,
+  "lon": -134.3181,
+  "approx": false,
+  "note": "Vancouver's name. A breeze carried the brig up to it on 17 August 1824, just before she anchored at Clacanoo.",
+  "sources": [
+   "https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/1424366"
+  ],
+  "checked": true
+ },
+ {
+  "id": "point-gardner",
+  "type": "place",
+  "name": "Point Gardner",
+  "forms": [
+   "point Gardner"
+  ],
+  "modern": "Point Gardner, Admiralty Island, Alaska",
+  "lat": 57.0189,
+  "lon": -134.6134,
+  "approx": false,
+  "note": "Vancouver's name for the south point of Admiralty Island; fires were seen on shore there on 7 April 1822.",
+  "sources": [
+   "https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/1424380"
+  ],
+  "checked": true
+ },
+ {
+  "id": "prince-fredericks-sound",
+  "type": "place",
+  "name": "Prince Fredericks Sound",
+  "forms": [
+   "Prince Fredericks Sound"
+  ],
+  "modern": "Frederick Sound, Alaska",
+  "lat": 57.05,
+  "lon": -134.0,
+  "approx": true,
+  "note": "Vancouver's name. The Lascar bore away for it on 13 April 1822.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "hudson-hoo",
+  "type": "place",
+  "name": "Hoodson Hoo",
+  "forms": [
+   "Hudson Hoo",
+   "Hoodson Hoo",
+   "Hoods, now, Hoo",
+   "Hoodson hoo"
+  ],
+  "modern": "Kootznahoo (Angoon), Admiralty Island, Alaska",
+  "lat": 57.4819,
+  "lon": -134.5931,
+  "approx": true,
+  "note": "Harbour of the Hutsnuwu Tlingit on the west side of Admiralty Island, where the brig joined the Lascar on 9-13 April 1822 and agreed to divide skins with her. In August 1824 a canoe reported the people all gone to Norfolk Sound. The name survives in Kootznahoo Inlet at Angoon.",
+  "sources": [
+   "https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/1423148",
+   "https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/1423147"
+  ],
+  "checked": true
+ },
+ {
+  "id": "norfolk-sound",
+  "type": "place",
+  "name": "Norfolk Sound",
+  "forms": [
+   "Norfolk Sound",
+   "Norfork Sound",
+   "Norfork sound",
+   "N Sound"
+  ],
+  "modern": "Sitka Sound, Alaska",
+  "lat": 57.0,
+  "lon": -135.5,
+  "approx": true,
+  "note": "The traders' name for Sitka Sound, seat of the Russian settlement. Clark came from there in December 1822 with news of the Arab and Pearl; vessels sold part of their cargo there, and the Hoodson Hoo people took their skins there in 1824.",
+  "sources": [],
+  "checked": false
+ }
+]

@@ -1,0 +1,76 @@
+{
+  "leaf": 129,
+  "kind": "journal",
+  "running_head": "Journal on board the Ship Mentor on the",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "April 7th",
+      "date_iso": "1823-04-07",
+      "place_ms": "Coo You\nEntrance to\nAflecks Canal\n~~Latt~~\nDuke of\nClarences\nStraits",
+      "text": "Morning commences with moderate brezes from the Westd\nCape Addington South during the forenoon plying with long\nboards to weather Warrin Island at 12 weathered it and ~~bo~~\n& stood up for the Straits. at 4 fresh brezes from the S W. at 1/2 past\n5 Came to Anchor in Coo.you. a few natives came off but too late\nfor trade. ends a very thick snow storm\nIn passing between Warrins & Corination Isld kept ~~[illegible]~~ to this Harbour or\nBay keep Warrins best a board as we run into kelp & a ~~great~~ quantity\nof it This place cannot be called\na harbour as it is only a bay that makes in to the Westd of the\nWest~~ern~~ point of entrance to Aflecks Canal.",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "8 & 9",
+      "date_iso": "1823-04-08",
+      "place_ms": "Coo You",
+      "text": "These two days past have been pleasant the 9 a few natives\non board and a little trade.",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "10 & 11",
+      "date_iso": "1823-04-10",
+      "place_ms": "Coo You",
+      "text": "The two past two days have been remarkably pleasant\nit for the N.W.C. & a ~~little~~ trade sent off Coywett[?] to Clak anoo[?]\nto night arrived a Henegar Canoe heard news to day that astonished\nme of Mr — —",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "12 & 13",
+      "date_iso": "1823-04-12",
+      "place_ms": "Coo You",
+      "text": "The 12 very pleasant the 13 Commences & continues the\nsame at 4 PM[?] arrived the Brig Lascar Capt Harris\nfrom Clecanoo[?] this morning she came between Cape Descision\n& Corination Island ~~but~~ litle trade to day & all the Skins\nwe buy are just Killed + the passage between Corination Isld & Cape — is a\ngood one (Harris)",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "14 to 17",
+      "date_iso": "1823-04-14",
+      "place_ms": "Coo You",
+      "text": "14 15 & 16 have been remarkably pleasant & warm but little\ntrade with the natives & delivering goods to the Lascar\non the morning of the 17 at 5 AM[?] got under way in Co with\nthe Lascar ^Wind at NW^ & proceeded out of the Harbour after clearing\nthe passage the Latter bore away for Corination Isld continues\nthrough the forenoon light brezes from the N.W. plying\nwith short tacks up the Straits at 1 Light brezes from the\nSouth which soon chang to N W & ends the same\nat 8 pt Baker North Dis 8 M wind at North a good many\nhunters along side but not much trade. & do not appear to have\nmany skins",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "18",
+      "date_iso": "1823-04-18",
+      "place_ms": "",
+      "margin": "& I see[?] there is a\nCoolesh[?] water\nto the South",
+      "text": "^Morning^ Commences with light brezes from the N W & N\nall night plying with short tacks up the Straits at 7 AM[?]\nabrest of Port protection & at 11 nearly calm and a very\nstrong tide setting ^us^ to Leaward at 1 PM[?] Light airs from\nthe S.W. weathered pt Baker ~~at~~ & continued our course\nto the East at 6 PM[?] calm (pt Baker dis about 7 Miles)\n& abrest of a g. cove which I went & sounded & found it\na very good harbour out boats & towed it in & anchored in\n8 fms good bottom particulars hereafter. during the day\na number of natives along side but no trade ends\ncalm & pleasant ~~[illegible]~~ Great tie[?] came along side at dark",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "Year (1823) is taken from the running head of the facing leaf 0130. The writer's AM/PM abbreviations are a ligature that looks like 'O6' and are read from context. Native names 'Coywett', 'Clak anoo' / 'Clecanoo' and 'Henegar' are doubtful letter by letter. The name after 'Mr' in the 10 & 11 entry is deliberately left as dashes. Final words of the 18th ('Great tie came along side at dark') and the left-margin note beside the 18th are small and doubtful. One struck word in the 7th entry is unreadable.",
+  "summary": "The ship Mentor anchors at Coo You, a bay at the western entrance of Affleck's Canal, on April 7 and trades a little with natives. The brig Lascar, Capt Harris, arrives on the 13th from Clecanoo; goods are delivered to her, both sail on the 17th, and the Mentor works up the straits past Port Protection and Point Baker to anchor in a cove on the 18th."
+}

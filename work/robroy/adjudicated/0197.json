@@ -1,0 +1,30 @@
+[
+ {
+  "first": "Hougt",
+  "second": "Hough",
+  "correct": "Hough",
+  "verdict": "second",
+  "note": "last letter is an h like the one ending 'weigh' two lines up; doubtful"
+ },
+ {
+  "first": "East",
+  "second": "Eastd",
+  "correct": "Eastd",
+  "verdict": "second",
+  "note": "superscript d present"
+ },
+ {
+  "first": "Centre",
+  "second": "Center",
+  "correct": "Center",
+  "verdict": "second",
+  "note": "t followed by -er"
+ },
+ {
+  "first": "mils",
+  "second": "mls",
+  "correct": "mils",
+  "verdict": "first",
+  "note": "dotted i between m and l"
+ }
+]

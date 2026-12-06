@@ -1,0 +1,51 @@
+{
+  "leaf": 58,
+  "kind": "sea-log",
+  "running_head": "Islands to the Coast of North West America",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "Saturday Feby 2d 1822",
+      "date_iso": "1822-02-02",
+      "place_ms": "",
+      "courses": ["N E by N", "N E by E ½ E", "N E by E", "E N E", "N E", "N E by E", "N E by E"],
+      "winds": ["W N W", "N N W", "North", "N N W"],
+      "margin": "84[?] [pencil, foot of the Courses column]",
+      "text": "Commences with light breezes & heavy showers of rain\nAt 5 Squally took in the F & M Top Gallant Sails\nAt 8 P M Single reef the top Sails and took in\nthe Spencer At ½ past 8 P M Double reef the\nTop Sails ~~and took in the Spencer~~ took in the\nJib & Reefd Trysail & furld the Main Sail\nHard gales & heavy showers of rain At 3 A M reef\nthe F Sail and took in F Top Sail At 6 A M\nMore Moderate made sail as required\n171 ds Out\nLat 25.45",
+      "lat_ms": "Lat 25.45",
+      "lon_ms": "",
+      "lat": 25.75,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Sunday Feby 3d 1822",
+      "date_iso": "1822-02-03",
+      "place_ms": "",
+      "courses": ["N E by E", "N E", "N E ½ E[?]", "N E by N", "N N E ½ E"],
+      "winds": ["N N W", "N W by N", "N W", "N N W"],
+      "margin": "102 [illegible] [pencil, foot of the Courses and Winds columns]",
+      "text": "Commences with a strong breeze under Single\nReefd Top Sails & Courses\nAt 7 P M Took in the Spencer\nAt 11 P M heavy squall of rain took in the ~~Spencer~~ Jib\nand Trysail ½ past 11 Sett[?] the Trysail\nDay light heavy squall of rain At 9 Close reef the Top\nsails Ends with a strong breeze and a heavy swell from\nthe Westward\n172 Days from Boston\nLat 26.29",
+      "lat_ms": "Lat 26.29",
+      "lon_ms": "",
+      "lat": 26.483,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Monday Feby 4th 1822",
+      "date_iso": "1822-02-04",
+      "place_ms": "",
+      "courses": ["N N E ½ E", "N E by E", "N E", "N E ½ E"],
+      "winds": ["N W", "N W by N"],
+      "margin": "91 [pencil, foot of the Courses column]",
+      "text": "Begins with a fresh Gale from the N W and\na very heavy sea under Close reefd Top Sails\nreefd Fore Sail & Reefd Trysail\nAt 7 Let out reefs\nMidnight Clear with a fresh Breeze\nAt 3 A M Close reefd Top Sails & fore Sail\nAt 6 Double reefd the Trysail\nEnds with a strong Gale & Clear\nLat Obs 27 01 N\n173 ds Out",
+      "lat_ms": "Lat Obs 27 01 N",
+      "lon_ms": "",
+      "lat": 27.017,
+      "lon": null
+    }
+  ],
+  "uncertain": "Third course on Feb 3 could be 'N E ½ E' or 'N E ½ N'. 'Sett' on Feb 3 is overwritten. Pencil figures at the foot of the course columns (84?, 102 with two unread words circled, 91) look like later day's-run totals. 'Midnight' on Feb 4 has a ruled line through it; read as not struck. No longitudes on this page.",
+  "summary": "2 to 4 February 1822, Rob Roy standing north-east from the Sandwich Islands toward the Northwest Coast in hard north-westerly gales and rain squalls, reefing and taking in sail; latitude 25.45 to 27.01 N, 171 to 173 days out from Boston."
+}

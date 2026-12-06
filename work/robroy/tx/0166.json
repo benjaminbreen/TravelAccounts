@@ -1,0 +1,37 @@
+{
+  "leaf": 166,
+  "kind": "sea-log",
+  "running_head": "to the Sandwich Islands",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "Friday Oct 15th 1824",
+      "date_iso": "1824-10-15",
+      "place_ms": "",
+      "courses": ["E by N", "East", "W by S", "S E by S", "S E", "S S E", "S E by S"],
+      "winds": [],
+      "margin": "Close hauled | 62",
+      "text": "Begins a strong breese & squally at 1/2 past 2 stiff\nbreeses & cloudy furld T. G. Sails & sent down Royal\nyards\nAt 4 P.M close reef the Topsails Double Reefd the\nTrysail, & reefd the F. Sail furld Gib &c\nSent down Top Gallant yards\n1/2 past 4 Wore ship to the Westward\nAt 9 Wore to the Eastward. & took in\nthe Fore top sail ^a^ heavy gale & sea\nAt 2 more moderate Set F. Top Sail\nAt 5 turned out all reefs\nEnds a strong breese & something of a sea\nthe old man cracking on her\n     2 pts Var          Obs Latt 49.12 N\n                               135.40",
+      "lat_ms": "Obs Latt 49.12 N",
+      "lon_ms": "135.40",
+      "lat": 49.2,
+      "lon": -135.6667
+    },
+    {
+      "continued": false,
+      "date_ms": "Saturday October 16th 1824",
+      "date_iso": "1824-10-16",
+      "place_ms": "",
+      "courses": ["S E", "S S E", "S E by S", "~~S E by S[?]~~", "S S E", "S E", "E S E", "E by S 1/2 S"],
+      "winds": ["S W"],
+      "margin": "1 pt L. way | Close hauled | 128",
+      "text": "Commences with the _infernal_ S W Wind & squally\na strong breese & heavy swell\nunder a heavy press of sail & carrying away all\nour old running Rigging\n\nAt 6 P M squally & lightning in the S W\n\nAt 6[?] furld the Main sail\n\nmidnight more moderate\n\nEnds strong breeses & squally\n                         Obs Latt 47.17\n     2 pts                    133.52 Long",
+      "lat_ms": "Obs Latt 47.17",
+      "lon_ms": "133.52 Long",
+      "lat": 47.2833,
+      "lon": -133.8667
+    }
+  ],
+  "uncertain": "'Close hauled' is written sideways up the winds column for both days, in pencil or faint ink. '1 pt L. way' (leeway) is written at the top of the winds column on the 16th. The fourth course on the 16th is overwritten or struck and hard to read. 'At 6 furld the Main sail': the hour could be 6 or 8. Longitude on the 15th is written without a label under the latitude. Pencil day's-run figures 62 and 128 under the courses. The wind 'S W' on the 16th with south-easterly courses is as written.",
+  "summary": "The Rob Roy at sea bound for the Sandwich Islands, 15-16 October 1824: a heavy gale on the 15th, topsails close reefed and topgallant yards sent down, the ship wearing west and then east; on the 16th a strong south-west wind under a press of sail, carrying away old running rigging. Observed latitudes 49.12 and 47.17 N."
+}

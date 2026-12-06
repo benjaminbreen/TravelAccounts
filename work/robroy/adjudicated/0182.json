@@ -1,0 +1,72 @@
+[
+ {
+  "first": "breeses",
+  "second": "breezes",
+  "correct": "breeses[?]",
+  "verdict": "unreadable",
+  "note": "the middle of the word is a run of undifferentiated strokes; s and z cannot be told apart"
+ },
+ {
+  "first": "161",
+  "second": "",
+  "correct": "161",
+  "verdict": "equivalent",
+  "note": "marginal figure, placed differently by the two readers"
+ },
+ {
+  "first": "Latt",
+  "second": "Latd",
+  "correct": "Latt",
+  "verdict": "first",
+  "note": "double t with one cross stroke, no d"
+ },
+ {
+  "first": "",
+  "second": "161",
+  "correct": "161",
+  "verdict": "equivalent",
+  "note": "marginal figure, placed differently by the two readers"
+ },
+ {
+  "first": "Acc",
+  "second": "acct",
+  "correct": "Acc[?]",
+  "verdict": "unreadable",
+  "note": "A, c, then a letter with a long descender; neither Acc nor acct is certain"
+ },
+ {
+  "first": "Latt",
+  "second": "Latd",
+  "correct": "Latt",
+  "verdict": "first",
+  "note": "interlined; double t"
+ },
+ {
+  "first": "Latt",
+  "second": "Latd",
+  "correct": "Latt",
+  "verdict": "first",
+  "note": "double t"
+ },
+ {
+  "first": "P M",
+  "second": "PM",
+  "correct": "P M",
+  "verdict": "equivalent",
+  "note": "word division"
+ },
+ {
+  "first": "PM",
+  "second": "OC",
+  "correct": "Oc",
+  "verdict": "second",
+  "note": "written Oc (o'clock), lower-case c"
+ },
+ {
+  "first": "Sandwich",
+  "second": "",
+  "correct": "Sandwich",
+  "verdict": "first",
+  "note": "the word stands; a smear runs under its first half, not a pen stroke through it"
+ }
+]

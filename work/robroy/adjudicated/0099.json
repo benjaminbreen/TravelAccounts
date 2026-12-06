@@ -1,0 +1,116 @@
+[
+ {
+  "first": "prims",
+  "second": "prime",
+  "correct": "prims",
+  "verdict": "first"
+ },
+ {
+  "first": "OC",
+  "second": "Ok",
+  "correct": "OC",
+  "verdict": "first"
+ },
+ {
+  "first": "breezes",
+  "second": "breeses",
+  "correct": "breeses",
+  "verdict": "second"
+ },
+ {
+  "first": "Eastd",
+  "second": "East d",
+  "correct": "Eastd",
+  "verdict": "equivalent",
+  "note": "superscript d written inline or not"
+ },
+ {
+  "first": "breezes",
+  "second": "breeses",
+  "correct": "breeses",
+  "verdict": "second"
+ },
+ {
+  "first": "reefd",
+  "second": "reif d",
+  "correct": "reefd",
+  "verdict": "first",
+  "note": "no i-dot; superscript d"
+ },
+ {
+  "first": "OC Tackd",
+  "second": "Ok Tack d",
+  "correct": "OC Tackd",
+  "verdict": "first",
+  "note": "OC; superscript d on Tack"
+ },
+ {
+  "first": "Eastd",
+  "second": "East d",
+  "correct": "Eastd",
+  "verdict": "equivalent",
+  "note": "superscript d written inline or not"
+ },
+ {
+  "first": "Enors",
+  "second": "Cubs",
+  "correct": "Enors",
+  "verdict": "first",
+  "note": "doubtful word, but there is no ascender, so not 'Cubs'"
+ },
+ {
+  "first": "fathom",
+  "second": "fathoms",
+  "correct": "fathom",
+  "verdict": "first"
+ },
+ {
+  "first": "breezes",
+  "second": "breeses",
+  "correct": "breeses",
+  "verdict": "second"
+ },
+ {
+  "first": "breezes",
+  "second": "breeses",
+  "correct": "breeses",
+  "verdict": "second"
+ },
+ {
+  "first": "OC",
+  "second": "Ok",
+  "correct": "OC",
+  "verdict": "first"
+ },
+ {
+  "first": "Breezes",
+  "second": "Breeses",
+  "correct": "Breeses",
+  "verdict": "second"
+ },
+ {
+  "first": "",
+  "second": "he",
+  "correct": "he",
+  "verdict": "second",
+  "note": "'he' is not struck; a caret after it brings in 'Capt Clark'"
+ },
+ {
+  "first": "breezes",
+  "second": "breeses",
+  "correct": "breeses",
+  "verdict": "second"
+ },
+ {
+  "first": "Breezes",
+  "second": "Breeses",
+  "correct": "Breeses",
+  "verdict": "second"
+ },
+ {
+  "first": "greatest",
+  "second": "gratest",
+  "correct": "gratest",
+  "verdict": "second"
+ }
+]

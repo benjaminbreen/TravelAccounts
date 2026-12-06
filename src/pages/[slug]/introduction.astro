@@ -1,0 +1,25 @@
+---
+import Base from "../../layouts/Base.astro";
+import { slugs, meta, introduction } from "../../lib/texts";
+export function getStaticPaths() { return slugs().map((slug) => ({ params: { slug } })); }
+const { slug } = Astro.params;
+const m = meta(slug!);
+const intro = introduction(slug!);
+---
+<Base title={`Introduction · ${m.short}`} slug={slug} sub="introduction">
+  <header class="wrap page-head"><span class="label">{m.short}</span><h1>Introduction</h1></header>
+  <div class="wrap cols">
+    <nav class="toc" aria-label="Sections">
+      <span class="label">Sections</span>
+      {intro.toc.map((t) => <a href={`#${t.id}`}>{t.text}</a>)}
+    </nav>
+    <article class="prose" set:html={intro.html} />
+  </div>
+</Base>
+<style>
+  .cols { display: grid; grid-template-columns: 220px minmax(0, 720px); gap: clamp(24px, 6vw, 88px); padding-top: 40px; }
+  .toc { position: sticky; top: 84px; align-self: start; display: grid; gap: 7px; font-size: 13.5px; color: var(--ink-2); }
+  .toc .label { margin-bottom: 6px; }
+  .prose :global(h2:first-child) { margin-top: 0; border-top: 0; padding-top: 0; }
+  @media (max-width: 860px) { .cols { grid-template-columns: 1fr; } .toc { position: static; } }
+</style>

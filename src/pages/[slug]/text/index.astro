@@ -1,0 +1,54 @@
+---
+import Base from "../../../layouts/Base.astro";
+import { slugs, meta, leaves, fmtDate, pad } from "../../../lib/texts";
+export function getStaticPaths() { return slugs().map((slug) => ({ params: { slug } })); }
+const { slug } = Astro.params;
+const m = meta(slug!);
+const L = leaves(slug!);
+---
+<Base title={`Text · ${m.short}`} slug={slug} sub="text">
+  <header class="wrap page-head">
+    <span class="label">{m.short}</span><h1>The text</h1>
+    <p class="lede">Every leaf of the manuscript in order, with the dates it covers and a summary of what it says. Open a leaf to read the transcription beside the page.</p>
+  </header>
+  <div class="wrap">
+    {m.sections.map((s, i) => (
+      <section class="sec" id={s.id}>
+        <header>
+          <span class="mono n">{String(i + 1).padStart(2, "0")}</span>
+          <div><h2>{s.title}</h2><p class="d">{s.dates} · leaves {s.from}–{s.to}</p><p class="b">{s.blurb}</p></div>
+        </header>
+        <ol>
+          {L.filter((l) => l.leaf >= s.from && l.leaf <= s.to).map((l) => (
+            <li class={l.kind === "blank" ? "blank" : ""}>
+              <a href={`/${slug}/text/${l.leaf}`}>
+                <img src={`/scans/${slug}/${pad(l.leaf)}-t.webp`} alt="" width="54" height="74" loading="lazy" />
+                <span class="lf mono">{l.leaf}</span>
+                <span class="dt">{l.first ? (l.last && l.last !== l.first ? `${fmtDate(l.first)} – ${fmtDate(l.last)}` : fmtDate(l.first)) : l.kind}</span>
+                <span class="pl">{l.place || ""}</span>
+                <span class="sm">{l.summary}</span>
+              </a>
+            </li>
+          ))}
+        </ol>
+      </section>
+    ))}
+  </div>
+</Base>
+<style>
+  .sec { padding-top: 44px; }
+  .sec header { display: grid; grid-template-columns: 44px 1fr; border-top: 1px solid var(--ink); padding-top: 12px; }
+  .sec .n { font-size: 12px; color: var(--ink-3); padding-top: 8px; }
+  .sec h2 { font-size: 1.8rem; }
+  .sec .d { font-size: 12.5px; color: var(--ink-3); margin-top: 4px; }
+  .sec .b { font: 400 1.05rem/1.5 var(--f-serif); color: var(--ink-2); max-width: 70ch; margin-top: 8px; }
+  ol { list-style: none; margin: 18px 0 0; padding: 0; }
+  li a { display: grid; grid-template-columns: 54px 40px 190px 150px 1fr; gap: 16px; align-items: center; padding: 8px 0; border-top: 1px solid var(--rule-2); font-size: 13.5px; }
+  li img { height: 74px; width: 54px; object-fit: cover; border: 1px solid var(--rule); }
+  li .lf { color: var(--ink-3); font-size: 12px; }
+  li .pl { color: var(--ink-2); }
+  li .sm { font: 400 1rem/1.4 var(--f-serif); color: var(--ink-2); }
+  li.blank { opacity: 0.55; }
+  li a:hover { color: inherit; background: color-mix(in srgb, var(--accent-soft) 45%, transparent); }
+  @media (max-width: 860px) { li a { grid-template-columns: 54px 1fr; } li .lf, li .pl { display: none; } li .sm { grid-column: 2; } li img { grid-row: span 2; } }
+</style>

@@ -1,0 +1,65 @@
+{
+  "leaf": 228,
+  "kind": "sea-log",
+  "running_head": "towards Boston",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "Saturday 13th Aug 1825",
+      "date_iso": "1825-08-13",
+      "place_ms": "",
+      "courses": [],
+      "winds": [],
+      "margin": "",
+      "text": "Commences very light breezes from the S W & cloudy\nduring the ~~After~~ first part calm\nall night & latter part light baffling winds\nDis 46 Obs Latt 31.07\nAt 10 A M saw Hermaphrodite Long 59 ~~[illegible]~~ 04\nBrig to the Westward standing to the South",
+      "lat_ms": "Obs Latt 31.07",
+      "lon_ms": "Long 59 04",
+      "lat": 31.1167,
+      "lon": -59.0667
+    },
+    {
+      "continued": false,
+      "date_ms": "Sunday 14th",
+      "date_iso": "1825-08-14",
+      "place_ms": "",
+      "courses": [],
+      "winds": [],
+      "margin": "",
+      "text": "Light airs from West[?] to N W & clear weather\nat 3 P M saw a schooner standing to the South\nduring the night clear with black[?] flying clouds\nthis 4 & 5 days past we have seen[?] large quantities\nof gulph weed ends light[?] airs[?] & warm[?]\nDif Long 9 Miles dis 69[?] Obs Latt 32 09\nChronometer says we have had Long DR 59.13\na degree Westerly current this 3 days past",
+      "lat_ms": "Obs Latt 32 09",
+      "lon_ms": "Long DR 59.13",
+      "lat": 32.15,
+      "lon": -59.2167
+    },
+    {
+      "continued": false,
+      "date_ms": "Monday 15th Aug",
+      "date_iso": "1825-08-15",
+      "place_ms": "",
+      "courses": [],
+      "winds": [],
+      "margin": "",
+      "text": "Light breezes from the N W & clear\nAt 4 P M saw a brig to the South^d^ Hermaphrodite\nwhich came up with us fast at sun down about\n5 Miles astern of us during the night clear & calm\nlatter part light breezes from the S W painting[?] & no[?]\nsail set[?] [illegible]\nObs Latt 32.28\nLong 59.22",
+      "lat_ms": "Obs Latt 32.28",
+      "lon_ms": "Long 59.22",
+      "lat": 32.4667,
+      "lon": -59.3667
+    },
+    {
+      "continued": false,
+      "date_ms": "16 Aug",
+      "date_iso": "1825-08-16",
+      "place_ms": "",
+      "courses": [],
+      "winds": [],
+      "margin": "",
+      "text": "Continues light breezes from the Westward\n& clear which continues through the day\ncaught a dozen dolphin some Sparrows & large\nquantities of gulph weed about\nLatt 33.03\nDis 43 Miles 59.38",
+      "lat_ms": "Latt 33.03",
+      "lon_ms": "59.38",
+      "lat": 33.05,
+      "lon": -59.6333
+    }
+  ],
+  "uncertain": "Stain over the 14 Aug entry; several words there are doubtful and the distance figure may be 59 or 69. On 13 Aug a figure after 'Long 59' is struck out and 04 written below. The end of the 15 Aug entry ('painting & no sail set ...') is in faint ink and doubtful. Longitudes carry no hemisphere letter; west assumed. Prose entries, no ruled columns.",
+  "summary": "Brig Lascar, 13-16 August 1825, in calms and light westerly airs between 31.07 N and 33.03 N near 59 W, making little progress toward Boston. Hermaphrodite brigs and a schooner are seen; much gulf weed, a dozen dolphin caught; the chronometer shows a degree of westerly current in three days."
+}

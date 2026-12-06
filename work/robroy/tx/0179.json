@@ -1,0 +1,65 @@
+{
+  "leaf": 179,
+  "kind": "sea-log",
+  "running_head": "JOURNAL on board Ship Mentor George Newell",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "Friday Decr 24 1824",
+      "date_iso": "1824-12-24",
+      "place_ms": "",
+      "courses": [],
+      "winds": [],
+      "margin": "",
+      "text": "Commences moderate breeses from the Eastward and\nclear under all sail doct Hunnewell working Obs & tending\nthe sick\nObsd Latt 19.43 N\nLongd by Obs 176.36 East",
+      "lat_ms": "Obsd Latt 19.43 N",
+      "lon_ms": "Longd by Obs 176.36 East",
+      "lat": 19.717,
+      "lon": 176.6
+    },
+    {
+      "continued": false,
+      "date_ms": "25th",
+      "date_iso": "1824-12-25",
+      "place_ms": "",
+      "courses": [],
+      "winds": [],
+      "margin": "",
+      "text": "Begins with a moderate breese from the Eastward\n& pleasant nothing new\n25th\nObs Latt 19.32\nLongd by Obs 173. 50",
+      "lat_ms": "Obs Latt 19.32",
+      "lon_ms": "Longd by Obs 173. 50",
+      "lat": 19.533,
+      "lon": 173.833
+    },
+    {
+      "continued": false,
+      "date_ms": "Sunday Decr 26 1824",
+      "date_iso": "1824-12-26",
+      "place_ms": "",
+      "courses": [],
+      "winds": [],
+      "margin": "",
+      "text": "Commences moderate breeses & cloudy wind at the\nEastward - dull times for dieting[?] folks\n26 years of Age\nObs Latt 19-20\nObs Longd 171.32",
+      "lat_ms": "Obs Latt 19-20",
+      "lon_ms": "Obs Longd 171.32",
+      "lat": 19.333,
+      "lon": 171.533
+    },
+    {
+      "continued": false,
+      "date_ms": "",
+      "date_iso": "1824-12-27",
+      "place_ms": "",
+      "courses": [],
+      "winds": [],
+      "margin": "",
+      "text": "Begins This 24 hours clear and moderate breeses\nfrom the Ed of N E and a ~~s~~ smooth sea all\nsail out\nVar 3/4[?]\nObs Latt 19.18\nVariation pr Amplitude ~~[illegible]~~ West\nObsd Longd 169.02\nat 1 P.M.\nBack Gammon, Cribbage. & Raffling\n\n\"It is a good thing to laugh at any rate; and if a straw\ncan tickle a man ~~[illegible]~~ it ^is^ an instrument of happiness\"",
+      "lat_ms": "Obs Latt 19.18",
+      "lon_ms": "Obsd Longd 169.02",
+      "lat": 19.3,
+      "lon": 169.033
+    }
+  ],
+  "uncertain": "No ruled course/wind columns. In the Friday heading the day number was first written 23 and altered to 24 (a small 'd' superscript remains above). The second entry has no heading, only '25th' in the left margin. The fourth entry has no date at all; it follows Sunday 26 and is taken as Monday 27 December. Longitudes after the 24th have no East/West written; they are East (the ship crossed 180 on the 22nd). 'doct Hunnewell working Obs & tending the sick': 'Obs' and 'tending' fairly sure. 'dieting folks' doubtful (could be 'dieting' or 'ditting'). 'Var 3/4' fraction doubtful and partly overwritten. The amplitude variation figure is struck through or overwritten and unreadable. A heavily inked-out word or two follows 'tickle a man'. The closing quotation is Dryden's.",
+  "summary": "Ship Mentor, George Newell, running west about 19.3-19.7 N, 176.6 to 169 E, 24-27 December 1824, in moderate easterly breezes. Doct Hunnewell works observations and tends the sick; the writer notes '26 years of Age' on the 26th; backgammon, cribbage and raffling pass the time, with a quotation on laughter."
+}

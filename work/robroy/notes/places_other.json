@@ -1,0 +1,1515 @@
+[
+ {
+  "id": "springfield",
+  "type": "place",
+  "name": "Springfield, Mass.",
+  "forms": [
+   "Springfield Mass"
+  ],
+  "modern": "Springfield, Massachusetts",
+  "lat": 42.1,
+  "lon": -72.59,
+  "approx": false,
+  "note": "Written inside the front cover, with an abbreviated \"Sp'g\" among the title-page jottings. The readings are doubtful. Springfield is the seat of Hampden County.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "hampden",
+  "type": "place",
+  "name": "Hampden",
+  "forms": [
+   "Hampden"
+  ],
+  "modern": "Hampden County, Massachusetts",
+  "lat": 42.13,
+  "lon": -72.63,
+  "approx": true,
+  "note": "\"Hampden Guards\" among the title-page jottings, apparently the name of a militia company. Hampden is the Massachusetts county of which Springfield is the seat.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "cape-cod",
+  "type": "place",
+  "name": "Cape Cod",
+  "forms": [
+   "Cape Cod"
+  ],
+  "modern": "Cape Cod, Massachusetts",
+  "lat": 42.05,
+  "lon": -70.12,
+  "approx": true,
+  "note": "A Cape Cod fisherman was spoken on 19 August 1821, the Rob Roy just out of Boston. The Lascar made the Cape bearing W by N ½ N on 28 August 1825, the first land of North America seen after a voyage of more than four years.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "nantucket",
+  "type": "place",
+  "name": "Nantucket",
+  "forms": [
+   "Nantucket"
+  ],
+  "modern": "Nantucket, Massachusetts",
+  "lat": 41.28,
+  "lon": -70.1,
+  "approx": false,
+  "note": "Home port of the whaleship Atlantic, spoken in the Pacific returning from the coast of Peru.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "salem",
+  "type": "place",
+  "name": "Salem",
+  "forms": [
+   "Salem"
+  ],
+  "modern": "Salem, Massachusetts",
+  "lat": 42.52,
+  "lon": -70.9,
+  "approx": false,
+  "note": "Home port of the ship Packet, lying at Whampoa in January 1825.",
+  "sources": [],
+  "checked": false,
+  "leaves": [
+   [
+    189,
+    189
+   ]
+  ]
+ },
+ {
+  "id": "baltimore",
+  "type": "place",
+  "name": "Baltimore",
+  "forms": [
+   "Baltimore"
+  ],
+  "modern": "Baltimore, Maryland",
+  "lat": 39.28,
+  "lon": -76.61,
+  "approx": false,
+  "note": "Home port of a ship lying at Whampoa in January 1825. The reading is uncertain.",
+  "sources": [],
+  "checked": false,
+  "leaves": [
+   [
+    189,
+    189
+   ]
+  ]
+ },
+ {
+  "id": "bath",
+  "type": "place",
+  "name": "Bath",
+  "forms": [
+   "Bath"
+  ],
+  "modern": "Bath, Maine",
+  "lat": 43.91,
+  "lon": -69.82,
+  "approx": false,
+  "note": "Port from which the brig Hannabal, spoken by the Lascar in August 1825, had sailed nine days before. Probably Bath, Maine, the shipbuilding town on the Kennebec.",
+  "sources": [],
+  "checked": false,
+  "leaves": [
+   [
+    229,
+    229
+   ]
+  ]
+ },
+ {
+  "id": "st-thomas",
+  "type": "place",
+  "name": "St Thomas",
+  "forms": [
+   "St Thomas"
+  ],
+  "modern": "Saint Thomas, U.S. Virgin Islands (then Danish West Indies)",
+  "lat": 18.34,
+  "lon": -64.93,
+  "approx": false,
+  "note": "Destination of the brig Hannabal, spoken in August 1825. The Danish West Indian island and free port.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "cape-verde-islands",
+  "type": "place",
+  "name": "Cape Verd Islands",
+  "forms": [
+   "Cape Verd Islands"
+  ],
+  "modern": "Cabo Verde",
+  "lat": 16.0,
+  "lon": -24.0,
+  "approx": true,
+  "note": "The Rob Roy was \"off Cape Verd Islands\" in 17° N on 8 September 1821, outward bound. The islands were not sighted.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "falkland-islands",
+  "type": "place",
+  "name": "Falkland Islands",
+  "forms": [
+   "Falkland Islands"
+  ],
+  "modern": "Falkland Islands",
+  "lat": -51.7,
+  "lon": -59.0,
+  "approx": true,
+  "note": "The east side of the eastern island was made on 23 October 1821 and run down at 20 to 30 miles. The land looked barren and sterile, without trees. The brig passed north of the group, steering west.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "eddystone-rock",
+  "type": "place",
+  "name": "Eddystone rock",
+  "forms": [
+   "Eddystone rock"
+  ],
+  "modern": "Eddystone Rock, Falkland Islands",
+  "lat": -51.11,
+  "lon": -59.03,
+  "approx": false,
+  "note": "A very large rock passed at noon on 23 October 1821, which at a distance looks like a ship under full sail. The writer places it a little north of the gap between the two main islands. This is Eddystone Rock, off the northern entrance of Falkland Sound.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Eddystone_Rock,_Falkland_Islands"
+  ],
+  "checked": true
+ },
+ {
+  "id": "le-maire-strait",
+  "type": "place",
+  "name": "Straits of LaMaria",
+  "forms": [
+   "Straits of LaMaria"
+  ],
+  "modern": "Le Maire Strait, between Tierra del Fuego and Isla de los Estados, Argentina",
+  "lat": -54.83,
+  "lon": -65.0,
+  "approx": true,
+  "note": "Memorandum that Captain Henry in the brig Owhyhee went through in 1821, keeping the eastern side aboard, and saw no dangers, and that the Mentor did the same. The Rob Roy herself went outside Staten Island.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "peru",
+  "type": "place",
+  "name": "Coast of Peru",
+  "forms": [
+   "Coast of Peru"
+  ],
+  "modern": "Peru",
+  "lat": -12.0,
+  "lon": -78.0,
+  "approx": true,
+  "note": "Whaling ground from which the Nantucket ship Atlantic was returning when spoken in the Pacific in November 1821.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "lima",
+  "type": "place",
+  "name": "Lima",
+  "forms": [
+   "Lima"
+  ],
+  "modern": "Lima, Peru",
+  "lat": -12.05,
+  "lon": -77.04,
+  "approx": false,
+  "note": "The Atlantic brought news that the Patriots had taken Lima. San Martín's army entered the city in July 1821 and Peruvian independence was proclaimed there on the 28th.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "callao",
+  "type": "place",
+  "name": "Carrio",
+  "forms": [
+   "Carrio"
+  ],
+  "modern": "Callao, Peru",
+  "lat": -12.06,
+  "lon": -77.15,
+  "approx": false,
+  "note": "\"Carrio is Blockaded\", news given by the whaleship Atlantic. Probably Callao, the port of Lima, blockaded by Cochrane's Chilean squadron until its fortress surrendered in September 1821. The middle letters of the word are doubtful.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "ann-breakers",
+  "type": "place",
+  "name": "Breakers and land seen by the brig Ann",
+  "forms": [
+   "Breakers and Land",
+   "breakers and land"
+  ],
+  "modern": "",
+  "lat": -49.3,
+  "lon": -76.5,
+  "approx": true,
+  "note": "Land reported by the brig Ann on her passage to the Northwest Coast in 1818, in about 48°47' or 49°29' S and 78° to 80° W, bearing from south to north-east. No land lies there. Perhaps the outer islands of the Chilean archipelago about Isla Campana, some two degrees further east. Not identified.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "grays-island",
+  "type": "place",
+  "name": "Grays Island",
+  "forms": [
+   "Grays Island"
+  ],
+  "modern": "",
+  "lat": -26.37,
+  "lon": -92.5,
+  "approx": true,
+  "note": "An island \"not on our Chart\", copied from Bowditch's table of positions as 26°22' S, 92°30' W. No island exists there; the nearest land is San Félix and San Ambrosio, twelve degrees to the east. A doubtful island of the early tables.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "hawaii-island",
+  "type": "place",
+  "name": "Owhyhee (island)",
+  "forms": [
+   "Island of Owhyhee",
+   "on Owhyhee",
+   "Owhyhee"
+  ],
+  "modern": "Hawaiʻi",
+  "lat": 19.6,
+  "lon": -155.5,
+  "approx": true,
+  "note": "The east end was made on 27 December 1821 and the brig ran down the west side to Toeaigh. A tradition is recorded of three white people landing there before Cook. The high land was seen again above the clouds on 3 November 1824. Elsewhere in the journal \"Owhyhee\" is the Boston brig of that name.",
+  "sources": [],
+  "checked": false,
+  "leaves": [
+   [
+    54,
+    55
+   ],
+   [
+    175,
+    175
+   ]
+  ]
+ },
+ {
+  "id": "kawaihae",
+  "type": "place",
+  "name": "Toeaigh",
+  "forms": [
+   "Toeaigh"
+  ],
+  "modern": "Kawaihae, Hawaiʻi",
+  "lat": 20.04,
+  "lon": -155.83,
+  "approx": false,
+  "note": "The Rob Roy hove to off it on 28 December 1821 and fired a gun. A chief left in charge came off and said that the King and all the chiefs were at Oʻahu. \"Toeaigh\" is Vancouver's spelling of Kawaihae, the bay and landing on the north-west coast of Hawaiʻi.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "kealakekua",
+  "type": "place",
+  "name": "Karakakooa",
+  "forms": [
+   "Karakakooa"
+  ],
+  "modern": "Kealakekua Bay, Hawaiʻi",
+  "lat": 19.48,
+  "lon": -155.93,
+  "approx": false,
+  "note": "The chief at Kawaihae said that no vessels were lying there. Kealakekua Bay on the Kona coast, the anchorage of Cook and Vancouver, spelt as in their voyages.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "honolulu",
+  "type": "place",
+  "name": "Hannar rooah",
+  "forms": [
+   "Hannar rooah",
+   "outer Harbour"
+  ],
+  "modern": "Honolulu, Oʻahu",
+  "lat": 21.307,
+  "lon": -157.867,
+  "approx": false,
+  "note": "The pilot took the Rob Roy into the outer harbour on 29 December 1821. Leaving on 29 January 1822 she was driven on the north-west side of the channel and hauled off by the boats of the Paragon and Owhyhee. The spelling follows the usual \"Hanarooah\" of the traders.",
+  "sources": [],
+  "checked": false,
+  "leaves": [
+   [
+    55,
+    57
+   ]
+  ]
+ },
+ {
+  "id": "honolulu-fort",
+  "type": "place",
+  "name": "the Fort (Honolulu)",
+  "forms": [
+   "the Fort"
+  ],
+  "modern": "Honolulu Fort (Kekuanohu), at the foot of Fort Street, Honolulu",
+  "lat": 21.3075,
+  "lon": -157.8655,
+  "approx": true,
+  "note": "Returned the salutes of the Owhyhee and Cleopatra's Barge on 27 January 1822 and kept firing at intervals all night. The fort at the harbour side was built in 1816 and pulled down in 1857.",
+  "sources": [],
+  "checked": false,
+  "leaves": [
+   [
+    56,
+    56
+   ]
+  ]
+ },
+ {
+  "id": "kauai",
+  "type": "place",
+  "name": "Attoii",
+  "forms": [
+   "Attoii"
+  ],
+  "modern": "Kauaʻi",
+  "lat": 22.07,
+  "lon": -159.5,
+  "approx": true,
+  "note": "A schooner in the list of vessels left at Oʻahu is marked for it. After 27 January 1822 the King embarked alone in a small schooner for the island. \"Atooi\" is Cook's spelling.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "kahoolawe",
+  "type": "place",
+  "name": "Tahoorowa",
+  "forms": [
+   "Tahoorowa"
+  ],
+  "modern": "Kahoʻolawe",
+  "lat": 20.55,
+  "lon": -156.6,
+  "approx": false,
+  "note": "Abreast at three miles at 6 AM on 3 November 1824, the Rob Roy coming in from the coast to Oʻahu. \"Tahoorowa\" is Cook's and Vancouver's spelling.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "maui",
+  "type": "place",
+  "name": "Mowee",
+  "forms": [
+   "Mowee"
+  ],
+  "modern": "Maui",
+  "lat": 20.8,
+  "lon": -156.33,
+  "approx": true,
+  "note": "A part of it was seen in range beyond Kahoʻolawe on 3 November 1824.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "lanai",
+  "type": "place",
+  "name": "Ranai",
+  "forms": [
+   "Ranai"
+  ],
+  "modern": "Lānaʻi",
+  "lat": 20.73,
+  "lon": -156.96,
+  "approx": true,
+  "note": "The southern point bore N by E three miles at the end of the day, 3 November 1824. The coordinates are those of the south-west point of the island.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "wake-island",
+  "type": "place",
+  "name": "Halcyon or Wakes Island",
+  "forms": [
+   "Halcyon",
+   "Wakes Isld"
+  ],
+  "modern": "Wake Island",
+  "lat": 19.295,
+  "lon": 166.631,
+  "approx": false,
+  "note": "Made from the Mentor on 29 December 1824: very low, thickly wooded, with a sand beach and a reef breaking off the east end, and reckoned 10 or 12 miles long. Placed in 19°18' N, 166°23' E. Wake Island, which lies in 19°18' N, 166°38' E; \"Halcyon\" was the name given by Barkley's brig.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Wake_Island"
+  ],
+  "checked": true,
+  "leaves": [
+   [
+    180,
+    180
+   ]
+  ]
+ },
+ {
+  "id": "agragan",
+  "type": "place",
+  "name": "Agragan",
+  "forms": [
+   "Agragan"
+  ],
+  "modern": "Agrihan, Northern Mariana Islands",
+  "lat": 18.77,
+  "lon": 145.67,
+  "approx": false,
+  "note": "Made on 5 January 1825. The Mentor lay off for two days and loaded potatoes and coconuts from three Englishmen and some Sandwich Islanders living there. It is described as high, green, about 15 miles round, with hogs, fowls and fruit, in 18°48' N. Hawaiians and Americans had first settled it in 1810.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Agrihan"
+  ],
+  "checked": true
+ },
+ {
+  "id": "guam",
+  "type": "place",
+  "name": "Guham",
+  "forms": [
+   "Guham"
+  ],
+  "modern": "Guam",
+  "lat": 13.45,
+  "lon": 144.78,
+  "approx": false,
+  "note": "Where the Spaniards carried the Sandwich Islanders they took off Agrihan and, by the account given to the writer, held them in slavery. The Spanish government of the Marianas broke up the Agrihan settlement more than once after 1810 and took the settlers to Guam.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "ladrones-marianas",
+  "type": "place",
+  "name": "Ladrones",
+  "forms": [
+   "Ladrones"
+  ],
+  "modern": "Mariana Islands",
+  "lat": 16.0,
+  "lon": 145.7,
+  "approx": true,
+  "note": "The group to which Agrihan belongs. \"Ladrones\" was the usual name on charts of the time.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "formosa-channel",
+  "type": "place",
+  "name": "Formosa Channel",
+  "forms": [
+   "Formosa Channel"
+  ],
+  "modern": "Bashi Channel, between Taiwan and the Batanes",
+  "lat": 21.4,
+  "lon": 121.5,
+  "approx": true,
+  "note": "Heading of the entry for 17 January 1825, when the Mentor passed between Formosa and the Bashee Islands into the China Sea in a gale with rain and fog.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "bashee-islands",
+  "type": "place",
+  "name": "North Bashees",
+  "forms": [
+   "North Bashees"
+  ],
+  "modern": "Northern Batanes Islands, Philippines (Mavulis, Siayan, Itbayat)",
+  "lat": 21.0,
+  "lon": 121.9,
+  "approx": true,
+  "note": "Land made bearing S W by W ten leagues on the morning of 17 January 1825. Horsburgh describes the Bashee Islands as a chain of high islands reaching north to 21°8' N; the northern ones are the islets beyond Itbayat.",
+  "sources": [
+   "Horsburgh, <i>India Directory</i>, 2nd ed., vol. 2 (1817), https://archive.org/details/horsburgh-1817-india-directory-second-edition-volume-2"
+  ],
+  "checked": true
+ },
+ {
+  "id": "china",
+  "type": "place",
+  "name": "China",
+  "forms": [
+   "China",
+   "CHINA"
+  ],
+  "modern": "China",
+  "lat": 23.1,
+  "lon": 113.3,
+  "approx": true,
+  "note": "Destination of the Mentor from the Sandwich Islands in December 1824, named in the running heads of that passage. For the writer China means Canton and its river.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "grand-lema",
+  "type": "place",
+  "name": "Grand Lama",
+  "forms": [
+   "Grand Lama"
+  ],
+  "modern": "Dangan Dao (Tam Kan), Dangan Islands, Guangdong",
+  "lat": 22.04,
+  "lon": 114.27,
+  "approx": false,
+  "note": "Made unexpectedly on 19 January 1825, the current having set the ship 50 miles west. She passed it at three miles and took a pilot. Horsburgh's Great Lema, the largest and easternmost of the Lema Islands, which form the south side of the Lema Channel into the Canton River.",
+  "sources": [
+   "Horsburgh, <i>India Directory</i>, 2nd ed., vol. 2 (1817), https://archive.org/details/horsburgh-1817-india-directory-second-edition-volume-2",
+   "Findlay, <i>A Directory for the Navigation of the Indian Archipelago, China, and Japan</i>, 2nd ed. (1878)"
+  ],
+  "checked": true
+ },
+ {
+  "id": "nine-islands",
+  "type": "place",
+  "name": "Nine Island",
+  "forms": [
+   "Nine Island"
+  ],
+  "modern": "Jiuzhou Islands, Zhuhai, Guangdong",
+  "lat": 22.24,
+  "lon": 113.61,
+  "approx": true,
+  "note": "The Mentor anchored to the south of them on 20 January 1825, and the captain and the writer went from there to Macao in the comprador's boat. Horsburgh's Cow-chow or Nine Islands, a group of islets about four miles north-east of Macao.",
+  "sources": [
+   "Horsburgh, <i>India Directory</i>, 2nd ed., vol. 2 (1817), https://archive.org/details/horsburgh-1817-india-directory-second-edition-volume-2"
+  ],
+  "checked": true
+ },
+ {
+  "id": "lintin",
+  "type": "place",
+  "name": "Lintin",
+  "forms": [
+   "Lintin"
+  ],
+  "modern": "Nei Lingding Island, Pearl River estuary, Guangdong",
+  "lat": 22.41,
+  "lon": 113.8,
+  "approx": false,
+  "note": "The Mentor anchored there on the night of 20 January 1825 near the Lascar, Nile and Samarang and took in cargo from the Lascar. Lintin was the outer anchorage where ships lay below the reach of the Canton customs. \"Lintin Point\" was passed going up the river.",
+  "sources": [
+   "Horsburgh, <i>India Directory</i>, 2nd ed., vol. 2 (1817), https://archive.org/details/horsburgh-1817-india-directory-second-edition-volume-2"
+  ],
+  "checked": true
+ },
+ {
+  "id": "canton-river",
+  "type": "place",
+  "name": "Canton River",
+  "forms": [
+   "Canton River",
+   "the River",
+   "up the River"
+  ],
+  "modern": "Pearl River (Zhujiang) estuary",
+  "lat": 22.6,
+  "lon": 113.7,
+  "approx": true,
+  "note": "The Mentor worked up from Lintin to Whampoa with two pilots between 24 and 26 January 1825.",
+  "sources": [],
+  "checked": false,
+  "leaves": [
+   [
+    189,
+    189
+   ]
+  ]
+ },
+ {
+  "id": "chuenpi",
+  "type": "place",
+  "name": "Chin Pee",
+  "forms": [
+   "Chin Pee"
+  ],
+  "modern": "Chuanbi (Chuenpi), east side of the entrance to the Bocca Tigris, Guangdong",
+  "lat": 22.755,
+  "lon": 113.655,
+  "approx": true,
+  "note": "Abreast of it at 2 PM on 25 January 1825, where the pilot left to get his chop, the pass to go up the river. Horsburgh's Chuen-pee Point, the southern end of the land on the east side of the Bocca Tigris.",
+  "sources": [
+   "Horsburgh, <i>India Directory</i>, 2nd ed., vol. 2 (1817), https://archive.org/details/horsburgh-1817-india-directory-second-edition-volume-2"
+  ],
+  "checked": true
+ },
+ {
+  "id": "bocca-tigris",
+  "type": "place",
+  "name": "The Boag",
+  "forms": [
+   "Boag"
+  ],
+  "modern": "Bocca Tigris (Humen), Pearl River, Guangdong",
+  "lat": 22.79,
+  "lon": 113.61,
+  "approx": true,
+  "note": "The Bogue, the fortified narrow entrance of the river. In passing between the forts the Mentor backed her mizen topsail \"according to Old Costum\", and anchored four or five miles above.",
+  "sources": [
+   "Horsburgh, <i>India Directory</i>, 2nd ed., vol. 2 (1817), https://archive.org/details/horsburgh-1817-india-directory-second-edition-volume-2"
+  ],
+  "checked": true
+ },
+ {
+  "id": "canton-river-narrows",
+  "type": "place",
+  "name": "The Narrows (Canton River)",
+  "forms": [
+   "Narrows"
+  ],
+  "modern": "Pearl River between the Bocca Tigris and Whampoa",
+  "lat": 22.97,
+  "lon": 113.53,
+  "approx": true,
+  "note": "The Mentor anchored a few miles above them on the morning of 26 January 1825, having passed a country ship ashore. Probably the contracted reach about the Second Bar, below Whampoa. The \"narrows\" of 22 March 1825 are in Banca Strait.",
+  "sources": [],
+  "checked": false,
+  "leaves": [
+   [
+    189,
+    189
+   ]
+  ]
+ },
+ {
+  "id": "whampoa",
+  "type": "place",
+  "name": "Wampoa",
+  "forms": [
+   "Wampoa",
+   "Wompoa",
+   "Whampoa"
+  ],
+  "modern": "Huangpu (Whampoa) anchorage, Pazhou, Guangzhou",
+  "lat": 23.09,
+  "lon": 113.4,
+  "approx": true,
+  "note": "The anchorage twelve miles below Canton where foreign ships lay to load. The Mentor anchored there on 26 January 1825 among American, country and Company ships. The Lascar stayed at Lintin while the Mentor went up, and sailed from Whampoa early in March.",
+  "sources": [
+   "Horsburgh, <i>India Directory</i>, 2nd ed., vol. 2 (1817), https://archive.org/details/horsburgh-1817-india-directory-second-edition-volume-2"
+  ],
+  "checked": true
+ },
+ {
+  "id": "taipa",
+  "type": "place",
+  "name": "The Tipee",
+  "forms": [
+   "tipee"
+  ],
+  "modern": "Taipa anchorage, Macao",
+  "lat": 22.16,
+  "lon": 113.56,
+  "approx": true,
+  "note": "\"The entrance of the tipee\", where the Lascar lay at anchor for three days after leaving Whampoa and took on a Portuguese passenger before sailing on 7 March 1825. Horsburgh's Typa, the sheltered anchorage south of Macao between Taipa and the islands opposite.",
+  "sources": [
+   "Horsburgh, <i>India Directory</i>, 2nd ed., vol. 2 (1817), https://archive.org/details/horsburgh-1817-india-directory-second-edition-volume-2"
+  ],
+  "checked": true
+ },
+ {
+  "id": "ladrone-island-china",
+  "type": "place",
+  "name": "Ladrone Island",
+  "forms": [
+   "Ladrone Isld"
+  ],
+  "modern": "Dawanshan Dao (Grand Ladrone), Wanshan Archipelago, Guangdong",
+  "lat": 21.94,
+  "lon": 113.72,
+  "approx": false,
+  "note": "Passed at 6 PM on 7 March 1825; the Lascar took her departure from it. Horsburgh's Grand Ladrone, in 21°57' N, 113°44' E, the usual point of departure for ships leaving the Canton River. Not the Ladrones or Marianas.",
+  "sources": [
+   "Horsburgh, <i>India Directory</i>, 2nd ed., vol. 2 (1817), https://archive.org/details/horsburgh-1817-india-directory-second-edition-volume-2"
+  ],
+  "checked": true
+ },
+ {
+  "id": "batavia",
+  "type": "place",
+  "name": "Batavia",
+  "forms": [
+   "Batavia"
+  ],
+  "modern": "Jakarta, Indonesia",
+  "lat": -6.13,
+  "lon": 106.81,
+  "approx": false,
+  "note": "A Dutch ship at Lintin had come from there with rice, and the Chinese junk spoken on 16 March 1825, 23 days from Macao, was bound there.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "china-sea",
+  "type": "place",
+  "name": "China Sea",
+  "forms": [
+   "China Sea"
+  ],
+  "modern": "South China Sea",
+  "lat": 12.0,
+  "lon": 112.0,
+  "approx": true,
+  "note": "Monsoon seasons are noted from Horsburgh's directory at the front of the book. It is the heading of the Lascar's entries from 7 to 19 March 1825, from the Grand Ladrone to the equator.",
+  "sources": [
+   "Horsburgh, <i>India Directory</i>, 2nd ed., vol. 2 (1817), https://archive.org/details/horsburgh-1817-india-directory-second-edition-volume-2"
+  ],
+  "checked": true
+ },
+ {
+  "id": "macclesfield-bank",
+  "type": "place",
+  "name": "Macclesfield Bank",
+  "forms": [
+   "Macclesfield Bank"
+  ],
+  "modern": "Macclesfield Bank (Zhongsha), South China Sea",
+  "lat": 15.9,
+  "lon": 114.4,
+  "approx": true,
+  "note": "The Lascar struck soundings on it in 40 fathoms, coral rock, and again in 45, on 11 March 1825. The sunken bank in mid-sea was the usual check on the reckoning for ships running down the China Sea.",
+  "sources": [
+   "Horsburgh, <i>India Directory</i>, 2nd ed., vol. 2 (1817), https://archive.org/details/horsburgh-1817-india-directory-second-edition-volume-2"
+  ],
+  "checked": true
+ },
+ {
+  "id": "pulo-sapata",
+  "type": "place",
+  "name": "Pulo Sapata",
+  "forms": [
+   "Pulo Sapata"
+  ],
+  "modern": "Hòn Hải, Phú Quý district, Vietnam",
+  "lat": 9.97,
+  "lon": 109.08,
+  "approx": false,
+  "note": "Made bearing S W by W 20 miles on 15 March 1825. Horsburgh's Pulo Sapata or Shoe Island, the easternmost of the Catwicks, a high barren rock which ships from China sighted to fix their position before steering for Pulo Aor.",
+  "sources": [
+   "Horsburgh, <i>India Directory</i>, 2nd ed., vol. 2 (1817), https://archive.org/details/horsburgh-1817-india-directory-second-edition-volume-2",
+   "https://en.vietnamplus.vn/birds-flock-to-shoe-island-off-coast-of-binh-thuan/114623.vnp"
+  ],
+  "checked": true
+ },
+ {
+  "id": "pulo-condore",
+  "type": "place",
+  "name": "Pulo Candore",
+  "forms": [
+   "Candore"
+  ],
+  "modern": "Côn Sơn, Côn Đảo, Vietnam",
+  "lat": 8.68,
+  "lon": 106.6,
+  "approx": false,
+  "note": "An appearance of land on the night of 16 March 1825 was supposed to be Pulo Condore; the Lascar hove to and sounded in 25 fathoms. Horsburgh places the centre of the group in 8°40' N, 106°42' E.",
+  "sources": [
+   "Horsburgh, <i>India Directory</i>, 2nd ed., vol. 2 (1817), https://archive.org/details/horsburgh-1817-india-directory-second-edition-volume-2"
+  ],
+  "checked": true
+ },
+ {
+  "id": "pulo-aor",
+  "type": "place",
+  "name": "Pulo Aor",
+  "forms": [
+   "Aor"
+  ],
+  "modern": "Pulau Aur, Johor, Malaysia",
+  "lat": 2.45,
+  "lon": 104.52,
+  "approx": false,
+  "note": "Bore W by S 12 miles at 6 PM on 18 March 1825. Horsburgh notes that the island was generally taken as the point of departure and landfall by ships between China and the straits of Singapore and Banca.",
+  "sources": [
+   "Horsburgh, <i>India Directory</i>, 2nd ed., vol. 2 (1817), https://archive.org/details/horsburgh-1817-india-directory-second-edition-volume-2",
+   "https://en.wikipedia.org/wiki/Aur_Island"
+  ],
+  "checked": true
+ },
+ {
+  "id": "pulo-pisang",
+  "type": "place",
+  "name": "Pulo Pisang",
+  "forms": [
+   "Pulo Pisang"
+  ],
+  "modern": "probably Pulau Pemanggil, Johor, Malaysia",
+  "lat": 2.58,
+  "lon": 104.33,
+  "approx": true,
+  "note": "Bore W N W at the time Pulo Aor bore W by S. An island north-west of Aor on the old charts, probably Pulau Pemanggil, which lies in that direction.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "pulo-toty",
+  "type": "place",
+  "name": "Pulo Toty",
+  "forms": [
+   "Pulo Toty"
+  ],
+  "modern": "islet north of Bangka, Indonesia",
+  "lat": -0.97,
+  "lon": 105.82,
+  "approx": true,
+  "note": "Made at 6 AM on 19 March 1825 with Pulo Docan and Pulo Taya. Horsburgh places it in 0°58' S, 105°49' E, the mark for ships steering for Gaspar Strait, with Pulo Docan three leagues to the south-west. The present name was not found.",
+  "sources": [
+   "Horsburgh, <i>India Directory</i>, 2nd ed., vol. 2 (1817), https://archive.org/details/horsburgh-1817-india-directory-second-edition-volume-2",
+   "Findlay, <i>A Directory for the Navigation of the Indian Archipelago, China, and Japan</i>, 2nd ed. (1878)"
+  ],
+  "checked": true
+ },
+ {
+  "id": "pulo-docan",
+  "type": "place",
+  "name": "Pulo Docan",
+  "forms": [
+   "Pulo Docan"
+  ],
+  "modern": "islet north of Bangka, Indonesia",
+  "lat": -1.05,
+  "lon": 105.7,
+  "approx": true,
+  "note": "Made at 6 AM on 19 March 1825. Horsburgh places it about three leagues S W by W of Pulo Toty and four or five leagues E N E of the Seven Islands. The present name was not found.",
+  "sources": [
+   "Horsburgh, <i>India Directory</i>, 2nd ed., vol. 2 (1817), https://archive.org/details/horsburgh-1817-india-directory-second-edition-volume-2",
+   "Findlay, <i>A Directory for the Navigation of the Indian Archipelago, China, and Japan</i>, 2nd ed. (1878)"
+  ],
+  "checked": true
+ },
+ {
+  "id": "pulo-taya",
+  "type": "place",
+  "name": "Pulo Taya",
+  "forms": [
+   "Pulo Taya"
+  ],
+  "modern": "Pulau Saya, south-east of Lingga, Indonesia",
+  "lat": -0.76,
+  "lon": 104.97,
+  "approx": false,
+  "note": "Made at 6 AM on 19 March 1825. Horsburgh's Pulo Taya or Saya, in 0°45' S, 104°58' E, a high island seen 11 or 12 leagues. Ships for Banca Strait passed between it and the Seven Islands.",
+  "sources": [
+   "Horsburgh, <i>India Directory</i>, 2nd ed., vol. 2 (1817), https://archive.org/details/horsburgh-1817-india-directory-second-edition-volume-2",
+   "Findlay, <i>A Directory for the Navigation of the Indian Archipelago, China, and Japan</i>, 2nd ed. (1878)"
+  ],
+  "checked": true
+ },
+ {
+  "id": "seven-islands",
+  "type": "place",
+  "name": "Seven Islands",
+  "forms": [
+   "Seven Islands"
+  ],
+  "modern": "Kepulauan Tujuh (Pekajang), north-west of Bangka, Indonesia",
+  "lat": -1.17,
+  "lon": 105.35,
+  "approx": true,
+  "note": "Made at 8 AM on 19 March 1825 and bearing about west at noon. Horsburgh's Pulo Toojoo, two groups of high islands in about 1°8' S, 105°24' E, which ships passed on the way to the north entrance of Banca Strait.",
+  "sources": [
+   "Horsburgh, <i>India Directory</i>, 2nd ed., vol. 2 (1817), https://archive.org/details/horsburgh-1817-india-directory-second-edition-volume-2",
+   "Findlay, <i>A Directory for the Navigation of the Indian Archipelago, China, and Japan</i>, 2nd ed. (1878)"
+  ],
+  "checked": true
+ },
+ {
+  "id": "banca-strait",
+  "type": "place",
+  "name": "Banca Straits",
+  "forms": [
+   "Banca Straits",
+   "Straits of Banca"
+  ],
+  "modern": "Bangka Strait, between Sumatra and Bangka, Indonesia",
+  "lat": -2.5,
+  "lon": 105.6,
+  "approx": true,
+  "note": "Heading of the entries of 20 to 22 March 1825. The Lascar entered from the north, kept the Sumatra shore, anchoring each night, and was clear at 2 PM on the 22nd. In the narrows the course is nearly south but the current obliged her to steer S W.",
+  "sources": [
+   "Horsburgh, <i>India Directory</i>, 2nd ed., vol. 2 (1817), https://archive.org/details/horsburgh-1817-india-directory-second-edition-volume-2"
+  ],
+  "checked": true
+ },
+ {
+  "id": "banca-island",
+  "type": "place",
+  "name": "Banca",
+  "forms": [
+   "Isld of Banca",
+   "on Banca",
+   "Banca side"
+  ],
+  "modern": "Bangka, Indonesia",
+  "lat": -2.2,
+  "lon": 106.0,
+  "approx": true,
+  "note": "Manopin Hill on the island was seen at daylight on 20 March 1825. A brig was seen over on the Banca side, and the bearing of its extreme southern point was taken.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "manopin-hill",
+  "type": "place",
+  "name": "Manopin Hill",
+  "forms": [
+   "Manopin"
+  ],
+  "modern": "Gunung Menumbing, near Muntok, Bangka",
+  "lat": -2.02,
+  "lon": 105.18,
+  "approx": true,
+  "note": "Bore S E at daylight on 20 March 1825 and N by E at noon on the 21st. Horsburgh's Monopin Hill, in 2°0' S, on the west end of Banca, whose peak is the guide for the north end of the strait.",
+  "sources": [
+   "Horsburgh, <i>India Directory</i>, 2nd ed., vol. 2 (1817), https://archive.org/details/horsburgh-1817-india-directory-second-edition-volume-2",
+   "Findlay, <i>A Directory for the Navigation of the Indian Archipelago, China, and Japan</i>, 2nd ed. (1878)"
+  ],
+  "checked": true
+ },
+ {
+  "id": "sumatra",
+  "type": "place",
+  "name": "Sumatra",
+  "forms": [
+   "Sumatra",
+   "Sumatry"
+  ],
+  "modern": "Sumatra, Indonesia",
+  "lat": -3.0,
+  "lon": 105.3,
+  "approx": true,
+  "note": "In sight on entering Banca Strait; the Lascar kept over to the Sumatra shore through the strait. A heavy squall came off it on 22 March 1825, and two proas were seen on the Sumatra shore in Sunda Strait.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "frederick-hendrick-reef",
+  "type": "place",
+  "name": "Hendrick Kendrick reef",
+  "forms": [
+   "Hendrick Kendrick reef"
+  ],
+  "modern": "Frederick Hendrick Rocks, off Tanjung Kalian, north entrance of Bangka Strait",
+  "lat": -2.0,
+  "lon": 105.0,
+  "approx": true,
+  "note": "\"Supposed we passed the Hendrick Kendrick reef\" on the afternoon of 20 March 1825, after which the water deepened and they thought themselves near the rock. Horsburgh's Frederic Hendric Rocks, shoals in mid-channel at the north end of the strait whose position was then not correctly known.",
+  "sources": [
+   "Horsburgh, <i>India Directory</i>, 2nd ed., vol. 2 (1817), https://archive.org/details/horsburgh-1817-india-directory-second-edition-volume-2",
+   "Findlay, <i>A Directory for the Navigation of the Indian Archipelago, China, and Japan</i>, 2nd ed. (1878)"
+  ],
+  "checked": true
+ },
+ {
+  "id": "palembang-river",
+  "type": "place",
+  "name": "Palamban River",
+  "forms": [
+   "Palamban River"
+  ],
+  "modern": "Musi River (Sungsang mouth), South Sumatra",
+  "lat": -2.3,
+  "lon": 104.95,
+  "approx": true,
+  "note": "Abreast of it at 9 AM on 21 March 1825. A strong tide of a reddish cast setting out of it alarmed them a little. The river of Palembang, whose mouths open on the Sumatra side of the strait west of the Fourth Point.",
+  "sources": [
+   "Findlay, <i>A Directory for the Navigation of the Indian Archipelago, China, and Japan</i>, 2nd ed. (1878)"
+  ],
+  "checked": true
+ },
+ {
+  "id": "fourth-point-banca-strait",
+  "type": "place",
+  "name": "Fourth Point (Banca Strait)",
+  "forms": [
+   "Fourth Point"
+  ],
+  "modern": "Fourth Point (Dutch Vierde Hoek) of the Sumatra shore, Bangka Strait",
+  "lat": -2.33,
+  "lon": 105.22,
+  "approx": true,
+  "note": "Bore S E by E four or five miles at noon on 21 March 1825; abreast of it they sounded in deep water. Horsburgh numbers the points of the Sumatra shore from the south; the Fourth, in 2°20' S, is the northernmost.",
+  "sources": [
+   "Horsburgh, <i>India Directory</i>, 2nd ed., vol. 2 (1817), https://archive.org/details/horsburgh-1817-india-directory-second-edition-volume-2",
+   "Findlay, <i>A Directory for the Navigation of the Indian Archipelago, China, and Japan</i>, 2nd ed. (1878)"
+  ],
+  "checked": true,
+  "leaves": [
+   [
+    195,
+    196
+   ]
+  ]
+ },
+ {
+  "id": "second-point-banca-strait",
+  "type": "place",
+  "name": "Second Point (Banca Strait)",
+  "forms": [
+   "2d point"
+  ],
+  "modern": "Second Point of the Sumatra shore, Bangka Strait",
+  "lat": -2.68,
+  "lon": 105.78,
+  "approx": true,
+  "note": "The Lascar anchored abreast of it in 11 fathoms at 8 PM on 21 March 1825. Horsburgh places it in 2°41' S, nine leagues north-west of the First Point.",
+  "sources": [
+   "Horsburgh, <i>India Directory</i>, 2nd ed., vol. 2 (1817), https://archive.org/details/horsburgh-1817-india-directory-second-edition-volume-2"
+  ],
+  "checked": true
+ },
+ {
+  "id": "first-point-banca-strait",
+  "type": "place",
+  "name": "First Point (Banca Strait)",
+  "forms": [
+   "first point",
+   "1st Point"
+  ],
+  "modern": "First Point of the Sumatra shore, Bangka Strait",
+  "lat": -3.0,
+  "lon": 105.97,
+  "approx": true,
+  "note": "Doubled at noon on 22 March 1825 in 8 and 9 fathoms. A brig at anchor there hoisted Dutch colours. Horsburgh places it in 3°0' S, 105°58' E, 17 miles north-west of Lucipara.",
+  "sources": [
+   "Horsburgh, <i>India Directory</i>, 2nd ed., vol. 2 (1817), https://archive.org/details/horsburgh-1817-india-directory-second-edition-volume-2"
+  ],
+  "checked": true,
+  "leaves": [
+   [
+    196,
+    196
+   ]
+  ]
+ },
+ {
+  "id": "parmasang-hill",
+  "type": "place",
+  "name": "Parmasang Hill",
+  "forms": [
+   "Parmasang Hill"
+  ],
+  "modern": "Parmassang hills, west coast of Bangka",
+  "lat": -2.58,
+  "lon": 105.95,
+  "approx": true,
+  "note": "In range with the First Point when the soundings were taken that disagreed with Horsburgh's chart. Horsburgh names the Parmasang Hills with Monopin as the conspicuous heights of the west side of Banca.",
+  "sources": [
+   "Horsburgh, <i>India Directory</i>, 2nd ed., vol. 2 (1817), https://archive.org/details/horsburgh-1817-india-directory-second-edition-volume-2",
+   "Findlay, <i>A Directory for the Navigation of the Indian Archipelago, China, and Japan</i>, 2nd ed. (1878)"
+  ],
+  "checked": true
+ },
+ {
+  "id": "lucipara",
+  "type": "place",
+  "name": "Lucipara",
+  "forms": [
+   "Lucespry",
+   "Pulo. Sapatra"
+  ],
+  "modern": "probably Pulau Maspari, south entrance of Bangka Strait",
+  "lat": -3.22,
+  "lon": 106.22,
+  "approx": false,
+  "note": "Island bearing S E by E to S E off the First Point, where the writer found more water than Horsburgh's chart allows. Horsburgh's Lucepara Island, in 3°13' S, at the southern entrance. The island \"Pulo Sapatra\" passed that morning, named next day in the Java Sea, is probably the same. Both readings are uncertain.",
+  "sources": [
+   "Horsburgh, <i>India Directory</i>, 2nd ed., vol. 2 (1817), https://archive.org/details/horsburgh-1817-india-directory-second-edition-volume-2",
+   "Findlay, <i>A Directory for the Navigation of the Indian Archipelago, China, and Japan</i>, 2nd ed. (1878)"
+  ],
+  "checked": true,
+  "leaves": [
+   [
+    196,
+    196
+   ]
+  ]
+ },
+ {
+  "id": "java-sea",
+  "type": "place",
+  "name": "Java Sea",
+  "forms": [
+   "Java Sea"
+  ],
+  "modern": "Java Sea, off south-east Sumatra",
+  "lat": -4.5,
+  "lon": 106.3,
+  "approx": true,
+  "note": "Heading of the entries of 23 and 24 March 1825, between Banca Strait and Sunda Strait.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "the-brothers",
+  "type": "place",
+  "name": "The Brothers",
+  "forms": [
+   "the Brothers"
+  ],
+  "modern": "probably Pulau Segama Besar and Segama Kecil, off Lampung, Sumatra",
+  "lat": -5.18,
+  "lon": 106.08,
+  "approx": true,
+  "note": "Made at 10 AM on 23 March 1825 and passed next day at a mile and a half. Horsburgh's Two Brothers, two islets off the Sumatra coast which ships from Banca Strait steered for before hauling in for North Island.",
+  "sources": [
+   "Horsburgh, <i>India Directory</i>, 2nd ed., vol. 2 (1817), https://archive.org/details/horsburgh-1817-india-directory-second-edition-volume-2",
+   "Findlay, <i>A Directory for the Navigation of the Indian Archipelago, China, and Japan</i>, 2nd ed. (1878)"
+  ],
+  "checked": true
+ },
+ {
+  "id": "north-island-sunda",
+  "type": "place",
+  "name": "North Island (Sunda Strait)",
+  "forms": [
+   "North Isld",
+   "North Island"
+  ],
+  "modern": "islet close to the Sumatra shore at the north entrance of Sunda Strait, Lampung",
+  "lat": -5.68,
+  "lon": 105.82,
+  "approx": true,
+  "note": "In sight on 24 March 1825; the Lascar anchored that evening with it bearing N by E ½ E. Horsburgh places it in 5°41' S, 105°49' E, a mile from the Sumatra shore, where ships anchored and watered. Not the North Island of the Northwest Coast. The present name was not found.",
+  "sources": [
+   "Horsburgh, <i>India Directory</i>, 2nd ed., vol. 2 (1817), https://archive.org/details/horsburgh-1817-india-directory-second-edition-volume-2"
+  ],
+  "checked": true,
+  "leaves": [
+   [
+    196,
+    197
+   ]
+  ]
+ },
+ {
+  "id": "the-sisters",
+  "type": "place",
+  "name": "The Sisters",
+  "forms": [
+   "the Sisters"
+  ],
+  "modern": "islets south of North Island, Lampung coast of Sumatra",
+  "lat": -5.73,
+  "lon": 105.8,
+  "approx": true,
+  "note": "Bore S W ½ S three miles from the anchorage off North Island on 24 March 1825. Horsburgh's Three Sisters, close to North Island, where ships filled their water.",
+  "sources": [
+   "Horsburgh, <i>India Directory</i>, 2nd ed., vol. 2 (1817), https://archive.org/details/horsburgh-1817-india-directory-second-edition-volume-2"
+  ],
+  "checked": true
+ },
+ {
+  "id": "sunda-strait",
+  "type": "place",
+  "name": "Sunda Straits",
+  "forms": [
+   "Sunda Straits",
+   "Straits of Sunda"
+  ],
+  "modern": "Sunda Strait, between Sumatra and Java",
+  "lat": -6.0,
+  "lon": 105.75,
+  "approx": true,
+  "note": "Entered at 6 AM on 25 March 1825 by the channel on the Sumatra side. Calms and strong tides held the Lascar in the strait until the 27th.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "java",
+  "type": "place",
+  "name": "Java",
+  "forms": [
+   "Java Shore"
+  ],
+  "modern": "Java, Indonesia",
+  "lat": -6.1,
+  "lon": 106.0,
+  "approx": true,
+  "note": "In sight on 24 March 1825. A brig was seen over on the Java shore in Sunda Strait.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "hougt-island",
+  "type": "place",
+  "name": "Houts Island",
+  "forms": [
+   "Hough"
+  ],
+  "modern": "Hout or Woody Island, southernmost of the Zutphen Islands, off Tanjung Tua, Lampung",
+  "lat": -5.87,
+  "lon": 105.77,
+  "approx": true,
+  "note": "Passed with Stroom Rock at 8 AM on 25 March 1825. The reading is uncertain. Horsburgh's Houts or Woody Island, the south Zutphen Island, on the Sumatra side of the strait near Hog Point.",
+  "sources": [
+   "Horsburgh, <i>India Directory</i>, 2nd ed., vol. 2 (1817), https://archive.org/details/horsburgh-1817-india-directory-second-edition-volume-2",
+   "Findlay, <i>A Directory for the Navigation of the Indian Archipelago, China, and Japan</i>, 2nd ed. (1878)"
+  ],
+  "checked": true,
+  "leaves": [
+   [
+    197,
+    197
+   ]
+  ]
+ },
+ {
+  "id": "stroom-rock",
+  "type": "place",
+  "name": "Stroom Rock",
+  "forms": [
+   "Stroom Rock"
+  ],
+  "modern": "Stroom Rock, between the Zutphen Islands and Sangiang, Sunda Strait",
+  "lat": -5.9,
+  "lon": 105.8,
+  "approx": true,
+  "note": "Passed on 25 March 1825; next day the tide set the Lascar towards it in a calm. Horsburgh describes three or four rocks just above water, with strong tides and no anchorage near in less than 40 fathoms, the chief danger of the channel north of Thwart-the-way.",
+  "sources": [
+   "Horsburgh, <i>India Directory</i>, 2nd ed., vol. 2 (1817), https://archive.org/details/horsburgh-1817-india-directory-second-edition-volume-2",
+   "Findlay, <i>A Directory for the Navigation of the Indian Archipelago, China, and Japan</i>, 2nd ed. (1878)"
+  ],
+  "checked": true
+ },
+ {
+  "id": "thwart-the-way",
+  "type": "place",
+  "name": "Thwart the way",
+  "forms": [
+   "Thwart the way"
+  ],
+  "modern": "Pulau Sangiang, Sunda Strait",
+  "lat": -5.956,
+  "lon": 105.855,
+  "approx": false,
+  "note": "Its centre bore E by N ½ N four miles at noon on 25 March 1825; next day the Lascar ran round it before a north-west breeze. Horsburgh's Thwart-the-way or Middle Island, four miles long, in the narrowest part of the strait; the Dutch Dwars-in-den-weg.",
+  "sources": [
+   "Horsburgh, <i>India Directory</i>, 2nd ed., vol. 2 (1817), https://archive.org/details/horsburgh-1817-india-directory-second-edition-volume-2",
+   "https://en.wikipedia.org/wiki/Sangiang"
+  ],
+  "checked": true
+ },
+ {
+  "id": "anger",
+  "type": "place",
+  "name": "Anger",
+  "forms": [
+   "Anger"
+  ],
+  "modern": "Anyer, Banten, Java",
+  "lat": -6.06,
+  "lon": 105.92,
+  "approx": false,
+  "note": "Abreast of it at 6 PM on 26 March 1825, two vessels at anchor. The Lascar anchored east of it near the Cap, then off the town near a Spanish brig, where Malays came off with fruit. Horsburgh's Anger or Anjere village, where ships touched for refreshments.",
+  "sources": [
+   "Horsburgh, <i>India Directory</i>, 2nd ed., vol. 2 (1817), https://archive.org/details/horsburgh-1817-india-directory-second-edition-volume-2"
+  ],
+  "checked": true
+ },
+ {
+  "id": "cap-island",
+  "type": "place",
+  "name": "Cap Island",
+  "forms": [],
+  "modern": "Pulau Ular, north of Anyer, Java",
+  "lat": -6.01,
+  "lon": 105.93,
+  "approx": true,
+  "note": "The Lascar anchored near it, east of Anger, on 27 March 1825. Horsburgh's Cap or Small Cap, \"Pulo Oolar, or Snake Island\", a little round isle four or five miles N N E of Anger; the Dutch Brabandshoedje.",
+  "sources": [
+   "Horsburgh, <i>India Directory</i>, 2nd ed., vol. 2 (1817), https://archive.org/details/horsburgh-1817-india-directory-second-edition-volume-2",
+   "Findlay, <i>A Directory for the Navigation of the Indian Archipelago, China, and Japan</i>, 2nd ed. (1878)"
+  ],
+  "checked": true,
+  "leaves": [
+   [
+    197,
+    197
+   ]
+  ],
+  "split_form": "Cap\\nIsland"
+ },
+ {
+  "id": "java-head",
+  "type": "place",
+  "name": "Java Head",
+  "forms": [
+   "Java Head",
+   "Java head"
+  ],
+  "modern": "Tanjung Layar, Ujung Kulon, Java",
+  "lat": -6.75,
+  "lon": 105.21,
+  "approx": true,
+  "note": "In sight at a distance at noon on 28 March 1825. The Lascar reckoned her run from it: 39 days and 5,292 miles to 9 May. The south-west point of Java, the departure for ships leaving Sunda Strait.",
+  "sources": [
+   "Horsburgh, <i>India Directory</i>, 2nd ed., vol. 2 (1817), https://archive.org/details/horsburgh-1817-india-directory-second-edition-volume-2"
+  ],
+  "checked": true
+ },
+ {
+  "id": "princes-island",
+  "type": "place",
+  "name": "Princes Island",
+  "forms": [
+   "princes Island"
+  ],
+  "modern": "Pulau Panaitan, Sunda Strait",
+  "lat": -6.575,
+  "lon": 105.21,
+  "approx": false,
+  "note": "In sight with Java Head at noon on 28 March 1825. Horsburgh's Prince's Island or Pulo Pontangh, the largest island at the entrance of the strait.",
+  "sources": [
+   "Horsburgh, <i>India Directory</i>, 2nd ed., vol. 2 (1817), https://archive.org/details/horsburgh-1817-india-directory-second-edition-volume-2",
+   "https://en.wikipedia.org/wiki/Panaitan"
+  ],
+  "checked": true
+ },
+ {
+  "id": "madagascar",
+  "type": "place",
+  "name": "Madagascar",
+  "forms": [
+   "Madagascar"
+  ],
+  "modern": "Madagascar",
+  "lat": -25.6,
+  "lon": 45.2,
+  "approx": true,
+  "note": "A strong current setting eastward \"since passing Madagascar\" was found on 5 May 1825 to have put the Lascar three and a half degrees east of her reckoning. She passed well south of the island without seeing it.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "africa",
+  "type": "place",
+  "name": "African coast",
+  "forms": [
+   "African coast"
+  ],
+  "modern": "south coast of South Africa (Eastern Cape)",
+  "lat": -34.0,
+  "lon": 25.5,
+  "approx": true,
+  "note": "Supposing themselves near it the Lascar jibed on 30 April 1825 and believed she made it on 1 May; that was later judged a mistake. A long extent of the coast was in sight on 5 and 6 May.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "algoa-bay",
+  "type": "place",
+  "name": "Algoa Bay",
+  "forms": [
+   "Algoa Bay",
+   "Algoa"
+  ],
+  "modern": "Algoa Bay, Eastern Cape, South Africa",
+  "lat": -33.83,
+  "lon": 25.83,
+  "approx": true,
+  "note": "The land thought to be seen on 1 May 1825 was supposed near Algoa Bay; the land really made on 5 May was again supposed to be the bay, the brig being three and a half degrees east of her reckoning.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "cape-flyaway",
+  "type": "place",
+  "name": "Cape Flyaway",
+  "forms": [
+   "Cape Flyaway"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The coast thought to have been seen on 1 May 1825 is written off as \"Cape Flyaway\", the sailors' name for a cloud bank taken for land.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "cape-of-good-hope",
+  "type": "place",
+  "name": "The Cape",
+  "forms": [
+   "the cape"
+  ],
+  "modern": "Cape of Good Hope, South Africa",
+  "lat": -34.357,
+  "lon": 18.474,
+  "approx": false,
+  "note": "A sail seen on 9 May 1825 in 35°44' S, 19°23' E was supposed an English ship \"bound round the cape\". The Lascar passed the Cape without sighting it.",
+  "sources": [],
+  "checked": false,
+  "leaves": [
+   [
+    210,
+    210
+   ]
+  ]
+ },
+ {
+  "id": "sugar-loaf",
+  "type": "place",
+  "name": "Sugar Loaf (Rio de Janeiro)",
+  "forms": [
+   "Loaf"
+  ],
+  "modern": "Pão de Açúcar, Rio de Janeiro",
+  "lat": -22.949,
+  "lon": -43.155,
+  "approx": false,
+  "note": "Leaving Rio on 12 July 1825 the wind died away abreast of it and the Lascar ran foul of a ship going out with her. The first word is illegible; presumably the Sugar Loaf at the harbour mouth.",
+  "sources": [],
+  "checked": false,
+  "leaves": [
+   [
+    220,
+    220
+   ]
+  ]
+ },
+ {
+  "id": "palace-square-rio",
+  "type": "place",
+  "name": "Palace square (Rio de Janeiro)",
+  "forms": [
+   "palace square"
+  ],
+  "modern": "Praça XV de Novembro (the former Largo do Paço), Rio de Janeiro",
+  "lat": -22.903,
+  "lon": -43.174,
+  "approx": false,
+  "note": "Where the writer and his companions came out on their third day at Rio, after their guards had taken them to report at a naval hulk and left them. It was thronged with people and he was glad to get back on board. The square before the Imperial Palace at the landing place.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "cows-point",
+  "type": "place",
+  "name": "Cows Point",
+  "forms": [
+   "Cows Point"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Bore N by E ½ E at 3 PM on 25 February 1822 as the Rob Roy stood from Cape Muzon towards Forrester Island, near Kaigani. Probably a traders' name for a point of southern Dall Island, after the Kaigani chief Cow. Not identified.",
+  "sources": [],
+  "checked": false
+ }
+]

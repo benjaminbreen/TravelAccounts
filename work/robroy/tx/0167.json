@@ -1,0 +1,37 @@
+{
+  "leaf": 167,
+  "kind": "sea-log",
+  "running_head": "Rob Roy from the Coast of North",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "Sunday Oct 17th 1824",
+      "date_iso": "1824-10-17",
+      "place_ms": "",
+      "courses": ["E by S", "W S W", "W by S", "S E by S"],
+      "winds": [],
+      "margin": "76",
+      "text": "Begins with a strong breeses from the damd[?] S W\nunder Topsails & Courses Gib & Trysail\nAt 4[?] double reefd the Topsails Trysail & F Sail\n& Wore ship to the Westward\n\nMidnight Wore ship to the Eastward\n\nAt 3 turned one reef out of Topsails\n\nEnds strong breeses & heavy sea from S W\n\n                                   46.42\n     1 1/2 pts                    133.18",
+      "lat_ms": "46.42",
+      "lon_ms": "133.18",
+      "lat": 46.7,
+      "lon": -133.3
+    },
+    {
+      "continued": false,
+      "date_ms": "Monday 18 Oct 1824",
+      "date_iso": "1824-10-18",
+      "place_ms": "",
+      "courses": ["S E by S", "S E", "S E by S", "S S E"],
+      "winds": ["S W by S", "South"],
+      "margin": "107",
+      "text": "Moderate from the S W & foggy dirty weather\nsent up F. T. G yard & set it\n\nThroughout the night a thick fog\n\nAt 6 sent up Royal yards & set the sails\n\nAt 11 it cleard up a little\nbut the fog soon came on again. Reeving new[?]\nRigging from the new Hawser\n\n1 1/2[?] Points               Obs Latt 44.48 N.\nVariation       Long by Dead Reckoning 132.14 West\nof\nthe\nCompass",
+      "lat_ms": "Obs Latt 44.48 N.",
+      "lon_ms": "Long by Dead Reckoning 132.14 West",
+      "lat": 44.8,
+      "lon": -132.2333
+    }
+  ],
+  "uncertain": "17 October: the word before 'S W' in the first line reads 'damd' but is doubtful; the hour after 'At' in 'At 4 double reefd' is unclear; the latitude and longitude are written as bare figures without labels (46.42 / 133.18); the variation '1 1/2 pts' has a small 2 written above it. 18 October: the variation fraction could be 1 1/2 or 1 1/4; 'new' at the end of 'Reeving new' is cramped at the page edge. Foxing and stains over the middle of the page do not obscure the text. Pencil day's-run figures 76 and 107.",
+  "summary": "The Rob Roy at sea, 17-18 October 1824: strong south-west winds and a heavy sea on the 17th, wearing ship west and then east under double-reefed topsails; on the 18th moderate, thick fog, yards sent up again and new running rigging rove from the new hawser. Positions 46.42 N 133.18 W and 44.48 N 132.14 W."
+}

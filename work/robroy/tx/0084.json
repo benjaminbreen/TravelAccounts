@@ -1,0 +1,75 @@
+{
+  "leaf": 84,
+  "kind": "journal",
+  "running_head": "",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "12 Ap 1822",
+      "date_iso": "1822-04-12",
+      "place_ms": "Hudson Hoo",
+      "text": "This day pleasant but rather cool and no trade with the\nIndians recd a man from Capt Harris, vessel to take an account of\nSkins",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "13th",
+      "date_iso": "1822-04-13",
+      "place_ms": "Hudson Hoo",
+      "text": "At about 5 OC hove up and swep out of the Harbour\nin Company with the Lascar after getting out in the straits\nhad light breezes from the Northward the Lascar along side\nat sun down opposite Prince Fredericks Sound for which the\nLascar bore away No 2",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "14th",
+      "date_iso": "1822-04-14",
+      "place_ms": "",
+      "text": "At day light this morning abrest of the Hazy Islands (there is\nmore of them than is laid down on the Charts) with a fine north West\nbreeze at dark abrest of Douglass Island on the North Side before dark\nsaw the Wolf Rock. Douglass Island appears to be a very dangerous place\nfor a ship in the night or if becalmed near it as the tide is very strong\nbetween it and the Island of Archipalago and there is rocks ~~&c~~ on evry side\nside of it. particulary on the West side ~~of it~~ they make off I should think\na mile & a half      141 days from Boston",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "15th",
+      "date_iso": "1822-04-15",
+      "place_ms": "",
+      "text": "At day light this morning becalmed off Kigarnee point when a large\nCanoe containing about 25 Natives from North Island came along side with\na Chief by the name of Skid,a,ga,lee[?]. Cowell went on shore with them\nwe were becalmed off here untill about 3 OC. a large Canoe came off with\nSkitagates[?] a famos Chief of that tribe purchased 8 Black Skins\nat 5 OC bore away for Cape Murry with light breezes",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "16",
+      "date_iso": "1822-04-16",
+      "place_ms": "",
+      "text": "this morning a little to the Eastward of Cape Northumberland with\nlight breezes making the best of our way for Nasse. at about 3 OC\nopposite Isle Ewas[?] saw a large rock off it distant 1 1/2 miles, abrest of\npoint Whaly at sun down, and took a fine breeze up the Straits\nat 12 OC at night ~~abrest~~ of Nasse the wind dying away towed into\nthe harbour ~~and~~ soon heard a Gun and was boarded by the Chief\nmate of the Ship Hamilton",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "17",
+      "date_iso": "1822-04-17",
+      "place_ms": "",
+      "text": "This day commences with a thick South East wind with fog\nand continues untill night little or no trade",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "'Hudson Hoo' is written as a heading beside the 12 April date. 'No 2' written after the 13 April entry, meaning unclear (perhaps a reference mark). A gap of about six blank lines separates 13 and 14 April. Chief's name read 'Skid,a,ga,lee' with commas between syllables; last syllable doubtful (lee/lus). 'Skitagates' second letter could be h (Shitagates). 'Isle Ewas' doubtful. '141 days from Boston' is as written. 'evry side / side' repeated across the line break.",
+  "summary": "12-17 April 1822: at Hudson Hoo, then out in company with the Lascar, which bears away for Prince Fredericks Sound. The brig passes the Hazy Islands, Douglass Island and Wolf Rock; off Kigarnee point a canoe from North Island brings a chief (Skid,a,ga,lee) and Cowell goes ashore with them; 8 black skins bought from the chief Skitagates. She then goes by Cape Northumberland and point Whaly to Nasse, where the chief mate of the ship Hamilton boards her."
+}

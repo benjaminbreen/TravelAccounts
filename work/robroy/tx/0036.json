@@ -1,0 +1,51 @@
+{
+  "leaf": 36,
+  "kind": "sea-log",
+  "running_head": "to the North West Coast of America",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "Monday Nov 19th 1821",
+      "date_iso": "1821-11-19",
+      "place_ms": "",
+      "courses": ["N 1/2 E", "N by E", "North", "N 1/2 E", "N by E", "N by E 1/2 E"],
+      "winds": ["N W by W"],
+      "margin": "160",
+      "text": "Commences with Strong breezes and clear\nall drawing sail out by the wind\nAt 10 A M Took in the Spencer\nAt 2 A M took in the F & M Top Gallant\nSail At 6 A M Set M Top. G. Sail Stiff breezes\n& Cloudy\nAt 11 A M Single Reefd the Topsails & furld\nM T. G. Sail Ends fresh breezes & Cloudy\n96 ds Out\nNo Obs",
+      "lat_ms": "No Obs",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Tuesday Nov 20 1821 Pacific Ocean",
+      "date_iso": "1821-11-20",
+      "place_ms": "",
+      "courses": ["N by E", "N W", "N W by W"],
+      "winds": ["N W", "S S W", "South"],
+      "margin": "135",
+      "text": "Begins strong breezes and Cloudy under Single Reef\nTopsails. At 3 Rainy Let the reefs out of the M Topsail\nand set Top Gallant Sails\nAt 5 unreefd F. T. Sail Trysail and set the Spencer\nAt 9 P M Set F. T. M Steeringsail\nAt 5 Set Top Gallant Steeringsails\nEnds fine breezes and pleasant Studingsails\nBelow and Aloft\nObs Lat 36.36\n97 ds Out",
+      "lat_ms": "Obs Lat 36.36",
+      "lon_ms": "",
+      "lat": -36.6,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Wednesday Nov 21 1821",
+      "date_iso": "1821-11-21",
+      "place_ms": "",
+      "courses": ["N W by W", "N W", "N W by W"],
+      "winds": ["S E", "S E by E", "E S E"],
+      "margin": "Supposed to have taken\nthe trades\n177",
+      "text": "This 24 hours begins with Moderate breezes\nand pleasant all drawing sail out before the\nWind. At 8 P M took in Larbord Lower Steeringsail\nFine breezes throughout the Night\nAt 7 A M Set the Main Sail\nEnds pleasant the hands employed on the Rigging\nand Making sails Obs Lat 34.30 South\n98 ds from Boston U S America",
+      "lat_ms": "Obs Lat 34.30 South",
+      "lon_ms": "",
+      "lat": -34.5,
+      "lon": null
+    }
+  ],
+  "uncertain": "Column headings 'Courses' and 'Winds' are written at the top. On 19 Nov the first time is written 'At 10 A M' where P M would be expected; copied as written. Latitude on 20 Nov has no hemisphere written; south assumed. 'Supposed to have taken the trades' is written sideways in the winds column on 21 Nov. Pencil sums beside it (about 133/136, 134, 33, 176/177) are faint and not transcribed in full; the day's distance is pencilled as 177. The 20 Nov course 'N W' may be a wind entry misplaced.",
+  "summary": "The Rob Roy continues north in the Pacific, 19-21 November 1821, 96-98 days from Boston, from about 38 S to 34.30 S. The wind shifts from north-west through south to south-east and the writer supposes they have taken the trades; the hands work on the rigging and make sails."
+}

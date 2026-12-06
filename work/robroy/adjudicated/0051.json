@@ -1,0 +1,77 @@
+[
+ {
+  "first": "breeses",
+  "second": "breezes",
+  "correct": "breeses",
+  "verdict": "first",
+  "note": "no z form; written with s"
+ },
+ {
+  "first": "do x",
+  "second": "",
+  "correct": "do x",
+  "verdict": "equivalent",
+  "note": "placement of the second longitude line only"
+ },
+ {
+  "first": "",
+  "second": "do x",
+  "correct": "do x",
+  "verdict": "equivalent",
+  "note": "same placement difference"
+ },
+ {
+  "first": "breese",
+  "second": "breeze",
+  "correct": "breese",
+  "verdict": "first"
+ },
+ {
+  "first": "shortend",
+  "second": "shorten d",
+  "correct": "shortend",
+  "verdict": "equivalent",
+  "note": "superscript d"
+ },
+ {
+  "first": "Tackd",
+  "second": "Tack d",
+  "correct": "Tackd",
+  "verdict": "equivalent",
+  "note": "superscript d"
+ },
+ {
+  "first": "suppose",
+  "second": "suppos d",
+  "correct": "supposd",
+  "verdict": "second",
+  "note": "small raised d after suppos"
+ },
+ {
+  "first": "breeses",
+  "second": "breezes",
+  "correct": "breeses",
+  "verdict": "first"
+ },
+ {
+  "first": "Jib",
+  "second": "Gib",
+  "correct": "Gib",
+  "verdict": "second",
+  "note": "capital matches the G of Gall on the next line"
+ },
+ {
+  "first": "Sturingsails",
+  "second": "Steeringsails",
+  "correct": "Steeringsails",
+  "verdict": "second",
+  "note": "two e loops between t and r"
+ },
+ {
+  "first": "their",
+  "second": "there",
+  "correct": "there",
+  "verdict": "second",
+  "note": "no i dot; doubtful"
+ }
+]

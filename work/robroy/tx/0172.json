@@ -1,0 +1,37 @@
+{
+  "leaf": 172,
+  "kind": "sea-log",
+  "running_head": "of North West America to the Sandwich Islands",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "Wednesday October 27th 1824",
+      "date_iso": "1824-10-27",
+      "place_ms": "",
+      "courses": ["S S W", "S by W"],
+      "winds": ["N E by E", "N E by E"],
+      "margin": "70",
+      "text": "Moderate breeze from the the Sth & Eastd\nall plain Sail out\nAt 9 P.M. set the Lower Studdingsail\nmidnight cloudy\nEnds light breezes & pleasant\nObs Lat 31.22 North\nLong by Obs Distance\nof Sun & Moon 147.24 00\nbut not supposed to be\ncorrect or 1° to the[?] ^Westward^\nVariation 1 point East by Dead Reckoning 143.12\n1167 days from Boston",
+      "lat_ms": "Obs Lat 31.22 North",
+      "lon_ms": "Long by Obs Distance of Sun & Moon 147.24 00 ; by Dead Reckoning 143.12",
+      "lat": 31.367,
+      "lon": -147.4
+    },
+    {
+      "continued": false,
+      "date_ms": "Thursday October 28th 1824",
+      "date_iso": "1824-10-28",
+      "place_ms": "",
+      "courses": ["S by W", "Calm", "S E", "S S E", "S E by S 1/2 S[?]", "S S E"],
+      "winds": ["N E", "S S W", "S W"],
+      "margin": "56",
+      "text": "Commences with very light breezes from the NE\n& cloudy all sail out\nMidnight Calm & hazy\nEnds moderate breezes from the quarter to which\nwe want to steer S W & long Passage\n1 point Variation\n1168 Days out\nLat Obs 30.21 North\nLong from Obs 147.16\nDead Reckg 143. 4",
+      "lat_ms": "Lat Obs 30.21 North",
+      "lon_ms": "Long from Obs 147.16 ; Dead Reckg 143. 4",
+      "lat": 30.35,
+      "lon": -147.267
+    }
+  ],
+  "uncertain": "27 Oct: the remark says 'Sth & Eastd' but both winds in the column read N E by E (the first could be 'S E by E'; the letters are flourished). The qualification under the lunar longitude is small and cramped: read as 'but not supposed to be correct or 1° to the Westward', with 'Westward' written above a struck or blotted word; doubtful. On both days the longitude by lunar observation (147.24, 147.16) is about four degrees west of the dead-reckoning figure (143.12, 143.4); the lon field uses the observed value as the instructions require, though the writer himself doubts it on the 27th. 28 Oct: 'Calm' is written across hours 11-1 with a brace; the fourth course is cramped. 'Lat Obs' has a pen stroke through 'Lat' that may be a flourish rather than a deletion. Pencil 70 and 56 at the foot of each day.",
+  "summary": "On the passage from North West America to the Sandwich Islands, 27-28 October 1824, in light airs and calm near 31-30 N. A lunar observation puts the longitude about four degrees west of the dead reckoning; the writer notes 1167 and 1168 days from Boston and complains of a head wind and long passage."
+}

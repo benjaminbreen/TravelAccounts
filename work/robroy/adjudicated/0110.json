@@ -1,0 +1,188 @@
+[
+ {
+  "first": "breeses",
+  "second": "breezes",
+  "correct": "breeses",
+  "verdict": "first",
+  "note": "written with s, no z"
+ },
+ {
+  "first": "N E",
+  "second": "NE",
+  "correct": "N E",
+  "verdict": "equivalent",
+  "note": "word division"
+ },
+ {
+  "first": "to",
+  "second": "t",
+  "correct": "to",
+  "verdict": "equivalent",
+  "note": "the writer's 'to' is a t with a dot-like o"
+ },
+ {
+  "first": "breeses",
+  "second": "breezes",
+  "correct": "breeses",
+  "verdict": "first",
+  "note": "written with s, no z"
+ },
+ {
+  "first": "breeses",
+  "second": "breezes",
+  "correct": "breeses",
+  "verdict": "first",
+  "note": "written with s, no z"
+ },
+ {
+  "first": "breeses",
+  "second": "breezes",
+  "correct": "breeses",
+  "verdict": "first",
+  "note": "written with s, no z"
+ },
+ {
+  "first": "breeses",
+  "second": "breezes",
+  "correct": "breeses",
+  "verdict": "first",
+  "note": "written with s, no z"
+ },
+ {
+  "first": "Sebastiers",
+  "second": "Sebastiens",
+  "correct": "Sebastiers",
+  "verdict": "first",
+  "note": "ends -iers"
+ },
+ {
+  "first": "a",
+  "second": "",
+  "correct": "a[?]",
+  "verdict": "unreadable",
+  "note": "'a' followed by a long stroke, could be 'as'; not clearly struck"
+ },
+ {
+  "first": "breeses",
+  "second": "breezes",
+  "correct": "breeses",
+  "verdict": "first",
+  "note": "written with s, no z"
+ },
+ {
+  "first": "breeses",
+  "second": "breezes",
+  "correct": "breeses",
+  "verdict": "first",
+  "note": "written with s, no z"
+ },
+ {
+  "first": "Sebastiers",
+  "second": "Sebastiens",
+  "correct": "Sebastiers",
+  "verdict": "first"
+ },
+ {
+  "first": "breeses",
+  "second": "breezes",
+  "correct": "breeses",
+  "verdict": "first",
+  "note": "written with s, no z"
+ },
+ {
+  "first": "breeses",
+  "second": "breezes",
+  "correct": "breeses",
+  "verdict": "first",
+  "note": "written with s, no z"
+ },
+ {
+  "first": "s",
+  "second": "",
+  "correct": "Skidegates.s",
+  "verdict": "first"
+ },
+ {
+  "first": "ahead",
+  "second": "",
+  "correct": "ahead",
+  "verdict": "equivalent",
+  "note": "placement of the insertion; the caret stands after 'enterance'"
+ },
+ {
+  "first": "hauld",
+  "second": "ahead haul",
+  "correct": "hauld",
+  "verdict": "first",
+  "note": "superscript d present; 'ahead' is the insertion placed by its caret"
+ },
+ {
+  "first": "Pt",
+  "second": "lite",
+  "correct": "Pt[?]",
+  "verdict": "unreadable",
+  "note": "blotted insertion above the line"
+ },
+ {
+  "first": "hauld up",
+  "second": "haul d",
+  "correct": "hauld ~~up~~",
+  "verdict": "second",
+  "note": "'up' is struck through; superscript d present"
+ },
+ {
+  "first": "on",
+  "second": "or",
+  "correct": "on",
+  "verdict": "first"
+ },
+ {
+  "first": "breeses",
+  "second": "breezes",
+  "correct": "breeses",
+  "verdict": "first",
+  "note": "written with s, no z"
+ },
+ {
+  "first": "tackd",
+  "second": "tack d",
+  "correct": "tackd",
+  "verdict": "equivalent",
+  "note": "superscript d written inline vs separated"
+ },
+ {
+  "first": "breeses",
+  "second": "breezes",
+  "correct": "breeses",
+  "verdict": "first",
+  "note": "written with s, no z"
+ },
+ {
+  "first": "the",
+  "second": "",
+  "correct": "",
+  "verdict": "second",
+  "note": "the strike runs through 'the' as well as 'Westd'"
+ },
+ {
+  "first": "prime",
+  "second": "primes",
+  "correct": "primes",
+  "verdict": "second",
+  "note": "final s tail present"
+ },
+ {
+  "first": "breeses",
+  "second": "breezes",
+  "correct": "breeses",
+  "verdict": "first",
+  "note": "written with s, no z"
+ },
+ {
+  "first": "breeses",
+  "second": "breezes",
+  "correct": "breeses",
+  "verdict": "first",
+  "note": "written with s, no z"
+ }
+]

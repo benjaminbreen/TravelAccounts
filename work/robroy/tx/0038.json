@@ -1,0 +1,51 @@
+{
+  "leaf": 38,
+  "kind": "sea-log",
+  "running_head": "Rob Roy To the Coast of N W America",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "Sunday Nov 25 1821",
+      "date_iso": "1821-11-25",
+      "place_ms": "",
+      "courses": ["N W by W", "N W"],
+      "winds": ["E by S", "N E", "Variable"],
+      "margin": "122",
+      "text": "Commences with moderate breezes\nand cloudy all drawing sail out\nAt 7 took in the Larbourd Steeringsails\nEnds pleasant but Cloudy\n102 ds out Obs Lat 26,44",
+      "lat_ms": "Obs Lat 26,44",
+      "lon_ms": "",
+      "lat": -26.733,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Monday Novr 26th 1821",
+      "date_iso": "1821-11-26",
+      "place_ms": "",
+      "courses": ["N W by N", "N W", "N W by N", "N W 1/2 N", "N W by N"],
+      "winds": [],
+      "margin": "93",
+      "text": "Commences with light breezes and pleasant\nAt 1/2 past 3 P M Saw a Sail to the Northward Standing\nAthwart us At 4 Shortned sail for ~~him~~ ^the Ship^ and hauld\nour wind he showing English ~~Collurs~~ Colours and bore\ndown, as we supposed to speak us; but when within\nMusket shot of us hauld his wind to avoid Speaking\n~~the Villain~~[?] * an Englishmans trick\nAt 9 P M took in the Larbourd Steeringsails\nAt 11 Set Lower Steeringsail Obs Lat 25,21 S\n103 ds Out\n*",
+      "lat_ms": "Obs Lat 25,21 S",
+      "lon_ms": "",
+      "lat": -25.35,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Tuesday Nov 27th 1821",
+      "date_iso": "1821-11-27",
+      "place_ms": "",
+      "courses": ["N W", "N W by W", "N W", "N W by W", "N W"],
+      "winds": ["E N E", "N E", "S E", "E S E"],
+      "margin": "105",
+      "text": "Begins with a moderate breeze and cloudy\nall drawing sail out\nAt 1/2 past 1 A M Light Squalls of rain —\ntook in the Steeringsails at 3 Set them again\nAt day light Cloudy\nEnds pleasant breezes and Cloudy\nObs Lat 24.15\n104 ds Out",
+      "lat_ms": "Obs Lat 24.15",
+      "lon_ms": "",
+      "lat": -24.25,
+      "lon": null
+    }
+  ],
+  "uncertain": "In the 26 Nov entry two words before 'an Englishmans trick' are heavily struck and smudged; they appear to read 'the Villain' and are followed by an asterisk, with a second asterisk at the foot of the entry but no note attached to it. 'him' is struck and 'the Ship' written above. No winds entered for 26 Nov. The last digit of the year in the 27 Nov heading is overwritten (1821). Latitudes on 25 and 27 Nov have no hemisphere written; south assumed. A faint reversed offset of writing from the facing page shows below the 25 Nov entry and is not text of this page. Margin figures in pencil.",
+  "summary": "The Rob Roy sails north-west in the Pacific, 25-27 November 1821, 102-104 days from Boston, from 26.44 S to 24.15 S. On the 26th a ship under English colours bears down as if to speak, then hauls her wind within musket shot to avoid speaking, which the writer calls an Englishman's trick."
+}

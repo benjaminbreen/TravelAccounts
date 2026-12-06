@@ -1,0 +1,37 @@
+{
+  "leaf": 175,
+  "kind": "sea-log",
+  "running_head": "Rob Roy from the North",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "Tuesday November 2d 1824",
+      "date_iso": "1824-11-02",
+      "place_ms": "",
+      "courses": ["W S W", "W by S", "West", "W by S"],
+      "winds": [],
+      "margin": "131",
+      "text": "Commences with moderate breezes from Northd\n& pleasant\nAt 6 squally took in & made sail occasionly\nEnds pleasant & warm\n1 pt Obs Lat 20.37 North\n1/2 \" for Swell from Obs Long 157.41 W\n1173 days Dead Reckoning 152.29 W",
+      "lat_ms": "Obs Lat 20.37 North",
+      "lon_ms": "from Obs Long 157.41 W ; Dead Reckoning 152.29 W",
+      "lat": 20.617,
+      "lon": -157.683
+    },
+    {
+      "continued": false,
+      "date_ms": "Wednesday Nov 3d 1824",
+      "date_iso": "1824-11-03",
+      "place_ms": "",
+      "courses": [],
+      "winds": [],
+      "margin": "150\nWhole distance from\nthe N W Coast —\n2732 Miles\npr Log\nWhole distance from\nBoston 22341 Miles",
+      "text": "Commences moderate from N N E & cloudy\nAt 1 PM made the high land of Owhyhee above the\nClouds bearing pr Compass S W about 50 miles\ndistant\nAt 3 PM the first officer was knocked over board\nby the Spencer sheet block but fortunately caught hold\nof the Main chain plate which saved him\nMidnight fresh breezes & Clear\nAt 6 AM abrest of the Island of Tahoorowa\ndis 3 Miles & a part of Mowee in Range\nEnds moderate & Cloudy Ranai the Southn point\nbearing N by E dis 3 Miles",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "2 Nov: no winds are entered in the column. Two knot figures are written over (hours 3 and 4 of the second watch). '1 pt' is the variation; '1/2 \" for Swell' is an allowance. The observed longitude reads 157.41 W, which is about five degrees west of the dead reckoning and west of the islands sighted the next day; the figure is clear on the page, and is used in lon as written. 3 Nov: the hour, knot, course and wind columns are empty; the distance totals are written across those columns at the left. Pencil 131 and 150. Place names as spelled: Owhyhee, Tahoorowa, Mowee, Ranai (the last begins with a capital that could be R or K; read as Ranai). 'Southn' could be 'Southd'.",
+  "summary": "The Rob Roy reaches the Sandwich Islands. On 3 November 1824 she sights the high land of Owhyhee, the first officer is knocked overboard by the spencer sheet block but saves himself on the main chain plate, and by morning she is abreast of Tahoorowa with Mowee and the south point of Ranai in view. Totals: 2732 miles by log from the NW Coast, 22341 miles from Boston."
+}

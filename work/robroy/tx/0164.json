@@ -1,0 +1,37 @@
+{
+  "leaf": 164,
+  "kind": "sea-log",
+  "running_head": "West America to the Sandwich Islands",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "Monday Oct 11th",
+      "date_iso": "1824-10-11",
+      "place_ms": "",
+      "courses": ["W S W", "S W by W", "S W", "S S W", "S by W", "South"],
+      "winds": ["South", "S S E", "S E by E", "E S E"],
+      "margin": "77",
+      "text": "Begins with a light breese from the South & dark\ncloudy weather\nAt 7 P.M took in Royals & flying jib\n\nMidnight cloudy - took a very heavy swell\nfrom the South\n\nEnds with a strong breeses & heavy swell\n                    Latt Obs 53.26 North\nVar = 2 pts East   Long D R .135.48",
+      "lat_ms": "Latt Obs 53.26 North",
+      "lon_ms": "Long D R .135.48",
+      "lat": 53.4333,
+      "lon": -135.8
+    },
+    {
+      "continued": false,
+      "date_ms": "Tuesday October 12th 1824",
+      "date_iso": "1824-10-12",
+      "place_ms": "",
+      "courses": ["S by W", "S S W", "S W by S", "S S W", "S by W", "S W 1/2 W[?]", "S 1/2 W[?]"],
+      "winds": ["E S E", "S E"],
+      "margin": "81",
+      "text": "Commences with a stiff breese & cloudy\na heavy swell from the South\n\nSun down thick fog\n\nMidnight clear & moderate\n\nLatter Part foggy\n\nEnds fresh breeses & cloudy\n                              Obs Latt 52.27 North\n1 3/4 points Variation East D R Long 137./12 W",
+      "lat_ms": "Obs Latt 52.27 North",
+      "lon_ms": "D R Long 137./12 W",
+      "lat": 52.45,
+      "lon": -137.2
+    }
+  ],
+  "uncertain": "Running head continues from the facing page ('... coast of North / West America to the Sandwich Islands'). In the 11 October courses, 'S W' and 'S S W' are written one above the other at hours 7-8. In the 12 October courses the last two ('S W 1/2 W', 'S 1/2 W') are cramped and doubtful. The figure 81 under the 12 October courses is very faint (pencil); 77 under the 11th is the day's run.",
+  "summary": "The Rob Roy at sea bound from the Northwest Coast to the Sandwich Islands, 11-12 October 1824, standing southward with south-easterly winds, a heavy southerly swell and fog; observed latitudes 53.26 N and 52.27 N."
+}

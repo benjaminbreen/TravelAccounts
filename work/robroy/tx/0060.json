@@ -1,0 +1,51 @@
+{
+  "leaf": 60,
+  "kind": "sea-log",
+  "running_head": "to the Coast of North West America",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "Friday Feb 8th 1822",
+      "date_iso": "1822-02-08",
+      "place_ms": "",
+      "courses": ["N N E ½ E"],
+      "winds": ["West", "N N W[?]"],
+      "margin": "60 / 98 / 158[?] [pencil sum written slantwise in the Courses column]; 14[?] / 98[?] [pencil, right of the remarks]",
+      "text": "This 24 hours Begins with a strong\nbreeze from the Westward and squally\nAt 1 P M a heavy squall from the S W reefd the\nTop Sails Fore Sail & Trysail & took in the Jib\nAt 5 P M heavy squalls Double reef the Trysail\nMidnight let out reefs fine Breezes\nEnds Gentle breezes & pleasant\n177 Ds out\nLat 31.14",
+      "lat_ms": "Lat 31.14",
+      "lon_ms": "",
+      "lat": 31.233,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Saturday Feby 9th 1822",
+      "date_iso": "1822-02-09",
+      "place_ms": "",
+      "courses": ["N N E ½ E"],
+      "winds": ["S W", "S S W", "West"],
+      "margin": "164 [pencil, foot of the Courses column]",
+      "text": "Begins with moderate breezes from S W all sail out\nAt 7 furld the M Sail\nAt 9 took in Top Gallant sail & Single reef the M Top Sail\n½ past 12 squally attended with rain & Sharp\nlightning Close reefd the top sails & Clued up the F Top Sail\nAt 4 moderate let out all reefs\nEnds pleasant & Clear\n178\nObs Lat 33.09",
+      "lat_ms": "Obs Lat 33.09",
+      "lon_ms": "",
+      "lat": 33.15,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Sunday Feby 10th 1822",
+      "date_iso": "1822-02-10",
+      "place_ms": "",
+      "courses": ["N N E ½ E", "N N E", "N N E ½ E"],
+      "winds": ["West", "S W", "S S W"],
+      "margin": "162 [pencil, foot of the Courses column]",
+      "text": "Commences with moderate breezes and pleasant\nAt 7 took in the Trysail\n11 P M Set the Fore Top Gallant Sail Jib & Trysail\n1 A M Took in the Trysail & Jib\nEnds moderate & pleasant\nLat 35.07\n179 days from Boston",
+      "lat_ms": "Lat 35.07",
+      "lon_ms": "",
+      "lat": 35.117,
+      "lon": null
+    }
+  ],
+  "uncertain": "Feb 8 heading and first lines are in pale ink with pen flourishes and two small blots over them. The second wind on Feb 8 reads 'N N W' but is doubtful given the south-westerly squall in the remarks. Pencil sums in the Courses column (60, 98, total about 158) and a faint pencil fraction at right are later arithmetic and only partly legible. The winds on Feb 9 ('S S W', 'West') are in faint ink or pencil. '178' on Feb 9 stands alone inside a flourish, without 'ds out'. No longitudes on this page.",
+  "summary": "8 to 10 February 1822, Rob Roy running N N E ½ E before westerly and south-westerly winds, with squalls, rain and lightning on the 8th and 9th. Latitude rises from 31.14 to 35.07 N; 177 to 179 days from Boston."
+}

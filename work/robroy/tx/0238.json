@@ -1,0 +1,31 @@
+{
+  "leaf": 238,
+  "kind": "notes",
+  "running_head": "",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "",
+      "date_iso": null,
+      "place_ms": "",
+      "text": "Lascars passage from the Sdch Isls 31 days Mentors 35\n— \" —\nFreight to the amount of 25000 $ was put on board the Sultan by Mr\nHing's[?] which had been received [stain] the Lascar - she had been at\nthe Islands a year - expences 5000 . Champions 5500 in 8 months\nthe Lascars includes Salt provisions Bread &c &c $4500",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "",
+      "date_iso": null,
+      "place_ms": "",
+      "text": "At Ship 25 h[?] | 1 01. 28\nh[?] 24\n~~23~~ 24 | 25 01 28\n | 22 04 43\n | 2,56.45 Long West —\nD & D[?] 23d Midnight 15. 33\n24 Noon 15.39\n6\n3\n15 38\n4\n15.42",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "A brown stain covers one or two words in line 2 of the note ('received [by? / from?] the Lascar'). The name after 'by Mr' at the start of line 2 is doubtful: read Hing's, could be Hunj's / Thing's or similar. The first word 'Freight' has a stroke through it that may be a cancellation or just a pen flourish. 'Sdch Isls' is a superscript abbreviation for Sandwich Islands. In the calculation the small letter above '25' and before '24' looks like 'h' (hours); 'D & D' may be moon symbols or an abbreviation; '2,56.45 Long West' is a time difference (25 01 28 less 22 04 43), not a position, so no lat/lon is recorded. Rest of the page blank.",
+  "summary": "Notes comparing passages from the Sandwich Islands (Lascar 31 days, Mentor 35) and on freight and expenses: $25,000 freight put aboard the Sultan, the Lascar a year at the islands with expenses of 5000, the Champion's 5500 in eight months, the Lascar's provisions $4500. Below is a scratch longitude-by-time calculation and an interpolation between midnight of the 23rd and noon of the 24th."
+}

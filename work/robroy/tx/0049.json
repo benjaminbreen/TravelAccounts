@@ -1,0 +1,51 @@
+{
+  "leaf": 49,
+  "kind": "sea-log",
+  "running_head": "Brig Rob Roy Daniel Cross Commander",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "~~Thursday Nov 22d 1821~~\nMonday Decr 10th 1821",
+      "date_iso": "1821-12-10",
+      "place_ms": "",
+      "courses": ["~~N W by W[?]~~", "~~N W~~", "~~N W by W[?]~~", "~~N W~~", "N W"],
+      "winds": ["S E", "East"],
+      "margin": "148 [pencil]",
+      "text": "Commences with light breezes and\npleasant At 1/2 past 7 P M Set the\nLower & M Top Mast Sturingsail\nAt 5 furld the Trysail\nAt 11 P M Set the Trysail\nAt 1 AM Set Main Sail and\nSpencer Ends moderate & Clear\n117 ds out Obs Lat 1.53 S",
+      "lat_ms": "Obs Lat 1.53 S",
+      "lon_ms": "",
+      "lat": -1.883,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Tuesday Decr 11th 1821",
+      "date_iso": "1821-12-11",
+      "place_ms": "",
+      "courses": ["N W 1/2 N", "N W"],
+      "winds": ["S E"],
+      "margin": "120 [pencil]",
+      "text": "This 24 hours Begins with light Breezes\nall Light Sails out\nAt 7 P M furld the Trysail & Set the Larboard\nLower Sturingsail\nAt 9 P M Set the Trysail\nEnds pleasant N B to whom it may concern the steward\nhas got the itch and has had it all the passage\n& the Scoundrell ~~[illegible, smeared]~~ of it\nObs Lat 0.31 South\n118 ds Out",
+      "lat_ms": "Obs Lat 0.31 South",
+      "lon_ms": "",
+      "lat": -0.517,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Wednesday Decr 12. 1821",
+      "date_iso": "1821-12-12",
+      "place_ms": "",
+      "courses": ["N W"],
+      "winds": ["S E"],
+      "margin": "85[?] [pencil]",
+      "text": "Begins Light breezes & Clear all drawing\nsail out\nAt 8 P M took in the Trysail\nMidnight Clear\nEnds Light airs from S E and excesive warm\n~~this day Crossed the equator the second time\nthis passage~~ Obs Lat 0.34 N\n119 ds Out",
+      "lat_ms": "Obs Lat 0.34 N",
+      "lon_ms": "",
+      "lat": 0.567,
+      "lon": null
+    }
+  ],
+  "uncertain": "A first date line 'Thursday Nov 22d 1821' is struck and replaced by 'Monday Decr 10th 1821'. Several course entries for 10 Dec are struck through and hard to read (N W by W or similar); only 'N W' stands. 'Sturingsail' (studdingsail) spelling approximate. On 11 Dec several words after 'Scoundrell' are struck and smeared with a wet wash; they may read 'has gave it to half of [us]' but are not legible. The sentence about crossing the equator on 12 Dec is struck through. Pencil distance figures in the margin (148, 120, 85?) faint.",
+  "summary": "Rob Roy running north-west in the Pacific with south-east winds, 10-12 December 1821, 117-119 days out, crossing the equator from 1.53 S to 0.34 N. The writer notes that the steward has had the itch all the passage."
+}

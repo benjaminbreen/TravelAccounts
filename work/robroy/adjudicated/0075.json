@@ -1,0 +1,77 @@
+[
+ {
+  "first": "to",
+  "second": "",
+  "correct": "",
+  "verdict": "second",
+  "note": "no 'to' on the page: 'over the Eastward'"
+ },
+ {
+  "first": "Eastd",
+  "second": "East d",
+  "correct": "Eastd",
+  "verdict": "equivalent",
+  "note": "superscript d written inline or not"
+ },
+ {
+  "first": "",
+  "second": "the",
+  "correct": "",
+  "verdict": "first",
+  "note": "'the' is struck through, with 'East' written above"
+ },
+ {
+  "first": "off",
+  "second": "of",
+  "correct": "off",
+  "verdict": "first"
+ },
+ {
+  "first": "",
+  "second": "do",
+  "correct": "",
+  "verdict": "first",
+  "note": "'do' has a strike line through it, which runs on into 'by'"
+ },
+ {
+  "first": "Isld",
+  "second": "Isl d",
+  "correct": "Isld",
+  "verdict": "equivalent",
+  "note": "superscript d written inline or not"
+ },
+ {
+  "first": "Isld",
+  "second": "Isl d",
+  "correct": "Isld",
+  "verdict": "equivalent",
+  "note": "superscript d written inline or not"
+ },
+ {
+  "first": "SSE",
+  "second": "S S E",
+  "correct": "SSE",
+  "verdict": "equivalent",
+  "note": "letter spacing"
+ },
+ {
+  "first": "Isld Esyas",
+  "second": "Isl d Ezyas",
+  "correct": "Isld Esyas",
+  "verdict": "first"
+ },
+ {
+  "first": "Isld",
+  "second": "Isl d",
+  "correct": "Isld",
+  "verdict": "equivalent",
+  "note": "superscript d written inline or not"
+ },
+ {
+  "first": "Northd",
+  "second": "North d",
+  "correct": "Northd",
+  "verdict": "equivalent",
+  "note": "superscript d written inline or not"
+ }
+]

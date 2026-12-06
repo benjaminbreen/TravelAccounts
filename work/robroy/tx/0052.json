@@ -1,0 +1,51 @@
+{
+  "leaf": 52,
+  "kind": "sea-log",
+  "running_head": "to N West America",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "Wednesday 19 Decr 1821",
+      "date_iso": "1821-12-19",
+      "place_ms": "",
+      "courses": ["N W"],
+      "winds": ["N E"],
+      "margin": "187 [pencil]",
+      "text": "Commences with fine breeses and pleasant\nAt 7 P M took in the Royals\nMidnight stiff breeses & Cloudy\n2 A M Squally took in the Top Gallant\nSturingsails At 6 Set the light Sails\n126 ds Out Obs Lat 12.46[?]\nLong Obs 133.19 W",
+      "lat_ms": "Obs Lat 12.46[?]",
+      "lon_ms": "Long Obs 133.19 W",
+      "lat": 12.767,
+      "lon": -133.317
+    },
+    {
+      "continued": false,
+      "date_ms": "Thursday 20 Decr 1821",
+      "date_iso": "1821-12-20",
+      "place_ms": "",
+      "courses": ["N W by N", "N W"],
+      "winds": ["N E"],
+      "margin": "[pencil sum] 16 / 90 / 20 / 72 / 16 / 214\n218 Miles dis pr Log",
+      "text": "Begins with stiff breeses and Cloudy\nunder a press of Sail\nAt 2 P M took in the Light Sails\nAt 5 Set the F. T. M. Sturingsail\nEnds pleasant Obs Lat 15,17\n127 ds out",
+      "lat_ms": "Obs Lat 15,17",
+      "lon_ms": "",
+      "lat": 15.283,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Friday 21 Decr 1821",
+      "date_iso": "1821-12-21",
+      "place_ms": "",
+      "courses": ["N W by W", "W N W"],
+      "winds": ["N E"],
+      "margin": "[pencil sum] 40 / 38 / 45 / 73 / 196\n196 [pencil]",
+      "text": "Commences with strong breeses and hazy\nAt 2 P. M Set the Royals & Flying Jib\nAt 7 Took them in\nAt 6 Set Royals Flying Jib & F & M T. G\nSturingsails\nObs Lat 16,59\n128 ds from Boston\n[flourish]",
+      "lat_ms": "Obs Lat 16,59",
+      "lon_ms": "",
+      "lat": 16.983,
+      "lon": null
+    }
+  ],
+  "uncertain": "19 Dec latitude minutes read as 46 (the 6 is written like a stroke; could be 41 or 44). Latitudes have no N/S letter; north from sequence. Pencil arithmetic in the courses column (distance sums) is faint; totals read 214 and 196, and the ink note '218 Miles dis pr Log' sits at the foot of 20 Dec. A small faint pencil sum above the 21 Dec date line is not legible. A later pencil folio number '51' is at the lower right corner.",
+  "summary": "Rob Roy in the north-east trades, 19-21 December 1821, 126-128 days from Boston, steering north-west from about 12.46 N to 16.59 N; longitude observed 133.19 W on the 19th. Fast runs, including 218 miles by log on the 20th."
+}

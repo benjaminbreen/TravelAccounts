@@ -1,0 +1,51 @@
+{
+  "leaf": 11,
+  "kind": "sea-log",
+  "running_head": "Brig ROB ROY to the",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "Saturday 1 Sept 1821",
+      "date_iso": "1821-09-01",
+      "place_ms": "",
+      "courses": ["S S E", "S E by E"],
+      "winds": ["S W by W", "Variable"],
+      "margin": "156 [pencil]",
+      "text": "Begins Pleasant at 2 Let the Reefs out of the\nT S and set the T G Sails\nAt 5 Set the Royals & flying gib\n8 Very Sharp Lightning\nDay light set the F T M Steeringsail\nLat 31.47\n17 Days out\nU S A [large flourish]",
+      "lat_ms": "Lat 31.47",
+      "lon_ms": "",
+      "lat": 31.783,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Sunday 2 Sept 1821",
+      "date_iso": "1821-09-02",
+      "place_ms": "",
+      "courses": ["S E ½ S", "S S E", "S S W", "S W ½ S"],
+      "winds": ["S W by S[?]", "S E"],
+      "margin": "62 [pencil, circled]",
+      "text": "Commences Pleasant and smooth sea\nMiddle part Cloudy — Ends pleasant\n18 days from Boston Lat 31.01\n_Rob Roy_ _Cross_ Com^d^ Dier Mate [flourishes] Lat 30.07 N\n31.01",
+      "lat_ms": "Lat 31.01",
+      "lon_ms": "",
+      "lat": 31.017,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Monday",
+      "date_iso": "1821-09-03",
+      "place_ms": "",
+      "courses": ["S by W", "S ½ E", "S S W"],
+      "winds": ["Winds this 24 hs Variable [written sideways up the Winds column]"],
+      "margin": "Calm [across K/F columns at hours 5-7, second half]; 35 [pencil]",
+      "text": "Begins Pleasant Light Winds & Smooth\nsea\nat 8 Set the F. T. Mast & F. T. Gallant steeringsails\nat 11 P M took them in\nLat 30.07\n19 ds from Boston",
+      "lat_ms": "Lat 30.07",
+      "lon_ms": "",
+      "lat": 30.117,
+      "lon": null
+    }
+  ],
+  "uncertain": "Saturday's latitude reads 31.47, which is a drop of some three and a half degrees from 35.19 on 30 August (no latitude was entered on 31 August); the figures are clear as written. In the Sunday entry a second latitude 'Lat 30.07 N' is written beside the names, with '31.01' written small beneath it, apparently a correction (30.07 is Monday's latitude). The first Sunday wind is cramped: 'S W S' or 'S W by S'. The Monday entry has no ruled heading, only the word 'Monday' written above the first line. The sideways note in the Winds column is read 'Winds this 24 hs Variable'; 'hs' is doubtful. Ink offset and blots across the lower part of the page.",
+  "summary": "Rob Roy 17 to 19 days from Boston, standing south from 31.47 N to 30.07 N in pleasant weather with light variable winds and a calm. A line names 'Rob Roy, Cross Comd, Dier Mate'."
+}

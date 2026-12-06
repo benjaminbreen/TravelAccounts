@@ -1,0 +1,173 @@
+{
+ "slug": "robroy",
+ "short": "The Rob Roy journal",
+ "title": "Journal of a Voyage Round the World in the Brig Rob Roy, 1821–1825",
+ "keeper": "William Bryant",
+ "dates": "16 August 1821 – 28 August 1825",
+ "years": [
+  1821,
+  1825
+ ],
+ "repository": "Nantucket Historical Association",
+ "shelfmark": "MS220 Log 212",
+ "language": "English",
+ "summary": "A young Bostonian's journal of four years in the maritime fur trade: out round Cape Horn to Hawaii, three seasons trading for sea otter skins among the Haida, Tlingit and Tsimshian, then home by Agrihan, Canton, the Sunda Strait and Rio de Janeiro. It names chiefs and harbours, records the quarrels of rival Boston vessels, and holds a vocabulary of the trade language of the coast.",
+ "cover": 4,
+ "leaves": 242,
+ "status": "first complete transcription",
+ "source": {
+  "name": "Internet Archive",
+  "url": "https://archive.org/details/ms220log212",
+  "pageUrl": "https://archive.org/details/ms220log212/page/n{leaf}/mode/1up",
+  "rights": "Nantucket Historical Association; public domain mark"
+ },
+ "facts": [
+  [
+   "Manuscript",
+   "Nantucket Historical Association, Research Library, MS220 Log 212. 242 leaves."
+  ],
+  [
+   "Images",
+   "<a href=\"https://archive.org/details/ms220log212\">Internet Archive, ms220log212</a>"
+  ],
+  [
+   "Kept by",
+   "William Bryant (1798–1857) of Springfield, Massachusetts"
+  ],
+  [
+   "Vessels",
+   "Brig Rob Roy of Boston, Daniel Cross master, 1821–24; ship Mentor, George Newell, 1823 and 1824–25; brig Lascar, James Harris, 1825"
+  ],
+  [
+   "Owners",
+   "Bryant &amp; Sturgis, Boston"
+  ],
+  [
+   "Earlier editions",
+   "None found"
+  ],
+  [
+   "Transcription",
+   "67,000 words. Measured accuracy of the first reading 98.2 per cent on a sample of 34 leaves; see the introduction."
+  ]
+ ],
+ "sections": [
+  {
+   "id": "front",
+   "title": "Covers and title pages",
+   "from": 0,
+   "to": 4,
+   "dates": "",
+   "vessel": "robroy",
+   "blurb": "The label on the cover, a stationer's ticket, a title page covered in pen trials, and a clean second title page."
+  },
+  {
+   "id": "outward",
+   "title": "Boston to the Sandwich Islands",
+   "from": 5,
+   "to": 54,
+   "dates": "16 Aug – 27 Dec 1821",
+   "vessel": "robroy",
+   "blurb": "The sea log of the outward passage: the Atlantic, the Falklands, fifteen days off Cape Horn, and up the Pacific to Hawaiʻi in 134 days. Copied verse and notes fill the spare leaves."
+  },
+  {
+   "id": "hawaii-1",
+   "title": "At the Sandwich Islands",
+   "from": 55,
+   "to": 56,
+   "dates": "28 Dec 1821 – 27 Jan 1822",
+   "vessel": "robroy",
+   "blurb": "Kawaihae and Honolulu, and a dinner aboard the brig Owhyhee with Liholiho and Kalanimoku."
+  },
+  {
+   "id": "to-coast",
+   "title": "Oʻahu to the Northwest Coast",
+   "from": 57,
+   "to": 65,
+   "dates": "29 Jan – 25 Feb 1822",
+   "vessel": "robroy",
+   "blurb": "North through winter gales to a landfall on the Queen Charlotte Islands and an anchorage at Kaigani."
+  },
+  {
+   "id": "kaigani",
+   "title": "Kaigani, the vocabulary and the pilot's notes",
+   "from": 66,
+   "to": 78,
+   "dates": "26 Feb – 5 Mar 1822, with later notes",
+   "vessel": "robroy",
+   "blurb": "First days of trade and a description of the Kaigani Haida; the word lists of Haida, Tlingit and Newettee; then notes on harbours, rocks, tides and the seasonal movements of the tribes, added over three years."
+  },
+  {
+   "id": "coast-1",
+   "title": "On the coast in the Rob Roy",
+   "from": 79,
+   "to": 124,
+   "dates": "9 Mar 1822 – 9 Mar 1823",
+   "vessel": "robroy",
+   "blurb": "A year of cruising between Kaigani, Tongass, the Nass, Skidegate, Sebassa's harbour and the Stikine, in company and competition with the Hamilton, Sultan, Owhyhee, Lascar and Frederick."
+  },
+  {
+   "id": "mentor-coast",
+   "title": "On the coast in the ship Mentor",
+   "from": 125,
+   "to": 138,
+   "dates": "10 Mar – 24 July 1823",
+   "vessel": "mentor",
+   "blurb": "The writer shifts to the Mentor for a season among the Tlingit of Clarence Strait and Chatham Strait, ending at Nahwitti on Vancouver Island."
+  },
+  {
+   "id": "coast-2",
+   "title": "Back in the Rob Roy",
+   "from": 139,
+   "to": 162,
+   "dates": "24 July 1823 – 7 Oct 1824",
+   "vessel": "robroy",
+   "blurb": "Two more winters on the coast: hurricanes at Tongass, land furs in place of sea otter, the deaths of chiefs, and the last cruise before the brig sails for the islands."
+  },
+  {
+   "id": "to-hawaii",
+   "title": "The coast to the Sandwich Islands",
+   "from": 163,
+   "to": 175,
+   "dates": "8 Oct – 3 Nov 1824",
+   "vessel": "robroy",
+   "blurb": "The sea log resumes for the passage south to Hawaiʻi."
+  },
+  {
+   "id": "mentor-canton",
+   "title": "In the Mentor to Canton",
+   "from": 176,
+   "to": 189,
+   "dates": "15 Dec 1824 – 26 Jan 1825",
+   "vessel": "mentor",
+   "blurb": "Across the Pacific with James Hunnewell as fellow passenger: Wake Island, Hawaiians and English deserters on Agrihan, Macao, Lintin and Whampoa."
+  },
+  {
+   "id": "lascar-rio",
+   "title": "In the Lascar from Canton to Rio de Janeiro",
+   "from": 190,
+   "to": 220,
+   "dates": "7 Mar – 14 July 1825",
+   "vessel": "lascar",
+   "blurb": "Down the China Sea, through the Banca and Sunda Straits, across the Indian Ocean and round the Cape, to three weeks' detention at Rio."
+  },
+  {
+   "id": "lascar-home",
+   "title": "Rio de Janeiro to Boston",
+   "from": 221,
+   "to": 230,
+   "dates": "15 July – 28 Aug 1825",
+   "vessel": "lascar",
+   "blurb": "The last leg north through the Atlantic to a landfall on Cape Cod, four years after sailing."
+  },
+  {
+   "id": "end",
+   "title": "End leaves",
+   "from": 231,
+   "to": 241,
+   "dates": "",
+   "vessel": "lascar",
+   "blurb": "Blank leaves, a table of distances sailed, a worked lunar observation, bets with Captain Harris and pencilled trading orders."
+  }
+ ]
+}

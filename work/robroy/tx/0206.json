@@ -1,0 +1,51 @@
+{
+  "leaf": 206,
+  "kind": "sea-log",
+  "running_head": "from Canton to Boston via Rio Janeiro",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "Thursday Ap 28th",
+      "date_iso": "1825-04-28",
+      "place_ms": "",
+      "courses": ["W 1/2 N", "W by N"],
+      "winds": ["S S W", "Eastd"],
+      "margin": "",
+      "text": "Begins with a fresh breeze from the S S W &\npleasant At 3 P M the Mate struck a porpoise & I having\nsomething to do with it stepped very carelessly into the Coil\nof the rope which fetched a round turn round my leg & came\nvery near breaking it. Midnight wind veerd round to\nthe Eastd & fresh breezes ends the same\nDis 182 Var 25° W Obs Latt 30.44\nCourse W 1/2 N & W by N 35 08 Longd",
+      "lat_ms": "Obs Latt 30.44",
+      "lon_ms": "35 08 Longd",
+      "lat": -30.733,
+      "lon": 35.133
+    },
+    {
+      "continued": false,
+      "date_ms": "Friday 29 Ap",
+      "date_iso": "1825-04-29",
+      "place_ms": "",
+      "courses": ["W N W"],
+      "winds": ["E", "E N E"],
+      "margin": "",
+      "text": "Commences strong breezes from E & cloudy\nat 8 took in T. G. Stearing sails during the night fresh breezes\nmiddle part lightening in the Northd Ends brisk breezes from E N E\n& Cloudy & hazy in the Westward\nObs Latt 30 56 S\nCourse W N W no currant as yet\nDis 190 Miles pr Log Longd 31.29 E\n5\n31 34\nVar 2 1/2 points Westerly",
+      "lat_ms": "Obs Latt 30 56 S",
+      "lon_ms": "Longd 31.29 E / 5 / 31 34",
+      "lat": -30.933,
+      "lon": 31.567
+    },
+    {
+      "continued": false,
+      "date_ms": "Saturday 30 Ap",
+      "date_iso": "1825-04-30",
+      "place_ms": "",
+      "courses": ["to 6 W N W", "remainder S W by W"],
+      "winds": ["E N E"],
+      "margin": "",
+      "text": "A fresh gale from E N E & cloudy under a press of sail\nat sun down thick & hazy & supposing ourselves near the\nAfrican coast jibed ship to the south of West during\nthe night fresh gales & a rough tumbling sea\nlatter part cloudy & Wind the same Obs Latt 32.52\nDis 191 Miles Longd 29. ~~40~~ ^17^ E\nCourse to 6 W N W\nremainder S W by W\nVar 2 1/2 points\n13 Miles S W Current",
+      "lat_ms": "Obs Latt 32.52",
+      "lon_ms": "Longd 29. ~~40~~ ^17^ E",
+      "lat": -32.867,
+      "lon": 29.283
+    }
+  ],
+  "uncertain": "Running head continues 'Lascar homeward Passage' on the facing page; 'via' is small and read from context of the strokes. Thursday and Saturday latitudes have no N/S letter (south assumed); Thursday longitude has no E. Friday: under the longitude 31.29 E a small 5 is written and a line drawn with 31 34 beneath, apparently a 5' correction; lon uses 31.34. Saturday: longitude minutes 40 struck through and 17 written above; lon uses 29.17. 'Stearing sails' as spelled (studding sails).",
+  "summary": "Brig Lascar, Canton to Boston via Rio, 28-30 April 1825, approaching the south-east coast of Africa from about 30.7 S 35 E to 32.9 S 29.3 E with fresh easterly winds and runs of 182-191 miles. On the 28th the mate struck a porpoise and the writer stepped into the coil of the line, which nearly broke his leg; on the 30th, thinking themselves near the African coast, they jibed to the south of west and noted 13 miles of SW current."
+}

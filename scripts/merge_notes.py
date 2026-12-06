@@ -1,0 +1,69 @@
+"""Merge the note files in work/robroy/notes/ into texts/robroy/entities.src.json
+and add the coast harbours and itinerary to texts/robroy/route.src.json.
+
+Run from the repository root:  python3 scripts/merge_notes.py
+Then run scripts/build_robroy.py.
+"""
+import json, glob, os, re, sys
+ROOT = os.path.join(os.path.dirname(__file__), "..")
+W = os.path.join(ROOT, "work", "robroy"); OUT = os.path.join(ROOT, "texts", "robroy")
+
+lines = set()
+for f in glob.glob(os.path.join(W, "tx", "*.json")):
+    d = json.load(open(f, encoding="utf8"))
+    for e in d.get("entries", []):
+        mg = e.get("margin"); mg = "; ".join(map(str, mg)) if isinstance(mg, list) else (mg or "")
+        for t in (e.get("text") or "", str(mg), e.get("place_ms") or ""):
+            lines.update(t.split("\n"))
+blob = "\n".join(lines)
+
+ents, seen = [], {}
+for f in sorted(glob.glob(os.path.join(W, "notes", "*.json"))):
+    for e in json.load(open(f, encoding="utf8")):
+        e["id"] = re.sub(r"[^a-z0-9-]+", "-", e["id"].lower()).strip("-")
+        if e["id"] in seen:
+            if seen[e["id"]]["type"] == e["type"]:
+                print("duplicate id, merged forms:", e["id"], file=sys.stderr)
+                seen[e["id"]]["forms"] += [x for x in e.get("forms", []) if x not in seen[e["id"]]["forms"]]
+                continue
+            e["id"] += "-" + e["type"]
+        good = []
+        for fm in e.get("forms", []):
+            if not fm or "\n" in fm or "[?]" in fm or "^" in fm or "~~" in fm or len(fm) < 3 or fm not in blob:
+                print("form dropped:", e["id"], repr(fm), file=sys.stderr); continue
+            good.append(fm)
+        e["forms"] = good
+        e.pop("split_form", None)
+        seen[e["id"]] = e; ents.append(e)
+
+# one spelling, one record: the first record to claim a form keeps it unless leaf ranges separate them
+owner = {}
+for e in ents:
+    for fm in list(e["forms"]):
+        o = owner.get(fm)
+        if o and not (o.get("leaves") or e.get("leaves")):
+            print(f"form {fm!r} claimed by {o['id']} and {e['id']}; kept for {o['id']}", file=sys.stderr)
+            e["forms"].remove(fm)
+        else:
+            owner.setdefault(fm, e)
+json.dump(ents, open(os.path.join(OUT, "entities.src.json"), "w", encoding="utf8"), ensure_ascii=False, indent=1)
+
+# route: coast stops are the places the itinerary names
+r = json.load(open(os.path.join(OUT, "route.src.json"), encoding="utf8"))
+itin = json.load(open(os.path.join(W, "itinerary.json"), encoding="utf8"))
+alias = json.load(open(os.path.join(W, "stop_alias.json"), encoding="utf8")) if os.path.exists(os.path.join(W, "stop_alias.json")) else {}
+by = {e["id"]: e for e in ents}
+r["stops"] = [s for s in r["stops"] if s.get("region") != "coast"]
+have = set()
+for x in itin:
+    x["stop"] = alias.get(x["stop"], x["stop"])
+    x.update({"five-fathom-hole": {"name": "5 fathom Hole"}, "departure": {"name": "Departure from the coast"}}.get(x["stop"], {}))
+    e = by.get(x["stop"])
+    if x["stop"] in have: continue
+    if not e or e.get("lat") is None:
+        print("itinerary stop without a located place:", x["stop"], file=sys.stderr); continue
+    have.add(x["stop"])
+    r["stops"].append({"id": e["id"], "region": "coast"})
+r["itinerary"] = itin
+json.dump(r, open(os.path.join(OUT, "route.src.json"), "w", encoding="utf8"), ensure_ascii=False, indent=1)
+print(len(ents), "entities;", len(have), "coast stops;", len(itin), "itinerary records")

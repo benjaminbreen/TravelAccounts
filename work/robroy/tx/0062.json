@@ -1,0 +1,51 @@
+{
+  "leaf": 62,
+  "kind": "sea-log",
+  "running_head": "Islands to the Coast of North West America",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "Thursday Feby 14th 1822",
+      "date_iso": "1822-02-14",
+      "place_ms": "",
+      "courses": ["North", "N by W"],
+      "winds": ["S W", "West", "S by W[?]"],
+      "margin": "184 [pencil, foot of the Courses column]",
+      "text": "Begins with a strong breeze and hazy\nAt 2 P M furld the M Sail & Top Gallant Sails\nAt 5 Close reef the Topsails\n7 unreefd the Top Sails & Set Jib & Spencer & T. G. Sails\nAt 3 A M Took in T. G Sails & Close reef the Topsails\ntook in Jib and Spencer and reef F Sail\nEnds with a fresh Breeze & hazy\n183 ds out\nNo Obs",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Friday Feby 15th 1822",
+      "date_iso": "1822-02-15",
+      "place_ms": "",
+      "courses": ["N by W"],
+      "winds": ["W S W"],
+      "margin": "127 [pencil, foot of the Courses column]",
+      "text": "Commences with a Strong Gale from the Westward\nand thick hazy weather & heavy sea\n2 P M Sent down Top Gallant Yards\nAt 9 Let one reef out from the Top Sails & Fore Sail\nand set the Spencer\nAt 2 A M Let one reef out of the Trysail Set the\nM Sail & Jib At 5 A M unreefd the Top Sails\nEnds thick & hazy weather\nNo Observation this 2 days\n184 ds out\n\"A wandering bark upon whose path way shone\nAll stars of heaven except the guiding one\"\nT. Moore",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Saturday Feby 16th 1822",
+      "date_iso": "1822-02-16",
+      "place_ms": "",
+      "courses": ["N by W", "up W by N", "off N N W[?]", "up N W by W", "off N by W"],
+      "winds": ["W S W"],
+      "margin": "137 [pencil, foot of the Courses column]",
+      "text": "Commences with a fresh Gale and hazy At 4 furld\nthe Main Sail.\nAt 7 P M Single reef the Top Sails & took in the Trysail\n9 P M Close reef the Top Sails\nMiddle part heavy showers of rain ½ past 3 Reefd the\nF Sail\nAt 5 a tremendous gale struck us from the S West\ntook in the Fore Sail & Fore top Sail and hove too under\na Close reefd Main Top Sail — Makes 7 points Lee way\ndrift 2 Miles pr hour\nEnds with a heavy Gale & a tremendous Sea\n185 ds out",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "No latitude on any of the three days ('No Obs', 'No Observation this 2 days'; none written on the 16th). Feb 14: third wind reads 'S by W', doubtful. Feb 16: the hove-to headings are written 'up ... off ...' across the F and Courses columns; the first 'off' point looks like 'N N W' but the first letter is unclear. The first digit of '185' is blotted. The couplet on Feb 15 is in a smaller script, in quotation marks, signed 'T. Moore' (initial could be 'F').",
+  "summary": "14 to 16 February 1822, Rob Roy standing north in westerly gales and thick hazy weather with no observations. On the 16th a violent south-west gale makes her heave to under a close-reefed main topsail, drifting 2 miles an hour. The 15th ends with a couplet attributed to T. Moore. 183 to 185 days out."
+}

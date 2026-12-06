@@ -1,0 +1,23 @@
+{
+  "leaf": 183,
+  "kind": "sea-log",
+  "running_head": "Journal on board Ship Mentor Geo Newell master",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "",
+      "date_iso": "1825-01-06",
+      "place_ms": "",
+      "courses": [],
+      "winds": [],
+      "margin": "",
+      "text": "at 12 Oc loaded with potatoes. in the morning the Englishman\n& Kanackers came off again. one of the Islanders had a letter from the\nEnglish Captain which unraveled the business. It appears that about\n10 years ago some sailors or who from the Sandwich Islands. formed\na plan for settling this Island & taking these Islanders with them\narrived here & began their settlement, soon after the Spaniards who\nhad heard of it ~~&~~ came & took them off - carried them to\nGuham. & held the Islanders in slavery untill the English Capt\ntook them away and landed them here about a year ago\nThis Island is one of the Ladrones and is about 15 miles in\ncircumferance in approaching it it presents a delightful & enchan-\nting appearance, it is pretty high & covered from the waters edge\nto the top with trees & srubes ~~&~~ which I believe are always green\nIt abounds with hogs, ^Fowls^ Coco nuts, Bread fruit, Plantin, Sugar Cain\nPotatoes, mellons, &c &c & upon the whole I think I should like to live\nhere Better than any place I have seen yet, & I regret my\nillness would not permit me to go on shore on so delightful a spot\nat 7 Oc the Capt & Hunnewell in the Whale Boat & the 2d Mate in\nthe Stern went on shore by the Kanackers that the Englishmen are\ndeserters from two whale ships ~~Ap~~ At 11 Oc the Boats returned\nladen with Coco Nuts & potatoes, Hunnewell having been washed\naway with the serf &c Their 2 men Kanackers ~~3~~ 4 Women 1 Girl\n3 Englishmen\nLatt of Agragan 18.48 North\nLongd by Account. 146.29 East",
+      "lat_ms": "Latt of Agragan 18.48 North",
+      "lon_ms": "Longd by Account. 146.29 East",
+      "lat": 18.8,
+      "lon": 146.483
+    }
+  ],
+  "uncertain": "Whole page continues the 6 January 1825 entry from the previous leaf (sea day ending noon of the 7th); no new date heading. The time abbreviations after 12, 7 and 11 are a small looped mark read as PM / AM from context. 'some sailors or who from the Sandwich Islands' is as written (sense incomplete). 'Guham' as spelled. 'srubes' (shrubs) as spelled. 'in the Stern went on shore by the Kanackers that the Englishmen are deserters' is as written; words seem to have been omitted by the writer (e.g. 'Stern boat', 'told by'). A struck false start 'Ap' or 'Af' precedes 'At 11'. In the count of people a figure (3?) is overwritten by 4 before 'Women'; '3 Englishmen' is added small in the left margin below. There is a smudge over the line after 'slavery'.",
+  "summary": "Continuation of the visit to Agragan in the Ladrones, 6-7 January 1825. A letter from the English captain explains that Sandwich Islanders brought to settle the island about ten years before were carried off by the Spaniards to Guham and held in slavery until he landed them here a year ago. The writer describes the island and its produce, regrets being too ill to land; the Capt and Hunnewell go ashore and the boats return with coconuts and potatoes. People there: 2 Kanacker men, 4 women, 1 girl, 3 Englishmen (said to be deserters from two whale ships)."
+}

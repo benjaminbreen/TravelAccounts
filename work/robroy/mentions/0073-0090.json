@@ -1,0 +1,1387 @@
+[
+ {
+  "type": "person",
+  "key": "cross",
+  "forms": [
+   "informed the Capt",
+   "the Captain",
+   "between the Capt"
+  ],
+  "leaves": [
+   80,
+   88
+  ],
+  "what": "Not named on these leaves; 'the Capt' is told by the second officer that the brig is adrift at North Island (80) and puts Lampher in irons for being saucy to him (88)."
+ },
+ {
+  "type": "person",
+  "key": "dier",
+  "forms": [
+   "the first officer"
+  ],
+  "leaves": [
+   89
+  ],
+  "what": "Not named; the sailor Rodman is put in irons for striking the first officer at Nass (89). Assumed to be Dier."
+ },
+ {
+  "type": "person",
+  "key": "lampher",
+  "forms": [
+   "Lampher",
+   "Lamphier",
+   "the 2d officer",
+   "the 2d Mate"
+  ],
+  "leaves": [
+   80,
+   83,
+   87,
+   88
+  ],
+  "what": "Second mate of the Rob Roy. Reports the brig adrift at North Island (80); pulls down Cowell's hair and strikes him at Hudson Hoo (83); put off duty for refusing to go ashore (87); put in irons, released and goes on board the Hamilton (88)."
+ },
+ {
+  "type": "person",
+  "key": "harris",
+  "forms": [
+   "Capt Harris"
+  ],
+  "leaves": [
+   78,
+   82,
+   83,
+   84
+  ],
+  "what": "Master of the brig Lascar. Reports a sunken rock in the passage to Ellicanoo (78); left Ellicanoo for Hudson Hoo two days before the Rob Roy came (82); found at Hudson Hoo, agreement to divide skins to 1 September, present at the Cowell affair (83); sends a man to take account of skins (84)."
+ },
+ {
+  "type": "person",
+  "key": "clark",
+  "forms": [
+   "Capt Clark"
+  ],
+  "leaves": [
+   79,
+   80,
+   86
+  ],
+  "what": "Master of the ship Sultan. Jones says he left Cocklanes the day before (79); boards the Rob Roy at Narse, having collected all the skins (80); leaves Tattas Key 26 April (86)."
+ },
+ {
+  "type": "person",
+  "key": "martain",
+  "forms": [
+   "Capt Martin"
+  ],
+  "leaves": [
+   80,
+   85,
+   88,
+   89
+  ],
+  "what": "Master of the ship Hamilton ('what there was left of him'), dines on board (80); agrees to divide skins to mid July, called 'the old rat', says he never knew so heavy a wind on the coast (85); Lampher asks to go to his ship (88); his boat's crew were once saved by Clewer (89)."
+ },
+ {
+  "type": "person",
+  "key": "grimes",
+  "forms": [
+   "Capt Grimes",
+   "Grimes"
+  ],
+  "leaves": [
+   86
+  ],
+  "what": "Master of the brig Owhyhee; arrives at Tattas Key 27 April, says he has collected 170 black skins, the writer dines with him (86). The name is twice split across a line break ('Capt / Grimes')."
+ },
+ {
+  "type": "person",
+  "key": "stetson",
+  "forms": [
+   "Capt Stutson"
+  ],
+  "leaves": [
+   83
+  ],
+  "what": "Indians report him further up Chatham Straits than Hudson Hoo, 8 April (83). Reading Stutson/Stetson doubtful."
+ },
+ {
+  "type": "person",
+  "key": "hill",
+  "forms": [
+   "Capt Hill"
+  ],
+  "leaves": [
+   79
+  ],
+  "what": "Of the brig Otter; killed the father of Shakes's wife 'some time sence', for which Shakes is said to mean to take a vessel (79)."
+ },
+ {
+  "type": "person",
+  "key": "porter",
+  "forms": [
+   "Porter"
+  ],
+  "leaves": [
+   85
+  ],
+  "what": "Master of the Hamilton 'a number of years ago' when Mr Fox and the boat's crew were killed at Nasse (85)."
+ },
+ {
+  "type": "person",
+  "key": "fox",
+  "forms": [
+   "Mr Fox"
+  ],
+  "leaves": [
+   85
+  ],
+  "what": "Second mate of the Hamilton under Porter, murdered with the boat's crew at Nasse years before, after the clerk struck an Indian while trading; the man who shot him comes on board 20 April (85)."
+ },
+ {
+  "type": "person",
+  "key": "capt-sturgis",
+  "forms": [
+   "Capt Sturgis"
+  ],
+  "leaves": [
+   87
+  ],
+  "what": "Neacoot is on board drunk wearing 'Capt Sturgis Hussar suit' (87). A captain; may or may not be the Mr Sturgis of Canton (seed key sturgis-canton)."
+ },
+ {
+  "type": "person",
+  "key": "vancouver",
+  "forms": [
+   "Vancouver"
+  ],
+  "leaves": [
+   74,
+   77,
+   81
+  ],
+  "what": "George Vancouver, cited for his charts: outer rocks off Warrens Island no further out than he laid them (74); variation of the compass values (77); named Port Conclusion (81)."
+ },
+ {
+  "type": "person",
+  "key": "neacoot",
+  "forms": [
+   "Neacoot",
+   "Necoot"
+  ],
+  "leaves": [
+   79,
+   87
+  ],
+  "what": "'Head Chief' at Cocklanes; drinks 'Quan Hootler' and goes off drunk, troublesome when drunk (79). On board at Clemell Citty with Shakes and Jones; drunk in Capt Sturgis's hussar suit (87)."
+ },
+ {
+  "type": "person",
+  "key": "shakes",
+  "forms": [
+   "Shakes"
+  ],
+  "leaves": [
+   79,
+   87
+  ],
+  "what": "Chief of the Stickene tribe, on board at Cocklanes; 'a pretty crafty fellow', said to intend taking a vessel to revenge his wife's father, killed by Capt Hill of the Otter (79). On board at Clemell Citty (87)."
+ },
+ {
+  "type": "person",
+  "key": "jones",
+  "forms": [
+   "Jones"
+  ],
+  "leaves": [
+   79,
+   87
+  ],
+  "what": "Chief who comes off at Cocklanes and dines; says Capt Clark left the day before and that the Stickene tribe are there (79). On board at Clemell Citty; reading doubtful there (87)."
+ },
+ {
+  "type": "person",
+  "key": "cowell",
+  "forms": [
+   "Cowell",
+   "Cowill"
+  ],
+  "leaves": [
+   79,
+   81,
+   83,
+   84
+  ],
+  "what": "Indian chief taken as interpreter and pilot from Tattas Key (79); fowling with the writer (79); sick and afraid of dying in bed (81); insulted and struck by Lampher at Hudson Hoo, threatens to kill him (83); goes ashore with the North Island canoe off Kigarnee point (84)."
+ },
+ {
+  "type": "person",
+  "key": "sebassa",
+  "forms": [
+   "Shebashers"
+  ],
+  "leaves": [
+   86
+  ],
+  "what": "As a person: the only native to come off in the gale at the Shebashers anchorage, 3 May (86). The same word is used for the place."
+ },
+ {
+  "type": "person",
+  "key": "edenshaw",
+  "forms": [
+   "U, den, so"
+  ],
+  "leaves": [
+   80
+  ],
+  "what": "One of two chiefs on board at North Island when the anchor broke, 19 March (80)."
+ },
+ {
+  "type": "person",
+  "key": "chin-josh",
+  "forms": [
+   "Chin Josh"
+  ],
+  "leaves": [
+   80
+  ],
+  "what": "Chief on board at North Island with U, den, so, 19 March (80). Reading doubtful."
+ },
+ {
+  "type": "person",
+  "key": "skidagalee",
+  "forms": [
+   "Skid,a,ga,lee"
+  ],
+  "leaves": [
+   84
+  ],
+  "what": "Chief in a large canoe of about 25 natives from North Island, off Kigarnee point, 15 April; Cowell goes ashore with them (84). Last syllable doubtful."
+ },
+ {
+  "type": "person",
+  "key": "skitagates",
+  "forms": [
+   "Skitagates"
+  ],
+  "leaves": [
+   84
+  ],
+  "what": "'A famos Chief of that tribe' who comes off in a large canoe off Kigarnee point, 15 April; 8 black skins bought (84). The name is that of Skidegate; whether he is the seed 'easter-connor' is not said."
+ },
+ {
+  "type": "person",
+  "key": "cockax",
+  "forms": [
+   "Coxax"
+  ],
+  "leaves": [
+   89
+  ],
+  "what": "'The Nass chief'; comes into Clemel Ceede with a large canoe, 27 May (89). Reading doubtful."
+ },
+ {
+  "type": "person",
+  "key": "clewer",
+  "forms": [
+   "Clewer"
+  ],
+  "leaves": [
+   89
+  ],
+  "what": "A native of the Cocklane tribe who joins the brig at Clemel Ceede; 'the man that saved Capt Martins boats crew and the best Indian on the Coast' (89). Reading doubtful."
+ },
+ {
+  "type": "person",
+  "key": "rodman",
+  "forms": [
+   "Rodman"
+  ],
+  "leaves": [
+   89
+  ],
+  "what": "Sailor of the Rob Roy put in irons for striking the first officer, 24 May (89). Reading doubtful."
+ },
+ {
+  "type": "person",
+  "key": "mirso",
+  "forms": [
+   "Mirso"
+  ],
+  "leaves": [
+   83
+  ],
+  "what": "Cowell asks Capt Harris 'if he forgot Mirso!' when threatening Lampher (83). A name or word, doubtful reading; apparently a person killed or an earlier affair."
+ },
+ {
+  "type": "ship",
+  "key": "rob-roy",
+  "forms": [
+   "Rob Roy",
+   "R R",
+   "our Brig"
+  ],
+  "leaves": [
+   73,
+   78,
+   83,
+   87,
+   89
+  ],
+  "what": "The brig. Note on her poor cargo of muskets and her orders (73); 'R R' marks her own bearings of 19 June and 4 Sept 1822 (78); 'our Brig' (83); named in the running heads of 87 and 89."
+ },
+ {
+  "type": "ship",
+  "key": "lascar",
+  "forms": [
+   "Lascar"
+  ],
+  "leaves": [
+   73,
+   82,
+   83,
+   84,
+   86
+  ],
+  "what": "Brig, Capt Harris. Orders to fall in with her at once cost the Rob Roy skins (73); left Ellicanoo for Hudson Hoo (82); at anchor at Hudson Hoo (83); sails out in company and bears away for Prince Fredericks Sound (84); one of two vessels to have signed the agreement (86)."
+ },
+ {
+  "type": "ship",
+  "key": "mentor",
+  "forms": [
+   "Mentor"
+  ],
+  "leaves": [
+   74,
+   78
+  ],
+  "what": "Written three times after bearings in the pilotage notes ('Mentor &', 'from port Mentor', '& 1/2 East — Mentor'), apparently as the source of the bearing (74, 78). Readings doubtful; the last could be 'Morton'."
+ },
+ {
+  "type": "ship",
+  "key": "sultan",
+  "forms": [
+   "Sultan"
+  ],
+  "leaves": [
+   79,
+   80,
+   85,
+   86,
+   90
+  ],
+  "what": "Ship, Capt Clark. Said to have left Cocklanes (79); at Narse before the Rob Roy, sails down the straits in company (80); at Kigarnee 25 April (85); leaves Tattas Key 26 April (86); at Kigarnee 28 May and sails in company 2 June (90)."
+ },
+ {
+  "type": "ship",
+  "key": "otter",
+  "forms": [
+   "Brig Otter"
+  ],
+  "leaves": [
+   79
+  ],
+  "what": "Brig, Capt Hill, who killed Shakes's father-in-law (79)."
+ },
+ {
+  "type": "ship",
+  "key": "hamilton",
+  "forms": [
+   "Hammilton",
+   "Hamilton",
+   "the H astern"
+  ],
+  "leaves": [
+   80,
+   84,
+   85,
+   86,
+   87,
+   88,
+   89,
+   90
+  ],
+  "what": "Ship, Capt Martin. Met coming out of Clemell City (80); her chief mate boards the Rob Roy at Nasse (84); skin-sharing agreement, earlier loss of Mr Fox under Porter, sails in company to Kigarnee (85); in company to Shebashers, does the trading there (86); to Clemell Citty (87); Lampher goes on board, Srow Tow taken from her (88); oil taken from her at Nass (89); in company to Kigarnee and onward (90)."
+ },
+ {
+  "type": "ship",
+  "key": "owhyhee",
+  "forms": [
+   "Owhyhee"
+  ],
+  "leaves": [
+   86
+  ],
+  "what": "Brig, Capt Grimes; arrives at Tattas Key under a reefed foresail 27 April with 170 black skins collected (86)."
+ },
+ {
+  "type": "place",
+  "key": "northwest-coast",
+  "forms": [
+   "North West America",
+   "N West America"
+  ],
+  "leaves": [
+   88,
+   90
+  ],
+  "what": "Running heads only: 'of North West America 1822' (88), 'Coast of N West America 1822' (90). Not in the entry text."
+ },
+ {
+  "type": "place",
+  "key": "boston",
+  "forms": [
+   "Boston"
+  ],
+  "leaves": [
+   79,
+   84
+  ],
+  "what": "Days out reckoned from Boston: 211 days (79), '141 days' (84, as written)."
+ },
+ {
+  "type": "place",
+  "key": "chatham-strait",
+  "forms": [
+   "Chatham straits",
+   "Chatham Straits"
+  ],
+  "leaves": [
+   73,
+   81
+  ],
+  "what": "Orders forced the brig to beat up Chatham straits, losing thirty or forty skins (73); she makes sail for them 25 March (81). 'The Straits' of leaves 81-84 are these."
+ },
+ {
+  "type": "place",
+  "key": "henegar",
+  "forms": [
+   "Henegar"
+  ],
+  "leaves": [
+   74,
+   75
+  ],
+  "what": "Bearings of rocks, ledges and the bluff of entrance; sunken rock off the Bluff of Henegar (74). Heading for two lines of native words (75)."
+ },
+ {
+  "type": "place",
+  "key": "elphn-island",
+  "forms": [
+   "Elphn[?] Isld"
+  ],
+  "leaves": [
+   74
+  ],
+  "what": "First bearing in the Henegar table, S. 30° E, 6 miles (74). Abbreviated and doubtful; perhaps Elphinstone."
+ },
+ {
+  "type": "place",
+  "key": "warrens-island",
+  "forms": [
+   "Warrens Isld",
+   "Warrins Island",
+   "Warrens Island"
+  ],
+  "leaves": [
+   74,
+   75
+  ],
+  "what": "Bearings from Henegar; outer rocks off its eastern part; course from its north point to Cov you (74). Caution about the tide at its N W point (75)."
+ },
+ {
+  "type": "place",
+  "key": "clarence-strait",
+  "forms": [
+   "Duke of Clarences Straits",
+   "Clarences Straits"
+  ],
+  "leaves": [
+   74
+  ],
+  "what": "Rock off Point St Johns at the northern entrance; sunken rock near Point Mitchel (74)."
+ },
+ {
+  "type": "place",
+  "key": "point-st-johns",
+  "forms": [
+   "pt St Johns",
+   "Pt St Johns",
+   "pt St John"
+  ],
+  "leaves": [
+   74
+  ],
+  "what": "Point at the northern entrance of Clarence Strait with a rock 1/2 or 3/4 mile off; small bay with anchorage in 14 fathoms to the eastward (74)."
+ },
+ {
+  "type": "place",
+  "key": "point-mitchel",
+  "forms": [
+   "Point Mitchel"
+  ],
+  "leaves": [
+   74
+  ],
+  "what": "A sunken rock in Clarences Straits bears S by W 1/2 W from the small island west of it (74)."
+ },
+ {
+  "type": "place",
+  "key": "skidegate",
+  "forms": [
+   "Skitegates",
+   "Skidegatess"
+  ],
+  "leaves": [
+   74,
+   75,
+   78
+  ],
+  "what": "Directions for entering by Skitegates Islands and the Hay stack Island (74); rounding Point Rose from the Skitegates' shore (75); course from Skidegatess to Sebasties (78)."
+ },
+ {
+  "type": "place",
+  "key": "haystack-island",
+  "forms": [
+   "Hay stack"
+  ],
+  "leaves": [
+   74
+  ],
+  "what": "'The Hay stack Isld', between the Skitegates Islands, steered for in entering (74). The name is split across a line break."
+ },
+ {
+  "type": "place",
+  "key": "coo-you",
+  "forms": [
+   "Cov you"
+  ],
+  "leaves": [
+   74
+  ],
+  "what": "Course W.N.W. from the north point of Warrens Island (74). Reading doubtful."
+ },
+ {
+  "type": "place",
+  "key": "sebassa-harbour",
+  "forms": [
+   "Shebasties",
+   "Sebasties",
+   "Shebashers",
+   "Sebastiers"
+  ],
+  "leaves": [
+   74,
+   78,
+   86,
+   87,
+   90
+  ],
+  "what": "Dangerous sunken rock off the entrance (74); course N N E from Skidegatess (78); the brig anchors there 30 April with the Hamilton, which is to do the trading (86); place heading for 4-5 May, not in the entry text (87); bears away for it 3 June (90). Also used as a person's name on 86."
+ },
+ {
+  "type": "place",
+  "key": "point-rose",
+  "forms": [
+   "pt Rose",
+   "Pt Rose",
+   "point Rose",
+   "Point Rose",
+   "Point rose"
+  ],
+  "leaves": [
+   75,
+   78,
+   85,
+   86,
+   87,
+   90
+  ],
+  "what": "Directions for rounding it by the lead; its breaker is a sand hill, not a rock (75); rock 5 miles off in range with Neacoon hill and Woody point (78); Hamilton thought bound round it (85); passed 30 April (86), 7 May (87), 3 June (90)."
+ },
+ {
+  "type": "place",
+  "key": "stephens-island",
+  "forms": [
+   "Stephens Isld"
+  ],
+  "leaves": [
+   75
+  ],
+  "what": "Two rocks off it are often taken for the one off Point Rose (75)."
+ },
+ {
+  "type": "place",
+  "key": "zayas-island",
+  "forms": [
+   "Esyas",
+   "Isle Ewas",
+   "Isl Ewas",
+   "Esaas"
+  ],
+  "leaves": [
+   75,
+   84,
+   85,
+   87
+  ],
+  "what": "Breaker seen off it 29 Feb 1824 (75); large rock 1 1/2 miles off (84); hurricane after passing it (85); the brig passes between it and Dundas, with a rock in the passage (87). All readings doubtful; taken as one island."
+ },
+ {
+  "type": "place",
+  "key": "browns-passage",
+  "forms": [
+   "Browns passage",
+   "Browns Passage"
+  ],
+  "leaves": [
+   75,
+   87
+  ],
+  "what": "Flood tide sets strongly east through it (75); becalmed off it 8 May (87)."
+ },
+ {
+  "type": "place",
+  "key": "cocklanes",
+  "forms": [
+   "Cocklanes"
+  ],
+  "leaves": [
+   78,
+   79
+  ],
+  "what": "Harbour described as not good; anchorage 13, 10, 8 fathoms on the west side, rocks after Point Davidson; course north from Cape Murry (78). The brig anchors there 10-14 March 1822, lat 55.03 N (79)."
+ },
+ {
+  "type": "place",
+  "key": "clemencitty",
+  "forms": [
+   "Clemel Ceede",
+   "Clemell City",
+   "Clemell Citty"
+  ],
+  "leaves": [
+   76,
+   80,
+   87,
+   89
+  ],
+  "what": "Place the Cocklain Indians move to about 1 March (76); Hamilton at anchor there (80); outer and inner harbour, 9-18 May (87, continued on 88 without the name); anchored there 25-27 May (89)."
+ },
+ {
+  "type": "place",
+  "key": "neys-harbour",
+  "forms": [
+   "Neys Harbour"
+  ],
+  "leaves": [
+   76
+  ],
+  "what": "Where the Sebastin come from their winter village about 1 March (76). Reading doubtful; could be Nass Harbour."
+ },
+ {
+  "type": "place",
+  "key": "lenna-coons",
+  "forms": [
+   "Lenna Coons"
+  ],
+  "leaves": [
+   76
+  ],
+  "what": "Place the Nass tribe leave at the end of February, return to on 1 May and leave again in June (76)."
+ },
+ {
+  "type": "place",
+  "key": "low-harbour",
+  "forms": [
+   "Low[?] Harbour"
+  ],
+  "leaves": [
+   76
+  ],
+  "what": "Harbour in Observatory Inlet to which the Nass tribe go at the end of February (76). 'Low' or 'Bow'."
+ },
+ {
+  "type": "place",
+  "key": "observatory-inlet",
+  "forms": [
+   "observatory Inlet"
+  ],
+  "leaves": [
+   76
+  ],
+  "what": "Location of the harbour the Nass tribe move to in late February (76)."
+ },
+ {
+  "type": "place",
+  "key": "lynayen-lenor",
+  "forms": [
+   "Lynayen[?] Lenor"
+  ],
+  "leaves": [
+   76
+  ],
+  "what": "Where the Nass tribe go from Lenna Coons in June (76). Very uncertain reading; may be a place or a native term."
+ },
+ {
+  "type": "place",
+  "key": "cape-murry",
+  "forms": [
+   "Cape Murry",
+   "Murry"
+  ],
+  "leaves": [
+   78,
+   79,
+   80,
+   84,
+   85,
+   90
+  ],
+  "what": "Sunken rock 1 to 1 1/2 miles off; course north to Cocklanes (78). Becalmed off it (79); rock between it and Cape Northumberland (80, name split across a line break); bore away for it (84); could not weather it in the gale (85); off it 28 May (90)."
+ },
+ {
+  "type": "place",
+  "key": "tattas-key",
+  "forms": [
+   "Tattas Key",
+   "Tatter skie"
+  ],
+  "leaves": [
+   78,
+   79,
+   81,
+   86
+  ],
+  "what": "Harbour with anchorage in 7-10 fathoms, clay bottom (78); the brig leaves it 9 March (79); cannot get in, 22 March (81, 'Tatter skie', doubtful); leaves with the Hamilton 30 April (86)."
+ },
+ {
+  "type": "place",
+  "key": "kaigani",
+  "forms": [
+   "Kigarnee"
+  ],
+  "leaves": [
+   79,
+   81,
+   85,
+   90
+  ],
+  "what": "'At Kigarnee 11 prime 9 Cubs' (79); beating between North Island and Kigarnee (81); anchors there 25 April (85) and 28 May to 2 June (90)."
+ },
+ {
+  "type": "place",
+  "key": "cape-muzon",
+  "forms": [
+   "Cape de Muzon",
+   "Kigarnee point"
+  ],
+  "leaves": [
+   81,
+   84
+  ],
+  "what": "'Kigarnee (or Cape de Muzon) point' (81); becalmed off Kigarnee point 15 April, canoes come off (84)."
+ },
+ {
+  "type": "place",
+  "key": "tongass",
+  "forms": [
+   "Tumgass",
+   "Tamgass"
+  ],
+  "leaves": [
+   78,
+   79
+  ],
+  "what": "Harbour north of Cocklanes, a basin surrounded by high trees, better than Cocklanes (78); the writer goes fowling there with Cowell (79)."
+ },
+ {
+  "type": "place",
+  "key": "point-davidson",
+  "forms": [
+   "point Davidson"
+  ],
+  "leaves": [
+   78
+  ],
+  "what": "Passed in entering Cocklanes; beyond it a rock always seen and a sunken rock (78)."
+ },
+ {
+  "type": "place",
+  "key": "ellicanoo",
+  "forms": [
+   "Ellicanoo"
+  ],
+  "leaves": [
+   78,
+   82
+  ],
+  "what": "Soundings on a probable bar at the entrance; Capt Harris reports a sunken rock (78). The brig lies there 29 March to 4 April with almost no trade (82)."
+ },
+ {
+  "type": "place",
+  "key": "cape-northumberland",
+  "forms": [
+   "Cape Northumberland"
+  ],
+  "leaves": [
+   78,
+   80,
+   84
+  ],
+  "what": "Bearing of the rock off it, 19 June 1822 (78); rock between it and Cape Murry seen (80); passed 16 April (84)."
+ },
+ {
+  "type": "place",
+  "key": "neacoon",
+  "forms": [
+   "Neacoon"
+  ],
+  "leaves": [
+   78,
+   90
+  ],
+  "what": "'Neacoon hill' in one with Woody point gives the range of the rock off Point Rose (78); the brig heaves to under Neacoon 3 June (90)."
+ },
+ {
+  "type": "place",
+  "key": "woody-point",
+  "forms": [
+   "Woody point"
+  ],
+  "leaves": [
+   78
+  ],
+  "what": "In one with Neacoon hill gives the range of the rock off Point Rose (78)."
+ },
+ {
+  "type": "place",
+  "key": "bonilla-island",
+  "forms": [
+   "Bonilla Island"
+  ],
+  "leaves": [
+   78
+  ],
+  "what": "Bears N.E. by E from Skidegatess (78)."
+ },
+ {
+  "type": "place",
+  "key": "north-island",
+  "forms": [
+   "North Island",
+   "N Island",
+   "point north",
+   "North\nIsland"
+  ],
+  "leaves": [
+   80,
+   81,
+   84
+  ],
+  "what": "The brig anchors there 19 March and nearly goes ashore when the anchor breaks (80); beats between it and Kigarnee, anchors briefly and trades 21 March (81); a canoe of 25 natives from there (84). The name is twice split across a line break ('North / Island'), given here as a form with the line break."
+ },
+ {
+  "type": "place",
+  "key": "forrester-island",
+  "forms": [
+   "Douglass or Forresters Island",
+   "Douglass Island"
+  ],
+  "leaves": [
+   81,
+   84
+  ],
+  "what": "'Douglass or Forresters Island' bearing WbyN 1/2 N (81); a dangerous place with strong tide and rocks a mile and a half off the west side (84)."
+ },
+ {
+  "type": "place",
+  "key": "hazy-islands",
+  "forms": [
+   "Hazy Islands"
+  ],
+  "leaves": [
+   81,
+   84
+  ],
+  "what": "Seen 27 March (81); more of them than the charts show (84)."
+ },
+ {
+  "type": "place",
+  "key": "cape-ommaney",
+  "forms": [
+   "Cape Ommany"
+  ],
+  "leaves": [
+   81
+  ],
+  "what": "Abreast of it and another cape left blank, 27 March (81)."
+ },
+ {
+  "type": "place",
+  "key": "port-conclusion",
+  "forms": [
+   "port Conclusion",
+   "Port Conclusion"
+  ],
+  "leaves": [
+   81,
+   82
+  ],
+  "what": "Vancouver's name; anchored 27 March in 25 fathoms, mountains about 2000 feet, no Indians; wooding and watering (81). Left 29 March (82)."
+ },
+ {
+  "type": "place",
+  "key": "hudson-hoo",
+  "forms": [
+   "Hudson Hoo",
+   "Hoods, now, Hoo"
+  ],
+  "leaves": [
+   82,
+   83,
+   84
+  ],
+  "what": "Capt Harris gone there (82); the brig anchors there 9 April beside the Lascar, later glossed 'Hoods, now, Hoo' (83); heading for 12-13 April (84)."
+ },
+ {
+  "type": "place",
+  "key": "point-gardner",
+  "forms": [
+   "point Gardner"
+  ],
+  "leaves": [
+   83
+  ],
+  "what": "Opposite it at sundown 7 April; fires on shore (83)."
+ },
+ {
+  "type": "place",
+  "key": "prince-fredericks-sound",
+  "forms": [
+   "Prince Fredericks Sound"
+  ],
+  "leaves": [
+   84
+  ],
+  "what": "The Lascar bears away for it 13 April (84)."
+ },
+ {
+  "type": "place",
+  "key": "wolf-rock",
+  "forms": [
+   "Wolf Rock"
+  ],
+  "leaves": [
+   84
+  ],
+  "what": "Seen before dark near Douglass Island, 14 April (84)."
+ },
+ {
+  "type": "place",
+  "key": "archipalago",
+  "forms": [
+   "Island of Archipalago",
+   "Archipalago point"
+  ],
+  "leaves": [
+   84,
+   87
+  ],
+  "what": "Strong tide between Douglass Island and 'the Island of Archipalago' (84); tacking to weather 'Archipalago point' at the mouth of the straits below Shebashers, 6 May (87). Possibly two different places."
+ },
+ {
+  "type": "place",
+  "key": "point-wales",
+  "forms": [
+   "point Whaly",
+   "point Wales",
+   "point wales",
+   "Point Wales"
+  ],
+  "leaves": [
+   84,
+   85,
+   89
+  ],
+  "what": "Abreast of it going up to Nasse (84); small harbour near it, good in a south-easter (85); a little north of it 25 May (89). 'Whaly' taken as the same point."
+ },
+ {
+  "type": "place",
+  "key": "nass",
+  "forms": [
+   "Narse",
+   "Nasse",
+   "Nass"
+  ],
+  "leaves": [
+   79,
+   80,
+   84,
+   85,
+   87,
+   88,
+   89
+  ],
+  "what": "Bound there 9 March (79); at anchor with the Sultan 16-18 March (80); 16-22 April with the Hamilton, first offer of 6 fathom (84, 85); made sail for it (87); 19-25 May, hundreds of canoes leaving for Pearl Harbour (88, 89; also in the running head of 89)."
+ },
+ {
+  "type": "place",
+  "key": "pearl-harbour",
+  "forms": [
+   "Pearl Harbour"
+  ],
+  "leaves": [
+   89
+  ],
+  "what": "The Nass Indians are moving there: 500, 300 and 200 canoes seen on successive days (89)."
+ },
+ {
+  "type": "place",
+  "key": "dundas-island",
+  "forms": [
+   "Dundas"
+  ],
+  "leaves": [
+   87
+  ],
+  "what": "Becalmed off Esaas and Dundas; passes between them at night (87)."
+ },
+ {
+  "type": "place",
+  "key": "canal-de-principe",
+  "forms": [
+   "the Canal"
+  ],
+  "leaves": [
+   90
+  ],
+  "what": "'Off the enterance of the Canal', bound for Sebastiers, 3 June (90). Not named further."
+ },
+ {
+  "type": "people",
+  "key": "cocklane-people",
+  "forms": [
+   "Cocklain Indians",
+   "Cocklane tribe"
+  ],
+  "leaves": [
+   76,
+   89
+  ],
+  "what": "Leave their winter village for Clemel Ceede about 1 March (76); Clewer is of this tribe (89)."
+ },
+ {
+  "type": "people",
+  "key": "sebassa-people",
+  "forms": [
+   "Sebastin"
+  ],
+  "leaves": [
+   76
+  ],
+  "what": "'Continually changing their residence'; come from the winter village to Neys Harbour about 1 March (76). Reading doubtful."
+ },
+ {
+  "type": "people",
+  "key": "nass-people",
+  "forms": [
+   "Nass tribe"
+  ],
+  "leaves": [
+   76
+  ],
+  "what": "Seasonal moves between Lenna Coons, a harbour in Observatory Inlet and 'Lynayen Lenor' (76)."
+ },
+ {
+  "type": "people",
+  "key": "stickene-people",
+  "forms": [
+   "Stickene tribe",
+   "Stickene Chiefs",
+   "Stickene Tribe"
+  ],
+  "leaves": [
+   79
+  ],
+  "what": "At Cocklanes in March 1822, so furs are said to be plenty; their chief Shakes on board (79)."
+ },
+ {
+  "type": "word",
+  "key": "took-a-hook-quana",
+  "forms": [
+   "Took a hook quan.a"
+  ],
+  "leaves": [
+   75
+  ],
+  "what": "Unexplained line under the heading Henegar, in a smaller hand; native words or names (75)."
+ },
+ {
+  "type": "word",
+  "key": "hickene-skuck",
+  "forms": [
+   "Hickene[?] Skuck"
+  ],
+  "leaves": [
+   75
+  ],
+  "what": "Second unexplained line under Henegar, followed by 'do' (ditto) (75)."
+ },
+ {
+  "type": "word",
+  "key": "quan-hootler",
+  "forms": [
+   "Quan[?] Hootler"
+  ],
+  "leaves": [
+   79
+  ],
+  "what": "What Neacoot drank before going off intoxicated; not glossed (79). Compare 'quan.a' on 75."
+ },
+ {
+  "type": "word",
+  "key": "primes",
+  "forms": [
+   "prime",
+   "primes"
+  ],
+  "leaves": [
+   79,
+   88
+  ],
+  "what": "Prime skins: '11 prime 9 Cubs' at Kigarnee, 'two prime skins' (79); '10 primes' (88, doubtful)."
+ },
+ {
+  "type": "word",
+  "key": "cubs",
+  "forms": [
+   "Cubs"
+  ],
+  "leaves": [
+   79
+  ],
+  "what": "Skins of young sea otters, counted with primes: '11 prime 9 Cubs' (79)."
+ },
+ {
+  "type": "word",
+  "key": "cagen",
+  "forms": [
+   "Cagen"
+  ],
+  "leaves": [
+   80
+  ],
+  "what": "Doubtful word after 'has collected all the Skins', partly under a blot (80). Perhaps the trade term 'squagen'."
+ },
+ {
+  "type": "word",
+  "key": "sharger",
+  "forms": [
+   "Shaeger"
+  ],
+  "leaves": [
+   80
+  ],
+  "what": "Doubtful word following 'Cagen' and a blot (80). Perhaps the trade term 'Sharger'."
+ },
+ {
+  "type": "word",
+  "key": "chiee",
+  "forms": [
+   "Chi,ee"
+  ],
+  "leaves": [
+   83
+  ],
+  "what": "Said by Cowell to Lampher; 'a word which they use in a number of ways - contempt - not good &c' (83)."
+ },
+ {
+  "type": "word",
+  "key": "black-skins",
+  "forms": [
+   "Black Skins"
+  ],
+  "leaves": [
+   84,
+   85,
+   86
+  ],
+  "what": "Trade term for sea otter skins: 8 bought of Skitagates (84), 26 collected at Nasse (85), 170 collected by Capt Grimes (86)."
+ },
+ {
+  "type": "word",
+  "key": "six-fathom",
+  "forms": [
+   "offered 6 fathom"
+  ],
+  "leaves": [
+   85
+  ],
+  "what": "Price offered for skins at Nasse, 'the first Vessel that ever done it' (85). Fathoms, presumably of cloth; not explained."
+ },
+ {
+  "type": "word",
+  "key": "can-crow",
+  "forms": [
+   "can Crow"
+  ],
+  "leaves": [
+   87
+  ],
+  "what": "Doubtful words after 'the Divil to pay —' (87). Unexplained."
+ },
+ {
+  "type": "word",
+  "key": "snow-tow",
+  "forms": [
+   "Srow Tow",
+   "Shrow Tow"
+  ],
+  "leaves": [
+   88,
+   89
+  ],
+  "what": "Taken in from the Hamilton (88); 'plenty of Shrow Tow along side – Cheap' at Nass, and next day 'taking the oil from Ship Hamilton' (89). Eulachon oil; readings doubtful."
+ },
+ {
+  "type": "goods",
+  "key": "muskets",
+  "forms": [
+   "Muskets"
+  ],
+  "leaves": [
+   73
+  ],
+  "what": "The cargo had only one kind, 'the bess' (doubtful), with bad locks and bores 25 to the pound; not worth a beaver skin two weeks after arrival (73)."
+ },
+ {
+  "type": "goods",
+  "key": "rifles",
+  "forms": [
+   "Rifles"
+  ],
+  "leaves": [
+   73
+  ],
+  "what": "The only other firearms in the cargo (73)."
+ },
+ {
+  "type": "goods",
+  "key": "beaver",
+  "forms": [
+   "beaver skin"
+  ],
+  "leaves": [
+   73
+  ],
+  "what": "Used as a measure of value: the muskets 'not worth a beaver skin each' (73)."
+ },
+ {
+  "type": "goods",
+  "key": "sea-otter-skins",
+  "forms": [
+   "skins",
+   "Skins",
+   "One Otter"
+  ],
+  "leaves": [
+   73,
+   79,
+   80,
+   82,
+   83,
+   84,
+   85,
+   86
+  ],
+  "what": "The object of the trade. Thirty or forty lost (73); two prime skins (79); Sultan has collected all at Narse (80); two bought at Ellicanoo (82); one otter bought, division agreed with Harris (83); 8 black skins (84); 26 at Nasse, division with Martin (85); Grimes has 170 (86)."
+ },
+ {
+  "type": "goods",
+  "key": "furs",
+  "forms": [
+   "furs",
+   "trade in fur"
+  ],
+  "leaves": [
+   79,
+   80,
+   85,
+   87,
+   88,
+   89
+  ],
+  "what": "General word for the trade: little or no trade in furs at Cocklanes (79), North Island (80), brisk at Nasse (85), small at Shebashers and Clemell Citty (87), Nass (88, 89)."
+ },
+ {
+  "type": "goods",
+  "key": "game",
+  "forms": [
+   "Deer",
+   "Ducks",
+   "Geese",
+   "Swans",
+   "Game"
+  ],
+  "leaves": [
+   79
+  ],
+  "what": "Brought for sale by Indians at Cocklanes; 'plenty of Game at this place' (79)."
+ },
+ {
+  "type": "goods",
+  "key": "molasses",
+  "forms": [
+   "Mss"
+  ],
+  "leaves": [
+   82
+  ],
+  "what": "'1 Bbl Mss', probably molasses, paid with rice for two skins to the chief at Ellicanoo for a mourning feast (82)."
+ },
+ {
+  "type": "goods",
+  "key": "rice",
+  "forms": [
+   "Rice"
+  ],
+  "leaves": [
+   82
+  ],
+  "what": "Paid with molasses for two skins at Ellicanoo (82)."
+ },
+ {
+  "type": "goods",
+  "key": "hat",
+  "forms": [
+   "a hat"
+  ],
+  "leaves": [
+   83
+  ],
+  "what": "Cowell was bargaining for a hat with a man in a canoe when Lampher interfered (83)."
+ },
+ {
+  "type": "goods",
+  "key": "hussar-suit",
+  "forms": [
+   "Hussar suit"
+  ],
+  "leaves": [
+   87
+  ],
+  "what": "Capt Sturgis's, worn by Neacoot (87)."
+ },
+ {
+  "type": "goods",
+  "key": "oil",
+  "forms": [
+   "oil"
+  ],
+  "leaves": [
+   89
+  ],
+  "what": "Taken from the ship Hamilton at Nass, 23 May; the 'Shrow Tow' of the day before (89)."
+ }
+]

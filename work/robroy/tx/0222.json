@@ -1,0 +1,79 @@
+{
+  "leaf": 222,
+  "kind": "sea-log",
+  "running_head": "towards Boston 1825",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "19 & 20",
+      "date_iso": "1825-07-20",
+      "place_ms": "",
+      "courses": [],
+      "winds": [],
+      "margin": "",
+      "text": "these two days strong breezes from the E S E & squally\nby Lunar Obs we find we have had 3° Westerly current\nLatt Obs 10.52\nLong 29[?] [illegible]",
+      "lat_ms": "Latt Obs 10.52",
+      "lon_ms": "Long 29[?] [illegible]",
+      "lat": -10.87,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "^21st^ [illegible] July 1825",
+      "date_iso": "1825-07-21",
+      "place_ms": "",
+      "courses": [],
+      "winds": [],
+      "margin": "",
+      "text": "Begins fresh breezes[?] from East & clear\nunder topsails [illegible] ends the same\nObs Latt 8.29 S\nLong 32.22 W",
+      "lat_ms": "Obs Latt 8.29 S",
+      "lon_ms": "Long 32.22 W",
+      "lat": -8.48,
+      "lon": -32.37
+    },
+    {
+      "continued": false,
+      "date_ms": "^22d^ 23[?] July",
+      "date_iso": "1825-07-22",
+      "place_ms": "",
+      "courses": [],
+      "winds": [],
+      "margin": "",
+      "text": "Commences pleasant & clear [illegible] weather with fresh\nbreezes from the E S E\nLatter part squally with rain bad Obs Latt 6.09 S\nstill a strong Westerly current at 2 PM 23[?] Long Obs 30.40",
+      "lat_ms": "bad Obs Latt 6.09 S",
+      "lon_ms": "Long Obs 30.40",
+      "lat": -6.15,
+      "lon": -30.67
+    },
+    {
+      "continued": false,
+      "date_ms": "^23d^ 24 July",
+      "date_iso": "1825-07-23",
+      "place_ms": "",
+      "courses": [],
+      "winds": [],
+      "margin": "",
+      "text": "Continues strong breezes from Eastward & squally\nweather\nunder a press of sail to the N E\nends more moderate & clear Obs Latt 3:42 S\na strong Westerly currant Long Obs 31.49",
+      "lat_ms": "Obs Latt 3:42 S",
+      "lon_ms": "Long Obs 31.49",
+      "lat": -3.7,
+      "lon": -31.82
+    },
+    {
+      "continued": false,
+      "date_ms": "^24th^ 25 July",
+      "date_iso": "1825-07-24",
+      "place_ms": "",
+      "courses": [],
+      "winds": [],
+      "margin": "",
+      "text": "Begins & ends fine weather & moderate\nbreezes from the E S E\npainting the vessel Obs Latt 1 27[?]\nLong Obs 33.16\nAt 6 P M 37[?] to Boston",
+      "lat_ms": "Obs Latt 1 27[?]",
+      "lon_ms": "Long Obs 33.16",
+      "lat": -1.45,
+      "lon": -33.27
+    }
+  ],
+  "uncertain": "Water stain and mould down the middle of the page. Each of the last four date lines has a small corrected day number written above and to the left of the original (21st, 22d, 23d, 24th over what read as 22, 23, 24, 25 July); date_iso follows the small corrected numbers, so the dates run one day earlier than the larger headings. The original day number and weekday in the '21st' heading are lost in the stain. In the 19 & 20 entry the longitude after '29' is very faint or rubbed out and no S is written by the latitude 10.52 (taken as south). The longitudes as written do not run evenly (32.22, 30.40, 31.49, 33.16); they are copied as they stand. The last latitude reads '1 27' followed by a mark that may be S; taken as 1.27 S. The small last line 'At 6 P M 37 to Boston' is doubtful in the number and its meaning is unclear. 'at 2 PM 23' in the third entry is squeezed in and doubtful.",
+  "summary": "Brig Lascar bound for Boston, 19-24 July 1825, running north-east from about 10.52 S to about 1.27 S in strong E S E and easterly winds with squalls. Lunar observations show a strong westerly current (3 degrees over two days). The crew paint the vessel on the last day."
+}

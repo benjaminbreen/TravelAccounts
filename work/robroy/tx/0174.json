@@ -1,0 +1,37 @@
+{
+  "leaf": 174,
+  "kind": "sea-log",
+  "running_head": "of North West America to the Sandwich Islands",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "Sunday October 31st 1824",
+      "date_iso": "1824-10-31",
+      "place_ms": "",
+      "courses": ["S S W", "S W by S"],
+      "winds": ["N W", "N N E"],
+      "margin": "174",
+      "text": "Begins moderate breezes from the N W & cloudy\nfirst part of the night squally took in & trimed\nsail as required\nMiddle part fresh breezes & squally\nEnds a fresh breeze from the N N E[?] & squally\nwith rain\nObs Lat 22.46\nOne point Long in 152 02 00\n1171 Dead Reckoning 147.50.00",
+      "lat_ms": "Obs Lat 22.46",
+      "lon_ms": "Long in 152 02 00 ; Dead Reckoning 147.50.00",
+      "lat": 22.767,
+      "lon": -152.033
+    },
+    {
+      "continued": false,
+      "date_ms": "Monday November 1st 1824",
+      "date_iso": "1824-11-01",
+      "place_ms": "",
+      "courses": ["S W by S", "S W"],
+      "winds": ["North"],
+      "margin": "153",
+      "text": "Commences with a fresh breeze & Squally\nall sail out\nLatter part light & variable winds & rain\na very heavy swell from the Northd.\nEnds moderate Obs Lat 20 50 N\nAllow 12 miles South for swell from 154. 21[?] Obs\n150.09 D R",
+      "lat_ms": "Obs Lat 20 50 N",
+      "lon_ms": "from 154. 21[?] Obs ; 150.09 D R",
+      "lat": 20.833,
+      "lon": -154.35
+    }
+  ],
+  "uncertain": "31 Oct: the wind direction in 'Ends a fresh breeze from the ...' is written over and smudged; read as N N E to agree with the winds column. 'One point' (variation) and '1171' (days out) stand alone at the left. The first course has a blot over its last letter. 1 Nov: the minutes of the observed longitude are unclear (154.21, possibly 154.31). The observed longitudes are again about four degrees west of the dead reckoning and are the values used in lon. Pencil 174 and 153 at the foot of each day. Show-through from the other side of the leaf is visible but does not hinder reading.",
+  "summary": "Approaching the Sandwich Islands, 31 October and 1 November 1824: fresh squally northerly winds, then light variable winds, rain and a heavy northerly swell. Latitude falls from 22.46 N to 20.50 N; observed longitude about 152-154 W."
+}

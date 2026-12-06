@@ -1,0 +1,51 @@
+{
+  "leaf": 194,
+  "kind": "sea-log",
+  "running_head": "towards Rio de Janeiro 1825",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "Thursday Mch 17th 1825",
+      "date_iso": "1825-03-17",
+      "place_ms": "China Sea",
+      "courses": [],
+      "winds": [],
+      "margin": "",
+      "text": "Commences moderate from the NE & cloudy all sail out\nat Sun down the Junk just in sight astern. during the night fresh\nbreezes & squally latter part more moderate\nDis 158 Miles. Course S S W Obs Latt . 3.03 North\nlittle or no current to day Long DR . 105.14 E",
+      "lat_ms": "Obs Latt . 3.03 North",
+      "lon_ms": "Long DR . 105.14 E",
+      "lat": 3.05,
+      "lon": 105.233
+    },
+    {
+      "continued": false,
+      "date_ms": "Friday Mch 18th 1825.",
+      "date_iso": "1825-03-18",
+      "place_ms": "China Sea",
+      "courses": [],
+      "winds": [],
+      "margin": "",
+      "text": "Begins moderate breezes from the NE & cloudy warm weather\nduring the after noon the same at 4 P.M made the land. At 6 Oc Pulo\nAor bore pr Compass W by S dis 12 Miles & Pulo Pisang W N. W.\ntook in Steering sails & hauld up S. S. E during the night very moderate\nlatter part the same & Cloudy no observation.\nCourse S S W 1/2 W from 6 S S E Latt Acct 1.08 N\nDistance 124 Long do 105 27 East",
+      "lat_ms": "Latt Acct 1.08 N",
+      "lon_ms": "Long do 105 27 East",
+      "lat": 1.133,
+      "lon": 105.45
+    },
+    {
+      "continued": false,
+      "date_ms": "Saturday Mch 19",
+      "date_iso": "1825-03-19",
+      "place_ms": "China Sea",
+      "courses": [],
+      "winds": [],
+      "margin": "",
+      "text": "Commences moderate from the N.E. & cloudy which continues through\nthe night. At 6 A M. made the Islds of Pulo Toty. Pulo Docan &\nPulo Taya. and at 8 the Seven Islands. at Meridian the latter bore about\nWest pr Compass. three Prows passed ahead of us standing to the S E\nends very moderate & extreamly hot weather. at 6 this morning crossed the\nEquator in 20 fms water the Thermometer 90° in the shade. at 12 Oc Wind veerd[?]\nto the N N W. Obs Latt 0° 39' S\nfor the last two days we have had 30 Miles Westerly Current Long . 105 18 East",
+      "lat_ms": "Obs Latt 0° 39' S",
+      "lon_ms": "Long . 105 18 East",
+      "lat": -0.65,
+      "lon": 105.3
+    }
+  ],
+  "uncertain": "The running head continues across the opening from leaf 193 ('Brig Lascar from Canton' / 'towards Rio de Janeiro 1825'). 17 Mch: latitude read 3.03, first digit slightly doubtful; the course/current lines are joined to the lat/long by a brace. 18 Mch: latitude is by account, no observation. 19 Mch: island names read Pulo Toty, Pulo Docan, Pulo Taya (initial T of Toty and Taya could be F/J in this hand); 'veerd' doubtful; 'Westerly Current' is cramped. Lower third of page blank.",
+  "summary": "Brig Lascar, 17-19 March 1825, running south through the China Sea: the junk drops astern, Pulo Aor and Pulo Pisang are sighted on the 18th, and on the 19th the brig crosses the Equator in 20 fathoms and passes Pulo Toty, Pulo Docan, Pulo Taya and the Seven Islands, with three prows crossing ahead."
+}

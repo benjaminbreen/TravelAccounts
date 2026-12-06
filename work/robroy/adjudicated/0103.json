@@ -1,0 +1,223 @@
+[
+ {
+  "first": "breezes",
+  "second": "breeses",
+  "correct": "breeses",
+  "verdict": "second",
+  "note": "written with s, no z"
+ },
+ {
+  "first": "Sum",
+  "second": "sun",
+  "correct": "Sum[?]",
+  "verdict": "unreadable",
+  "note": "jargon word; minims do not settle sum/sun"
+ },
+ {
+  "first": "Enors",
+  "second": "Enoes",
+  "correct": "Enors",
+  "verdict": "first",
+  "note": "same r form as in the next word"
+ },
+ {
+  "first": "pintorably",
+  "second": "ably",
+  "correct": "pintorably",
+  "verdict": "first",
+  "note": "letters read p-i-n-t-o-r-a-b-l-y; second omitted the first part"
+ },
+ {
+  "first": "breezes",
+  "second": "breeses",
+  "correct": "breeses",
+  "verdict": "second"
+ },
+ {
+  "first": "OC",
+  "second": "Ok",
+  "correct": "OC",
+  "verdict": "first"
+ },
+ {
+  "first": "Northd",
+  "second": "North d",
+  "correct": "Northd",
+  "verdict": "equivalent",
+  "note": "superscript d written inline vs separated"
+ },
+ {
+  "first": "OC",
+  "second": "Ok",
+  "correct": "OC",
+  "verdict": "first"
+ },
+ {
+  "first": "breezes",
+  "second": "breeses",
+  "correct": "breeses",
+  "verdict": "second"
+ },
+ {
+  "first": "",
+  "second": "d",
+  "correct": "Westd",
+  "verdict": "second",
+  "note": "superscript d present after West; first omitted it"
+ },
+ {
+  "first": "breezes",
+  "second": "breeses",
+  "correct": "breeses",
+  "verdict": "second"
+ },
+ {
+  "first": "breezes",
+  "second": "breeses",
+  "correct": "breeses",
+  "verdict": "second"
+ },
+ {
+  "first": "Nth",
+  "second": "N th",
+  "correct": "Nth",
+  "verdict": "equivalent",
+  "note": "superscript d written inline vs separated"
+ },
+ {
+  "first": "Westd",
+  "second": "West d",
+  "correct": "Westd",
+  "verdict": "equivalent",
+  "note": "superscript d written inline vs separated"
+ },
+ {
+  "first": "OC",
+  "second": "Ok",
+  "correct": "OC",
+  "verdict": "first"
+ },
+ {
+  "first": "OC",
+  "second": "Ok",
+  "correct": "OC",
+  "verdict": "first"
+ },
+ {
+  "first": "Northd",
+  "second": "North d",
+  "correct": "Northd",
+  "verdict": "equivalent",
+  "note": "superscript d written inline vs separated"
+ },
+ {
+  "first": "hauld",
+  "second": "haul d",
+  "correct": "hauld",
+  "verdict": "equivalent",
+  "note": "superscript d written inline vs separated"
+ },
+ {
+  "first": "Eastd",
+  "second": "East d",
+  "correct": "Eastd",
+  "verdict": "equivalent",
+  "note": "superscript d written inline vs separated"
+ },
+ {
+  "first": "Eastd",
+  "second": "East d",
+  "correct": "Eastd",
+  "verdict": "equivalent",
+  "note": "superscript d written inline vs separated"
+ },
+ {
+  "first": "breezes",
+  "second": "breeses",
+  "correct": "breeses",
+  "verdict": "second"
+ },
+ {
+  "first": "",
+  "second": "d",
+  "correct": "Westd",
+  "verdict": "second",
+  "note": "superscript d present"
+ },
+ {
+  "first": "breezes",
+  "second": "breeses",
+  "correct": "breeses",
+  "verdict": "second"
+ },
+ {
+  "first": "Bald",
+  "second": "Ball",
+  "correct": "Bald",
+  "verdict": "first",
+  "note": "final letter has a looped ascender, d"
+ },
+ {
+  "first": "breezes",
+  "second": "breeses",
+  "correct": "breeses",
+  "verdict": "second"
+ },
+ {
+  "first": "Westd",
+  "second": "West d",
+  "correct": "Westd",
+  "verdict": "equivalent",
+  "note": "superscript d written inline vs separated"
+ },
+ {
+  "first": "breezes",
+  "second": "breeses",
+  "correct": "breeses",
+  "verdict": "second"
+ },
+ {
+  "first": "OC",
+  "second": "Ok",
+  "correct": "OC",
+  "verdict": "first"
+ },
+ {
+  "first": "breezes",
+  "second": "breeses",
+  "correct": "breeses",
+  "verdict": "second"
+ },
+ {
+  "first": "Westd",
+  "second": "West d",
+  "correct": "Westd",
+  "verdict": "equivalent",
+  "note": "superscript d written inline vs separated"
+ },
+ {
+  "first": "OC",
+  "second": "Ok",
+  "correct": "OC",
+  "verdict": "first"
+ },
+ {
+  "first": "breezes",
+  "second": "breeses",
+  "correct": "breeses",
+  "verdict": "second"
+ },
+ {
+  "first": "",
+  "second": "d",
+  "correct": "Northd",
+  "verdict": "second",
+  "note": "superscript d present"
+ },
+ {
+  "first": "OC",
+  "second": "Ok",
+  "correct": "OC",
+  "verdict": "first"
+ }
+]

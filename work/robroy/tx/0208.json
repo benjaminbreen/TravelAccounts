@@ -1,0 +1,51 @@
+{
+  "leaf": 208,
+  "kind": "sea-log",
+  "running_head": "Harris master from Canton to Rio de Janeiro 1825",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "Tuesday 3d May",
+      "date_iso": "1825-05-03",
+      "place_ms": "",
+      "courses": [],
+      "winds": ["S S W", "N. W", "light & baffling"],
+      "margin": "",
+      "text": "Commences with moderate breezes from the S S W\nwhich gradualy hauld to N. W\nAt 8 wore ship to the South & at 12 tacked to the North\nDis — Obs Latt 34.28\nLonge 23.57\nDuring the night remarkably clear the Wind light & baffling\nshifting instantly 4 & 6 points. At meridian sounded 160 fathom\n& no Bottom where by our longitude by account & Latt by Observation\nwe ought to have 80 fms consequently we ~~h~~ must have had a strong\ncurrant setting to the eastward since passing Madagascar\nwhich must put us 3 1/2 degrees astern & the land we supposed to\nhave seen Cape Flyaway",
+      "lat_ms": "Obs Latt 34.28",
+      "lon_ms": "Longe 23.57",
+      "lat": -34.467,
+      "lon": 23.95
+    },
+    {
+      "continued": false,
+      "date_ms": "Wednesday 4th May",
+      "date_iso": "1825-05-04",
+      "place_ms": "",
+      "courses": [],
+      "winds": ["variable", "N W", "S W", "S S W"],
+      "margin": "",
+      "text": "Begins light breezes & variable & cloudy at sun set remarkably\nclear Var pr Amplitude 25° West\nMidnight fresh breezes from ^N W^ ~~S W~~. At 3 wind instantly vierd to the\nS W & squally\nlatter part fresh breezes from the S S W & squally\nDis 77 miles pr Log Longe 23 17 E\nVar 2 1/2 points West No Obs",
+      "lat_ms": "No Obs",
+      "lon_ms": "Longe 23 17 E",
+      "lat": null,
+      "lon": 23.283
+    },
+    {
+      "continued": false,
+      "date_ms": "Thursday 5th May",
+      "date_iso": "1825-05-05",
+      "place_ms": "",
+      "courses": [],
+      "winds": ["S W by S", "variable", "N W"],
+      "margin": "",
+      "text": "Begins with a strong breeze from S W by S & squally\nshortning sail occasionly at 6 sounded no Bottom\nduring the night strong breezes & variable\nAt day light made the land a long extent of it\nstood in within 8 miles of it & at 8 tack ship to the\nS & Westd at 11 saw a sail 10 miles to Leeward the\nland in sight supposed to be Algoa Bay ends clear\n& light breezes from the N W\nObs Latt 34.30 S\nLong by Act. 22.17\nbut the vessel is 3 1/2 degrees to\nthe Eastd of her reckoning",
+      "lat_ms": "Obs Latt 34.30 S",
+      "lon_ms": "Long by Act. 22.17",
+      "lat": -34.5,
+      "lon": 22.283
+    }
+  ],
+  "uncertain": "Running head completes the facing page: 'Journal on board the Brig Lascar James / Harris master from Canton to Rio de Janeiro 1825'. Tuesday: the latitude and longitude are written in the middle of the entry, with the remarks continuing below; neither has a N/S or E/W letter (south and east assumed). 'Dis' is followed by a dash, no figure. 'Cape Flyaway' is clear. The fraction in '3 1/2 degrees' is small in both places. Wednesday: 'N W' written above a struck-out 'S W'. Thursday: wind read 'S W by S'; the distance within which they stood in is read 8 miles; 'Algoa Bay' is clear here. The Thursday longitude (22.17) is by account, and the writer notes the vessel is 3 1/2 degrees east of her reckoning, so the lon value for 3-5 May is too far west by about that much. Brown water stain across the middle of the page; text readable through it.",
+  "summary": "Brig Lascar (James Harris, master) off the south coast of Africa, 3-5 May 1825, about 34.5 S. Sounding 160 fathoms with no bottom where 80 were expected, the writer concludes that an easterly current since Madagascar has set them 3 1/2 degrees astern and that the land seen earlier was 'Cape Flyaway'. On the 5th they make a long extent of land at daylight, stand in to within 8 miles, and suppose it to be Algoa Bay; a sail seen to leeward."
+}

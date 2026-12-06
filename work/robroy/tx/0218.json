@@ -1,0 +1,65 @@
+{
+  "leaf": 218,
+  "kind": "sea-log",
+  "running_head": "towards Rio de Janeiro 1825",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "Thursday June 9th",
+      "date_iso": "1825-06-09",
+      "place_ms": "",
+      "courses": [],
+      "winds": [],
+      "margin": "",
+      "text": "[illegible] Moderate breeze from N by W & cloudy weather\nAt 7 P M sharp lightning all round the compass\nAt 11 lightning & heavy thunder & squally appearances\nlatter part of the night calm & torrents of rain\n- the deluge a fool to it\nends calm & clear Ob Latd\na strong current setting to the Southd Long 31.03\nDis 52 Mile",
+      "lat_ms": "Ob Latd",
+      "lon_ms": "Long 31.03",
+      "lat": null,
+      "lon": -31.05
+    },
+    {
+      "continued": false,
+      "date_ms": "Friday 10th",
+      "date_iso": "1825-06-10",
+      "place_ms": "",
+      "courses": [],
+      "winds": [],
+      "margin": "",
+      "text": "Moderate breezes & clear weather[?] wind N by W\nall sail out sharp[?] [illegible] a wind[?] [illegible] Westward[?]\nVar 1/4 point pr Amplitude\nduring the night clear[?] & moderate\nAt 10 AM Obs Dis of Sun & moon gave Long 33.11 West\nDis 75 Ob Latd 23.23 S\nLong Ob 33.15 W",
+      "lat_ms": "Ob Latd 23.23 S",
+      "lon_ms": "Long Ob 33.15 W",
+      "lat": -23.38,
+      "lon": -33.25
+    },
+    {
+      "continued": false,
+      "date_ms": "Saturday 11 June",
+      "date_iso": "1825-06-11",
+      "place_ms": "",
+      "courses": [],
+      "winds": [],
+      "margin": "",
+      "text": "light breezes from N W & Clear\nduring the night moderate from the N W to N E\nlatter part cloudy with rain & thunder & lightning\nVar 3/4 point\nNo Obs\nLong 34.21 West",
+      "lat_ms": "No Obs",
+      "lon_ms": "Long 34.21 West",
+      "lat": null,
+      "lon": -34.35
+    },
+    {
+      "continued": false,
+      "date_ms": "Sunday 12th June",
+      "date_iso": "1825-06-12",
+      "place_ms": "",
+      "courses": [],
+      "winds": [],
+      "margin": "",
+      "text": "Begins moderate from the N N E & dark squally\nweather During the night torrents of rain & heavy\nthunder latter part flying clouds & squally\nVar pr Amplitude 1° West\nat 9 Obs Dis of Sun Moon gave Long 36°42' West\nOb Latd 23.29 S\nDis 107 Miles",
+      "lat_ms": "Ob Latd 23.29 S",
+      "lon_ms": "Long 36°42' West",
+      "lat": -23.48,
+      "lon": -36.7
+    }
+  ],
+  "uncertain": "Water stain and mould over the centre of the page. Friday's entry is the worst affected: the second line (after 'all sail out') is mostly lost, and 'weather', 'clear' are read through the stain. The first word of Thursday's entry is a short abbreviation not made out. Thursday's 'Ob Latd' has no figure after it. Friday gives two longitudes (33.11 by lunar, 33.15 'Long Ob'); the second is used. Saturday's 'Var 3/4 point' could be 1/4.",
+  "summary": "Brig Lascar in the South Atlantic steering for Rio de Janeiro, 9-12 June 1825, in about 23 S. Northerly winds, thunder, lightning and torrents of rain ('the deluge a fool to it'), a strong current setting south; lunar observations on the 10th and 12th."
+}

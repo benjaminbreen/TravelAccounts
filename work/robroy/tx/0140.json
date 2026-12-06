@@ -1,0 +1,75 @@
+{
+  "leaf": 140,
+  "kind": "journal",
+  "running_head": "Coast of North West America 1823",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "Aug 30th",
+      "date_iso": "1823-08-30",
+      "place_ms": "Sea",
+      "text": "Begins with moderate breezes & clear from S.E. off Cape Ebertson\nthroughout the day plying to Windward between the Cape & Bonilla\nIsld ~~about~~ making but little progress at sun down a Canoe Came\noff with Coxax[?] ends moderate & cloudy",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "31th",
+      "date_iso": "1823-08-31",
+      "place_ms": "Sea",
+      "text": "At 11 Last night took a stiff breese from S.E reef the Top Sails & sent\ndown Top Gallant Yards continues throughout the night the same\nday light commences with a heavy breeze from S.E. during the day plying\nwith Short tacks up the Canal de Principe at 4 OC heavy Gale\nfrom S.E & foggy Close reef the Topsails took in Trysail & fore Sail\nat 8 the Same Wearing Ship every half Hour under Close reef Top Sails\n& F. Top M Staysail. thick & rainy",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Sept 1th",
+      "date_iso": "1823-09-01",
+      "place_ms": "Sea",
+      "text": "At 9 last night heavy squalls from the S.E. thick & foggy. ^at 9 OC^ stood\nout of the Straits nearly up to Cape Ebertson and again ~~bro't~~[?] hove\nto the Wind & stood to the Southd at 1 AM Wore ship & again at 3\nwhen we found ourselves close in with the Land. morning Begins moderate\n& pretty clear & light breezes from the Southd & stood in for the Straits\nagain at 11 three Canoes came off one with Sebastians[?] the said they\nhad no furs. & we wore Ship & stood over for Skilegates at 8 Pt\nRose bore p Compass N.W. by ~~W~~ N. ends moderate breezes from the S. S. W. &\nCloudy. last night in the Straits or rather Canal. whether owing to the water\nor atmosphere I cannot tell but the water sparkled more than I have ever\nseen it and ~~it~~ ^the sea^ appeared all around like a lake of fire.",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Sept 2d",
+      "date_iso": "1823-09-02",
+      "place_ms": "Sea",
+      "text": "Morning commences with a heavy gale from the S E a un-[?]\nugly sea; fog & rain as usual at 6 Wore Ship to the Westd under\nreefd Foresail & Close reefd M Topsail. at 12 More Moderate\nmade Sail at 1 Saw the entrance to Skitegates & took strong breezes\nfrom the Westd & pretty clear Single reef the Top Sails & tackd Ship\nto the Eastd. during the afternoon more moderate & wind hauling to\nthe Eastd at 8 Moderate breezes from the S E & cloudy.",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "3d",
+      "date_iso": "1823-09-03",
+      "place_ms": "Sea",
+      "text": "Begins with moderate breezes from S.E & pretty clear Skilegates\nentrance bearing S S W at 9 Moderate breezes from the Westd tackd Ship\n& stood in for the harbour but owing to light winds did not reach\nthe Bar untill 12 OC & the tide setting out ~~we w~~ & calm we were forced back\nat 2 saw a sail round the Village Pt coming out at 3 Moderate breezes\nfrom the Southd shortend sail for the Brig at 8 Spoke her the Fredrick\n& heard a parcel of lies & we parted.",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "4th",
+      "date_iso": "1823-09-04",
+      "place_ms": "Sea",
+      "text": "Commences with moderate breezes from the S.E & cloudy standing in\nfor the Land to the Northd of Skitegates at 8 tackd Ship to the Eastd\nat 11 Stiff breezes. from S.E. at 12 heavy squalls with Fog & rain reefd\ntop sails & fore sail Trysail & sent down top Gallant Yards at 4 OC\nit suddenly died away calm & heavy rain soon after moderate breezes\nfrom S.W. & clear wore Ship to the West",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "A brown stain covers the middle of the 31 Aug and 1 Sept entries; the words are still mostly readable. 'Coxax' (30 Aug, what the canoe came off with, or a person's name) is doubtful. 'Sebastians' (1 Sept, a person or people in one of the canoes) is doubtful in its ending. The struck word before 'hove' on 1 Sept is hard to read. On 2 Sept the first line ends 'a un-' and the next begins 'ugly sea'. The place name is written four times; the t is clearly crossed twice ('Skitegates', 2 and 4 Sept) and looks like 'Skilegates' on 1 and 3 Sept, probably an uncrossed t. 'Cape Ebertson' is spelled so twice.",
+  "summary": "Brig Rob Roy, 30 August to 4 September 1823: plying off Cape Ebertson and Bonilla Island and up the Canal de Principe in south-east gales; canoes come off but have no furs; phosphorescent sea noted on the night of 31 August. She stands over for Skitegates, fails to get over the bar on 3 September, and speaks the brig Fredrick."
+}

@@ -1,0 +1,49 @@
+[
+ {
+  "first": "their",
+  "second": "there",
+  "correct": "their",
+  "verdict": "first"
+ },
+ {
+  "first": "",
+  "second": "to",
+  "correct": "",
+  "verdict": "first",
+  "note": "parenthesis reads '(the coast)'"
+ },
+ {
+  "first": "Fredrick",
+  "second": "Frederick",
+  "correct": "Fredrick",
+  "verdict": "first",
+  "note": "no e between d and r"
+ },
+ {
+  "first": "Fredrick",
+  "second": "Frederick",
+  "correct": "Fredrick",
+  "verdict": "first"
+ },
+ {
+  "first": "Clark",
+  "second": "Clerk girl to",
+  "correct": "Clerk girl to",
+  "verdict": "second",
+  "note": "word under the struck pencil word reads Clerk; 'girl to' is pencil, which first put in an editorial bracket"
+ },
+ {
+  "first": "Norfork",
+  "second": "Norfolk",
+  "correct": "Norfork",
+  "verdict": "first",
+  "note": "letter before k is short, r not l"
+ },
+ {
+  "first": "in",
+  "second": "&",
+  "correct": "— &",
+  "verdict": "second",
+  "note": "a dash without i-dot, then an ampersand"
+ }
+]

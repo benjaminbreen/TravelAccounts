@@ -1,0 +1,79 @@
+{
+  "leaf": 223,
+  "kind": "sea-log",
+  "running_head": "From Rio Janeiro",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "^25^ 26 July 1825",
+      "date_iso": "1825-07-25",
+      "place_ms": "",
+      "courses": [],
+      "winds": [],
+      "margin": "",
+      "text": "Commences moderate breezes & pleasant weather\n& continues the same through the day\nends warm & clear Ob Latd 18' N\nThis day crossed the equator the Long DR 34 26\n4th time this voyage",
+      "lat_ms": "Ob Latd 18' N",
+      "lon_ms": "Long DR 34 26",
+      "lat": 0.3,
+      "lon": -34.43
+    },
+    {
+      "continued": false,
+      "date_ms": "^26th^ 27th July[?]",
+      "date_iso": "1825-07-26",
+      "place_ms": "",
+      "courses": [],
+      "winds": [],
+      "margin": "",
+      "text": "Continuance of Moderate breezes & clear warm\nweather painting ship &c &c Ob Latd 2 28 N\nCourse N N W\na continuance of the strong Westerly current since 35 41\nleaving Rio",
+      "lat_ms": "Ob Latd 2 28 N",
+      "lon_ms": "35 41",
+      "lat": 2.47,
+      "lon": -35.68
+    },
+    {
+      "continued": false,
+      "date_ms": "^27[?]^ 28th",
+      "date_iso": "1825-07-27",
+      "place_ms": "",
+      "courses": [],
+      "winds": [],
+      "margin": "",
+      "text": "Moderate breezes from the S S E & pleasant\nweather through the day\n~~continuance~~ Obs Latd 4.27\n~~3[illegible]~~.04\n36.57",
+      "lat_ms": "Obs Latd 4.27",
+      "lon_ms": "36.57",
+      "lat": 4.45,
+      "lon": -36.95
+    },
+    {
+      "continued": false,
+      "date_ms": "^28^ 29 July 1825",
+      "date_iso": "1825-07-28",
+      "place_ms": "",
+      "courses": [],
+      "winds": [],
+      "margin": "",
+      "text": "Begins light breezes from S E[?] & cloudy\nduring the night light showers of rain\nAt 11 AM Wind veerd to the S [illegible] & thick\nweather Dis 151 Mls Obs Latd 6.30\nends the trades Long DR 38 09",
+      "lat_ms": "Obs Latd 6.30",
+      "lon_ms": "Long DR 38 09",
+      "lat": 6.5,
+      "lon": -38.15
+    },
+    {
+      "continued": false,
+      "date_ms": "29th",
+      "date_iso": "1825-07-29",
+      "place_ms": "",
+      "courses": [],
+      "winds": [],
+      "margin": "",
+      "text": "Commences with light & Baffling winds & cloudy\nweather during the night cloudy & light rain with\nlightning in the eastern Board\nends light airs & smooth sea Obs Latd 7.35\nDR 38.26",
+      "lat_ms": "Obs Latd 7.35",
+      "lon_ms": "DR 38.26",
+      "lat": 7.58,
+      "lon": -38.43
+    }
+  ],
+  "uncertain": "Water stain and mould over the middle of the page. As on leaf 222, the first four date lines have a smaller corrected day number written above the original (25 over 26, 26th over 27th, 27 over 28th, 28 over 29); date_iso follows the corrections. The last heading is overwritten, '30' and '29th' on top of each other; taken as 29th to follow the sequence, not certain. The small '27' over '28th' is under a stain and doubtful. Only the first two latitudes are marked N; the later ones are taken as north. In the third entry the longitude was first written (38?.04), struck out, and 36.57 written below; the minutes '.04' are not themselves struck. The word 'continuance' at the left of that entry is struck through. In the 28 July entry the wind after 'veerd to the S' is lost; 'ends the trades' is clear (the 't' of trades is overwritten).",
+  "summary": "Brig Lascar homeward from Rio, 25-29 July 1825. Crosses the equator on the 25th in about 34.26 W, the fourth time this voyage, then runs N N W to 7.35 N; a strong westerly current since leaving Rio; ship painted; the trades end on the 28th and light baffling winds follow."
+}

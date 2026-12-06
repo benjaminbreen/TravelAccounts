@@ -1,0 +1,42 @@
+{
+  "leaf": 122,
+  "kind": "journal",
+  "running_head": "on the Coast of North West America 1823",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "23d Feby",
+      "date_iso": "1823-02-23",
+      "place_ms": "At Sea",
+      "text": "At 12 OC this morning hove up with stiff breezes from the N W\n& clear hove up ~~the~~ anchor with no strain & got under way with\nthe two Top Sails. just at the Entrance of the Harbour the Brig\nsudenly broachd to on the Starboard tack & came within her length of\nthe sunken Rocks on the Ld side going in put the helm to Starboard when\nshe not obeying her helm rounded to on the other tack and was going\non the rocks on the Sd side of the entrance & was very near when the\nM Topsail was shivered & she fell off - continues the morning stiff\nbreezes from N W. at 9 OC doubld point Rose run down\nNeacoon for Skitigates Bought 4 Cubs at about 4 OC about ~~a~~\n2 or three miles from the Bar. saw a sail inside the Bar\nwhich proved to be the Sultan Standing out. run in onto the Bar\n& tacked ship in 2½ fms water at 5 OClock the Ship astern\nof us Course North. whether the Gentleman has twiged us or not\ncannot tell",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "24th",
+      "date_iso": "1823-02-24",
+      "place_ms": "Shebasliers[?] Canal de Principe",
+      "text": "Commences with stiff breezes from the N W & clear\nduring the night run over to the Canal de Principe & hauld\noff again the Ship a little ahead & to Leeward of us\nat sun rise stood in to the Entrance of the Canal & run\nup (the Ship went into Neys Harbour). to Sebasliers[?] at\n11 OC came to Anchor but finding the Bottom hard carried\nout the Kedge & warped her over to the Nn Shore. but bringing\nthe Kedge home & ~~the Anchor~~ Droped the Anchor & carried out\nthe Kedge again & droped the Anchor & moored her with\nthe Kedge but she soon struck adrift (with very little wind)\nand Drifted over to the Southern shore in 6 fms rocky bottom\nbent on the warp on to the hawser & carried it over & made\nfast on shore hove up the anchor again & warpd her over\n& let it go again in good bottom N B found not an\nIndian here & I suppose are all at Neys Harbour\n^& card the Hawser out 3 times^",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "25th",
+      "date_iso": "1823-02-25",
+      "place_ms": "Shebasliers[?] Canal de Principe",
+      "text": "Commences cloudy & light breezes from the N E\nfird two guns in the morning but no Indians to be seen\nor heard yesterday heard the Guns of the Sultan several\ntimes the first time 2 in quick succession which is a\nsignal of distress - and one gun at night ends light\nspits of snow with cloudy wind at N.E.",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "The margin place name on the 24th reads 'Shebasliers' and the same name in the text looks like 'Sebasliers' or 'Sefasliers'; the letters after 'Sheba-' are doubtful in both. 'Neacoon', 'Skitigates', 'point Rose' and 'Neys Harbour' are clear. 'Bought 4 Cubs' is clear but odd. The depth on the bar, '2½ fms', may be another fraction. The last line of the 24th is a small addition squeezed in at the lower right.",
+  "summary": "23 February 1823: the brig leaves Kigarnee, nearly going on the rocks at the harbour entrance, doubles Point Rose and runs down past Neacoon to the bar at Skitigates, where the ship Sultan is seen standing out. 24 to 25 February: she crosses to the Canal de Principe and anchors with difficulty at Shebasliers, finding no Indians there; the Sultan goes into Neys Harbour and is heard firing guns."
+}

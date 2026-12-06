@@ -1,0 +1,51 @@
+{
+  "leaf": 65,
+  "kind": "sea-log",
+  "running_head": "Brig Rob Roy Daniel Cross Master to the N West Coast",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "North Pacific Ocean Saturday Feby 23d 1822",
+      "date_iso": "1822-02-23",
+      "place_ms": "",
+      "courses": ["West", "N W by N", "North", "N N E", "N E", "N E by E"],
+      "winds": ["S S W", "S S E"],
+      "margin": "153 dis",
+      "text": "Begins Moderate Breeses & pleasant\nAt 2 P M. Set the reefs out of the Fore Sail\n& Set the Spencer\n5 P M took in the Spencer. Midnight Clear\nAt 8 A M Set double reef Trysail\n9 A M out all ~~sail~~ reefs and Set the Main Sail\nGib & Spencer\nObs Lat 54.00 North\nAt 7 P M Sounded 100 fathoms\nand found no bottom\n192 Days from Boston 25 from Woahoo",
+      "lat_ms": "Obs Lat 54.00 North",
+      "lon_ms": "",
+      "lat": 54.0,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Sunday Feby 24th 1822",
+      "date_iso": "1822-02-24",
+      "place_ms": "",
+      "courses": ["N E", "N N E", "West", "S W", "S S E", "_N N E_ Course", "~~[illegible]~~ N E by N"],
+      "winds": ["S E", "N by W", "S W"],
+      "margin": "62 dis",
+      "text": "Commences with a light breese and pleasant\nAt 8 P M Close reef the Top Sails and double\nreef the Trysail & reef the F Sail\nMiddle part thick & hazy. Day light made all\nsail At 9 Sent up M. T. G Yard\nAt 10 Made the land (Queens Charlottes Island) Bearing\nEast by North\nObs Lat 54.19\nAt 12 point North bore N E by E\nCape De Muzon N by E\nBrigs Course N E by N [pencil sketch of a profile of land] pt North",
+      "lat_ms": "Obs Lat 54.19",
+      "lon_ms": "",
+      "lat": 54.317,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Monday Feby 25th 1822",
+      "date_iso": "1822-02-25",
+      "place_ms": "",
+      "courses": [],
+      "winds": [],
+      "margin": "dis 100\n[faint pencil:] Whole dis from\nSandwich [?]\n[illegible] Islands\n2931\n& from Boston [?]\n19609 [?]",
+      "text": "Begins fine breeses & pleasant At 3 P M\nCows Point bore N by E ½ E Forresters Island W N W\nAt ½ past 3 reefd the Topsails\nDuring the Night Tackd Ship 4 times\nDay light made sail for Kigarny (or Tatters Key)\nObs Lat 54 37\nAt ½ past 3 Feby 26 Sea account Come to an Anchor\nin Tatters Key immediately a Canoe manned with Slaves\ncome off with the Chiefs Douglass & Lemmon [?] &c ~~[illegible]~~\nhoysted up the boarding Netts run out the Guns and got\nthe Arm Chest on the bows made fast the Hawser on\nShore",
+      "lat_ms": "Obs Lat 54 37",
+      "lon_ms": "",
+      "lat": 54.617,
+      "lon": null
+    }
+  ],
+  "uncertain": "23 Feb: 'Set the reefs out' may be 'Let the reefs out'. 25 Feb: 'Kigarny' and 'Tatters Key' (written twice, could be 'Tatter Key' / 'Tatters Key') read letter by letter but not certain; second chief's name read 'Lemmon', could be 'Lemmor' or 'Lennox'; a struck word after '&c'. 'W N W' for Forresters Island is overwritten. The pencil notes in the left margin of the 25 Feb entry are very faint: whole distance figures, apparently 2931 (from the Sandwich Islands) and 19609 (from Boston); wording doubtful. A small pencil sketch of a land profile labelled 'pt North' is at the end of the 24 Feb entry. No courses or winds entered for 25 Feb.",
+  "summary": "Rob Roy reaches the Northwest Coast, 23-25 February 1822: makes the Queen Charlotte Islands on the 24th (Point North, Cape De Muzon), passes Cows Point and Forresters Island, and anchors at Kigarny or 'Tatters Key' at half past 3 on 26 February sea account. A canoe manned by slaves brings off the chiefs Douglass and Lemmon(?); boarding nets hoisted and guns run out."
+}

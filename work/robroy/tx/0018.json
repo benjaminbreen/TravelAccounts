@@ -1,0 +1,51 @@
+{
+  "leaf": 18,
+  "kind": "sea-log",
+  "running_head": "Coast of N West America (Atlantic Ocean)",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "Saturday 22d Sept 1821",
+      "date_iso": "1821-09-22",
+      "place_ms": "",
+      "courses": ["S W", "S W by S", "S S W 1/2 W[?]", "S S W", "S W by S 1/2 S", "S W"],
+      "winds": ["S S E", "E S E[?]"],
+      "margin": "127",
+      "text": "Begins with a fresh breese from the S S E and\ncloudy all drawing sail out\nat 6 P M took in the Royals a long & heavy swell\nfrom the S W\nday light pleasant\nEnds with a fine Breese from S E & pleasant\nthis day Crossed the Equator\nLat 1.,52 South\n38 ds out\n~~When in South Lat and the sun in North[?], [illegible]\nthe declination[?]~~",
+      "lat_ms": "Lat 1.,52 South",
+      "lon_ms": "",
+      "lat": -1.867,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Sunday Sept 23. 1821",
+      "date_iso": "1821-09-23",
+      "place_ms": "",
+      "courses": ["S W 1/2 S", "S W by S", "S S W", "S S W 1/2 W"],
+      "winds": ["S E"],
+      "margin": "143",
+      "text": "Commences fresh breeses & Cloudy\nAt 1 P M took in the Fore Royal & flying Gib\nFirst part squally took in the Main Royal\nDay light squally took in the Fore Top G Sails\nand set up the Fore Top mast back Stays\nEnds pleasant\n39 ds out 3.51 South Lat",
+      "lat_ms": "3.51 South Lat",
+      "lon_ms": "",
+      "lat": -3.85,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Monday Sept 24 1821",
+      "date_iso": "1821-09-24",
+      "place_ms": "",
+      "courses": ["S S W", "S S W 1/2 S", "S S W", "S W by S"],
+      "winds": ["S E"],
+      "margin": "149",
+      "text": "Begins with a fresh Breese from the S E and Cloudy\nAt 1 P M set the fore top G Sails\nMiddle part squally took in the fore & M T G Sails\nat 1/2 past 1 set the Main Top G Sail\nEnds with a fresh Breese at 11 took in the Royals\n40 ds Out Lat Obs 6.,13",
+      "lat_ms": "Lat Obs 6.,13",
+      "lon_ms": "",
+      "lat": -6.217,
+      "lon": null
+    }
+  ],
+  "uncertain": "Two lines under the Sept 22 entry are heavily struck through; they seem to be a note on applying the sun's declination when in south latitude ('When in South Lat and the sun in North ... the declination') but only part can be read. Second wind entry on Sept 22 is E S E or S S E. Third course on Sept 22 is overwritten. '39 ds out' and '40 ds Out' are in fainter ink or pencil; 127, 143, 149 are pencil figures at the foot of each day. Sept 24 latitude has no hemisphere written; taken as south by sequence.",
+  "summary": "Rob Roy crosses the equator in the Atlantic on 22 Sept 1821, 38 days out, and runs south-south-west with fresh south-east winds and squalls, taking in and setting royals and topgallant sails. Latitude 1.52 S, 3.51 S, then 6.13 S."
+}

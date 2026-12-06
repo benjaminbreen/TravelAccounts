@@ -1,0 +1,65 @@
+{
+  "leaf": 125,
+  "kind": "journal",
+  "running_head": "1823 Journal on board the ~~Brig~~ ^Ship^ ~~Rob Roy~~ ^Mentor^",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "March 10th",
+      "date_iso": "1823-03-10",
+      "place_ms": "Kigarnee",
+      "margin": "Latt 54.45 N",
+      "text": "Commences with light breezes from the N.W.\nwith a thick fog & rain & snow at 3 P.M\nclear & fresh breezes from N W the Brig Rob\nRoy got under way & proceeded out of the Harbour\nends clear but little trade to day",
+      "lat_ms": "Latt 54.45 N",
+      "lon_ms": "",
+      "lat": 54.75,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "11th",
+      "date_iso": "1823-03-11",
+      "place_ms": "Kigarnee",
+      "text": "During the day light winds from the Northd & Westd\nwith squalls of snow this day be it remembered one of\nthe crew of this ship took a loaded musket from\nthe arm chest forward with an intention to shoot the\nCaptain his name was Boston & in fact there was a\nmutiny on board and in fact the whole of the sailors forward\nused very thretning language language which ~~ou~~[?] would\nhang the whole of them some trade in fur to day ends\nclear & moderate with light breezes from N.W.\nCrawly[?] struck the Capt once or twice & swore no man on\nboard should go in Irons also they swore revenge",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "12",
+      "date_iso": "1823-03-12",
+      "place_ms": "Kigarnee",
+      "text": "Commences & ends with stiff breezes from the S.E.\n& heavy rain & snow all day but few natives on board\n& no trade.",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "13th",
+      "date_iso": "1823-03-13",
+      "place_ms": "Kigarnee",
+      "text": "Commences with stiff breezes from ~~A~~[?] S W with\nsnow but few natives on board but a little trade\nafternoon clear & stiff breezes",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "14th",
+      "date_iso": "1823-03-14",
+      "place_ms": "Kigarnee",
+      "text": "Begins with light breezes from the Westd with\nsqualls of snow at nine OC A.M hove up & proceeded\nout of the Harbour after getting well clear of the passage\ntook the Wind to the Southd & Westd & very thick snow\nsqualls. tacked ship & stood in again with stiff breezes\n& very thick snow after entering the passage and 1/4 ~~[illegible]~~\nof the way to the anchorage the wind headed us off let go the\nanchor & furled the Sails carried out the Kedge and warpd\nher to it & weighed it run up Gib & Spanker & run up\nto the Anchorage and Anchored at 12 OC ~~at~~[?] and moord with\nthe Hawser on Shore Ends heavy squalls of wind\nfrom the S E & thick snow",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "The running head was first written for the Brig Rob Roy; 'Brig' and 'Rob Roy' are struck through and 'Ship' and 'Mentor' written above. The latitude 'Latt 54.45 N' is in the margin under the place name and date, and is given as the position for the 10th. March 11: the name read 'Crawly' is doubtful (could be 'Crowly'); 'Boston' is clear; 'language' is written twice, the first apparently struck; a small struck false start before 'would'. March 13: a struck or overwritten letter before 'S W'. March 14: a struck word after '1/4'. A stain at the right edge does not hide any text.",
+  "summary": "On board the ship Mentor at Kigarnee, 10 to 14 March 1823. The Rob Roy sails on the 10th. On the 11th a sailor named Boston takes a loaded musket from the arm chest intending to shoot the captain; the writer calls it a mutiny, with the sailors forward using threatening language and one of them striking the captain. On the 14th the Mentor tries to leave, is driven back by snow squalls and anchors again."
+}

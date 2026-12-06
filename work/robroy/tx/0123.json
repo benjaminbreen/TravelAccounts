@@ -1,0 +1,43 @@
+{
+  "leaf": 123,
+  "kind": "journal",
+  "running_head": "1823 Brig Rob Roy on the Coast",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "Feby 26th",
+      "date_iso": "1823-02-26",
+      "place_ms": "Shebasliers[?] Canal de Principe",
+      "margin": "one Year on the\nCoast\n\nAt[?] 30 learn[?]\nby [illegible] Clark[?]\ngot the Indians\nat Neys\nHarbour",
+      "text": "Morning commences with moderate breezes from the East\nat ½ past 4 hove up (and in so doing brought the Anchor home)\n& proceeded out of the harbour without having seen an Indian\n& in runing out saw nothing of the Ship in Neys Harbour or\nany smoke. At 11 OC abrest of Point Ebertson[?] stiff breezes from\nthe Sd & East at one OClock ^Browns passage Bearing about North^ saw a breaker & rock passed to\nthe Northd of it & directly after made another in a N N W\nDirection ^one mile^ from the first. they bear from Browns passage\n~~North~~ South Westerly distant 8 or 9 Miles N B a new thing alltogether\nat ½ past 4 made the lone rock in Clarences Straits\nthis rock bears from Cape Northumberland S by W[?] pr Compass\nat dark found we could not ^distinguish^ ~~disc~~ point percy & fresh breezes\nfrom the S E took in Steeringsails & top Gallant Sails sent down\nthe yards Close reefd the F & M Topsails double reefd the\nTrysails & hauled on the wind to the South ^& West^ Ends more moderate\n& more clear",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "27th",
+      "date_iso": "1823-02-27",
+      "place_ms": "",
+      "text": "At day light this Morning made the land to the Eastd\nof North Island with a heavy gale from the S E & very\nthick & foggy took in the Fore Top Sail & Trysail & wore\nship to the Northd At 11 OC made Kigarnee point\nbearing N W wore ship to the Southd still a very heavy Sea\n& Gale from the S E at 2 the wind hauld to the Southd & West\nand Cleared up a little found we could not clear Forresters\nIsld Wore ship to the Southd & Eastd & set Ballancd Reefd Trysail\n& ~~set~~ Close reefd F Topsail Sun down more clear & moderate\nNorth Isld bearing S ½ W Kigarnee pt N",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "28th",
+      "date_iso": "1823-02-28",
+      "place_ms": "Kigarnee Near Cape De Muzon",
+      "text": "During the Night fresh squalls from the Sd & Westd\nwith hail. at 3 OC Wore ship to the Northd at day\nlight clear with fresh breezes from the S.E. at 9 Abrest\nof Kigarnee point & at 10 Came to Anchor in Tattas\nKey[?] afternoon a number of natives on board but no\ntrade towards night fresh breezes from the S E with fog\n& rain let go the Small Bower Anchor & bent on a part\nof our Chain ~~Anchor~~ Hawser on the Hemp one & made\nit Fast on Shore ends & with heavy squalls\nfrom the S E & rain ~~so~~ after letting go our Anchor the\nfirst time found we were too near shore triped it & droped\nastern & let it go again",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "Margin place name again 'Shebasliers' or 'Shebastiers', underlined; the middle letters are doubtful. The small faint margin note beside the 26th is only partly read: it seems to say that Clark got the Indians at Neys Harbour; its first two lines are doubtful. 'Point Ebertson' doubtful (could be 'Ebertsen' or similar). The bearing from Cape Northumberland is written 'S' with a small superscript and 'W', read as 'S by W'. A struck false start before 'point percy' ('disc' or 'disce'). On the 27th the entry is at sea and has no margin place name. On the 28th the anchorage is written across a line break as 'Tattas / Key'; the second word is doubtful.",
+  "summary": "26 February 1823, noted in the margin as one year on the coast: the brig leaves Shebasliers in the Canal de Principe without having seen an Indian, passes two uncharted breakers south-west of Browns passage, and makes the lone rock in Clarences Straits. 27 February: a heavy south-east gale between North Island, Kigarnee point and Forresters Island. 28 February: anchors again at Kigarnee, in Tattas Key near Cape De Muzon; natives on board but no trade."
+}

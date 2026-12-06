@@ -1,0 +1,86 @@
+{
+  "leaf": 155,
+  "kind": "journal",
+  "running_head": "1824 The Brig Brig Rob Roy",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "Ap 10th",
+      "date_iso": "1824-04-10",
+      "place_ms": "Sea / Henegar",
+      "text": "Morning commences with moderate breezes from the S W & pretty\nclear at 4 wore ship to the East & made sail. - a very heavy\nswell from the SE at 5 OC made Corination Isld. & soon after\nWarrens Isld during the fore noon occasionly very thick snow\nsqualls. at 12 OC passed the Bluff of Henegar & all the\nsunken Rocks foaming very high. at 3 OC came to Anchor\nin the harbour 15 fms - at[?] a little row among the Crew - rascals\nin which the armorer was principal",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Ap 11th ~~Saturday~~ Sunday",
+      "date_iso": "1824-04-11",
+      "place_ms": "Henegar",
+      "text": "Begins with a thick snow storm which continued most of the\nday a few natives along side but no trade.",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "to 14th Wednesday",
+      "date_iso": "1824-04-14",
+      "place_ms": "Henegar",
+      "text": "These days have been stormy excepting to day. & the Natives\ncame in to the harbour y[?] Monday there was another row\namoungs the crew going as hore in the Boat. & another with\nthat scoundrel of an armorer. to day got up pole Royal\nMasts & out Flying Gibboom & & &c &c &co & so forth",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "to Wednesday 21 Apl",
+      "date_iso": "1824-04-21",
+      "place_ms": "Clarences Straits",
+      "text": "During this time the weather has been tolerably good\n& but little rain three or four canoes of the Hoodson Hoo\ntribe came in but had nothing. & Shakes came in the day before\nyesterday paid two skins which he owed us we have bought\nhere about 30 Skins. this morning at 7 OC got under weigh with\nmoderate breezes from the N.W. & clear at 11 OC passed the\nBluff. & during the remainder of the day beat up between\nWarrens Isld at 4 OC weatherd it from 4 to 8 wind baffling\nworking over for Coo You at 8 wind light at N W & clear\npt of Cooyou W.N.W. dis 8 miles",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Ap 22d",
+      "date_iso": "1824-04-22",
+      "place_ms": "Coo You",
+      "text": "During the night calm for the most part morning commences\nclear & calm Cooyou dis 4 Miles during the forenoon light & variable\nbreezes untill 11 OC then calm out sweeps & tow[?] swept her in to\nthe Anchorage. & came too at 2 OC a number of hunters along side\n& some skins",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Saturday May 8th 1824",
+      "date_iso": "1824-05-08",
+      "place_ms": "Coo You",
+      "text": "Since we have been laying here the Stickene hunters have\nbeen over from the other side of the Straits who together with this\ntribe & the Cake Indians have sold us about an hundred &\nten skins tomorrow expect the Clacanoo tribe down who we\nhave sent for. Carpenter & most of the crew afraid to go ashore",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "to Sunday May 23d",
+      "date_iso": "1824-05-23",
+      "place_ms": "Coo You",
+      "text": "In this time nothing has happened of consequence a number of\ncanoes came in from Clacanoe, & some Hoods on hoo, which together\nwith the Henegar Coo You & Stickene tribes. have sold us\ntwo hundred skins",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "Stain down the centre of the upper half. Running head has 'Brig' written twice (once in script, once in ornamental letters). In the first entry the margin has 'Sea' beside the date and 'Henegar' lower down beside the anchoring. Doubtful: 'Corination Isld'; 'Henegar' (text may read 'Henegar' or 'Henegas'); short word after 'harbour' before 'Monday' (y / on / yesterday abbreviated); 'Hoodson Hoo' and 'Hoods on hoo' (same tribe name, spelled and spaced differently); 'Clacanoo' / 'Clacanoe' (first could be 'Clacanoo' or 'Clacanov'); 'Stickene'; 'Cake'; 'tow' before 'swept'; 'at a little row' (word 'at' may be 'had').",
+  "summary": "April-May 1824, brig Rob Roy: makes Coronation and Warren's Islands and anchors at Henegar on 10 April, with rows among the crew involving the armorer; Hoodson Hoo canoes and Shakes come in, about 30 skins bought. On 21-22 April the brig beats up Clarence Strait and is swept into the anchorage at Coo You, where by 8 May the Stickene, Coo You and Cake people have sold about 110 skins and by 23 May, with Clacanoe and Hoodson Hoo canoes, two hundred."
+}

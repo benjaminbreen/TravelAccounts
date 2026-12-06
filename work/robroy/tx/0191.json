@@ -1,0 +1,51 @@
+{
+  "leaf": 191,
+  "kind": "sea-log",
+  "running_head": "Brig Lascar homeward passage from Canton",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "Monday 7th March 1825",
+      "date_iso": "1825-03-07",
+      "place_ms": "China Sea",
+      "courses": [],
+      "winds": [],
+      "margin": "",
+      "text": "Commences fresh breezes from the N E & thick weather three days\nprevious to this we sailed from Whampoa & anchored off the entrance\nof the tipee where we now lay.\nAt 3 OC a portuguess Gent came on board who is to go passenger\nwith us at 4 OC weighed Anchor & made sail\nAt 6 passed the Ladrone Isld from which we take a departure\ndis pr Log ~~ends~~ ^during^ Latt by act 20.36\n82[?] Miles Course S by E Long by act 114.00",
+      "lat_ms": "Latt by act 20.36",
+      "lon_ms": "Long by act 114.00",
+      "lat": 20.6,
+      "lon": 114.0
+    },
+    {
+      "continued": false,
+      "date_ms": "Tuesday 8th March 1825",
+      "date_iso": "1825-03-08",
+      "place_ms": "China Sea",
+      "courses": [],
+      "winds": [],
+      "margin": "",
+      "text": "Commences moderate breezes from East & cloudy weather\n& a heavy swell from the same quarter during the night\nclear & more moderate latter part clear & inclining to calm\n96 distance Latt by Obs 18.44 North\n& a Westerly currant Long by Acp 114.23 East",
+      "lat_ms": "Latt by Obs 18.44 North",
+      "lon_ms": "Long by Acp 114.23 East",
+      "lat": 18.733,
+      "lon": 114.383
+    },
+    {
+      "continued": false,
+      "date_ms": "Wednesday 9 Mch",
+      "date_iso": "1825-03-09",
+      "place_ms": "China Sea",
+      "courses": [],
+      "winds": [],
+      "margin": "",
+      "text": "Begins moderate breezes from the East & clear warm weather\nwhich continues throughout the day\nlatter part very light winds & clear weather with a smooth sea\nDis 75 Obs Latt 17.31 N\nAllow 3/4 pt for currant Long by Act 114.38\n3 days out",
+      "lat_ms": "Obs Latt 17.31 N",
+      "lon_ms": "Long by Act 114.38",
+      "lat": 17.517,
+      "lon": 114.633
+    }
+  ],
+  "uncertain": "No ruled columns; prose day entries. 'China Sea' is written in the first date line and carried forward. Mar 7: the miles figure before 'Miles' is unclear (82, possibly 92); a word (probably 'ends') is struck and 'during' written above after 'dis pr Log'; the longitude 114.00 has the third digit overwritten. 'tipee' as written (the Typa, Macao). 'three days' slightly cramped at the line end. 'Allow 3/4 pt for currant': the fraction is small and may be 1/4.",
+  "summary": "Start of the homeward passage in the brig Lascar. Having dropped down from Whampoa three days before and lain off the Typa, she takes on a Portuguese gentleman as passenger, sails on 7 March 1825, takes departure from the Ladrone Islands and runs south through the China Sea with easterly winds to 17.31 N by the 9th."
+}

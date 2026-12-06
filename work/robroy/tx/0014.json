@@ -1,0 +1,51 @@
+{
+  "leaf": 14,
+  "kind": "sea-log",
+  "running_head": "Atlantic Ocean 1821",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "Monday Sept 10 1821",
+      "date_iso": "1821-09-10",
+      "place_ms": "",
+      "courses": ["S by W", "S ½ W", "S by W"],
+      "winds": ["N N E", "North"],
+      "margin": "90½ [pencil]",
+      "text": "Begins Light Winds from N. N. E\nMiddle part cloudy all sail out\nEnds strong breezes and a head sea\nLat Obs 14.18 N\n26\nN B The paper of this Book poor stuff",
+      "lat_ms": "Lat Obs 14.18 N",
+      "lon_ms": "",
+      "lat": 14.3,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Tuesday Sept 11 1821",
+      "date_iso": "1821-09-11",
+      "place_ms": "",
+      "courses": ["S by W", "W by S ½ S[?]", "W N W[?]"],
+      "winds": ["N W"],
+      "margin": "190½ [pencil]",
+      "text": "Commences Strong Breezes from the N W took in\nthe steeringsail Lt[?] Gib M. S. & Spencer at 3 passed\na brig under Close reef^d^ Topsails At 2 A Brig in Sight\nto the S. by E\nFirst part fresh breezes & Cloudy under a press of sail\nat 10 took in the Royals At 4 A M[?] appears Squally took\nin the T. G. Sails Spencer & Trysail & hauled up the\nMain sail, day light squally took in & Made sail\nas required At 11 the Brig in Sight looks suspicious\nEnds Squally Lat 11.05 N\n27",
+      "lat_ms": "Lat 11.05 N",
+      "lon_ms": "",
+      "lat": 11.083,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Wednesday Sept 12th",
+      "date_iso": "1821-09-12",
+      "place_ms": "",
+      "courses": [],
+      "winds": [],
+      "margin": "190 [pencil]",
+      "text": "This 24 hours Begins a fresh breeze from\nthe west and Squally under a press of sail\nthe Brig in sight\nat 9 P M Took in the T G Sails\nat 2 P M set the Flying Gib\nat day light Pleasant set the Royals\n28 ds from Boston\nLat Obs 9.04[?] N",
+      "lat_ms": "Lat Obs 9.04[?] N",
+      "lon_ms": "",
+      "lat": 9.067,
+      "lon": null
+    }
+  ],
+  "uncertain": "Wednesday's latitude: the degrees figure is overwritten and blotted, read 9 (9.04); 8.04 is possible. The Wednesday entry has hour numbers but no knots, courses or winds entered. Tuesday's second and third entries in the Courses column ('W by S ½ S', 'W N W') are small and doubtful; 'W N W' sits across the Courses/Winds rule and may be a wind. 'Lt Gib' may be 'F Gib'. The hour in 'At 4 A M appears Squally' is unclear. 'at 2 P M set the Flying Gib' is as written (after the 9 P M line; A M may have been meant). The numbers 26 and 27 written alone are the days out.",
+  "summary": "Rob Roy 26 to 28 days from Boston in the Atlantic, running south from 14.18 N to about 9 N with strong north-west and west winds and squalls; a brig kept in sight on 11 and 12 September 'looks suspicious'. The writer notes that the paper of the book is poor stuff."
+}

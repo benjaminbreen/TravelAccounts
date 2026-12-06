@@ -1,0 +1,75 @@
+{
+  "leaf": 79,
+  "kind": "journal",
+  "running_head": "",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "Mch 9th 1822",
+      "date_iso": "1822-03-09",
+      "place_ms": "",
+      "text": "Mch 9th 1822 This day at 2 P M hove up the anchor\nand proceeded out of the Harbour of Tattas Key for Narse[?]\nbut being becalmed off Cape Murry we found it impossible to\nreach Narse[?] before night At 12 the breeze freshning we endeavourd to\nreach the Harbour of Cocklanes ~~but the wind a[illegible]~~ but at Sun down\nwe could not see the land plain enough to run without danger\naccordingly tacked Ship to the Southward we have with us as an interpeter\n& pilot an Indian Chief by the name of Cowell\nAt Kigarnee 11 prime 9 Cubs",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Mch 10th",
+      "date_iso": "1822-03-10",
+      "place_ms": "",
+      "text": "Mch 10th This day at 12 OClock came to anchor in the Harbour of\nCocklanes ^in 13 fathom^ but found no Indians. when we fired a Gun and soon saw\nthree Canoes comming round the ~~point~~ South point of the Harbour on\nboard one of them was a Chief by the name of Jones he came on board\nand dined. he sayes that Capt Clark of Ship Sultan left this place\nyesterday which is an abominable lie.* ~~tho~~ he also sayes that furs are plenty, as\nthe Stickene tribe are at this place +true",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "March 11",
+      "date_iso": "1822-03-11",
+      "place_ms": "",
+      "text": "March 11 Commences with a thick fog and rain with heavy Gales from\nthe Eastward ~~&~~ a few Indians on board with Deer. Ducks. Geese & Swans\nfor Sale but no trade in furs as the wind is so heavy the Canoes cannot\ncome off plenty of Game at this place",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "12",
+      "date_iso": "1822-03-12",
+      "place_ms": "",
+      "text": "12 Begins with a thick rain storm and ends the Same a number\nof natives on board a a little trade in fur. the head Chief by the name\nof Neacoot and one of the Stickene Chiefs were on board to day Neacoot\ndrank Quan[?] Hootler[?] and went off very much intoxicated. NB he appears to\nbe a pretty troublesome fellow particulary when drunk",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "13th",
+      "date_iso": "1822-03-13",
+      "place_ms": "",
+      "text": "13th Commences with plesant weather purchased two prime skins\nThis day the chief of the Stickene Tribe was on board ^name Shakes^ and a number\nof others Shakes appears to be a pretty crafty fellow and it is said he\nintends taking the first vessel he possably can to revenge the death of his\nwives father who was killed by Capt Hill of Brig Otter some time sence\n211 ds from Boston Lat Cocklanes ~~L~~ 55.03 North",
+      "lat_ms": "Lat Cocklanes 55.03 North",
+      "lon_ms": "",
+      "lat": 55.05,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "14.",
+      "date_iso": "1822-03-14",
+      "place_ms": "",
+      "text": "14. Begins Plesant wind no trade and but 2 Indians\non board went on shore with Cowell fowling in\nTamgass Harbour killed nothing —",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "Journal entries written across the full page with ruled lines between days; no separate margin column or place heading. In the 9th entry the destination is read as 'Narse' both times on the strength of the clear 'Narse' on leaf 80; here the letters are cramped and could be 'Nasse' or 'Nass'. A struck passage after 'Cocklanes' begins 'but the wind a' and ends in an unread word. 'At Kigarnee 11 prime 9 Cubs' is a smaller added line. In the 10th entry an asterisk after 'lie.' is answered by '+true' at the end of the entry. In the 12th entry what Neacoot drank reads 'Quan Hootler' or 'Quaw Hootter', probably native words; letters uncertain. 'Lat Cocklanes 55.03 North' has a struck letter before the figures; the middle digit could be 0 or 6 ('55.63' is not a possible minutes value, so 03 is taken). 'Tamgass' in the 14th entry could be 'Tumgass' as on leaf 78.",
+  "summary": "9 to 14 March 1822: the Rob Roy leaves Tattas Key, is becalmed off Cape Murry and anchors on the 10th at Cocklanes, with the chief Cowell as interpreter and pilot. Chiefs named Jones, Neacoot and Shakes of the Stickene tribe come on board; Shakes is said to intend taking a vessel to avenge his wife's father, killed by Capt Hill of the brig Otter. Little trade in furs; Capt Clark of the ship Sultan is mentioned."
+}

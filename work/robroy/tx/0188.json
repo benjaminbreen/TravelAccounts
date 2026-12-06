@@ -1,0 +1,31 @@
+{
+  "leaf": 188,
+  "kind": "journal",
+  "running_head": "Sea } Islands to Canton",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "",
+      "date_iso": "1825-01-20",
+      "place_ms": "",
+      "text": "with more noise & confusion than I should have thought a hundred sail\ncould have made however we made out to bundle into one with one\npickey[?] & landed we were immediately met by the Mandarines for a dollar\neach to pay for setting foot on terra firma after a long voyage - paid it\n& with our guide went up to the Elegant house of Mr Hays,\ncame down & put[?] hove too for the night at the Nutral[?] Hotel\nIn the morning took a walk out &c &c at 8 OC 20 (Civil account) went\non board the Compadores Boat & went on board the Ship previous to going\nin the Boat however; we paid the Mandarines 2 more dollars and at\nStarting they gave us a Chin Chin of [?] Crackers Gong &c and a\nprayer or two. at 10 reached the Ship & got under weigh with the\ntide and at the ebb droped Anchor at 6 in the evening wind\nveerd[?] to the N W & fresh hove up & at 11 OC came too at _Lintin_\nat day light this morning found ourselves pretty near the Lascar\n& Brig Nile Capt Eeds[?]. & - [blot] a Country Ship Capt Gore bouth been here a\nlong time they being Opium ships during the day three Large Country\nShips anchored near us. during the day strong breezes from the N W\nwith rain & cool weather employed taking Sandle wood & Specie\nfrom the Lascar. as she will not go to Wampoa",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "23 January 1825",
+      "date_iso": "1825-01-23",
+      "place_ms": "",
+      "text": "Employed taking Skins & Specie\nfrom Lascar & some Ebony from a Dutch Ship who\nhad come from Batavia loaded with Rice to save Cumshaw\n& Measurment, but was not allowed to Land his wood\nDined on board the Nile Capt Robert Eeds[?], & supper on\nboard the Samarang Capt Gore\nWhole dis from the Sandwich Islds 90° 5400 Miles\n22341\n27741 Whole dis\nfrom Boston",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "The first entry continues from leaf 0187 and runs through the 20th to the 22nd of January without new date headings ('20 (Civil account)' appears after '8 OC'; 'this morning' at Lintin is probably the 22nd). 'pickey' doubtful (a small word at the start of line 3, perhaps 'pickey' or 'jockey'). A large blot at the start of line 5 over '& with'. 'put' before 'hove too' doubtful. 'Nutral Hotel' doubtful (could be 'Nutras'). One short word or letter before 'Crackers' unread. Captain of the Nile: 'Eeds' or 'Edes', written twice, both times unclear in the middle letters. 'Gore' fairly clear both times; 'Samarang' fairly clear. In the sum at the foot, 5400 over 22341 is totalled 27741; '90°' stands before it.",
+  "summary": "Landing at Macao, the writer and captain pay the mandarins a dollar each, visit Mr Hays's house and stay the night at a hotel, then rejoin the Mentor, which moves up to Lintin. There they lie near the Lascar, the brig Nile (Capt Robert Eeds) and the country ship Samarang (Capt Gore), both opium ships, and take sandalwood, skins and specie from the Lascar and ebony from a Dutch ship from Batavia. Distance from the Sandwich Islands 5400 miles; 27741 from Boston."
+}

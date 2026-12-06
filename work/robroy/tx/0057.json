@@ -1,0 +1,51 @@
+{
+  "leaf": 57,
+  "kind": "sea-log",
+  "running_head": "Rob Roy from the Sandwich",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "Tuesday the 29 Jany 1822",
+      "date_iso": "1822-01-29",
+      "place_ms": "",
+      "courses": ["N by W", "N N W", "N ½ W"],
+      "winds": ["N E"],
+      "margin": "",
+      "text": "Begins with gentle breezes from the N E and pleasant\nAt Meridian the pilot came on board. hove up our Anchor\nhoisted the Topsails ~~and when the Brig~~ and endeavoured to\nWear ship to the N & Westward but ~~the Brig fill the~~ [illegible]\na sudden change of wind drove us on the N W side of the\nchannel where we stuck fast hoisted out our kedge Anchor\nand with the assistance of the Ship Paragon & Brig Owhyhees Boats\nsoon hauled off ^Ship our hawser^ and proceeded out of the Harbour At ½ past\n1 P M hove too for the Boat. At 2 the Pilot left us. Fired a salute of\n5 Guns & bore away to the N W.\n30th At 8 P M the N W point of Woahoo bore N N E 9 Leags\ndistant\nLat 22.50 North\n168 ds from Boston\nCourse | dis | Dif Lat | Dept | Lat D.R | L Obs | Variation | D Long | Long in | Obs Long\nN 16.30 W | 78 | 1.14 N | 22 W | 23.02 | 22.50 | 11° E | 24 W | 158.39 |",
+      "lat_ms": "Lat 22.50 North",
+      "lon_ms": "Long in 158.39",
+      "lat": 22.833,
+      "lon": -158.65
+    },
+    {
+      "continued": false,
+      "date_ms": "Thursday Jany 31th 1822",
+      "date_iso": "1822-01-31",
+      "place_ms": "",
+      "courses": ["N N W"],
+      "winds": ["N E"],
+      "margin": "",
+      "text": "Begins with ~~strong~~ ^Moderate^ breezes and pleasant all\ndrawing sails set on the wind\nMiddle part light showers of rain\nEnds moderate and pleasant\n169 ds out\nObs Lat 24.51\nC | dis | Dif Lat | Dept | L D R | Lat Obs | Variation | Dif Long | Long in\nN 16[?].17 W | 112 | 1.47 N | 32 W | 24.37 N | 24.51 | 11° E | 36 W | 159.15",
+      "lat_ms": "Obs Lat 24.51",
+      "lon_ms": "Long in 159.15",
+      "lat": 24.85,
+      "lon": -159.25
+    },
+    {
+      "continued": false,
+      "date_ms": "Friday Feby 1th 1822",
+      "date_iso": "1822-02-01",
+      "place_ms": "",
+      "courses": ["N by E ½ E", "N by E", "N by W", "North", "N by E", "Calm", "N E by N"],
+      "winds": ["E[?] by N", "W by N"],
+      "margin": "42 [pencil, foot of the Courses column]",
+      "text": "Commences with light winds & pleasant\nMidnight light airs & heavy showers of rain\nEnds Moderate and Cloudy\nObs Lat 25.27\n170 ds out",
+      "lat_ms": "Obs Lat 25.27",
+      "lon_ms": "",
+      "lat": 25.45,
+      "lon": null
+    }
+  ],
+  "uncertain": "First entry: two struck passages; the second ends in a struck word not read. The interlined words under 'hauled off' read 'Ship our hawser' with some doubt. A small '30th' is written in the left of the remarks before 'At 8 P M'; the next heading is Thursday Jany 31, so no separate heading for Wednesday 30th. The 'Long in' figure 158.39 has its first digits overwritten. Course figure in the second day's table is unclear (looks like 12.17 or 16.17; the difference of latitude and departure fit about 16.5 degrees). Winds on Feb 1: first wind looks like 'P by N', taken as 'E by N'. 'Calm' is written across the K column at hour 5. The running head probably continues on the facing page.",
+  "summary": "The Rob Roy leaves Woahoo on 29 January 1822: grounds on the NW side of the channel on leaving harbour, is hauled off with help from the boats of the ship Paragon and brig Owhyhee, salutes with 5 guns and bears away NW. By 1 February she is in about 25.27 N, 170 days from Boston, in light winds and showers."
+}

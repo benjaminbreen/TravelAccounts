@@ -1,0 +1,65 @@
+{
+  "leaf": 229,
+  "kind": "sea-log",
+  "running_head": "Lascar from Rio de",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "17 August",
+      "date_iso": "1825-08-17",
+      "place_ms": "",
+      "courses": [],
+      "winds": [],
+      "margin": "",
+      "text": "Commences moderate breezes from the W N W &\nclear at 6 P M saw a schooner standing to the\nSouth^d^ during the night squally with rain\nAt 8 A M spoke Brig Hannabal from Bath\n9 days out bound for St Thomas another Brig in\nsight standing to the South^d^ Obs Latt 34.30",
+      "lat_ms": "Obs Latt 34.30",
+      "lon_ms": "",
+      "lat": 34.5,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "18 Aug",
+      "date_iso": "1825-08-18",
+      "place_ms": "",
+      "courses": [],
+      "winds": [],
+      "margin": "",
+      "text": "Throughout the day light airs from\nthe Westward Obs Latt 35.16",
+      "lat_ms": "Obs Latt 35.16",
+      "lon_ms": "",
+      "lat": 35.2667,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "19th",
+      "date_iso": "1825-08-19",
+      "place_ms": "",
+      "courses": [],
+      "winds": [],
+      "margin": "",
+      "text": "Commences calm & continues through\nthe day at 3 P M Obs dis of the\nsun & Moon gave Long 62.18 West\nObs Latt 35.12\nLong in 62 36[?]",
+      "lat_ms": "Obs Latt 35.12",
+      "lon_ms": "Long in 62 36[?]",
+      "lat": 35.2,
+      "lon": -62.6
+    },
+    {
+      "continued": false,
+      "date_ms": "20 Aug",
+      "date_iso": "1825-08-20",
+      "place_ms": "",
+      "courses": [],
+      "winds": [],
+      "margin": "",
+      "text": "At 2 P M took a moderate breeze from the\nN E which during the night haul^d^ round to\nthe South^d^ & ends at S W & showers of rain\nAt 4 P M Obs Long 63.15 West\nObs Latt\nDis 80[?] 36.07 N\nLong 64 ~~12~~ 26[?]",
+      "lat_ms": "Obs Latt 36.07 N",
+      "lon_ms": "Long 64 ~~12~~ 26[?]",
+      "lat": 36.1167,
+      "lon": -64.4333
+    }
+  ],
+  "uncertain": "Stain over the centre of the page, but the text is mostly readable through it. The brig's name is read as 'Hannabal'; the third and fourth letters could be 'nn' or 'nm'. Last digit of the 19 Aug longitude (62 36) is under a blot. On 20 Aug the distance figure is blotted (80?) and the longitude minutes are corrected: 12 struck out and 26 (or 24) written after. The 18 Aug latitude (35.16) is higher than the 19 Aug one (35.12), as written. Prose entries, no ruled columns.",
+  "summary": "Brig Lascar, 17-20 August 1825, in light westerly airs and calms from 34.30 N to 36.07 N, about 62-64 W. On 17 August she speaks the brig Hannabal from Bath, 9 days out, bound for St Thomas; lunar distances on 19 August give longitude 62.18 West."
+}

@@ -1,0 +1,65 @@
+{
+  "leaf": 213,
+  "kind": "sea-log",
+  "running_head": "Brig Lascar from Canton",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "",
+      "date_iso": "1825-05-20",
+      "place_ms": "",
+      "courses": [],
+      "winds": [],
+      "margin": "",
+      "text": "Begins light airs from the Eastward\n& cloudy during the night & latter part the same\nVar pr Amplitude 20° 25' West\nObs Latt 24°41 S\nDis pr Log 36 Miles 2.54 East",
+      "lat_ms": "Obs Latt 24°41 S",
+      "lon_ms": "2.54 East",
+      "lat": -24.683,
+      "lon": 2.9
+    },
+    {
+      "continued": false,
+      "date_ms": "Saturday 21st",
+      "date_iso": "1825-05-21",
+      "place_ms": "",
+      "courses": [],
+      "winds": [],
+      "margin": "",
+      "text": "Begins with a light breeze from the N E\n& cloudy all drawing sail out to the westd\nsaw a school of porpoises but did not come\nalong side\nDis 100 Miles Course N N W Obs Latt 23.38 S\nLong 1.36 E",
+      "lat_ms": "Obs Latt 23.38 S",
+      "lon_ms": "Long 1.36 E",
+      "lat": -23.633,
+      "lon": 1.6
+    },
+    {
+      "continued": false,
+      "date_ms": "Sunday 22d May",
+      "date_iso": "1825-05-22",
+      "place_ms": "",
+      "courses": [],
+      "winds": [],
+      "margin": "",
+      "text": "Begins calm & clear & a remarkable smooth sea\nthe night clear & not a cloud visable in the heavens\nlatter part very light breezes from the S E\n& cloudy\nNo Obs\nDis pr Log 23 Miles Latt DR 23.22 S\nCourse N.N.W. Long do 1.18 East",
+      "lat_ms": "Latt DR 23.22 S",
+      "lon_ms": "Long do 1.18 East",
+      "lat": -23.367,
+      "lon": 1.3
+    },
+    {
+      "continued": false,
+      "date_ms": "Monday 23 May",
+      "date_iso": "1825-05-23",
+      "place_ms": "",
+      "courses": [],
+      "winds": [],
+      "margin": "",
+      "text": "Begins light airs from the Eastd & cloudy\nwhich continues through the day\nLost my hat over board. ^that^ the benevolence - Obs Latt 22.29\nof the Capt should not pass without notice it is\nDis 62 Miles Long DR 00, 35' East\nincumbent on me to mention that he had the generosity to give me\na very nice Spruce Beaver",
+      "lat_ms": "Obs Latt 22.29",
+      "lon_ms": "Long DR 00, 35' East",
+      "lat": -22.483,
+      "lon": 0.583
+    }
+  ],
+  "uncertain": "The first entry has no date heading; it follows Thursday 19 May on the previous leaf, so it is taken as Friday 20 May. Heavy water stain and mould spotting over the Saturday entry and the Sunday heading: 'a light breeze', 'drawing sail out', 'porpoises but did not' and the heading 'Sunday 22d May' are faint but readable; the '22d' is the least sure. Saturday's latitude has an overwritten or doubled S. Sunday's longitude read 1.18, the second digit is cramped. In the Monday entry the note about the hat is written around the latitude, distance and longitude lines.",
+  "summary": "The Lascar makes slow progress north-north-west in light airs and calms, 20-23 May 1825, approaching the Greenwich meridian in about 23 S. On the 23rd the writer loses his hat overboard and the captain gives him 'a very nice Spruce Beaver'."
+}

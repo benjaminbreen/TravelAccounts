@@ -1,0 +1,51 @@
+{
+  "leaf": 28,
+  "kind": "sea-log",
+  "running_head": "towards the Coast of N West America",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "Friday Oct 26 1821",
+      "date_iso": "1821-10-26",
+      "place_ms": "",
+      "courses": ["S S E", "S E by S", "S E ½ S", "S S E", "South", "S S W"],
+      "winds": [],
+      "margin": "173 Dis",
+      "text": "Begins with strong breezes from the S. W and Clear\n2. P.M Sent down fore and Main T. G. Yards\nat 5 Let the reefs out of the Topsails and Trysail\nand Set the Gib. At 11 P.M Took in the Trysail\nM. Sail. Gib & Spencer. Midnight Single Reeft\nthe Top Sails and Furld the M. Sail\nAt 6 Reefd the M Sail and Set the Trysail\nAt 10 AM Let the Reefs out of the Top Sails\nand M Sail. Ends with a fresh-breeze\nand Clear\nObs Lat 55.27\n72 ds Out",
+      "lat_ms": "Obs Lat 55.27",
+      "lon_ms": "",
+      "lat": -55.45,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Saturday Oct 27. 1821",
+      "date_iso": "1821-10-27",
+      "place_ms": "",
+      "courses": ["S S W", "South", "S by W", "S S. W", "S by W", "South"],
+      "winds": ["N N W", "S by W", "W by N[?]"],
+      "margin": "127",
+      "text": "Begins Strong gales and Clear weather\nat 1 P.M Single reef the Topsails double\nreef the Trysail and furld the M. Sail\nat 10 P.M let the reefs from the Top sails\nand fore sail and set the Gib and\nMain Sail\nObs Lat 57.15\n73 ds Out",
+      "lat_ms": "Obs Lat 57.15",
+      "lon_ms": "",
+      "lat": -57.25,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Sunday Oct 28 1821",
+      "date_iso": "1821-10-28",
+      "place_ms": "",
+      "courses": ["South", "S S W", "S S W ½ W", "S S W", "S S W ½ W", "S S W"],
+      "winds": [],
+      "margin": "98",
+      "text": "This 24 hours begins with a fresh Gale\nfrom the Westward and squally under\nClose reefd Top Sails Fore Sail and M Sail\nMidnight took in the M. Sail\nAt 10 AM Let the Reefs out of the Top. Sails\nEnds with a fresh breeze and Clear\n74 ds Out Lat 58.07 South",
+      "lat_ms": "Lat 58.07 South",
+      "lon_ms": "",
+      "lat": -58.1167,
+      "lon": null
+    }
+  ],
+  "uncertain": "Oct 26 and 27 latitudes have no hemisphere letter. Oct 27 latitude minutes read as 15, with an extra stroke before the 1 (could be 57.05 altered). Oct 27 third course and second wind entry (S by W) are partly blotted; the third wind entry reads 'W by N' or 'W by W'. '½' is written three times in the F column at the top of Oct 26. Pencil totals '173 Dis', 127, 98.",
+  "summary": "The Rob Roy runs south from 55.27 to 58.07 S, 72 to 74 days out, in strong gales and squalls from the south-west and west, reefing and making sail by turns. No land or ships are mentioned."
+}

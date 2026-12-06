@@ -1,0 +1,81 @@
+{
+  "leaf": 124,
+  "kind": "journal",
+  "running_head": "of North West America 1823",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "March 1th",
+      "date_iso": "1823-03-01",
+      "place_ms": "Kigarnee",
+      "text": "During the night fresh breezes from the S E & rain\nMorning light winds from S E & a heavy swell heaving into the\nharbour during the day light breezes & very foggy a number\nof natives on board but no trade the Old thing Hayu[?] Hayu[?]",
+      "lat_ms": "", "lon_ms": "", "lat": null, "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "2d",
+      "date_iso": "1823-03-02",
+      "place_ms": "Kigarnee",
+      "text": "Commences calm & Clear at 10 OC a thick fog in the Afternoon\nlight Breezes from S E with fog & rain after 4 OC arrived\nShip Mentor Capt Newell from Sandwich Islands last\nfor news &c see mem. Book",
+      "lat_ms": "", "lon_ms": "", "lat": null, "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "3",
+      "date_iso": "1823-03-03",
+      "place_ms": "Kigarnee",
+      "text": "Commences with rain & fog forenoon & After noon clear\nbut few natives on board & no trade this day made up\nmy bed for the first time this 3 months",
+      "lat_ms": "", "lon_ms": "", "lat": null, "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "4th",
+      "date_iso": "1823-03-04",
+      "place_ms": "Kigarnee",
+      "text": "Begins with light breezes from S W & light spits of rain\nafternoon light breezes from the Northd & cloudy no trade\nin fur receiving some trade from the Mentor",
+      "lat_ms": "", "lon_ms": "", "lat": null, "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "5th",
+      "date_iso": "1823-03-05",
+      "place_ms": "Kigarnee",
+      "text": "Begins pleasant & light winds from the Northd\nat noon saw something like a Sail off Cape Murry\nit appeard like a sloop. after noon Wind S E & at night\nthe same & a pretty thick snow storm",
+      "lat_ms": "", "lon_ms": "", "lat": null, "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "6th",
+      "date_iso": "1823-03-06",
+      "place_ms": "Kigarnee",
+      "text": "Tolerably pleasant & no trade",
+      "lat_ms": "", "lon_ms": "", "lat": null, "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "7th",
+      "date_iso": "1823-03-07",
+      "place_ms": "Ship Mentor",
+      "text": "This morning I went on board the Ship Mentor\nGeorge Newell Master to take an act of Furs &c\nat 4 OC the Brig Rob Roy sailed but after getting\nout side returned having taken the wind at S E during the\nDay light spits of Snow & rain with some trade 11 Blacks[?]\nends foggy with rain",
+      "lat_ms": "", "lon_ms": "", "lat": null, "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "8th",
+      "date_iso": "1823-03-08",
+      "place_ms": "Ship Mentor",
+      "text": "Commences calm & foggy during the day\nlight & Variable breezes a number of natives on\nboard & some trade Ends thick & dirty weather",
+      "lat_ms": "", "lon_ms": "", "lat": null, "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "9",
+      "date_iso": "1823-03-09",
+      "place_ms": "Ship Mentor",
+      "text": "Commences with fog & light winds from S E\nwith rain which continues throughout the day\n& ends with heavy rain a fresh breezes from\nS E but little trade in furs",
+      "lat_ms": "", "lon_ms": "", "lat": null, "lon": null
+    }
+  ],
+  "uncertain": "March 1: the last two words, apparently a repeated native word or name ('Hayu Hayu', possibly 'Hargu Hargu'), are doubtful. Newell's name is spelled 'Newell' on the 2nd and looks like 'Newell' or 'Newele' on the 7th. March 7: '11 Blacks' doubtful, as on leaf 121. From the 7th the place margin reads 'Ship Mentor' (the writer has moved to that ship, still lying at Kigarnee); this is entered as place_ms for the 7th to 9th. The mark after '3 months' is a flourish.",
+  "summary": "At Kigarnee, 1 to 9 March 1823: fog, rain and little trade. On the 2nd the ship Mentor, Capt Newell, arrives from the Sandwich Islands; the brig receives trade goods from her. On the 7th the writer goes on board the Mentor, George Newell master, to take an account of furs; the Rob Roy sails the same day but returns with the wind at S E."
+}

@@ -1,0 +1,51 @@
+{
+  "leaf": 8,
+  "kind": "sea-log",
+  "running_head": "to the North West Coast of America",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "Thursday 23d Aug 1821",
+      "date_iso": "1821-08-23",
+      "place_ms": "",
+      "courses": ["E S E", "E by S ½ S", "E S E", "E by S ½ S", "E by S"],
+      "winds": ["S by W", "Variable", "S", "S by E"],
+      "margin": "111 [pencil, foot of F column]",
+      "text": "Commences Fine & pleasant at 1 Bell saw a Brig to Wind^d^\nat ½ past 11 Took in the Royals and fore & M Top G sails\n& flying Gib — Squally\nA strange sail in Sight standing to the Eastward\nunder Easy sail\n8 Days from Boston Lat 40 15 N\nIn lifes closing hour, when the trembling soul flies\nAnd death stills the hearts last emotion\nO then may the seraph of mercy arise\nLike a Star on eternitys ocean\n[pencil scribble over the verse]",
+      "lat_ms": "Lat 40 15 N",
+      "lon_ms": "",
+      "lat": 40.25,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Friday 24 Aug 1821",
+      "date_iso": "1821-08-24",
+      "place_ms": "",
+      "courses": ["E S E", "E", "E ½ S", "E by S", "S E"],
+      "winds": ["South"],
+      "margin": "74 [pencil, foot of F column]",
+      "text": "Begins Stiff Breezes from the S E and a heavy\nswell\nat 8 Light Winds & Smooth sea\nEnds Moderate & pleasant\nLat Obs ~~[illegible]~~ 40.18 N\n9 Days from Boston Rob McGregor",
+      "lat_ms": "Lat Obs 40.18 N",
+      "lon_ms": "",
+      "lat": 40.3,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Saturday 25 August 1821 No[?] Sea act",
+      "date_iso": "1821-08-25",
+      "place_ms": "",
+      "courses": ["S E"],
+      "winds": ["S W", "W N W"],
+      "margin": "34½ [pencil]; Calm [written across the H and K columns at hour 10]",
+      "text": "pleasant with a heavy\nswell from the westward\nSmooth sea and dull times\nCalm Lat 40.03 No N",
+      "lat_ms": "Lat 40.03 No N",
+      "lon_ms": "",
+      "lat": 40.05,
+      "lon": null
+    }
+  ],
+  "uncertain": "The year in the first date heading ends in a flourish and could be read 1820; 1821 fits the other headings. After the Saturday date two or three small words, read 'No Sea act' (doubtful; possibly 'Pr Sea act'). A struck-out figure precedes 40.18. The last latitude is written '40.03 No N'. Pencil figures 111, 74 and 34½ stand in the F/courses columns, apparently daily distances. A pencil scribble overlies the four lines of verse. 'E by S ½ S' readings of the half-point courses are small and somewhat doubtful.",
+  "summary": "Rob Roy 8 to 10 days out from Boston, standing east-south-east in about 40 N; a brig and a strange sail seen, squally then light winds and calm. The writer copies four lines of verse and signs one line 'Rob McGregor'."
+}

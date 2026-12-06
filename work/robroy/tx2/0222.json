@@ -1,0 +1,79 @@
+{
+  "leaf": 222,
+  "kind": "sea-log",
+  "running_head": "towards Boston 1825",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "19 & 20",
+      "date_iso": "1825-07-20",
+      "place_ms": "",
+      "courses": [],
+      "winds": [],
+      "margin": "",
+      "text": "these two days strong breezes from the E S E & squally\nby Lunar Obs we find we have had 3° Westerly current\nLatt Obs 10.52\nLong. 29 [illegible]",
+      "lat_ms": "Latt Obs 10.52",
+      "lon_ms": "Long. 29 [illegible]",
+      "lat": -10.8667,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "^21st^ [illegible] July 1825",
+      "date_iso": "1825-07-21",
+      "place_ms": "",
+      "courses": [],
+      "winds": [],
+      "margin": "",
+      "text": "Begins fresh breezes[?] from Eastd & clear\nunder topsails [illegible] ends the same\nObs Latt 8.29 S\nLong 32.22 W",
+      "lat_ms": "Obs Latt 8.29 S",
+      "lon_ms": "Long 32.22 W",
+      "lat": -8.4833,
+      "lon": -32.3667
+    },
+    {
+      "continued": false,
+      "date_ms": "^22d^ [illegible] July[?]",
+      "date_iso": "1825-07-22",
+      "place_ms": "",
+      "courses": [],
+      "winds": [],
+      "margin": "",
+      "text": "Commences pleasant & clear [illegible] weather with fresh\nbreezes from the E. S.E.\nLatter part squally with rain bad Obs Latt 6.09 S\nStill a strong Westerly current at 2 P M 23[?] Long Obs 30. 40",
+      "lat_ms": "bad Obs Latt 6.09 S",
+      "lon_ms": "Long Obs 30. 40",
+      "lat": -6.15,
+      "lon": -30.6667
+    },
+    {
+      "continued": false,
+      "date_ms": "^23d^ 24 July",
+      "date_iso": "1825-07-23",
+      "place_ms": "",
+      "courses": [],
+      "winds": [],
+      "margin": "",
+      "text": "Continues strong breezes from Eastward & squally\nweather\nunder a press of sail to the NE[?].\nends more moderate & clear Obs Latt 3.42 S\na strong Westerly currant Long Obs 31. 49",
+      "lat_ms": "Obs Latt 3.42 S",
+      "lon_ms": "Long Obs 31. 49",
+      "lat": -3.7,
+      "lon": -31.8167
+    },
+    {
+      "continued": false,
+      "date_ms": "^24th^ 25 July",
+      "date_iso": "1825-07-24",
+      "place_ms": "",
+      "courses": [],
+      "winds": [],
+      "margin": "",
+      "text": "Begins & ends fine weather & moderate\nbreezes from the E S E\npainting the vessel Obs Latt 1. 27 S[?]\nAt 6 P M 37[?] to Boston Long Obs 33. 16",
+      "lat_ms": "Obs Latt 1. 27 S[?]",
+      "lon_ms": "Long Obs 33. 16",
+      "lat": -1.45,
+      "lon": -33.2667
+    }
+  ],
+  "uncertain": "Prose log without course or wind columns. A mould and water stain covers the centre of the page and the 21st and 22d entries. Each date heading from the second entry on has a small numeral written above and to the left of the centred date (21st, 22d, 23d, 24th) beside a centred date one day higher where legible ('24 July', '25 July'); I take the small numerals as corrections and use them for date_iso, but the day could be the centred figure instead. The centred dates of the second and third entries are under the stain. First entry: longitude '29' is followed by very faint figures or a struck figure that I could not read, so no decimal is given; no hemisphere is written for its latitude (taken as South). Second entry: a word or two after 'under topsails' is lost. Third entry: a word between 'clear' and 'weather' is lost; 'at 2 P M 23' is doubtful. Fourth entry: 'weather' is inserted on a short line below 'Continues'; 'to the NE' doubtful; latitude written '3.42 S' with the figures crowded. Fifth entry: latitude reads '1. 27' with a trailing stroke taken as S; the small note at the foot 'At 6 P M 37 to Boston' is doubtful in its figure and meaning. Longitudes for 22-24 July have no hemisphere written; taken as West.",
+  "summary": "Brig Lascar from Rio de Janeiro towards Boston, 19-24 July 1825, running north off the north-east coast of Brazil from about 10.52 S to about 1.27 S with fresh to strong easterly and ESE breezes, squalls, and a strong westerly current found by lunar observation; the crew paint the vessel on the last day."
+}

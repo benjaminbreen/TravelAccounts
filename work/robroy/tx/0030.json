@@ -1,0 +1,51 @@
+{
+  "leaf": 30,
+  "kind": "sea-log",
+  "running_head": "to The Coast of N W America",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "Thursday Nov 1th 1821",
+      "date_iso": "1821-11-01",
+      "place_ms": "",
+      "courses": ["W S W", "S W by W", "S W", "S W by S", "S by W", "N W ½ W", "N W", "N W by N"],
+      "winds": ["N W"],
+      "margin": "78",
+      "text": "Commences with a strong breeze & rainy At 1 P.M\nSingle reef the Topsails and Trysail At 3 P.M Reef\nthe M Sail and took in the Gib At 7 P.M Close\nreef the F & M Topsail furld the M [blot] Sail and\nreefd the Fore sail At 4 AM Wore ship to the\nN W at 8 Set Close reef F Top Sail.\nAt 11 P.M Let the reefs out of the Top Sails and\nFore Sail\nLat Obs 59.22 S\nLong by Obs Dis of [sun symbol] & [moon symbol] - 69 00 W.\n78 ds Out",
+      "lat_ms": "Lat Obs 59.22 S",
+      "lon_ms": "Long by Obs Dis of [sun] & [moon] - 69 00 W.",
+      "lat": -59.3667,
+      "lon": -69.0
+    },
+    {
+      "continued": false,
+      "date_ms": "Friday Nov 2d 1821",
+      "date_iso": "1821-11-02",
+      "place_ms": "",
+      "courses": ["N N W", "N by W", "N by E", "West", "W by N", "S W", "W S W", "South"],
+      "winds": ["W by N", "N W by W"],
+      "margin": "105 Dis",
+      "text": "Commences with light breezes and pleasant with\na heavy swell from the S.W. At 2 let one reef\nout of the Topsails and M Sail At 9 P.M took\nin the Trysail at 3 took in the M Sail\n+ at 6 P.M Wore Ship to the Westward\n79 from Boston No Obs",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Saturday [blotted word] Nov 3d 1821 U.S.A",
+      "date_iso": "1821-11-03",
+      "place_ms": "",
+      "courses": ["W by N", "W ½ N", "N N W", "N W by W", "N W by N[?]", "W S W", "S W by S"],
+      "winds": [],
+      "margin": "Calm\n67 Dis",
+      "text": "Commences with strong breezes and cloudy At 1\nP.M reefd the F Sail and set it At 4 took in the\nF Topsail At 6 P.M Set F Top Sail Close reefd\nAt 7 P.M let the reefs out of the F Sail and Trysail and\nset the M Sail At 10 Let reefs out of Top Sails and\nset the Gib At 2 AM Close reefd the Topsails and\nfurld the M Sail At 6 Wore ship to the ~~N~~\nS W and made sail. Ends strong breezes and\nhazy\nObs Lat 59.09 South\n80 ds Out",
+      "lat_ms": "Obs Lat 59.09 South",
+      "lon_ms": "",
+      "lat": -59.15,
+      "lon": null
+    }
+  ],
+  "uncertain": "Nov 1: 'At 11 P.M' near the end is as written, though the sequence suggests A.M.; a blot covers part of 'M Sail' in line 4. Longitude '69 00 W' has ditto-like strokes under the degrees. Nov 2: a cross (+) marks the line 'at 6 P.M Wore Ship to the Westward', apparently a later addition out of time order. Nov 3: a blotted, cancelled word (probably 'Oct') stands before 'Nov'; small printed-style letters 'U.S.A' follow the year. Fifth course on Nov 3 is unclear (N W by N or N W by W). The F column has scattered '½' and small marks. Pencil totals 78, '105 Dis', '67 Dis'.",
+  "summary": "The Rob Roy beats to the westward off Cape Horn at about 59 S, 78 to 80 days out, wearing ship several times in strong breezes, rain and a heavy south-west swell. A lunar distance on 1 November gives longitude 69.00 W."
+}

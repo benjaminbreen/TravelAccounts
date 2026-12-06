@@ -1,0 +1,51 @@
+{
+  "leaf": 193,
+  "kind": "sea-log",
+  "running_head": "Brig Lascar from Canton",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "Monday 14 Mch",
+      "date_iso": "1825-03-14",
+      "place_ms": "China Sea",
+      "courses": [],
+      "winds": [],
+      "margin": "",
+      "text": "Commences with a moderate breeze from the N.E. & pleasant weather\nat 10 P M run in to a high cross sea. at 11 Dark & squally wind\nfresh from North which continues through the day. Ends stiff breezes\nfrom North & a high sea & cloudy Obs Latt 10.43 N\nCourse S.W. 1/2 S dis 132 Miles Long by DR. 110° 08' East",
+      "lat_ms": "Obs Latt 10.43 N",
+      "lon_ms": "Long by DR. 110° 08' East",
+      "lat": 10.717,
+      "lon": 110.133
+    },
+    {
+      "continued": false,
+      "date_ms": "Tuesday 15 Mch",
+      "date_iso": "1825-03-15",
+      "place_ms": "China Sea",
+      "courses": [],
+      "winds": [],
+      "margin": "",
+      "text": "Begins stiff breezes from the N.E. & cloudy, hazy weather\nat 6 P M made the Island of Pulo Sapata bearing S W by W\ndistant 20 Miles Course S W at[?] through the night stiff breezes\n& dark cloudy weather which continues through the day. Long yesterday\ncorrect. Dis 172 M Obs Latt 8.23 N\n30 Miles S.W. 1/2 W current Long Obs 107.27 East",
+      "lat_ms": "Obs Latt 8.23 N",
+      "lon_ms": "Long Obs 107.27 East",
+      "lat": 8.383,
+      "lon": 107.45
+    },
+    {
+      "continued": false,
+      "date_ms": "Wednesday 16 Mch",
+      "date_iso": "1825-03-16",
+      "place_ms": "China Sea",
+      "courses": [],
+      "winds": [],
+      "margin": "",
+      "text": "Begins moderate breezes from the NE & cloudy altered the course\nto S S W at 10h saw the appearance of land supposed to be Pulo\nCandore hove too & sounded 25 fms Sandy Bottom\nduring the night dark & squally with heavy showers of Rain\nat day light saw a strang sail ahead. At 9 Oc spoke her & proved to\nbe a Chinese Junk 23 days from Macoa bound to ~~Ma~~ Batavia\nCourse S. S. W. dis 169 Miles Obs Latt 5.32 North\n14 Miles current ^on^ the course Long D.R. 106.16 East",
+      "lat_ms": "Obs Latt 5.32 North",
+      "lon_ms": "Long D.R. 106.16 East",
+      "lat": 5.533,
+      "lon": 106.267
+    }
+  ],
+  "uncertain": "Prose sea journal without ruled columns; courses and distances are given in the text. 14 Mch: longitude minutes read 08, could be 00 or 06. 15 Mch: latitude degrees overwritten (10 altered to 8); 'S W at' after Course is doubtful (perhaps 'S W 1/2 W'); a small smudge above 'Dis'. 16 Mch: latitude minutes overwritten, read 32 (possibly 34 or 36); 'at 10h' could be 'at 10 Oc'; two letters struck before Batavia read as 'Ma'. Lower third of the page is blank.",
+  "summary": "Brig Lascar from Canton in the China Sea, 14-16 March 1825, running south-west before a north-east wind. Makes Pulo Sapata on the 15th, sounds off what is supposed to be Pulo Candore, and on the 16th speaks a Chinese junk 23 days from Macoa bound to Batavia."
+}

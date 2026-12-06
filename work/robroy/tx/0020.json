@@ -1,0 +1,51 @@
+{
+  "leaf": 20,
+  "kind": "sea-log",
+  "running_head": "towards the N W Coast Southern Ocean",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "Monday Oct 1 1821",
+      "date_iso": "1821-10-01",
+      "place_ms": "",
+      "courses": ["S W by S"],
+      "winds": ["N E"],
+      "margin": "80",
+      "text": "This 24 hours Commences with light\nbreeses & Warm all sail out\nMidnight passed the Brig\nAt 8 took in the Trysail[?]\nsaw the Brig to leeward at day light\nAt 1[?] P M unstocked the Anchors and stowed\nthem\n47 ds out Lat obs 22. 14\nObs",
+      "lat_ms": "Lat obs 22. 14",
+      "lon_ms": "",
+      "lat": -22.233,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Tuesday Oct 2d 1821",
+      "date_iso": "1821-10-02",
+      "place_ms": "",
+      "courses": ["S W by S"],
+      "winds": ["N W", "N E"],
+      "margin": "99",
+      "text": "Begins with light breeses from the N W\nand pleasant\nModerate & pleasant throughout the night\nEnds with a fresh Breese & Cloudy\n48 ds from Boston Lat 23.,51 Obs",
+      "lat_ms": "Lat 23.,51 Obs",
+      "lon_ms": "",
+      "lat": -23.85,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Wednesday Oct 3d 1821",
+      "date_iso": "1821-10-03",
+      "place_ms": "",
+      "courses": ["S W by S"],
+      "winds": ["N E", "Variable"],
+      "margin": "108",
+      "text": "Commences with light breeses from the N E and\nhazy all sail out at 8 P M squally appearances\ntook in the steering sails At 10 Took in the\nFore & Main Royals & flying Gib\nMidnight took in the Top Gallant Sails\nat day light moderate set the steering sails\n49 days out Lat 25.33 Obs",
+      "lat_ms": "Lat 25.33 Obs",
+      "lon_ms": "",
+      "lat": -25.55,
+      "lon": null
+    }
+  ],
+  "uncertain": "Latitudes have no hemisphere written; taken as south by sequence. On Oct 1 the line 'Midnight passed the Brig' is in fainter ink, squeezed in; the sail taken in at 8 has a correction over it and reads Trysail or Staysail; the hour for unstocking the anchors is 1 or possibly 4 P M; a small figure (3?) and 'Obs' are written under the latitude. 'Variable' on Oct 3 is written large across the hour and course columns. Pencil figures 80, 99, 108 at the foot of each day. Brown stains on the page do not affect the text.",
+  "summary": "Rob Roy steers S W by S through the South Atlantic, 47 to 49 days out, latitude 22.14 to 25.33 S, with light north-easterly and variable winds. On 1 Oct they pass the strange brig at midnight and see her to leeward at daylight; the anchors are unstocked and stowed."
+}

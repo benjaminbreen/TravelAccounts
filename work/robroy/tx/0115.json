@@ -1,0 +1,65 @@
+{
+  "leaf": 115,
+  "kind": "journal",
+  "running_head": "1822 Brig Rob Roy on the",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "Decr 6th",
+      "date_iso": "1822-12-06",
+      "place_ms": "Tumgass",
+      "text": "^that^ The Ship O'Cain was struck on the bows by a sea off Cape\nHorn and immediately went down & every soul on board\nof her, the Ship Ontario is also lost. the doubtful part of the\nthe above news must be considered Sandwich Island Storys ie 2/3\nlies: that an hundred sail were at the Islands at a time\nThe Brig Pearl belongs to Baker & Sargeant No- Central Whf and\nI think they will not fit out another N West man if Mr Stephens\nkeeps in their employ a long time. In addition to the above news\nwe learn that an English Frigate had fired upon the Chinese\nand in consequence of which all the English vessels were\nobliged to leave Macoa. The Ship Houqua had arrived at\nthe Islands from Columbia River. that the Ship Sachem,\nwas fiting out for the Coast. (lies)",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "7th",
+      "date_iso": "1822-12-07",
+      "place_ms": "Tumgass",
+      "text": "Begins with stiff breezes from S E with fog & rain during\nthe day heavy gales from the same, & a great deal of\nrain no Indians on board, one passenger left us yesterday\nMr Wm Pilsby[?] ends rainy & more moderately.",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "8th",
+      "date_iso": "1822-12-08",
+      "place_ms": "Tumgass",
+      "margin": "true [pencil, beside the San Martan lines]",
+      "text": "Begins tolerably pleasant in the afternoon showers of\nrain & stiff breezes from S.E. at about 8 oC a man fell\nover board from the Ship Sultan & was drownded 8th morning\npleasant afternoon rainy found the man that was lost & at 12 oC\nburied him on shore ends pleasant. Capt Clark says the Sch\nSan Martan, Capt + Picket is lost having sailed from the\nNew discovered Islands to the Southd off Woahoo and never\nafterwards heard of. Mr Conant was to leave the Islands in\nthe Houqua on account of some dificulty (Legal)",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "9",
+      "date_iso": "1822-12-09",
+      "place_ms": "Tumgass",
+      "text": "This day is the first one that in which we have had\na snow storm which fell in heavy squalls during the day\n& continued all night small trade in fur",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "10 to 21th",
+      "date_iso": "1822-12-10",
+      "place_ms": "Tumgass",
+      "text": "Has been the pleasant-est weather the whole time that I have\nseen on the Coast clear and cold. the 20th I went on shore and\nkilled a deer. the same day a gun was heard off the enterance of\nthe Harbour. the Boats went out and found it to be the Brig\nFredrick Capt Stetson from Massett & Kigarnee, he did not\ncome to Anchor but put about for Stickene. Since we have\nbeen at this place this time we have collected 21 Black Skins\na number of the Stickene Indians are down but have not\nmany skins",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "The top entry continues the Dec 6 news from the previous leaf but the margin repeats 'Tumgass Decr 6th', with 'that' inserted before the first line. 'O'Cain' ship name: apostrophe uncertain. 'No- Central Whf' doubtful in the 'No-'. 'Mr Wm Pilsby[?]' doubtful (first letters could be 'Mr Wm' or 'W Mr'; surname Pilsby/Silsby). The entry headed 8th appears to cover two days ('8th morning' may be a slip for 9th). 'Capt + Picket' has a small cross before the name; the pencil word 'true' in the margin is a later annotation. 'Woahoo' has an overwritten letter in the middle. 'Massett & Kigarnee' and 'Stickene' read letter by letter; 'Massett' could be 'Massette'. The last entry covers 10 to 21 December; date_iso gives the first day.",
+  "summary": "Tumgass, 6 to 21 December 1822. More of Capt Clark's news: the Ship O'Cain lost with all hands off Cape Horn, the Ontario lost, the Brig Pearl's owners Baker & Sargeant, an English frigate firing on the Chinese, the Houqua and Sachem; much of it judged to be lies. A man from the Ship Sultan drowns and is buried on shore; the schooner San Martan (Capt Picket) reported lost; first snow storm on the 9th; the Brig Fredrick (Capt Stetson) appears off the harbour on the 20th from Massett and Kigarnee and goes on to Stickene; 21 black skins collected."
+}

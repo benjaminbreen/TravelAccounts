@@ -1,0 +1,66 @@
+{
+  "leaf": 138,
+  "kind": "journal",
+  "running_head": "on the Coast of North West America 1823",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "June 29th",
+      "date_iso": "1823-06-29",
+      "place_ms": "Newettee\nQuadra &\nVancouvers\nIsland",
+      "margin": "Latt ~~N. 54~~\n50 53",
+      "text": "At 6 OC this morning made Scotts Islands bearing E by N &\nthick foggy weather at 12 fresh breezes from the N. W. abrest\nof the Western Isld & soon after made Cape Scott during the after\nnoon moderate at 4 entered the Sound thick & hazy at 6 OC crossed\nthe Bar soundings twice 7 & 10 fms from 6 to 9 light breezes & making\nbut little head way fird 2 guns & at 1/2 past 9 to was boarded by\na boat from the Brig Fredrick Capt Stetson[?] who sent his\nboats & towed us up to an chorage in 30 fms at 11 OC",
+      "lat_ms": "Latt 50 53",
+      "lon_ms": "",
+      "lat": 50.883,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "30 June & July 1st to 3d",
+      "date_iso": "1823-06-30",
+      "place_ms": "Newettee\nQuadra &\nVancouvers\nIsland",
+      "text": "These 2 days have been plesant & pretty warm but ended with\nrain a number of natives along side but no trade they are the greatest\nthieves on the Coast yesterday they ^cut off &^ stole our Mizen Royal Sheets & clue lines\non Larboard do cut away our main sheets close up to the Chocks & carried\naway the hooks & thimbles. & took[?] two gun aprons. yesterday shifted our birth.\nto third plesant weather & Calm[?] a number of diferent tribes\nalong side from up the sound of a diferent language from the\nNewittee",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "4th",
+      "date_iso": "1823-07-04",
+      "place_ms": "Newettee\nQuadra &\nVancouvers\nIsland",
+      "text": "Commences pleasant & ends the same this day being the anniversary\nof the Independence of U. S. A (in whose territorys we are south of 51)\nfird two guns at day light & hoisted Ensign Signal &c At 12 fired a\nsalute of 18 Guns. and the Fredrick I.[?] dined on Rost pigs &c &c on the\nwhole passed the day very agreeably. but for myself had rather\ncelebrated the day at home as I am pretty sick off this part of the world",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "5 to 12th",
+      "date_iso": "1823-07-05",
+      "place_ms": "Newettee\nQuadra &\nVancouvers\nIsland",
+      "margin": "R. R",
+      "text": "This time has been tolerably plesant & warm, & nothing has happened\nunusual. the Brigs Rob Roy & Lascar arrived on the 9th inst.\n& on the 11th I went on board the Brig again & the Doctor (Pax vobiscum) went\non board the Ship again these two days past have been rainy & cool\nemployed restowing the Hold",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "12 to 24",
+      "date_iso": "1823-07-12",
+      "place_ms": "Newettee\nQuadra &\nVancouvers\nIsland",
+      "text": "During this time we have been engaged in taking supplys of Cargo\n&c from the Mentor. a number of natives along side but not of\nthis tribe who have I am informed been mostly killed off & they are\na very small tribe at this time\n~~on~~ Yesterday the Ship Mentor sailed & was forced to beat out\nsome of the Brigs crew go in her. N B they came aft & said they\nwould do no more duty after the Ship Sailed.\nAt 2 OC this day & I shall not forget it took leave of my friend\nCapt Geo Newell a man with whome I have spent more plesant\ndays with, than I expect to see this some time, May success\nattend him & may we meet again in a more civilised country\n& I have it in my power to repay him the politeness he has\nshewn me.",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "Margin latitude: a first figure ('N. 54' or similar) is struck through and '50 53' written below. The captain of the brig Fredrick reads 'Stetson' or 'Stutton'. In the 30 June-3 July entry 'took' before 'two gun aprons' and 'Calm' are doubtful (faint ink). In the 4 July entry the mark after 'Fredrick' ('I.' or '&') is doubtful. 'R. R' in the margin beside the 5 to 12th entry marks the writer's return to the Rob Roy. Multi-day entries carry the ISO date of their first day; the last part of the 12 to 24 entry was written on the day the writer parted from Capt Newell (the Mentor sailed 'yesterday').",
+  "summary": "The Mentor reaches Newettee (north end of Vancouver Island) on 29 June 1823 and is towed in by boats of the brig Fredrick. The natives steal rigging; 4 July is kept with salutes and a dinner. The brigs Rob Roy and Lascar arrive on the 9th, the writer returns to the Rob Roy on the 11th, cargo is taken from the Mentor, and she sails about 23 July; the writer takes leave of Capt Geo Newell."
+}

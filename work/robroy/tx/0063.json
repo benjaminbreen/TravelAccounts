@@ -1,0 +1,80 @@
+{
+  "leaf": 63,
+  "kind": "sea-log",
+  "running_head": "Brig Rob Roy from the Sandwich Islands",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "Sunday Feby 17th 1822",
+      "date_iso": "1822-02-17",
+      "place_ms": "",
+      "courses": [
+        "up N W",
+        "off N by E",
+        "N N W",
+        "N N E",
+        "N by W[?]",
+        "N by E",
+        "North"
+      ],
+      "winds": [
+        "West",
+        "W by N"
+      ],
+      "margin": "40[?] 43 Dis [pencil, foot of the Courses and Winds columns]",
+      "text": "Begins with a Strong gale and a very high sea\nunder Close reefd Main Top Sail Laying too\nAt 8 P M Wind and sea more moderate\n12 more moderate Set reefd Fore Sail\n4 A M Set double reefd Trysail and Fore top Mast\nStay Sail ½ past 4 Set Close reefd F Top Sail\nEnds fresh breezes with flying Clouds\n186 ds out\nObs Lat 47.50\nObs Long (bad) 136.15 West",
+      "lat_ms": "Obs Lat 47.50",
+      "lon_ms": "Obs Long (bad) 136.15 West",
+      "lat": 47.833,
+      "lon": -136.25
+    },
+    {
+      "continued": false,
+      "date_ms": "Monday Feby 18th 1822",
+      "date_iso": "1822-02-18",
+      "place_ms": "",
+      "courses": [
+        "North",
+        "N W[?]"
+      ],
+      "winds": [
+        "West",
+        "S W"
+      ],
+      "margin": "131 [pencil, foot of the Courses column]",
+      "text": "Commences with a strong breeze & Cloudy\nAt 3 P M Let one reef out of the M Topsail\n6 P M Moderate\nMiddle part gentle breezes and hazy\n3 A M Let the reef out of the F Sail\nAt 6 A M Close reefd the Top Sails At 8 Reefd the\nF Sail and handed the Trysail\nEnds fresh breezes and hazy dirty weather\n187 ds Out\nNo Obs",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Tuesday 19 Feby 1822 North Pacific Ocean",
+      "date_iso": "1822-02-19",
+      "place_ms": "",
+      "courses": [
+        "North",
+        "N by W[?]",
+        "N by E",
+        "up N N W",
+        "off North",
+        "N by W",
+        "off to[?]",
+        "N by E",
+        "North"
+      ],
+      "winds": [
+        "West"
+      ],
+      "margin": "59 [pencil, foot of the Courses column]",
+      "text": "Begins with a strong breeze and hazy At 1 P M\ntook in the Fore top Sail ½ past 2 took in the Fore Sail\nand hove too under Close reefd M. Topsail\nFirst part heavy squalls of rain\nAt 1 A M Set the F. Sail At 7 A.M Set double\nreefd Trysail Fore top M Staysail & F Topsail\nEnds stiff breezes & Cold\n188 ds Out\nLat Obs 50.19 North",
+      "lat_ms": "Lat Obs 50.19 North",
+      "lon_ms": "",
+      "lat": 50.317,
+      "lon": null
+    }
+  ],
+  "uncertain": "Feb 17: the hove-to headings in the Courses column are small and crowded ('up N W / off N by E', then N N W, N N E, two more with a prefix that may be 'off', then North); the fifth is doubtful. The latitude is read 47.50, which fits the runs since 40.29 on the 13th; the longitude is marked '(bad)' by the writer. Feb 18: the second course has its first letter struck or overwritten (N W or S W). Feb 19: second course could be 'N by W' or 'W by N'; a small 'off to' or 'up to' is written between 'N by W' and 'N by E' in the morning hours. Pencil totals 43 Dis, 131, 59.",
+  "summary": "17 to 19 February 1822, Rob Roy in the North Pacific, hove to in a strong westerly gale on the 17th and again on the 19th, making sail between. Observed latitude 47.50 N and a doubtful longitude 136.15 W on the 17th; 50.19 N on the 19th, cold; 186 to 188 days out."
+}

@@ -1,0 +1,51 @@
+{
+  "leaf": 196,
+  "kind": "sea-log",
+  "running_head": "towards Rio de Janeiro 1825",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "Tuesday Mch 22",
+      "date_iso": "1825-03-22",
+      "place_ms": "Banca Straits",
+      "courses": [],
+      "winds": [],
+      "margin": "",
+      "text": "Commences clear & warm Steering E 1/2 S & abrest the Fourth\nPoint sounded it in deep water & soon after struck sounding\nin 6 & 7 fms water probably a bank during the afternoon moderate\nbreezes & clear at 8 Oc Came too in 11 fms water abrest the 2d point\nAt 6 Oc in the morning got under weigh with moderate breezes from\nthe N W which soon veerd to the NE & freshend at 12. Oc\ndoubled the first point in 8 & 9 fms soon after 7 fms\n& for 2 or three miles when Parmasang Hill was in range with\nthe Point & the Isld of Lucespry[?] S. E. by E[?] to S E we had 10 fms water\nwhich shows Mr Horsburgs chart to be incorrect in fact we had\nno less than 5 fms & 5 1/2 untill the Isld bore E. S. E.\nAbrest the 1st Point Passed a Brig at Anchor who hoisted Dutch\nColours. at 2 Oc Clear of the Straits of Banca\nin passing the narrows the Course is nearly South but we were obliged to steer S W on acct of\nthe current",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Wednesday Mch 23d",
+      "date_iso": "1825-03-23",
+      "place_ms": "Java Sea",
+      "courses": [],
+      "winds": [],
+      "margin": "",
+      "text": "Begins light breezes from the NE and cloudy soundings 5 1/2 & 4 1/2 fms\nCourse S by E at 9 P M took a heavy squall from off the\nSumatra shore double reefd the Topsails at ~~day~~ day light out all\nreefs & hauld up S. W. the Wind N N W. as we found a strong current\nsetting us to Leeward at 10 made the Brothers at Meridian they bore\nS S W 1/2 W dis 10 Miles. since we passed Pulo. Sapatra[?] in the morning\nwe have had the wind to the Westward of North which towards noon\nhauld round to the N.E. soundings at noon 13. 14 & 12 fms",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Thursday Mch 24th",
+      "date_iso": "1825-03-24",
+      "place_ms": "Java Sea",
+      "courses": [],
+      "winds": [],
+      "margin": "",
+      "text": "Commences light winds from the NE & cloudy at 4 Oc passed\nthe Brothers at the distance of 1 1/2 miles. latter part of the After noon\nlight baffling wind. at 6 Oc came to Anchor in 10 fms water\nduring the night Thunder & Lightning with very heavy black clouds\nAt day light hove up & made sail with light winds from the\nN.W.\nAt Meridian light airs from the North making but little head way\nNorth Isld & the Java Shore in sight. A Brig 8 or 10 leagues\nto Leeward",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "No latitudes or longitudes on this page (pilotage by bearings and soundings). 22 Mch: 'Parmasang Hill' read letter by letter, the middle letters (-rmas-) doubtful; the island name looks like 'Lucespry' (Lucipara) and is doubtful; the bearing after it may be 'S.E. by S' rather than 'S.E. by E'; the last line and a half ('in passing the narrows ... the current') is squeezed in small writing above the rule. 23 Mch: the place heading is 'Java' left and 'Sea' right of the date; 'Pulo. Sapatra' is faint and doubtful (the middle letters could be read otherwise); 'day' written twice, the first apparently struck. Page is foxed in the middle.",
+  "summary": "Brig Lascar clears the Straits of Banca on 22 March 1825, passing the Fourth to First Points, Parmasang Hill and Lucipara island, noting that Horsburgh's chart is incorrect about the soundings, and passing a brig at anchor under Dutch colours. On 23-24 March in the Java Sea she passes the Brothers, anchors overnight in 10 fathoms, and has North Island and the Java shore in sight."
+}

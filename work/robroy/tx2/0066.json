@@ -1,0 +1,75 @@
+{
+  "leaf": 66,
+  "kind": "journal",
+  "running_head": "",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "Feby 26th 1822",
+      "date_iso": "1822-02-26",
+      "place_ms": "Kigarnee",
+      "text": "Kigarnee Feby 26th 1822 this day a number of Indians\non board and a little trade in fur this evening Douglass & Lemmon[?]\nwas on board at supper but Lemmon[?] soon became intoxicated and was\nobliged to lie down and leave up his accounts at 8 he and Douglass quit the\nShip",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Feby 28th",
+      "date_iso": "1822-02-28",
+      "place_ms": "Kigarnee",
+      "text": "Feby 28th This three days past there has been but few Indians\non board the tribe being scattered about in different places trading\nand we have purchased but few Land furs & no Prime ~~tomorrow~~\nthe Chiefs say they will trade tomorrow heavy rain & wind",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "[illegible]th[?] March Mch 1th",
+      "date_iso": "1822-03-01",
+      "place_ms": "Kigarnee",
+      "text": "[illegible]th[?] March\nMch 1th This day Begins & Ends with rain & Snow purchased\nthree prime Skins",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Mch 2d 1822",
+      "date_iso": "1822-03-02",
+      "place_ms": "Kigarnee",
+      "text": "_Mch 2d 1822_ Commences & Ends with rain the weather since our\narrival on the coast has been very warm for the Season but rain\nall the time plenty of Indians on board but no trade. Quan.[?] Couson[?]",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "4 Mch 3d 1822",
+      "date_iso": "1822-03-03",
+      "place_ms": "Kigarnee",
+      "text": "4 Mch 3d 1822 This day begins & Ends fair the only one since we have\nbeen on the Coast - a little trade in fur In the after noon I went\non Shore examined Tauls[?] Cove and Washingtons Harbour to the North[?]\nof it the entrance will not admit but one ship [blot] the Country covered\nwith Spruce & Hemlock trees the shore on this part of the Island is very\nbold but a good many rocks are off ~~the~~ the diferent points in entering\nTauls[?] Key[?] keep the Larboard side on board as a rock makes off on the\nStarboard side about the Centre of the Harbour 200 days from Boston",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "5 Mch",
+      "date_iso": "1822-03-05",
+      "place_ms": "Kigarnee",
+      "text": "5 Mch This day begins with rain & Snow but little Trade\nand not much prospect of doing much at this place as the\nIndians keep their furs for vessels going off the Coast at the close\nof the season. the Indians of this tribe are considered to be the most\nfriendly of any on the coast but all of them are grate rascals and will\nsteal any thing they can cary off conveniently - plenty of the Borneo,[?]\ndrow[?] along side for sale the female part of this tribe are Conspicuous by a\n-lo[?] very large Wooden Under Lip set in to the flesh some of them two inches in\nLength and one in bredth. which makes them look most horribly ~~all~~\n~~of them keep a dirty themselves~~[?] the men are Cloathed with nothing in the\nColdest weather ~~so~~[?] but a Blanket thrown over their sholders they are brave\nand Daring but are as affraid of a rat or mouse as the superstitious part[?]\nof the Americans are of the Devil - indeed they consider them in the\nsame light. When a Smoket ~~or~~[?] Chief dies",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "The right edge of the page is tight in the image and line-end words may be clipped (Lemmon, North, part). The name read 'Lemmon' could be 'Lemmor' or 'Lemmon'; it occurs twice. Above 'Mch 1th' is a small marginal note, a struck or overwritten number with 'th' and 'March', which I could not read. The 2 March entry ends with two words that look like 'Quan. Couson', possibly a personal name; doubtful. The entry headed '4 Mch 3d 1822' has a '4' before the date, so it may be the 4th corrected to or from the 3d; ISO date given as the 3d. The cove and harbour name read 'Tauls Cove' and 'Tauls Key' is doubtful: the initial may be T or F, the first instance is blotted, and it could be 'Tads' / 'Tadds'. In the 5 March entry the words 'plenty of the Borneo, drow along side for sale' are very uncertain; 'Borneo' is what the letters look like but makes little sense. '-lo' at the start of the next line looks like the tail of a broken word. One line is struck through and only partly legible. 'Smoket' (a chief's title) is clear. The text stops mid-sentence at the foot ('When a Smoket Chief dies') and continues on the next leaf.",
+  "summary": "Rob Roy at Kigarnee (Kaigani), 26 Feb to 5 March 1822. Little fur trade; two visitors named Douglass and Lemmon sup on board; the writer goes ashore on a fair day and describes a cove and Washingtons Harbour with sailing directions, notes 200 days from Boston, and describes the people: their reputation, women's wooden lip pieces, men's blankets."
+}

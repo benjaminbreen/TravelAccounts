@@ -1,0 +1,75 @@
+{
+  "leaf": 142,
+  "kind": "journal",
+  "running_head": "of North West America 1823",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "September 19th",
+      "date_iso": "1823-09-19",
+      "place_ms": "Sea",
+      "text": "Commences with a very thick fog & light wind from the N. N. E\nCourse N.W. at 1/2 past 9 it cleared up very suddenly. & the Cape Murry bore pr\ncompass N. W. at 11 tacked ship to the Eastd & set Steeringsails for Pt Rose\nat 2 the wind hauld to the Eastd & we tackd ship again for Clarences Straits\nat 6 light winds from the East the Cape bearing N. W. tackd Ship to the S.W.\nends the Same & the clearest day we have had this month. at 7 OC an\neclipse of the moon was visible",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Sept 20th & 21st",
+      "date_iso": "1823-09-20",
+      "place_ms": "Tumgarse",
+      "text": "Begins with light & variable winds Cape Murry bearing N W\n& the lone Rock in Sight light & baffling winds untill 2 OC then\ntook light breezes from the Southd bore away for Pt Percy at 7 OC\nabrest of it light airs & calm alternately & with the Sweeps &c\nreachd the Anchorage in Tumgass[?] at 12 OC night.\nfound a number of Nass Indians here & learn the Capts Harris\nClark & Stetson left here a short time since & it seems the Devil\nis to work against us. 21st No trade & but few Natives.",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "to 29th",
+      "date_iso": "1823-09-22",
+      "place_ms": "Tumgarse",
+      "text": "During this time we have had it alternately rain & sun shine the 24th\nLascar arrived having narrowly escaped going ashore in Kigarnee. we have been\ntaking part of his cargo. he bought two skins yesterday but will not divide them\nhe turned over to us & he is the first vessel. 12 Skins. to day we passed out in the middle\nof the Harbour ready for getting under way ends rainy.",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "29 & Oct 2d",
+      "date_iso": "1823-09-29",
+      "place_ms": "Sea",
+      "text": "29[?] Wind at S.E. & showers of rain 30th at 5 OC got under way with light breezes\nfrom the N. W. after Getting up the anchor it became calm but continued working\nat the Sweeps but it being flood tide it was 10 OC before we cleared the Narrows\nthen took fresh breezes from the S. W. continued working out but did not clear\nPt Percy untill 4 OC when we stood to the S & Eastward. with fresh breezes from S. W.\nOct 2d During the night passed Pt Rose to the Eastd of the Rock morning\nCommences clear with light baffling winds at 10 Light Breezes from the N. E. made Sail\nfor Shebasters[?] during the day light Winds from N E & E. at 6 dis about 10 Miles\nfrom the Canal at 8 tacked Ship to the West",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "3d",
+      "date_iso": "1823-10-03",
+      "place_ms": "Sea",
+      "text": "Begins with a moderate breezes from East & during the day plying with\nshort tacks up to the Entrance of the Canal de Principe at 5 OC the wind\nhauld to the S.E. a Canoe came along side At 7 the breeze freshens & squally\nappearances Close reefd Topsails & Trysail & sent down T. G. Yards & tackd ship\n& run out of the Canal",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "4th",
+      "date_iso": "1823-10-04",
+      "place_ms": "Sea",
+      "text": "Commences with a hard gale from the Eastd & thick rainy weather under\nclose reefd Topsails Ballanced Reefd Trysail & F T M Staysail at 9 made Bonilla\nIsld. all day standing off & on at the mouth of the Straits\nat 4 OC clear & cloudy ~~saw~~ ^all^ the land all in sight & moderate breezes from\nthe Eastd ends the same",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "A large brown stain covers the middle of the Sept 20-21 entry and part of the next; several words there are faint ('Nass', 'Southd', 'Sweeps') but readable. The margin place name reads 'Tumgarse'; in the text the anchorage name is under the stain and reads 'Tumgass' or 'Tumgarse'. In the margin date 'to 29th' the 9 is written over another figure (28?), and an '&' between '20th' and '21st' is struck and rewritten. The first figure of the 29 & Oct 2d entry ('29' or '1st') is doubtful; the entry runs from 30 Sept straight to Oct 2d. 'Shebasters' (a place or chief the brig makes sail for, near the Canal de Principe) is doubtful letter by letter; compare 'Sebastians' on leaf 140. The passage about the Lascar's skins ('he turned over to us & he is the first vessel. 12 Skins.') is cramped and its sense unclear. The 'circumstance' mentioned at the foot of leaf 141 is not taken up on this page. The 'to 29th' entry is dated to 22 Sept as its first day.",
+  "summary": "Brig Rob Roy, 19 September to 4 October 1823: off Cape Murry, a lunar eclipse seen on the evening of the 19th; anchors at Tumgarse on the 20th, where Nass Indians report that Captains Harris, Clark and Stetson have lately left. The Lascar arrives on the 24th after nearly going ashore at Kigarnee. The Rob Roy sails on the 30th, passes Point Rose, and plies off the Canal de Principe and Bonilla Island in an easterly gale."
+}

@@ -1,0 +1,51 @@
+{
+  "leaf": 31,
+  "kind": "sea-log",
+  "running_head": "Rob Roy from Boston U.S A, to the Sandwich Islands",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "Sunday November 4th 1821",
+      "date_iso": "1821-11-04",
+      "place_ms": "",
+      "courses": ["S W", "S W ½ W", "S W by W", "W S W", "W by S", "W S W"],
+      "winds": ["W N W", "N W"],
+      "margin": "116",
+      "text": "This 24 hours Commences with light winds\nand hazy with rain and a heavy swell from\nthe Westward\nAt 8 OC took in the Gib\nMidnight thick and rainy\nEnds Strong breezes and hazy with Rain\n81 ds from Boston No Obs this Day\nCape Horn",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Monday Nov 5th 1821",
+      "date_iso": "1821-11-05",
+      "place_ms": "",
+      "courses": ["S W ½ S", "S W", "S S W", "N W by W", "N by E", "N W"],
+      "winds": ["N N W", "N N E"],
+      "margin": "86 Dis pr Log",
+      "text": "Begins with a strong breeze from the Westward\nand hazy under single reefd topsails and Courses and reefd\nTrysail At 8 P.M reef the M Sail At 10 P.M a heavy Gale\nfrom the S W Wore Ship to the N W and Close reefd\nthe Topsails reefd the Fore Sail and Trysail and\nfurld the Main Sail At 5 AM More Moderate let the\nreefs out of the F Sail and Trysail and Set reefd M\nSail At 8 Wore ship to the Westward\nThick and heavy squalls of snow, hail, and rain.\nAt Meridian Wore Ship to the North West\n7th Long by Obs 75.38\nObs Lat 59.09 South Lat\n75 38¼[?] West Long",
+      "lat_ms": "Obs Lat 59.09 South Lat",
+      "lon_ms": "Long by Obs 75.38 / 75 38¼[?] West Long",
+      "lat": -59.15,
+      "lon": -75.6333
+    },
+    {
+      "continued": false,
+      "date_ms": "Tuesday Nov 6th 1821",
+      "date_iso": "1821-11-06",
+      "place_ms": "",
+      "courses": ["N N W", "N W by W", "S W by S", "N N W", "N W by N", "N W", "N N W", "North", "N by W"],
+      "winds": ["West", "W S W"],
+      "margin": "Calm\n75½",
+      "text": "Commences fresh breezes from the Westward at Merid\nClose reefd the Topsails M Sail and Trysail At 4 P.M\nlet the reefs out of the M Top Sail and furld the Trysail\nAt 7 Calm and hazy with a heavy swell from the Westward\nAt 10 P.M Close reefd the Top Sails and furld the M\nSail. Midnight Wore Ship to the N N W. At Day\nlight let the reefs out of the Top Sails and M Sail\nAt 11 heavy squalls of snow and hail Close reefd the\nTop Sails Main Sail and Trysail\n83 ds from Boston No Obs",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "Nov 4: 'Cape Horn' is written under the days-out note, as a label of the region; no land is reported seen. 'At 8 OC' is the writer's 'o'clock'. Nov 5: no days-out note (it would be 82). The longitude is given twice: '7th Long by Obs 75.38' (the seventh lunar observation) and below the latitude '75 3 8/4 West Long', read as 75 38¼. The pencil note in the margin reads '86 Dis pr Log'. Nov 5 fifth course reads 'N by E'. Nov 6: 'at Merid' is cut short at the page edge; a '½' stands in the F column beside the calm. Pencil totals 116, 86, 75½.",
+  "summary": "The Rob Roy is still off Cape Horn at 59.09 S, 81 to 83 days from Boston, wearing ship repeatedly against westerly gales with heavy squalls of snow, hail and rain. Longitude by observation on 5 November is 75.38 W; no observations on the 4th or 6th."
+}

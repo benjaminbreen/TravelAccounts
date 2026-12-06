@@ -1,0 +1,51 @@
+{
+  "leaf": 17,
+  "kind": "sea-log",
+  "running_head": "Brig Rob Roy from Boston to the",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "Wednesday Sept 19th 1821",
+      "date_iso": "1821-09-19",
+      "place_ms": "",
+      "courses": ["E by S", "W 1/2 S", "W. S. W", "W by S"],
+      "winds": ["S by W", "South"],
+      "margin": "91",
+      "text": "This 24 hours Commences with light breeses\nand Cloudy\nAt 2 P M Tacked Ship to the Westward and\nset the royals\nFirst part Cloudy all drawing sail out\nEnds Cool & pleasant\n35 ds Lat 2,,29 N",
+      "lat_ms": "Lat 2,,29 N",
+      "lon_ms": "",
+      "lat": 2.483,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Thursday Sept 20 1821",
+      "date_iso": "1821-09-20",
+      "place_ms": "",
+      "courses": ["W by S", "W S W", "S W", "S W by W"],
+      "winds": ["S S W", "S E by S", "S by E"],
+      "margin": "Say/91",
+      "text": "Commences with light breeses from the\nS S W & Cloudy all sail out on the wind\nMidnight squally took in the royals and\nset them again\nEnds pleasant & Cool\n36 days No Obs ——",
+      "lat_ms": "No Obs",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Friday Sept 21 1821",
+      "date_iso": "1821-09-21",
+      "place_ms": "",
+      "courses": ["S W by W", "S W. 1/2 W", "S W"],
+      "winds": ["S S E"],
+      "margin": "106",
+      "text": "This day commences with fresh breeses\nfrom the S S E Cool and pleasant\nFirst part Cloudy with a smooth sea\nEnds pleasant\n37 ds Out Lat 0.14 N",
+      "lat_ms": "Lat 0.14 N",
+      "lon_ms": "",
+      "lat": 0.233,
+      "lon": null
+    }
+  ],
+  "uncertain": "Pencil figures 91, 'Say/91' and 106 at the foot of each day (probably distance run); the pencil word before /91 is faint and read as 'Say'. Half-point courses (W 1/2 S, S W 1/2 W) are written with a fraction-like mark and are slightly doubtful. A water or ink stain runs along the rule under Sept 19. '36 days' is circled with a flourish.",
+  "summary": "Rob Roy 35 to 37 days out from Boston, standing west and then south-west with light to fresh southerly and south-easterly winds, approaching the equator. Latitude 2.29 N on Sept 19, no observation on the 20th, 0.14 N on the 21st."
+}

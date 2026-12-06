@@ -1,0 +1,138 @@
+[
+ {
+  "first": "",
+  "second": "Shebashers May 4th 1822",
+  "correct": "Shebashers May 4th 1822",
+  "verdict": "equivalent",
+  "note": "heading line; first put it in date_ms / place_ms only"
+ },
+ {
+  "first": "breezes",
+  "second": "breeses",
+  "correct": "breeses",
+  "verdict": "second"
+ },
+ {
+  "first": "furs",
+  "second": "fur",
+  "correct": "fur",
+  "verdict": "second"
+ },
+ {
+  "first": "OC",
+  "second": "Ok",
+  "correct": "OC",
+  "verdict": "first"
+ },
+ {
+  "first": "breezes",
+  "second": "breeses",
+  "correct": "breeses",
+  "verdict": "second",
+  "note": "faint"
+ },
+ {
+  "first": "breeze",
+  "second": "breese",
+  "correct": "breese",
+  "verdict": "second"
+ },
+ {
+  "first": "Clost reeft",
+  "second": "Close reef",
+  "correct": "Clost reefd",
+  "verdict": "neither",
+  "note": "'Clost' ends in t; 'reef' has a superscript d"
+ },
+ {
+  "first": "breezes",
+  "second": "breeses",
+  "correct": "breeses",
+  "verdict": "second",
+  "note": "faint"
+ },
+ {
+  "first": "hauld",
+  "second": "haul d",
+  "correct": "hauld",
+  "verdict": "equivalent",
+  "note": "superscript d written inline or not"
+ },
+ {
+  "first": "ends",
+  "second": "and",
+  "correct": "ends",
+  "verdict": "first"
+ },
+ {
+  "first": "OC",
+  "second": "Ok",
+  "correct": "OC",
+  "verdict": "first"
+ },
+ {
+  "first": "breezes",
+  "second": "breeses",
+  "correct": "breeses",
+  "verdict": "second"
+ },
+ {
+  "first": "Esaas",
+  "second": "d Ezeas",
+  "correct": "d Ezaas[?]",
+  "verdict": "neither",
+  "note": "Isl has a superscript d; second letter of the name is a z; the vowels look like 'aa' here"
+ },
+ {
+  "first": "Esaas",
+  "second": "Ezeas",
+  "correct": "Ezeas",
+  "verdict": "second"
+ },
+ {
+  "first": "swep",
+  "second": "swept",
+  "correct": "swep",
+  "verdict": "first",
+  "note": "the curl after the stem is the bowl of the p"
+ },
+ {
+  "first": "OC",
+  "second": "Ok",
+  "correct": "OC",
+  "verdict": "first"
+ },
+ {
+  "first": "OC",
+  "second": "Ok",
+  "correct": "OC",
+  "verdict": "first"
+ },
+ {
+  "first": "2d",
+  "second": "2",
+  "correct": "2d",
+  "verdict": "first",
+  "note": "superscript d over the 2"
+ },
+ {
+  "first": "can Crow",
+  "second": "with Coon Cow",
+  "correct": "— can[?] Crow",
+  "verdict": "unreadable",
+  "note": "'Crow' is certain (C r o w). The small word before it is can / com / coon. Before that is a long dash crossed by two short strokes, which may be 'with'"
+ },
+ {
+  "first": "Larbgard",
+  "second": "Larboard",
+  "correct": "Larboard",
+  "verdict": "second",
+  "note": "the stroke through the o is a separate long diagonal, not a g"
+ },
+ {
+  "first": "Starbord",
+  "second": "Starboard",
+  "correct": "Starboard",
+  "verdict": "second"
+ }
+]

@@ -1,0 +1,64 @@
+{
+  "leaf": 132,
+  "kind": "journal",
+  "running_head": "Coast of North West America 1823",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "May 9th",
+      "date_iso": "1823-05-09",
+      "place_ms": "Coo You\nOwhyhee\nBrig",
+      "text": "At day light this morning between Warrins Isld & Cape Pole having\nmade but few miles distance during the night owing to calms & tide\nat 7 Light breeses from the N.W. (the Ship in Company) but the tide which\nruns very strong in this passage set us up very fast & at 9 cleard the\npassage & stood over for Coo You the Ship close hauld for Cake\nat 12 light breeses from the S.E. at 3 OC came to anchor in Coo You in 17\nfms water ends calm & clear. course from the north part of Warrins\nIsld ~~N N W~~ to Coo You W.N.W",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "10",
+      "date_iso": "1823-05-10",
+      "place_ms": "Coo You",
+      "text": "Commences with light breeses from the S E & rain in the\nafternoon at 3 OC saw a sail off in the Straits standing for\nthis place which proved to be the Mentor she came from\nCake (or Hows Lenox[?]) this morning. she went in to the Anchorage last\nnight at high water & anchored in 23 fms very near shore. at 10 OC\nin the morning at low water she was almost surrounded with rocks\n& in fact she came over a reef in coming in which was just out of\nwater at ebb tide before she could get out it came on to blow heavy\nfrom the S.E. she was forced to cut away the Hawser (which she had\nwarpd up to) with the Kedge to it & got out very ~~narrow~~ fortunately\nby her working so well but having come very near loosing the three Boats\nby some circumstances it appears the Indians had an intention to have\nher get ashore but were luckily disapointed",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "11 to 13th",
+      "date_iso": "1823-05-11",
+      "place_ms": "Coo You",
+      "text": "have been tolerably plesant & warm but little trade\n^at 8 OC this evening^ the Brig got under way & towed out\nfor the South\nends calm P.S. June Capt Grimes said when he saild he was going to the ^South^ to see Cpt Clark\nbut went immediately up Chatham Straits i e to fool us - but we twiged him compleatly",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "14",
+      "date_iso": "1823-05-14",
+      "place_ms": "Coo You",
+      "text": "At 2 OC last night got under way with very light\nbreeses from the N.W. & clear owing to light winds\ndid not reach Warrens Isld untill 7 OC having stood over\npretty near it had some deficulty in getting ^the ship round^\nshe got stern way & came very near getting ashore\nbut the wind hauld round to the N E & stiff breeses she\nwent off. during the fore noon made several tacks but found\nwe did not gain any up the Straits stood away for Coo you & at\n12 Came to Anchor in 19 fms rocky bottom ends cloudy\nno trade. wind at N.E.",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "15",
+      "date_iso": "1823-05-15",
+      "place_ms": "Coo You",
+      "text": "Commences with moderate breeses from the N W & cloudy\nbut few natives along side & no trade at 7 OC hove up\n& proceeded out of the Harbour ~~but~~ the wind heading us\noff we were forced to shave the Rocky Point rather too close\nbut went out clear an Indian on board named John\nends cloudy & moderate breeses from N E\nPS John is a clever fellow & is the only Indian I ever saw shed tears. when coming down\nfrom Stickene bound to Henegar, John at the sight of the Coo you village ~~John~~ actualy cried",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "The margin 'Owhyhee Brig' under the place and date suggests the writer was aboard the brig Owhyhee on the 9th and 10th (the Mentor is described from outside); from the 14th he again writes of 'the ship'. The alternative name for Cake, read 'Hows Lenox', is doubtful. The two P.S. notes (to the 11-13th and the 15th) are later additions in small writing; 'twiged' and 'compleatly' are as written. AM/PM are a ligature read from context.",
+  "summary": "On May 9, 1823 the brig Owhyhee anchors at Coo You while the Mentor goes to Cake; the Mentor arrives on the 10th after nearly being lost among rocks at Cake, where the Indians were thought to intend her going ashore. The brig leaves on the 13th (a later note says Capt Grimes went up Chatham Straits instead of south to see Capt Clark). The ship fails to work up the straits on the 14th, returns to Coo You and sails again on the 15th with an Indian named John on board."
+}

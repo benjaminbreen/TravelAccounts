@@ -1,0 +1,65 @@
+{
+  "leaf": 125,
+  "kind": "journal",
+  "running_head": "1823 Journal on board the ~~Brig~~ ^Ship^ ~~Rob Roy~~ ^Mentor^",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "March 10th",
+      "date_iso": "1823-03-10",
+      "place_ms": "Kigarnee",
+      "margin": "Latt 54°.45' N",
+      "text": "Commences with light breezes from the N.W.\nwith a thick fog & rain & snow at 3 P M\nclear & fresh breezes from N W the Brig Rob\nRoy got under way & proceeded out of the Harbour\nends clear but little trade to day",
+      "lat_ms": "Latt 54°.45' N",
+      "lon_ms": "",
+      "lat": 54.75,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "11th",
+      "date_iso": "1823-03-11",
+      "place_ms": "Kigarnee",
+      "text": "During the day light winds from the Northd & Westd\nwith squalls of snow this day be it remembered one of\nthe crew of this ship took a loaded musket from\nthe arm chest forward with an intention to shoot the\nCaptain his name was Boston[?] & in fact there was a\nmutiny on board and in fact the whole of the sailors, forward\nused very thretning language language which ~~a~~[?] would\nhang the whole of them some trade in fur to day ends\nclear & moderate with light breezes from N.W.\nCrawley[?] struck the Capt once or twice & swore no man on\nboard should go in Irons also they swore revenge",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "12",
+      "date_iso": "1823-03-12",
+      "place_ms": "Kigarnee",
+      "text": "Commences & ends with stiff breezes from the S.E.\n& heavy rain & snow all day but few natives on board\n& no trade.",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "13th",
+      "date_iso": "1823-03-13",
+      "place_ms": "Kigarnee",
+      "text": "Commences with stiff breezes from ~~N~~[?] S W with\nsnow but few natives on board but a little trade\nafternoon clear & stiff breezes",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "14th",
+      "date_iso": "1823-03-14",
+      "place_ms": "Kigarnee",
+      "text": "Begins with light breezes from the Westd with\nsqualls of snow at nine OC A.M hove up & proceeded\nout of the Harbour after getting well clear of the passage\ntook the Wind to the Southd & Westd & very thick snow\nsqualls. tacked ship & stood in again with stiff breezes\n& very thick snow after entring the passage and 1/4 ~~was~~[?]\nof the way to the anchorage the wind headed us off let go the\nanchor & furled the Sails carried out the Kedge and warpd\nher to it & weighed it run up Gib & Spanker & run up\nto the Anchorage and Anchored at 12 OC ~~at~~[?] and moord with\nthe Hawser on shore Ends heavy squalls of wind\nfrom the S.E & thick snow",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "Running head: 'Brig' and 'Rob Roy' are struck through, with 'Ship' and 'Mentor' written above. The latitude is written in the margin under the date, not in the entry text. 11th: the names 'Boston' and 'Crawley' are doubtful in a few letters; 'language' is written twice; a small cancelled or blotted word before 'would'; brown stain at the right edge. 13th: a cancelled letter before 'S W'. 14th: a cancelled word at the end of the line after '1/4', and a cancelled word after '12 OC'.",
+  "summary": "At Kaigani, 10-14 March 1823, now aboard the ship Mentor: the brig Rob Roy leaves the harbour on the 10th. On the 11th a crewman takes a loaded musket intending to shoot the captain, the sailors use threatening language and Crawley strikes the captain. On the 14th the ship tries to leave, is driven back by snow squalls and re-anchors."
+}

@@ -1,0 +1,31 @@
+{
+  "leaf": 189,
+  "kind": "journal",
+  "running_head": "Mentor Canton River",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "Jany 24 & 25 1825",
+      "date_iso": "1825-01-24",
+      "place_ms": "",
+      "text": "24 Commences cold cloudy uncomfortable weather at 8 OC\nCompadore Jack arrived with a letter from Mr Sturgis\non the receipt of which at 9 OC we got under weigh with\ntwo Pilots and at 12 OC came to Anchor about 10 Miles above\nLintin Point At 6 this morning moderate from N E\ngot under weigh - during the forenoon working up the River\nat 2 abrest of Chin Pee. our Pilot left us to get his chop\nowing to the tides setting up so long & strong at 6 OC we\nanchored 4 - 5 Miles above the Boag in Passing between the\nforts Backd of our Mizen Top Sail according to Old Costum\nat 5 OC a large Arab Ship passed us bound down the\nRiver\nAt 1 OC in the night got under weigh and at 6 this morning\ncame to Anchor a few miles above the Narrows. - passed a\nCountry ship ashore",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "26",
+      "date_iso": "1825-01-26",
+      "place_ms": "",
+      "text": "to day at M OC hove up again with light breezes from N.E\n& heavy rain & at 4 OC came to Anchor at Wompoa\nAt Anchor here Ships Splendid Benj Rush\nPacket of Salem & a Baltimore[?] Ship. & some Country Ships\n& one Company Ship very large Hunnewell sick",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "One heading covers the 24th and 25th; '24' is written at the start of the text and '26' in the margin before 'to day'. The second 'this morning' (anchoring above the Narrows) may already belong to the 26th. 'Chin Pee' (Chuenpi) has a mark between the two words. 'Boag' as written (the Bogue). 'Backd' doubtful in its ending. 'Baltimore' doubtful: looks like 'Battamon'. 'Packet of Salem' may be a ship's name ('Packet, of Salem') following Splendid and Benj Rush. 'at M OC' as written (meridian). Lower half of the page is blank.",
+  "summary": "The Mentor works up the Canton River from Lintin on 24 to 26 January 1825 with two pilots, past Chuenpi and the Bogue forts, and anchors at Whampoa at 4 on the 26th. Ships there: Splendid, Benj Rush, Packet of Salem, a Baltimore(?) ship, country ships and a large Company ship. Hunnewell is sick."
+}

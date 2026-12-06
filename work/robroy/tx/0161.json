@@ -1,0 +1,53 @@
+{
+  "leaf": 161,
+  "kind": "journal",
+  "running_head": "1824 Rob Roy",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "September 11th",
+      "date_iso": "1824-09-11",
+      "place_ms": "Sea",
+      "text": "At 10 OClock this forenoon got under weigh with fresh\nbreeses from S.W & squalls of rain & fog at one OClock\ncleared the shoal ground & set F. T. M. Studdingsail\nfor pt Rose. during the Afternoon squalls of rain & fog\nat 5[?] Woody point bore West at 8 dark & cloudy N.N.W.",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "12th",
+      "date_iso": "1824-09-12",
+      "place_ms": "Sea",
+      "text": "At 12 OC last night rounded pt Rose to the East of\nthe rock and at day light this morning found ourselves\nclose aboard of seal Rock a stiff breese all the\ntime heading N. W by W, during the day light & baffling wind\nbut at 9 OC came to Anchor in the outer Harbour of this\nplace fired a gun & a boat from the Volunteer came along\nside from the inner harbour",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "13",
+      "date_iso": "1824-09-13",
+      "place_ms": "Tumgarse[?]",
+      "text": "this morning at 10 OC weighed anchor & [blot] swept & towed\nup into the inner harbour on Tumgass[?]. the Volunteer lays\nover on the Eastern shore we at the usual place",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "to 23d",
+      "date_iso": "1824-09-23",
+      "place_ms": "Tumgarse[?]",
+      "text": "The first part of this time tolerably pleasant but the 20 & 21\nit blew very hard in squalls from the Eastward sent down\nFore yard. & housed F. G. Masts the 22d commenced hauling\nthe Brig ashore by the Chain & Kiah[?] hawser made fast\nashore during the day stiff breeses in squalls. with heavy\nrain at 11 OC grounded & heeled her to Starboard at 5. OC\nshe was high & dry found a great quantity of ~~muscells~~\nmussells &c on the bottom particulary on the shoe ~~shoe~~\nin bunches as large as a mans hat. & the shoe split\nabout two feet. the Copper roughed up &c four foot from the\n~~[illegible]~~ stern Post repaired it before the tide flowed at high\nwater heeld her over to Port & in the morning cleaned the other\nside & at 1/2 11 OC hauld her off again\nNB the Brig is not copperd between the keel & the shoe\n& we found worms in the shoe 5 inches in length",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "Margin place name beside the 13th reads Tumgarse or Tumgaroo (Tongass); the same name in the text of the 13th is partly under a stain. 'at 5[?] Woody point': the characters after 'at' are unclear (could be 'P.M' or '5'). 'Kiah hawser' doubtful (probably coir/kyar). The entry headed 'to 23d' covers 14-23 September. Lower third of page blank.",
+  "summary": "The Rob Roy sails on 11 September 1824, rounds Point Rose and anchors on the 12th in the outer harbour where a boat from the Volunteer comes alongside; on the 13th she tows into the inner harbour at Tumgass. On the 22nd the brig is hauled ashore, cleaned of mussels, her split shoe and copper repaired, and hauled off again."
+}

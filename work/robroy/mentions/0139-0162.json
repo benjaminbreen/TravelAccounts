@@ -1,0 +1,1886 @@
+[
+ {
+  "type": "person",
+  "key": "cross",
+  "forms": [
+   "the Capt & myself",
+   "Capt sick"
+  ],
+  "leaves": [
+   153,
+   158
+  ],
+  "what": "The captain of the Rob Roy, not named in these leaves. Tends the deep sea line with the writer when Bob the Kanacker falls overboard (153); sick with a bad swelling under his ear (158)."
+ },
+ {
+  "type": "person",
+  "key": "mate",
+  "forms": [
+   "the Mate"
+  ],
+  "leaves": [
+   153
+  ],
+  "what": "The mate of the Rob Roy, not named; had just hove the deep sea line over when Bob fell overboard (153). May be the first officer Dier, unless Dier is the writer."
+ },
+ {
+  "type": "person",
+  "key": "third-officer",
+  "forms": [
+   "3d officer",
+   "3 mate"
+  ],
+  "leaves": [
+   148,
+   160
+  ],
+  "what": "Third officer of the Rob Roy, not named. Away three days in the boat after spars (148); sick with head, back and side ache (160)."
+ },
+ {
+  "type": "person",
+  "key": "carpenter",
+  "forms": [
+   "Carpenter",
+   "the carpenter"
+  ],
+  "leaves": [
+   155,
+   156,
+   162
+  ],
+  "what": "Carpenter of the Rob Roy, not named. Afraid to go ashore at Coo You with most of the crew (155); a principal in two rows among the crew at Henegar (156). The word also stands twice in the unexplained string of native words on 162, where it may be a gloss."
+ },
+ {
+  "type": "person",
+  "key": "armorer",
+  "forms": [
+   "armorer"
+  ],
+  "leaves": [
+   155
+  ],
+  "what": "Armorer of the Rob Roy, not named. Principal in a row among the crew at Henegar, and in another a few days later; 'that scoundrel of an armorer' (155)."
+ },
+ {
+  "type": "person",
+  "key": "hall",
+  "forms": [
+   "Hall"
+  ],
+  "leaves": [
+   156
+  ],
+  "what": "Crew member; with the carpenter a principal in a row among the crew at Henegar, 24 May 1824 (156)."
+ },
+ {
+  "type": "person",
+  "key": "scribner",
+  "forms": [
+   "Scribner"
+  ],
+  "leaves": [
+   156
+  ],
+  "what": "Crew member (reading doubtful); with the carpenter and Fisher a principal in a row among the crew at Henegar, 25 May 1824 (156)."
+ },
+ {
+  "type": "person",
+  "key": "fisher",
+  "forms": [
+   "Fisher"
+  ],
+  "leaves": [
+   156
+  ],
+  "what": "Crew member; with the carpenter and Scribner a principal in a row among the crew at Henegar, 25 May 1824 (156)."
+ },
+ {
+  "type": "person",
+  "key": "bob",
+  "forms": [
+   "Bob"
+  ],
+  "leaves": [
+   153
+  ],
+  "what": "A Kanacker in the crew ('a Kanackee (Bob)'). Fell overboard from the main top off Skidegate on 25 March 1824, caught the deep sea line towing astern and was picked up by the boat (153)."
+ },
+ {
+  "type": "person",
+  "key": "harris",
+  "forms": [
+   "Harris"
+  ],
+  "leaves": [
+   142
+  ],
+  "what": "Capt Harris (Lascar). With Clark and Stetson had left Tumgass a short time before the Rob Roy arrived on 20 Sept 1823 (142). The Lascar's later movements are entered under the vessel."
+ },
+ {
+  "type": "person",
+  "key": "clark",
+  "forms": [
+   "Clark"
+  ],
+  "leaves": [
+   142
+  ],
+  "what": "Capt Clark (Sultan). With Harris and Stetson had left Tumgass a short time before the Rob Roy arrived, Sept 1823 (142)."
+ },
+ {
+  "type": "person",
+  "key": "stetson",
+  "forms": [
+   "Stetson",
+   "Stutson"
+  ],
+  "leaves": [
+   142,
+   146
+  ],
+  "what": "Capt Stetson of the brig Frederick. Had lately left Tumgass in Sept 1823 (142). Found at Tumgass on 23 Nov 1823 after a sea stove his bulwarks and nearly foundered the brig; refuses on 21 Dec to divide land furs as verbally agreed, and the writer expects he is 'pretty sick of his conduct' (146). Also meant by 'the commander' of the Frederick who was disappointed at the Rob Roy's return (147)."
+ },
+ {
+  "type": "person",
+  "key": "barker",
+  "forms": [
+   "Barker"
+  ],
+  "leaves": [
+   158
+  ],
+  "what": "Capt Barker of the ship Volunteer. Reported on the coast by canoes off Casarn, 9 July 1824; arrives at Skidegate with letters and countermanded orders (158)."
+ },
+ {
+  "type": "person",
+  "key": "kelly",
+  "forms": [
+   "Kelly"
+  ],
+  "leaves": [
+   162
+  ],
+  "what": "Capt Kelly, named with the Owhyhee, heard to be on the coast early October 1824 (162)."
+ },
+ {
+  "type": "person",
+  "key": "rogers",
+  "forms": [
+   "Rogers"
+  ],
+  "leaves": [
+   162
+  ],
+  "what": "Named in a closing note at Tumgass, Oct 1824: 'Rogers engaged in the Cosack Copack affair'. Not otherwise explained (162)."
+ },
+ {
+  "type": "person",
+  "key": "davis",
+  "forms": [
+   "Davis"
+  ],
+  "leaves": [
+   157
+  ],
+  "what": "Capt Davis, quoted for a saying about what is fit 'for a Log Book insertion' (157)."
+ },
+ {
+  "type": "person",
+  "key": "cook",
+  "forms": [
+   "Cook"
+  ],
+  "leaves": [
+   154
+  ],
+  "what": "At Tattas Kee on 26 March 1824 a canoe says 'Cook has been here'. Reading doubtful; probably a trader or master, not identified (154)."
+ },
+ {
+  "type": "person",
+  "key": "vancouver",
+  "forms": [
+   "Vancouver"
+  ],
+  "leaves": [
+   157
+  ],
+  "what": "The explorer; the writer notes that the south-western passage out from Stikine was 'not explored by Vancouver' (157). His name is also in the margin heading 'Quadra & Vancouvers Island' (139)."
+ },
+ {
+  "type": "person",
+  "key": "jeremiah",
+  "forms": [
+   "Jeremiah"
+  ],
+  "leaves": [
+   158
+  ],
+  "what": "Biblical allusion on 4 July 1824: 'our songs are turned to the lamentations off Jeremiah' (158)."
+ },
+ {
+  "type": "person",
+  "key": "bryant-sturgis",
+  "forms": [
+   "B & S"
+  ],
+  "leaves": [
+   158
+  ],
+  "what": "Initials in the note on letters received by the Volunteer at Skidegate, July 1824: 'B & S. B & P'. Presumably the Boston house Bryant & Sturgis (158)."
+ },
+ {
+  "type": "person",
+  "key": "boardman-pope",
+  "forms": [
+   "B & P"
+  ],
+  "leaves": [
+   158
+  ],
+  "what": "Initials in the same note, 'B & S. B & P'. Presumably the Boston house Boardman & Pope (158)."
+ },
+ {
+  "type": "person",
+  "key": "cockax",
+  "forms": [
+   "Coxax"
+  ],
+  "leaves": [
+   140
+  ],
+  "what": "Comes off in a canoe at sundown, 30 Aug 1823, between Cape Ebertson and Bonilla Island (140). Reading marked doubtful."
+ },
+ {
+  "type": "person",
+  "key": "sebassa",
+  "forms": [
+   "Sebastians",
+   "Shebastiers came off"
+  ],
+  "leaves": [
+   140,
+   160
+  ],
+  "what": "Chief. Comes off in one of three canoes at the Canal de Principe on 1 Sept 1823 and says they have no furs (140); 'In the Canal Shebastiers came off', 3 Sept 1824 (160)."
+ },
+ {
+  "type": "person",
+  "key": "neacoot",
+  "forms": [
+   "Nacoot",
+   "Neacoot",
+   "Necoot"
+  ],
+  "leaves": [
+   146,
+   150,
+   162
+  ],
+  "what": "Chief at Tumgass. The Indians there fight in Nov-Dec 1823 after his brother (or brothers) was shot by one of them; four killed (146). Comes alongside in a canoe, Feb 1824 (150). At parting in Oct 1824 given a breaker of rum; 'the cleverest Indian on the coast and the greatest drunkard I have ever seen' (162)."
+ },
+ {
+  "type": "person",
+  "key": "edenshaw",
+  "forms": [
+   "Idenso"
+  ],
+  "leaves": [
+   149
+  ],
+  "what": "'Idenso the Nth Isld Chief' on board at Chucknehoo, 16 Feb 1824 (149)."
+ },
+ {
+  "type": "person",
+  "key": "lemor",
+  "forms": [
+   "Lemor"
+  ],
+  "leaves": [
+   149
+  ],
+  "what": "'The principal chief of Kigarnee', died at Casarn a few days before 16 Feb 1824 (149). Reading doubtful. Compare 'Lenor' at Pearl Harbour (151), which may or may not be the same name."
+ },
+ {
+  "type": "person",
+  "key": "lenor",
+  "forms": [
+   "Lenor"
+  ],
+  "leaves": [
+   151
+  ],
+  "what": "At Pearl Harbour, 7 March 1824: 'their Snow Lenor yesterday dyed', of the people come from Lena Coons on their way to Nass (151). Both words doubtful. Possibly the same name as 'Lemor', the Kigarnee chief reported dead on 149, but the place and people differ."
+ },
+ {
+  "type": "person",
+  "key": "wenetts",
+  "forms": [
+   "Wenetts",
+   "Nevutts"
+  ],
+  "leaves": [
+   149,
+   153
+  ],
+  "what": "Taken on board at Skidegate on 14 Feb 1824 for the passage to Shebashers; 'has 6 Primes' (149). 'Paid off Nevutts without difficulty' on return to Skidegate, 20 March (153). Both readings doubtful; taken to be one man, a Skidegate Indian carried as passenger or pilot."
+ },
+ {
+  "type": "person",
+  "key": "shakes",
+  "forms": [
+   "Shakes"
+  ],
+  "leaves": [
+   155
+  ],
+  "what": "Comes in to Henegar about 19 April 1824 and pays two skins he owed (155)."
+ },
+ {
+  "type": "ship",
+  "key": "rob-roy",
+  "forms": [
+   "Rob Roy",
+   "ROB",
+   "ROY"
+  ],
+  "leaves": [
+   139,
+   141,
+   143,
+   145,
+   147,
+   149,
+   151,
+   153,
+   155,
+   157,
+   158,
+   159,
+   161
+  ],
+  "what": "The writer's brig; named only in the running heads in these leaves. Touches lightly on the bar at Skidegate, Feb 1824 (148); nearly lost at Masset, 14 March 1824 (152); loses her stern boat in a gale (154); hauled ashore at Tumgass and her bottom and shoe repaired, Sept 1824 (161)."
+ },
+ {
+  "type": "ship",
+  "key": "lascar",
+  "forms": [
+   "Lascar"
+  ],
+  "leaves": [
+   139,
+   142,
+   143
+  ],
+  "what": "Brig. Sails from Newettee with the Frederick on 16 Aug 1823 (139). Arrives at Tumgass on 24 Sept after narrowly escaping going ashore in Kigarnee; turns over 12 skins and part of her cargo to the Rob Roy (142). Spoken off Kigarnee, 16 Oct 1823 (143)."
+ },
+ {
+  "type": "ship",
+  "key": "frederick",
+  "forms": [
+   "Fredrick",
+   "Frederick"
+  ],
+  "leaves": [
+   139,
+   140,
+   143,
+   146,
+   147,
+   148,
+   149
+  ],
+  "what": "Brig, Capt Stetson. Sails from Newettee, 16 Aug 1823 (139); spoken off Skidegate, 3 Sept, 'heard a parcel of lies' (140); spoken coming out of Kigarnee, 16 Oct (143). Found at Tumgass on 23 Nov damaged by a heavy sea, four feet of water in the hold (146); answers the Rob Roy's guns and sends boats, Jan 1824 (147); gets up new yards (148); at Skidegate 7-12 Feb 1824, telling the natives the Sultan is expected (149)."
+ },
+ {
+  "type": "ship",
+  "key": "sultan",
+  "forms": [
+   "Sultan"
+  ],
+  "leaves": [
+   149
+  ],
+  "what": "The natives at Skidegate hold back skins in Feb 1824 because 'the other vessel' (the Frederick) tells them the Sultan is expected (149). Reading marked doubtful."
+ },
+ {
+  "type": "ship",
+  "key": "hamilton",
+  "forms": [
+   "Hamilton"
+  ],
+  "leaves": [
+   157
+  ],
+  "what": "The Rob Roy anchors at Stikine in June 1824 'where we lay with the Hamilton two years since' (157)."
+ },
+ {
+  "type": "ship",
+  "key": "volunteer",
+  "forms": [
+   "Volunteer"
+  ],
+  "leaves": [
+   158,
+   161,
+   162
+  ],
+  "what": "Ship, Capt Barker. Had left Point Percy five days before 13 July 1824; arrives at Skidegate with letters and sails in company on 26 July (158). At Tumgass in Sept 1824, lying on the eastern shore (161); her furs are taken on board the Rob Roy (162)."
+ },
+ {
+  "type": "ship",
+  "key": "owhyhee",
+  "forms": [
+   "Owhyhee"
+  ],
+  "leaves": [
+   162
+  ],
+  "what": "'Heard of the Owhyhees being on the Coast 3 days before we sailed Capt Kelly', Tumgass, Oct 1824 (162)."
+ },
+ {
+  "type": "place",
+  "key": "north-west-coast",
+  "forms": [
+   "North West America",
+   "N West America",
+   "N West AMERICA",
+   "NORTH WEST. AMERICA"
+  ],
+  "leaves": [
+   140,
+   142,
+   144,
+   146,
+   148,
+   150,
+   152,
+   154,
+   156,
+   158,
+   160,
+   162
+  ],
+  "what": "Running head: 'Coast of North West America'."
+ },
+ {
+  "type": "place",
+  "key": "newettee",
+  "forms": [
+   "Newettee"
+  ],
+  "leaves": [
+   139
+  ],
+  "what": "Margin heading; the brig lies here 24 July to 26 Aug 1823, lat 50,53; the writer's copied chart is stolen through the cabin windows (139)."
+ },
+ {
+  "type": "place",
+  "key": "vancouver-island",
+  "forms": [
+   "Quadra",
+   "Vancouvers"
+  ],
+  "leaves": [
+   139
+  ],
+  "what": "Margin heading 'Quadra & Vancouvers Island', under Newettee (139)."
+ },
+ {
+  "type": "place",
+  "key": "boston",
+  "forms": [
+   "Boston"
+  ],
+  "leaves": [
+   139
+  ],
+  "what": "'On the 15th we were 2 years from Boston' (Aug 1823) (139)."
+ },
+ {
+  "type": "place",
+  "key": "united-states",
+  "forms": [
+   "U. S. America"
+  ],
+  "leaves": [
+   159
+  ],
+  "what": "'Yesterday 3 years from the U. S. America', 16 Aug 1824 (159)."
+ },
+ {
+  "type": "place",
+  "key": "bonilla-island",
+  "forms": [
+   "Bonilla Isld",
+   "Bonilla\nIsld",
+   "bonilla"
+  ],
+  "leaves": [
+   139,
+   140,
+   142,
+   149,
+   153
+  ],
+  "what": "Landmark for the approach to the Canal de Principe; bearings taken Aug 1823 (139, 140), Oct 1823 (142), Feb 1824 (149), March 1824 (153)."
+ },
+ {
+  "type": "place",
+  "key": "cape-ibbetson",
+  "forms": [
+   "Cape Ebertson",
+   "Cape Ibbetson"
+  ],
+  "leaves": [
+   140,
+   153
+  ],
+  "what": "Cape at the entrance of the Canal de Principe; the brig plies between it and Bonilla Island, Aug-Sept 1823 (140), and is off it in March 1824 (153). Two spellings, taken as one cape."
+ },
+ {
+  "type": "place",
+  "key": "canal-de-principe",
+  "forms": [
+   "Canal de Principe",
+   "Canal\nde Principe"
+  ],
+  "leaves": [
+   140,
+   142,
+   149,
+   153
+  ],
+  "what": "The strait leading to Shebasters; beaten up in gales Aug-Sept 1823, the water at night 'like a lake of fire' (140); Oct 1823 (142); Feb 1824 (149); March 1824 (153). Often just 'the Canal' or 'the Straits' (142, 143, 160)."
+ },
+ {
+  "type": "place",
+  "key": "sebassa-harbour",
+  "forms": [
+   "Shebasters",
+   "Shebashers",
+   "Shebastiers",
+   "Sebastiers"
+  ],
+  "leaves": [
+   142,
+   143,
+   149,
+   153,
+   158,
+   160
+  ],
+  "what": "Anchorage in the Canal de Principe. Tried for Oct 1823 (142); at anchor 7-12 Oct 1823, natives away, 9 black skins bought (143); course for it Feb 1824 (149); 16-19 March 1824, no Indians (153); the Volunteer supposed to have gone there (158); 3-7 Sept 1824, 65 skins bought (160). On 160 'Shebastiers came off' is the chief, not the place."
+ },
+ {
+  "type": "place",
+  "key": "neys-harbour",
+  "forms": [
+   "Neys"
+  ],
+  "leaves": [
+   143
+  ],
+  "what": "At Shebasters in Oct 1823 there are few natives 'as at this season of the year they are all at Neys harbour' (143). Reading doubtful; perhaps Nass."
+ },
+ {
+  "type": "place",
+  "key": "skegs-harbour",
+  "forms": [
+   "Skegs"
+  ],
+  "leaves": [
+   149
+  ],
+  "what": "'Fird a number of guns off Skegs Harbour but saw no natives', 15 Feb 1824, near the Canal de Principe (149). Reading doubtful; not identified."
+ },
+ {
+  "type": "place",
+  "key": "skidegate",
+  "forms": [
+   "Skilegates",
+   "Skitegates"
+  ],
+  "leaves": [
+   140,
+   141,
+   143,
+   148,
+   149,
+   153,
+   158,
+   160
+  ],
+  "what": "Harbour with a bar. Off it for days in Sept 1823 and at anchor 6-16 Sept, little trade except potatoes (140, 141); tried for in Oct 1823 (143); Feb 1824, the brig touches the ground going in (148); at anchor 6-14 Feb (149); 20-25 March 1824, 25 black skins (153); 14-26 July 1824, 130 skins and the Volunteer arrives (158); 8-11 Sept 1824 (160)."
+ },
+ {
+  "type": "place",
+  "key": "village-point-skidegate",
+  "forms": [
+   "Village Pt"
+  ],
+  "leaves": [
+   140
+  ],
+  "what": "Point at Skidegate round which the Frederick is seen coming out, 3 Sept 1823 (140)."
+ },
+ {
+  "type": "place",
+  "key": "village-islands-skidegate",
+  "forms": [
+   "Village Islands"
+  ],
+  "leaves": [
+   153
+  ],
+  "what": "Islands passed going in to the Skidegate anchorage, 20 March 1824 (153)."
+ },
+ {
+  "type": "place",
+  "key": "carlers-point",
+  "forms": [
+   "Carlers"
+  ],
+  "leaves": [
+   148
+  ],
+  "what": "Point inside the Skidegate bar; the brig strikes lightly when nearly up with it, 6 Feb 1824 (148). Reading doubtful."
+ },
+ {
+  "type": "place",
+  "key": "woody-point",
+  "forms": [
+   "Woody"
+  ],
+  "leaves": [
+   153,
+   161
+  ],
+  "what": "Point bearing W by N, 8 miles, after leaving Skidegate, 25 March 1824 (153); bears west on leaving Skidegate, 11 Sept 1824 (161)."
+ },
+ {
+  "type": "place",
+  "key": "cape-bald",
+  "forms": [
+   "Cape Bald",
+   "cape Bald"
+  ],
+  "leaves": [
+   143,
+   147,
+   153,
+   158
+  ],
+  "what": "Cape on the east side of the Queen Charlotte Islands between Skidegate and Point Rose; bearings Oct 1823 (143), 1 Jan 1824 (147), March 1824 (153), July 1824 (158). Reading doubtful in three of the four places."
+ },
+ {
+  "type": "place",
+  "key": "point-rose",
+  "forms": [
+   "Pt\nRose",
+   "Pt Rose",
+   "pt Rose",
+   "pt rose"
+  ],
+  "leaves": [
+   140,
+   141,
+   142,
+   143,
+   146,
+   147,
+   148,
+   149,
+   152,
+   153,
+   154,
+   158,
+   161
+  ],
+  "what": "Rounded on nearly every passage between Skidegate, Tumgass and Kigarnee, with 'the rock' off it (140-143, 146-149, 153, 154, 158, 161). The natives of Masset are 'down towards pt Rose' in March 1824 (152)."
+ },
+ {
+  "type": "place",
+  "key": "neacoon",
+  "forms": [
+   "Neacoon"
+  ],
+  "leaves": [
+   146,
+   153,
+   158
+  ],
+  "what": "'Neacoon hill' bearing south, 31 Dec 1823 (146); 'run under Neacoon but got nothing', 15 March 1824 (153); Neacoon Hill bearing S by E, 27 July 1824 (158)."
+ },
+ {
+  "type": "place",
+  "key": "masset",
+  "forms": [
+   "Masset",
+   "Measset"
+  ],
+  "leaves": [
+   141,
+   151,
+   152
+  ],
+  "what": "A Masset canoe with one skin alongside at Skidegate, Sept 1823 (141). The brig bears away for 'Measset' (151) and lies in the river 10-14 March 1824, few Indians and no skins; she has four narrow escapes beating out on the 14th, 'may I never see it again' (152)."
+ },
+ {
+  "type": "place",
+  "key": "queen-charlotte-islands",
+  "forms": [
+   "Charlotts Island",
+   "Queen C Isld",
+   "Q. C Islds"
+  ],
+  "leaves": [
+   144,
+   151,
+   152
+  ],
+  "what": "'Stood over towards Charlotts Island', Oct 1823 (144); 'Queen C Isld dis 8 Miles', March 1824 (151); margin heading 'Massett Q. C Islds' (152)."
+ },
+ {
+  "type": "place",
+  "key": "north-island",
+  "forms": [
+   "North Island",
+   "Nth Isld",
+   "North^\nIsld",
+   "N. Island"
+  ],
+  "leaves": [
+   143,
+   149,
+   154,
+   159
+  ],
+  "what": "Hauled on the wind for it, 16 Oct 1823 (143); Idenso is 'the Nth Isld Chief' (149); made at 10 miles, April 1824 (154); margin note of two threshers foul of a whale off it (159)."
+ },
+ {
+  "type": "place",
+  "key": "cape-murry",
+  "forms": [
+   "Cape Murry",
+   "Cape\nMurry",
+   "cape Murry",
+   "Cape\nmurry"
+  ],
+  "leaves": [
+   141,
+   142,
+   143,
+   146,
+   147,
+   149,
+   151
+  ],
+  "what": "Cape with breakers off it, used as the mark for entering Clarence Strait and for Kigarnee (141, 142, 143, 146, 147, 149, 151)."
+ },
+ {
+  "type": "place",
+  "key": "lone-rock",
+  "forms": [
+   "lone Rock",
+   "lone rock"
+  ],
+  "leaves": [
+   142,
+   151,
+   154
+  ],
+  "what": "'The lone Rock' in Clarence Strait, in sight Sept 1823 (142); passed to the north, 'high out of water', March 1824 (151); passed April 1824 (154)."
+ },
+ {
+  "type": "place",
+  "key": "seal-rock",
+  "forms": [
+   "Seal Rock",
+   "Seal rock",
+   "seal Rock"
+  ],
+  "leaves": [
+   151,
+   161
+  ],
+  "what": "Rock between Point Percy and Clemel Ciedy; passed to the south Feb and March 1824, with a mile-long patch of kelp near it (151); the brig finds herself close aboard it, 12 Sept 1824 (161)."
+ },
+ {
+  "type": "place",
+  "key": "clarence-strait",
+  "forms": [
+   "Clarences Straits",
+   "Clarances Straits",
+   "C Straits"
+  ],
+  "leaves": [
+   142,
+   149,
+   150,
+   154,
+   155,
+   156,
+   157
+  ],
+  "what": "'Tackd ship again for Clarences Straits', Sept 1823 (142); margin heading for Chucknehoo and Casarn, Feb 1824 (149, 150); the lone rock 'in C Straits' (154); margin heading April-June 1824 (155, 156) and for the passage down from Stikine, June-July 1824 (157)."
+ },
+ {
+  "type": "place",
+  "key": "point-percy",
+  "forms": [
+   "Pt Percy",
+   "pt Percy",
+   "point Percy",
+   "Point Percy"
+  ],
+  "leaves": [
+   142,
+   143,
+   146,
+   147,
+   148,
+   150,
+   151,
+   158
+  ],
+  "what": "The point at the entrance to Tumgass, passed on every arrival and departure (142, 143, 146, 147, 148, 150, 151); the Volunteer had left there five days before 13 July 1824 (158)."
+ },
+ {
+  "type": "place",
+  "key": "tongass",
+  "forms": [
+   "Tumgarse",
+   "Tumgass"
+  ],
+  "leaves": [
+   142,
+   146,
+   147,
+   148,
+   150,
+   161,
+   162
+  ],
+  "what": "The brig's main harbour. 20-30 Sept 1823, Nass Indians there, the Lascar arrives (142); 23 Nov to 31 Dec 1823 with the Frederick, the Indians fighting (146); 4 Jan to 5 Feb 1824, gales, an anchor lost and recovered (147, 148); 23-29 Feb 1824, ice in the passage, bearings given including 'Tumgass River' (150); 12 Sept to 7 Oct 1824, the brig hauled ashore and the Volunteer's furs shipped (161, 162)."
+ },
+ {
+  "type": "place",
+  "key": "cocklanes",
+  "forms": [
+   "Cocklains"
+  ],
+  "leaves": [
+   150
+  ],
+  "what": "Margin heading 'Cocklains Tumgarse' for the outer harbour reached 23 Feb 1824 (150)."
+ },
+ {
+  "type": "place",
+  "key": "cape-fox",
+  "forms": [
+   "Cape Fox"
+  ],
+  "leaves": [
+   151
+  ],
+  "what": "Bore N N W, 6 miles, running for Clemel Ciedy, 29 Feb 1824 (151)."
+ },
+ {
+  "type": "place",
+  "key": "point-wales",
+  "forms": [
+   "Point Wales"
+  ],
+  "leaves": [
+   151
+  ],
+  "what": "The brig plies off it the night before entering Pearl Harbour, 1 March 1824 (151)."
+ },
+ {
+  "type": "place",
+  "key": "chatham-sound",
+  "forms": [
+   "Chathams Sound"
+  ],
+  "leaves": [
+   151
+  ],
+  "what": "Margin heading 'Chathams Sound Pearl Harbour', March 1824 (151)."
+ },
+ {
+  "type": "place",
+  "key": "pearl-harbour",
+  "forms": [
+   "Pearl Harbour"
+  ],
+  "leaves": [
+   151
+  ],
+  "what": "At anchor 1-8 March 1824, 'not far from the Winter residence of the Nass tribe'; 17 black skins and about two hundred land furs bought; severe cold (151)."
+ },
+ {
+  "type": "place",
+  "key": "nass",
+  "forms": [
+   "for Nass"
+  ],
+  "leaves": [
+   151
+  ],
+  "what": "About 400 canoes from Lena Coons pass Pearl Harbour 'on their way for Nass', March 1824 (151)."
+ },
+ {
+  "type": "place",
+  "key": "lena-coons",
+  "forms": [
+   "Lena Coons"
+  ],
+  "leaves": [
+   151
+  ],
+  "what": "'About 400 Canoes came in from Lena Coons on their way for Nass', Pearl Harbour, March 1824 (151). Reading doubtful; may be a place or a people."
+ },
+ {
+  "type": "place",
+  "key": "clemencitty",
+  "forms": [
+   "Clemel\nCiedy",
+   "Clemel Ciedy",
+   "Clemel Cedee"
+  ],
+  "leaves": [
+   150,
+   151,
+   154
+  ],
+  "what": "The Tumgass Indians supposed gone there, Feb 1824 (150); running for it (151); at anchor in the outer then inner harbour 2-8 April 1824, 7 black skins (154)."
+ },
+ {
+  "type": "place",
+  "key": "zayas-island",
+  "forms": [
+   "Isld Zeyas",
+   "Isl de Zeyas"
+  ],
+  "leaves": [
+   154
+  ],
+  "what": "Stood off and on it before entering Clemel Cedee, and passed 'to the Southd of the rock' on leaving, April 1824 (154)."
+ },
+ {
+  "type": "place",
+  "key": "dundas-island",
+  "forms": [
+   "Dundas Island"
+  ],
+  "leaves": [
+   160
+  ],
+  "what": "Off it at daylight, 3 Sept 1824, before hauling up for Shebastiers (160)."
+ },
+ {
+  "type": "place",
+  "key": "kaigani",
+  "forms": [
+   "Kigarnee"
+  ],
+  "leaves": [
+   142,
+   143,
+   144,
+   149,
+   151,
+   154,
+   160
+  ],
+  "what": "The Lascar nearly goes ashore there (142); the brig tries for it, Oct 1823 (143), and anchors 17-25 Oct, the village deserted and no skins (144); Lemor called principal chief of Kigarnee (149); stood in for, March 1824 (151); at anchor 26 March to 1 April 1824, 12 black skins (154); 31 Aug to 2 Sept 1824, 10 skins (160). The writer explains that the harbour is properly Tattas Kee and that Kigarnee is Cape de Muzon, where the summer village is (144)."
+ },
+ {
+  "type": "place",
+  "key": "tattas-key",
+  "forms": [
+   "Tattas Kee"
+  ],
+  "leaves": [
+   144,
+   154
+  ],
+  "what": "The harbour commonly called Kigarnee: 'or rather in Tattas Kee as the harbour is called' (144); anchored there 26 March 1824 (154). Reading doubtful both times."
+ },
+ {
+  "type": "place",
+  "key": "cape-muzon",
+  "forms": [
+   "Cape de Muzon",
+   "cape de Muzon",
+   "Kigarnee point"
+  ],
+  "leaves": [
+   144,
+   151,
+   160
+  ],
+  "what": "'What is called Kigarnee is Cape de Muzon where their summer village is' (144). As 'Kigarnee point': the Indians make a fire on it and a canoe comes off, March 1824 (151); hauled round, Aug 1824, after the brig was nearly set ashore four miles from the cape (160)."
+ },
+ {
+  "type": "place",
+  "key": "citty-coon",
+  "forms": [
+   "City Coon",
+   "Citty[?] Coon",
+   "Citty Coon"
+  ],
+  "leaves": [
+   151,
+   154,
+   160
+  ],
+  "what": "A mark inside Kigarnee bay: 'run up to City Coon', March 1824 (151); made before anchoring in Tattas Kee (154); becalmed 'between Citty Coon & the point', Aug 1824 (160). Reading doubtful."
+ },
+ {
+  "type": "place",
+  "key": "hoyeene",
+  "forms": [
+   "Hoyeene"
+  ],
+  "leaves": [
+   144
+  ],
+  "what": "Most of the Kigarnee tribe are 'up Hoyeene a place about 10 miles from this', Oct 1823 (144). Reading doubtful."
+ },
+ {
+  "type": "place",
+  "key": "tucketsarn",
+  "forms": [
+   "Tucketsarn"
+  ],
+  "leaves": [
+   154
+  ],
+  "what": "The Kigarnee Indians are 'all up to Tucketsarn', 26 March 1824 (154). Reading doubtful."
+ },
+ {
+  "type": "place",
+  "key": "clickass",
+  "forms": [
+   "Clickass",
+   "Clickarse"
+  ],
+  "leaves": [
+   144,
+   154
+  ],
+  "what": "Canoes come in to Kigarnee from Clickass, Oct 1823 (144); Indians come in from 'Clickarse sound', March 1824 (154)."
+ },
+ {
+  "type": "place",
+  "key": "casarn",
+  "forms": [
+   "Casarn"
+  ],
+  "leaves": [
+   144,
+   146,
+   149,
+   150,
+   158
+  ],
+  "what": "Some of the Kigarnee tribe are there, Oct 1823 (144); Kigarnee canoes from Casarn sell about 150 land furs at Tumgass (146); Lemor died there; the brig tries to reach it (149) and anchors nearby in Tarkine, Feb 1824, 'the hardest fellows to deal with I ever saw' (150); a gun fired off it and canoes come off, July 1824 (158)."
+ },
+ {
+  "type": "place",
+  "key": "tarkine",
+  "forms": [
+   "Tarkine"
+  ],
+  "leaves": [
+   150
+  ],
+  "what": "Harbour about west of Casarn village where the brig anchors, 19-23 Feb 1824; 'a nasty place' but free from winds; sailing directions given (150). Reading doubtful."
+ },
+ {
+  "type": "place",
+  "key": "hog-island",
+  "forms": [
+   "Hog[?] Island",
+   "Hog[?] Isld"
+  ],
+  "leaves": [
+   149,
+   150
+  ],
+  "what": "Island in the approach to Casarn, passed on both sides, Feb 1824; the Indians report rocks south and west of it (149, 150). Reading doubtful throughout."
+ },
+ {
+  "type": "place",
+  "key": "point-grindall",
+  "forms": [
+   "Point Grindal",
+   "Pt Grindal",
+   "pt Grindal"
+  ],
+  "leaves": [
+   149,
+   150,
+   157,
+   158
+  ],
+  "what": "Passed going up to Casarn, Feb 1824 (149); bearing from Tarkine (150); the brig works down to within 10 miles of it (157); passed 9 July 1824 (158)."
+ },
+ {
+  "type": "place",
+  "key": "chucknahoo",
+  "forms": [
+   "Chucknehoo",
+   "Chucknahoo"
+  ],
+  "leaves": [
+   149,
+   150,
+   158
+  ],
+  "what": "Point, village island and small cove in Clarence Strait where the brig anchors 16-19 Feb 1824, 'a little dirty place' (149, 150); passed 23 Feb (150); anchored again 'where we lay last winter', 9-13 July 1824, 18 skins from Kigarnee canoes (158)."
+ },
+ {
+  "type": "place",
+  "key": "forrester-island",
+  "forms": [
+   "Forresters Isld",
+   "Forresters Island",
+   "Forrester Isld",
+   "Forristers\nIsland"
+  ],
+  "leaves": [
+   144,
+   146,
+   154,
+   160
+  ],
+  "what": "Weathered in a gale, Oct 1823 (144); in Nov 1823 the tide sets the brig 30 miles back to it in a gale (146); bore away for it, April 1824 (154); abreast of it, 29 Aug 1824 (160)."
+ },
+ {
+  "type": "place",
+  "key": "cape-addington",
+  "forms": [
+   "Cape Addington"
+  ],
+  "leaves": [
+   144,
+   145,
+   159
+  ],
+  "what": "Made Oct 1823 (144) and again on the way to Henegar, Oct-Nov 1823 (145); Coronation Island mistaken for it, Aug 1824 (159)."
+ },
+ {
+  "type": "place",
+  "key": "coronation-island",
+  "forms": [
+   "Coronation Isld",
+   "Coronation\nIsld",
+   "Coronation ^Isld^",
+   "Coronation &"
+  ],
+  "leaves": [
+   155,
+   159,
+   160
+  ],
+  "what": "Made 10 April 1824 (155); mistaken for Cape Addington, and passed between it and the Hazy Islands, Aug 1824 (159, 160)."
+ },
+ {
+  "type": "place",
+  "key": "hazy-islands",
+  "forms": [
+   "Hazy Isles",
+   "Hazy Islands",
+   "Hazy Isld"
+  ],
+  "leaves": [
+   159,
+   160
+  ],
+  "what": "The brig finds herself close aboard them, 3 Aug 1824; passed between them and Coronation Island (159, 160)."
+ },
+ {
+  "type": "place",
+  "key": "warrens-island",
+  "forms": [
+   "Warrens Isld"
+  ],
+  "leaves": [
+   155,
+   156,
+   159
+  ],
+  "what": "Made 10 April 1824; the brig beats round it between Henegar and Coo You, April-June 1824 (155, 156); breakers off it seen in fog, Aug 1824 (159)."
+ },
+ {
+  "type": "place",
+  "key": "henegar",
+  "forms": [
+   "Henegar"
+  ],
+  "leaves": [
+   145,
+   155,
+   156,
+   159
+  ],
+  "what": "Harbour behind 'the Bluff'. At anchor 31 Oct to 15 Nov 1823, the tribe away, a boat capsized, a heavy gale (145); 10-21 April 1824, about 30 skins (155); 24 May to 8 June 1824, about 100 black skins (156); 3-16 Aug 1824, 40 skins and 12 barrels of squagen (159)."
+ },
+ {
+  "type": "place",
+  "key": "clem-ack",
+  "forms": [
+   "Clem Ack"
+  ],
+  "leaves": [
+   145
+  ],
+  "what": "The Henegar tribe 'are all away down to Clem Ack', Nov 1823 (145). Reading doubtful."
+ },
+ {
+  "type": "place",
+  "key": "coo-you",
+  "forms": [
+   "Coo You",
+   "Cooyou"
+  ],
+  "leaves": [
+   155,
+   156
+  ],
+  "what": "Anchorage across from Warrens Island. At anchor 22 April to 23 May 1824, about 310 skins bought from several tribes (155, 156); again 9-21 June 1824, no Indians (156)."
+ },
+ {
+  "type": "place",
+  "key": "affleck-canal",
+  "forms": [
+   "Afflecks Canal"
+  ],
+  "leaves": [
+   156
+  ],
+  "what": "Margin heading 'Coo You Afflecks Canal', June 1824 (156)."
+ },
+ {
+  "type": "place",
+  "key": "point-baker",
+  "forms": [
+   "Pt Baker"
+  ],
+  "leaves": [
+   156
+  ],
+  "what": "'Cape Pt Baker' bearing N by E, passed 22 June 1824 on the way to Stikine (156)."
+ },
+ {
+  "type": "place",
+  "key": "point-st-johns",
+  "forms": [
+   "Pt St Johns"
+  ],
+  "leaves": [
+   156
+  ],
+  "what": "Passed at 4 o'clock, 22 June 1824, on the way to Stikine (156)."
+ },
+ {
+  "type": "place",
+  "key": "stikine",
+  "forms": [
+   "Stickene"
+  ],
+  "leaves": [
+   157
+  ],
+  "what": "Margin heading. At anchor 23-27 June 1824 'where we lay with the Hamilton two years since'; about 50 black skins and some land furs; left by 'the S Western passage (not explored by Vancouver)' (157)."
+ },
+ {
+  "type": "place",
+  "key": "point-harrington",
+  "forms": [
+   "Pt Herrington"
+  ],
+  "leaves": [
+   157
+  ],
+  "what": "Bearing E.S.E. 5 miles on 28 June 1824; the brig works 15 miles below it (157)."
+ },
+ {
+  "type": "place",
+  "key": "five-fathom-hole",
+  "forms": [
+   "5 fathom Hole"
+  ],
+  "leaves": [
+   157
+  ],
+  "what": "Anchorage in Clarence Strait, 1-8 July 1824: 'a place I think they call it 5 fathom Hole'; directions for entering between two ledges (157)."
+ },
+ {
+  "type": "place",
+  "key": "chatham-strait",
+  "forms": [
+   "Chatham Straits"
+  ],
+  "leaves": [
+   159
+  ],
+  "what": "Margin heading, Aug 1824 (159)."
+ },
+ {
+  "type": "place",
+  "key": "cape-ommaney",
+  "forms": [
+   "Cape Ommany",
+   "Cape\nOmmany"
+  ],
+  "leaves": [
+   159,
+   160
+  ],
+  "what": "Bore W by N 1/2 N, 16 Aug 1824 (159); abreast of it, 29 Aug (160)."
+ },
+ {
+  "type": "place",
+  "key": "cape-decision",
+  "forms": [
+   "Cape Decision"
+  ],
+  "leaves": [
+   159
+  ],
+  "what": "Bore E by N, 16 Aug 1824 (159)."
+ },
+ {
+  "type": "place",
+  "key": "port-conclusion",
+  "forms": [
+   "Port\nConclusion"
+  ],
+  "leaves": [
+   159
+  ],
+  "what": "Abreast of it, 17 Aug 1824 (159)."
+ },
+ {
+  "type": "place",
+  "key": "point-ellis",
+  "forms": [
+   "Pt Ellis"
+  ],
+  "leaves": [
+   159
+  ],
+  "what": "The breeze carries the brig up to it before she anchors at Clacanoo, 17 Aug 1824 (159)."
+ },
+ {
+  "type": "place",
+  "key": "ellicanoo",
+  "forms": [
+   "Clacanoo",
+   "Clacanoe"
+  ],
+  "leaves": [
+   155,
+   159
+  ],
+  "what": "Canoes come in to Coo You 'from Clacanoe', May 1824 (155). The brig anchors at Clacanoo 17-27 Aug 1824, '20 fms below the tout Island'; fewer than ten skins bought (159)."
+ },
+ {
+  "type": "place",
+  "key": "tout-island",
+  "forms": [
+   "tout[?] Island"
+  ],
+  "leaves": [
+   159
+  ],
+  "what": "The anchorage at Clacanoo is 'below the tout Island' (159). Reading doubtful."
+ },
+ {
+  "type": "place",
+  "key": "hudson-hoo",
+  "forms": [
+   "Hoodson Hoo"
+  ],
+  "leaves": [
+   159
+  ],
+  "what": "Within 6 or 7 miles of it on 28 Aug 1824 a canoe reports no natives there (159)."
+ },
+ {
+  "type": "place",
+  "key": "norfolk-sound",
+  "forms": [
+   "Norfork Sound"
+  ],
+  "leaves": [
+   159
+  ],
+  "what": "The Hoodson Hoo natives are 'all to Norfork Sound to sell their skins', Aug 1824 (159)."
+ },
+ {
+  "type": "people",
+  "key": "nass-people",
+  "forms": [
+   "Nass Indians",
+   "Nass tribe"
+  ],
+  "leaves": [
+   142,
+   151
+  ],
+  "what": "A number of Nass Indians at Tumgass, Sept 1823 (142); their winter residence is near Pearl Harbour (151)."
+ },
+ {
+  "type": "people",
+  "key": "masset-people",
+  "forms": [
+   "Masset Canoe"
+  ],
+  "leaves": [
+   141
+  ],
+  "what": "A Masset canoe alongside at Skidegate with one skin, 13 Sept 1823 (141)."
+ },
+ {
+  "type": "people",
+  "key": "kigarnee-people",
+  "forms": [
+   "Kigarnee canoes",
+   "Kigarnee Canoes",
+   "the Tribe are up at\nCasarn"
+  ],
+  "leaves": [
+   144,
+   146,
+   158
+  ],
+  "what": "The Kigarnee village is deserted in Oct 1823, the tribe at Casarn and Hoyeene (144); three Kigarnee canoes from Casarn sell about 150 land furs at Tumgass, Dec 1823 (146); 8 or 10 Kigarnee canoes met off Chucknahoo sell 18 skins, July 1824 (158)."
+ },
+ {
+  "type": "people",
+  "key": "stickene-people",
+  "forms": [
+   "Stickene Indians",
+   "Stickene hunters",
+   "Stickene tribes"
+  ],
+  "leaves": [
+   147,
+   155
+  ],
+  "what": "Stickene Indians found at Tumgass, 4 Jan 1824 (147); Stickene hunters come over to Coo You and sell skins, April-May 1824 (155)."
+ },
+ {
+  "type": "people",
+  "key": "coo-you-people",
+  "forms": [
+   "Coo You tribe",
+   "Coo You & Stickene tribes",
+   "this\ntribe & the Cake"
+  ],
+  "leaves": [
+   145,
+   155
+  ],
+  "what": "Canoes of 'the Coo You tribe' come in to Henegar without skins, Nov 1823 (145); with other tribes they sell about 310 skins at Coo You, April-May 1824 (155)."
+ },
+ {
+  "type": "people",
+  "key": "henegar-people",
+  "forms": [
+   "Indians of this tribe",
+   "Henegar Coo You"
+  ],
+  "leaves": [
+   145,
+   155
+  ],
+  "what": "The Henegar tribe are away at Clem Ack; a messenger is sent and they come in 5 or 6 canoes and sell their skins, Nov 1823 (145); named among the tribes trading at Coo You, May 1824 (155)."
+ },
+ {
+  "type": "people",
+  "key": "cake-people",
+  "forms": [
+   "Cake Indians"
+  ],
+  "leaves": [
+   155
+  ],
+  "what": "With the Stickene hunters and the Coo You tribe sell about 110 skins at Coo You, May 1824 (155)."
+ },
+ {
+  "type": "people",
+  "key": "ellicanoo-people",
+  "forms": [
+   "Clacanoo[?] tribe"
+  ],
+  "leaves": [
+   155
+  ],
+  "what": "'Expect the Clacanoo tribe down who we have sent for', Coo You, 8 May 1824 (155)."
+ },
+ {
+  "type": "people",
+  "key": "hudson-hoo-people",
+  "forms": [
+   "Hoodson Hoo\ntribe",
+   "Hoodson hoo"
+  ],
+  "leaves": [
+   155
+  ],
+  "what": "Three or four canoes come in to Henegar with nothing, April 1824; some trade at Coo You in May (155)."
+ },
+ {
+  "type": "people",
+  "key": "chilkat-people",
+  "forms": [
+   "ChilKatt"
+  ],
+  "leaves": [
+   157
+  ],
+  "what": "'A good many ChilKatt' among the natives at the Stikine village, June 1824 (157). Reading doubtful."
+ },
+ {
+  "type": "people",
+  "key": "kanackers",
+  "forms": [
+   "Kanacker",
+   "Kanackee"
+  ],
+  "leaves": [
+   145,
+   153
+  ],
+  "what": "One Kanacker is in the boat capsized at Henegar, Nov 1823 (145); 'a Kanackee (Bob)' falls overboard, March 1824 (153)."
+ },
+ {
+  "type": "word",
+  "key": "black-skins",
+  "forms": [
+   "Black Skins",
+   "Black\nSkins",
+   "Black skins",
+   "black skins",
+   "Blacks Skins"
+  ],
+  "leaves": [
+   143,
+   151,
+   153,
+   154,
+   156,
+   157,
+   158
+  ],
+  "what": "The usual term for sea otter skins. 9 bought at Shebasters for 3 fathoms and a cartridge box (143); 17 at Pearl Harbour (151); 25 at Skidegate (153); 12 at Kigarnee and 7 at Clemel Cedee (154); about 100 at Henegar (156); about 50 at Stikine (157); 130 at Skidegate (158)."
+ },
+ {
+  "type": "word",
+  "key": "primes",
+  "forms": [
+   "Primes"
+  ],
+  "leaves": [
+   149
+  ],
+  "what": "Wenetts 'has 6 Primes' (149). Trade term for prime sea otter skins; not explained."
+ },
+ {
+  "type": "word",
+  "key": "cubs",
+  "forms": [
+   "Cubs"
+  ],
+  "leaves": [
+   153
+  ],
+  "what": "'Bought but 2 Cubs' at Shebasters, March 1824 (153). Cub sea otter skins."
+ },
+ {
+  "type": "word",
+  "key": "squagen",
+  "forms": [
+   "squaging",
+   "squagen"
+  ],
+  "leaves": [
+   159
+  ],
+  "what": "The Henegar Indians 'are after their squaging round in the sound'; the brig then buys 'twelve Bbls of squagen', Aug 1824 (159). Not explained; something gathered in season and sold by the barrel. Both readings doubtful."
+ },
+ {
+  "type": "word",
+  "key": "snow",
+  "forms": [
+   "Snow[?] Lenor"
+  ],
+  "leaves": [
+   151
+  ],
+  "what": "'Their Snow Lenor yesterday dyed', Pearl Harbour, March 1824 (151). 'Snow' appears to be a title or word for chief set before the name; compare 'Snow Tow' elsewhere in the journal. Reading doubtful."
+ },
+ {
+  "type": "word",
+  "key": "stone-skin",
+  "forms": [
+   "Stone[?] skin"
+  ],
+  "leaves": [
+   160
+  ],
+  "what": "'We have bought 65 Skins but with a Stone skin of 2 Rum', Shebastiers, Sept 1824 (160). Meaning unclear; reading doubtful."
+ },
+ {
+  "type": "word",
+  "key": "stoutkins",
+  "forms": [
+   "Stoutkins"
+  ],
+  "leaves": [
+   147
+  ],
+  "what": "'Bought from to day 6 furs two Rum & Stoutkins', Tumgass, Jan 1824 (147). The whole phrase is doubtful; it may be a trade item or a miswritten 'Stickenes', who were then at Tumgass."
+ },
+ {
+  "type": "word",
+  "key": "kiah",
+  "forms": [
+   "Kiah"
+  ],
+  "leaves": [
+   161
+  ],
+  "what": "'The Chain & Kiah hawser', used to haul the brig ashore at Tumgass (161). Probably a coir (kaya) hawser. Reading doubtful."
+ },
+ {
+  "type": "word",
+  "key": "come-coutou",
+  "forms": [
+   "come coutou",
+   "coutou[?] to dry trees"
+  ],
+  "leaves": [
+   160
+  ],
+  "what": "Unexplained words closing two entries: after '3 mate sick ... ache' comes '[illegible] come coutou', and after the Kigarnee entry 'Scotts coutou to dry trees' (160). Readings doubtful; possibly native or jargon words."
+ },
+ {
+  "type": "word",
+  "key": "scotts",
+  "forms": [
+   "Scotts"
+  ],
+  "leaves": [
+   160
+  ],
+  "what": "First word of 'Scotts coutou to dry trees' at the end of the Kigarnee entry, 2 Sept 1824 (160). Could be a name or a native word; reading doubtful."
+ },
+ {
+  "type": "word",
+  "key": "cosack-copack",
+  "forms": [
+   "Cosack Copack"
+  ],
+  "leaves": [
+   162
+  ],
+  "what": "'Rogers engaged in the Cosack Copack affair' (162). Not explained; reading doubtful. May be a vessel, place or native name."
+ },
+ {
+  "type": "word",
+  "key": "hut-eustoch",
+  "forms": [
+   "Hut eustoch"
+  ],
+  "leaves": [
+   162
+  ],
+  "what": "First item in an unglossed string of native words written after the note on Necoot at Tumgass, Oct 1824 (162). Reading doubtful."
+ },
+ {
+  "type": "word",
+  "key": "cha-clake-cooke",
+  "forms": [
+   "cha clake cooke"
+  ],
+  "leaves": [
+   162
+  ],
+  "what": "In the unglossed string of native words on 162; follows the English word 'Carpenter'."
+ },
+ {
+  "type": "word",
+  "key": "cotunuck-wrka",
+  "forms": [
+   "cotunuck wrka"
+  ],
+  "leaves": [
+   162
+  ],
+  "what": "In the unglossed string of native words on 162; reading doubtful."
+ },
+ {
+  "type": "word",
+  "key": "clakeluska-sharwot",
+  "forms": [
+   "clakeluska sharwot"
+  ],
+  "leaves": [
+   162
+  ],
+  "what": "In the unglossed string of native words on 162; follows a second 'carpenter'. Reading doubtful."
+ },
+ {
+  "type": "word",
+  "key": "i-yars-potshittle",
+  "forms": [
+   "I yars potshittle cougeene warner tier seir nimscum"
+  ],
+  "leaves": [
+   162
+  ],
+  "what": "The last run of the unglossed string of native words on 162. Word divisions are as transcribed; no gloss given."
+ },
+ {
+  "type": "goods",
+  "key": "skins",
+  "forms": [
+   "Skins",
+   "skins",
+   "Skin"
+  ],
+  "leaves": [
+   141,
+   142,
+   144,
+   145,
+   148,
+   149,
+   152,
+   153,
+   155,
+   158,
+   159,
+   160
+  ],
+  "what": "Sea otter skins, the main object of trade, counted at each harbour: 12 turned over by the Lascar (142); 'no Skins. no Skins' at Kigarnee (144); about 110 and then 200 at Coo You (155); 40 at Henegar (159); 65 at Shebastiers (160). See also black skins."
+ },
+ {
+  "type": "goods",
+  "key": "furs",
+  "forms": [
+   "no furs",
+   "trade in furs",
+   "6 furs",
+   "Volunteers\nfurs"
+  ],
+  "leaves": [
+   140,
+   147,
+   162
+  ],
+  "what": "Furs in general: Sebastians says they have none (140); little trade in furs at Tumgass, Jan 1824 (147); the Volunteer's furs taken on board the Rob Roy, Oct 1824 (162)."
+ },
+ {
+  "type": "goods",
+  "key": "land-furs",
+  "forms": [
+   "Ld furs",
+   "land furs"
+  ],
+  "leaves": [
+   146,
+   151,
+   157
+  ],
+  "what": "Stetson refuses to divide land furs; about 150 good land furs bought from Kigarnee canoes at Tumgass, Dec 1823 (146); about 200 bought at Pearl Harbour (151); some at Stikine (157)."
+ },
+ {
+  "type": "goods",
+  "key": "potatoes",
+  "forms": [
+   "Potatoes"
+  ],
+  "leaves": [
+   141
+  ],
+  "what": "'Very little trade excepting in Potatoes' at Skidegate, Sept 1823 (141)."
+ },
+ {
+  "type": "goods",
+  "key": "rum",
+  "forms": [
+   "Rum"
+  ],
+  "leaves": [
+   147,
+   159,
+   160,
+   162
+  ],
+  "what": "Doubtful 'two Rum' in a purchase at Tumgass (147); a canoe brings 'a Breaker of Rum' to the Henegar Indians, which the writer expects will keep them away two more days (159); 'a Stone skin of 2 Rum' (160); a breaker of rum given to Necoot at parting (162)."
+ },
+ {
+  "type": "goods",
+  "key": "cartridge-box",
+  "forms": [
+   "cartridge Box"
+  ],
+  "leaves": [
+   143
+  ],
+  "what": "Nine black skins bought at Shebasters 'all they have @ 3 fms & a cartridge Box' (143)."
+ },
+ {
+  "type": "goods",
+  "key": "cloth-fathoms",
+  "forms": [
+   "3 fms & a cartridge"
+  ],
+  "leaves": [
+   143
+  ],
+  "what": "Price of the black skins at Shebasters, Oct 1823: '3 fms' (fathoms, presumably of cloth) and a cartridge box (143)."
+ },
+ {
+  "type": "goods",
+  "key": "cargo",
+  "forms": [
+   "part of his cargo"
+  ],
+  "leaves": [
+   142
+  ],
+  "what": "The Rob Roy takes part of the Lascar's cargo at Tumgass, Sept 1823 (142)."
+ },
+ {
+  "type": "goods",
+  "key": "wood",
+  "forms": [
+   "with wood",
+   "about wood"
+  ],
+  "leaves": [
+   145,
+   148
+  ],
+  "what": "The boat capsizes coming from shore loaded with wood at Henegar (145); a row with the crew 'about wood' (148)."
+ },
+ {
+  "type": "goods",
+  "key": "spars",
+  "forms": [
+   "Spars"
+  ],
+  "leaves": [
+   148
+  ],
+  "what": "The third officer is away three days in the boat after spars, Tumgass, Jan 1824 (148)."
+ }
+]

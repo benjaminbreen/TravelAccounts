@@ -1,0 +1,51 @@
+{
+  "leaf": 16,
+  "kind": "sea-log",
+  "running_head": "Rob Roy to the N West Coast",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "Sunday Sept 16. 1821",
+      "date_iso": "1821-09-16",
+      "place_ms": "",
+      "courses": ["S E by E[?]", "W S W", "W by S", "W S W"],
+      "winds": ["S S W", "South"],
+      "margin": "98",
+      "text": "This 24 hours Commences _Cool Weather_ and\na fresh breese from the S S West\nat 8 P M Tacked Ship to the Westward\nAt 10 A m Set the Royals\nEnds Moderate & hot\n32 ds Out Lat obs 4 02 [blot] N",
+      "lat_ms": "Lat obs 4 02 N",
+      "lon_ms": "",
+      "lat": 4.033,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Monday Sept 17 1821",
+      "date_iso": "1821-09-17",
+      "place_ms": "",
+      "courses": ["W by S 1/2 S[?]", "West", "W by S"],
+      "winds": ["South", "S S W"],
+      "margin": "96",
+      "text": "Commences with Gentle breeses from the\nSouthward all drawing sail out on the wind\nAt 1 A m Took in the Royals\nAt day light set the Royals\nEnds pleasant & Cool\n33 ds Out Lat Obs 3.25 N",
+      "lat_ms": "Lat Obs 3.25 N",
+      "lon_ms": "",
+      "lat": 3.417,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Tuesday Sept 18 1821",
+      "date_iso": "1821-09-18",
+      "place_ms": "",
+      "courses": ["W 1/2 S", "W by S", "~~West~~ S E", "S E", "S W 1/2 S[?]"],
+      "winds": [],
+      "margin": "93",
+      "text": "This 24 hours Commences Light breeses\nfrom the Southward\nAt Midnight Tacked Ship to the S E\nMiddle part ^ and a head sea\nEnds pleasant & hot\n34 ds Out Lat Obs 3,00 N",
+      "lat_ms": "Lat Obs 3,00 N",
+      "lon_ms": "",
+      "lat": 3.0,
+      "lon": null
+    }
+  ],
+  "uncertain": "Sept 16 latitude has an ink blot over it; read as 4 02, with a small figure (3?) written beneath. Year of the Monday heading could be read 1820 but is 1821 by sequence. The numbers 98, 96, 93 are in pencil in the Courses column at the foot of each day (probably distance run). First course on Sept 16 and the half-point courses are doubtful. In the Sept 18 entry a caret after 'Middle part' has no visible insertion.",
+  "summary": "Rob Roy outward bound in the Atlantic just north of the equator, 32 to 34 days out, working to the westward and then tacking south-east against light southerly winds. Latitude falls from 4.02 N to 3.00 N."
+}

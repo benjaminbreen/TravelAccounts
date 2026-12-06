@@ -1,0 +1,65 @@
+{
+  "leaf": 215,
+  "kind": "sea-log",
+  "running_head": "Lascar from Canton",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "",
+      "date_iso": "1825-05-28",
+      "place_ms": "",
+      "courses": [],
+      "winds": [],
+      "margin": "",
+      "text": "Begins light breezes from the S W & cloudy\nat 6 PM wind hauld to the South\nlatter part the same & cloudy weather\nDis 84. Miles Course N W Obs Latt 21.14 S\nVar 1¼ points West Long DR 13.15",
+      "lat_ms": "Obs Latt 21.14 S",
+      "lon_ms": "Long DR 13.15",
+      "lat": -21.233,
+      "lon": -13.25
+    },
+    {
+      "continued": false,
+      "date_ms": "Sunday May 29th",
+      "date_iso": "1825-05-29",
+      "place_ms": "",
+      "courses": [],
+      "winds": [],
+      "margin": "",
+      "text": "Light winds from the[?] S S E & cloudy[?]\nall sail out to the Westward\nDuring the night pleasant latter part the same\nDis 95 Miles Course W [illegible] N Obs Latt 21.26\nVar 1½[?] West 14 56",
+      "lat_ms": "Obs Latt 21.26",
+      "lon_ms": "14 56",
+      "lat": -21.433,
+      "lon": -14.933
+    },
+    {
+      "continued": false,
+      "date_ms": "Monday 30th",
+      "date_iso": "1825-05-30",
+      "place_ms": "",
+      "courses": [],
+      "winds": [],
+      "margin": "",
+      "text": "Moderate from the E [illegible] & clear[?] all sail out\nDuring the night clear weather[?] At 4 AM\nwind hauld[?] North in [illegible] [illegible] & braced[?] up on\na wind latter part cloudy [illegible]\nCourse W by N [illegible] 21.35 S\nDis 91 Miles Long[?] 16 33 West",
+      "lat_ms": "21.35 S",
+      "lon_ms": "16 33 West",
+      "lat": -21.583,
+      "lon": -16.55
+    },
+    {
+      "continued": false,
+      "date_ms": "Tuesday 31st May",
+      "date_iso": "1825-05-31",
+      "place_ms": "",
+      "courses": [],
+      "winds": [],
+      "margin": "",
+      "text": "Moderate breezes from the North & pleasant\nweather first part & During the night the wind\nlight & baffling latter part calm & ends the\nsame a small whale came along side\nDis 50 Miles Obs Latt 21.42\non all tacks Long 17.07",
+      "lat_ms": "Obs Latt 21.42",
+      "lon_ms": "Long 17.07",
+      "lat": -21.7,
+      "lon": -17.117
+    }
+  ],
+  "uncertain": "The first entry has no date heading; it follows Friday 27 May, so it is taken as Saturday 28 May. This is the worst-stained page of the group: water stain and mould cover most of the Sunday and Monday entries. The Monday heading is nearly gone ('Monday 30th' read from traces and sequence). In the Monday entry the wind direction after 'E', two words after 'North in', and the label before the latitude are lost. Sunday's course is 'W' and 'N' with a washed-out middle (W by N or W N W). The last digit of Tuesday's latitude (21.42) is cramped. Longitudes without W are taken as west.",
+  "summary": "The Lascar continues west along about 21.5 S in the South Atlantic, 28-31 May 1825, in light and baffling winds, making 50 to 95 miles a day, from longitude 13.15 to 17.07 W. On the 31st a small whale comes alongside."
+}

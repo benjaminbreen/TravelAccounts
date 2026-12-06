@@ -1,0 +1,98 @@
+{
+  "leaf": 131,
+  "kind": "journal",
+  "running_head": "1823 Journal on board the Ship Mentor",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "Ap 27",
+      "date_iso": "1823-04-27",
+      "place_ms": "Henegar",
+      "text": "& three rocks high out of water the afternoon beating up to\nthe Harbour the Brig to Leaward at sun down at the mouth\nof the passage when ~~the~~ observing the Brig bear away (she being\non the Western shore) we also did the same and came to anchor\nto the Westd of the Bluff of entrance in 14 fms good bottom\nwhere the Brig also anchored, for particulars see chart\nends calm",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "28 & 9",
+      "date_iso": "1823-04-28",
+      "place_ms": "Henegar",
+      "text": "28 nothing doing 29 Begins with fresh brezes from the S W\n& cloudy At 12 PM[?] hove up the Anchor & run up to the\nHarbour of Henegar with the Brig. some trade to day in fur\nends fresh brezes from the S.W.",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "30",
+      "date_iso": "1823-04-30",
+      "place_ms": "Henegar",
+      "text": "Commences with fresh brezes from the S E with fog & rain\nwhich continues through the day no trade on board the Ship",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "May 1th",
+      "date_iso": "1823-05-01",
+      "place_ms": "Henegar",
+      "text": "Begins with a thick S E storm ~~[illegible]~~ of rain & fresh brezes\n& ends the same some trade on board the vessels",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "to 5",
+      "date_iso": "1823-05-02",
+      "place_ms": "Henegar",
+      "text": "2d Continual heavy rain all day & fresh brezes from\nthe SE to the 5 clear & cool winds from the N.E but litle trade\non board the vessels. our passenger Coywett left us the 3d & his wife\nthe next day",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "6th",
+      "date_iso": "1823-05-06",
+      "place_ms": "Henegar",
+      "text": "At 5 AM this morning commenced smoaking ~~of~~ the Ship\nwith 4 potts of charcoal at 9 PM[?] took off the Hatches as this I\nhope has effectually destroyed them the Powder we veerd astern\nin the Long Boat & at night about an hour after opening the\nhatches in stowing it away I jumped down into the magazine\n& worked about a quarter of an hour & in coming up as soon as\nI took the fresh air I almost fainted & felt such a sensation at\n^across^ my breast that I could not speak however I soon got over it\n& all this[?] but a terrible head ache in the morning",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "7",
+      "date_iso": "1823-05-07",
+      "place_ms": "Henegar",
+      "text": "During the day light & variable winds with a pretty steady\nrain no trade on board the ship & very little on board the\nbrig ends calm & cloudy",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "8",
+      "date_iso": "1823-05-08",
+      "place_ms": "Henegar",
+      "margin": "Owhyhee[?]",
+      "text": "Commences with light winds from the N W in the morning I went\non board the Brig Owhyhee. Capt Grimes to see fair play. at 9 both\nvessels got under way the Ship bound to _Cake_ a place a little to\nthe North of Pt St Albans & the Brig to Coo You after clearing\nthe Harbour took the Wind from S.E. & ~~[illegible]~~ both vessels beat out\nof the Sound ~~at~~ latter part of the afternoon light winds & calm\nmaking ~~but~~ ^so^ little progress that at 8 PM both vessels were to the\nSouth of Warrin Isld ~~still~~ ends light brezes from the N W",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "The margin word beside the 8th looks like 'Owhyhee' but the first letters are unclear. In the 6th, 'at 9 PM' could be AM, and '& all this' is doubtful. 'Coywett' (the passenger) is read letter by letter with some doubt on the middle letters. Two struck words are unreadable.",
+  "summary": "The Mentor and the brig Owhyhee anchor at the entrance to Henegar on April 27, 1823 and move up to the harbour on the 29th; trade is slight in stormy weather. The passenger Coywett and his wife leave on May 3 and 4, the ship is smoked with charcoal on the 6th, and on the 8th both vessels sail, the ship for Cake and the brig for Coo You."
+}

@@ -1,0 +1,86 @@
+{
+  "leaf": 120,
+  "kind": "journal",
+  "running_head": "of North West America AD 1823.",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "Feby 12th",
+      "date_iso": "1823-02-12",
+      "place_ms": "Tumgarse",
+      "text": "Begins with heavy breezes from the N E and cloudy\nwhich continues through the day at night heavy squalls\nfrom the N E and pretty clear. to day the Carpenter went\nashore & in making a fire set the Woods afire and it is\nrunning up the Mountain pretty rapidly 1 Prime",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "13",
+      "date_iso": "1823-02-13",
+      "place_ms": "Tumgarse",
+      "text": "During the night heavy breezes from N E to East in\nsqualls at eleven at night Struck adrift & brought up\nwith the Small Chain Anchor after drifting a considerable\ndistance during the day the wind not steady enough to\nattempt to get under way a few Indians came over & sold\nsome furs &c &c[?] 1 [illegible] One Prime. this day brought too with the hemp\ncable for the first time",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "14th",
+      "date_iso": "1823-02-14",
+      "place_ms": "Tumgarse",
+      "text": "Morning commences with very heavy squalls from the N.E.\n~~with~~ & thick snow which continues the forenoon but the Best\nanchor down do not drift Afternoon the wind more to the Sothd\nwith rain in squalls ends more moderate.",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "15th",
+      "date_iso": "1823-02-15",
+      "place_ms": "Tumgarse",
+      "text": "During the day fresh breezes from the S E & a very thick fog\nand rain no Indians on board but one our passenger a\nStickene fellow who is going a cruise with us & has 5 Skins\nends foggy and calm",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "16th",
+      "date_iso": "1823-02-16",
+      "place_ms": "Tumgarse",
+      "text": "Morning calm which continues the forenoon with rain\nafternoon latter part heavy squalls from the E. to. S E with heavy rain\na number of natives on board & some trade (6 Blacks) in Rice molss[?]\n& Rum as a Smokets[?] Tinker[?] de-tio[?] is dead and they are going to have\na blow out ends very heavy squalls from S E with fog & rain",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "17th",
+      "date_iso": "1823-02-17",
+      "place_ms": "Tumgarse",
+      "text": "Morning commences with light breezes from the N W\n& cloudy at 12 OC hove up and proceeded out of the\nHarbour at 2 oc abreast of Point Percy fresh breezes from\nthe N W ^which continues^ during the after noon at 4 Saw two Sail a brig\n& Ship to the Westd supposed to be the S & F and appear\nto be from Kigarnee at 7 oc a little to the Sd & Westd of\nCape Murry & the Ship ^& Brig^ under the Cape ends moderate\nbreezes from N W.",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "18th",
+      "date_iso": "1823-02-18",
+      "place_ms": "Kigarnee",
+      "text": "At 12 OC under Neacoon hill tacked ship to the North at day\nlight ~~under~~ off Cape Murry with the Wind S E bore away for\nKigarnee & set lower Top Mast & Top Gallant Stearing sails the\nShip in Sight at the entrance of Clarences Straits\nat about 6 oc she bore away I Suppose for Tumgarse. at\n2 oc Foggy & light rain ~~Cape~~ Came to Anchor in\n~~Kigarnee~~ Tattes Key[?] a number of natives on board but no\ntrade too much soft soap",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "13th: after 'sold some furs' two or three short marks and a word before 'One Prime' could not be read with confidence. 16th: 'Rice molss' (molasses, abbreviated) doubtful; the phrase 'a Smokets Tinker de-tio is dead' is doubtful in every word after 'a' (it names the person whose death occasions the feast; 'Smokets' may be the trade word for chief). 17th: 'the S & F' are initials as written (presumably Sultan and Fredrick). 18th: 'Neacoon hill' matches the spelling on leaf 113; the place she 'bore away' for reads 'Tumgarse' but is cramped; the harbour name after the struck 'Kigarnee' reads 'Tattes Key' or 'Tatter Key' and is doubtful; margin place 'Kigarnee' has a possible extra letter before the final 'ee'. '1 Prime' / 'One Prime' at the ends of entries are tallies of skins bought.",
+  "summary": "Tumgarse, 12 to 17 February 1823: gales, snow and rain; the carpenter sets the woods on fire; the brig drags on the 13th and rides to the hemp cable for the first time; six black skins traded on the 16th for rice, molasses and rum ahead of a funeral feast. On the 17th the Rob Roy leaves the harbour, passes Point Percy, sights a brig and ship (the S & F) near Cape Murry, and on the 18th anchors at Kigarnee (Tattes Key), with natives on board but no trade."
+}

@@ -1,0 +1,65 @@
+{
+  "leaf": 181,
+  "kind": "sea-log",
+  "running_head": "Ship Mentor",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "Friday Decr 31th 1824 North Pacific",
+      "date_iso": "1824-12-31",
+      "place_ms": "North Pacific",
+      "courses": [],
+      "winds": [],
+      "margin": "",
+      "text": "Begins moderate & clear wind a E N E and a smooth\nsea latter part squally with rain - a litter of 10[?] Pigs\nVar 1 point East\nDis 142 Miles\nObs Latt 19.01' N\nLongd by Accoun 161.49 East",
+      "lat_ms": "Obs Latt 19.01' N",
+      "lon_ms": "Longd by Accoun 161.49 East",
+      "lat": 19.017,
+      "lon": 161.817
+    },
+    {
+      "continued": false,
+      "date_ms": "January 1th 1825",
+      "date_iso": "1825-01-01",
+      "place_ms": "North Pacific",
+      "courses": [],
+      "winds": [],
+      "margin": "",
+      "text": "The new year commences cloudy & fresh breeses from the\nEast. all sail out and nothing doing except in the dieting\nline\n168\nLatt by Obsd 19.02 N\nLongitude by accoun. 158.51 East",
+      "lat_ms": "Latt by Obsd 19.02 N",
+      "lon_ms": "Longitude by accoun. 158.51 East",
+      "lat": 19.033,
+      "lon": 158.85
+    },
+    {
+      "continued": false,
+      "date_ms": "January 2d 1825",
+      "date_iso": "1825-01-02",
+      "place_ms": "North Pacific",
+      "courses": [],
+      "winds": [],
+      "margin": "",
+      "text": "Begins fresh breeses from E S E & cloudy all sail out\n& nothing new the Long set down to day is taken from James Hunnewell Esq\nas I made a mistake as if you look back one leaf you will see. ie if you please\nlatter part moderate -\n146\nObs Latt 18.37 North\nLongd 154. 22 East",
+      "lat_ms": "Obs Latt 18.37 North",
+      "lon_ms": "Longd 154. 22 East",
+      "lat": 18.617,
+      "lon": 154.367
+    },
+    {
+      "continued": false,
+      "date_ms": "Jany 3d 1825",
+      "date_iso": "1825-01-03",
+      "place_ms": "North Pacific",
+      "courses": [],
+      "winds": [],
+      "margin": "",
+      "text": "Begins Pleasant & Clear with moderate breeses from\nthe East. middle part cloudy.\n104\nObsd Latt 18. 26 N\nLongd 152 32 East",
+      "lat_ms": "Obsd Latt 18. 26 N",
+      "lon_ms": "Longd 152 32 East",
+      "lat": 18.433,
+      "lon": 152.533
+    }
+  ],
+  "uncertain": "No ruled course/wind columns. 'North Pacific' is written at the end of the first date line. The number of pigs in the litter is doubtful (10, possibly 19, with a small mark below). The bare numbers 168, 146 and 104 at the left are the day's distances. 'dieting line' on 1 January fairly sure. Jan 2: 'James Hunnewell Esq' is clear; 'ie if you please' at the line end is cramped. Jan 3 longitude: the final digits of 152 and 32 are written over heavily; the latitude minutes 26 also show overwriting.",
+  "summary": "Ship Mentor in the North Pacific, 31 December 1824 to 3 January 1825, running west from 161.8 E to 152.5 E in about 18.5-19 N. A litter of pigs is born; the writer says the longitude of 2 January is taken from James Hunnewell Esq because of his own earlier mistake."
+}

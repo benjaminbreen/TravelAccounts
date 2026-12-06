@@ -1,0 +1,47 @@
+---
+import Base from "../layouts/Base.astro";
+import { allMeta } from "../lib/texts";
+import { SITE_NAME, SITE_TAGLINE } from "../config";
+const accounts = allMeta();
+---
+<Base nav="accounts">
+  <section class="wrap hero">
+    <div>
+      <span class="label">Editions of manuscript travel accounts</span>
+      <h1>{SITE_NAME}</h1>
+      <p class="lede">Journals, logs and relations of voyages from the sixteenth to the nineteenth century that have never been printed or translated. Each is transcribed in full from the manuscript, shown beside its page images, annotated and mapped.</p>
+    </div>
+  </section>
+  <section class="wrap list">
+    <div class="list-head"><span class="label">Accounts</span><span class="label">{String(accounts.length).padStart(2, "0")}</span></div>
+    {accounts.map((m, i) => (
+      <a class="acct-row" href={`/${m.slug}`}>
+        <span class="num mono">{String(i + 1).padStart(2, "0")}</span>
+        <div class="body">
+          <h2>{m.title}</h2>
+          <p class="meta">{m.keeper} · {m.dates} · {m.repository}, {m.shelfmark}</p>
+          <p class="sum">{m.summary}</p>
+          <p class="facts">{m.leaves} leaves · {m.language}{m.status ? ` · ${m.status}` : ""}</p>
+        </div>
+        <img src={`/scans/${m.slug}/${String(m.cover).padStart(4, "0")}-t.webp`} alt="" width="180" loading="lazy" />
+      </a>
+    ))}
+  </section>
+</Base>
+<style>
+  .hero { padding-block: clamp(48px, 9vw, 120px) clamp(36px, 6vw, 72px); }
+  .hero h1 { font-size: clamp(3rem, 9vw, 6.4rem); line-height: 0.95; margin-top: 18px; letter-spacing: -0.03em; }
+  .hero h1::after { content: ""; display: block; width: 72px; height: 2px; background: var(--accent); margin-top: 28px; }
+  .lede { margin-top: 26px; max-width: 58ch; font: 400 1.32rem/1.5 var(--f-serif); color: var(--ink-2); }
+  .list-head { display: flex; justify-content: space-between; border-top: 1px solid var(--ink); padding-top: 10px; }
+  .acct-row { display: grid; grid-template-columns: 56px 1fr 180px; gap: 24px; padding-block: 32px; border-bottom: 1px solid var(--rule); align-items: start; }
+  .acct-row:hover { color: inherit; }
+  .acct-row:hover h2 { color: var(--accent); }
+  .num { color: var(--ink-3); font-size: 13px; padding-top: 10px; }
+  .acct-row h2 { font-size: clamp(1.6rem, 3vw, 2.3rem); line-height: 1.1; max-width: 26ch; }
+  .meta { margin-top: 10px; font-size: 13.5px; color: var(--ink-2); }
+  .sum { margin-top: 14px; max-width: 64ch; font: 400 1.1rem/1.55 var(--f-serif); color: var(--ink-2); }
+  .facts { margin-top: 14px; font-size: 12.5px; color: var(--ink-3); }
+  .acct-row img { border: 1px solid var(--rule); box-shadow: var(--shadow); transform: rotate(1.2deg); }
+  @media (max-width: 720px) { .acct-row { grid-template-columns: 1fr; } .num { display: none; } .acct-row img { width: 140px; } }
+</style>

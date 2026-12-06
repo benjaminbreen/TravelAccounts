@@ -1,0 +1,49 @@
+[
+ {
+  "first": "is",
+  "second": "his",
+  "correct": "[t]his",
+  "verdict": "equivalent",
+  "note": "first letter lost in the gutter; only the bracket placement differs"
+ },
+ {
+  "first": "kinds",
+  "second": "kind",
+  "correct": "kinds",
+  "verdict": "first"
+ },
+ {
+  "first": "they",
+  "second": "the",
+  "correct": "they",
+  "verdict": "first"
+ },
+ {
+  "first": "come re",
+  "second": "came ew",
+  "correct": "come [h]ere",
+  "verdict": "first",
+  "note": "a and o are not distinguishable in this word; the last word is 'here' with the h partly in the gutter"
+ },
+ {
+  "first": "n",
+  "second": "on",
+  "correct": "on",
+  "verdict": "equivalent",
+  "note": "'on' is fully visible; only the bracket differs"
+ },
+ {
+  "first": "deminishing",
+  "second": "diminishing",
+  "correct": "deminishing",
+  "verdict": "first",
+  "note": "three i-dots only"
+ },
+ {
+  "first": "in",
+  "second": "of",
+  "correct": "in[?]",
+  "verdict": "unreadable",
+  "note": "an f-like descender and an i-dot are both present; one of 'of' / 'in' is written over the other"
+ }
+]

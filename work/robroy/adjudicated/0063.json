@@ -1,0 +1,72 @@
+[
+ {
+  "first": "reefd",
+  "second": "reef d",
+  "correct": "reefd",
+  "verdict": "equivalent",
+  "note": "superscript d"
+ },
+ {
+  "first": "reefd",
+  "second": "reef d",
+  "correct": "reefd",
+  "verdict": "equivalent",
+  "note": "superscript d"
+ },
+ {
+  "first": "reefd",
+  "second": "reef d",
+  "correct": "reefd",
+  "verdict": "equivalent",
+  "note": "superscript d"
+ },
+ {
+  "first": "½",
+  "second": "1/2",
+  "correct": "½",
+  "verdict": "equivalent",
+  "note": "fraction notation"
+ },
+ {
+  "first": "reefd",
+  "second": "reef d",
+  "correct": "reefd",
+  "verdict": "equivalent",
+  "note": "superscript d"
+ },
+ {
+  "first": "",
+  "second": "d",
+  "correct": "reefd",
+  "verdict": "second",
+  "note": "superscript d present after reef"
+ },
+ {
+  "first": "Reefd",
+  "second": "Reef d",
+  "correct": "Reefd",
+  "verdict": "equivalent",
+  "note": "superscript d"
+ },
+ {
+  "first": "½",
+  "second": "1/2",
+  "correct": "½",
+  "verdict": "equivalent",
+  "note": "fraction notation"
+ },
+ {
+  "first": "reefd",
+  "second": "reef d",
+  "correct": "reefd",
+  "verdict": "equivalent",
+  "note": "superscript d"
+ },
+ {
+  "first": "reefd",
+  "second": "reef d",
+  "correct": "reefd",
+  "verdict": "equivalent",
+  "note": "superscript d"
+ }
+]

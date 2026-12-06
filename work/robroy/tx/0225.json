@@ -1,0 +1,65 @@
+{
+  "leaf": 225,
+  "kind": "sea-log",
+  "running_head": "Homeward Passage of Brig Lascar",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "Wednesday 3 Aug 1825",
+      "date_iso": "1825-08-03",
+      "place_ms": "",
+      "courses": [],
+      "winds": [],
+      "margin": "",
+      "text": "Commences strong breezes from the N.E.\n& cloudy with showers of rain\nAt 11 P M double reef Trysail & furl T.G. Sails\n11 A M set them again [illegible] [illegible] & cloudy\nDis 185 Course N W by N Obs Latt 13.47\nLong D R 42.24",
+      "lat_ms": "Obs Latt 13.47",
+      "lon_ms": "Long D R 42.24",
+      "lat": 13.7833,
+      "lon": -42.4
+    },
+    {
+      "continued": false,
+      "date_ms": "4 Aug",
+      "date_iso": "1825-08-04",
+      "place_ms": "",
+      "courses": [],
+      "winds": [],
+      "margin": "",
+      "text": "Continuance[?] of strong[?] breezes[?] & cloudy squally\nweather – [illegible]\nAt 10 A M [illegible] Main[?] Top Sail [illegible] & conseq-\n-uently the [illegible] the rain[?]\nCourse N W [illegible] Obs Latt 15.47\nNB ~~not~~ ^not^ seen[?] [illegible]\na course[?] [illegible] N W by[?] N nearly[?] Long 45.00 W",
+      "lat_ms": "Obs Latt 15.47",
+      "lon_ms": "Long 45.00 W",
+      "lat": 15.7833,
+      "lon": -45.0
+    },
+    {
+      "continued": false,
+      "date_ms": "5 Aug",
+      "date_iso": "1825-08-05",
+      "place_ms": "",
+      "courses": [],
+      "winds": [],
+      "margin": "",
+      "text": "Fresh gales from N E [illegible] squally weather\nnight cloudy & some lightning\nAt 10 A M ~~f~~ saw a sail which bore down for us\nset F T M Steeringsail & Royal[?] the stranger then kept off\nto the South^d^ – we thought time[?] the Gaff Topsail\nDis pr Log 217 Miles\nCourse N W by N Obs Latt 18.13\nLong D R 47.32",
+      "lat_ms": "Obs Latt 18.13",
+      "lon_ms": "Long D R 47.32",
+      "lat": 18.2167,
+      "lon": -47.5333
+    },
+    {
+      "continued": false,
+      "date_ms": "6 Aug",
+      "date_iso": "1825-08-06",
+      "place_ms": "",
+      "courses": [],
+      "winds": [],
+      "margin": "",
+      "text": "Continuance of a fresh gale from the N E\n& flying clouds\nAt 9 A M handed T. G. Sails\nends fresh breezes & clear\nDis 217.2 Miles pr Log Obs Latt 20.39 N\nD R Long 50.12\n[small sum written sideways at foot, not legible: three lines of figures ending 216[?]]",
+      "lat_ms": "Obs Latt 20.39 N",
+      "lon_ms": "D R Long 50.12",
+      "lat": 20.65,
+      "lon": -50.2
+    }
+  ],
+  "uncertain": "A large brown and grey stain (offset from a pressed leaf or plant) covers the centre of the page and most of the 4 Aug entry and parts of 3 and 5 Aug; several phrases there cannot be read. No ruled H/K/F columns on this page: prose daily entries. Longitudes carry no hemisphere letter except 4 Aug (W); west assumed for the others. The longitude minutes on 5 Aug (32) have the last digit written small and raised. 'we thought time the Gaff Topsail' on 5 Aug is doubtful. The 4 Aug NB note is written small and is mostly lost in the stain.",
+  "summary": "Brig Lascar homeward bound in the North Atlantic trades, 3-6 August 1825, running N W by N in strong N E breezes from about 13.47 N 42.24 W to 20.39 N 50.12 W. On 5 August a sail bore down on them and then kept off to the southward."
+}

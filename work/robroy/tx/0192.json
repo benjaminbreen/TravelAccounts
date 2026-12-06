@@ -1,0 +1,65 @@
+{
+  "leaf": 192,
+  "kind": "sea-log",
+  "running_head": "to Rio de Janeiro Jas Harris Master 1825",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "Thursday 10th March 1825",
+      "date_iso": "1825-03-10",
+      "place_ms": "China Sea",
+      "courses": [],
+      "winds": [],
+      "margin": "",
+      "text": "Commences light winds from East & Clear warm weather Sun down\ninclining to Calm. latter part moderate from the N E & passing clouds\n- won a Beaver hat of Capt H - passenger appears to be contented.\nDis 80 Miles Latt by Obs 16.10 North\nCourse South Long by Acp 114.35 East",
+      "lat_ms": "Latt by Obs 16.10 North",
+      "lon_ms": "Long by Acp 114.35 East",
+      "lat": 16.167,
+      "lon": 114.583
+    },
+    {
+      "continued": false,
+      "date_ms": "Friday 11th March",
+      "date_iso": "1825-03-11",
+      "place_ms": "China Sea",
+      "courses": [],
+      "winds": [],
+      "margin": "",
+      "text": "Begins moderate breezes from the N.E & clear warm weather\nat 1 P M struck Soundings on the Macclesfield Bank 40 fathom\nCoral Rock at 6 Sounded again 45 fms sand & Shells. middle part\nmore moderate the vessel making but little head way ends the Same\nDistance 102 Latt Observation 14.49 N\nCourse S.W. 1/2 S Long by acp 113 21 E",
+      "lat_ms": "Latt Observation 14.49 N",
+      "lon_ms": "Long by acp 113 21 E",
+      "lat": 14.817,
+      "lon": 113.35
+    },
+    {
+      "continued": false,
+      "date_ms": "Saturday 12 March",
+      "date_iso": "1825-03-12",
+      "place_ms": "China Sea",
+      "courses": [],
+      "winds": [],
+      "margin": "",
+      "text": "This 24 hours. light breezes from the E N E & clear warm weather\nwith a very smooth sea all sail out fore & aft\na strong westerly currant } dis ~~77~~ ^85^ M Latt by acp 13.44\nhas set us a degree to the West } C S W 1/2 S Long by Obs 112 13.00",
+      "lat_ms": "Latt by acp 13.44",
+      "lon_ms": "Long by Obs 112 13.00",
+      "lat": 13.733,
+      "lon": 112.217
+    },
+    {
+      "continued": false,
+      "date_ms": "Sunday 13 Mch",
+      "date_iso": "1825-03-13",
+      "place_ms": "China Sea",
+      "courses": [],
+      "winds": [],
+      "margin": "",
+      "text": "Moderate from the N E & clear all sail out\na little cooler than a few days past\nlatter part breeze freshens a little\nCourse S. W. 1/2 S Latt by Obs 12 23 N\nLong by Observation 111. 33 00",
+      "lat_ms": "Latt by Obs 12 23 N",
+      "lon_ms": "Long by Observation 111. 33 00",
+      "lat": 12.383,
+      "lon": 111.55
+    }
+  ],
+  "uncertain": "No ruled columns; prose day entries. The running head continues the facing page's and names the master, 'Jas Harris'. Mar 10: distance reads 80 ('Dis 80 Miles'), faint. 'Macclesfield' has an extra minim or two in the first syllable as written. Mar 12: the distance 77 is corrected to 85 written above; the latitude has a stroke before it (possibly a cancelled digit) and reads 13.44; in the longitude the third digit is heavily overwritten and is taken as 112 (could be 111 or 113). A large ink smear crosses the Friday heading.",
+  "summary": "Brig Lascar, Jas Harris master, standing south-west through the China Sea, 10 to 13 March 1825, in light north-east and easterly winds. On the 11th she strikes soundings on the Macclesfield Bank (40 fathoms coral rock, then 45 sand and shells); a strong westerly current sets her a degree west. The writer wins a beaver hat from Capt H."
+}

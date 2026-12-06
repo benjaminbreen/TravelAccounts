@@ -1,0 +1,31 @@
+---
+import Base from "../layouts/Base.astro";
+import { SITE_NAME } from "../config";
+---
+<Base title="About" nav="about">
+  <header class="wrap page-head"><span class="label">{SITE_NAME}</span><h1>About</h1></header>
+  <div class="wrap narrow body">
+    <article class="prose">
+      <p>{SITE_NAME} publishes travel accounts that survive only in manuscript: ships' journals, traders' logs, diaries and relations of voyages written between the sixteenth and nineteenth centuries that have not been printed, or not translated into English. Each account is given in full, leaf by leaf, beside images of the manuscript.</p>
+      <h2 id="what">What each edition contains</h2>
+      <ul>
+        <li>A transcription of every leaf, with the page image beside it and a link to the same page at the holding institution or the Internet Archive.</li>
+        <li>An English translation where the original is in another language.</li>
+        <li>An introduction on the manuscript, its writer, the voyage and its setting, with citations.</li>
+        <li>Notes on the people, peoples, vessels and places named, gathered in an index.</li>
+        <li>Maps drawn from the positions and places recorded in the text.</li>
+      </ul>
+      <h2 id="method">Method</h2>
+      <p>Transcriptions are diplomatic. Spelling, capitals, punctuation and abbreviations stand as written, and the line breaks of the manuscript are kept (a button on each page runs the lines together for easier reading). Words struck out by the writer are shown struck out; words added above the line are set between ⸌ and ⸍. Everything supplied by the editor is in square brackets. A small raised question mark follows a word whose reading is doubtful.</p>
+      <p>The first reading of each leaf is made from high-resolution page images by Claude, an AI model made by Anthropic, working a few pages at a time under the editor's direction. A sample of leaves is then read a second time independently, the two readings are compared word by word, and every difference is settled against the image. The share of words that the first reading got wrong in that sample is stated in the introduction to each account. Leaves outside the sample have had one reading only, and names and figures in them should be checked against the image before they are quoted.</p>
+      <p>Notes identify people and places from published scholarship, which is cited. Where an identification is uncertain or was not found, the note says so.</p>
+      <h2 id="corrections">Corrections</h2>
+      <p>Corrections to readings, identifications and notes are welcome, and knowledge held by the communities whose ancestors and homelands appear in these accounts is especially welcome. Write to Benjamin Breen through <a href="https://benjaminpbreen.com">benjaminpbreen.com</a>.</p>
+      <h2 id="rights">Rights</h2>
+      <p>Transcriptions, translations, notes and maps are released under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Page images remain with the institutions that hold the manuscripts and are reproduced from their public scans; each account names its source. Coastlines on the maps are from Natural Earth.</p>
+      <h2 id="name">The name</h2>
+      <p>“{SITE_NAME}” is a working title.</p>
+    </article>
+  </div>
+</Base>
+<style>.body { padding-top: 36px; }</style>

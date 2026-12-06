@@ -1,0 +1,51 @@
+{
+  "leaf": 51,
+  "kind": "sea-log",
+  "running_head": "Brig Rob Roy from Boston",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "Sunday 16 Decr 1821",
+      "date_iso": "1821-12-16",
+      "place_ms": "",
+      "courses": ["N W by W", "N W", "N W by W"],
+      "winds": ["South"],
+      "margin": "151",
+      "text": "Begins with fresh breezes and. Clear hot\nweather\nEnds pleasant and a heavy swell from\nthe Northward our Brig rolls Nobly\nObs Lat 7.24\nLong Obs 127 07\n123 ds out do. x ~~125 46~~",
+      "lat_ms": "Obs Lat 7.24",
+      "lon_ms": "Long Obs 127 07",
+      "lat": 7.4,
+      "lon": -127.1167
+    },
+    {
+      "continued": false,
+      "date_ms": "Monday 17 Decr 1821",
+      "date_iso": "1821-12-17",
+      "place_ms": "",
+      "courses": ["N W by W", "North", "N E", "N W by W"],
+      "winds": ["W N W", "N N W"],
+      "margin": "107",
+      "text": "Commences with a moderate breeze and pleasant\nall sail out\nMidnight Light Variable winds and Cloudy\nAt 1/2 past 12 A m Squally - took in the\nlight sails at day light made sail at 7\nSqually shorten'd Sail\nAt 1/2 past 8 Tack'd Ship to the N W\nthis Squally weather is suppos'd to be the beginning of the\nN E trades Ends Cloudy\n124 Obs Long 8.50 N",
+      "lat_ms": "Obs Long 8.50 N",
+      "lon_ms": "",
+      "lat": 8.8333,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Tuesday 18 Decr 1821",
+      "date_iso": "1821-12-18",
+      "place_ms": "",
+      "courses": ["N W by W", "N W"],
+      "winds": ["N E", "Trades"],
+      "margin": "143[?]",
+      "text": "Begins with light breezes and Cloudy\nAt 2 P M Set the Royals and flying Gib\nAt 7 P M Set F Top M & M T Gall\nSteeringsails\nEnds as usual pleasant never was there a vessel\non a Voyage like this that has so little bad weather as\nthe Rob Roy - hope she may prove as lucky in ~~Getting~~[?]\n~~Affairs~~[?] [flourish, perhaps initials]\nObs Lat 10.17\nLong By my Obs 129[?] 50\n~~Obs 129.40~~[?]",
+      "lat_ms": "Obs Lat 10.17",
+      "lon_ms": "Long By my Obs 129[?] 50",
+      "lat": 10.2833,
+      "lon": -129.8333
+    }
+  ],
+  "uncertain": "Sunday latitude has no hemisphere written; north by the following days. Sunday has two longitude values, 127 07 and a second ('do.') 125 46 that is struck through and marked with a cross. Monday's position line is written 'Obs Long 8.50 N' but is evidently the latitude; recorded as latitude. Tuesday: the words after 'lucky in' are struck through and blotted ('Getting' and 'Affairs' or 'Furs' are guesses), followed by a large flourish that may be initials. Tuesday longitude degrees are overwritten, 129 or 128; a further struck-through figure below reads about 129.40. Pencil notes in the Courses column: 151, 107, and at the foot a faint figure about 143 with another faint pencil word above it that I cannot read. 'Trades' is written large with a flourish across the Courses and Winds columns. The hour 12 at the foot of the H column is circled.",
+  "summary": "Rob Roy 123 to 125 days from Boston in the Pacific north of the line, steering north-west from 7.24 N to 10.17 N, about 127 to 129 W. Squalls on 17 Dec are taken as the start of the north-east trades; the writer remarks on the voyage's good weather."
+}

@@ -1,0 +1,65 @@
+{
+  "leaf": 205,
+  "kind": "sea-log",
+  "running_head": "Lascar homeward Passage",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "24 Ap 1825",
+      "date_iso": "1825-04-24",
+      "place_ms": "",
+      "courses": ["West"],
+      "winds": ["S S W", "S. E"],
+      "margin": "",
+      "text": "Begins 24 Ap 1825 Moderate from\nthe S S W & clear at Midnight wind vierd to\nthe ~~S S E~~ S. E & freshened Caught one Boneto\nbefore Dinner ends Moderate & clear at 10 h[?] (25th)\nObsd Dis of Sun & moon gave Long 44.11 E\nDis 118 Miles Course West Obs Latt 28.24 S\nVar 2 points",
+      "lat_ms": "Obs Latt 28.24 S",
+      "lon_ms": "Long 44.11 E",
+      "lat": -28.4,
+      "lon": 44.183
+    },
+    {
+      "continued": false,
+      "date_ms": "25 Ap",
+      "date_iso": "1825-04-25",
+      "place_ms": "",
+      "courses": ["W 1/2 N"],
+      "winds": ["S E to East", "Calm"],
+      "margin": "",
+      "text": "Continues light winds from S E to East & plesant all\nsail out At midnight Calm & squally appearances\ntook in light sails &c latter part light airs & approaching\nto calm Obsd Latt 29° 06'\nDis 120 Miles Var 2 points West\nCourse W 1/2 N Long 42° 01' E",
+      "lat_ms": "Obsd Latt 29° 06'",
+      "lon_ms": "Long 42° 01' E",
+      "lat": -29.1,
+      "lon": 42.017
+    },
+    {
+      "continued": false,
+      "date_ms": "26 Ap",
+      "date_iso": "1825-04-26",
+      "place_ms": "",
+      "courses": ["W 1/2 N"],
+      "winds": ["S W", "East"],
+      "margin": "",
+      "text": "Commences nearly calm at 6 Moderate breezes from S W\nwhich during the night [blot]uld round to East\nat 4 P M Obsd Dis of Sun & Moon gave Longe 41.35 East\nAt 9 AM passed a large Turtle\nDis 96 - 8[?]\nObs Latt 29.38\nVar 2 1/4 points Course W 1/2 N Longe 40.01",
+      "lat_ms": "Obs Latt 29.38",
+      "lon_ms": "Longe 40.01",
+      "lat": -29.633,
+      "lon": 40.017
+    },
+    {
+      "continued": false,
+      "date_ms": "27 Ap Wednesday",
+      "date_iso": "1825-04-27",
+      "place_ms": "",
+      "courses": [],
+      "winds": ["variable", "S S W"],
+      "margin": "",
+      "text": "Light airs & variable which continues the first part\nAt midnight baffling winds & squally appearances\nsharp lightning in the Westward latter part Moderate\nbreezes from the S S W At 4 P M the Obsd Dis of Sun &\nMoon gave Longe 39.45 Obsd Latt 29.41\nMag Amplitude W 40. 00 N\nTrue[?] 15 03 Longe 38.28 E\n24 57 West\nDis 80",
+      "lat_ms": "Obsd Latt 29.41",
+      "lon_ms": "Longe 38.28 E",
+      "lat": -29.683,
+      "lon": 38.467
+    }
+  ],
+  "uncertain": "Entries on this page are headed by date only, apart from the last. First entry: after 'at 10' a small mark (h?) and '(25th)' in brackets, apparently noting that the lunar observation fell on the 25th by civil reckoning. On the 24th the only longitude given is the lunar one (44.11 E). On the 26th and 27th the 4 PM lunar longitudes (41.35, 39.45) are from the afternoon before; lon uses the noon longitude written in the right-hand column (40.01, 38.28). 26th: ink blot covers the start of 'hauld'; 'Dis 96 - 8' is followed by a dash and a figure of unclear meaning. Latitudes on the 25th-27th have no N/S letter (south assumed). 27th: the word before '15 03' in the amplitude sum is read 'True' but is very small (could be '6 pm').",
+  "summary": "Brig Lascar on the homeward passage, 24-27 April 1825, moving west at 28-30 S from about 44 E to 38.5 E, south of Madagascar toward the African coast. Light and variable winds with calms; one bonito caught, a large turtle passed, lightning to the westward; lunar distances taken and variation found 24.57 West."
+}

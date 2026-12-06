@@ -1,0 +1,79 @@
+{
+  "leaf": 199,
+  "kind": "sea-log",
+  "running_head": "Lascar towards",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "Friday 1st April 1825",
+      "date_iso": "1825-04-01",
+      "place_ms": "Pacific Ocean",
+      "courses": [],
+      "winds": [],
+      "margin": "",
+      "text": "Begins & ends pleasant weather with moderate breezes\nfrom the S. S. E all drawing sail out Course S. W.\nDistance 133 Miles Latt 11.24 S\nLong by Acct 102.11",
+      "lat_ms": "Latt 11.24 S",
+      "lon_ms": "Long by Acct 102.11",
+      "lat": -11.4,
+      "lon": 102.183
+    },
+    {
+      "continued": false,
+      "date_ms": "Saturday 2d April",
+      "date_iso": "1825-04-02",
+      "place_ms": "Pacific Ocean",
+      "courses": [],
+      "winds": [],
+      "margin": "",
+      "text": "Commences moderate from the S. S. E & pleasant all drawing\nsail out to the S. W. latter part Squally with rain the passenger\nlearning english slowly Latt 12.41 S\ndis 122 M[?] S W 1/2 W[?] Long D.R 100.39 East",
+      "lat_ms": "Latt 12.41 S",
+      "lon_ms": "Long D.R 100.39 East",
+      "lat": -12.683,
+      "lon": 100.65
+    },
+    {
+      "continued": false,
+      "date_ms": "Sunday 3 Ap",
+      "date_iso": "1825-04-03",
+      "place_ms": "Pacific Ocean",
+      "courses": [],
+      "winds": [],
+      "margin": "",
+      "text": "These 24 hours commences with fresh breezes with light squalls of\nrain all drawing sail out Wind at S. S. E & cloudy during\nthe night Rainy & thick weather\nDis 165 Miles Obs Latt 14.14[?] Long by D R 98°. 16'. 00\"",
+      "lat_ms": "Obs Latt 14.14[?]",
+      "lon_ms": "Long by D R 98°. 16'. 00\"",
+      "lat": -14.233,
+      "lon": 98.267
+    },
+    {
+      "continued": false,
+      "date_ms": "Monday 4 Ap",
+      "date_iso": "1825-04-04",
+      "place_ms": "Pacific Ocean",
+      "courses": [],
+      "winds": [],
+      "margin": "",
+      "text": "Begins stiff breezes from the S. S. E & cloudy with light squalls of\nrain under a press of sail to the Westward\nCourse W by S Dis 181 Miles Obs Latt 15. 04 S Long D R 95 13 East",
+      "lat_ms": "Obs Latt 15. 04 S",
+      "lon_ms": "Long D R 95 13 East",
+      "lat": -15.067,
+      "lon": 95.217
+    },
+    {
+      "continued": false,
+      "date_ms": "Tuesday 5 Ap 1825",
+      "date_iso": "1825-04-05",
+      "place_ms": "Pacific Ocean",
+      "courses": [],
+      "winds": [],
+      "margin": "",
+      "text": "Commences fresh breezes & clear under a press of sail to the\nWestward latter part squally & thick cloudy weather\nCourse W by S\nVar 1/4 point West Obsd Latt 15° 51' South\nDis 191 Miles Long Dead Reckg 92° 01' East",
+      "lat_ms": "Obsd Latt 15° 51' South",
+      "lon_ms": "Long Dead Reckg 92° 01' East",
+      "lat": -15.85,
+      "lon": 92.017
+    }
+  ],
+  "uncertain": "The page heading reads 'Pacific' left and 'Ocean' right of the first date, although the brig is in the Indian Ocean south-west of Java; copied as written. 1 Apr: no East/West letter after the longitude. 2 Apr: the distance/course line is cramped - '122' is clear, what follows could be 'M S W 1/2 W' or 'S S S W'. 3 Apr: the latitude figures are overwritten and blotted; read 14.14, no N/S letter written; lat value entered as south from context. 4 Apr: latitude '15. 04' has a dot or mark between the point and the 04. Light staining in the middle of the page.",
+  "summary": "Brig Lascar, 1-5 April 1825, running south-west then west by south in the south-east trade from about 11 S 102 E to 16 S 92 E, making 122 to 191 miles a day under a press of sail. On 2 April the writer notes that the passenger is learning English slowly."
+}

@@ -1,0 +1,86 @@
+[
+ {
+  "first": "N E",
+  "second": "NE",
+  "correct": "N E",
+  "verdict": "equivalent",
+  "note": "spacing of compass letters"
+ },
+ {
+  "first": "Ok",
+  "second": "OC",
+  "correct": "OC",
+  "verdict": "second"
+ },
+ {
+  "first": "ballancd",
+  "second": "ballanced",
+  "correct": "ballanced",
+  "verdict": "second",
+  "note": "final d is raised after ballance"
+ },
+ {
+  "first": "Ok",
+  "second": "OC",
+  "correct": "OC",
+  "verdict": "second"
+ },
+ {
+  "first": "",
+  "second": "=",
+  "correct": "=",
+  "verdict": "second"
+ },
+ {
+  "first": "land",
+  "second": "lone",
+  "correct": "lone",
+  "verdict": "second"
+ },
+ {
+  "first": "Eastd",
+  "second": "East",
+  "correct": "Eastd",
+  "verdict": "first",
+  "note": "superscript d after East"
+ },
+ {
+  "first": "Ok",
+  "second": "OC",
+  "correct": "OC",
+  "verdict": "second"
+ },
+ {
+  "first": "Bullworks",
+  "second": "Bullwarks",
+  "correct": "Bullworks",
+  "verdict": "first"
+ },
+ {
+  "first": "it",
+  "second": "",
+  "correct": "",
+  "verdict": "second",
+  "note": "the interlined it stands above support the on the next line, not after side"
+ },
+ {
+  "first": "",
+  "second": "it",
+  "correct": "it",
+  "verdict": "second",
+  "note": "interlined above the line, between support and the"
+ },
+ {
+  "first": "Shires",
+  "second": "Shiers",
+  "correct": "Shiers",
+  "verdict": "second"
+ },
+ {
+  "first": "22",
+  "second": "25",
+  "correct": "22",
+  "verdict": "first",
+  "note": "second figure has a base stroke like the first 2; top is malformed, 25 not excluded"
+ }
+]

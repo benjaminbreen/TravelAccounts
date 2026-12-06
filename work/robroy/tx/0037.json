@@ -1,0 +1,51 @@
+{
+  "leaf": 37,
+  "kind": "sea-log",
+  "running_head": "Rob Roy from Boston (Pacific Ocean)",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "Thursday Nov 22d 1821",
+      "date_iso": "1821-11-22",
+      "place_ms": "",
+      "courses": ["N W by W", "N W", "N W by W", "N W"],
+      "winds": ["E N E"],
+      "margin": "140",
+      "text": "Commences with Pleasant breezes and hazy\nall drawing sail out\nAt 9 P M took in Larbord M T. G. Steeringsail\nAt 3 A M Set the Larbord M T Gallant Steeringsail\nEnds pleasant Obs Lat 32.27\n99 ds out",
+      "lat_ms": "Obs Lat 32.27",
+      "lon_ms": "",
+      "lat": -32.45,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Friday Nov 23d 1821",
+      "date_iso": "1821-11-23",
+      "place_ms": "",
+      "courses": ["N. W"],
+      "winds": ["S. E"],
+      "margin": "163",
+      "text": "Begins pleasant weather and moderate breezes\nall drawing sail out At 6 P M Set the Larbord\nM. T. M Steeringsail and Lower\nAt 9 Took in the F. T. Gallant Sail and T. G.\nSteeringsail\nEnds Moderate & Cloudy\n100 ds from Boston Obs Lat 30.25",
+      "lat_ms": "Obs Lat 30.25",
+      "lon_ms": "",
+      "lat": -30.417,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Saturday Nov 24. 1821",
+      "date_iso": "1821-11-24",
+      "place_ms": "",
+      "courses": ["N W", "N W by W"],
+      "winds": ["S E", "S E by E", "S E"],
+      "margin": "136 Dis",
+      "text": "Begins with light breezes and Cloudy\nall drawing sail out\nAt 8 P M Set the F. T. G. Sail and\nSteeringsail\nSteady breezes through the Night\nEnds Light breezes and cloudy\nObs Lat 28,25\n101 days from Boston",
+      "lat_ms": "Obs Lat 28,25",
+      "lon_ms": "",
+      "lat": -28.417,
+      "lon": null
+    }
+  ],
+  "uncertain": "Column headings H K F at the top left. No hemisphere is written with any latitude on this page; south assumed from the sequence. Pencil margin figures 140, 163 and '136 Dis' are faint. In the 22 Nov entry the hour in 'At 3 A M' could be 5.",
+  "summary": "The Rob Roy runs north-west before the south-east trades in the Pacific, 22-24 November 1821, 99-101 days from Boston, from 32.27 S to 28.25 S, with all drawing sail set and only steeringsail changes to record."
+}

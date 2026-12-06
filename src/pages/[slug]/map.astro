@@ -1,0 +1,123 @@
+---
+import Base from "../../layouts/Base.astro";
+import { slugs, meta, route, fmtDate } from "../../lib/texts";
+import { drawMap } from "../../lib/maps";
+import fs from "node:fs";
+import path from "node:path";
+export function getStaticPaths() { return slugs().filter((s) => route(s).track.length > 0).map((slug) => ({ params: { slug } })); }
+const { slug } = Astro.params;
+const m = meta(slug!);
+const R = route(slug!) as any;
+const cfgPath = path.join(process.cwd(), "texts", slug!, "maps.json");
+const cfg = fs.existsSync(cfgPath) ? JSON.parse(fs.readFileSync(cfgPath, "utf8")) : { maps: [] };
+const maps = cfg.maps.map((s: any) => ({ ...s, svg: drawMap(slug!, R, s) }));
+const itin = (R.itinerary || []) as { d: string; to?: string; stop: string; leaf: number; text: string }[];
+const stopName = Object.fromEntries(R.stops.map((s: any) => [s.id, s]));
+const est = R.track.filter((t: any) => t.est).length;
+---
+<Base title={`Maps · ${m.short}`} slug={slug} sub="map">
+  <header class="wrap page-head">
+    <span class="label">{m.short}</span><h1>Maps</h1>
+    <p class="lede">{cfg.lede}</p>
+  </header>
+  {maps.map((mp: any) => (
+    <section class="wrap mapsec" id={mp.id}>
+      <header><h2>{mp.title}</h2><p>{mp.caption}</p></header>
+      <div class={`mapbox ${mp.kind}`}>
+        <div class="svgwrap" set:html={mp.svg} />
+        {mp.legend && (
+          <ul class="legend">
+            {mp.legend.map((g: any) => <li><span class={`sw v-${g.vessel}`} />{g.label}</li>)}
+            <li><span class="sw stop" />Port or anchorage</li>
+          </ul>
+        )}
+      </div>
+      {mp.kind === "detail" && itin.length > 0 && (
+        <div class="itin">
+          <h3 class="label">Movements on the coast, {fmtDate(itin[0].d)} – {fmtDate(itin[itin.length - 1].d)}</h3>
+          <ol>
+            {itin.map((x) => (
+              <li data-stop={x.stop}><a href={`/${slug}/text/${x.leaf}`}>
+                <time class="mono">{fmtDate(x.d)}</time>
+                <span class="nm">{stopName[x.stop]?.name || (x as any).name || x.stop}</span>
+                <span class="tx">{x.text}</span>
+              </a></li>
+            ))}
+          </ol>
+        </div>
+      )}
+    </section>
+  ))}
+  <section class="wrap narrow method">
+    <h2>How the maps were made</h2>
+    <div class="prose" set:html={cfg.method.replace("{n}", String(R.track.length)).replace("{est}", String(est))} />
+  </section>
+  <div id="tip" class="tip" hidden></div>
+  <script is:inline>
+    const tip = document.getElementById("tip");
+    document.querySelectorAll(".map a").forEach((a) => {
+      a.addEventListener("mouseenter", () => { tip.textContent = a.dataset.tip; tip.hidden = false; });
+      a.addEventListener("mousemove", (e) => { tip.style.left = Math.min(e.clientX + 14, innerWidth - tip.offsetWidth - 8) + "px"; tip.style.top = e.clientY + 16 + "px"; });
+      a.addEventListener("mouseleave", () => { tip.hidden = true; });
+    });
+    const mark = () => {
+      const h = decodeURIComponent(location.hash.slice(1)); if (!h) return;
+      document.querySelectorAll(".map .on").forEach((x) => x.classList.remove("on"));
+      const sel = h.startsWith("stop-") ? `.m-stop[data-stop="${h.slice(5)}"]` : `.m-fix[data-d="${h}"]`;
+      const els = document.querySelectorAll(sel); els.forEach((x) => x.classList.add("on"));
+      if (els[0]) els[0].closest("section").scrollIntoView({ block: "start" });
+    };
+    addEventListener("hashchange", mark); mark();
+    document.querySelectorAll(".itin li").forEach((li) => {
+      const on = (v) => document.querySelectorAll(`.m-stop[data-stop="${li.dataset.stop}"]`).forEach((x) => x.classList.toggle("on", v));
+      li.addEventListener("mouseenter", () => on(true)); li.addEventListener("mouseleave", () => on(false));
+    });
+    document.querySelectorAll(".m-stop").forEach((s) => {
+      const on = (v) => document.querySelectorAll(`.itin li[data-stop="${s.dataset.stop}"]`).forEach((x) => x.classList.toggle("on", v));
+      s.addEventListener("mouseenter", () => on(true)); s.addEventListener("mouseleave", () => on(false));
+    });
+  </script>
+</Base>
+<style is:global>
+  .map { width: 100%; height: auto; display: block; }
+  .m-sphere { fill: var(--sea); }
+  .m-grat { fill: none; stroke: var(--land-line); stroke-width: 0.35; opacity: 0.45; }
+  .m-land { fill: var(--land); stroke: var(--land-line); stroke-width: 0.6; stroke-linejoin: round; }
+  .m-sea { font: italic 400 13px var(--f-serif); fill: var(--ink-3); text-anchor: middle; letter-spacing: 0.12em; }
+  .m-track { fill: none; stroke-width: 1.3; stroke-linejoin: round; stroke-linecap: round; }
+  .m-track.v-robroy, .m-fix.v-robroy circle { stroke: var(--accent); }
+  .m-track.v-mentor, .m-fix.v-mentor circle { stroke: #3d6a8a; }
+  .m-track.v-lascar, .m-fix.v-lascar circle { stroke: var(--ink); }
+  .m-fix circle { fill: var(--surface); stroke-width: 1; }
+  .m-fix:hover circle, .m-fix.on circle { r: 5.5; fill: var(--accent); stroke: var(--accent); }
+  .m-stop circle { fill: var(--ink); stroke: var(--surface); stroke-width: 1.4; }
+  .m-stop text { font: 500 11.5px var(--f-ui); fill: var(--ink); paint-order: stroke; stroke: var(--land); stroke-width: 3px; stroke-linejoin: round; }
+  .map-world .m-stop text { stroke: var(--sea); }
+  .m-stop:hover circle, .m-stop.on circle { fill: var(--accent); r: 6.5; }
+  .m-stop:hover text, .m-stop.on text { fill: var(--accent); }
+</style>
+<style>
+  .mapsec { padding-top: 44px; scroll-margin-top: 110px; }
+  .mapsec > header { border-top: 1px solid var(--ink); padding-top: 12px; display: grid; grid-template-columns: minmax(200px, 1fr) 2fr; gap: 24px; margin-bottom: 18px; }
+  .mapsec h2 { font-size: 1.9rem; }
+  .mapsec header p { font: 1.06rem/1.5 var(--f-serif); color: var(--ink-2); max-width: 68ch; }
+  .mapbox { border: 1px solid var(--rule); background: var(--surface); border-radius: var(--radius); overflow: hidden; }
+  .mapbox.detail { max-width: 860px; }
+  .legend { list-style: none; display: flex; flex-wrap: wrap; gap: 6px 22px; margin: 0; padding: 10px 14px; border-top: 1px solid var(--rule); font-size: 12.5px; color: var(--ink-2); }
+  .sw { display: inline-block; width: 22px; height: 0; border-top: 2px solid; margin-right: 8px; vertical-align: middle; }
+  .sw.v-robroy { border-color: var(--accent); } .sw.v-mentor { border-color: #3d6a8a; } .sw.v-lascar { border-color: var(--ink); }
+  .sw.stop { width: 9px; height: 9px; border: 0; border-radius: 50%; background: var(--ink); }
+  .mapsec:has(.itin) { display: grid; grid-template-columns: minmax(0, 860px) minmax(260px, 1fr); gap: 0 36px; }
+  .mapsec:has(.itin) > header { grid-column: 1 / -1; }
+  .itin { max-height: 1000px; overflow: auto; border-top: 1px solid var(--rule); }
+  .itin h3 { position: sticky; top: 0; background: var(--bg); padding: 10px 0; margin: 0; }
+  .itin ol { list-style: none; margin: 0; padding: 0; }
+  .itin li a { display: grid; grid-template-columns: 92px 1fr; gap: 2px 10px; padding: 7px 4px; border-top: 1px solid var(--rule-2); font-size: 13px; }
+  .itin time { font-size: 11px; color: var(--ink-3); padding-top: 2px; }
+  .itin .nm { font: 1.02rem/1.3 var(--f-serif); }
+  .itin .tx { grid-column: 2; color: var(--ink-2); font-size: 12.5px; }
+  .itin li.on a, .itin li a:hover { background: var(--mark); color: inherit; }
+  .method { padding-top: 56px; } .method h2 { font-size: 1.6rem; margin-bottom: 12px; }
+  .tip { position: fixed; z-index: 50; pointer-events: none; background: var(--ink); color: var(--bg); font: 12px/1.4 var(--f-ui); padding: 6px 9px; border-radius: 4px; max-width: 320px; }
+  @media (max-width: 900px) { .mapsec > header, .mapsec:has(.itin) { grid-template-columns: 1fr; } .itin { max-height: 420px; margin-top: 18px; } }
+</style>

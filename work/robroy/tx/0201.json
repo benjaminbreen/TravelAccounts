@@ -1,0 +1,65 @@
+{
+  "leaf": 201,
+  "kind": "sea-log",
+  "running_head": "Brig LASCAR from Canton to Rio\nPacific Ocean",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "Sunday 9th April 10th",
+      "date_iso": "1825-04-10",
+      "place_ms": "",
+      "courses": ["W by S"],
+      "winds": ["S. S. W[?]", "S E"],
+      "margin": "",
+      "text": "Commences stiff breezes & cloudy at 3 P M set M. T. G Sail\nthrough the night squally & fine rain Wind @ S. S. W[?]\nAt 9 AM Obsd dis of Sun & moon gave Longe 74.47 East\nVar 1/2 pt Course W by S Wind S E Obs Latt 19.56 South\nDistance 197 Miles Long 74.19 East",
+      "lat_ms": "Obs Latt 19.56 South",
+      "lon_ms": "Long 74.19 East",
+      "lat": -19.933,
+      "lon": 74.317
+    },
+    {
+      "continued": false,
+      "date_ms": "Monday 10th 11th",
+      "date_iso": "1825-04-11",
+      "place_ms": "",
+      "courses": ["W by S"],
+      "winds": ["S. E"],
+      "margin": "",
+      "text": "Continuance of fresh breezes & cloudy\n& ends the same Wind S. E\nCourse W by S Var ~~3/4 pt~~ 3/4 pt W Obsd Latt 21 03 S\ndistanc 200 Long 72 58 E",
+      "lat_ms": "Obsd Latt 21 03 S",
+      "lon_ms": "Long 72 58 E",
+      "lat": -21.05,
+      "lon": 72.967
+    },
+    {
+      "continued": false,
+      "date_ms": "Tuesday 11th April 12th",
+      "date_iso": "1825-04-12",
+      "place_ms": "",
+      "courses": ["S by W[?]"],
+      "winds": ["S E"],
+      "margin": "",
+      "text": "Begins stiff breezes & cloudy weather during the\nnight squalls of rain & wind took in & made sail\noccasionaly At 9 A[blot] Obsd dis of Sun & moon gave\nLonge 72 00. 00 East [blot] Wind S E\nCourse S by W[?] Dis 200 [blot] Obsd Latt 22 04 S\nVariation 3/4 pt West Long ~~72.35~~ ^71.32^ E",
+      "lat_ms": "Obsd Latt 22 04 S",
+      "lon_ms": "Long ~~72.35~~ ^71.32^ E",
+      "lat": -22.067,
+      "lon": 71.533
+    },
+    {
+      "continued": false,
+      "date_ms": "Wednesday 13th Apl 1825",
+      "date_iso": "1825-04-13",
+      "place_ms": "",
+      "courses": [],
+      "winds": ["S E"],
+      "margin": "",
+      "text": "Begins stiff breezes from the S E & pleasant all sail\nout to the Westward At 9 AM dis of Sun & moon\ngave Longe ~~7~~ 67.45 East during the past night squalls\nof rain & wind Obsd Latt 23.10\nDis 183 miles Long Obs 67.23 good\nVar 3/4 West",
+      "lat_ms": "Obsd Latt 23.10",
+      "lon_ms": "Long Obs 67.23 good",
+      "lat": -23.167,
+      "lon": 67.383
+    }
+  ],
+  "uncertain": "Prose log without ruled columns; courses and winds taken from the text. Second line of the head reads 'Pacific ... Ocean' split either side of the first date, although the positions are in the Indian Ocean. Each heading gives a double date (sea day, noon to noon); date_iso uses the second date, which matches the weekday. First entry: wind in line 2 read 'S. S. W' but could be 'S. S. E'. The course abbreviation is read 'W by S' in entries 1-2 and 'S by W' in entry 3; these are cramped and doubtful. Large ink blot in the middle of the Tuesday entry covers 'M' of 'A M' and a word or two before 'Wind S E'. Tuesday longitude: 72.35 struck out and 71.32 written above; the corrected figures are small and doubtful. The fall from 71.32 E to 67.23 E in one day is more than the 183 miles logged, so one of these longitudes may be misread or wrong in the manuscript. Wednesday latitude has no N/S letter (south assumed).",
+  "summary": "Brig Lascar, Canton towards Rio, running west-south-west across the Indian Ocean in the south-east trades, 10-13 April 1825, from about 20 S 74 E to 23 S 67 E. Daily runs of 183-200 miles, with lunar-distance longitudes taken each morning."
+}

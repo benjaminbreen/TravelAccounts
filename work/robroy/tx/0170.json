@@ -1,0 +1,37 @@
+{
+  "leaf": 170,
+  "kind": "sea-log",
+  "running_head": "& the Sandwich Islands 1824",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "Saturday October 23d 1824",
+      "date_iso": "1824-10-23",
+      "place_ms": "",
+      "courses": ["S S W"],
+      "winds": ["W N W", "N W", "N N W", "N E"],
+      "margin": "~~148~~ 159",
+      "text": "Commences fresh breezes from the Westward\n& squally\nAt 5 Pett took in Royals\nAt 9 set Royals & T. Gallant Studdingsails\nAt 10 set Lower Studdingsail\nEnds moderate from the NE & Clear\n1 1/4 points Variation Obs Lat 37.13 N\nLongd pr Dead Reckoning ~~137. 24[?]~~ West\n137. 34\nCourse S W 3/4 S Lat\n148 miles 118.9 Dept 88.2\nYesterdays Lat 39.30 yestd Long 135.34\nLat in 37.13 dept[?] 112 1 52\n76.43 137.26\nmiddle Lat 38.21 1/2 [illegible] 112",
+      "lat_ms": "Obs Lat 37.13 N",
+      "lon_ms": "Longd pr Dead Reckoning 137. 34 West",
+      "lat": 37.217,
+      "lon": -137.567
+    },
+    {
+      "continued": false,
+      "date_ms": "Sunday 24 OCTOBER",
+      "date_iso": "1824-10-24",
+      "place_ms": "",
+      "courses": ["S S W", "S W by S 1/2 S[?]"],
+      "winds": ["N E", "East", "S E"],
+      "margin": "105 1/2",
+      "text": "Begins these 24 hours moderate breezes from\nNE & clear all drawing sail out\nAt 1/2 past 4 AM took in Studdingsails\n1/2 past 7 set them again\nEnds a moderate breeze from S E & Clear\n1 1/4 Var\nObs Lat 35.57 North\npr Dead Reckoning 138 47 Long\nWest",
+      "lat_ms": "Obs Lat 35.57 North",
+      "lon_ms": "pr Dead Reckoning 138 47 Long West",
+      "lat": 35.95,
+      "lon": -138.783
+    }
+  ],
+  "uncertain": "23 Oct: the word after 'At 5' (probably 'PM' or 'Pett') is unclear. The longitude first written was struck out (looks like 137.24) and 137. 34 written below. A small working of the day's run (course, distance, difference of latitude, departure, middle latitude) is written below the entry in a small hand and partly covered by a stain; the figures 118.9, 88.2, 76.43, 38.21 1/2 and 137.26 are as read but the layout is approximate. Ink 148 struck out in the margin with pencil 159 under it. 24 Oct: the second course is cramped and doubtful; pencil 105 1/2 at the foot.",
+  "summary": "At sea between the Northwest Coast and the Sandwich Islands, 23-24 October 1824, running S S W from 37.13 N to 35.57 N near 138 W. Sail changes and a worked dead-reckoning calculation."
+}

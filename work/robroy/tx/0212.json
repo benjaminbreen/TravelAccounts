@@ -1,0 +1,65 @@
+{
+  "leaf": 212,
+  "kind": "sea-log",
+  "running_head": "towards Rio de Janeiro 1825",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "Monday 16 May",
+      "date_iso": "1825-05-16",
+      "place_ms": "",
+      "courses": [],
+      "winds": [],
+      "margin": "",
+      "text": "Moderate breezes from the S W & cloudy all sail out\non the wind to the westward\nthe night clear & latter part light airs from the S\nS E & clear Obs Latt 28.07 S.\nDis 102 Miles Var 2¼ points\nCourse N N W Long DR 6.28 E",
+      "lat_ms": "Obs Latt 28.07 S.",
+      "lon_ms": "Long DR 6.28 E",
+      "lat": -28.117,
+      "lon": 6.467
+    },
+    {
+      "continued": false,
+      "date_ms": "Tuesday 17th",
+      "date_iso": "1825-05-17",
+      "place_ms": "",
+      "courses": [],
+      "winds": [],
+      "margin": "",
+      "text": "Commences & ends moderate from the S S E\n& pleasant weather Obs Latt 27.17 S\nDis 75 Course N N W Long 5.27 E",
+      "lat_ms": "Obs Latt 27.17 S",
+      "lon_ms": "Long 5.27 E",
+      "lat": -27.283,
+      "lon": 5.45
+    },
+    {
+      "continued": false,
+      "date_ms": "Wednesday 18[?]",
+      "date_iso": "1825-05-18",
+      "place_ms": "",
+      "courses": [],
+      "winds": [],
+      "margin": "",
+      "text": "Begins with a light breeze from the. S E\nto N E & comfortable weather all sail set\nto the N N W\nhad the misfortune to brake[?] the man of wars Transom\nObs Latt 26.18\nDis 84 Miles 4. 20 East\nVar pr Amplitude 25° West. Course N N W",
+      "lat_ms": "Obs Latt 26.18",
+      "lon_ms": "4. 20 East",
+      "lat": -26.3,
+      "lon": 4.333
+    },
+    {
+      "continued": false,
+      "date_ms": "Thursday 19 May AD 1825",
+      "date_iso": "1825-05-19",
+      "place_ms": "",
+      "courses": [],
+      "winds": [],
+      "margin": "",
+      "text": "Ends as it began a very light wind from the East\n& cloudy A long[?] long passage Obs Latt 25.18\nDis 78 Miles Long DR 3 22 East\nVar 2pt West\nU S A\n[small sketch of a face in profile]",
+      "lat_ms": "Obs Latt 25.18",
+      "lon_ms": "Long DR 3 22 East",
+      "lat": -25.3,
+      "lon": 3.367
+    }
+  ],
+  "uncertain": "Water stain over the Tuesday entry and the Wednesday heading; the day number in 'Wednesday 18' is washed out and supplied from sequence. 'brake' in 'had the misfortune to brake the man of wars Transom' is faint (could be 'brak' or 'broke'). In the Thursday entry the word before 'long passage' reads 'Along' or 'A long'. 'U S A' is written in a larger flourish below the entry, with a small pen sketch of a face beside it.",
+  "summary": "The Lascar continues north-north-west in the South Atlantic, 16-19 May 1825, in light south-easterly and easterly winds, making 75 to 102 miles a day. On the 18th the 'man of wars Transom' is broken; the writer remarks on the long passage."
+}

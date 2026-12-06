@@ -1,0 +1,51 @@
+{
+  "leaf": 226,
+  "kind": "sea-log",
+  "running_head": "from Canton via Rio de Janeiro",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "7 August 1825",
+      "date_iso": "1825-08-07",
+      "place_ms": "",
+      "courses": [],
+      "winds": [],
+      "margin": "",
+      "text": "Fresh breezes from the N E & cloudy weather\nlarge quantities of gulph weed\nends the same & a good dinner & the latter improv\ning dis 204\nCourse N W by N Obs Latt 22.55\nLong by Obs 51.04",
+      "lat_ms": "Obs Latt 22.55",
+      "lon_ms": "Long by Obs 51.04",
+      "lat": 22.9167,
+      "lon": -51.0667
+    },
+    {
+      "continued": false,
+      "date_ms": "8 Aug",
+      "date_iso": "1825-08-08",
+      "place_ms": "",
+      "courses": [],
+      "winds": [],
+      "margin": "",
+      "text": "Begins a fresh gale from N E & pleasant\nAt 11 P M took in T. G. Sails\nMidnight squally with light[?] rain[?] from the N E\nlatter part heavy squalls [illegible] reef[?] Trysail\n& Main Sail At 8 sent[?] down Royal yard\nends a strong gale & squally weather No Obs 53.44 W[?]\nDis 192 Course N W by N[?] Long DR 5[?] 44",
+      "lat_ms": "No Obs",
+      "lon_ms": "Long DR 5[?] 44",
+      "lat": null,
+      "lon": -53.7333
+    },
+    {
+      "continued": false,
+      "date_ms": "Tuesday Aug 9th",
+      "date_iso": "1825-08-09",
+      "place_ms": "",
+      "courses": [],
+      "winds": [],
+      "margin": "",
+      "text": "Commences a strong gale from E N E & cloudy\nweather At 1 P M double reef the Topsails\nAt 5 reef the Fore sail & close reef the Topsails\na heavy gale & rough sea Midnight took in F T. Sail\nAt 4 A M a heavy gale took in Fore sail & hove\ntoo under close reef M Top sail & Fore Top Mast\nstay sail ends the same a heavy gale & a high\ndangerous sea\nNo Obs\nDis 136 Miles Long 54.56",
+      "lat_ms": "No Obs",
+      "lon_ms": "Long 54.56",
+      "lat": null,
+      "lon": -54.9333
+    }
+  ],
+  "uncertain": "Brown and grey stain over the middle of the page, heaviest on the 8 Aug entry. On 8 Aug the figures '53.44 W[?]' follow 'No Obs' on one line, and the 'Long DR' line below has its degrees figure overwritten (5 then a blotted digit, then 44); longitude taken as 53.44 W, which fits the next day's 54.56. Longitudes otherwise have no hemisphere letter; west assumed. Prose entries, no ruled columns. The lower third of the page is blank.",
+  "summary": "Brig Lascar, 7-9 August 1825, steering N W by N through gulf weed at about 22.55 N 51.04 W. The N E wind rises to a heavy gale on 9 August and the brig is hove to under close-reefed main topsail and fore topmast staysail in a high dangerous sea."
+}

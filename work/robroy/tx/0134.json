@@ -1,0 +1,76 @@
+{
+  "leaf": 134,
+  "kind": "journal",
+  "running_head": "on the Coast of North West America 1823",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "May 20th",
+      "date_iso": "1823-05-20",
+      "place_ms": "Clarences\nStraits",
+      "text": "During the night untill 2 AM clear & calm at 2. took fresh brezes\nfrom the N W. at 4 passed Point Baker. at 7 AM hauld to wind for some\ncanoes off Hows Lenox[?] but Blowing fresh only one Canoe came off had\nnothing set Lower & top Mast Stearing Sails & proceeded down the Straits\n& at 12 PM[?] off the Bluff Pt of entrance to Henegar having passed\nto the East of Warrins Isld. hauld on the wind for the Harbour & soon shot\nout of the Breze & were becalmed with a fresh breze three times the length\nof the vessel astern of us, at 1 Light & variable brezes at 3 fresh from\nthe N W during the afternoon beat up to the entrance of the harbour but\nat dark the wind became so light & baffleing could not get in\n& droped the Kedge in 45 fms water with the small Isld at entrance\nbearing N.W. by N.",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "21th",
+      "date_iso": "1823-05-21",
+      "place_ms": "Henegar",
+      "text": "during the night calm at 7 AM seeing a breze coming from the N E\nrun up the Kedge & got under way & run in to the Harbour & stood over\nto the Western shore clewd up the sails to come to anchor but finding the\nground rocky & uneven boardd[?] topsails Trysails &c beat over[?] the Eastern\nside at one time the wind was so baffling ~~&~~ having stood[?] we had some\ndifficulty in tacking & we came very near getting on to the rocks. they not\nbeing more than the length of the vessel off. at 10 AM came to anchor\nin our former anchorage in 15 fms good bottom. N.B. yesterday while\n_tacking ship_ and on & _near_ the Lee shore a damd scoundrel by the name of\nFisher struck the Capt & pulled off his coat to fight him",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "22 & 3",
+      "date_iso": "1823-05-22",
+      "place_ms": "Henegar",
+      "text": "22d Calm & plesant a brisk trade in fur in the afternoon\n23 this morning hove up the Anchor to go out but the wind drawing\nin & flood tide droped the kedge in the middle of the harbour at 8 AM\nheard a gun & at 9 saw a sail out in the offing standing in which soon\nproved to be the Owhyhee Capt Grimes at 10 she came to anchor astern\nof us. to day three large Kigarnee canoes came in with ~~all the~~ most\nall of the Chiefs of that place",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "24 to 28th",
+      "date_iso": "1823-05-24",
+      "place_ms": "Henegar",
+      "text": "These 4 days past have been rainy & cool with the Wind at S.E.\nnot much trade on board the vessels as the Kigarnee fellows will\nnot sell themselves nor let any body else if they can prevent it",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "29",
+      "date_iso": "1823-05-29",
+      "place_ms": "Henegar",
+      "text": "Commences with fresh brezes from E.S.E. & cloudy at 8 AM\ngot under way & beat out of the Harbour the Brig in Co\nat 12 wind the same weathered the Bluff & bore up for Warrins Isld passed\nto the East of it afternoon rainy & a thick fog set Studing sails & stood\nover for Coo You at 3 saw the Brig about 6 Miles astern standing\nup the Straits on the Eastern shore. ~~for~~ something strange as it was\nsupposed we were to go into Cooyou together at 4 PM came to anchor\nin 20 fms in Coo You few natives on board but no trade\nends heavy rain",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "May 30th & 31",
+      "date_iso": "1823-05-30",
+      "place_ms": "Coo You",
+      "margin": "in coming out shaved\nthe pt rather close",
+      "text": "30 ~~pleasant~~ cool & cloudy 31th At 7 AM this morning got under way with\nmoderate brezes from the North having kedged out to clear the Village\nPoint after getting out in the Straits saw a sail (Owhyhee) standing out of\n_Hows Lenox[?]_ & soon hauld his wind up the Straits during the forenoon\nmoderate brezes from the North & cool at 12 Calm & during the afternoon light\n& variable brezes with the assistance of the flood tide we were at 6 PM abreast\nof Port Beauclerc[?] with light brezes from the North at 10 PM in the same place\nthe Brig ahead 6 Miles",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "The place name read 'Hows Lenox' (twice here, once on leaf 0132) could equally be 'Hows Lenor'; the last letter is unclear. 'Port Beauclerc' is cramped and its spelling is doubtful. In the 21st, 'boardd topsails', 'beat over' and 'having stood' are doubtful. The last two lines of the page are small and crowded at the foot. AM/PM are a ligature read from context.",
+  "summary": "The Mentor runs down Clarence Strait on May 20, 1823 and anchors at Henegar on the 21st; a man named Fisher struck the captain while the ship was tacking near a lee shore. The Owhyhee, Capt Grimes, arrives on the 23rd with three large Kigarnee canoes carrying most of that place's chiefs, who hinder trade. Both vessels leave on the 29th; the Mentor goes to Coo You and sails again on the 31st up the straits, the brig ahead."
+}

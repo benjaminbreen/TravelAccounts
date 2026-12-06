@@ -1,0 +1,51 @@
+{
+  "leaf": 21,
+  "kind": "sea-log",
+  "running_head": "Brig ROB ROY McGregor from",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "Thursday Oct 4th 1821",
+      "date_iso": "1821-10-04",
+      "place_ms": "",
+      "courses": ["S W by S"],
+      "winds": ["N E"],
+      "margin": "132",
+      "text": "Begins with a gentle breese and cloudy\nall sail out a heavy swell from the South\nat 6 P M Took in the Trysail\nMidnight took in the lower steering sails\nEnds with a fresh breese and Cloudy\n50 days from Boston Ob Lat. 27. 52",
+      "lat_ms": "Ob Lat. 27. 52",
+      "lon_ms": "",
+      "lat": -27.867,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "FRIDAY Oct 5th AD 1821",
+      "date_iso": "1821-10-05",
+      "place_ms": "",
+      "courses": ["S W by S", "Calm", "S. E"],
+      "winds": ["East", "West", "S S W"],
+      "margin": "88[?]",
+      "text": "This 24 hours commences with a fresh breese\nfrom the Eastward and hazy all drawing\nsail out\nMidnight a light breese from the N E\nEnds cool & hazy\n51 Days from [sketch of a coastline or zigzag flourish]\nTerra firma Obs Lat 29. 15 South",
+      "lat_ms": "Obs Lat 29. 15 South",
+      "lon_ms": "",
+      "lat": -29.25,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Saturday Oct 6th 1821",
+      "date_iso": "1821-10-06",
+      "place_ms": "",
+      "courses": ["Calm", "S by E", "S E by S", "E S E", "W S W"],
+      "winds": ["South"],
+      "margin": "41",
+      "text": "Commences Calm\nAt 3 A m Took in the royals & flying Gib\nAt 8 A m Tackd Ship to the Westward\n52 ds Out Lat 29 41 South\nLong by Obs Dis of sun\nand moon —— 39 29 3/4 West\nNo 1st Luner Observation",
+      "lat_ms": "Lat 29 41 South",
+      "lon_ms": "Long by Obs Dis of sun and moon 39 29 3/4 West",
+      "lat": -29.683,
+      "lon": -39.496
+    }
+  ],
+  "uncertain": "The running head has 'ROB ROY' in printed-style capitals followed by 'McGregor from'; the Friday heading is also in ornamental capitals. Oct 4 latitude has no hemisphere; south by sequence. 'Calm' is written across the K and F columns on Oct 5 and 6. The pencil figure at the foot of Oct 5 is faint (88?). After '51 Days from' there is a small pen drawing or zigzag flourish, with 'Terra firma' beneath. The last line reads 'No 1st Luner Observation' with 'st' superscript, i.e. the first lunar observation. Longitude read as 39 degrees 29 3/4 minutes West.",
+  "summary": "Rob Roy in the South Atlantic, 50 to 52 days out, running S W by S to latitude 29.41 S, then becalmed on 5 and 6 Oct and tacking to the westward with a southerly wind. On 6 Oct the first lunar observation of the voyage gives longitude 39 29 3/4 West."
+}

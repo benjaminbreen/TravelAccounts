@@ -1,0 +1,51 @@
+{
+  "leaf": 182,
+  "kind": "sea-log",
+  "running_head": "towards China",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "Tuesday Jany 4th 1825",
+      "date_iso": "1825-01-04",
+      "place_ms": "",
+      "courses": [],
+      "winds": [],
+      "margin": "161",
+      "text": "Begins fresh breezes from the N. E & flying clouds\nall sail out to the Westward\nObs Latd 18.34 N\n161\nLongd by acct ~~150. 43~~ East\n149 42",
+      "lat_ms": "Obs Latd 18.34 N",
+      "lon_ms": "Longd by acct 149 42 East",
+      "lat": 18.5667,
+      "lon": 149.7
+    },
+    {
+      "continued": false,
+      "date_ms": "Wednesday January 5th 1825",
+      "date_iso": "1825-01-05",
+      "place_ms": "",
+      "courses": [],
+      "winds": [],
+      "margin": "dis 147",
+      "text": "Commences moderate, from the Eastd and cloudy\nLatter part squally with rain.\nAt meridian made the Island of Agragan bearing pr Compass\nwest dis 10[?] Leagues and as there is no variation in this Longd ^the Latd^ to day must\nbe that of the Isld\nObs Latd 18.44 North\n- dis 147\nLongd by account 147.07 East",
+      "lat_ms": "Obs Latd 18.44 North",
+      "lon_ms": "Longd by account 147.07 East",
+      "lat": 18.7333,
+      "lon": 147.1167
+    },
+    {
+      "continued": false,
+      "date_ms": "Thursday Jany 6th 1825",
+      "date_iso": "1825-01-06",
+      "place_ms": "",
+      "courses": [],
+      "winds": [],
+      "margin": "",
+      "text": "Commences moderate from the Eastward & clear at 2 PM made\nthree other small Islands bearing S.W. dis 15 leagues\nat 7 OC up with the West point of the Island of Agragan land distant\none & a half miles we run down ~~to~~ to the center of the Island on\nthe southern part within one mile of the shore at about eight\nwe heard some person hailing us from shore. hove the M Topsail to\nthe mast and lowerd down the whale Boat, ~~&~~ Esqr Hunnewell\n& the 2d officer with the Boats crew pulled in to acertain who\nthey were the Boat was mett by a canoe with 3 Englishmen\nin it who came on board. & the reported they were left ashore\nhere by an English whaler called the Copernicus Capt —\nabout a year ago. who also left [blot] here 3 Kanackers & 3 ~~Sandwich~~[?]\nIsland women. the Boat went ashore again & returned",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "Clear page. This page has no ruled course/wind columns; the remarks run the full width. '161' (4 Jan) and '- dis 147' (5 Jan) are small notes at the left under the remarks, apparently distance run. On 4 Jan the longitude first written (about '150. 43') is struck and '149 42' written beneath. 'dis 10 Leagues' on 5 Jan: the second digit is overwritten (10 or 18). 'Agragan' is clear both times. 'Esqr Hunnewell': the name could be read 'Hunnewell' or 'Hunnawell'; an '&' before 'Esqr' looks struck. A blank dash is left after 'Capt' for the Copernicus's master. 'Sandwich' in the second-last line has a stroke through it that may be a cancellation or a slip of the pen. The entry for 6 Jan continues onto the next leaf.",
+  "summary": "Passage towards China, 4-6 January 1825: running west before north-east and easterly breezes (18.34 N 149.42 E; 18.44 N 147.07 E), the vessel makes the island of Agragan in the Marianas on the 5th. On the 6th, close under its southern shore, they are hailed; the whaleboat with Hunnewell and the second officer is met by a canoe with three Englishmen left there about a year before by the English whaler Copernicus, along with three Kanakas and three island women."
+}

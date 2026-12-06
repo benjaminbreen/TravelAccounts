@@ -1,0 +1,72 @@
+[
+ {
+  "first": "one pickey",
+  "second": "our package",
+  "correct": "one pickey",
+  "verdict": "first",
+  "note": "'one' ends in e like the 'one' before it; next word is p-i/u-c-k-e-y, no g; meaning unclear"
+ },
+ {
+  "first": "Sturgis",
+  "second": "Hays",
+  "correct": "Hays",
+  "verdict": "second",
+  "note": "short word H-a-y-s; not Sturgis"
+ },
+ {
+  "first": "Nutral",
+  "second": "Neutral",
+  "correct": "Nutral",
+  "verdict": "first",
+  "note": "no e after N"
+ },
+ {
+  "first": "veerd",
+  "second": "vered",
+  "correct": "veerd[?]",
+  "verdict": "unreadable",
+  "note": "v, an unresolved run of strokes, d; veerd and vered cannot be told apart"
+ },
+ {
+  "first": "N W",
+  "second": "NW",
+  "correct": "N W",
+  "verdict": "equivalent",
+  "note": "word division"
+ },
+ {
+  "first": "Eedes",
+  "second": "Eeds",
+  "correct": "Eeds",
+  "verdict": "second",
+  "note": "smudged; d is followed directly by s, no e between; there may be a third e before the d"
+ },
+ {
+  "first": "N W",
+  "second": "NW",
+  "correct": "N W",
+  "verdict": "equivalent",
+  "note": "word division"
+ },
+ {
+  "first": "",
+  "second": "23 January 1825",
+  "correct": "23 January 1825",
+  "verdict": "equivalent",
+  "note": "date heading; first reader put it in date_ms only"
+ },
+ {
+  "first": "Eedes",
+  "second": "Eeds",
+  "correct": "Eeds",
+  "verdict": "second",
+  "note": "d followed directly by s; the letter after E is overwritten"
+ },
+ {
+  "first": "Isld",
+  "second": "Islds",
+  "correct": "Islds",
+  "verdict": "second",
+  "note": "superscript has two lobes, read ds; doubtful"
+ }
+]

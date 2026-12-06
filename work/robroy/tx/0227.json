@@ -1,0 +1,51 @@
+{
+  "leaf": 227,
+  "kind": "sea-log",
+  "running_head": "Lascar From Rio Janeiro",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "Wednesday 10 Aug 1825",
+      "date_iso": "1825-08-10",
+      "place_ms": "",
+      "courses": [],
+      "winds": [],
+      "margin": "",
+      "text": "Commences with a very heavy gale from E S E\nto S. East and a high toppling sea – Lying too\nunder close reef^d^ Main Top Sail & Fore Top Mast\nstay sail the Brig straining & labouring considerably\n& at sun set the same\nMidnight the same. At 4 A M the wind veer^d^\nto South & more moderate bore up N W and\nset close reef F. Top Sail\nAt 6 set reef Fore Sail\nEnds strong [illegible] cloudy weather Obs Latt 28.00 N\nLong 55.44 W",
+      "lat_ms": "Obs Latt 28.00 N",
+      "lon_ms": "Long 55.44 W",
+      "lat": 28.0,
+      "lon": -55.7333
+    },
+    {
+      "continued": false,
+      "date_ms": "[illegible] 11 Aug 1825",
+      "date_iso": "1825-08-11",
+      "place_ms": "",
+      "courses": [],
+      "winds": [],
+      "margin": "",
+      "text": "Continues strong breezes[?] from S S W & clear\nAt 8. took 2 Reefs from the Topsails & Fore sail\nthrough the night fresh breezes & clear\nAt 4 A M set the Trysail\nEnds Moderate & clear Obs Latt 29.43 N\nDis 155\nCourse N W Longitude by Dead Reckoning\n57.55 00 West",
+      "lat_ms": "Obs Latt 29.43 N",
+      "lon_ms": "Longitude by Dead Reckoning 57.55 00 West",
+      "lat": 29.7167,
+      "lon": -57.9167
+    },
+    {
+      "continued": false,
+      "date_ms": "Friday 12 Aug",
+      "date_iso": "1825-08-12",
+      "place_ms": "",
+      "courses": [],
+      "winds": [],
+      "margin": "",
+      "text": "Begins light wind from the S. S. W. & clear\nduring the night light airs & calm\nAt 6 A M saw a sail standing to the N E\nwhich proved to be an English Bark\nlatter part light airs & squally showers of rain\nlight baffling winds with thunder & lightning\n58 Miles Course N.W\nObs Latt 30.21\nLong DR 58.42\n[pen flourish]",
+      "lat_ms": "Obs Latt 30.21",
+      "lon_ms": "Long DR 58.42",
+      "lat": 30.35,
+      "lon": -58.7
+    }
+  ],
+  "uncertain": "Brown stain over the centre of the page hides the weekday in the 11 Aug heading (11 August 1825 was a Thursday) and a word in the last line of 10 Aug. 'toppling sea' on 10 Aug could be 'topping'. Prose entries, no ruled columns. Pen flourishes around the Friday 12 Aug heading and at the foot.",
+  "summary": "Brig Lascar, 10-12 August 1825: lying to in a very heavy E S E to S E gale, the brig straining and labouring, then bearing up N W when the wind veers south. By 12 August light airs and thunder at 30.21 N 58.42 W; an English bark is seen standing to the N E."
+}

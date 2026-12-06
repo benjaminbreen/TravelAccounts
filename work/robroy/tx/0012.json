@@ -1,0 +1,70 @@
+{
+  "leaf": 12,
+  "kind": "sea-log",
+  "running_head": "Sandwich Islands & North West AMERICA",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "Tuesday Sept 4th 1821",
+      "date_iso": "1821-09-04",
+      "place_ms": "",
+      "courses": [
+        "S by W",
+        "S",
+        "South",
+        "S by W"
+      ],
+      "winds": [
+        "E by S",
+        "N N E",
+        "N E Trades [written sideways up the Winds column]"
+      ],
+      "margin": "137 M [pencil]",
+      "text": "Begins Gentle breezes all sail out\nMiddle part pleasant at 8 A M took in the Lower\nS. S.\nLat Obs 27.48 C\n27. 53 .B N\nEnds Pleasant\nthis day the Cook lost my Silver spoon overboard ^very carelessly^ cost 20/\n20 ds from Boston",
+      "lat_ms": "Lat Obs 27.48 C / 27. 53 .B N",
+      "lon_ms": "",
+      "lat": 27.8,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Wednesday Sept 5 1821",
+      "date_iso": "1821-09-05",
+      "place_ms": "",
+      "courses": [
+        "S by W"
+      ],
+      "winds": [
+        "N N E",
+        "E N E"
+      ],
+      "margin": "159 M [pencil, figures overwritten]",
+      "text": "Commences & Ends pleasant\nat 7 P M saw a Sloop standing to the N N E\n21 ds Out Lat 25.03 N",
+      "lat_ms": "Lat 25.03 N",
+      "lon_ms": "",
+      "lat": 25.05,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Thursday Sept 6 1821",
+      "date_iso": "1821-09-06",
+      "place_ms": "",
+      "courses": [
+        "S by W ½ W"
+      ],
+      "winds": [
+        "N N E",
+        "N E by E"
+      ],
+      "margin": "172 [pencil]",
+      "text": "Begins & Ends Pleasant\n22 days from Boston Lat 21.57 Obs\nWhen the clouds came and the Tempest gathered and the\nLightning of Heaven flash^d^ in Sheets wide as the banners of\nan host[?] What saw I! Dead Corpses and wounded horses\nthe rushing together of ~~Battle~~[?] and Garments roll^d^ in Blood\n[flourish] the ~~Fine~~[?] Brig R Roy is the best built Vessel\nthat Ever Sail^d^ out of Boston\nvide papers of the Day [flourish]",
+      "lat_ms": "Lat 21.57 Obs",
+      "lon_ms": "",
+      "lat": 21.95,
+      "lon": null
+    }
+  ],
+  "uncertain": "Tuesday's latitude is given twice, one above the other: 27.48 marked 'C' and 27.53 marked 'B' (apparently two observers' results); 27.48 is used for the decimal. The hour in 'at 8 A M' could be read 1. The pencil distance for Wednesday is overwritten (159, possibly 157 or 169). In the Thursday prose passage 'host' and 'Battle' are blotted or scored through and are doubtful; 'fine' before 'Brig' appears struck through. The last digit of the year in the Thursday heading is blotted.",
+  "summary": "Rob Roy 20 to 22 days from Boston, running south by west in the north-east trades from 27.48 N to 21.57 N; a sloop seen on 5 September; the cook loses the writer's silver spoon overboard. A prose passage on a storm and battle scene and a boast that the Rob Roy is the best built vessel out of Boston close the page."
+}

@@ -1,0 +1,1377 @@
+[
+ {
+  "id": "cagen",
+  "type": "word",
+  "name": "Cagen",
+  "forms": [
+   "Cagen",
+   "cagen"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "“I”. Glossed in the vocabulary on leaf 68 as Cagin, “I”, and on leaf 69 as “1st Person”. The writer uses it to open private comments in the trade language: “Cagen Sharger”, I think; “Cagen Quarver”, I lazy. Sturgis has Cay,gen, “I”; Enrico derives it from Haida gyaagan, “mine”.",
+  "sources": [
+   "William Sturgis, Haida and Tlingit word list, in <i>The Journal of William Sturgis</i>, ed. S. W. Jackman (1978), pp. 108–112, as reproduced in D. Robertson, “1799+: Sturgis’s (pidgin?) Haida & Tlingit word lists”, https://chinookjargon.com/2021/10/13/1799-sturgiss-pidgin-haida-tlingit-word-lists/",
+   "D. Robertson, “John Enrico’s insights on the old ‘Haida’ Jargon”, https://chinookjargon.com/2022/11/16/john-enricos-insights-on-the-old-haida-jargon/ (citing Enrico, <i>Haida Dictionary</i>, vol. 2, pp. 1807–1808)"
+  ],
+  "checked": true
+ },
+ {
+  "id": "sharger",
+  "type": "word",
+  "name": "Sharger",
+  "forms": [
+   "Shargers",
+   "Sharger",
+   "Shager",
+   "Shargar",
+   "Shaeger"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Two senses. Glossed in the vocabulary on leaves 68, 70 and 71 as “Think”: “Cagen Sharger”, I think; “I must Shargar”. Sharger-er is glossed on leaf 71 as “Preast or prophet”: the Indian passenger says the Shargers are prophets and doctors, and “to Shager” is his night performance of puffing, blowing and shouting. An Indian also calls himself Mr Sharger.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "couson",
+  "type": "word",
+  "name": "Couson",
+  "forms": [
+   "Couson",
+   "couson"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Glossed in the vocabulary on leaf 68 as “Speak” and on leaf 69 as “Speak or talk”. “Scots Couson” is strong talk. The word after “no trade” on 2 March 1822 is perhaps Quan, giving “plenty talk”. The scored-out line under the verses, “Come … couson”, is doubtful; Come is glossed on leaf 68 as “no”.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "scots",
+  "type": "word",
+  "name": "Scots",
+  "forms": [
+   "Scots",
+   "Scotts"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Glossed in the vocabulary on leaf 71 as Scoots, “Strong”. “Scots Couson”, strong talk, is set against skins alongside that were not sold, and heads the three reproaches made to the writer at Kigarnee. “Scotts coutou” closes an entry in 1824. On leaf 138 Scotts is the poet Walter Scott.",
+  "sources": [],
+  "checked": false,
+  "leaves": [
+   [
+    97,
+    97
+   ],
+   [
+    102,
+    102
+   ],
+   [
+    160,
+    160
+   ]
+  ]
+ },
+ {
+  "id": "quan",
+  "type": "word",
+  "name": "Quan",
+  "forms": [
+   "Quan"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Glossed in the vocabulary on leaves 68 and 70 as “Plenty”. Neacoot “drank Quan Hootler”, plenty of drink, and went off intoxicated. Sturgis has Quon, “great many”. On the title leaf it follows a word that is perhaps Clemell, glossed on leaf 71 as “Deer”.",
+  "sources": [
+   "William Sturgis, Haida and Tlingit word list, in <i>The Journal of William Sturgis</i>, ed. S. W. Jackman (1978), pp. 108–112, as reproduced in D. Robertson, “1799+: Sturgis’s (pidgin?) Haida & Tlingit word lists”, https://chinookjargon.com/2021/10/13/1799-sturgiss-pidgin-haida-tlingit-word-lists/"
+  ],
+  "checked": true
+ },
+ {
+  "id": "hootler",
+  "type": "word",
+  "name": "Hootler",
+  "forms": [
+   "Hootler"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Glossed in the vocabulary on leaves 68 and 70 as “Drink”. “Quan Hootler” is plenty of drink.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "quarver",
+  "type": "word",
+  "name": "Quarver",
+  "forms": [
+   "Quarver"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Glossed in the vocabulary on leaf 68 as Quaver and on leaf 70 as Quor ver, “Lazy”. “Cagen Quarver”, I lazy, is written among the pen trials on the title leaf.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "clue-you-ones",
+  "type": "word",
+  "name": "Clue You ones",
+  "forms": [
+   "Clue",
+   "You ones"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "“Clue You ones Rob Roys” among the title-leaf jottings. The vocabulary on leaf 69 glosses Clu ull Uns as “Vessel” and You.one as “Large”. Sturgis has Clue, “vessel”.",
+  "sources": [
+   "William Sturgis, Haida and Tlingit word list, in <i>The Journal of William Sturgis</i>, ed. S. W. Jackman (1978), pp. 108–112, as reproduced in D. Robertson, “1799+: Sturgis’s (pidgin?) Haida & Tlingit word lists”, https://chinookjargon.com/2021/10/13/1799-sturgiss-pidgin-haida-tlingit-word-lists/"
+  ],
+  "checked": true,
+  "leaves": [
+   [
+    2,
+    2
+   ]
+  ]
+ },
+ {
+  "id": "howenny",
+  "type": "word",
+  "name": "Howenny",
+  "forms": [
+   "howenny"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Glossed in the vocabulary on leaf 69 as Howen ny, “by & by”. “ah howenny cagen King”, written after a hint that the division of skins will end, is by and by I see. Sturgis has Hah-win-na, “by and by”.",
+  "sources": [
+   "William Sturgis, Haida and Tlingit word list, in <i>The Journal of William Sturgis</i>, ed. S. W. Jackman (1978), pp. 108–112, as reproduced in D. Robertson, “1799+: Sturgis’s (pidgin?) Haida & Tlingit word lists”, https://chinookjargon.com/2021/10/13/1799-sturgiss-pidgin-haida-tlingit-word-lists/"
+  ],
+  "checked": true
+ },
+ {
+  "id": "king-see",
+  "type": "word",
+  "name": "King",
+  "forms": [
+   "King"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Glossed in the vocabulary on leaves 68 and 71 as “see”. It ends the phrase “ah howenny cagen King”. Sturgis has King, “see”. Elsewhere in the journal the King is Liholiho.",
+  "sources": [
+   "William Sturgis, Haida and Tlingit word list, in <i>The Journal of William Sturgis</i>, ed. S. W. Jackman (1978), pp. 108–112, as reproduced in D. Robertson, “1799+: Sturgis’s (pidgin?) Haida & Tlingit word lists”, https://chinookjargon.com/2021/10/13/1799-sturgiss-pidgin-haida-tlingit-word-lists/"
+  ],
+  "checked": true,
+  "leaves": [
+   [
+    100,
+    100
+   ]
+  ]
+ },
+ {
+  "id": "lenor",
+  "type": "word",
+  "name": "Lenor",
+  "forms": [
+   "Lenor"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Glossed in the vocabulary on leaf 71 as “Land or country” (Linnor, “Land”, on leaf 68). “Oh! cagen Lenor” is written on the anniversary of leaving Boston. Sturgis has Lan ah, “land”. In “their Snow Lenor yesterday dyed”, of the canoes bound for Nass, the first word is doubtful and the phrase is not explained.",
+  "sources": [
+   "William Sturgis, Haida and Tlingit word list, in <i>The Journal of William Sturgis</i>, ed. S. W. Jackman (1978), pp. 108–112, as reproduced in D. Robertson, “1799+: Sturgis’s (pidgin?) Haida & Tlingit word lists”, https://chinookjargon.com/2021/10/13/1799-sturgiss-pidgin-haida-tlingit-word-lists/"
+  ],
+  "checked": true,
+  "leaves": [
+   [
+    100,
+    100
+   ],
+   [
+    151,
+    151
+   ]
+  ]
+ },
+ {
+  "id": "kisket",
+  "type": "word",
+  "name": "Kisket",
+  "forms": [
+   "Kisket"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Glossed in the vocabulary on leaf 71 as “forget”. “Cagen Kisket Eska Cagen Kisket Cagen … O-eye” follows the reproaches made to the writer at Kigarnee. Sturgis gives Keisgut as “think”. Not the same word as Kisett, “Man”.",
+  "sources": [
+   "William Sturgis, Haida and Tlingit word list, in <i>The Journal of William Sturgis</i>, ed. S. W. Jackman (1978), pp. 108–112, as reproduced in D. Robertson, “1799+: Sturgis’s (pidgin?) Haida & Tlingit word lists”, https://chinookjargon.com/2021/10/13/1799-sturgiss-pidgin-haida-tlingit-word-lists/"
+  ],
+  "checked": true
+ },
+ {
+  "id": "eska",
+  "type": "word",
+  "name": "Eska",
+  "forms": [
+   "Eska"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Glossed in the vocabulary on leaves 68 and 71 as “this or that”.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "o-eye",
+  "type": "word",
+  "name": "O-eye",
+  "forms": [
+   "O-eye"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Glossed in the vocabulary on leaf 71 as O eye, “Mother”. It ends the phrase beginning “Cagen Kisket”, after a blot. Sturgis has Aor ai, “mother”.",
+  "sources": [
+   "William Sturgis, Haida and Tlingit word list, in <i>The Journal of William Sturgis</i>, ed. S. W. Jackman (1978), pp. 108–112, as reproduced in D. Robertson, “1799+: Sturgis’s (pidgin?) Haida & Tlingit word lists”, https://chinookjargon.com/2021/10/13/1799-sturgiss-pidgin-haida-tlingit-word-lists/"
+  ],
+  "checked": true
+ },
+ {
+  "id": "good-kenong",
+  "type": "word",
+  "name": "Good Kenong",
+  "forms": [
+   "Good Kenong"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Glossed in the vocabulary on leaf 68 as Good Kernong, “the same”, and on leaf 70 as “all the same”. The Skidegate people say they have no skins “& Cagen Sharger Good Kenong”: and I think the same.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "enor",
+  "type": "word",
+  "name": "Enor",
+  "forms": [
+   "Enors",
+   "Enor"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Glossed in the vocabulary on leaves 68 and 69 as “Woman”. Neacoot gets “the principal Enors”, three chiefs’ wives, drunk. The crew also call skins refused over price “Enor Sks”, and the Sultan’s 45 black skins are “principly Enors”; that use is not explained. Sturgis has Enah, “woman”.",
+  "sources": [
+   "William Sturgis, Haida and Tlingit word list, in <i>The Journal of William Sturgis</i>, ed. S. W. Jackman (1978), pp. 108–112, as reproduced in D. Robertson, “1799+: Sturgis’s (pidgin?) Haida & Tlingit word lists”, https://chinookjargon.com/2021/10/13/1799-sturgiss-pidgin-haida-tlingit-word-lists/",
+   "D. Robertson, “John Enrico’s insights on the old ‘Haida’ Jargon”, https://chinookjargon.com/2022/11/16/john-enricos-insights-on-the-old-haida-jargon/ (citing Enrico, <i>Haida Dictionary</i>, vol. 2, pp. 1807–1808)"
+  ],
+  "checked": true
+ },
+ {
+  "id": "smoket",
+  "type": "word",
+  "name": "Smokets",
+  "forms": [
+   "Smokets"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Glossed in the vocabulary on leaves 68 and 69 as Smokett, “Chief”. “a Smokets Tinker de-tio is dead”: a chief’s child is dead, and rice, molasses and rum are bought for the feast. Sturgis has Smoket, “chief”; the French recorded Smoguet in 1791.",
+  "sources": [
+   "William Sturgis, Haida and Tlingit word list, in <i>The Journal of William Sturgis</i>, ed. S. W. Jackman (1978), pp. 108–112, as reproduced in D. Robertson, “1799+: Sturgis’s (pidgin?) Haida & Tlingit word lists”, https://chinookjargon.com/2021/10/13/1799-sturgiss-pidgin-haida-tlingit-word-lists/",
+   "D. Robertson, “John Enrico’s insights on the old ‘Haida’ Jargon”, https://chinookjargon.com/2022/11/16/john-enricos-insights-on-the-old-haida-jargon/ (citing Enrico, <i>Haida Dictionary</i>, vol. 2, pp. 1807–1808)"
+  ],
+  "checked": true
+ },
+ {
+  "id": "tinker-de-tio",
+  "type": "word",
+  "name": "Tinker de-tio",
+  "forms": [
+   "Tinker",
+   "de-tio"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Glossed in the vocabulary on leaves 68 and 69 as Tinker de Tie, “Child”. Tinker alone is glossed “2d person”. On the title leaf “Tinker & Reed” may be something else.",
+  "sources": [],
+  "checked": false,
+  "leaves": [
+   [
+    120,
+    120
+   ]
+  ]
+ },
+ {
+  "id": "chiee",
+  "type": "word",
+  "name": "Chi,ee",
+  "forms": [
+   "Chi,ee"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Said by Cowell to the second mate Lampher; the writer calls it a word used in a number of ways, for contempt or “not good”. Glossed in the vocabulary on leaf 71 as Chi ee, “a word of Contempt”.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "cheri",
+  "type": "word",
+  "name": "Cheri",
+  "forms": [
+   "Cheri"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "“Neacoot & Cheri” are on board at Tumgass, and “Neacoots Cheri” comes in a canoe. Perhaps Chesi, glossed in the vocabulary on leaves 68 and 71 as “Sister”; the reading is doubtful. Sturgis has Cheshi, “sister”.",
+  "sources": [
+   "William Sturgis, Haida and Tlingit word list, in <i>The Journal of William Sturgis</i>, ed. S. W. Jackman (1978), pp. 108–112, as reproduced in D. Robertson, “1799+: Sturgis’s (pidgin?) Haida & Tlingit word lists”, https://chinookjargon.com/2021/10/13/1799-sturgiss-pidgin-haida-tlingit-word-lists/"
+  ],
+  "checked": true
+ },
+ {
+  "id": "coutou",
+  "type": "word",
+  "name": "Coutou",
+  "forms": [
+   "coutou"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Closes two entries in September 1824: “come coutou” and “Scotts coutou to dry trees”. Perhaps Cuttow, glossed in the vocabulary on leaf 68 as “Frolick”, with Come, “no”, and Scoots, “Strong”. Readings doubtful.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "great-tie",
+  "type": "word",
+  "name": "Great tie",
+  "forms": [
+   "Great tie"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "“Great tie came along side at dark” at the cove east of Point Baker. Perhaps tyee: the Newettee column of the vocabulary on leaf 69 has Ti,ee, “Chief”. Reading doubtful.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "henegar-lines",
+  "type": "word",
+  "name": "Took a hook quan.a",
+  "forms": [
+   "Took a hook quan.a",
+   "Hickene",
+   "Skuck"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Two lines under the heading Henegar among the sailing notes: “Took a hook quan.a” and “Hickene Skuck — do”. The Tlingit column of the vocabulary on leaf 71 has “Boston quarn-a”, Americans, so quan.a is probably Tlingit ḵwáan, people of a place, and these are names of groups. Not explained.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "leaf-162-sentences",
+  "type": "word",
+  "name": "Hut eustock … nimscum",
+  "forms": [
+   "Hut eustock",
+   "cha clake cooke",
+   "cotunuck arka",
+   "clakeluska",
+   "potshittle cougeene warner tier seir nimscum"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Three unglossed lines after the parting with Necoot. Several words are in the vocabulary. Tlingit column: Hut, 1st person; Eastack, give; Cha Clake, one; Cooke, paper; Shar wott, woman. Newettee column: Iyah, plenty; Pote Shittle, give; Worner, change; Ti,ee, chief; Seer, 1st person; Nim Skum, one. Coog.ene is Haida for paper. The rest is not explained.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "harger",
+  "type": "word",
+  "name": "Harger",
+  "forms": [
+   "Harger",
+   "Hayu"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "“the Old thing over again Harger, Harger” at Skidegate, “as usual with this tribe U. Sum Harger” at Kigarnee, and “the Old thing Hayu Hayu”, each time with natives alongside and no trade. The readings are doubtful and may be one word. Not in the vocabulary. Not explained.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "coolesh",
+  "type": "word",
+  "name": "Coolesh",
+  "forms": [
+   "Coolesh"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Margin note near Point Baker: “I see there is a Coolesh water to the South”. Reading doubtful. Not explained.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "can-crow",
+  "type": "word",
+  "name": "can Crow",
+  "forms": [
+   "can Crow"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Follows “the Divil to pay —” after the second mate is put off duty at Clemell Citty. Reading doubtful. Not explained.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "stone-skin",
+  "type": "word",
+  "name": "Stone skin",
+  "forms": [
+   "Stone"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "“we have bought 65 Skins but with a Stone skin of 2 Rum” at Shebastiers. Reading doubtful. Not explained.",
+  "sources": [],
+  "checked": false,
+  "leaves": [
+   [
+    160,
+    160
+   ]
+  ]
+ },
+ {
+  "id": "stoutkins",
+  "type": "word",
+  "name": "Stoutkins",
+  "forms": [
+   "Stoutkins"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "“6 furs two Rum & Stoutkins” at Tumgass, January 1824, when the Stickene people were there. Every word of the phrase is doubtful. Not explained.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "cosack",
+  "type": "word",
+  "name": "Cosack Cossack",
+  "forms": [
+   "Cosack Cossack"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "“Rogers engaged in the Cosack Cossack affair”, a memorandum of October 1824. Not explained.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "who-sinoirs",
+  "type": "word",
+  "name": "Who Sinoirs",
+  "forms": [
+   "Who Sinoirs"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Among the title-leaf jottings, above the name of James P. Sturgis of Canton. Reading doubtful. Not explained.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "borneos",
+  "type": "word",
+  "name": "Borneo's",
+  "forms": [
+   "Borneo's"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "“plenty of the Borneo’s draw along side for sale” at Kigarnee. Both words are doubtful readings. Not explained.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "reds",
+  "type": "word",
+  "name": "Reds",
+  "forms": [
+   "Reds",
+   "1 Red"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "A class of skin: “only 1 Red that I bought & gave too much for” at Skidegate, and “5 Reds” closing the tally of the Mentor’s furs. The vocabulary gives Mush, “Red”, but no fur of that name. Not explained.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "division",
+  "type": "word",
+  "name": "Division",
+  "forms": [
+   "Division",
+   "division of skins",
+   "division of Skins",
+   "in division",
+   "devide furs"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Agreement between vessels in one harbour to pool and share the skins bought, so as not to bid against each other. The Rob Roy divides with the Hamilton, the Sultan and others in 1822 and 1823, pays over 44 black skins in one settlement, and the writer complains of it. Clark ends it in February 1823.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "sea-account",
+  "type": "word",
+  "name": "Sea account",
+  "forms": [
+   "Sea account"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Reckoning of the day from noon to noon, as kept at sea, twelve hours ahead of the civil day.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "picul",
+  "type": "word",
+  "name": "Picol",
+  "forms": [
+   "picol"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Picul, the Chinese hundredweight of about 133 pounds, by which sandalwood was sold. Cleopatra’s Barge is said to have been sold for 28,000 piculs of sandalwood; the figure is doubtful.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "compadore",
+  "type": "word",
+  "name": "Compadore",
+  "forms": [
+   "Compadores",
+   "Compadore"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Comprador, the licensed Chinese provisioner and agent who supplied a foreign ship at Macao and Whampoa. “The Compadore Jack” serves the Mentor, and his boat has a cabin like a hogshead.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "chin-chin",
+  "type": "word",
+  "name": "Chin Chin",
+  "forms": [
+   "Chin Chin"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "China-coast pidgin for a salutation or ceremony. On leaving Macao the mandarins’ boat gives the party a Chin Chin of firecrackers, a gong and a prayer or two.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "cumshaw",
+  "type": "word",
+  "name": "Cumshaw",
+  "forms": [
+   "Cumshaw"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "China-coast word for a present. Here the fixed present charged on a foreign ship at Whampoa with the measurement duty. A Dutch ship from Batavia came loaded with rice “to save Cumshaw & Measurment”.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "chop",
+  "type": "word",
+  "name": "Chop",
+  "forms": [
+   "his chop"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "China-coast word for a stamped permit. The pilot leaves at Chin Pee “to get his chop” to take the ship up the river.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "pickey",
+  "type": "word",
+  "name": "Pickey",
+  "forms": [
+   "pickey"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "At Macao the party “bundle into one with one pickey” of the boats that crowd alongside. Reading doubtful. Not explained.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "country-ship",
+  "type": "word",
+  "name": "Country Ship",
+  "forms": [
+   "Country Ships",
+   "Country Ship",
+   "Country ship"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Ship owned in India and trading between India and China under East India Company licence. Capt Gore’s opium ship and three large ones lie at Lintin; one is ashore above the Narrows and others are at Whampoa.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "company-ship",
+  "type": "word",
+  "name": "Company Ship",
+  "forms": [
+   "Company Ship"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "East Indiaman of the English East India Company. One very large one lies at Whampoa.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "prows",
+  "type": "word",
+  "name": "Prows",
+  "forms": [
+   "Prows"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Proas, Malay sailing craft. Three pass ahead standing south-east, and two are seen on the Sumatra shore in Sunda Strait.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "bonetos",
+  "type": "word",
+  "name": "Bonetos",
+  "forms": [
+   "Bonetos"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Bonito. Seen under the bows on the passage home; none caught.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "quakers",
+  "type": "word",
+  "name": "Quakers",
+  "forms": [
+   "quakers"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Sham guns of wood. The Lascar is jokingly described as a man-of-war brig “mounting 6 Iron guns & 8 quakers”.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "flogging-the-monkey",
+  "type": "word",
+  "name": "Flogging the monkey",
+  "forms": [
+   "flogging the monkey"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "What the idle hands of the Lascar do, with “spining long yarns”, while the passenger learns English. Reading doubtful. Not explained.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "twiged",
+  "type": "word",
+  "name": "Twiged",
+  "forms": [
+   "twiged"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Slang for saw through. Grimes went up Chatham Straits to mislead the Mentor, “but we twiged him compleatly”.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "soft-soap",
+  "type": "word",
+  "name": "Soft soap",
+  "forms": [
+   "soft soap"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Flattery. “no trade too much soft soap”, of the natives on board at Kigarnee.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "sandwich-island-storys",
+  "type": "word",
+  "name": "Sandwich Island Storys",
+  "forms": [
+   "Sandwich Island Storys"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The writer’s phrase for news brought from the Islands: “ie 2/3 lies”.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "pax-vobiscum",
+  "type": "word",
+  "name": "Pax vobiscum",
+  "forms": [
+   "Pax vobiscum"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Latin, peace be with you. Written in brackets after “the Doctor”.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "kiah",
+  "type": "word",
+  "name": "Kiah hawser",
+  "forms": [
+   "Kiah"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The brig is hauled ashore at Tumgass “by the Chain & Kiah hawser”. Probably a coir hawser, a rope of coconut fibre, then often spelled kyar. Reading doubtful.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "sea-otter-skins",
+  "type": "goods",
+  "name": "Sea otter skins",
+  "forms": [
+   "sea Otter",
+   "One Otter",
+   "Skins",
+   "skins"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The object of the voyage, usually just “skins”, tallied at each harbour and shared with consort vessels in the division. Classed as black skins or primes, cubs and tails. Skins were at $40 in Canton by news received in December 1822. The vocabulary on leaf 69 gives Nuckey for “Prime Sea Otter”; Sturgis has Nucky.",
+  "sources": [
+   "William Sturgis, Haida and Tlingit word list, in <i>The Journal of William Sturgis</i>, ed. S. W. Jackman (1978), pp. 108–112, as reproduced in D. Robertson, “1799+: Sturgis’s (pidgin?) Haida & Tlingit word lists”, https://chinookjargon.com/2021/10/13/1799-sturgiss-pidgin-haida-tlingit-word-lists/"
+  ],
+  "checked": true
+ },
+ {
+  "id": "black-skins",
+  "type": "goods",
+  "name": "Black skins",
+  "forms": [
+   "Black Skins",
+   "Blk Skins",
+   "Blacks Skins",
+   "Blacks",
+   "black Skins",
+   "Black skins",
+   "black skins"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The journal’s usual term for full-grown sea otter skins, counted apart from cubs, tails and land furs: 93 at the Sebassa harbour, 130 at Skidegate, 209 “Blacks” in the Mentor’s tally. The same skins are also called primes. The vocabulary glosses Stungall as “Black” and Nuckey as “Prime Sea Otter”.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "primes",
+  "type": "goods",
+  "name": "Primes",
+  "forms": [
+   "Prime Skins",
+   "prime Skins",
+   "Primes",
+   "primes",
+   "prims",
+   "prime",
+   "Prime"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Prime sea otter skins, the unit of account: “4 prime”, “27 prims”. The first vessel at Kigarnee is said to have got ten for an iron pot and Vancouver twenty for a musket; the whale boat is sold to Shakes for fourteen. Glossed in the vocabulary on leaf 69: Nuckey, “Prime Sea Otter”.",
+  "sources": [],
+  "checked": false,
+  "leaves": [
+   [
+    66,
+    67
+   ],
+   [
+    79,
+    120
+   ],
+   [
+    149,
+    149
+   ]
+  ]
+ },
+ {
+  "id": "cubs",
+  "type": "goods",
+  "name": "Cubs",
+  "forms": [
+   "Cubs"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Skins of young sea otters, counted apart from primes: “11 prime 9 Cubs”, “7 prime 8 Cubs”.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "tails",
+  "type": "goods",
+  "name": "Tails",
+  "forms": [
+   "Tails",
+   "Tail"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Sea otter tails, bought and counted separately from the skins: 41 prime tails paid over in the division of August 1822, and 130 large and small in the Mentor’s tally. The vocabulary on leaf 69 gives Kiscow for “Prime Tail”; Sturgis has Cuts,ke,ow for tail.",
+  "sources": [
+   "William Sturgis, Haida and Tlingit word list, in <i>The Journal of William Sturgis</i>, ed. S. W. Jackman (1978), pp. 108–112, as reproduced in D. Robertson, “1799+: Sturgis’s (pidgin?) Haida & Tlingit word lists”, https://chinookjargon.com/2021/10/13/1799-sturgiss-pidgin-haida-tlingit-word-lists/"
+  ],
+  "checked": true
+ },
+ {
+  "id": "land-furs",
+  "type": "goods",
+  "name": "Land furs",
+  "forms": [
+   "Land furs",
+   "land furs",
+   "Ld furs",
+   "Ld fur",
+   "Ld otter"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Furs other than sea otter, chiefly beaver and land otter, of growing weight in the trade: about 150 bought from Kigarnee canoes at Tumgass and about 200 at Pearl Harbour in 1823–24. Stetson refuses to divide them. The Mentor’s tally has 52 land otter. The vocabulary on leaf 69 gives Slick for “Ld otter”.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "beaver",
+  "type": "goods",
+  "name": "Beaver",
+  "forms": [
+   "Beaver",
+   "beaver skin"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Bought with the land furs: “some fine Beaver” at the Sebassa harbour, and 111 in the Mentor’s tally. Also the measure of low value: the cargo’s muskets were “not worth a beaver skin each”. The vocabulary on leaf 69 gives Sincull for beaver. On the passage home a Beaver is a hat.",
+  "sources": [],
+  "checked": false,
+  "leaves": [
+   [
+    73,
+    137
+   ]
+  ]
+ },
+ {
+  "id": "cloth",
+  "type": "goods",
+  "name": "Cloth, by the fathom",
+  "forms": [
+   "fathoms of our woolens",
+   "fathom of red cloth",
+   "offered 6 fathom",
+   "6 fathom and",
+   "Six fathoms",
+   "5 fathom as",
+   "4 fathom",
+   "fathom more",
+   "number of fathoms",
+   "3 fms & a cartridge",
+   "Blanket"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Skins are priced in fathoms of woollen cloth. The Rob Roy first offers six at Nass in 1822, then stands at four or five; the Sultan gives five, six, and a fathom of red cloth besides. Nine black skins cost three fathoms and a cartridge box in 1823. The vocabulary has Sha halagat, “Fathom”, Cotsack, “Blankets or Cloth”, and Duffil.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "muskets",
+  "type": "goods",
+  "name": "Muskets",
+  "forms": [
+   "Muskets",
+   "muskets",
+   "a Musket",
+   "Rifles"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The cargo had one kind of musket besides rifles, with bad locks and bores of 25 to the pound; within two weeks they were not worth a beaver skin, and hardly six sold in two seasons. Every Indian round the Sultan at Pearl Harbour has one. The vocabulary gives Ouner in Tlingit and poo at Newettee; Sturgis has Poo.",
+  "sources": [
+   "William Sturgis, Haida and Tlingit word list, in <i>The Journal of William Sturgis</i>, ed. S. W. Jackman (1978), pp. 108–112, as reproduced in D. Robertson, “1799+: Sturgis’s (pidgin?) Haida & Tlingit word lists”, https://chinookjargon.com/2021/10/13/1799-sturgiss-pidgin-haida-tlingit-word-lists/"
+  ],
+  "checked": true
+ },
+ {
+  "id": "powder",
+  "type": "goods",
+  "name": "Powder",
+  "forms": [
+   "Powder",
+   "powder Box"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Gunpowder, sold by the keg and given in presents; the Sultan’s powder box for presents is twice the size of the Rob Roy’s. A keg for sale was “fixed”, that is some taken out, the occasion of a quarrel between the writer and Capt Cross. The vocabulary on leaf 69 gives Huckeltow for powder; Sturgis has Hhuck-tah.",
+  "sources": [
+   "William Sturgis, Haida and Tlingit word list, in <i>The Journal of William Sturgis</i>, ed. S. W. Jackman (1978), pp. 108–112, as reproduced in D. Robertson, “1799+: Sturgis’s (pidgin?) Haida & Tlingit word lists”, https://chinookjargon.com/2021/10/13/1799-sturgiss-pidgin-haida-tlingit-word-lists/"
+  ],
+  "checked": true
+ },
+ {
+  "id": "rum",
+  "type": "goods",
+  "name": "Rum",
+  "forms": [
+   "Rum"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Sold by the breaker and given to chiefs. Rice, molasses and rum are bought for a funeral feast at Tumgass. Neacoot serves it to three chiefs’ wives; a breaker reaching the Henegar people keeps them from trading for days; another is Necoot’s parting present in 1824.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "molasses",
+  "type": "goods",
+  "name": "Molasses",
+  "forms": [
+   "Mss",
+   "molss"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Sold by the barrel with rice for feasts: a barrel of each for two skins to the chief at Ellicanoo, mourning his child, and again at Tumgass. Written “Molss” in the vocabulary on leaf 69, where the Tlingit is “Molss Hean”, molasses water.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "rice",
+  "type": "goods",
+  "name": "Rice",
+  "forms": [
+   "Rice"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Sold with molasses for feasts at Ellicanoo and Tumgass, six black skins’ worth at the latter. The vocabulary on leaf 69 gives the Tlingit as Coo. At Lintin in 1825 rice is the cargo of a Dutch ship from Batavia, carried to save the port charges.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "snow-tow",
+  "type": "goods",
+  "name": "Snow Tow",
+  "forms": [
+   "Snow Tow",
+   "snow tow",
+   "Shrow Tow",
+   "Srow Tow",
+   "Isow Low",
+   "oil from Ship Hamilton"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Oil taken in from the Hamilton at Nass in May 1822, when it was plentiful and cheap alongside, and sold at Skidegate, where Old Cheeks comes to buy more. Tow is glossed in the vocabulary on leaves 68 and 70 as “Oil”; Haida taw is eulachon grease, the product of the Nass fishery. “Isow Low” is probably the same.",
+  "sources": [
+   "Canadian Museum of History, <i>Xaayda Kil Glossary (Skidegate dialect)</i> (2021), https://www.historymuseum.ca/wp-teachers-zone/wp-content/uploads/2021/08/Xaayda-Glossary_Final.pdf"
+  ],
+  "checked": true
+ },
+ {
+  "id": "squagen",
+  "type": "goods",
+  "name": "Squagen",
+  "forms": [
+   "Squagins",
+   "squaging",
+   "squagen"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Salmon. The Sebastiers people move harbour “to catch Squagins or Salmon”; the Henegar people are away “after their squaging”, and twelve barrels are then bought from them. Glossed in the vocabulary on leaf 68 as Squargen, “Salmon”.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "potatoes",
+  "type": "goods",
+  "name": "Potatoes",
+  "forms": [
+   "potatoes",
+   "Potatoes"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Introduced on the coast by traders: the writer says whoever gave the Cumshewar people potatoes to plant did his country no service. By 1822–23 they are the main thing the Skidegate people have to sell in autumn; six barrels are bought there. Also bought from canoes off Owhyhee and brought off by the boatload at Agragan.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "iron-pots",
+  "type": "goods",
+  "name": "Iron pots",
+  "forms": [
+   "Iron pot"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The first vessel at Kigarnee is said to have sold an iron pot for ten prime skins, and it broke the first time on the fire. The vocabulary on leaf 68 gives Sisenong for “Iron Pot”.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "slaves",
+  "type": "goods",
+  "name": "Slaves",
+  "forms": [
+   "Slaves",
+   "slaves"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Slaves paddle the Kigarnee chiefs’ canoe. The owner of most slaves is the greatest chief, and slaves are killed at a chief’s death. Capt Martin took off a female slave. The vocabulary on leaf 71 gives Allego or Helldong in Haida and Cuss in Tlingit.",
+  "sources": [],
+  "checked": false,
+  "leaves": [
+   [
+    65,
+    67
+   ]
+  ]
+ },
+ {
+  "id": "provisions-coast",
+  "type": "goods",
+  "name": "Fish and game bought from canoes",
+  "forms": [
+   "Hallibout",
+   "Hallibut",
+   "hallibutt",
+   "Deer",
+   "Ducks",
+   "Geese",
+   "Swans",
+   "huckelberrys",
+   "Berrys"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Provisions bought alongside on the coast: deer, ducks, geese and swans at Cocklanes, halibut and a deer off Chucknahoo, halibut at North Island, berries at Skidegate. The crew catch halibut and cod at Tumgass.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "sandalwood",
+  "type": "goods",
+  "name": "Sandalwood",
+  "forms": [
+   "Sandal Wood",
+   "Sandle Wood",
+   "Sandle wood"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Hawaiian sandalwood, sold by the picul for the Canton market. Cleopatra’s Barge was bought with it; it “brought $9 in Canton” by news received in December 1822, when the Tartar had taken a cargo. Some is shifted from the Lascar to the Mentor at Lintin.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "feather-caps-and-cloaks",
+  "type": "goods",
+  "name": "War caps and cloaks",
+  "forms": [
+   "War Caps",
+   "Caps & Cloaks"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Hawaiian feather helmets and cloaks. The writer was told they were copied from those of Spaniards who once landed on Owhyhee.",
+  "sources": [],
+  "checked": false,
+  "leaves": [
+   [
+    55,
+    55
+   ]
+  ]
+ },
+ {
+  "id": "agragan-produce",
+  "type": "goods",
+  "name": "Produce of Agragan",
+  "forms": [
+   "Coco nuts",
+   "Coco Nuts",
+   "Bread fruit",
+   "Plantin",
+   "Sugar Cain",
+   "mellons",
+   "Fowls"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "What the Mentor found at Agrihan in January 1825: hogs in abundance, fowls, coconuts, breadfruit, plantain, sugar cane, melons and potatoes, brought off by the boatload.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "whale-oil",
+  "type": "goods",
+  "name": "Whale oil",
+  "forms": [
+   "Barrels of oil",
+   "barrels of oil"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Cargoes reported by whalers spoken on the passage out: the Urchin 300 barrels, the Atlantic 2000.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "opium",
+  "type": "goods",
+  "name": "Opium",
+  "forms": [
+   "Opium ships",
+   "Opium"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The trade of the vessels lying at Lintin in January 1825: the Lascar, Nile and Samarang “being Opium ships”, and Capt Gore’s country ship.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "ebony",
+  "type": "goods",
+  "name": "Ebony",
+  "forms": [
+   "Ebony"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Some is taken from the Dutch ship at Lintin, which was not allowed to land its wood at Canton.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "specie",
+  "type": "goods",
+  "name": "Specie",
+  "forms": [
+   "Specie",
+   "counting money"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Coin, taken from the Lascar into the Mentor at Lintin on two days. The writer is set to counting money on the passage from Oahu.",
+  "sources": [],
+  "checked": false
+ }
+]

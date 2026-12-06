@@ -1,0 +1,86 @@
+{
+  "leaf": 45,
+  "kind": "notes",
+  "running_head": "",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "",
+      "date_iso": null,
+      "place_ms": "",
+      "text": "S W Monsoon generally commences in the China Sea the middle or\nend of April and Continues to the beginning or middle of October\nliable to a retardation of 12 or 15 days\nN E monsoon sets in _steady_ 1st[?] November (equinox should be avoided)\n~~tho~~[?] it sets in with a gale generally; also with the setting in\nof the Monsoon in October!\n_Horsburgh India Directory_",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "",
+      "date_iso": null,
+      "place_ms": "",
+      "text": "Capt Cross of Brig Rob Roy says that a Vessel sailing\nat the rate of 10 Knots pr Hour against a current running at\nthe same rate _goes through the water_.",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "in 1818",
+      "date_iso": null,
+      "place_ms": "",
+      "text": "The Brig Ann in her passage to the N W Coast\nin 1818 run Close on to _breakers and land_ in Lat 49.29 ^South^\nand Long ^near^[?] 78 00 W they bore from South to. N E (Anns Course N N E",
+      "lat_ms": "Lat 49.29 South",
+      "lon_ms": "Long near 78 00 W",
+      "lat": -49.4833,
+      "lon": -78.0
+    },
+    {
+      "continued": false,
+      "date_ms": "",
+      "date_iso": null,
+      "place_ms": "",
+      "text": "Grays Island (not on our Chart) is in Lat 26.22 S and\nLong 92.30 West (Bowditch[?])",
+      "lat_ms": "Lat 26.22 S",
+      "lon_ms": "Long 92.30 West",
+      "lat": -26.3667,
+      "lon": -92.5
+    },
+    {
+      "continued": false,
+      "date_ms": "The 23 of October 1821",
+      "date_iso": "1821-10-23",
+      "place_ms": "",
+      "text": "The 23 of October 1821 Made the Falkland Islands\nfrom the Eastward bearing S. S. W. ~~then~~[?] we run ^West^[?] past them\ndistant about 20 Miles the land appeared to be very barren\n& sterill and we could see no trees on them saw no breakers.\nBetween the two principle Islands there is a very large Rock\n(a little to the N E[?]) which appears at a distance very much like\na ship under full sail.",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "1821",
+      "date_iso": null,
+      "place_ms": "",
+      "text": "Capt Henry in the Brig Owhyhee 1821 went through the Straits of LeMaire[?]\nkept the ~~Western~~[?] ^Eastern^[?] side aboard & saw no dangers Mentor do",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "",
+      "date_iso": null,
+      "place_ms": "",
+      "text": "~~Peas~~[?]\nVessells left at Woahoo | Sch Eanos[?] Attoii[?]\n^Brig^[?] Paragon Capt Henry | Owhyhee - Grimes\nSch Eagle - | Bordeaux Packet\n+ Brig Thadeus Capt Sumner | Superb Sch Inaco[?]\n+ Brig Inore Capt Beckley | Boston - do do\n+ Cleopatra, Barge Capt Adams Sold for 28.000 picul Sandal Wood\n+ Brig Tamahourafana[?] Capt Bill\n+ Brig Becket Capt - | & small Craft\n[left margin:] + Kings & Chiefs Vessels\n[pencil, left margin: a large question mark within a drawn oval, and a smaller bracketed (?) above]",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "Top third of the page (monsoon note, Capt Cross note) is in faint pencil and hard to read; '1st November' day number uncertain; struck word at start of line 5 unclear. Long s rendered as ss (passage, Cross, Vessel). 'near' above Long is an interlineation, doubtful. '(Bowditch)' small and doubtful. Falklands entry: struck word before 'we run' and inserted word above ('West'?) doubtful; 'N E' in the parenthesis doubtful. Straits name reads like 'LaMaria'/'LeMaire'; struck word and the insertion above it ('Eastern'?) doubtful. Vessel list: 'Sch Eanos Attoii', 'Inaco', 'Inore', 'Tamahourafana' are letter-by-letter guesses; 'Bordeaux Packet' is in pencil; a smudged struck word ('Peas'?) at left above the list.",
+  "summary": "Miscellaneous sailing notes: monsoon seasons in the China Sea from Horsburgh's India Directory, a remark of Capt Cross, the brig Ann's 1818 encounter with breakers off the coast near 49.29 S, the position of Grays Island, a description of passing the Falkland Islands on 23 October 1821, Capt Henry's passage of the straits in the brig Owhyhee, and a list of vessels left at Woahoo (Paragon, Eagle, Thadeus, Cleopatra's Barge, Becket and others), those marked + being the king's and chiefs' vessels."
+}

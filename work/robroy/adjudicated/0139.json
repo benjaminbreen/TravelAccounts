@@ -1,0 +1,54 @@
+[
+ {
+  "first": "Brigs",
+  "second": "Brig",
+  "correct": "Brig",
+  "verdict": "second"
+ },
+ {
+  "first": "Fredrick",
+  "second": "Frederick",
+  "correct": "Fredrick",
+  "verdict": "first"
+ },
+ {
+  "first": "every",
+  "second": "evry",
+  "correct": "evry",
+  "verdict": "second"
+ },
+ {
+  "first": "off",
+  "second": "",
+  "correct": "off",
+  "verdict": "first",
+  "note": "a looped flourish-like word stands after copy; read off, doubtful"
+ },
+ {
+  "first": "head way",
+  "second": "headway",
+  "correct": "head way",
+  "verdict": "equivalent",
+  "note": "word division"
+ },
+ {
+  "first": "2 1/2",
+  "second": "2½",
+  "correct": "2½",
+  "verdict": "equivalent",
+  "note": "fraction notation"
+ },
+ {
+  "first": "N E",
+  "second": "NE",
+  "correct": "NE",
+  "verdict": "equivalent",
+  "note": "spacing of compass letters"
+ },
+ {
+  "first": "t",
+  "second": "top",
+  "correct": "top",
+  "verdict": "second"
+ }
+]

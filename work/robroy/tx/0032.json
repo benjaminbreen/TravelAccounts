@@ -1,0 +1,51 @@
+{
+  "leaf": 32,
+  "kind": "sea-log",
+  "running_head": "and North West Coast of America. South Pacific",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "Wednesday Nov 7th 1821 Southern Ocean",
+      "date_iso": "1821-11-07",
+      "place_ms": "",
+      "courses": ["N N W", "N W", "N W 1/2 N[?]", "N W", "N N W", "S W by S"],
+      "winds": ["West", "S W by S"],
+      "margin": "79 M[?]",
+      "text": "Begins with strong gales from the Westward\nand heavy squalls of snow; under Close reef top\nsails and Courses At 6 P M Reefd the F Sail and\nfurld the M Sail – heavy squalls of snow and hail\nAt 8 P M took in the Fore top Sail. Midnight\nhard gales and heavy sea. at 3 A M Shipd a very\nheavy sea on the larbord Quarter At 4 A M set\nClose reef F Top Sail At 6 more Moderate\nmade more sail. At 9 A M Wore ship to the\nS W.\nEnds Moderate and pleasant\n84 ds from Boston Obs Lat ~~57~~ 57.13 S",
+      "lat_ms": "Obs Lat 57.13 S",
+      "lon_ms": "",
+      "lat": -57.217,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Thursday Nov 8th 1821",
+      "date_iso": "1821-11-08",
+      "place_ms": "",
+      "courses": ["S W by W", "W S W", "W by S", "W S W", "Calm"],
+      "winds": [],
+      "margin": "47",
+      "text": "Begins with Gentle breezes and pleasant\n(for the first time this month almost)\nAt 10 A M let the Reefs out of the Topsails\nand sent up M. T. Gallant Yard and set\nthe sail. Ends pleasant and warm\n85 ds Out Lat Obs 57.37",
+      "lat_ms": "Lat Obs 57.37",
+      "lon_ms": "",
+      "lat": -57.617,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Friday Nov 9th 1821",
+      "date_iso": "1821-11-09",
+      "place_ms": "",
+      "courses": [],
+      "winds": [],
+      "margin": "142",
+      "text": "Begins with Pleasant & Clear Weather At 1 P M sent\nup F T. Gallant yard and set the sail At 4 hove\ntoo for a Sail to Windward At 6 Was boarded by the\nShip Atlantic ^boat^ of Nantucket Capt Coffin from the\nCoast of Peru with 2000 barrels of oil at 1/2 Past 6\nfilld away and set M. T. Mast Stearnsail[?]\nat 10 took in top Gallant Sails\nAt 12 Single reefd the Top Sails\nat 6 Set T. G. Sails and Gibb.\n~~Capt~~[?] by the Atlantic we hear that the Patriots have taken\nLima and Carrio[?] is Blockaded Obs Lat 55 26 South\n86 ds Out",
+      "lat_ms": "Obs Lat 55 26 South",
+      "lon_ms": "",
+      "lat": -55.433,
+      "lon": null
+    }
+  ],
+  "uncertain": "Margin figures (79 M?, 47, 142) are in pencil and faint. On 8 Nov the course and wind columns are not clearly separated; all compass entries are given under courses, and 'Calm' is written across the column at the end of the day. No courses or winds entered for 9 Nov. 'boat' is added in pencil above 'Atlantic'. 'Carrio' (for Callao) doubtful in its middle letters. A struck word at the start of 'by the Atlantic we hear' reads as 'Capt' or 'Left'. Lat for 8 Nov has no hemisphere written; south assumed. Something struck before 57.13 on 7 Nov.",
+  "summary": "The Rob Roy in the Southern Ocean west of Cape Horn, 7-9 November 1821, in gales and snow then the first pleasant weather of the month. On the 9th she is boarded by the boat of the ship Atlantic of Nantucket, Capt Coffin, from the coast of Peru with 2000 barrels of oil, who reports that the Patriots have taken Lima and that Callao is blockaded."
+}

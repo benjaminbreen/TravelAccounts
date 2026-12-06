@@ -1,0 +1,65 @@
+{
+  "leaf": 219,
+  "kind": "sea-log",
+  "running_head": "Journal from Canton",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "Monday 13 June",
+      "date_iso": "1825-06-13",
+      "place_ms": "",
+      "courses": [],
+      "winds": [],
+      "margin": "",
+      "text": "Commences moderate winds from N E & N N W &\npassing clouds all sail out to the westward\nends clear & fine weather wind from the N E\nNo Variation 12 Miles Southerly Latd Obd 23.08 S\nDis 116 Miles current Long in 38.40 W\nCourse W N W",
+      "lat_ms": "Latd Obd 23.08 S",
+      "lon_ms": "Long in 38.40 W",
+      "lat": -23.13,
+      "lon": -38.67
+    },
+    {
+      "continued": false,
+      "date_ms": "Tuesday [illegible] June",
+      "date_iso": "1825-06-14",
+      "place_ms": "",
+      "courses": [],
+      "winds": [],
+      "margin": "",
+      "text": "Continuance [illegible] N E & clear\nweather [illegible]\nends as [illegible]\nDis 11[illegible] [illegible] Latd 22.57\nWhole distance from Canton 11138 Miles [illegible] 40.47 West",
+      "lat_ms": "Latd 22.57",
+      "lon_ms": "40.47 West",
+      "lat": -22.95,
+      "lon": -40.78
+    },
+    {
+      "continued": false,
+      "date_ms": "[illegible]",
+      "date_iso": "1825-06-15",
+      "place_ms": "",
+      "courses": [],
+      "winds": [],
+      "margin": "",
+      "text": "Begins fre[illegible]\nAt 4 saw a Brig[?] standing [illegible] passed him\nall we could understand[?] was [illegible] he hoisted\nfrench collors at 6 made the land[?] of [illegible] dis 35\nmiles - took Lunar [illegible] during the night fresh\nbreezes & clear at day light off the Harbour of\nRio dis 6 Miles & soon after becalmed a large ship\nappears like a frigate within about 5 Miles of us\nworking in ends calm hot & clear",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Thursday 16th",
+      "date_iso": "1825-06-16",
+      "place_ms": "",
+      "courses": [],
+      "winds": [],
+      "margin": "",
+      "text": "Begins calm & hot weather at 4 OC the sea breeze sprung up\n& we run up to the entrance of the harbour & anchored\nat 9 in the morning run up to the harbour passed 3 forts\n& opposite the forth one we were hailed & told to Anchor\nor he would fire into us which we immediately complyed\nwith here we were boarded by three boats",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "Heavy water stain and mould across the middle of the page. Tuesday's entry is mostly lost: only the opening word, 'N E & clear weather', 'ends as', part of the distance (11-), the latitude 22.57 and longitude 40.47 West are legible; the latitude has no S visible. The heading of the third entry is lost in the stain; it is dated Wednesday 15 June from its position between Tuesday and Thursday 16th. In that entry the first line after 'Begins fre' is lost, and the words between 'standing' and 'passed him', after 'was', and the name of the land made at 6 cannot be read. 'Brig', 'understand', 'land' doubtful. The total '11138 Miles' from Canton is clear.",
+  "summary": "Brig Lascar, 13-16 June 1825, closing the coast of Brazil: 11,138 miles run from Canton by the 14th. On the 15th a vessel showing French colours is passed, land is made, and the brig lies becalmed off the harbour of Rio near a large ship like a frigate. On the 16th she runs in past three forts, is hailed at the fourth and ordered to anchor on threat of being fired into, and is boarded by three boats."
+}

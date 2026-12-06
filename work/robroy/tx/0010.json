@@ -1,0 +1,51 @@
+{
+  "leaf": 10,
+  "kind": "sea-log",
+  "running_head": "towards the North West Coast of America",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "Wednesday Aug 29 1821",
+      "date_iso": "1821-08-29",
+      "place_ms": "",
+      "courses": ["S E ½ E", "S E by E"],
+      "winds": ["N W by W"],
+      "margin": "165 [pencil]",
+      "text": "Begins a fresh breeze from the N W under a press\nof Sail\nat 10 P M took in the F. T. G. Steeringsail & Royals\nat day Light jibed ship & Shifted the S. S\nEnds pleasant Lat 36.14 N\n14 Days from the U S of A R McGregor [flourish]\n~~[illegible]~~ !!",
+      "lat_ms": "Lat 36.14 N",
+      "lon_ms": "",
+      "lat": 36.233,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Thursday Aug 30th 1821",
+      "date_iso": "1821-08-30",
+      "place_ms": "",
+      "courses": ["S E"],
+      "winds": ["S W by W"],
+      "margin": "177 [pencil]",
+      "text": "Begins pleasant and a fine Breeze\nFirst part squally took in all light sail\nat 4 A M took in the M. S.\nat day Light set the M S Cloudy & fine rain\nEnds fresh breezes & pleasant\nLat 35.19[?] N\n15 Days Out.",
+      "lat_ms": "Lat 35.19[?] N",
+      "lon_ms": "",
+      "lat": 35.317,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Friday Aug 31. 1821",
+      "date_iso": "1821-08-31",
+      "place_ms": "",
+      "courses": ["S E", "S E by S", "S S E"],
+      "winds": ["S W", "West", "S W by W"],
+      "margin": "167. [pencil]",
+      "text": "Commences fresh breezes from the S W & Cloudy\nat 6 Squally appearances took in the Top G Sails\nMainsail Gib & Spanker & Close Reef^d^ the Topsails\nat 7 heavy squalls with heavy thunder & Sharp\nLightning took in the Trysail\nat 5 heavy showers of rain\nat 10 more moderate set the M. S. & Gib\n16 Days Lat",
+      "lat_ms": "Lat [left blank]",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "A short phrase below '14 Days from the U S of A' is heavily struck out and unread, followed by two exclamation marks. The minutes of Thursday's latitude are unclear: read 35.19, but the middle figure is faint and it could be 35.09 or 35.29. Friday's 'Lat' is written with no figure after it. The last Friday wind, written low at the foot of the Winds column, is read 'S W by W' (written 'S W..W'). 'F. T. G.' in Wednesday's entry could be 'M. T. G.'.",
+  "summary": "Rob Roy 14 to 16 days out, running south-east from 36.14 N to about 35.19 N with fresh north-west then south-west winds; on 31 August heavy squalls with thunder and lightning, topsails close reefed. Signed 'R McGregor' again on the 29th."
+}

@@ -1,0 +1,37 @@
+{
+  "leaf": 6,
+  "kind": "sea-log",
+  "running_head": "from Boston to the North West Coast of America",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "Friday ^Saturday^ Aug 18 1821",
+      "date_iso": "1821-08-18",
+      "place_ms": "",
+      "courses": ["S W ½ W", "East", "E S E", "E ½ S", "E by S ½ S", "E S E", "S E ½ E"],
+      "winds": ["S S E", "S by E", "South", "S. S. W"],
+      "margin": "[pencil, below the K and F columns:] 137½",
+      "text": "Commences Gentle breezes & pleasant\nat Meridian Tack^d^ Ship to the S W\nat ½ past 3 P M Tack^d^ Ship to the E\nat 8 P M Stiff Breezes & Cloudy\nMiddle part Light Winds\nEnds with Strong breezes & hazy weather\nLat Obs 42,,58 N^o^\n3 Days from Boston",
+      "lat_ms": "Lat Obs 42,,58 N",
+      "lon_ms": "",
+      "lat": 42.967,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Saturday ^Sunday^ Aug 19th 1821",
+      "date_iso": "1821-08-19",
+      "place_ms": "",
+      "courses": ["S E by E", "S E", "S E ½ E"],
+      "winds": ["S S W", "S W by S", "S W by S"],
+      "margin": "[pencil, foot of the Courses column:] 168[?]",
+      "text": "A fresh breese from the S. S. West and\nhazy under a press of Sail at 1 P M spoke\na Cape Cod fisherman.\nMidnight fresh breezes and hazy at 1 Set\nthe F & M Royals and flying Gib & F T mast\nSteering Sails\nat ½ past 4 appears Squally - took in the Royals\n& Flying Gib\nat 7 Set them again\nEnds with Moderate breezes & Cloudy\nLat 41.53 N\n4 Days from Boston",
+      "lat_ms": "Lat 41.53 N",
+      "lon_ms": "",
+      "lat": 41.883,
+      "lon": null
+    }
+  ],
+  "uncertain": "Clear page. As on the previous page, each date line has the weekday first written one day early with the correct weekday (Saturday, Sunday) written above it. In the Aug 18 courses, the fifth reads \"E by S ½ S\" with the fraction cramped. The pencil totals (137½ and 168) are faint; the second is doubtful. \"4 Days\" has a pen loop round the numeral. The Aug 19 latitude is not marked as observed.",
+  "summary": "18-19 August 1821, three and four days out of Boston, working to the eastward and south-east in about 42 N. On the 19th at 1 PM they speak a Cape Cod fisherman; royals and flying jib taken in for a squall and set again."
+}

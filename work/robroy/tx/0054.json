@@ -1,0 +1,51 @@
+{
+  "leaf": 54,
+  "kind": "sea-log",
+  "running_head": "From Boston to the N W Coast",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "Tuesday Decr 25th 1821",
+      "date_iso": "1821-12-25",
+      "place_ms": "",
+      "courses": ["West", "W 1/2 S"],
+      "winds": ["East"],
+      "margin": "142 [pencil]",
+      "text": "Commences with moderate breeses and pleasant\nall sail out\nAt 7 P M took in the Trysail and set Main\nTop Mast Sturingsail\nAt 5 A M light showers of rain\nAt 10 A M ~~[illegible]~~ ^moderate^ the roll of the vessell carried away\nour fore Top Mast Studdingsail Boom\nEnds Moderate and pleasant\n132 ds Out Lat 19.43[?]",
+      "lat_ms": "Lat 19.43[?]",
+      "lon_ms": "",
+      "lat": 19.717,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Wednesday Decr 26th 1821",
+      "date_iso": "1821-12-26",
+      "place_ms": "",
+      "courses": ["W 1/2 S"],
+      "winds": ["E by N"],
+      "margin": "142 [pencil]",
+      "text": "Begins with light winds and pleasant\nMidnight Clear all sail out\nAt 1 A M took in the Trysail and set Larbourd\nlower Sturingsail. at 3 Set it again\nPeople employed getting the Anchors on the Bow\n& _Fixing Guns_ &c\nObs Lat 19.44\n133 ds Out 23[?] Years of Age this day",
+      "lat_ms": "Obs Lat 19.44",
+      "lon_ms": "",
+      "lat": 19.733,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Thursday Decr 27th 1821",
+      "date_iso": "1821-12-27",
+      "place_ms": "",
+      "courses": ["W 1/2 S", "W by N."],
+      "winds": ["East"],
+      "margin": "16678 Miles\nDis pr Log\nthis passage\n[pencil] 160 / 100 / 260 to Woahoo[?]",
+      "text": "This 24 hours begins with strong breeses and\npleasant all sail out\nMidnight pleasant\nAt 1/2 past 6 A M made the Eastmost end\nof the Island of Owhyhee bearing from\nW by N to W by S distant 10 leagues ~~[illegible]~~\nEnds pleasant all sail out running down\nthe Island moderate Obs Lat 20,03 N\nWhole distance from Boston by Log 16678 Miles",
+      "lat_ms": "Obs Lat 20,03 N",
+      "lon_ms": "",
+      "lat": 20.05,
+      "lon": null
+    }
+  ],
+  "uncertain": "Column heads H K F Courses Winds written at the top. 25 Dec: a struck word before the interlined 'moderate' is not legible; the minutes of the latitude are overwritten (43, possibly altered from 44). 26 Dec: the age figure reads '23' with a small superscript mark after it. 27 Dec: the day number in the date is overwritten (27); a struck word or two after '10 leagues' not legible; an ink blot under 'moderate'. Faint pencil sum at the foot of the courses column reads 160 / 100 / 260 with 'to Woahoo', doubtful. Latitudes on 25 and 26 Dec have no N/S letter.",
+  "summary": "Rob Roy running west in about 19.44 N, 25-27 December 1821, 132-134 days out. On the 26th the anchors are got on the bow and guns fixed, and the writer notes his birthday; at half past 6 A M on the 27th the east end of Owhyhee (Hawaii) is sighted 10 leagues off, total distance from Boston by log 16678 miles."
+}

@@ -1,0 +1,53 @@
+{
+  "leaf": 240,
+  "kind": "notes",
+  "running_head": "",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "",
+      "date_iso": null,
+      "place_ms": "",
+      "text": "Capt Harris Dr 1 Hat Bet\nSurat & Bombay ——",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "",
+      "date_iso": null,
+      "place_ms": "",
+      "text": "at Greenwch 13 34 40\nTime at Ship 1. 0 . 48\n24\n25 0 48\n11 . 26 08 East 171.32",
+      "lat_ms": "",
+      "lon_ms": "East 171.32",
+      "lat": null,
+      "lon": 171.5333
+    },
+    {
+      "continued": false,
+      "date_ms": "",
+      "date_iso": null,
+      "place_ms": "",
+      "text": "~~Then~~[?] [blot]\nBet with Capt Harris that the Lascar would\nbe at home before the Mentor 2 Hats 7$ ea\n———\nBet with Capt H the Lascar would be at home\nthe [illegible] Sept[?] agreed[?] if not detained more than\n5 Ds at Rio Janeiro\n———\nAp 29 Bet with Capt Harris One Beaver Hat\nthat the Lascar would not be detained in Rio\nmore than 15 days —",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "",
+      "date_iso": null,
+      "place_ms": "",
+      "text": "[pencil, written upside down from the foot of the page]\nWe intend the first cruise, to cruise along _Nou_[?] Roon[?] to Skitig[?]\nand Kigarnee - when we arrive at ~~the~~ ^or at Tumgass[?]^ latter port the cruise\nis considered as up - & of course you are to buy ^no^ furs\non the Southern Station to annul the agreement heretofore\nmade with Capn Martain ———",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "This looks like an endpaper or the inside of the back board (marbled edge visible). Ink notes are upright; the pencil note is upside down at the foot and faint. In the pencil note the first place name is very doubtful: it reads something like 'Nou Roon' or 'Nass Roon', with the first part struck or underlined; 'Skitig' runs into the page edge and may be longer (Skitigats?); the interlined words read 'or at Tumgass' with doubt; 'Kigarnee' is fairly clear, as is 'Capn Martain'. In the ink bets the second bet's middle line is hard: 'the ... Sept agreed' is a guess at cramped words, possibly a date ('the 1st of Sept'). 'Capt Harris' could be read Harris or Hains; the third bet spells it most clearly as Harris. 'Ap 29' has no year; the Lascar's passage home via Rio suggests 1825, but this is not written, so date_iso is left null. The time calculation gives 'East 171.32', taken as a longitude.",
+  "summary": "Endpaper jottings: Captain Harris debited one hat for a bet about Surat and Bombay; a longitude-by-time sum giving 171.32 East; three bets with Captain Harris (hats at $7 each, a beaver hat) on whether the Lascar would reach home before the Mentor and how long she would be detained at Rio de Janeiro. A pencil note written the other way up sets out trading instructions: the first cruise to run along to Skitig[?] and Kigarnee, the cruise ending at the latter port, no furs to be bought on the Southern Station, annulling the agreement made with Captain Martain."
+}

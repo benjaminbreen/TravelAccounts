@@ -1,0 +1,65 @@
+{
+  "leaf": 216,
+  "kind": "sea-log",
+  "running_head": "towards Rio de Janeiro 1825",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "Wednesday June 1st 1825",
+      "date_iso": "1825-06-01",
+      "place_ms": "",
+      "courses": [],
+      "winds": [],
+      "margin": "",
+      "text": "Begins calm — at 8 light breezes from the N E\n& cloudy which continued through the night\n& ends the same Obs Latt 21.40\nDis 48 Miles\nfor this 10[?] days [illegible] we have had[?] a southerly current\nof 15 miles pr day[?] Long 17. 52 W",
+      "lat_ms": "Obs Latt 21.40",
+      "lon_ms": "Long 17. 52 W",
+      "lat": -21.667,
+      "lon": -17.867
+    },
+    {
+      "continued": false,
+      "date_ms": "Thursday June 2d",
+      "date_iso": "1825-06-02",
+      "place_ms": "",
+      "courses": [],
+      "winds": [],
+      "margin": "",
+      "text": "Commences light winds from the North & cloudy\nDuring the night squalls of rain\nlatter part moderate[?] breezes[?] from [illegible] & squally\nDis 74 Miles No Obs\nLong 19.12",
+      "lat_ms": "No Obs",
+      "lon_ms": "Long 19.12",
+      "lat": null,
+      "lon": -19.2
+    },
+    {
+      "continued": false,
+      "date_ms": "Friday 3 June",
+      "date_iso": "1825-06-03",
+      "place_ms": "",
+      "courses": [],
+      "winds": [],
+      "margin": "",
+      "text": "Moderate from [illegible] & cloudy\nAt 1 PM took a fresh[?] [illegible] from the N N E\nDuring the night the same at 12 took in Stering=\nsails\nLatter part more moderate but strong breezes all\nsail out wind N E Obs Latt 21.50\nDis 182 Miles\nCourse West Var 1 point West Long pr Act 22.29",
+      "lat_ms": "Obs Latt 21.50",
+      "lon_ms": "Long pr Act 22.29",
+      "lat": -21.833,
+      "lon": -22.483
+    },
+    {
+      "continued": false,
+      "date_ms": "Saturday 4 June",
+      "date_iso": "1825-06-04",
+      "place_ms": "",
+      "courses": [],
+      "winds": [],
+      "margin": "",
+      "text": "Continuance of Fresh breezes & cloudy weather\nwhich continues through the middle part\nat 4 Ob AM the wind died away & became light\n& baffling which ends the day\nNo Obs\nDis 142 Miles\nCourse West Long 24.59 W\nVar ¾ pt West",
+      "lat_ms": "No Obs",
+      "lon_ms": "Long 24.59 W",
+      "lat": null,
+      "lon": -24.983
+    }
+  ],
+  "uncertain": "Water stain and mould over the middle of the page, from the end of the Wednesday entry to the start of Friday. In Wednesday's current note the number of days (10?) and the word after 'days' are unclear, and 'pr day' is faint. In Thursday's third line the wind direction is lost. The Friday heading is faint ('Friday 3 June') and its first line has lost the wind direction; the word after 'took a fresh' (probably 'breeze') is obscured. Thursday and Saturday have 'No Obs' and no latitude. Latitudes are without S and are taken as south; longitudes without W taken as west.",
+  "summary": "The Lascar continues west along about 21.7 S towards Rio de Janeiro, 1-4 June 1825, from longitude 17.52 to 24.59 W. Light winds and a southerly current at first, then a fresh N N E breeze gives a run of 182 miles on the 3rd."
+}

@@ -1,0 +1,54 @@
+[
+ {
+  "first": "celabrate",
+  "second": "celebrate",
+  "correct": "celabrate",
+  "verdict": "first"
+ },
+ {
+  "first": "nat",
+  "second": "nature",
+  "correct": "nat~~ure~~",
+  "verdict": "first",
+  "note": "nat is clear; the rest of the word is smeared out"
+ },
+ {
+  "first": "@",
+  "second": "a",
+  "correct": "a",
+  "verdict": "second",
+  "note": "a plain a, no enclosing loop"
+ },
+ {
+  "first": "there",
+  "second": "here",
+  "correct": "here",
+  "verdict": "second"
+ },
+ {
+  "first": "Bald",
+  "second": "Ball",
+  "correct": "Bald",
+  "verdict": "first"
+ },
+ {
+  "first": "seen",
+  "second": "saw",
+  "correct": "seen",
+  "verdict": "first"
+ },
+ {
+  "first": "Shebasters",
+  "second": "Shebashers",
+  "correct": "Shebasters",
+  "verdict": "first",
+  "note": "t after s, no looped h"
+ },
+ {
+  "first": "½ E",
+  "second": "pr C",
+  "correct": "pr C",
+  "verdict": "second",
+  "note": "a crossed p (pr) and C, not a fraction"
+ }
+]

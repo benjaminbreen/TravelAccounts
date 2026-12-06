@@ -1,0 +1,77 @@
+{
+  "leaf": 139,
+  "kind": "journal",
+  "running_head": "1823 Journal on board the Brig Rob Roy",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "July 24 to Aug 16th",
+      "date_iso": "1823-07-24",
+      "place_ms": "Newettee\nLatt 50,53\nQuadra\n& Vancouvers\nIsland.",
+      "margin": "Latt 50,53",
+      "text": "During this time the weather has been remarkably mild\n& clear no rain to speak of on the 15th we were 2 years from\nBoston to day the Brig Lascar & Frederick Sailed & beat out\nof the Straits\nwe wait for a fair wind.",
+      "lat_ms": "Latt 50,53",
+      "lon_ms": "",
+      "lat": 50.883,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Aug to 20th",
+      "date_iso": "1823-08-20",
+      "place_ms": "Newettee",
+      "text": "have been plesant with light breezes from the Westd but evry\nnight since we have been here there has been a light breeze\ndrawing out of the harbour to day I had my chart stole out of the\nCabin Windows which I had taken great pains to copy [flourish]",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "to 26",
+      "date_iso": "1823-08-26",
+      "place_ms": "Sea",
+      "margin": "+",
+      "text": "have been plesant 24 fresh breezes from the S.E. 25 light & variable\nthe 26th Commences with light breezes from S.E. & cloudy at 8 hove\nup & got under way from the Kedge after getting out into the\nStraits calm but the Ebb Tide took us down on the Bar\nwhere on the flood tide we came to Anchor ^at 11 OC^ in 10 fms hard\nbottom. the tide running 4 Knot. at 4 OC high water & calm\ngot under way again & during the Afternoon very light & variable\nbreezes & not making much headway being at 7 OC about 4 Miles\nfrom the Nn Pt of the Straits. there is Soundings to the Westd of the\nStraits to the dis of 2½ & 3 Miles 10 to 14 fms. at 7 light breezes from\nthe S.W. at 8 tacked Ship to the Southd at 9 calm & a heavy swell",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "27",
+      "date_iso": "1823-08-27",
+      "place_ms": "Sea",
+      "text": "During the night light & Variable breezes untill 3 OC when we took\na fresh breeze from the S.E. which carried us out to sea.\nat 7 Moderate breezes from the S.W which continue through the day\na thick fog to Leeward over the Land which bore at 4 OC NE dis\n15 Miles ends moderate breezes from S.S.W & foggy Latt Obs 51.30",
+      "lat_ms": "Latt Obs 51.30",
+      "lon_ms": "",
+      "lat": 51.5,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "28",
+      "date_iso": "1823-08-28",
+      "place_ms": "Sea",
+      "text": "Commences with light breezes from the S W & thick Coursed\nN by W. & N N W. at 12 Land in Sight to Windward continues through\nthe day moderate at sun down thick & squally appearances\ntook in top Gallant Sails & reefd Top sails hauld off to the Eastd\nlight airs from S.E",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "29",
+      "date_iso": "1823-08-29",
+      "place_ms": "Sea",
+      "text": "Begins with moderate breezes from N.W. Bonilla Isld\nbearing N.N.E dis 10 M during the day very light & variable\nwinds & ends the same Bonilla Isld bearing ~~E~~[?] S.E. 15 M\nObs Latt 53.32",
+      "lat_ms": "Obs Latt 53.32",
+      "lon_ms": "",
+      "lat": 53.533,
+      "lon": null
+    }
+  ],
+  "uncertain": "The margin heading (Newettee / Latt 50,53 / Quadra & Vancouvers Island.) gives the latitude of the place, not an observation of the day; it is recorded in lat for the first entry. Date ranges: the first entry covers July 24 to Aug 16th (date_iso is the start); 'Aug to 20th' and 'to 26' are given their end dates. The '+' in the margin stands beside the line about soundings west of the Straits. 20th: a flourish or short mark after 'copy'. 26th: 'Nn Pt' (northern point) abbreviation unclear; 'at 11 OC' inserted above the line. 29th: a small cancelled letter before 'S.E.'; brown stain in the middle of the upper half does not hide text.",
+  "summary": "At Newettee (Nahwitti), north end of Vancouver Island, 24 July to 26 August 1823: mild weather, two years out from Boston on the 15th, the Lascar and Frederick sail on the 16th, and the writer's chart is stolen through the cabin windows. The brig gets to sea on the 26th-27th and stands north, with Bonilla Island in sight on the 29th (Obs Latt 53.32)."
+}

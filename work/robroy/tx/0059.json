@@ -1,0 +1,51 @@
+{
+  "leaf": 59,
+  "kind": "sea-log",
+  "running_head": "Brig Rob Roy from Boston",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "Tuesday Feby 5th 1822",
+      "date_iso": "1822-02-05",
+      "place_ms": "",
+      "courses": ["N E by N", "N E", "N E ½ E", "N E"],
+      "winds": ["N N W", "N N W"],
+      "margin": "53 [pencil, foot of the Courses column]",
+      "text": "Commences with a fresh breeze from\nN N W and a heavy sea\nunder Close reefd top sails &[?] fore Sail & reefd Trysail\nMidnight Cloudy and still the Same\nGale\nDay light heavy showers of rain\nLatter part the Gale & Sea more moderate\n174 ds out\nLat 27.12 North",
+      "lat_ms": "Lat 27.12 North",
+      "lon_ms": "",
+      "lat": 27.2,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Wednesday Feby 6th 1822",
+      "date_iso": "1822-02-06",
+      "place_ms": "",
+      "courses": ["N E by N", "N E"],
+      "winds": ["N W by N"],
+      "margin": "103 [pencil, foot of the Courses column]",
+      "text": "Commences with a strong Gale from the\nN W and heavy squalls of rain\nAt 7 P M Let Single reefs out of the F & M\nTopsails & Fore Sail At 9 Set the M Sail\n& Jib\nAt 6 A M moderate let out the reefs from Top Sails\nand set M Top Gallant Sail\nEnds Moderate & Light Showers of rain\n175 ds Out\nObs Lat 27.52 N",
+      "lat_ms": "Obs Lat 27.52 N",
+      "lon_ms": "",
+      "lat": 27.867,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Thursday Feby 7th 1822",
+      "date_iso": "1822-02-07",
+      "place_ms": "",
+      "courses": ["N E", "N E by N", "N N E ½ E"],
+      "winds": ["N N W", "S W"],
+      "margin": "120 [pencil, foot of the Courses column]",
+      "text": "Commences with light breezes with light\nshowers of rain\nAt 7 P M Set Spencer & fore top Gallant Sail and\nlet the reefs out of the Trysail\n~~At~~ ½ past 10 a heavy squall took in Top. G. Sails\nsingle reef the topsails and furld the Main Sail\nJib & Trysail\nAt 11 Set them again\n176 ds Out\nLat Obserd 29.18 N",
+      "lat_ms": "Lat Obserd 29.18 N",
+      "lon_ms": "",
+      "lat": 29.3,
+      "lon": null
+    }
+  ],
+  "uncertain": "Feb 5: the sign before 'fore Sail' looks like 'H' or '&'. The Feb 7 entry is in paler ink; 'Set them again' and the second wind 'S W' are fairly sure, the leading 'At' before '½ past 10' appears struck or blotted. Pencil totals 53, 103, 120 at the foot of the course columns. No longitudes on this page.",
+  "summary": "5 to 7 February 1822, Rob Roy steering about north-east in north-westerly gales that moderate on the 6th; reefs let out and sail made, with a heavy squall on the night of the 7th. Latitude 27.12 to 29.18 N, 174 to 176 days out."
+}

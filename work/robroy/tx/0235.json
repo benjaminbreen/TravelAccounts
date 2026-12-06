@@ -1,0 +1,20 @@
+{
+  "leaf": 235,
+  "kind": "notes",
+  "running_head": "",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "",
+      "date_iso": null,
+      "place_ms": "",
+      "text": "Whole distance pr Log from Boston to the Sandwich\nIslands in the Brig Rob Roy . . . | 16678 Miles\nFrom the Sd Islands to the Coast of N W America | 2931\n\" N W Coast to the S Islands | 2732\nFrom the Islands to Canton in the Ship Mentor | 5400\n | 27741\nFrom Canton to Rio de Janeiro }\nin Brig Lascar } . . . | 11138\n | 38879",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "Clear. The figures add up as written (16678 + 2931 + 2732 + 5400 = 27741; + 11138 = 38879). 'Sd Islands' has a superscript abbreviation, probably 'Sd' for Sandwich. The scratch arithmetic visible at the lower left belongs to the leaf underneath, seen through a tear in the corner, and is not transcribed here. Rest of the page blank.",
+  "summary": "A tally of distances run by log: Boston to the Sandwich Islands in the brig Rob Roy 16,678 miles, the islands to the Northwest Coast 2,931, back 2,732, the islands to Canton in the ship Mentor 5,400 (subtotal 27,741), and Canton to Rio de Janeiro in the brig Lascar 11,138, total 38,879."
+}

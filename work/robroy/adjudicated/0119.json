@@ -1,0 +1,58 @@
+[
+ {
+  "first": "house warming N B",
+  "second": "housewarming NB",
+  "correct": "house warming N B",
+  "verdict": "equivalent",
+  "note": "word division"
+ },
+ {
+  "first": "coming",
+  "second": "comeing",
+  "correct": "comeing",
+  "verdict": "second",
+  "note": "e before the dotted i"
+ },
+ {
+  "first": "card",
+  "second": "car d",
+  "correct": "card",
+  "verdict": "equivalent",
+  "note": "superscript d written inline vs separated"
+ },
+ {
+  "first": "card",
+  "second": "car d",
+  "correct": "card",
+  "verdict": "equivalent",
+  "note": "superscript d written inline vs separated"
+ },
+ {
+  "first": "unmoord",
+  "second": "unmoor d",
+  "correct": "unmoord",
+  "verdict": "equivalent",
+  "note": "superscript d written inline vs separated"
+ },
+ {
+  "first": "",
+  "second": "do much",
+  "correct": "do much",
+  "verdict": "second",
+  "note": "small writing at line end, not struck; the line is the t-cross of 'not'"
+ },
+ {
+  "first": "Tumgs",
+  "second": "Tum G",
+  "correct": "TumGs",
+  "verdict": "first",
+  "note": "final raised s present; G is a capital"
+ },
+ {
+  "first": "7",
+  "second": "½ 6",
+  "correct": "7",
+  "verdict": "first",
+  "note": "the y-shaped 7 of this hand; no ½ or 6"
+ }
+]

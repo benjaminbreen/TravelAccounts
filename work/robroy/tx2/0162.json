@@ -1,0 +1,20 @@
+{
+  "leaf": 162,
+  "kind": "journal",
+  "running_head": "on the Coast of North West America",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "Sept 24 to Oct 7th",
+      "date_iso": "1824-10-07",
+      "place_ms": "Tumgarse",
+      "text": "During this time the weather has been tolerable that\nis[?] we[?] have had no gales. we have got the Volunteers\nfurs on board. & 2 1/2 p ct on the sales for this four or five\ndays past it has been rainy wind a S E &c\nAt parting gave Necoot a breaker of Rum\nas a token of Friendship. he is the cleverest\nIndian, on the coast and the greatest drunkard\nI have ever seen\nHut[?] eustock[?] Carpenter Cha clake cooke, cotunuck[?] arka\ncarpenter clakeluska[?] & harwot[?]\nIyars[?] potshittle cougeine[?] warnew[?] tier[?] seir[?] nimscum[?]\nHeard of the Owhyhee being on the Coast 3 days before we\nsailed Capt Kelly\nRogers engaged in the Cosack[?] Cossack[?] affair",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "Only the top half of the page is written; the lower half is blank. The three lines of native words (after 'I have ever seen') are in a smaller, fainter hand and every word is doubtful; they seem to pair English words (Carpenter, cooke) with native terms: read as 'Hut eustock Carpenter Cha clake cooke, cotunuck arka / carpenter clakeluska & harwot / Iyars potshittle cougeine warnew tier seir nimscum'. Alternatives: 'eustock' could be 'custock'; 'cotunuck' could be 'cotimuck'; 'cougeine' could be 'cougeeme'; 'warnew' could be 'warner'; 'seir' could be 'sur'. 'Necoot' is clear here (spelled Neacoot/Nacoot elsewhere). 'is we' in line 2 is a cramped pair of words. In the last line the word before 'affair' is written twice, apparently a first attempt and a rewrite ('Csack Cosack' / 'Cosack Cossack'). Year 1824 inferred from neighbouring leaves; none on the page.",
+  "summary": "At Tumgarse, 24 Sept to 7 Oct [1824]: tolerable weather, the Volunteer's furs taken on board with 2 1/2 per cent on the sales. At parting the writer gives Necoot a breaker of rum, calling him the cleverest Indian on the coast and the greatest drunkard. A few native words are noted, then that the Owhyhee, Capt Kelly, was heard to be on the coast, and that Rogers was engaged in the 'Cossack affair'."
+}

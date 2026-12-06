@@ -1,0 +1,51 @@
+{
+  "leaf": 53,
+  "kind": "sea-log",
+  "running_head": "Rob Roy Daniel Cross Commander",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "Saturday Decr 22d 1821",
+      "date_iso": "1821-12-22",
+      "place_ms": "",
+      "courses": ["W N W"],
+      "winds": ["N E"],
+      "margin": "[pencil sum] 36 / 68[?] / 88[?] / 193\n193 [pencil]",
+      "text": "Commences with fresh breeses and\nClear all drawing sail out\nAt 2 A M took in the Trysail and set\nM. Top. & Top Gallant Sturingsail\nEnds pleasant a fine breese and a prospect\nof a short passage Obs Lat 18.24 N\n129 Days out",
+      "lat_ms": "Obs Lat 18.24 N",
+      "lon_ms": "",
+      "lat": 18.4,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Sunday Decr 23d 1821",
+      "date_iso": "1821-12-23",
+      "place_ms": "",
+      "courses": ["W N W", "W by N"],
+      "winds": ["East"],
+      "margin": "143[?] [pencil]",
+      "text": "Begins with moderate breeses and Cloudy\nall sail out\nMiddle part Light winds from the\nsouthward took in the Trysail\nEnds pleasant\n130 ds Out\nObs Lat 19.06",
+      "lat_ms": "Obs Lat 19.06",
+      "lon_ms": "",
+      "lat": 19.1,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Monday Decr 24th 1821.",
+      "date_iso": "1821-12-24",
+      "place_ms": "",
+      "courses": ["W by N"],
+      "winds": ["East."],
+      "margin": "150[?] [pencil]",
+      "text": "This Day begins with pleasant\nbreeses from the Eastward and Clear\nAt 8 took in the Trysail\nAt 2. A M Set it again\n131 Days Out Obs Lat 19.44",
+      "lat_ms": "Obs Lat 19.44",
+      "lon_ms": "",
+      "lat": 19.733,
+      "lon": null
+    }
+  ],
+  "uncertain": "Column heads H K F Courses Winds written at the top. Pencil distance figures and a pencil sum in the margin are faint (193 clear; 143 and 150 doubtful). Latitudes for 23 and 24 Dec have no N/S letter; north from sequence. '18.24 N' has the 4 written closely against the N.",
+  "summary": "Rob Roy running west-north-west before north-east and easterly trades, 22-24 December 1821, 129-131 days out, latitude 18.24 N to 19.44 N, approaching the Sandwich Islands. The writer notes a prospect of a short passage."
+}

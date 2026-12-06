@@ -1,0 +1,57 @@
+{
+  "leaf": 126,
+  "kind": "journal",
+  "running_head": "on the Coast of North West America 1823",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "Mch 15th",
+      "date_iso": "1823-03-15",
+      "place_ms": "Kigarnee Ship Mentor",
+      "text": "Begins with a snow storm & a South Westerly wind\nat 4 hove up the Best Bower Anchor at 8 & 9 OC calm\n& at 12 heavy squalls of wind with snow from the S W\nwhich continues through the day & ends the same",
+      "lat_ms": "", "lon_ms": "", "lat": null, "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "16th",
+      "date_iso": "1823-03-16",
+      "place_ms": "Kigarnee Ship Mentor",
+      "text": "Commences calm but at 8 OC stiff breezes from the S E\nwith a very thick snow storm which continues the forenoon\nat ~~the~~ 12 the wind hauld to the N E with stiff breezes\n& very thick snow and as the ship swang it brought\nher ~~Stern~~ Stern near to the point of rocks which forms\nthe Larboard entrance to the Cove in this place hove in\n15 fms of the Chain Cable & droped the Best bower Anchor\n& carried out a kedge to the Northd at 4 the Wind at N.W.\nwith thick snow. end fresh breezes from N.W. & pretty clear",
+      "lat_ms": "", "lon_ms": "", "lat": null, "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "17th",
+      "date_iso": "1823-03-17",
+      "place_ms": "Kigarnee Ship Mentor",
+      "text": "Begins with a calm but at 8 OC stiff breezes from S W with a very thick\nsnow storm at 3 P M light breezes from the N W. hove up but Had not\nproceeded more than three times our length before it was calm droped\nAnchor & furld the sails again ends clear & light airs from the North",
+      "lat_ms": "", "lon_ms": "", "lat": null, "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "18th",
+      "date_iso": "1823-03-18",
+      "place_ms": "Kigarnee Ship Mentor",
+      "text": "Commences with a calm & at day light found we were a drifting out of\nthe harbour as we had probably triped our anchor in the flood tide carried\nout ~~the Kedge~~ boat & hove up the Anchor & towed her in to Anchor\nstill calm at 7 OC fresh breezes from the Eastd & clear in the afternoon\nwind the same & heavy breezes and very thick snow ends heavy rain",
+      "lat_ms": "", "lon_ms": "", "lat": null, "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "19",
+      "date_iso": "1823-03-19",
+      "place_ms": "Kigarnee Ship Mentor",
+      "text": "During the night untill 4 OC stiff breezes from the South\nat 4 the Wind sudenly hauld to the S.W. with very heavy squalls\nof snow & hail at 5 parted the Hawser which was made fast\non shore & drifted a little let go the hemp cable & best Bower An\nchor & brot her up in the morning very heavy squalls of wind\nfrom S.W. S.W. & gave the Ship more cable which brought her about\ntwice her length from the rock inside & on the Southn side of the pass\nage. during the forenoon the gale the same at 12 More moderate\nhove in the hemp cable & at 3 hove up the chain Anchor & got under\nway with light breezes from the S.W & proceeded out of the harbour\nafter clearing Kigarnee point took the Wind to the West & fresh\nbreezes single reefd the M. Topsail & Spanker. at sun down set M\nSail. Forresters Isld bore West pr Compass at 8 fresh breezes from the\nS.W. & pretty clear",
+      "lat_ms": "", "lon_ms": "", "lat": null, "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "20",
+      "date_iso": "1823-03-20",
+      "place_ms": "",
+      "text": "Morning commences with hard gales from the S W to W\nstanding to the Southd & North Island in Sight. under reefd\nSpanker & reefd Topsails set M Sail occasionly during the forenoon\nWind the same in heavy squalls at 12 OC tacked ship to the\nNorthd & Westd at 3 P.M gale increases took in Spanker\nMizen Top Sail Fore Top Sail ~~reef~~[?] & Gib reefd F. Sail &\ndouble reefd M Topsail & set reefd Trysail at 6 heavy gales\n& sea wind at West wore ship to the Southd Kigarnee pt N by E",
+      "lat_ms": "", "lon_ms": "", "lat": null, "lon": null
+    }
+  ],
+  "uncertain": "Faint pencil arithmetic in the left margin beside the 19th (roughly '36 40 / 144' and '15 / 40 / 60'), not part of the journal text and not fully legible. March 16: 'Stern' written, struck and rewritten. March 18: 'the Kedge' struck and 'boat' written after it. March 19: 'S.W.' appears twice; 'brot her up' is the reading of a cramped word. March 20: a rubbed-out or smudged word (perhaps 'reef') after 'Fore Top Sail'; the bearing at the end reads 'N by E' and is cramped at the page edge; the entry runs to the foot of the page and may continue on the next leaf. The ship is at sea on the 20th, so place_ms is left empty.",
+  "summary": "Ship Mentor at Kigarnee, 15 to 19 March 1823: repeated snow storms and failed attempts to leave; the ship drags, drifts out of the harbour on the 18th and is towed back, and parts her shore hawser on the 19th. That afternoon she gets out past Kigarnee point with Forresters Island bearing west. On the 20th she is at sea in a hard westerly gale with North Island in sight."
+}

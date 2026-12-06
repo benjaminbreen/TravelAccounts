@@ -1,0 +1,51 @@
+{
+  "leaf": 24,
+  "kind": "sea-log",
+  "running_head": "Round the World. South Atlantic Ocean",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "Sunday Oct 14th 1821",
+      "date_iso": "1821-10-14",
+      "place_ms": "",
+      "courses": ["S W by S", "South", "S E", "S E by S"],
+      "winds": ["West", "W N W"],
+      "margin": "109",
+      "text": "Begins with light breezes from the\nwestward and pleasant all drawing sail\nout\nMidnight light breezes & Clear\nEnds with light winds & Cloudy and Cool\nweather\nObs Lat 43.21\n60 ds out",
+      "lat_ms": "Obs Lat 43.21",
+      "lon_ms": "",
+      "lat": -43.35,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Monday Oct 15th 1821",
+      "date_iso": "1821-10-15",
+      "place_ms": "",
+      "courses": ["South", "S S W", "S W ½ W", "S W ½ S", "S W ½ W", "S.S.W.", "South", "S.E."],
+      "winds": [],
+      "margin": "128",
+      "text": "Begins Light Breezes & pleasant\nAt 6 P.M took in the Trysail At 8 Set it again\nFirst part thick and Rainy At 11 P.M set\nthe F. T. M Steeringsail At 2 A.M.[?] took in\nTop M. Steeringsail and F and M Top G\nSails — fresh breezes & Rainy\nAt 6 AM Set the T. G. Sails\nEnds Pleasant & Cool\nAt 10 AM saw a piece of\nwreck to windward plank &c\nObs Lat 45.09 S\n61 ds Out",
+      "lat_ms": "Obs Lat 45.09 S",
+      "lon_ms": "",
+      "lat": -45.15,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Tuesday Oct 16th 1821",
+      "date_iso": "1821-10-16",
+      "place_ms": "",
+      "courses": ["W by S", "W by S ½ S", "W.S.W.", "S W. ½ S", "S.S.W"],
+      "winds": ["S by W", "W N W"],
+      "margin": "Calm\n115",
+      "text": "Begins with strong breezes from the Southward and\nsqually At ½ past Meridian Tackd ship to the Westward\nAt 3 P.M took in the Fore and Main Top. G. Sails At 5 P.M\nTook in the Gib, at 9 Set Gib and M. T. G Sail At 1 AM\nset the Trysail and F. Top G. Sail and Fore Top M Steeringsail\nAt 5 took in T. M. Steeringsail At 6 AM double reef the\nTop Sails and Trysail and took in the Gib, At 12\nModerate made sail\nNo Obs\n62 ds out from Boston\nU. S. America",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "Oct 14 latitude: the second digit is overwritten, read as 43.21 (no hemisphere letter written; south from context). The pencilled figures 109, 128, 115 at the foot of the K columns are daily distance totals. The half-point sign in courses (read as ½) looks like a 'p' in places. Oct 15 'At 2 A.M.' could be 'P.M.' as written. 'Calm' is written across the K column at hours 11-12 on Oct 16.",
+  "summary": "The Rob Roy runs south in the South Atlantic from about 43 to 45 S, 60 to 62 days out from Boston, in light then strong squally winds. On 15 October a piece of wreck with plank is seen to windward."
+}

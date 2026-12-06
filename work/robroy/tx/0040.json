@@ -1,0 +1,51 @@
+{
+  "leaf": 40,
+  "kind": "sea-log",
+  "running_head": "Boston to the Coast of N W America",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "Saturday 1 December 1821",
+      "date_iso": "1821-12-01",
+      "place_ms": "",
+      "courses": ["N W"],
+      "winds": ["E N E", "Do", "East"],
+      "margin": "172",
+      "text": "Commences with fine Breezes from the Eastd\nall drawing sail out[?]\nAt 2 AM Took in the Spencer\nEnds strong breezes and hazy\nwith light squalls of rain\nObs Lat 18.14[?] S\nLong by Obs dis of Sun & Moon\nat 12 P M . . . 98.10 W\n108 ds from Boston",
+      "lat_ms": "Obs Lat 18.14[?] S",
+      "lon_ms": "98.10 W",
+      "lat": -18.233,
+      "lon": -98.167
+    },
+    {
+      "continued": false,
+      "date_ms": "Sunday 2d December 1821 Pacific Ocean",
+      "date_iso": "1821-12-02",
+      "place_ms": "",
+      "courses": ["N W", "N W by W", "N W"],
+      "winds": ["East", "N E", "S E"],
+      "margin": "164",
+      "text": "Commences with Gentle breezes and pleasant\nAt 1/2 past 12 AM took in Lower Steeringsail Spencer\nand hauld up the M Sail — Squally and heavy\nshowers of Rain\nAt 2 Set them again\nAt 9 Set Larbod ^Lower^ and M. T. G Steeringsail\nEnds Pleasant\nObs Lat 16.21 S\nLong by Obs At. 3 P.M. . . . 100.19 W",
+      "lat_ms": "Obs Lat 16.21 S",
+      "lon_ms": "100.19 W",
+      "lat": -16.35,
+      "lon": -100.317
+    },
+    {
+      "continued": false,
+      "date_ms": "Monday Dec 3d 1821",
+      "date_iso": "1821-12-03",
+      "place_ms": "",
+      "courses": ["N W"],
+      "winds": ["East"],
+      "margin": "187\n~~[illegible]~~",
+      "text": "Begins with strong breezes and heavy showers of\nrain At 2 PM Set the Spencer & M Sail\nAt 7 PM took in the Spencer and Lower Steeringsail\n~~At 6 AM Set Lower Steeringsail~~ and Spencer\nEnds pleasant Obs Lat 14.19 S\nLong by dis of ☉ & ☽ At. 4 PM . 102.25 W\n110 ds out",
+      "lat_ms": "Obs Lat 14.19 S",
+      "lon_ms": "102.25 W",
+      "lat": -14.317,
+      "lon": -102.417
+    }
+  ],
+  "uncertain": "1 Dec: latitude minutes read 18.14 but the figure is crowded (could be 18.11 with a stray stroke); 'all drawing sail out' last word looks like 'one'. The letters 'C' and 'W' above the 2 Dec columns are column headings (Courses, Winds), not entries. 3 Dec: 'East' in the winds column has a line through it, possibly the ruling; a struck-out number sits under the margin figure 187. Sun and moon are drawn as symbols on 3 Dec.",
+  "summary": "Sea log, 1 to 3 December 1821, running north-west before easterly trades in the South Pacific from about 18 S 98 W to 14 S 102 W, with squalls and showers; longitude taken by lunar distance. 108 to 110 days from Boston."
+}

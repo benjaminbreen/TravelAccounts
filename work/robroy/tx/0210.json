@@ -1,0 +1,51 @@
+{
+  "leaf": 210,
+  "kind": "sea-log",
+  "running_head": "towards Rio de Janeiro",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "Monday 9th May",
+      "date_iso": "1825-05-09",
+      "place_ms": "",
+      "courses": [],
+      "winds": [],
+      "margin": "",
+      "text": "Begins moderate from the N W & clear\nduring the night the same At 10 Ob tack ship to the North\nAt 7 tackd to the Southd moderate from the N W\nAt 11 Ob a Sail passed us about 5 miles to Windward\nsupposed to be an english ship, bound round the cape\nAt 10 Obsd Dis of Sun & Moon gave Long 19.35\nDis pr Log 78 miles Obs Latt 35.44\nwhole dis from Canton 7344 miles Long in 19 23\n117 mile pr day. from Java head 39 days out 5292 miles is 136\nmiles pr day & 6 miles pr hour I make these calculations[?] to\ngratify the commander of the Man of war Brig Lascar\nmounting 6 Iron guns & 8 quakers 5[illegible] [illegible] from Boston[?] &c",
+      "lat_ms": "Obs Latt 35.44",
+      "lon_ms": "Long in 19 23",
+      "lat": -35.733,
+      "lon": 19.383
+    },
+    {
+      "continued": false,
+      "date_ms": "Tuesday 10th May",
+      "date_iso": "1825-05-10",
+      "place_ms": "",
+      "courses": [],
+      "winds": [],
+      "margin": "",
+      "text": "Commences moderate from the N & pleasant weather\n& a smooth sea\nThe night clear & pleasant\nAt day light a Brig passed us to windward steering East\nends Moderate from the North a sail in sight to the N E\nstanding as ourselves\nObs Latt 35.14\nLong by Obs of[?] Sun[?] & Moon[?] 17 42 E\nDis 102 Miles Var 2¼ pts 2¼",
+      "lat_ms": "Obs Latt 35.14",
+      "lon_ms": "17 42 E",
+      "lat": -35.233,
+      "lon": 17.7
+    },
+    {
+      "continued": false,
+      "date_ms": "Wednesday 11th 1825",
+      "date_iso": "1825-05-11",
+      "place_ms": "",
+      "courses": [],
+      "winds": [],
+      "margin": "",
+      "text": "A moderate breeze from the North & clear weather\nat sun down saw a sail ahead standing to the East\nwhich I suppose passed us after dark\nduring the night & latter part very light winds\n& a long swell from the S.W.\nat 9 Long by Obsd was 16°08 — is long in 16.01 East\n2¼ pts Dis 76 Miles Obs Latt 34.54",
+      "lat_ms": "Obs Latt 34.54",
+      "lon_ms": "long in 16.01 East",
+      "lat": -34.9,
+      "lon": 16.017
+    }
+  ],
+  "uncertain": "Large water stain over the lower part of the Monday entry and the Tuesday heading. The last line of Monday is partly lost: after '8 quakers' a figure beginning with 5 and a word, then what looks like 'from Boston &c'. 'calculations' is a faint reading. In Tuesday's longitude line the words for sun and moon are heavily abbreviated. Latitudes have no S written; south is taken from the position off the Cape. Longitudes taken as east.",
+  "summary": "The Lascar rounds the Cape of Good Hope westward, 9-11 May 1825, bound towards Rio de Janeiro, passing several sail. The writer reckons 7344 miles from Canton and 5292 miles in 39 days from Java Head, and makes a joke of the 'Man of war Brig Lascar' with 6 iron guns and 8 quakers."
+}

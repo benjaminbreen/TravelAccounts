@@ -1,0 +1,64 @@
+{
+  "leaf": 96,
+  "kind": "journal",
+  "running_head": "of North West America 1822",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "2d July",
+      "date_iso": "1822-07-02",
+      "place_ms": "Tumgass",
+      "text": "Begins with light winds from the Southd and cool\nemployed taking out the Powder and carrying it to diferent\nvessels no trade and no natives along side.",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "3d July to 12",
+      "date_iso": "1822-07-03",
+      "place_ms": "Tumgass",
+      "text": "During this time the independance of my Country was celebrated by\na salute from all the vessels in the harbour with their ~~[illegible]~~ Flags ~~[illegible]~~\naloft &c &c 5 Commenced smoaking our vessel 8th and 9th taking the\ncargo (on shore) from the Hamilton and collecting the trade for skins turned\nover to the diferent vessels 34 Blacks and about 80 Land furs 9 & 10th very busy in\nwriting to my friends pr Hamilton during this time it has been almost a\ncontinual gale of wind with rain & fog",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "13 July",
+      "date_iso": "1822-07-13",
+      "place_ms": "Tumgass",
+      "text": "Begins with light breeses from the Northd & Wesd at 10 ~~in~~\nthe forenoon hove up and proceeded with light winds out of\nthe harbour together with the Sultan Fredrick Laskar & Owhyhee\nthe ^two^ latter bound to Kigarnee Pearl, Harbour, the Sultan & ourselves\nto Skilegates[?] & Sebastiers[?] the Fredrick to Massett & North Island\n~~[illegible]~~ in going in or to Tumgass or the outer Harbour keep the larboard\nside on board it is bold as on the opposite side a little to the\nwesd of the lone rock is a shoal runs off nearly half way across\nthe passage and at low water there is a quantity of kelp on it\nwe run over it in 3 & 3 1/2 fathom water. on board an Indian\nwho calls himself Mr Sharger[?], ~~[illegible]~~ he has 4 Skins.",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "14th",
+      "date_iso": "1822-07-14",
+      "place_ms": "",
+      "text": "At 5 OC this morning passed point Rose ~~[illegible]~~ with\na good breese off Bold hill a canoe came off but we\ngoing so fast he could not reach ~~[illegible]~~ us. and being vexed I\nsuppose fired a musket charged with a ball which passed\nbut a short distance from us at 3 off Skitegats Bar\nhad soundings one time 3 fathom after entering the Bay took\nthe wind ahead and were forced to beat up. off the first\nIsland on the ~~Larboard~~ ^Starboard^ Side five fathom. it must have\na good birth. at 8 Came to anchor in 14 fathom water\nand old Eeaster Connor[?] the Chief on board he is called the\nLargest Indian on the coast and is certainly the fatest I have\nseen. the Sultan in Company",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "15th",
+      "date_iso": "1822-07-15",
+      "place_ms": "Skedegates",
+      "text": "Begins with a calm and towards noon light showers of\nrain a few natives on board and along side but no trade\nat this place last season the Lascar & Hamilton had a brus with the\nIndians and killed the natives say three of them. particulars when\nI have time",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "The first entry is dated '2d July' in the margin, the same day as the last entry on leaf 95 (a small mark above the 2 may be a correction; the next entry begins at the 3rd, so one of the two may really be a different day). The entry '3d July to 12' covers ten days in one paragraph; date_iso gives the first day. Two smudged or wiped-out words flank 'Flags'. The brig name is spelled 'Laskar' on the 13th and 'Lascar' on the 15th. 'Kigarnee Pearl, Harbour' is written so, with no 'and'. The place name is spelled three ways on this leaf: 'Skilegates' (13th, the fourth letter could be l or t), 'Skitegats Bar' (14th), and 'Skedegates' in the margin by the 15th. 'Massett' fairly clear. 'Mr Sharger' (13th) doubtful, could be 'Shargee' or 'Sharyer'; a struck word follows. The chief's name on the 14th, read 'Eeaster Connor', is doubtful letter by letter (could be 'Easter Connar'). 'Tumgass' could be 'Tungass'. 'brus' (15th) is written so, for brush.",
+  "summary": "At Tumgass 2–12 July 1822: powder distributed to the other vessels, the Fourth of July saluted by all the vessels, the brig smoked, cargo taken from the Hamilton and letters written home by her. On 13 July the Rob Roy sails with the Sultan, Fredrick, Laskar and Owhyhee, and with the Sultan anchors on the 14th at Skedegates, where the very fat chief comes on board; the Lascar and Hamilton had a fight with the Indians there the season before."
+}

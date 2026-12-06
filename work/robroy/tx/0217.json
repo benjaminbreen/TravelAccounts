@@ -1,0 +1,65 @@
+{
+  "leaf": 217,
+  "kind": "sea-log",
+  "running_head": "Lascar from Canton",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "South Sunday June 5th Atlantic",
+      "date_iso": "1825-06-05",
+      "place_ms": "",
+      "courses": [],
+      "winds": [],
+      "margin": "",
+      "text": "Begins light & baffling winds from\nthe Northd & cloudy during the night the\nsame & heavy showers of rain\nday light wind veerd to the N.E & clear ends do\nDis 47 Miles Course West Ob Latd 22.48\nVar 3/4 pt West Long 25 49\nAt Meridian saw a large ship 6[?] miles to the\nWindward",
+      "lat_ms": "Ob Latd 22.48",
+      "lon_ms": "Long 25 49",
+      "lat": -22.8,
+      "lon": -25.82
+    },
+    {
+      "continued": false,
+      "date_ms": "Monday 6 June",
+      "date_iso": "1825-06-06",
+      "place_ms": "",
+      "courses": [],
+      "winds": [],
+      "margin": "",
+      "text": "Commences with moderate breezes from the N N E\n& clear Sun down Var pr Amplitude 6.08 West\nDuring the night fresh breezes & clear ends the same\nCourse W by N Long 27.58\nDis 119 Miles Latd [illegible]",
+      "lat_ms": "Latd [illegible]",
+      "lon_ms": "Long 27.58",
+      "lat": null,
+      "lon": -27.97
+    },
+    {
+      "continued": false,
+      "date_ms": "Tuesday 7th",
+      "date_iso": "1825-06-07",
+      "place_ms": "",
+      "courses": [],
+      "winds": [],
+      "margin": "",
+      "text": "Begins fresh breezes from the North\nDuring the night squally with rain\nDis 134 Miles Ob Latd 22.54\nLong 30.24",
+      "lat_ms": "Ob Latd 22.54",
+      "lon_ms": "Long 30.24",
+      "lat": -22.9,
+      "lon": -30.4
+    },
+    {
+      "continued": false,
+      "date_ms": "Wednesday 8th 1825",
+      "date_iso": "1825-06-08",
+      "place_ms": "",
+      "courses": [],
+      "winds": [],
+      "margin": "",
+      "text": "Continuance of moderate winds from N by W\n& clear weather occasionaly however squalls\nof rain At 9 AM Obs Dis of Sun & moon\ngave Long in 30.11 West\nDis 95 Ob Latd 23.11\nContinuance of a southerly current\nCo W by N",
+      "lat_ms": "Ob Latd 23.11",
+      "lon_ms": "Long in 30.11 West",
+      "lat": -23.18,
+      "lon": -30.18
+    }
+  ],
+  "uncertain": "Large water stain and mould over the centre of the page; the ink is faint there. No N or S is written beside the latitudes on this leaf; they are taken as south from the date line ('South ... Atlantic') and from the next leaf (headed towards Rio de Janeiro, latitudes marked S). Monday's latitude was not filled in or is lost in the stain. '6 miles' doubtful (could be 8). 'Var 3/4 pt West' and 'Var pr Amplitude 6.08 West' read through the stain. Last line 'Co W by N' is in fainter ink or pencil. No ruled H/K/F columns on this page.",
+  "summary": "Brig Lascar from Canton in the South Atlantic, 5-8 June 1825, steering west and W by N in about 23 S in light to fresh northerly and north-east winds with squalls of rain. A large ship is seen to windward on the 5th; a lunar observation on the 8th gives longitude 30.11 West; a southerly current is noted."
+}

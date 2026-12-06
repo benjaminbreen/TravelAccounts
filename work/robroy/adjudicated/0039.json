@@ -1,0 +1,43 @@
+[
+ {
+  "first": "105",
+  "second": "165",
+  "correct": "165",
+  "verdict": "second",
+  "note": "middle figure is a looped 6 as written (count of days should be 105)"
+ },
+ {
+  "first": "the",
+  "second": "",
+  "correct": "",
+  "verdict": "second",
+  "note": "only one \"the\", at the end of the insertion; a second caret after drank has no separate word"
+ },
+ {
+  "first": "Drownded",
+  "second": "Drown d",
+  "correct": "Drownded",
+  "verdict": "first",
+  "note": "a letter stands between the two d's (e or i); not a bare superscript d"
+ },
+ {
+  "first": "A M",
+  "second": "Am",
+  "correct": "Am",
+  "verdict": "equivalent",
+  "note": "spacing and case of m only"
+ },
+ {
+  "first": "Larbourd",
+  "second": "Larboard",
+  "correct": "Larbourd",
+  "verdict": "first"
+ },
+ {
+  "first": "furld",
+  "second": "furl d",
+  "correct": "furld",
+  "verdict": "equivalent",
+  "note": "superscript d written inline or with apostrophe"
+ }
+]

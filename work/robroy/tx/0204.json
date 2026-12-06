@@ -1,0 +1,51 @@
+{
+  "leaf": 204,
+  "kind": "sea-log",
+  "running_head": "Rio de Janeiro 1825",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "Thursday 21th Ap",
+      "date_iso": "1825-04-21",
+      "place_ms": "",
+      "courses": ["W 1/2 N 16 hours", "8 hours W.N.W."],
+      "winds": ["N. E", "N W", "S. W"],
+      "margin": "",
+      "text": "Begins moderate from the N. E & thick squally\nweather & rain at 4 P M Wind vierd to N W with rain\n& thick. clouds in all stearing sails\nAt 4 AM took the Wind at S. W. & soon after clear\ntacked ship to the N & Westd\nEnds fresh breezes from S. W & squally\nObs Latt 27 00 S\nVar 2 points West\nDis 115 Miles Course W 1/2 N 16 hours 48.50\n8 hours W.N.W.",
+      "lat_ms": "Obs Latt 27 00 S",
+      "lon_ms": "48.50",
+      "lat": -27.0,
+      "lon": 48.833
+    },
+    {
+      "continued": false,
+      "date_ms": "Friday 22 Ap",
+      "date_iso": "1825-04-22",
+      "place_ms": "",
+      "courses": ["W"],
+      "winds": ["S S W", "South", "S S W"],
+      "margin": "",
+      "text": "Commences moderate from the S S W & a long swell\nfrom the same quarter during the night squally with\nrain at 12 wind vierd to South\nends clear weather & moderate breezes from S S W\nObs Dis 105 Var 2 points\nObs Latt 27.16\nCourse W Bonetos alongside but ^will not bite^ Longe 46 53 E",
+      "lat_ms": "Obs Latt 27.16",
+      "lon_ms": "Longe 46 53 E",
+      "lat": -27.267,
+      "lon": 46.883
+    },
+    {
+      "continued": false,
+      "date_ms": "Saturday 23 April",
+      "date_iso": "1825-04-23",
+      "place_ms": "",
+      "courses": ["West"],
+      "winds": ["S W"],
+      "margin": "",
+      "text": "Begins moderate or rather light airs from the S W & clear\nweather all drawing sail out during the night\npleasant latter part the same saw a piece of Drift\nwood soon after meridian Obsd Dis of Sun & moon gave\nLonge 46.36\nDis 87 Miles Obs Latt 27 48\nCourse West by Act 45.20 E\nDis 46.36 E\nMagc W 34. 30 N\nW 13 30\n21 00 Var West\n[pencil sum at right:] 46 36\n45 20\n1 16",
+      "lat_ms": "Obs Latt 27 48",
+      "lon_ms": "by Act 45.20 E / Dis 46.36 E",
+      "lat": -27.8,
+      "lon": 46.6
+    }
+  ],
+  "uncertain": "Running head completes 'Lascar towards' on the facing page. Thursday: the figure 48.50 stands alone at the right, without a label, in the place where the longitude is usually written; taken as longitude East. 'stearing sails' is the apparent spelling (studding sails). Friday and Saturday latitudes have no N/S letter (south assumed). Friday: 'will not bite' is a small insertion above the line. Saturday: two longitudes are given, 45.20 E by account and 46.36 E by lunar distance; lon uses the observed (lunar) value as instructed, although it differs by 1 degree 16' from the account, a difference the writer has worked out in pencil at the foot. The amplitude sum reads 'Mag W 34.30 N / W 13 30 / 21 00 Var West'. Distance on Saturday read 87 (the 8 is cramped).",
+  "summary": "Brig Lascar towards Rio de Janeiro, 21-23 April 1825, south of Madagascar at about 27-28 S, 49 to 46 E. Wind shifts from NE through NW to SW with rain; bonitos alongside that will not bite; a piece of driftwood seen; lunar-distance longitude 46.36 E against 45.20 E by account, and 21 degrees west variation."
+}

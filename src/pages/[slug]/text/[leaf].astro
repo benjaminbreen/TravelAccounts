@@ -1,0 +1,189 @@
+---
+import Base from "../../../layouts/Base.astro";
+import { slugs, meta, leaves, entities, fmtDate, pad, typeLabel } from "../../../lib/texts";
+export function getStaticPaths() {
+  return slugs().flatMap((slug) => leaves(slug).map((l) => ({ params: { slug, leaf: String(l.leaf) } })));
+}
+const { slug, leaf } = Astro.params;
+const m = meta(slug!);
+const L = leaves(slug!);
+const n = Number(leaf);
+const l = L[n];
+const E = new Map(entities(slug!).map((e) => [e.id, e]));
+const sec = m.sections.find((s) => s.id === l.section);
+const ids: string[] = [];
+for (const e of l.entries) for (const id of (e as any).ents || []) if (!ids.includes(id)) ids.push(id);
+const notes = ids.map((id) => E.get(id)!).filter(Boolean);
+const order = ["person", "people", "ship", "place", "word", "goods"];
+notes.sort((a, b) => order.indexOf(a.type) - order.indexOf(b.type));
+const range = l.first ? (l.last && l.last !== l.first ? `${fmtDate(l.first)} – ${fmtDate(l.last)}` : fmtDate(l.first)) : "";
+const src = m.source.pageUrl.replace("{leaf}", String(n));
+const vocab = (l as any).vocab as { id: string; title: string; href: string; rows: any[] }[] | undefined;
+const title = `Leaf ${n}${range ? ` · ${range}` : ""} · ${m.short}`;
+---
+<Base title={title} description={l.summary} slug={slug} sub="text" image={`/scans/${slug}/${pad(n)}.webp`}>
+  <div class="bar">
+    <div class="wrap">
+      <a class="pn" href={n > 0 ? `/${slug}/text/${n - 1}` : undefined} rel="prev" aria-label="Previous leaf" id="prev">←</a>
+      <div class="where">
+        <span class="mono lf">Leaf {n} <span class="faint">of {m.leaves - 1}</span></span>
+        {sec && <a class="sec" href={`/${slug}/text#${sec.id}`}>{sec.title}</a>}
+        {range && <span class="dt">{range}</span>}
+        {l.place && <span class="pl">{l.place}</span>}
+      </div>
+      <form class="jump" id="jump"><label class="sr-only" for="jl">Go to leaf</label><input id="jl" class="mono" type="number" min="0" max={m.leaves - 1} placeholder="leaf" /></form>
+      <a class="pn" href={n < m.leaves - 1 ? `/${slug}/text/${n + 1}` : undefined} rel="next" aria-label="Next leaf" id="next">→</a>
+    </div>
+  </div>
+  <div class="wrap facing">
+    <figure class="scan">
+      <div class="frame" id="frame"><img id="scan" src={`/scans/${slug}/${pad(n)}.webp`} alt={`Manuscript leaf ${n}`} width="1400" /></div>
+      <figcaption>
+        <button type="button" id="zoom" class="tool">Zoom</button>
+        <a class="tool" href={src} target="_blank" rel="noopener">This page at the {m.source.name} ↗</a>
+        <span class="faint">{m.repository}, {m.shelfmark}</span>
+      </figcaption>
+    </figure>
+    <article class="tx" data-lines="ms">
+      <header class="tx-head">
+        {l.summary && <p class="sum">{l.summary}</p>}
+        <div class="opts">
+          {l.head && <span class="rh"><span class="label">Running head</span> {l.head}</span>}
+          {l.entries.length > 0 && <button type="button" class="tool" id="lines" aria-pressed="false">Run lines together</button>}
+        </div>
+      </header>
+      {l.kind === "blank" && !vocab && <p class="blank">This page is blank.</p>}
+      {l.entries.map((e) => (
+        <section class="entry" id={e.id}>
+          {(e.date_iso || e.date_ms || e.place_ms) && (
+            <header>
+              {e.continued && <span class="label">continued</span>}
+              {e.date_iso && <time datetime={e.date_iso}>{fmtDate(e.date_iso)}</time>}
+              {e.place_ms && <span class="pl" set:html={e.place_ms.replace(/\[\?\]/g, "?")} />}
+              {e.lat != null && <a class="pos mono" href={`/${slug}/map#${e.date_iso}`} title="Show on the map">{Math.abs(e.lat).toFixed(2)}°{e.lat >= 0 ? "N" : "S"}{e.lon != null ? ` ${Math.abs(e.lon).toFixed(2)}°${e.lon >= 0 ? "E" : "W"}` : ""}</a>}
+            </header>
+          )}
+          <div class="body" set:html={e.html} />
+          {(e.courses || e.winds || e.margin) && (
+            <dl class="cols">
+              {e.courses && <><dt>Courses</dt><dd set:html={e.courses.join(" · ")} /></>}
+              {e.winds && <><dt>Winds</dt><dd set:html={e.winds.join(" · ")} /></>}
+              {e.margin && <><dt>Margin</dt><dd set:html={e.margin} /></>}
+            </dl>
+          )}
+        </section>
+      ))}
+      {vocab && (
+        <section class="vocab">
+          <p class="note">The word lists on leaves 68–72 are edited in full, with identifications, at <a href={vocab[0].href}>Wordes of their Language</a>. The readings below are taken from that edition.</p>
+          {vocab.filter((t) => t.rows.length).map((t) => (
+            <div>
+              <h3><a href={t.href}>{t.title}</a> <span class="faint">{t.rows.length} entries on this leaf</span></h3>
+              <table><tbody>{t.rows.map((r) => <tr><td class="hw">{r.hw}</td><td>{r.gloss}</td></tr>)}</tbody></table>
+            </div>
+          ))}
+        </section>
+      )}
+      {notes.length > 0 && (
+        <section class="notes">
+          <h2 class="label">Notes to this leaf</h2>
+          {notes.map((e) => (
+            <div class="nt" id={`n-${e.id}`}>
+              <span class={`ty t-${e.type}`}>{typeLabel[e.type].replace(/s$/, "").replace("People", "Person")}</span>
+              <p><a class="nm" href={`/${slug}/people-and-places#${e.id}`}>{e.name}</a>{e.modern && e.modern !== e.name ? <span class="mod"> · {e.modern}</span> : ""}. <span set:html={e.note} /></p>
+            </div>
+          ))}
+        </section>
+      )}
+      {l.uncertain && (
+        <details class="unc"><summary class="label">Textual notes</summary><p>{l.uncertain}</p></details>
+      )}
+      <nav class="foot-pn">
+        {n > 0 ? <a href={`/${slug}/text/${n - 1}`}>← Leaf {n - 1}</a> : <span />}
+        {n < m.leaves - 1 ? <a href={`/${slug}/text/${n + 1}`}>Leaf {n + 1} →</a> : <span />}
+      </nav>
+    </article>
+  </div>
+  <script is:inline define:vars={{ slug, max: m.leaves - 1 }}>
+    const go = (id) => { const a = document.getElementById(id); if (a && a.href) location.href = a.href; };
+    addEventListener("keydown", (e) => {
+      if (e.target.matches("input, textarea") || e.metaKey || e.ctrlKey || e.altKey) return;
+      if (e.key === "ArrowLeft") go("prev"); if (e.key === "ArrowRight") go("next");
+    });
+    document.getElementById("jump").addEventListener("submit", (e) => {
+      e.preventDefault(); const v = Number(document.getElementById("jl").value);
+      if (v >= 0 && v <= max) location.href = `/${slug}/text/${v}`;
+    });
+    const frame = document.getElementById("frame"), zb = document.getElementById("zoom");
+    const setZoom = (on, ev) => {
+      frame.classList.toggle("zoomed", on); zb.textContent = on ? "Fit page" : "Zoom";
+      if (on && ev) { const r = frame.getBoundingClientRect(); const fx = (ev.clientX - r.left) / r.width, fy = (ev.clientY - r.top) / r.height;
+        requestAnimationFrame(() => { frame.scrollLeft = fx * frame.scrollWidth - r.width / 2; frame.scrollTop = fy * frame.scrollHeight - r.height / 2; }); }
+    };
+    zb.addEventListener("click", () => setZoom(!frame.classList.contains("zoomed")));
+    document.getElementById("scan").addEventListener("click", (e) => setZoom(!frame.classList.contains("zoomed"), e));
+    const tx = document.querySelector(".tx"), lb = document.getElementById("lines");
+    const apply = (run) => { tx.dataset.lines = run ? "run" : "ms"; if (lb) { lb.setAttribute("aria-pressed", run); lb.textContent = run ? "Show lines as written" : "Run lines together"; } };
+    try { apply(localStorage.getItem("lines") === "run"); } catch (e) {}
+    lb?.addEventListener("click", () => { const run = tx.dataset.lines !== "run"; apply(run); try { localStorage.setItem("lines", run ? "run" : "ms"); } catch (e) {} });
+    document.querySelectorAll("a.ent").forEach((a) => a.addEventListener("click", (e) => {
+      const t = document.getElementById("n-" + a.dataset.ent); if (!t) return;
+      e.preventDefault(); document.querySelectorAll(".nt.on").forEach((x) => x.classList.remove("on"));
+      t.classList.add("on"); t.scrollIntoView({ block: "center", behavior: "smooth" });
+    }));
+  </script>
+</Base>
+<style>
+  .bar { position: sticky; top: 58px; z-index: 20; background: color-mix(in srgb, var(--bg) 94%, transparent); backdrop-filter: blur(10px); border-bottom: 1px solid var(--rule); }
+  .bar .wrap { display: flex; align-items: center; gap: 14px; min-height: 46px; }
+  .pn { display: inline-grid; place-items: center; width: 32px; height: 32px; border: 1px solid var(--rule); border-radius: 50%; }
+  .pn:not([href]) { opacity: 0.3; pointer-events: none; }
+  .where { flex: 1; display: flex; flex-wrap: wrap; gap: 4px 16px; align-items: baseline; font-size: 13.5px; }
+  .where .lf { font-size: 12.5px; } .where .sec { color: var(--ink-2); } .where .dt { font-family: var(--f-serif); font-size: 16px; } .where .pl { color: var(--ink-3); }
+  .jump input { width: 64px; padding: 5px 8px; border: 1px solid var(--rule); border-radius: var(--radius); background: var(--surface); color: var(--ink); font-size: 12.5px; }
+  .facing { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(20px, 3.5vw, 52px); padding-top: 24px; align-items: start; }
+  .scan { margin: 0; position: sticky; top: 120px; }
+  .frame { max-height: calc(100vh - 176px); overflow: auto; border: 1px solid var(--rule); background: #2a2824; border-radius: var(--radius); }
+  .frame img { width: 100%; cursor: zoom-in; }
+  .frame.zoomed img { width: 220%; max-width: none; cursor: zoom-out; }
+  figcaption { display: flex; flex-wrap: wrap; gap: 6px 14px; align-items: center; margin-top: 10px; font-size: 12.5px; }
+  .tool { border: 1px solid var(--rule); background: transparent; border-radius: 999px; padding: 4px 11px; font-size: 12.5px; color: var(--ink-2); }
+  .tool:hover { border-color: var(--accent); color: var(--accent); }
+  .tx-head { border-bottom: 1px solid var(--rule); padding-bottom: 14px; margin-bottom: 6px; }
+  .sum { font: italic 400 1.08rem/1.5 var(--f-serif); color: var(--ink-2); }
+  .opts { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 16px; align-items: center; margin-top: 12px; font-size: 13px; color: var(--ink-2); }
+  .rh .label { margin-right: 6px; }
+  .entry { padding-block: 20px; border-bottom: 1px solid var(--rule-2); scroll-margin-top: 130px; }
+  .entry:target { background: linear-gradient(90deg, var(--mark), transparent 70%); }
+  .entry > header { display: flex; flex-wrap: wrap; gap: 4px 14px; align-items: baseline; margin-bottom: 8px; }
+  .entry time { font: 500 12px var(--f-ui); letter-spacing: 0.1em; text-transform: uppercase; color: var(--accent); }
+  .entry .pl { font-size: 13px; color: var(--ink-3); }
+  .entry .pos { margin-left: auto; font-size: 11.5px; color: var(--ink-3); border-bottom: 1px dotted var(--ink-3); }
+  .body { font: 400 1.14rem/1.6 var(--f-serif); }
+  .body :global(.ln) { display: block; padding-left: 1.2em; text-indent: -1.2em; }
+  .tx[data-lines="run"] .body :global(.ln) { display: inline; padding: 0; }
+  .tx[data-lines="run"] .body :global(.ln)::after { content: " "; }
+  .tx :global(del) { color: var(--ink-3); text-decoration-thickness: 1px; }
+  .tx :global(.ins) { font-size: 0.82em; vertical-align: 0.38em; color: var(--ink-2); }
+  .tx :global(.ins)::before { content: "⸌"; color: var(--ink-3); } .tx :global(.ins)::after { content: "⸍"; color: var(--ink-3); }
+  .tx :global(.ed) { font: 0.8em var(--f-ui); color: var(--ink-3); }
+  .tx :global(.q) { font: 600 0.62em var(--f-ui); vertical-align: 0.6em; color: var(--accent); margin-left: 1px; cursor: help; }
+  .tx :global(a.ent) { text-decoration: underline dotted; text-decoration-color: color-mix(in srgb, var(--accent) 55%, transparent); text-underline-offset: 4px; text-decoration-thickness: 1.5px; }
+  .tx :global(a.ent:hover) { background: var(--mark); color: inherit; }
+  .cols { display: grid; grid-template-columns: auto 1fr; gap: 2px 12px; margin: 10px 0 0; font: 12px/1.5 var(--f-mono); color: var(--ink-3); }
+  .cols dt { letter-spacing: 0.08em; text-transform: uppercase; font: 500 10.5px/1.9 var(--f-ui); } .cols dd { margin: 0; }
+  .blank { padding-block: 40px; color: var(--ink-3); font: italic 1.1rem var(--f-serif); }
+  .notes { margin-top: 28px; padding-top: 14px; border-top: 1px solid var(--ink); }
+  .nt { display: grid; grid-template-columns: 62px 1fr; gap: 12px; padding: 9px 6px; border-bottom: 1px solid var(--rule-2); scroll-margin-top: 140px; transition: background 0.3s; }
+  .nt.on, .nt:target { background: var(--mark); }
+  .nt .ty { font: 500 10px/2 var(--f-ui); letter-spacing: 0.1em; text-transform: uppercase; color: var(--ink-3); }
+  .nt p { font: 400 1rem/1.5 var(--f-serif); color: var(--ink-2); }
+  .nt .nm { color: var(--ink); font-weight: 600; } .nt .mod { color: var(--ink-2); }
+  .nt :global(p a:not(.nm)) { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
+  .unc { margin-top: 22px; font-size: 13px; color: var(--ink-2); } .unc summary { cursor: pointer; } .unc p { margin-top: 8px; line-height: 1.55; max-width: 70ch; }
+  .vocab .note { font: 1rem/1.5 var(--f-serif); color: var(--ink-2); margin: 16px 0; } .vocab .note a, .vocab h3 a { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
+  .vocab h3 { font-size: 1.25rem; margin: 22px 0 8px; } .vocab h3 .faint { font: 12px var(--f-ui); }
+  .vocab table { width: 100%; border-collapse: collapse; font: 1rem/1.4 var(--f-serif); } .vocab td { padding: 4px 10px 4px 0; border-bottom: 1px solid var(--rule-2); vertical-align: top; width: 50%; } .vocab .hw { font-weight: 600; }
+  .foot-pn { display: flex; justify-content: space-between; margin-top: 28px; font-size: 14px; color: var(--ink-2); }
+  @media (max-width: 900px) { .facing { grid-template-columns: 1fr; } .scan { position: static; } .frame { max-height: 60vh; } .jump { display: none; } }
+</style>

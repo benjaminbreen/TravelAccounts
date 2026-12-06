@@ -1,0 +1,134 @@
+[
+ {
+  "first": "mosa",
+  "second": "moza",
+  "correct": "mosa",
+  "verdict": "first",
+  "note": "round s, not the z form"
+ },
+ {
+  "first": "Lũ sũ nĩaõ",
+  "second": "Lû sû nîaõ",
+  "correct": "Lũ sũ nîaõ",
+  "verdict": "neither",
+  "note": "circumflex over the i is clear; the marks over Lu and su are short flat strokes"
+ },
+ {
+  "first": "da",
+  "second": "do",
+  "correct": "da[?]",
+  "verdict": "unreadable",
+  "note": "a or o joined to the R of Rio"
+ },
+ {
+  "first": "pexinhos",
+  "second": "peixinhos",
+  "correct": "pexinhos",
+  "verdict": "first"
+ },
+ {
+  "first": "andasem",
+  "second": "andassem",
+  "correct": "andasem",
+  "verdict": "first"
+ },
+ {
+  "first": "pexes",
+  "second": "peixes",
+  "correct": "pexes",
+  "verdict": "first"
+ },
+ {
+  "first": "apertava",
+  "second": "apertavaõ",
+  "correct": "apertava[torn]",
+  "verdict": "first",
+  "note": "final letters lost at the worn edge; nothing more is visible"
+ },
+ {
+  "first": "q tos pexes",
+  "second": "qtos peixes",
+  "correct": "q tos pexes",
+  "verdict": "first"
+ },
+ {
+  "first": "a",
+  "second": "an",
+  "correct": "a[torn]",
+  "verdict": "first",
+  "note": "final letters lost at the worn edge; nothing more is visible"
+ },
+ {
+  "first": "isto",
+  "second": "isso",
+  "correct": "isto",
+  "verdict": "first"
+ },
+ {
+  "first": "pexe",
+  "second": "peixe",
+  "correct": "pexe",
+  "verdict": "first"
+ },
+ {
+  "first": "K â ins",
+  "second": "Xâins",
+  "correct": "Xâ ins",
+  "verdict": "neither",
+  "note": "first letter is two crossing strokes, X; Xâ and ins are underlined separately"
+ },
+ {
+  "first": "Cháu xèu fũ a qual",
+  "second": "Chau xeu fû aqual",
+  "correct": "Cháu xèu fũ a qual",
+  "verdict": "first"
+ },
+ {
+  "first": "faze",
+  "second": "fazen",
+  "correct": "faze[torn]",
+  "verdict": "first",
+  "note": "final letters lost at the worn edge; nothing more is visible"
+ },
+ {
+  "first": "d",
+  "second": "da",
+  "correct": "d[torn]",
+  "verdict": "first",
+  "note": "final letters lost at the worn edge; nothing more is visible"
+ },
+ {
+  "first": "caz",
+  "second": "cazo",
+  "correct": "caz[torn]",
+  "verdict": "first",
+  "note": "final letters lost at the worn edge; nothing more is visible"
+ },
+ {
+  "first": "de lhe",
+  "second": "delles",
+  "correct": "de lhe",
+  "verdict": "first",
+  "note": "no final s; lh has the ll form"
+ },
+ {
+  "first": "cousa alguã",
+  "second": "couza alguá",
+  "correct": "couza alguã",
+  "verdict": "second",
+  "note": "the letter is this hand's z (same form as in fazem, ocaziaõ); accent left as in the first reading"
+ },
+ {
+  "first": "apresentaõ",
+  "second": "aprezentaõ",
+  "correct": "aprezentaõ",
+  "verdict": "second",
+  "note": "the letter is this hand's z (same form as in fazem, ocaziaõ)"
+ },
+ {
+  "first": "Cer",
+  "second": "co",
+  "correct": "Cer",
+  "verdict": "first"
+ }
+]

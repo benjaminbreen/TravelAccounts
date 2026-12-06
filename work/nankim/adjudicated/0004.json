@@ -1,0 +1,71 @@
+[
+ {
+  "first": "Ilhas",
+  "second": "folhas",
+  "correct": "folhas",
+  "verdict": "second",
+  "note": "initial is the 8-shaped f of fomos, fora"
+ },
+ {
+  "first": "a",
+  "second": "e",
+  "correct": "a",
+  "verdict": "first"
+ },
+ {
+  "first": "precizos",
+  "second": "precisos",
+  "correct": "precizos",
+  "verdict": "first",
+  "note": "the letter is this hand's z (as in quazi, perigoza)"
+ },
+ {
+  "first": "Hiam Xan",
+  "second": "Hamxan",
+  "correct": "Ham Xan",
+  "verdict": "second",
+  "note": "stem and loop of H, then a m; no i or e between. Written Ham Xan, capital X"
+ },
+ {
+  "first": "Ho Xan",
+  "second": "Hoxan",
+  "correct": "Ho Xan",
+  "verdict": "equivalent",
+  "note": "same letters; capital X, hardly any space"
+ },
+ {
+  "first": "perigozas",
+  "second": "perigosas",
+  "correct": "perigozas",
+  "verdict": "first",
+  "note": "the letter is this hand's z (as in quazi, perigoza)"
+ },
+ {
+  "first": "luzes acezas",
+  "second": "huns alezas",
+  "correct": "luzes acezas",
+  "verdict": "first",
+  "note": "acezas is clear (c like l, z); first word l-u-z-e-s, not huns"
+ },
+ {
+  "first": "Sutaó á",
+  "second": "Sutaõ a",
+  "correct": "Sutaó a",
+  "verdict": "neither",
+  "note": "name as the first reading (the mark over o is a slanting stroke, which this hand also uses for a tilde); no accent on 'a roda'"
+ },
+ {
+  "first": "moquamquices",
+  "second": "moguamguices",
+  "correct": "moguamguices",
+  "verdict": "second",
+  "note": "both letters have the looped descender of g"
+ },
+ {
+  "first": "tres",
+  "second": "dois",
+  "correct": "tres",
+  "verdict": "first",
+  "note": "tall t, r, e, final s; no bowl of d"
+ }
+]

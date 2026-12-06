@@ -1,0 +1,94 @@
+[
+ {
+  "first": "espertolas",
+  "second": "esportolas",
+  "correct": "esportolas",
+  "verdict": "second"
+ },
+ {
+  "first": "gañ chieñ",
+  "second": "gān chièñ",
+  "correct": "gān chièñ",
+  "verdict": "second",
+  "note": "macron over a of gan; grave and tilde on chièñ"
+ },
+ {
+  "first": "&a",
+  "second": "&c",
+  "correct": "&a",
+  "verdict": "first"
+ },
+ {
+  "first": "hô chieñ",
+  "second": "hŏ chièñ",
+  "correct": "hŏ chièñ",
+  "verdict": "second"
+ },
+ {
+  "first": "antecede",
+  "second": "antecedte",
+  "correct": "antecede",
+  "verdict": "first",
+  "note": "raised e"
+ },
+ {
+  "first": "Kì",
+  "second": "Kĭ",
+  "correct": "Kì",
+  "verdict": "first",
+  "note": "grave"
+ },
+ {
+  "first": "Kì xûi chieñ",
+  "second": "Kĭ Xùi chièñ",
+  "correct": "Kì Xûi chièñ",
+  "verdict": "neither",
+  "note": "grave on Ki, capital X, circumflex on u, grave and tilde on chièñ"
+ },
+ {
+  "first": "hũ",
+  "second": "hũa",
+  "correct": "hũ",
+  "verdict": "first",
+  "note": "page edge follows"
+ },
+ {
+  "first": "raõ",
+  "second": "vaõ",
+  "correct": "raõ",
+  "verdict": "first"
+ },
+ {
+  "first": "&a",
+  "second": "&c",
+  "correct": "&a",
+  "verdict": "first"
+ },
+ {
+  "first": "noponto paremos",
+  "second": "no ponto poremos",
+  "correct": "noponto paremos[?]",
+  "verdict": "unreadable",
+  "note": "second letter of the verb under a later pen scrawl"
+ },
+ {
+  "first": "nomundo",
+  "second": "no mundo ashá de vento as q̃",
+  "correct": "nomundo ashá deVento asq̃[?]",
+  "verdict": "second",
+  "note": "ashá written as one; whether asq̃ or osq̃ is doubtful"
+ },
+ {
+  "first": "há deVento osq̃ osChinas",
+  "second": "chinas",
+  "correct": "osChinas",
+  "verdict": "neither",
+  "note": "alignment only: os before Chinas is written, partly under a scrawl"
+ },
+ {
+  "first": "os verdadeiros",
+  "second": "as verdadeiras",
+  "correct": "as verdadeiras",
+  "verdict": "second"
+ }
+]

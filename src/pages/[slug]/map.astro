@@ -34,7 +34,7 @@ const est = R.track.filter((t: any) => t.est).length;
       </div>
       {mp.kind === "detail" && itin.length > 0 && (
         <div class="itin">
-          <h3 class="label">Movements on the coast, {fmtDate(itin[0].d)} – {fmtDate(itin[itin.length - 1].d)}</h3>
+          <h3 class="label">{mp.itineraryTitle || "Movements on the coast"}, {fmtDate(itin[0].d)} – {fmtDate(itin[itin.length - 1].d)}</h3>
           <ol>
             {itin.map((x) => (
               <li data-stop={x.stop}><a href={`/${slug}/text/${x.leaf}`}>

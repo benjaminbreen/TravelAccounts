@@ -1,0 +1,58 @@
+[
+ {
+  "first": "Cathechistas",
+  "second": "cathachistas",
+  "correct": "cathachistas",
+  "verdict": "second",
+  "note": "small c; round a between th and ch"
+ },
+ {
+  "first": "Nan chum",
+  "second": "Nanchum",
+  "correct": "Nan chum",
+  "verdict": "first",
+  "note": "two parts, separately underlined; c, looped h, u, m"
+ },
+ {
+  "first": "jo en",
+  "second": "joen",
+  "correct": "Sin jo en",
+  "verdict": "first",
+  "note": "three parts, separately underlined"
+ },
+ {
+  "first": "Seraphico",
+  "second": "serafico",
+  "correct": "Seraphico",
+  "verdict": "first",
+  "note": "ph"
+ },
+ {
+  "first": "estivece",
+  "second": "estivesse",
+  "correct": "estivece",
+  "verdict": "first",
+  "note": "c written like l"
+ },
+ {
+  "first": "",
+  "second": "altos os seus juizos",
+  "correct": "[altos os seus juizos]",
+  "verdict": "equivalent",
+  "note": "in the first reading inside the writer's brackets"
+ },
+ {
+  "first": "mte",
+  "second": "mto",
+  "correct": "mte",
+  "verdict": "first",
+  "note": "raised te, same form as in continuamte."
+ },
+ {
+  "first": "miseraveis",
+  "second": "mizeraveis",
+  "correct": "mizeraveis",
+  "verdict": "second",
+  "note": "blotted z"
+ }
+]

@@ -20,6 +20,7 @@ Agents, about eight leaves each, follow `pipeline/TRANSCRIBE.md` and write `work
 
 1. Choose the leaves to read twice: every leaf for the status "read twice", or a spread sample of at least one leaf in eight for "sampled". Agents who have not seen the first reading write `work/<slug>/tx2/NNNN.json`.
 2. `python3 scripts/compare_readings.py <slug>` writes `work/<slug>/compare.json` and prints the rate of agreement.
+   Run it once, before adjudication. Adjudication corrects `tx/`, so a later run would overwrite `compare.json` with a comparison against the corrected text.
 3. Agents follow `pipeline/ADJUDICATE.md`: they settle each difference against the image, write `work/<slug>/adjudicated/NNNN.json` and correct `tx/`.
 4. `python3 scripts/accuracy.py <slug>` prints the first-reading accuracy: words wrong in the first reading (verdicts "second" and "neither") over words examined. Put the figure in the introduction and in `meta.json` (`accuracy`).
 

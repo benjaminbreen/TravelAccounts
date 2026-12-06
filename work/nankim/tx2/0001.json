@@ -1,0 +1,30 @@
+{
+  "leaf": 1,
+  "kind": "journal",
+  "running_head": "",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "",
+      "date_iso": null,
+      "place_ms": "",
+      "text": "Determinadas assim as cousas, se encomendaraõ logo\npor via de hum Christaõ, os vestidos de S. Exa. e de seu sobro. que\nse fizeraõ segundo o custume da terra, na Cidade de Cantam\ndistante da de Macaó humas vinte e tantas legoas, con=\ndiçaõ sine qua senaõ podiaõ proseguir os progectos intenta=\ndos principalmte. nestes nossos tempos; Tudo isto gastou seu\ntempo, e qdo. finalmte. se concluhiraõ, era qdo. já se espera\nva com sirta[?] a Náo do Reino, e isto motivou a S. Exa. a dilatar\npor mais alguns dias a sua partida."
+    },
+    {
+      "continued": false,
+      "date_ms": "aos 24. de Agosto ... pelos 20. de Setembro",
+      "date_iso": null,
+      "place_ms": "",
+      "text": "Logo q̃ esta chegou aos 24. de Agosto dia do Apor.[?] S. Bartholo\nmeu cuidou S. Exa. em mandar receber as cartas e algumas enco\nmendas q̃ lhe vinhaõ do Reino, e naõ com menos cuidado entrou\nlogo a responder a ellas, dando tambem expediçaõ a alguns negocios\nq̃ pa. o mesmo se ofereciam, e final se veio a por safo, e expedito\npelos 20. de Setembro."
+    },
+    {
+      "continued": false,
+      "date_ms": "",
+      "date_iso": null,
+      "place_ms": "",
+      "text": "Neste mesmo tempo se achava tambem hum Religioso da Or\ndem de S. Agosto. pa. fazer sua entrada na Prova. de Cantam, onde\ntem as suas missoins, e vindose despedir de S. Exa. ajustou com\nelle de partir poucos dias depois e ajuntaremse em o lugar de\nSun[?]cheu[?] da sua Missaõ aonde o do. Pe. o esperava com barca\nde Christaons pa. dali continuar sua viagem na mma.[?] atte a su[?]"
+    }
+  ],
+  "uncertain": "Year taken as 1743 from context. 'com sirta' (com certa?) doubtful. 'Apor.' is an abbreviation (Apostolo), partly lost in a crease. Place name underlined: Sun cheu / Suncheu, letters doubtful. Foot of leaf torn; last line damaged and breaks off. YEAR: leaf 9 says the last day of October was a Sunday, which fits 1745, not 1743 or 1744 (and the year digit on leaf 0 is unclear); date_iso left null on this leaf.",
+  "summary": "Clothes ordered at Canton; ship from Portugal arrives 24 August; Augustinian friar arranges to meet."
+}

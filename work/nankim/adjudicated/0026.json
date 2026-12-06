@@ -1,0 +1,191 @@
+[
+ {
+  "first": "Hià Kián hièn",
+  "second": "chià Kiañ chièñ",
+  "correct": "chià Kiañ chièñ",
+  "verdict": "second",
+  "note": "begins with the c and h forms, not H alone; a tick may also stand over the a of Kiañ"
+ },
+ {
+  "first": "&a",
+  "second": "&c",
+  "correct": "&a",
+  "verdict": "first"
+ },
+ {
+  "first": "mtas Kampinas",
+  "second": "m tas Campinas",
+  "correct": "mtas Kampinas",
+  "verdict": "first",
+  "note": "capital is the K form"
+ },
+ {
+  "first": "Kiān Sī",
+  "second": "Kiañ Sĭ",
+  "correct": "Kiañ Sī",
+  "verdict": "neither",
+  "note": "tilde over the n of Kiañ; flat stroke over the i of Si"
+ },
+ {
+  "first": "Nān chām q̃ he",
+  "second": "Nañ cham̃ fũ e",
+  "correct": "Nañ cham̃ fũ[?] e",
+  "verdict": "second",
+  "note": "f with underline at the trimmed edge; next line begins e em"
+ },
+ {
+  "first": "deq̃ vive",
+  "second": "de q̃ viva",
+  "correct": "deq̃ viva",
+  "verdict": "second"
+ },
+ {
+  "first": "etambẽ mto",
+  "second": "e tam só mte",
+  "correct": "etam só mte.",
+  "verdict": "second"
+ },
+ {
+  "first": "tudo",
+  "second": "tud",
+  "correct": "tud[torn]",
+  "verdict": "second",
+  "note": "edge"
+ },
+ {
+  "first": "Curiosidde",
+  "second": "Curiozide",
+  "correct": "Curiozide.",
+  "verdict": "second"
+ },
+ {
+  "first": "passos",
+  "second": "pass",
+  "correct": "pass[torn]",
+  "verdict": "second",
+  "note": "edge"
+ },
+ {
+  "first": "horas",
+  "second": "folhas",
+  "correct": "folhas",
+  "verdict": "second"
+ },
+ {
+  "first": "Sun tó",
+  "second": "Sũn tŏ",
+  "correct": "Sũn tó",
+  "verdict": "neither",
+  "note": "wavy mark over u, rising tick over o"
+ },
+ {
+  "first": "&a",
+  "second": "&c",
+  "correct": "&a",
+  "verdict": "first"
+ },
+ {
+  "first": "inn umeras",
+  "second": "m truozas",
+  "correct": "m[?][torn] truozas",
+  "verdict": "second",
+  "note": "line end damaged after m; next line begins truozas"
+ },
+ {
+  "first": "o mte",
+  "second": "omto",
+  "correct": "omto.",
+  "verdict": "second",
+  "note": "m with raised to"
+ },
+ {
+  "first": "nelle",
+  "second": "aelle",
+  "correct": "aelle",
+  "verdict": "second"
+ },
+ {
+  "first": "chegava o nosso",
+  "second": "chegara onosso",
+  "correct": "chegava o nosso",
+  "verdict": "first",
+  "note": "v; word division aside"
+ },
+ {
+  "first": "&a",
+  "second": "&c",
+  "correct": "&a",
+  "verdict": "first"
+ },
+ {
+  "first": "a sua fermosura",
+  "second": "asua fermozura",
+  "correct": "asua fermozura",
+  "verdict": "second"
+ },
+ {
+  "first": "bambures",
+  "second": "bambuzes",
+  "correct": "bambuzes",
+  "verdict": "second"
+ },
+ {
+  "first": "os",
+  "second": "as",
+  "correct": "os",
+  "verdict": "first"
+ },
+ {
+  "first": "enqto",
+  "second": "em qto",
+  "correct": "emqto.",
+  "verdict": "second"
+ },
+ {
+  "first": "athe",
+  "second": "atte",
+  "correct": "atte",
+  "verdict": "second"
+ },
+ {
+  "first": "Hû Kiām",
+  "second": "Che Kiam̃",
+  "correct": "Chĕ Kiam̃",
+  "verdict": "neither",
+  "note": "C, tall h, e with a small mark; no u; tilde over m"
+ },
+ {
+  "first": "Nān Kim",
+  "second": "Nañ Kim̃",
+  "correct": "Nañ Kim̃",
+  "verdict": "second",
+  "note": "wavy marks over n and m"
+ },
+ {
+  "first": "",
+  "second": "&c &c",
+  "correct": "[&a struck through, flourish, &a]",
+  "verdict": "equivalent",
+  "note": "second reader transcribed the struck-out sign and the closing flourish; first reader described them"
+ },
+ {
+  "first": "Vchīn hiēn emq̃",
+  "second": "Vŭ chiñ chièñ em q̃",
+  "correct": "V̆[?] chiñ chièñ emq̃",
+  "verdict": "neither",
+  "note": "V with a mark above and no separate u; then chiñ chièñ"
+ },
+ {
+  "first": "a faziaõ bastte mto",
+  "second": "afaziaõ bastemte",
+  "correct": "afaziaõ baste. mte.",
+  "verdict": "second"
+ },
+ {
+  "first": "ella",
+  "second": "se",
+  "correct": "ella",
+  "verdict": "first",
+  "note": "ellater"
+ }
+]

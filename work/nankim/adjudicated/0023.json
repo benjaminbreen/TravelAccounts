@@ -1,0 +1,82 @@
+[
+ {
+  "first": "Bernay",
+  "second": "Bornay",
+  "correct": "Bornay",
+  "verdict": "second",
+  "note": "second letter closed and joined from the top like o; still doubtful"
+ },
+ {
+  "first": "osseus Cathachistas eCriados",
+  "second": "os seus Cathechistas e Criados",
+  "correct": "osseus Cathachistas eCriados",
+  "verdict": "first",
+  "note": "same spelling on the next leaf"
+ },
+ {
+  "first": "eoferecerlhe",
+  "second": "e offerecerlhe",
+  "correct": "eoferecerlhe",
+  "verdict": "first",
+  "note": "one f"
+ },
+ {
+  "first": "&",
+  "second": "&c",
+  "correct": "&",
+  "verdict": "first",
+  "note": "& and a point only"
+ },
+ {
+  "first": "Como fato ahua eEu",
+  "second": "Com ofato alua e Eu",
+  "correct": "Comofato alua eEu",
+  "verdict": "second",
+  "note": "second letter of alua is the tall l or c form, not h; word unexplained"
+ },
+ {
+  "first": "interiores enos",
+  "second": "intriores e nos",
+  "correct": "intriores enos",
+  "verdict": "second"
+ },
+ {
+  "first": "athe áCaza",
+  "second": "atte á Caza",
+  "correct": "athe áCaza",
+  "verdict": "first",
+  "note": "h form present"
+ },
+ {
+  "first": "&a",
+  "second": "&c",
+  "correct": "&a",
+  "verdict": "first"
+ },
+ {
+  "first": "Cadaqual",
+  "second": "Cada Cá",
+  "correct": "Cadahũ",
+  "verdict": "neither",
+  "note": "Cada, tall h, u with a mark"
+ },
+ {
+  "first": "aprincipio porfalta de",
+  "second": "a principio por falta da",
+  "correct": "aprincipio porfalta da",
+  "verdict": "second"
+ },
+ {
+  "first": "eResolvendose",
+  "second": "e rezolvendose",
+  "correct": "eRezolvendose",
+  "verdict": "neither",
+  "note": "capital R form, z"
+ },
+ {
+  "first": "doBispo &a",
+  "second": "do Bispo &c",
+  "correct": "doBispo &a",
+  "verdict": "first"
+ }
+]

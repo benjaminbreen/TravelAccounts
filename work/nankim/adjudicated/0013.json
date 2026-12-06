@@ -1,0 +1,109 @@
+[
+ {
+  "first": "Alfande",
+  "second": "Alfande=",
+  "correct": "Alfande=",
+  "verdict": "equivalent",
+  "note": "form of the line-end hyphen"
+ },
+ {
+  "first": "delles",
+  "second": "delle",
+  "correct": "delle",
+  "verdict": "second",
+  "note": "no final s"
+ },
+ {
+  "first": "p a ef to",
+  "second": "pa effto",
+  "correct": "p.a ef.to",
+  "verdict": "first",
+  "note": "one f"
+ },
+ {
+  "first": "bast es Cousas",
+  "second": "bastes couzas",
+  "correct": "bast.es Couzas",
+  "verdict": "second",
+  "note": "the letter is this hand's z (same form as in fazem, ocaziaõ)"
+ },
+ {
+  "first": "po",
+  "second": "pou",
+  "correct": "po[torn]",
+  "verdict": "first",
+  "note": "final letters lost at the worn edge; nothing more is visible"
+ },
+ {
+  "first": "Cousa",
+  "second": "couza",
+  "correct": "Couza",
+  "verdict": "second",
+  "note": "the letter is this hand's z (same form as in fazem, ocaziaõ)"
+ },
+ {
+  "first": "Cousa",
+  "second": "couza",
+  "correct": "Couza",
+  "verdict": "second",
+  "note": "the letter is this hand's z (same form as in fazem, ocaziaõ)"
+ },
+ {
+  "first": "nenhũ",
+  "second": "nemhũ",
+  "correct": "nemhũ",
+  "verdict": "second",
+  "note": "three minims before h"
+ },
+ {
+  "first": "nenhuma",
+  "second": "nemhuma",
+  "correct": "nemhuma",
+  "verdict": "second"
+ },
+ {
+  "first": "soubese",
+  "second": "soubesse",
+  "correct": "soubese",
+  "verdict": "first"
+ },
+ {
+  "first": "lho",
+  "second": "do",
+  "correct": "[torn]lho",
+  "verdict": "first"
+ },
+ {
+  "first": "equid",
+  "second": "equide",
+  "correct": "equid[?][hole]",
+  "verdict": "first"
+ },
+ {
+  "first": "s",
+  "second": "si",
+  "correct": "s[torn]",
+  "verdict": "first",
+  "note": "final letters lost at the worn edge; nothing more is visible"
+ },
+ {
+  "first": "Cousa",
+  "second": "couza",
+  "correct": "Couza",
+  "verdict": "second",
+  "note": "the letter is this hand's z (same form as in fazem, ocaziaõ)"
+ },
+ {
+  "first": "Xě V ieñ",
+  "second": "Xĕ Vien̂",
+  "correct": "Xě T[?]ien̂",
+  "verdict": "neither",
+  "note": "circumflex over the final n; the initial is the same looped capital as in Téu fũ (leaf 0014) and Tâm̃ pũ (leaf 0018), so T rather than V"
+ },
+ {
+  "first": "roubase",
+  "second": "roubasse",
+  "correct": "roubase",
+  "verdict": "first"
+ }
+]

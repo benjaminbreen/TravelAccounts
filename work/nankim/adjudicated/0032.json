@@ -1,0 +1,215 @@
+[
+ {
+  "first": "Lires",
+  "second": "lizes",
+  "correct": "lires",
+  "verdict": "first",
+  "note": "r, not z"
+ },
+ {
+  "first": "leg",
+  "second": "lego",
+  "correct": "leg[torn]",
+  "verdict": "first"
+ },
+ {
+  "first": "equo",
+  "second": "æquo",
+  "correct": "æquo",
+  "verdict": "second",
+  "note": "a-shaped first letter"
+ },
+ {
+  "first": "bastte",
+  "second": "baste",
+  "correct": "baste",
+  "verdict": "second"
+ },
+ {
+  "first": "dosq̃",
+  "second": "doq̃",
+  "correct": "dosq̃",
+  "verdict": "first"
+ },
+ {
+  "first": "&a",
+  "second": "&c",
+  "correct": "&a",
+  "verdict": "first",
+  "note": "raised letter after & read as a"
+ },
+ {
+  "first": "Kōa cheū",
+  "second": "Kŏa cheũ",
+  "correct": "Kōa cheū",
+  "verdict": "first"
+ },
+ {
+  "first": "bastte mte",
+  "second": "bastemte",
+  "correct": "baste mte",
+  "verdict": "second"
+ },
+ {
+  "first": "tanto",
+  "second": "tanta",
+  "correct": "tanta",
+  "verdict": "second",
+  "note": "final a at the tear"
+ },
+ {
+  "first": "Mō Kōei miáo",
+  "second": "Mŏ Kŏèi miáŏ",
+  "correct": "Mō Kōei miáo",
+  "verdict": "equivalent",
+  "note": "tone marks only"
+ },
+ {
+  "first": "Caz untas",
+  "second": "Ca ntas",
+  "correct": "Caz[torn] [torn]untas",
+  "verdict": "first"
+ },
+ {
+  "first": "a formalidde",
+  "second": "aformalide",
+  "correct": "aformalidde",
+  "verdict": "first",
+  "note": "raised de"
+ },
+ {
+  "first": "Chām Kī",
+  "second": "cham̃ Kĭ",
+  "correct": "Chām Kī",
+  "verdict": "first"
+ },
+ {
+  "first": "&a",
+  "second": "&c",
+  "correct": "&a",
+  "verdict": "first",
+  "note": "raised letter after & read as a"
+ },
+ {
+  "first": "Chīm Kiām",
+  "second": "chim̃ Kiam̃",
+  "correct": "Chīm Kiām",
+  "verdict": "first"
+ },
+ {
+  "first": "p",
+  "second": "pa",
+  "correct": "p[torn]",
+  "verdict": "first",
+  "note": "only a trace after p"
+ },
+ {
+  "first": "Co",
+  "second": "Com",
+  "correct": "Com[torn]",
+  "verdict": "second",
+  "note": "minims of m before the tear"
+ },
+ {
+  "first": "Goēis chānes",
+  "second": "Gŏeis chañes",
+  "correct": "Goēis chānes",
+  "verdict": "first"
+ },
+ {
+  "first": "Cristandde",
+  "second": "Cristande",
+  "correct": "Cristandde",
+  "verdict": "first",
+  "note": "raised de"
+ },
+ {
+  "first": "Promptamte",
+  "second": "Pronptamte",
+  "correct": "Pronptamte",
+  "verdict": "second",
+  "note": "n before p"
+ },
+ {
+  "first": "",
+  "second": "anes",
+  "correct": "anes",
+  "verdict": "second",
+  "note": "end of a word survives beyond the tear"
+ },
+ {
+  "first": "Cerem",
+  "second": "Ceremo",
+  "correct": "Cerem[torn]",
+  "verdict": "first"
+ },
+ {
+  "first": "Cōtēo Sō iē &a",
+  "second": "Cŏ teŏ sŏ iĕ &c",
+  "correct": "Cōtēo Sō iē &a",
+  "verdict": "first",
+  "note": "same letters; tone marks approximate"
+ },
+ {
+  "first": "ofereceraõ",
+  "second": "offereceraõ",
+  "correct": "ofereceraõ",
+  "verdict": "first",
+  "note": "not certain; the strokes after lhe are crowded"
+ },
+ {
+  "first": "Cristandde",
+  "second": "Cristande",
+  "correct": "Cristandde",
+  "verdict": "first",
+  "note": "raised de"
+ },
+ {
+  "first": "&a",
+  "second": "&c",
+  "correct": "&a",
+  "verdict": "first",
+  "note": "raised letter after & read as a"
+ },
+ {
+  "first": "anteceddte",
+  "second": "antecedte",
+  "correct": "antecedde",
+  "verdict": "neither",
+  "note": "raised ending is \"de\" (as in Cid.de); one d on the line"
+ },
+ {
+  "first": "mots",
+  "second": "motos",
+  "correct": "motos",
+  "verdict": "second",
+  "note": "mot with raised os"
+ },
+ {
+  "first": "sucedesse",
+  "second": "sucedese",
+  "correct": "sucedese",
+  "verdict": "second",
+  "note": "one long s"
+ },
+ {
+  "first": "tomasse",
+  "second": "tomase",
+  "correct": "tomase",
+  "verdict": "second",
+  "note": "one long s"
+ },
+ {
+  "first": "o irse",
+  "second": "ohirse",
+  "correct": "ohirse",
+  "verdict": "second",
+  "note": "the E-shaped h of this hand after o"
+ },
+ {
+  "first": "p",
+  "second": "pe",
+  "correct": "p[torn]",
+  "verdict": "first"
+ }
+]

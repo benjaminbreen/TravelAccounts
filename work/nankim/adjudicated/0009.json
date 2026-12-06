@@ -1,0 +1,100 @@
+[
+ {
+  "first": "finalisou",
+  "second": "finalizou",
+  "correct": "finalizou",
+  "verdict": "second",
+  "note": "the letter is this hand's z (as in quazi, perigoza)"
+ },
+ {
+  "first": "Iń teī chieñ",
+  "second": "In tei chien",
+  "correct": "Iń teī chieñ",
+  "verdict": "first",
+  "note": "marks are written over the n, over ei and over en; the last is a slanting bar"
+ },
+ {
+  "first": "cousas",
+  "second": "couzas",
+  "correct": "couzas",
+  "verdict": "second",
+  "note": "the letter is this hand's z (as in quazi, perigoza)"
+ },
+ {
+  "first": "provim to",
+  "second": "previmto",
+  "correct": "previm.to",
+  "verdict": "second",
+  "note": "e after pr"
+ },
+ {
+  "first": "tevi p a",
+  "second": "teve pa",
+  "correct": "tevi p.a",
+  "verdict": "first",
+  "note": "final i with dot"
+ },
+ {
+  "first": "açucar",
+  "second": "assucar",
+  "correct": "açucar",
+  "verdict": "first",
+  "note": "only one tall letter before u"
+ },
+ {
+  "first": "pr o necess o",
+  "second": "pro necessro",
+  "correct": "pr.o necessr.o",
+  "verdict": "second",
+  "note": "r on the line before the raised o"
+ },
+ {
+  "first": "Cousa p a",
+  "second": "couza pa",
+  "correct": "Couza p.a",
+  "verdict": "second",
+  "note": "the letter is this hand's z (as in quazi, perigoza)"
+ },
+ {
+  "first": "necess o huã",
+  "second": "necessro huá",
+  "correct": "necessr.o huã",
+  "verdict": "second",
+  "note": "r on the line"
+ },
+ {
+  "first": "assentar",
+  "second": "asentar",
+  "correct": "asentar",
+  "verdict": "second",
+  "note": "one s"
+ },
+ {
+  "first": "os m",
+  "second": "a gente",
+  "correct": "os m",
+  "verdict": "first",
+  "note": "os m then the tear"
+ },
+ {
+  "first": "Cousa alguã",
+  "second": "couza alguá",
+  "correct": "Couza alguã",
+  "verdict": "second",
+  "note": "the letter is this hand's z (as in quazi, perigoza)"
+ },
+ {
+  "first": "m to barco",
+  "second": "mta barca",
+  "correct": "m.ta barca",
+  "verdict": "second",
+  "note": "raised ta; barca with c like l and final a"
+ },
+ {
+  "first": "descia",
+  "second": "desciam",
+  "correct": "desciam",
+  "verdict": "second",
+  "note": "final m written"
+ }
+]

@@ -1,0 +1,79 @@
+[
+ {
+  "first": "Lă xǒ cham̃",
+  "second": "Lâ xŏ cham̄",
+  "correct": "Lă xǒ[?] cham̃[?]",
+  "verdict": "first"
+ },
+ {
+  "first": "pr",
+  "second": "pros",
+  "correct": "pr[torn]",
+  "verdict": "first"
+ },
+ {
+  "first": "Cid e",
+  "second": "Cide &a",
+  "correct": "Cid.e",
+  "verdict": "first",
+  "note": "no &a after it"
+ },
+ {
+  "first": "ba",
+  "second": "boa",
+  "correct": "ba[torn]",
+  "verdict": "first",
+  "note": "final letters lost at the worn edge; nothing more is visible"
+ },
+ {
+  "first": "Téu fũ",
+  "second": "Teú fú",
+  "correct": "Téu fũ",
+  "verdict": "first"
+ },
+ {
+  "first": "di",
+  "second": "dis",
+  "correct": "di[torn]",
+  "verdict": "first",
+  "note": "final letters lost at the worn edge; nothing more is visible"
+ },
+ {
+  "first": "Sr a mela",
+  "second": "Sra meza",
+  "correct": "Sr.a mela[?]",
+  "verdict": "first",
+  "note": "tall third letter, not the z form"
+ },
+ {
+  "first": "Fũiuěn",
+  "second": "Fuiuen",
+  "correct": "Fũiuěn",
+  "verdict": "first"
+ },
+ {
+  "first": "tivese",
+  "second": "tivesse",
+  "correct": "tivese",
+  "verdict": "first"
+ },
+ {
+  "first": "Cometiva",
+  "second": "comitiva",
+  "correct": "Cometiva",
+  "verdict": "first"
+ },
+ {
+  "first": "Fũiuěn",
+  "second": "Fuiuen",
+  "correct": "Fũiuěn",
+  "verdict": "first"
+ },
+ {
+  "first": "ain",
+  "second": "de",
+  "correct": "ain[?]",
+  "verdict": "first",
+  "note": "cut by the edge"
+ }
+]

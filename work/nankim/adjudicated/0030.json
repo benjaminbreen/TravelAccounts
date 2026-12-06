@@ -1,0 +1,130 @@
+[
+ {
+  "first": "athe",
+  "second": "atte",
+  "correct": "atte",
+  "verdict": "second"
+ },
+ {
+  "first": "irva",
+  "second": "iva",
+  "correct": "[torn]irva",
+  "verdict": "first",
+  "note": "two short strokes before va; doubtful"
+ },
+ {
+  "first": "dezdouro",
+  "second": "desdouro",
+  "correct": "desdouro",
+  "verdict": "second",
+  "note": "long s, not z"
+ },
+ {
+  "first": "ço",
+  "second": "aço",
+  "correct": "[torn]aço",
+  "verdict": "second",
+  "note": "end of an a before ço"
+ },
+ {
+  "first": "athe",
+  "second": "atte",
+  "correct": "atte",
+  "verdict": "second"
+ },
+ {
+  "first": "Tūm",
+  "second": "Tum̃",
+  "correct": "Tūm",
+  "verdict": "first"
+ },
+ {
+  "first": "bastte mte",
+  "second": "bastemte",
+  "correct": "baste mte",
+  "verdict": "second",
+  "note": "bast with raised e"
+ },
+ {
+  "first": "verdde",
+  "second": "verde",
+  "correct": "verdde",
+  "verdict": "first",
+  "note": "raised de"
+ },
+ {
+  "first": "&a",
+  "second": "&c",
+  "correct": "&a",
+  "verdict": "first",
+  "note": "raised letter after & read as a"
+ },
+ {
+  "first": "V́fú hiēn &a",
+  "second": "Û fũ chièñ &c",
+  "correct": "V́ fú chiēn &a",
+  "verdict": "neither",
+  "note": "ch, not h (second); &a (first); V and fú underlined separately"
+ },
+ {
+  "first": "alfaça",
+  "second": "alfassa",
+  "correct": "alfassa",
+  "verdict": "second",
+  "note": "two long s, no cedilla"
+ },
+ {
+  "first": "emfim fosse",
+  "second": "em fim fose",
+  "correct": "emfim fose",
+  "verdict": "second",
+  "note": "one long s here; the next \"fosse\" has two"
+ },
+ {
+  "first": "entidde",
+  "second": "entide",
+  "correct": "entidde",
+  "verdict": "first",
+  "note": "raised de"
+ },
+ {
+  "first": "&a",
+  "second": "&c",
+  "correct": "&a",
+  "verdict": "first",
+  "note": "raised letter after & read as a"
+ },
+ {
+  "first": "Xān tūm",
+  "second": "Xañ tum̃",
+  "correct": "Xān tūm",
+  "verdict": "first"
+ },
+ {
+  "first": "Tai pīm",
+  "second": "Tái pim̃",
+  "correct": "Tai pīm",
+  "verdict": "first"
+ },
+ {
+  "first": "chega",
+  "second": "chegar",
+  "correct": "chega[torn]",
+  "verdict": "first",
+  "note": "r lost at the tear"
+ },
+ {
+  "first": "Nān Kim",
+  "second": "Nañ Kim̃",
+  "correct": "Nān Kīm",
+  "verdict": "second",
+  "note": "bar over im as well"
+ },
+ {
+  "first": "a boa providda",
+  "second": "aboa provida",
+  "correct": "aboa providda",
+  "verdict": "first",
+  "note": "provid with raised da"
+ }
+]

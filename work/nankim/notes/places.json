@@ -1,0 +1,1011 @@
+[
+ {
+  "id": "macau",
+  "type": "place",
+  "name": "Macáo",
+  "forms": [
+   "Macáo",
+   "Macao",
+   "Macaó"
+  ],
+  "modern": "Macau 澳門",
+  "lat": 22.19,
+  "lon": 113.54,
+  "approx": false,
+  "note": "The bishop reached Macau on 15 September 1744 and stayed a year, a month and four days in the Franciscan convent before leaving secretly at night in October 1745.",
+  "sources": [],
+  "checked": true,
+  "ref": "wikidata:Q14773"
+ },
+ {
+  "id": "nossa-senhora-dos-anjos-macau",
+  "type": "place",
+  "name": "Convento de N. S. dos Anjos",
+  "forms": [
+   "N. S. dos Anjos"
+  ],
+  "modern": "Convent of São Francisco (Nossa Senhora dos Anjos), Macau",
+  "lat": 22.19,
+  "lon": 113.55,
+  "approx": true,
+  "note": "The Franciscan convent at Macau, at the north end of the Praia Grande, where the bishop lived from September 1744. The party left it between nine and ten at night.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "praia-grande",
+  "type": "place",
+  "name": "praia grande",
+  "forms": [
+   "praia grande"
+  ],
+  "modern": "Praia Grande, Macau",
+  "lat": 22.19,
+  "lon": 113.54,
+  "approx": false,
+  "note": "The bay on the east side of Macau. A boat waited there beside the convent churchyard to take the party out among the islands.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "outem",
+  "type": "place",
+  "name": "Outem",
+  "forms": [
+   "Outem"
+  ],
+  "modern": "probably Oitem, on Lapa (Wanzai 灣仔, Zhuhai)",
+  "lat": 22.2,
+  "lon": 113.52,
+  "approx": true,
+  "note": "A place reached by boat from the Praia Grande “among islands”, where the Jesuits once had a large estate. Here the party changed into Chinese dress and moved to the hired canoe. Probably Oitem on the island of Lapa, opposite Macau; the position is approximate. The second letter may be i.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "canton",
+  "type": "place",
+  "name": "Cantam",
+  "forms": [
+   "Cantam"
+  ],
+  "modern": "Guangzhou 廣州, Guangdong",
+  "lat": 23.13,
+  "lon": 113.26,
+  "approx": false,
+  "note": "Canton, where the Chinese clothes for the bishop and his nephew were made and the baggage was sent ahead through the customs. The party itself went round by the delta and did not enter the city. “Cantam” also stands for the province.",
+  "sources": [],
+  "checked": true,
+  "ref": "wikidata:Q16572"
+ },
+ {
+  "id": "guangdong",
+  "type": "place",
+  "name": "Provincia de Cantam",
+  "forms": [
+   "Prova. de Cantam"
+  ],
+  "modern": "Guangdong 廣東",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The province of Guangdong, where the Augustinians had their missions. The party took leave of it at the top of the Meiling pass on 14 November.",
+  "sources": [],
+  "checked": true,
+  "ref": "wikidata:Q15175"
+ },
+ {
+  "id": "motao",
+  "type": "place",
+  "name": "Motao",
+  "forms": [
+   "Motao"
+  ],
+  "modern": "probably Modaomen 磨刀門, Guangdong",
+  "lat": 22.21,
+  "lon": 113.4,
+  "approx": true,
+  "note": "A small fort on the water at the point of a hill, sighted at dawn after the first night in the canoe; only then did the party know which way they had gone. Probably a fort on the Modaomen channel west of Macau. The position is that of the channel mouth, not of the fort.",
+  "sources": [],
+  "checked": false,
+  "ref": "wikidata:Q16888860"
+ },
+ {
+  "id": "xiangshan",
+  "type": "place",
+  "name": "Ham Xan",
+  "forms": [
+   "Ham Xan"
+  ],
+  "modern": "Xiangshan 香山, now Zhongshan 中山, Guangdong",
+  "lat": 22.52,
+  "lon": 113.38,
+  "approx": true,
+  "note": "County town whose watch-posts the canoe passed on the night of 22–23 October. The coordinates are those of the town (Shiqi); the canoe kept to the river west of it.",
+  "sources": [],
+  "checked": false,
+  "ref": "wikidata:Q59223"
+ },
+ {
+  "id": "heshan",
+  "type": "place",
+  "name": "Ho Xan",
+  "forms": [
+   "Ho Xan"
+  ],
+  "modern": "perhaps Heshan 鶴山, Guangdong",
+  "lat": 22.77,
+  "lon": 112.96,
+  "approx": true,
+  "note": "A town whose watch-posts were passed on the same night as those of Xiangshan. Perhaps Heshan county, on the west bank of the West River channel above Xiangshan. The identification is a guess from the sound and the route; the coordinates are those of modern Heshan.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "shunde",
+  "type": "place",
+  "name": "Xunté",
+  "forms": [
+   "Xunté"
+  ],
+  "modern": "Shunde 順德, Guangdong",
+  "lat": 22.84,
+  "lon": 113.25,
+  "approx": true,
+  "note": "County through whose rice fields and waterways the party passed in the Christians' boat on 24 October. The coordinates are those of the county town (Daliang), which the text does not say was seen.",
+  "sources": [],
+  "checked": false,
+  "ref": "wikidata:Q945428"
+ },
+ {
+  "id": "sun-xeu",
+  "type": "place",
+  "name": "Sun Xeu",
+  "forms": [
+   "Sun Xeu",
+   "Sun cheu"
+  ],
+  "modern": "",
+  "lat": 23.25,
+  "lon": 112.85,
+  "approx": true,
+  "note": "Village in the jurisdiction of Zhaoqing where the Augustinian superior was on mission; few heathens, many Christians. The bishop landed on 25 October and confirmed nearly a hundred people next morning. Not identified. It lay about a day and a half by boat below Qingyuan, so near the meeting of the West and North rivers; the map position is an estimate.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "zhaoqing",
+  "type": "place",
+  "name": "Cháukim fú",
+  "forms": [
+   "Cháukim fú"
+  ],
+  "modern": "Zhaoqing 肇慶, Guangdong",
+  "lat": 23.05,
+  "lon": 112.46,
+  "approx": false,
+  "note": "Prefectural city to whose jurisdiction Sun Xeu belonged. Not visited.",
+  "sources": [],
+  "checked": true,
+  "ref": "wikidata:Q59164"
+ },
+ {
+  "id": "qingyuan",
+  "type": "place",
+  "name": "Sin jo en",
+  "forms": [
+   "Sin jo en"
+  ],
+  "modern": "Qingyuan 清遠, Guangdong",
+  "lat": 23.68,
+  "lon": 113.05,
+  "approx": false,
+  "note": "An old town built along the river beach, reached on 27 October. Qingyuan on the North River; the wooded hill with a monastery of bonzes passed the next afternoon, where boatmen gave alms and let off rockets, is then Feilai temple 飛來寺 in the gorge above the town.",
+  "sources": [],
+  "checked": true,
+  "ref": "wikidata:Q59213"
+ },
+ {
+  "id": "yingde",
+  "type": "place",
+  "name": "Iń teī chieñ",
+  "forms": [
+   "Iń teī chieñ"
+  ],
+  "modern": "Yingde 英德, Guangdong",
+  "lat": 24.19,
+  "lon": 113.41,
+  "approx": false,
+  "note": "County town on the North River where the party anchored on 1 November and the servants bought steamed bread. “chieñ” is hien (xian 縣), county.",
+  "sources": [],
+  "checked": true,
+  "ref": "wikidata:Q1028091"
+ },
+ {
+  "id": "shaoguan",
+  "type": "place",
+  "name": "Cháu xèu fũ",
+  "forms": [
+   "Cháu xèu fũ"
+  ],
+  "modern": "Shaozhou 韶州府, now Shaoguan 韶關, Guangdong",
+  "lat": 24.81,
+  "lon": 113.6,
+  "approx": false,
+  "note": "Prefectural city with a custom-house that searched goods and people; a missionary had once been arrested there. On 6 November the three Europeans landed a mile or two below and walked round the city while the boat passed the customs for six candareens. The first Chinese city the writer saw.",
+  "sources": [],
+  "checked": true,
+  "ref": "wikidata:Q59107"
+ },
+ {
+  "id": "xe-tien",
+  "type": "place",
+  "name": "Xě T[?]ien̂",
+  "forms": [
+   "Xě T"
+  ],
+  "modern": "",
+  "lat": 24.9,
+  "lon": 113.8,
+  "approx": true,
+  "note": "A place of old bamboo houses passed on 8 November between Shaozhou and Nanxiong, noted for the tower-like hills near it, two of which the Chinese called after candles. The second syllable is a doubtful reading. Not identified; the map position is an estimate, between Shaoguan and Kam Keo.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "lazhu-shan",
+  "type": "place",
+  "name": "Lă xǒ cham̃",
+  "forms": [
+   "Lă xǒ"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Two hills near Xě Tien said to be named for their likeness to two candles. Lazhu 蠟燭 is candle; the last syllable is probably shan 山, hill. Not located.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "kam-keo",
+  "type": "place",
+  "name": "Kam Keo",
+  "forms": [
+   "Kam Keo"
+  ],
+  "modern": "perhaps Jiangkou 江口, Shixing county, Guangdong",
+  "lat": 24.98,
+  "lon": 113.97,
+  "approx": true,
+  "note": "A place with houses on both banks and many boats, reached on 9 November, where a new bridge and a shelter had been put up for the governor. Perhaps Jiangkou (“river mouth”) on the Zhen river below Shixing. The identification and the coordinates are estimates.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "nanxiong",
+  "type": "place",
+  "name": "Nañ chum̃",
+  "forms": [
+   "Nañ chum̃",
+   "Nan chum"
+  ],
+  "modern": "Nanxiong 南雄, Guangdong",
+  "lat": 25.12,
+  "lon": 114.31,
+  "approx": false,
+  "note": "Prefectural city at the head of navigation, reached on 13 November: crowded with bamboo rafts, with a bridge of eight arches at one of its gates. A local broker arranged chairs and porters, and on the 14th the party was carried through the city and over the Meiling pass. Fr. Agostinho Molinó had Christians here.",
+  "sources": [],
+  "checked": true,
+  "ref": "wikidata:Q934465"
+ },
+ {
+  "id": "shanxi",
+  "type": "place",
+  "name": "Xam̃ Si",
+  "forms": [
+   "Xam̃ Si"
+  ],
+  "modern": "Shanxi 山西 (or Shaanxi 陝西)",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The broker at Nanxiong judged that the bishop could pass for a Chinese of this province by his looks and colour. Shanxi, or possibly Shaanxi; the spelling does not decide.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "jiangxi",
+  "type": "place",
+  "name": "Kiam̃ si",
+  "forms": [
+   "Kiam̃ si",
+   "Kiañ Sī",
+   "Kiām Sí"
+  ],
+  "modern": "Jiangxi 江西",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Province entered at the top of the Meiling pass on 14 November and left on the Yangzi at Dongliu on 6 December. Nanchang is its capital.",
+  "sources": [],
+  "checked": true,
+  "ref": "wikidata:Q57052"
+ },
+ {
+  "id": "nanan",
+  "type": "place",
+  "name": "Nañ gai[?]",
+  "forms": [
+   "Nañ gai"
+  ],
+  "modern": "Nan'an 南安府, now Dayu 大余, Jiangxi",
+  "lat": 25.4,
+  "lon": 114.36,
+  "approx": false,
+  "note": "The first city of Jiangxi, seen in the plain from the top of the pass. The party reached an inn there at five in the afternoon of 14 November, spent the 15th finding a boat, and sailed on the 16th. The last letter is doubtful and the leaf is torn; the place is certain from the route.",
+  "sources": [],
+  "checked": true,
+  "ref": "wikidata:Q1179258"
+ },
+ {
+  "id": "nankang",
+  "type": "place",
+  "name": "Nañ Kañ chièñ",
+  "forms": [
+   "Nañ Kañ chièñ"
+  ],
+  "modern": "Nankang 南康, Ganzhou, Jiangxi",
+  "lat": 25.66,
+  "lon": 114.76,
+  "approx": false,
+  "note": "County town reached on the afternoon of 17 November, with a mandarin's residence facing the river. A navigable river joins a little below it.",
+  "sources": [],
+  "checked": true,
+  "ref": "wikidata:Q1335716"
+ },
+ {
+  "id": "ganzhou",
+  "type": "place",
+  "name": "Cañ cheũ fũ",
+  "forms": [
+   "cheũ fũ"
+  ],
+  "modern": "Ganzhou 贛州, Jiangxi",
+  "lat": 25.83,
+  "lon": 114.93,
+  "approx": false,
+  "note": "Prefectural city at the meeting of two rivers, reached on 19 November. A Spanish Franciscan and an Italian Jesuit were on mission there; on the 20th the bishop went in disguise to the Jesuit's house, said mass and confirmed about a hundred Christians. The boat meanwhile passed the custom-house.",
+  "sources": [],
+  "checked": true,
+  "ref": "wikidata:Q363166"
+ },
+ {
+  "id": "fujian",
+  "type": "place",
+  "name": "Fŏ Kiem̃",
+  "forms": [
+   "Fŏ Kiem̃"
+  ],
+  "modern": "Fujian 福建",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The second river at Ganzhou is said to come from the province of Fujian. This is the Gong 貢水, which rises on the Fujian border and joins the Zhang at Ganzhou to form the Gan.",
+  "sources": [],
+  "checked": true,
+  "ref": "wikidata:Q41705"
+ },
+ {
+  "id": "wanan",
+  "type": "place",
+  "name": "Vañ gān chièñ",
+  "forms": [
+   "Vañ gān chièñ"
+  ],
+  "modern": "Wan'an 萬安, Jiangxi",
+  "lat": 26.46,
+  "lon": 114.78,
+  "approx": false,
+  "note": "County town passed on the afternoon of 23 November, just below the rapids of the Gan; a mission of the Spanish fathers. The rocks described on the previous two days are the Eighteen Rapids 十八灘 between Ganzhou and Wan'an.",
+  "sources": [],
+  "checked": true,
+  "ref": "wikidata:Q1356641"
+ },
+ {
+  "id": "taihe",
+  "type": "place",
+  "name": "Tái hŏ chièñ",
+  "forms": [
+   "Tái hŏ chièñ"
+  ],
+  "modern": "Taihe 泰和, Jiangxi",
+  "lat": 26.79,
+  "lon": 114.9,
+  "approx": false,
+  "note": "County town on the Gan, set in good plains, reached on 24 November.",
+  "sources": [],
+  "checked": true,
+  "ref": "wikidata:Q1375378"
+ },
+ {
+  "id": "jian",
+  "type": "place",
+  "name": "Kì nañ fũ",
+  "forms": [
+   "Kì nañ fũ"
+  ],
+  "modern": "Ji'an 吉安, Jiangxi",
+  "lat": 27.11,
+  "lon": 114.99,
+  "approx": false,
+  "note": "Prefectural city reached on the morning of 25 November; with its suburbs it stretched nearly a league along the river. The scribe writes “nañ” for the middle syllable (gan).",
+  "sources": [],
+  "checked": true,
+  "ref": "wikidata:Q363262"
+ },
+ {
+  "id": "jishui",
+  "type": "place",
+  "name": "Kì Xûi chièñ",
+  "forms": [
+   "Kì Xûi chièñ"
+  ],
+  "modern": "Jishui 吉水, Jiangxi",
+  "lat": 27.21,
+  "lon": 115.13,
+  "approx": false,
+  "note": "County town reached at two in the afternoon of 25 November. Near it the writer saw the small tomb-tower of a Buddhist monk venerated as a saint.",
+  "sources": [],
+  "checked": true,
+  "ref": "wikidata:Q1356384"
+ },
+ {
+  "id": "xiajiang",
+  "type": "place",
+  "name": "chià Kiañ chièñ",
+  "forms": [
+   "chià Kiañ chièñ"
+  ],
+  "modern": "Xiajiang 峽江, Jiangxi (old county town at Baqiu 巴邱)",
+  "lat": 27.55,
+  "lon": 115.15,
+  "approx": false,
+  "note": "County town of black buildings reached at one in the afternoon of 26 November. The county town of Xiajiang then stood on the Gan at Baqiu, whose position is given.",
+  "sources": [],
+  "checked": false,
+  "ref": "wikidata:Q1336134"
+ },
+ {
+  "id": "nanchang",
+  "type": "place",
+  "name": "Nañ cham̃ fũ",
+  "forms": [
+   "Nañ cham̃"
+  ],
+  "modern": "Nanchang 南昌, Jiangxi",
+  "lat": 28.68,
+  "lon": 115.89,
+  "approx": false,
+  "note": "Capital of Jiangxi, reached after dark on 28 November and found silent “as on Good Friday”. The 29th was spent there hiring a new boat; boats moored along the walls formed streets where goods were cried and sold.",
+  "sources": [],
+  "checked": true,
+  "ref": "wikidata:Q171943"
+ },
+ {
+  "id": "zhejiang",
+  "type": "place",
+  "name": "Chĕ Kiam̃",
+  "forms": [
+   "Chĕ Kiam̃"
+  ],
+  "modern": "Zhejiang 浙江",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Below Nanchang the river divides in two, one branch going “toward the province of Zhejiang”. This is the eastern branch of the Gan delta, leading across Poyang lake to the Xin river and the road into Zhejiang.",
+  "sources": [],
+  "checked": true,
+  "ref": "wikidata:Q16967"
+ },
+ {
+  "id": "wucheng",
+  "type": "place",
+  "name": "V̆[?] chiñ chièñ",
+  "forms": [
+   "chiñ chièñ"
+  ],
+  "modern": "probably Wucheng 吳城, Yongxiu county, Jiangxi",
+  "lat": 29.18,
+  "lon": 116.01,
+  "approx": false,
+  "note": "A well-placed town with whitewashed walls and many boats, reached at ten on 1 December, where good biscuit was bought; just beyond it the river divides toward Raozhou and toward Huguang. Probably Wucheng, the trading town at the mouth of the Gan on Poyang lake, which was not a county seat though the writer adds “chièñ”. The first letter is doubtful.",
+  "sources": [],
+  "checked": false,
+  "ref": "wikidata:Q10919384"
+ },
+ {
+  "id": "raozhou",
+  "type": "place",
+  "name": "J[?]aō Xeū fú",
+  "forms": [
+   "aō Xeū fú"
+  ],
+  "modern": "Raozhou 饒州府, now Poyang 鄱陽, Jiangxi",
+  "lat": 29.0,
+  "lon": 116.67,
+  "approx": true,
+  "note": "City on the east side of Poyang lake, toward which one of the two channels below Wucheng leads. Not visited. The first letter is lost at the torn edge.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "huguang",
+  "type": "place",
+  "name": "Kô Koām",
+  "forms": [
+   "Koām"
+  ],
+  "modern": "Huguang 湖廣 (Hubei and Hunan)",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Province named as the direction of the second channel below Wucheng, and as the province from which the Yangzi comes down to Hukou. The first letter is doubtful (K or H).",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "nankang-fu",
+  "type": "place",
+  "name": "Nēn Kā[.] fú",
+  "forms": [
+   "Nēn Kā"
+  ],
+  "modern": "Nankang 南康府, formerly Xingzi 星子, now Lushan city, Jiangxi",
+  "lat": 29.45,
+  "lon": 116.04,
+  "approx": false,
+  "note": "Prefectural city on the west shore of Poyang lake, between the water and rugged mountains (Lushan), passed under snow on the afternoon of 4 December. A hole takes the end of the second syllable.",
+  "sources": [],
+  "checked": true,
+  "ref": "wikidata:Q1375439"
+ },
+ {
+  "id": "dagutang",
+  "type": "place",
+  "name": "Tá Cû Tān",
+  "forms": [
+   "Tá Cû Tān"
+  ],
+  "modern": "Dagutang 大姑塘 (Gutang 姑塘), Jiangxi",
+  "lat": 29.63,
+  "lon": 116.12,
+  "approx": false,
+  "note": "Place on the neck of Poyang lake where the party spent the night of 4 December and all the 5th waiting for a customs clearance. Dagutang was the lake station of the Jiujiang customs.",
+  "sources": [],
+  "checked": false,
+  "ref": "wikidata:Q10943173"
+ },
+ {
+  "id": "hukou",
+  "type": "place",
+  "name": "V̂ Keū chiēn",
+  "forms": [
+   "V̂ Keū chiēn"
+  ],
+  "modern": "Hukou 湖口, Jiangxi",
+  "lat": 29.73,
+  "lon": 116.22,
+  "approx": false,
+  "note": "County town with walls carried over the hills, passed on the afternoon of 5 December, where the lake outlet joins the Yangzi in a reach nearly two leagues wide. Porpoises were seen here.",
+  "sources": [],
+  "checked": true,
+  "ref": "wikidata:Q1335905"
+ },
+ {
+  "id": "yangzi",
+  "type": "place",
+  "name": "rio Kiām",
+  "forms": [
+   "rio Kiām"
+  ],
+  "modern": "Yangzi 長江",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "“The great and famous river Kiām, by antonomasia the son of the sea”, coming from Huguang and running past Nanking to the sea. Jiang 江; the gloss renders the name Yangzi jiang. The party followed it from Hukou on 5 December to Zhenjiang on the 15th.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "jiangnan",
+  "type": "place",
+  "name": "Provincia de Nankim",
+  "forms": [
+   "Prova. de Nankim"
+  ],
+  "modern": "Jiangnan 江南 (Jiangsu and Anhui)",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The province of Jiangnan, called Nanking by Europeans, entered at Dongliu on 6 December. The bishop's diocese began here, and the writer treats Anqing as already in his jurisdiction.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "dongliu",
+  "type": "place",
+  "name": "Tūm Leū chiēn",
+  "forms": [
+   "Tūm Leū chiēn"
+  ],
+  "modern": "Dongliu 東流, Dongzhi county, Anhui",
+  "lat": 30.21,
+  "lon": 116.91,
+  "approx": false,
+  "note": "The first town of the province of Nanking, reached at one in the afternoon of 6 December. Dongliu was then a county seat on the south bank of the Yangzi.",
+  "sources": [],
+  "checked": true,
+  "ref": "wikidata:Q10870653"
+ },
+ {
+  "id": "anqing",
+  "type": "place",
+  "name": "Gān Kīm fú",
+  "forms": [
+   "Gān Kīm fú"
+  ],
+  "modern": "Anqing 安慶, Anhui",
+  "lat": 30.51,
+  "lon": 117.05,
+  "approx": false,
+  "note": "Prefectural city where the boat anchored on the night of 6 December. It once had a good number of Christians and churches of the Franciscans and Jesuits, confiscated under Yongzheng and turned into storehouses or ancestral halls.",
+  "sources": [],
+  "checked": true,
+  "ref": "wikidata:Q360374"
+ },
+ {
+  "id": "lun-iuen-i",
+  "type": "place",
+  "name": "Lûn[?] iuēn ī",
+  "forms": [
+   "iuēn ī"
+  ],
+  "modern": "",
+  "lat": 30.6,
+  "lon": 117.3,
+  "approx": true,
+  "note": "Place on the Yangzi below Anqing where contrary wind held the boat from the evening of 7 December to the 10th, beside a temple in festival. The last syllable is probably yi 驛, post station. Not identified; it lay less than a day's rowing above the point where Chizhou comes in sight, and the map position is an estimate.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "chizhou",
+  "type": "place",
+  "name": "Chî Xeū fú",
+  "forms": [
+   "Chî Xeū fú"
+  ],
+  "modern": "Chizhou 池州, Anhui",
+  "lat": 30.66,
+  "lon": 117.49,
+  "approx": false,
+  "note": "Prefectural city half a league back from the Yangzi, joined to it by a small branch; two of its towers were sighted through mist at ten on 11 December.",
+  "sources": [],
+  "checked": true,
+  "ref": "wikidata:Q360870"
+ },
+ {
+  "id": "datong",
+  "type": "place",
+  "name": "Tá Tūm",
+  "forms": [
+   "Tá Tūm"
+  ],
+  "modern": "Datong 大通, Tongling, Anhui",
+  "lat": 30.81,
+  "lon": 117.74,
+  "approx": false,
+  "note": "A large place on the Yangzi reached on the night of 11 December.",
+  "sources": [],
+  "checked": false,
+  "ref": "wikidata:Q10938206"
+ },
+ {
+  "id": "wuhu",
+  "type": "place",
+  "name": "V́ fú chiēn",
+  "forms": [
+   "V́ fú chiēn"
+  ],
+  "modern": "Wuhu 蕪湖, Anhui",
+  "lat": 31.33,
+  "lon": 118.37,
+  "approx": false,
+  "note": "Large county town with a custom-house. The party lay in its suburbs on the night of 12 December and spent the 13th there for the customs clearance and the boatmen's temple feast; pears and a salad green from Shandong were bought.",
+  "sources": [],
+  "checked": true,
+  "ref": "wikidata:Q359990"
+ },
+ {
+  "id": "shandong",
+  "type": "place",
+  "name": "Xān tūm",
+  "forms": [
+   "Xān tūm"
+  ],
+  "modern": "Shandong 山東",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Province from which the pears and the cabbage-like green bought at Wuhu were said to come. The green is probably Chinese cabbage (baicai).",
+  "sources": [],
+  "checked": true,
+  "ref": "wikidata:Q43407"
+ },
+ {
+  "id": "taiping",
+  "type": "place",
+  "name": "Tai pīm fú",
+  "forms": [
+   "Tai pīm fú"
+  ],
+  "modern": "Taiping 太平府, now Dangtu 當塗, Anhui",
+  "lat": 31.55,
+  "lon": 118.49,
+  "approx": false,
+  "note": "Prefectural city whose two towers were sighted at ten on 14 December; a division of the river a league above kept the party from seeing more.",
+  "sources": [],
+  "checked": true,
+  "ref": "wikidata:Q1159662"
+ },
+ {
+  "id": "nanking",
+  "type": "place",
+  "name": "Nān Kīm",
+  "forms": [
+   "Nān Kīm",
+   "Nañ Kim̃",
+   "Nankim"
+  ],
+  "modern": "Nanjing 南京, Jiangsu",
+  "lat": 32.06,
+  "lon": 118.79,
+  "approx": false,
+  "note": "Capital of the province and seat of the bishop's title. Its first tower was sighted on the afternoon of 14 December and the boat anchored in the suburbs after dark; a night wind then carried the party past the city unseen. The writer disputes the printed statement that it is 17 leagues in extent.",
+  "sources": [],
+  "checked": true,
+  "ref": "wikidata:Q16666"
+ },
+ {
+  "id": "yizheng",
+  "type": "place",
+  "name": "Í Chîn chiēn",
+  "forms": [
+   "Í Chîn chiēn"
+  ],
+  "modern": "Yizheng 儀徵, Jiangsu",
+  "lat": 32.27,
+  "lon": 119.16,
+  "approx": false,
+  "note": "County town on the north bank of the Yangzi, in sight on the morning of 15 December, eight leagues below Nanking; “at its foot the river goes to the Court of Peking”, that is, a branch of the Grand Canal enters there.",
+  "sources": [],
+  "checked": true,
+  "ref": "wikidata:Q1375588"
+ },
+ {
+  "id": "peking",
+  "type": "place",
+  "name": "Pĕ Kīm",
+  "forms": [
+   "Pĕ Kīm"
+  ],
+  "modern": "Beijing 北京",
+  "lat": 39.9,
+  "lon": 116.41,
+  "approx": false,
+  "note": "The court, named only as the direction of the waterway that leaves the Yangzi at Yizheng.",
+  "sources": [],
+  "checked": true,
+  "ref": "wikidata:Q956"
+ },
+ {
+  "id": "guazhou",
+  "type": "place",
+  "name": "Kōa cheū fú",
+  "forms": [
+   "Kōa cheū fú"
+  ],
+  "modern": "Guazhou 瓜洲, Yangzhou, Jiangsu",
+  "lat": 32.25,
+  "lon": 119.38,
+  "approx": false,
+  "note": "Walled town on the far (north) bank, opposite which the boat came at eleven on 15 December; a town, not a prefecture. The small walled island described here, with a great temple, cloister-like buildings, a tower and a battery of seven guns, is Jinshan 金山, then still an island in the river.",
+  "sources": [],
+  "checked": true,
+  "ref": "wikidata:Q13961041"
+ },
+ {
+  "id": "zhenjiang",
+  "type": "place",
+  "name": "Chīm Kiām fú",
+  "forms": [
+   "Chīm Kiām fú"
+  ],
+  "modern": "Zhenjiang 鎮江, Jiangsu",
+  "lat": 32.2,
+  "lon": 119.45,
+  "approx": false,
+  "note": "Prefectural city where the Grand Canal leaves the Yangzi southward. The boat was caught in the press of the canal mouth on 15 December; the heads of the Christians came to greet the bishop, their priest having left four days before. On the 16th the party changed boats and passed through the suburbs from the east gate to the south.",
+  "sources": [],
+  "checked": true,
+  "ref": "wikidata:Q57958"
+ },
+ {
+  "id": "dantu",
+  "type": "place",
+  "name": "Tān tōu chiēn",
+  "forms": [
+   "Tān tōu chiēn"
+  ],
+  "modern": "Dantu 丹徒, Zhenjiang, Jiangsu",
+  "lat": 32.17,
+  "lon": 119.53,
+  "approx": true,
+  "note": "Place on the canal passed on the afternoon of 16 December, with timber yards and boats building. Dantu county had its seat in Zhenjiang city; this is probably the town of Dantu on the canal south-east of it. The coordinates are approximate.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "ja-su",
+  "type": "place",
+  "name": "Jā[?] Sú",
+  "forms": [],
+  "modern": "",
+  "lat": 32.09,
+  "lon": 119.56,
+  "approx": true,
+  "note": "Place on the canal between Dantu and Danyang where the party spent the night of 16 December. A collapse had blocked the canal there and the baggage was carried a league overland next day. The first letter may be J, P or T. Not identified; the map position is an estimate. The name carries a query in the transcription and is not linked in the text (image 33).",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "danyang",
+  "type": "place",
+  "name": "Tăi[?] iām chiēn",
+  "forms": [
+   "iām chiēn"
+  ],
+  "modern": "Danyang 丹陽, Jiangsu",
+  "lat": 32.0,
+  "lon": 119.57,
+  "approx": false,
+  "note": "County town surrounded by water, reached on the night of 17 December; three Christians came from it to kiss the bishop's hand. The first syllable is a doubtful reading; the place follows from the route.",
+  "sources": [],
+  "checked": true,
+  "ref": "wikidata:Q925293"
+ },
+ {
+  "id": "changzhou",
+  "type": "place",
+  "name": "Chām Xēu fú",
+  "forms": [
+   "Chām Xēu fú"
+  ],
+  "modern": "Changzhou 常州, Jiangsu",
+  "lat": 31.78,
+  "lon": 119.95,
+  "approx": false,
+  "note": "Prefectural city on the Grand Canal reached at four in the afternoon of 18 December.",
+  "sources": [],
+  "checked": true,
+  "ref": "wikidata:Q57970"
+ },
+ {
+  "id": "wuxi",
+  "type": "place",
+  "name": "Fū[?] Lī[?] chiēn",
+  "forms": [],
+  "modern": "probably Wuxi 無錫, Jiangsu",
+  "lat": 31.57,
+  "lon": 120.3,
+  "approx": false,
+  "note": "County town passed without stopping in the night of 18–19 December, between Changzhou and Changshu. Both syllables are doubtful readings (perhaps Vū Sī); by position it is Wuxi. The name is not linked in the text (image 33).",
+  "sources": [],
+  "checked": false,
+  "ref": "wikidata:Q42651"
+ },
+ {
+  "id": "changshu",
+  "type": "place",
+  "name": "Chām Xŏ chiēn",
+  "forms": [
+   "Chām Xŏ chiēn"
+  ],
+  "modern": "Changshu 常熟, Jiangsu",
+  "lat": 31.65,
+  "lon": 120.75,
+  "approx": false,
+  "note": "Large county town, residence of the Father Superior of the missions, where the journey ended on the afternoon of 19 December 1745. The bishop lived in this district until the persecution of 1747.",
+  "sources": [
+   "Moidrey, <i>La hiérarchie catholique en Chine, en Corée et au Japon</i> (1914), p. 28"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q1015805"
+ },
+ {
+  "id": "coimbra",
+  "type": "place",
+  "name": "Coimbra",
+  "forms": [
+   "deCoimbra"
+  ],
+  "modern": "Coimbra, Portugal",
+  "lat": 40.21,
+  "lon": -8.43,
+  "approx": false,
+  "note": "The train of half-naked porters on the Meiling road reminds the writer of the “procession of the naked” held at Coimbra.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "lisbon",
+  "type": "place",
+  "name": "Lxa.",
+  "forms": [
+   "Lxa."
+  ],
+  "modern": "Lisbon, Portugal",
+  "lat": 38.72,
+  "lon": -9.14,
+  "approx": false,
+  "note": "Lisbon, used for comparison: the huts on the river front at Nan'an are worse than those of the Ribeira, and the Tagus with its fleets has fewer boats than the river at Nanchang.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "alentejo",
+  "type": "place",
+  "name": "Alentejo",
+  "forms": [
+   "Alentejo"
+  ],
+  "modern": "Alentejo, Portugal",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The noise of the temple music on the Yangzi would scare the birds from the maize fields of the Alentejo. The bishop's own town, Crato, is in the Alentejo.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "cape-of-good-hope",
+  "type": "place",
+  "name": "Cabo da boa esperança",
+  "forms": [
+   "Cabo da boa es"
+  ],
+  "modern": "Cape of Good Hope",
+  "lat": -34.36,
+  "lon": 18.47,
+  "approx": false,
+  "note": "The pears bought at Wuhu were the second the party had eaten since passing the Cape on the voyage out.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "bugio",
+  "type": "place",
+  "name": "torre do bogio",
+  "forms": [
+   "torre do bogio"
+  ],
+  "modern": "Forte de São Lourenço do Bugio, mouth of the Tagus, Portugal",
+  "lat": 38.66,
+  "lon": -9.3,
+  "approx": false,
+  "note": "The tower and small battery on the island of Jinshan serve the Yangzi, the writer says, as the Bugio tower serves the entrance of the Tagus.",
+  "sources": [],
+  "checked": false
+ }
+]

@@ -2,17 +2,23 @@
  "slug": "nankim",
  "short": "The Bishop of Nanking's journey",
  "title": "Breve notícia da jornada que fez o Bispo de Nankim desde Macau até o seu bispado",
- "keeper": "Anonymous",
- "dates": "c. 1743–1744",
- "years": [1743, 1744],
+ "keeper": "A Franciscan in the bishop's party, probably his nephew",
+ "dates": "October – December 1745",
+ "years": [
+  1745,
+  1745
+ ],
  "repository": "Biblioteca Nacional de Portugal",
  "shelfmark": "MSS. 258, n. 31",
  "language": "Portuguese",
  "kind": "Missionary journey",
- "regions": ["China", "Macau"],
+ "regions": [
+  "China",
+  "Macau"
+ ],
  "translated": true,
- "reading": "once",
- "summary": "",
+ "reading": "twice",
+ "summary": "A Portuguese Franciscan's account of travelling with the bishop of Nanking from Macau to Changshu in 1745, in Chinese dress and in secret, while Christianity was proscribed. The party goes by boat up the North River, by chair over the Meiling pass, and down the Gan and the Yangzi, walking round custom-houses and confirming Christians at night. The writer describes boats, food, inns, a governor's river procession and a festival for the emperor's birthday.",
  "cover": 0,
  "leaves": 34,
  "leafLabel": "Image",
@@ -23,6 +29,150 @@
   "image": "https://permalinkbnd.bnportugal.gov.pt/i/?IIIF=/5b/ba/53/c2/5bba53c2-abd5-41db-acb2-130801ac722d/iiif/716060_0000_{page6}.tif/full/{w},/0/default.jpg",
   "rights": "Biblioteca Nacional de Portugal, Biblioteca Nacional Digital"
  },
- "facts": [],
- "sections": [{"id": "all", "title": "The text", "from": 0, "to": 33, "dates": "", "blurb": ""}]
+ "facts": [
+  [
+   "Manuscript",
+   "Biblioteca Nacional de Portugal, Lisbon, MSS. 258, n. 31. 34 page images."
+  ],
+  [
+   "Images",
+   "<a href=\"https://purl.pt/37718\">Biblioteca Nacional Digital, purl.pt/37718</a>"
+  ],
+  [
+   "Written by",
+   "A Franciscan priest in the party, probably the bishop's nephew and secretary, Francisco de Nossa Senhora da Flor da Rosa"
+  ],
+  [
+   "Bishop",
+   "Francisco de Santa Rosa de Viterbo, O.F.M. (1693–1750), bishop of Nanking"
+  ],
+  [
+   "Date",
+   "1745. The library's record dates the manuscript after 1742."
+  ],
+  [
+   "Earlier editions",
+   "None found"
+  ],
+  [
+   "Transcription",
+   "About 13,000 words of Portuguese, with an English translation."
+  ]
+ ],
+ "sections": [
+  {
+   "id": "macau",
+   "title": "At Macau",
+   "from": 0,
+   "to": 2,
+   "dates": "15 Sept 1744 – 20 Oct 1745",
+   "blurb": "The bishop's arrival, a year of preparation, Chinese clothes ordered from Canton, and the departure by night from the Franciscan convent."
+  },
+  {
+   "id": "delta",
+   "title": "Macau to Sun Xeu",
+   "from": 3,
+   "to": 7,
+   "dates": "20 – 26 Oct 1745",
+   "blurb": "A hired canoe past the watch-posts of Xiangshan, a boat of Chinese Christians through Shunde, and confirmations at Sun Xeu."
+  },
+  {
+   "id": "north-river",
+   "title": "Up the North River",
+   "from": 8,
+   "to": 17,
+   "dates": "26 Oct – 13 Nov 1745",
+   "blurb": "Yingde, the walk round the custom-house at Shaozhou, cormorant fishing, a governor's river procession, and arrival at Nanxiong."
+  },
+  {
+   "id": "meiling",
+   "title": "Over the Meiling pass",
+   "from": 18,
+   "to": 22,
+   "dates": "14 – 17 Nov 1745",
+   "blurb": "By bamboo chair among the porters from Guangdong into Jiangxi, and the inn at Nan'an. Two of these pages are fragments."
+  },
+  {
+   "id": "gan",
+   "title": "Down the Gan",
+   "from": 23,
+   "to": 26,
+   "dates": "19 – 30 Nov 1745",
+   "blurb": "Missionaries and confirmations at Ganzhou, the rapids, Wan'an, Taihe, Ji'an and Nanchang."
+  },
+  {
+   "id": "yangzi",
+   "title": "Poyang lake and the Yangzi",
+   "from": 27,
+   "to": 30,
+   "dates": "1 – 14 Dec 1745",
+   "blurb": "Snow on the lake, the custom-houses at its mouth and at Wuhu, Anqing, and a festival for the emperor's birthday."
+  },
+  {
+   "id": "canal",
+   "title": "Nanking to Changshu",
+   "from": 31,
+   "to": 33,
+   "dates": "14 – 19 Dec 1745",
+   "blurb": "Past Nanking in the night, the size of the city disputed, the canal from Zhenjiang, and arrival at Changshu, where the text breaks off."
+  }
+ ],
+ "accuracy": "96.9 per cent on 34 pages read twice",
+ "places": [
+  {
+   "name": "Macau",
+   "lat": 22.19,
+   "lon": 113.54
+  },
+  {
+   "name": "Shaozhou",
+   "lat": 24.81,
+   "lon": 113.6
+  },
+  {
+   "name": "Nanxiong",
+   "lat": 25.12,
+   "lon": 114.31
+  },
+  {
+   "name": "Ganzhou",
+   "lat": 25.83,
+   "lon": 114.93
+  },
+  {
+   "name": "Nanchang",
+   "lat": 28.68,
+   "lon": 115.89
+  },
+  {
+   "name": "Hukou",
+   "lat": 29.73,
+   "lon": 116.22
+  },
+  {
+   "name": "Anqing",
+   "lat": 30.51,
+   "lon": 117.05
+  },
+  {
+   "name": "Wuhu",
+   "lat": 31.33,
+   "lon": 118.37
+  },
+  {
+   "name": "Nanjing",
+   "lat": 32.06,
+   "lon": 118.79
+  },
+  {
+   "name": "Zhenjiang",
+   "lat": 32.2,
+   "lon": 119.45
+  },
+  {
+   "name": "Changshu",
+   "lat": 31.65,
+   "lon": 120.75
+  }
+ ]
 }

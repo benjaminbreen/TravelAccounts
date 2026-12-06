@@ -1,0 +1,30 @@
+[
+ {
+  "first": "dispoziçoins",
+  "second": "disposiçoins",
+  "correct": "dispoziçoins",
+  "verdict": "first",
+  "note": "the letter is this hand's z (as in quazi, perigoza)"
+ },
+ {
+  "first": "&",
+  "second": "&a",
+  "correct": "&",
+  "verdict": "first",
+  "note": "no raised a"
+ },
+ {
+  "first": "milhoras",
+  "second": "melhoras",
+  "correct": "melhoras",
+  "verdict": "second",
+  "note": "looped e, no dot"
+ },
+ {
+  "first": "oq̃",
+  "second": "aoq̃",
+  "correct": "oq̃",
+  "verdict": "first",
+  "note": "one round letter before q̃"
+ }
+]

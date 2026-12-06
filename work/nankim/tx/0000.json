@@ -1,0 +1,33 @@
+{
+ "leaf": 0,
+ "kind": "journal",
+ "running_head": "",
+ "entries": [
+  {
+   "continued": false,
+   "date_ms": "",
+   "date_iso": null,
+   "place_ms": "",
+   "text": "Breve Noticia\nDa jornada q̃ fes o Exmo. Sr. Bispo de Nankim desde a Ci=\n=dade de Macáo, atté o seu Bispado",
+   "translation": "Brief Account of the journey which the Most Excellent Lord Bishop of Nankim made from the City of Macáo to his Bishopric"
+  },
+  {
+   "continued": false,
+   "date_ms": "no anno de 174[2?] aos 15. de Setembro",
+   "date_iso": "1744-09-15",
+   "place_ms": "",
+   "text": "Logo q̃ S. Exa. chegou á Cidade de Macao no anno de 174[2?] aos =\n15. de Setembro selhenaõ deficultava couza algũa ao seu fervorozo Ze=\nlo, oproseguir viagem para a sua Diocese; mas como depois de huma\ntam prolongada de seis mezes e meio, selhenaõ podia negar hum bo=\ncadinho de descanso, alem deq̃ para a continuaçaõ desta lhe eraõ nece=\nsarias muitas cautelas, enaõ poucas prevençoins, pois ainda q̃ por di=\nferentes motivos naõ hé menos perigoza q̃ aquella, houve por milhor o di=\nlatarse ali, por algum tempo, atté ter noticias individuais do mais, ou menos\ndesasocego, do seu Bispado, e juntamte. porq̃ vendo as grandes deficulda=\ndes, q̃ se objetaõ ao sahir de Macaó para fora, pudesse mais de longe preca=[?]\ncaver os perigos, e prepararse pa. esta taõ trabalhoza entrada da China.",
+   "translation": "As soon as His Excellency arrived at the City of Macao in the year 174[2?], on the 15th of September, nothing made the continuing of his voyage to his Diocese difficult to his fervent zeal; but since, after one so prolonged, of six and a half months, a little rest could not be denied him, besides which for the continuation of it many precautions and not a few preparations were necessary to him, since, though for different reasons, it is no less dangerous than the other, he thought it better to delay there for some time, until he had particular news of the greater or lesser disquiet of his Bishopric, and also so that, seeing the great difficulties that stand in the way of leaving Macaó for the country outside, he might from further off guard against the dangers and prepare himself for this so laborious entry into China."
+  },
+  {
+   "continued": false,
+   "date_ms": "",
+   "date_iso": null,
+   "place_ms": "",
+   "text": "Expedio logo Pastoral, e com ella Carta para o Rdo. P. Superior das =\nMissoins do Bispado, emq̃ lhe mandava pedir noticias do estado emq̃ seacha -\nvaõ as couzas e juntamte. algumas advertencias precizas para o bom\nexito da partida, e juntamte. o tempo mais apto para a execuçaõ -\ndella; Porem como a distancia que há de Macaó ao Bispado pede\nnaõ menos q̃ dois mezes de caminho houveramse de pasar alguns",
+   "translation": "He at once sent off a Pastoral, and with it a Letter for the Reverend Father Superior of the Missions of the Bishopric, in which he sent to ask him for news of the state in which things stood, and also some necessary advice for the good outcome of the departure, and also the time most suitable for carrying it out; but as the distance from Macaó to the Bishopric requires no less than two months of travel, some [months?] had to pass"
+  }
+ ],
+ "uncertain": "The title and the opening of the text are on the same page, so the page is given as journal with the title as the first entry. The last digit of the year is written over or blotted: it looks like 2 altered, or 4 or 5. Other sources give 1744 (see the introduction). In this hand c is written like l and ch like el or l (Macaó looks like 'Malaó'); these are transcribed as c and ch. 'preca=/caver': the syllable before the line break could be 'pre la' or 'preca', apparently a repeated syllable for 'precaver'. 'milhor o di=' : the small word before 'di=' is read as 'o'. The last line is at a damaged lower edge with a hole after 'caminho'; the words read through it are fairly sure. The sentence does not end on this page and does not join the first words of leaf 0001, so a line or more may be lost at the foot.",
+ "summary": "Title of the account, then its opening: the bishop reached Macau on 15 September 1744 (the last figure of the year is doubtful in the manuscript) after a voyage of six and a half months and decided to wait there for news of his diocese; he sent a pastoral and a letter to the superior of the missions asking about conditions and the best time to set out."
+}

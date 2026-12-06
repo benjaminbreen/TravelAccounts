@@ -1,0 +1,106 @@
+[
+ {
+  "first": "resolvendose",
+  "second": "revolvendose",
+  "correct": "rezolvendose",
+  "verdict": "neither",
+  "note": "third letter is z joined to o, as in fervorozo"
+ },
+ {
+  "first": "deque",
+  "second": "do que",
+  "correct": "deque",
+  "verdict": "first"
+ },
+ {
+  "first": "apanhasem",
+  "second": "apanhacem",
+  "correct": "apanhacem",
+  "verdict": "second",
+  "note": "the letter is this hand's c (like l), not long s"
+ },
+ {
+  "first": "belegeins",
+  "second": "belegins",
+  "correct": "belegeins",
+  "verdict": "first",
+  "note": "a blotted letter stands between g and i (e or u)"
+ },
+ {
+  "first": "bastte",
+  "second": "baste",
+  "correct": "baste",
+  "verdict": "second",
+  "note": "bast with raised e"
+ },
+ {
+  "first": "enfastiados",
+  "second": "enfasteados",
+  "correct": "enfasteados",
+  "verdict": "second",
+  "note": "looped e, no dot"
+ },
+ {
+  "first": "prohibi=",
+  "second": "prohibi",
+  "correct": "prohibi=",
+  "verdict": "first",
+  "note": "hyphen written at line end"
+ },
+ {
+  "first": "&ca",
+  "second": "&a",
+  "correct": "&a",
+  "verdict": "second",
+  "note": "& with raised a, the same sign as later on the page"
+ },
+ {
+  "first": "uzase",
+  "second": "uzasse",
+  "correct": "uzace",
+  "verdict": "neither",
+  "note": "u z a then c (like l) and e, at the edge"
+ },
+ {
+  "first": "vos",
+  "second": "voz",
+  "correct": "voz",
+  "verdict": "second",
+  "note": "final letter is the crossed z, not s"
+ },
+ {
+  "first": "faria",
+  "second": "fazia",
+  "correct": "faria",
+  "verdict": "first",
+  "note": "r as in crivel, not the angular z of quazi"
+ },
+ {
+  "first": "fe= lis",
+  "second": "fe lix",
+  "correct": "fe= liz",
+  "verdict": "neither",
+  "note": "same final crossed letter as in voz"
+ },
+ {
+  "first": "&ca",
+  "second": "&a",
+  "correct": "&a",
+  "verdict": "second",
+  "note": "& with raised a"
+ },
+ {
+  "first": "Vizitador",
+  "second": "Visitador",
+  "correct": "Vizitador",
+  "verdict": "first",
+  "note": "the letter is this hand's z (as in quazi, perigoza)"
+ },
+ {
+  "first": "",
+  "second": "o",
+  "correct": "",
+  "verdict": "first",
+  "note": "only the d of 'do.' (bowl and stem), no separate o"
+ }
+]

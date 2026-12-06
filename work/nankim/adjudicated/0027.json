@@ -1,0 +1,119 @@
+[
+ {
+  "first": "Conductores a terra",
+  "second": "Condutores aterra",
+  "correct": "Conductores aterra",
+  "verdict": "first",
+  "note": "ct written; \"aterra\" run together (word division only)"
+ },
+ {
+  "first": "tivesse",
+  "second": "tivese",
+  "correct": "tivese",
+  "verdict": "second",
+  "note": "one long s"
+ },
+ {
+  "first": "aō Xeū fú",
+  "second": "Jaō Xeũ fũ",
+  "correct": "J[?]aō Xeū fú",
+  "verdict": "neither",
+  "note": "first letter at the torn edge, a tall stroke with a flag, J most likely; tone marks in the first reader's convention"
+ },
+ {
+  "first": "Kô Koām",
+  "second": "Kŏ Koam̃",
+  "correct": "Kô Koām",
+  "verdict": "equivalent",
+  "note": "tone marks only; the small mark over the first o cannot be told between circumflex and breve"
+ },
+ {
+  "first": "anteceddte",
+  "second": "antecedte",
+  "correct": "antecedde",
+  "verdict": "neither",
+  "note": "anteced with raised \"de\"; neither -ddte nor -dte"
+ },
+ {
+  "first": "odiamos",
+  "second": "podiamos",
+  "correct": "[torn]odiamos",
+  "verdict": "first",
+  "note": "the p is lost in the tear; only a trace before o"
+ },
+ {
+  "first": "Tufam",
+  "second": "Tũ fam̃",
+  "correct": "Tū fām",
+  "verdict": "neither",
+  "note": "two syllables, each underlined; a small mark over u and a bar over am"
+ },
+ {
+  "first": "&a",
+  "second": "&c",
+  "correct": "&a",
+  "verdict": "first",
+  "note": "raised letter after & read as a"
+ },
+ {
+  "first": "assteve",
+  "second": "aesteve",
+  "correct": "aesteve",
+  "verdict": "second"
+ },
+ {
+  "first": "&a Só",
+  "second": "&c Já",
+  "correct": "&a Só",
+  "verdict": "first",
+  "note": "S with accented o"
+ },
+ {
+  "first": "athe",
+  "second": "atte",
+  "correct": "atte",
+  "verdict": "second",
+  "note": "two t with one cross-stroke, no h"
+ },
+ {
+  "first": "embestir",
+  "second": "em vestir",
+  "correct": "emvestir",
+  "verdict": "second",
+  "note": "the letter after m is the tall V form (as in \"de Veras\" in the line above), not b; written as one word with \"a\" before it"
+ },
+ {
+  "first": "Nēn Kā",
+  "second": "Nañ Ka",
+  "correct": "Nēn Kā[hole]",
+  "verdict": "first",
+  "note": "e not a; bar over en"
+ },
+ {
+  "first": "obstte",
+  "second": "obste",
+  "correct": "obste",
+  "verdict": "second",
+  "note": "obst with raised e"
+ },
+ {
+  "first": "a Curiosidde",
+  "second": "aCuriozide",
+  "correct": "aCuriozidde",
+  "verdict": "neither",
+  "note": "z (second); raised \"de\" after Curiozid (first)"
+ },
+ {
+  "first": "&a",
+  "second": "&c",
+  "correct": "&a",
+  "verdict": "first",
+  "note": "raised letter after & read as a"
+ },
+ {
+  "first": "Cû Tān",
+  "second": "Cũ Tañ",
+  "correct": "Cû Tān",
+  "verdict": "first"
+ }
+]

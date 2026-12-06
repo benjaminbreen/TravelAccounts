@@ -1,0 +1,58 @@
+[
+ {
+  "first": "",
+  "second": "advirtindo q̃ tambem esta era de gentios",
+  "correct": "[advirtindo q̃ tambem esta era de Gentios]",
+  "verdict": "equivalent",
+  "note": "the passage is in the first reading, inside the writer's brackets"
+ },
+ {
+  "first": "vestindonos",
+  "second": "vistindonos",
+  "correct": "vestindonos",
+  "verdict": "first",
+  "note": "looped e after V"
+ },
+ {
+  "first": "laia",
+  "second": "caza",
+  "correct": "laia",
+  "verdict": "first",
+  "note": "l-a-i-a; no z"
+ },
+ {
+  "first": "comodarnos",
+  "second": "cocorarnos",
+  "correct": "comodarnos",
+  "verdict": "first",
+  "note": "crack through the m; d with loop clear"
+ },
+ {
+  "first": "dos",
+  "second": "nos",
+  "correct": "dos",
+  "verdict": "first",
+  "note": "d with raised os"
+ },
+ {
+  "first": "paravam",
+  "second": "pararam",
+  "correct": "pararam",
+  "verdict": "second",
+  "note": "fifth letter is the same r as the third"
+ },
+ {
+  "first": "hi",
+  "second": "h",
+  "correct": "hi",
+  "verdict": "first",
+  "note": "h at the tear; the i is not visible, doubt mark stands"
+ },
+ {
+  "first": "q̃",
+  "second": "",
+  "correct": "",
+  "verdict": "second",
+  "note": "no q̃ between logo and lhe"
+ }
+]

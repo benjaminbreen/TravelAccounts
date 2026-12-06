@@ -1,0 +1,118 @@
+[
+ {
+  "first": "o Curso",
+  "second": "oCursso",
+  "correct": "oCursso",
+  "verdict": "second",
+  "note": "two long s"
+ },
+ {
+  "first": "&a",
+  "second": "&c",
+  "correct": "&a",
+  "verdict": "first",
+  "note": "raised letter after & read as a"
+ },
+ {
+  "first": "huã monstruozidde",
+  "second": "hua monstruozide",
+  "correct": "huã monstruozidde",
+  "verdict": "first",
+  "note": "raised de"
+ },
+ {
+  "first": "madrugassem",
+  "second": "madrugasem",
+  "correct": "madrugassem",
+  "verdict": "first",
+  "note": "long s with the crossing stroke of the ss ligature"
+ },
+ {
+  "first": "raõ ou ja",
+  "second": "vaõ Ouja",
+  "correct": "vaõ. Ouja",
+  "verdict": "second",
+  "note": "first letter is v as in levantouse; capital O"
+ },
+ {
+  "first": "im",
+  "second": "m",
+  "correct": "[torn]im",
+  "verdict": "first",
+  "note": "two or three minims after the tear; not decidable beyond that"
+ },
+ {
+  "first": "is",
+  "second": "",
+  "correct": "[hole]is",
+  "verdict": "first",
+  "note": "a descender and dot remain after the hole"
+ },
+ {
+  "first": "distte",
+  "second": "diste",
+  "correct": "diste",
+  "verdict": "second"
+ },
+ {
+  "first": "Í Chîn hiēn",
+  "second": "Ĭ Chiñ chièñ",
+  "correct": "Í Chîn chiēn",
+  "verdict": "second",
+  "note": "ch, not h"
+ },
+ {
+  "first": "Kim &a",
+  "second": "Kim̃ &c",
+  "correct": "Kīm &a",
+  "verdict": "neither",
+  "note": "bar over im; &a"
+ },
+ {
+  "first": "redon",
+  "second": "redon=",
+  "correct": "redon=",
+  "verdict": "equivalent",
+  "note": "line-end hyphen written as ="
+ },
+ {
+  "first": "Nān Kim",
+  "second": "Nañ Kim̃",
+  "correct": "Nān Kīm",
+  "verdict": "second",
+  "note": "bar over im as well"
+ },
+ {
+  "first": "escolhos",
+  "second": "esColios",
+  "correct": "esColios",
+  "verdict": "second",
+  "note": "l then i; no h"
+ },
+ {
+  "first": "verdde",
+  "second": "verde",
+  "correct": "verdde",
+  "verdict": "first",
+  "note": "raised de"
+ },
+ {
+  "first": "disttes",
+  "second": "distes",
+  "correct": "distes",
+  "verdict": "second"
+ },
+ {
+  "first": "athe",
+  "second": "atte",
+  "correct": "atte",
+  "verdict": "second"
+ },
+ {
+  "first": "&a",
+  "second": "&c",
+  "correct": "&a",
+  "verdict": "first",
+  "note": "raised letter after & read as a"
+ }
+]

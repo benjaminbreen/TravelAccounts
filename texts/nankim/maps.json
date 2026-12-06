@@ -1,0 +1,38 @@
+{
+ "lede": "The account names the towns the party passed and the days it passed them. The map marks those halts in order from Macau to Changshu. Every point opens the page it comes from.",
+ "method": "Each halt is placed at the modern town identified with the name in the manuscript. Positions are approximate, and those marked as estimated are places whose identification is doubtful. The dashed line joins the halts in order; it does not follow the rivers.",
+ "colors": {},
+ "maps": [
+  {
+   "id": "route",
+   "kind": "detail",
+   "title": "Macau to Changshu, October – December 1745",
+   "width": 900,
+   "height": 1000,
+   "bbox": [
+    111.2,
+    21.3,
+    122.6,
+    33.2
+   ],
+   "connect": true,
+   "caption": "Up the North River to Nanxiong, over the Meiling pass, down the Gan to Poyang lake, down the Yangzi past Nanking, and by canal to Changshu. Names are the writer's; hover for the present-day name.",
+   "labels": {},
+   "seaLabels": [
+    {
+     "text": "SOUTH CHINA SEA",
+     "lat": 21.7,
+     "lon": 116.5,
+     "size": 12
+    },
+    {
+     "text": "EAST CHINA SEA",
+     "lat": 29.5,
+     "lon": 122.0,
+     "size": 11
+    }
+   ],
+   "itineraryTitle": "The halts"
+  }
+ ]
+}

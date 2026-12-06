@@ -1,0 +1,80 @@
+[
+ {
+  "first": "&a",
+  "second": "&c",
+  "correct": "&a",
+  "verdict": "first"
+ },
+ {
+  "first": "athe",
+  "second": "atte",
+  "correct": "atte",
+  "verdict": "second",
+  "note": "two t, no h"
+ },
+ {
+  "first": "Fõ",
+  "second": "Fŏ",
+  "correct": "Fŏ",
+  "verdict": "second",
+  "note": "small breve-like mark"
+ },
+ {
+  "first": "fermoso",
+  "second": "fermozo",
+  "correct": "fermozo",
+  "verdict": "second"
+ },
+ {
+  "first": "&a",
+  "second": "&c",
+  "correct": "&a",
+  "verdict": "first"
+ },
+ {
+  "first": "mo",
+  "second": "mmo",
+  "correct": "mo",
+  "verdict": "first",
+  "note": "one m with raised o"
+ },
+ {
+  "first": "balhoso",
+  "second": "balhozo",
+  "correct": "balhozo",
+  "verdict": "second"
+ },
+ {
+  "first": "Canceros",
+  "second": "Carreiros",
+  "correct": "Carreiros",
+  "verdict": "second",
+  "note": "no tall c in the word; rr, ei with dot, r, os"
+ },
+ {
+  "first": "o",
+  "second": "ao",
+  "correct": "ao",
+  "verdict": "second",
+  "note": "two letters before the hyphen"
+ },
+ {
+  "first": "&a",
+  "second": "&c",
+  "correct": "&a",
+  "verdict": "first"
+ },
+ {
+  "first": "omo",
+  "second": "o mmo",
+  "correct": "omo",
+  "verdict": "first"
+ },
+ {
+  "first": "Cede",
+  "second": "Cedte",
+  "correct": "Cede",
+  "verdict": "first",
+  "note": "raised e over the d, as in antecede. on the next leaf"
+ }
+]

@@ -1,0 +1,39 @@
+{
+  "leaf": 9,
+  "kind": "journal",
+  "running_head": "",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "no ultimo dia do mes",
+      "date_iso": null,
+      "place_ms": "",
+      "text": "mos tambem a nossa missa por ser Domingo, e com isto finalizou o mes de 8bro."
+    },
+    {
+      "continued": false,
+      "date_ms": "Novembro 1.",
+      "date_iso": null,
+      "place_ms": "",
+      "margin": "1.",
+      "text": "Novembro\nO pro. deste mes dia de todos os SS. dissemos todos tres missa, e qdo. foi pe-\nla tarde chegamos a dar fundo junto a Va. de _In tei chien_[?] pouco pior q̃ a an\ntecede., porem mais celebrada por hum Seminario do Confucio q̃ nella vimos\naqui sahiraõ os moços a terra a comprar algumas couzas precizas pa. a con-\ntinuaçaõ da viagem, principalmte. o pam, porq̃ sabendo nos q̃ o deq̃ uzam\nos Chinas hé o arros já de Macáo queriamos trazer previmto. de biscoito pa. o cam[torn]\ne o naõ fizemos por nos dizerem q̃ o havia, e certa mte. nos naõ enganaraõ, pore[torn]\ncom as condiçoins q̃ agora refiro."
+    },
+    {
+      "continued": false,
+      "date_ms": "",
+      "date_iso": null,
+      "place_ms": "",
+      "text": "Primra. mte. sam humas broinhas, estas depois de feitas as metem em\nhua pequena caldra. e esta, em outra maior emq̃ está fervendo agoa\ne ali com o calor e bafo da agoa as cozem, e isto aq̃ chamamos fogo nunca\nteve[?], pa. a vista saõ galantes porq̃ saõ claras como hum carvaõ, dentro -\nno meio tem hum pouco de assucar mascavado q̃ certa mte. a mim me pa-\nrecia hum grde. escarro de tabaco, e pa. me tirar desta duvida fis pro. huá\nanatomia examinando com baste. cuidado este nego. Final mte. pa.\nse poderem uzar foi pro. necessro. abrilas ao meio exhibir a tal couza\npa. fora, e depois mto. bem torradas, e postas já nestas alturas pa. se come\nrem ainda era necessro. huá boa fome, e depois huns actos de fé de Car[torn]\nvoeiro, e asentar de pedra, e cal q̃ aquillo naõ mata gente, porq̃ a gente[?]\ntambem as comem, e depois de tudo isto investir com ellas a olhos fechados\nsem olhar pa. os cabelos trapos, e algumas immundicias q̃ trazem de volta pa.\nlhe comunicar melhor gosto &a."
+    },
+    {
+      "continued": false,
+      "date_ms": "2. 3.",
+      "date_iso": null,
+      "place_ms": "",
+      "margin": "2.\n3.",
+      "text": "O segdo. dia dos Defuntos tambem dissemos as nossas tres mi-\nssas, e tanto neste, como no segte. dia naõ vimos de hua, e outra pte. do -\nrio couza alguá, porq̃ a grde. iminencia dos montes q̃ de ambas as\nptes. havia nos privava deste regalito, e tam só mte. admiramos co-\nmo sempre mta. barca q̃ desciam &a."
+    }
+  ],
+  "uncertain": "YEAR: the first line says the last day of October was a Sunday ('por ser Domingo', clearly written). 31 October fell on a Thursday in 1743, a Saturday in 1744 and a Sunday in 1745, so the year cannot be fixed as 1743 or 1744 from this page; date_iso left null (days are 31 October, 1, 2 and 3 November). Place name underlined in three parts: 'In tei' then 'chien' or 'hien' (a small stroke precedes the h, as in 'Nanchum' on leaf 8). 'fogo nunca teve' doubtful last word (teve/tevi). 'porq̃ a gente' at the right edge is rubbed and partly lost ('a gm[..]'). Right edge chipped at 'cam[o.]', 'pore[m]', 'Car[-]voeiro'.",
+  "summary": "End of October and 1-3 November: anchor at In tei chien; description of Chinese steamed bread."
+}

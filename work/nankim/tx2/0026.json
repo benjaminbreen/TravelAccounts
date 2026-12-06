@@ -1,0 +1,41 @@
+{
+  "leaf": 26,
+  "kind": "journal",
+  "running_head": "14",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "26.",
+      "date_iso": null,
+      "place_ms": "",
+      "margin": "26.\n27.\n28.",
+      "text": "O dia 26. pela 1. da tarde chegamos a va de _chià Kiañ chièñ_ mto indigesta p[torn]\nseus negros edeficios, &c. os dois seg^tes^ dias admiramos m^tas^ Campinas, e suas [torn]\nternativas de serras vimos tambẽ algumas Aldeias, e lugares, e por fim [torn]\ngamos já de noite a Metropole da Prova de _Kiañ Sĭ_ a Cide de _Nañ cham̃ fũ_\ne em 6a fra de paixaõ porq̃ naõ se ouve ali hum relogio, sino, ou Campainha\nq̃ de sinal de q̃ viva ali gente e tam só mte hum profundo silencio Com q̃ está tud[torn]\nCalado, e se naõ há qm por sua Curiozide tenha por onde se governe, a dois pass[torn]\nnaõ sabe aq̃ folhas anda. e se isto sucede nesta Cide q̃ _tandem_ he Cabeça da\nProva e Metropole em q̃ está o Snr. _Sũn tŏ_ ou Vice Rei, daqui se pode Co[torn]\nlegir oq̃ sera pelas mais &c."
+    },
+    {
+      "continued": false,
+      "date_ms": "29.",
+      "date_iso": null,
+      "place_ms": "",
+      "margin": "29.",
+      "text": "O dia 29. de manhãa principiamos á dmirar a grde multidaõ de m[torn]\ntruozas barcas q̃ de huá, e outra pte do Rio, e junto ás muralhas da Cide esta\nvaõ formando ruas por meio das quais se apregoavaõ, e vendiaõ m^tas^ Cou\nzas necessras nada me Cauzou aqui mais admiraçaõ, doq̃ omto[?]. pois he\nCerto q̃ aelle naõ chegara onosso Rio de Lxa. ainda ornado Com as suas fro\ntas e barcos, &c. naõ me roubou porem avista Com asua fermozura, porq̃\nCuberto tudo de esteiras, e bambuzes me pareciaõ as Cabanas das nossas\nRegateiras vendendo pexe. Tambẽ vimos os nossos pedaços de Cide q̃ por se\nguir as mais na fabrica de seus edeficios, naõ se vio Couza de novidade\nali gastamos todo o dia, em qto se proCurou nova barca e algumas Couzas necessras"
+    },
+    {
+      "continued": false,
+      "date_ms": "30.",
+      "date_iso": null,
+      "place_ms": "",
+      "margin": "30.",
+      "text": "Neste dia logo de manhãa, fomos Continuando anossa derrota, e apoucos\npassos de Camo vimos naõ sem admiraçaõ q̃ o Rio vindo atte ali junto, se devide\nem duas partes iguais, das quais hua vay pa a Prova de _Che Kiam̃_, e outra\nq̃ nos navegavamos pa _Nañ Kim̃_ e Com isto demos fim ao mes de Novembro,\nporq̃ se aCabou _Requiescat in pace_ &c. &c."
+    },
+    {
+      "continued": false,
+      "date_ms": "Dezembro 1.",
+      "date_iso": null,
+      "place_ms": "",
+      "margin": "1.",
+      "text": "Dezembro\nO dia pro deste Mes pelas 10. horas chegamos a va de _Vŭ[?] chiñ chièñ_ em q̃ vi\nmos naõ poucas Cazas, e alguns muros Caiados q̃ afaziaõ bastemte visto\nza, alem de se ter[?] Comsigo bom asento, e junto della no Rio mta barca,"
+    }
+  ],
+  "uncertain": "Page numbered 14. Days 26, 27, 28, 29, 30 in the left margin, then the centred heading 'Dezembro' and day 1. The text names the month just ended as November; the year is not on the page (1743 or 1744), so date_iso is null throughout. Right edge of the first lines torn with loss of line-ends. Underlined names: 'chià Kiañ chièñ' (first word could be 'Hià'), 'Kiañ Sĭ', 'Nañ cham̃ fũ', 'Sũn tŏ', 'Che Kiam̃', 'Nañ Kim̃', 'Vŭ chiñ chièñ' (second letter of the first syllable doubtful, e or u). 'a va' before the last place name is crossed by a pen trial. 'omto' and 'alem de se ter' doubtful. Page ends with a comma, no catchword.",
+  "summary": "26th-30th November: to Nan cham fu, capital of Kiam Si; 1 December Vu chin chien."
+}

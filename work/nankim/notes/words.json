@@ -1,0 +1,500 @@
+[
+ {
+  "id": "goeis-xanes",
+  "type": "word",
+  "name": "Goeis Xanes",
+  "forms": [
+   "Goeis Xanes",
+   "Goei Xanes",
+   "Goēis chānes"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Glossed “heads of the Christian community”. Huizhang 會長, the lay heads of a congregation, with a Portuguese plural. They greet the bishop at Sun Xeu and at Zhenjiang.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "koutou",
+  "type": "word",
+  "name": "cotto",
+  "forms": [
+   "cotto",
+   "Cǒ těǒ",
+   "Cõ teŏ",
+   "Cōtēo"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Koutou 叩頭, the kowtow: bowing until the head touches the ground. Made to the bishop by Christians and by the innkeeper at Nan'an, and by the governor's train to his idol.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "zuoyi",
+  "type": "word",
+  "name": "sõ iẽ",
+  "forms": [
+   "sõ iẽ",
+   "Sō iē"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "A Chinese ceremony of greeting named with the kowtow. Zuoyi 作揖, the bow with clasped hands.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "mogui-miao",
+  "type": "word",
+  "name": "Mǒ Kǒèi miào",
+  "forms": [
+   "Mǒ Kǒèi miào",
+   "Mŏ Kŏéi miaõ",
+   "Mō Kōei miáo"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Glossed “temple of the Devil”. Mogui miao 魔鬼廟, the Christians' term for a heathen temple: used of the ruined temple outside Shaozhou, a monastery at Nanxiong, and the great temple on the island of Jinshan.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "lusu-niao",
+  "type": "word",
+  "name": "Lũ sũ nîaõ",
+  "forms": [
+   "Lũ sũ nîaõ"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "“Or fishers”: black birds like ducks in neck, bill and foot, sent into the river from a bamboo raft and made to give up their catch. Luci niao 鸕鶿鳥, cormorants.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "xa-ins",
+  "type": "word",
+  "name": "Xâ ins",
+  "forms": [
+   "Xâ ins"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Flagged boats met below Shaozhou, said to be couriers carrying the mandarins' news of the governor's coming to Canton. Probably chairen 差人, official runners, with a Portuguese plural.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "tum",
+  "type": "word",
+  "name": "V[?]l[?] tum̃",
+  "forms": [
+   "tum̃"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "One of two phrases the bishop and the writer kept ready for the curious, glossed “not to hear”. The last syllable is ting 聽, to hear; the first is a doubtful reading.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "bu-dong-de",
+  "type": "word",
+  "name": "Pǒ tũn tě",
+  "forms": [
+   "tũn tě"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Glossed “I do not understand”. Bu dong de 不懂得. A hole cuts the middle of the phrase.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "tem-mi-xui",
+  "type": "word",
+  "name": "T[?]em̃ mî Xǔi",
+  "forms": [
+   "mî Xǔi"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Question put to the party by a woman while they waited under trees outside Shaozhou, glossed “what do they want there, whom are they waiting for”. Probably Cantonese 等乜誰, waiting for whom.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "doufu",
+  "type": "word",
+  "name": "Téu fũ",
+  "forms": [
+   "Téu fũ"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "“A little stew made of bean paste and some other ingredients”, eaten at Kam Keo with the sweet steamed bread. Doufu 豆腐, bean curd.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "fuyuan",
+  "type": "word",
+  "name": "Fũiuěn",
+  "forms": [
+   "Fũiuěn"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Glossed “Viceroy or Governor of Canton”. Fuyuan 撫院, the provincial governor (xunfu) of Guangdong, coming down to take up his post. His river procession, and his wife's, stopped all traffic near Nanxiong on 11 November.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "tangpu",
+  "type": "word",
+  "name": "Tâm̃ pũ",
+  "forms": [
+   "Tâm̃ pũ"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "“Or watch-post”: a whitewashed house with three pyramids at the door, a mast and a look-out, with ten soldiers and a boat, set every league along the North River. Tang 塘 and pu 鋪, the military posts and relay stations of the Qing roads and rivers.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "da-bang",
+  "type": "word",
+  "name": "Tá pam̃",
+  "forms": [
+   "Tá pam̃"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "“A hollow piece of wood” on which the watch-posts beat time to honour the passage of great persons. Da bang 打梆, to strike the wooden clapper (bangzi).",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "anganista",
+  "type": "word",
+  "name": "Anganista, ou Manzoneiro",
+  "forms": [
+   "Anganista",
+   "Manzoneiro"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The heathen broker at Nanxiong, friendly to the European fathers, who arranged the crossing of the Meiling pass for nearly all who went that way. “Anganista” is probably the Macau Portuguese hanista or anista, the keeper of a hang 行 or licensed firm. “Manzoneiro” was not found; both are doubtful readings.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "coolies",
+  "type": "word",
+  "name": "Cules",
+  "forms": [
+   "Cules",
+   "osCulles"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Coolies: the hired porters and chair-bearers who carried the party and its baggage from Nanxiong over the pass to Nan'an. The writer also calls them “mariolas”.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "candareen",
+  "type": "word",
+  "name": "Condorins",
+  "forms": [
+   "Condorins"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Candareens (fen 分), hundredths of a tael of silver, here paid in copper cash: six to pass the Shaozhou customs, four and a half as a porter's hire over the pass.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "sapecas",
+  "type": "word",
+  "name": "Sapecas",
+  "forms": [
+   "Sapecas"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Chinese copper cash.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "mace",
+  "type": "word",
+  "name": "mazes",
+  "forms": [
+   "mazes"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Mace (qian 錢), tenths of a tael of silver, promised to the canoe men when they threatened to turn back.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "li",
+  "type": "word",
+  "name": "lizes",
+  "forms": [
+   "lizes",
+   "Lires"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Li 里, the Chinese measure of distance, with Portuguese plurals. The writer reckons five to half a Chinese league and ten to a league.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "zongdu",
+  "type": "word",
+  "name": "Sũn tó",
+  "forms": [
+   "Sũn tó"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Glossed “Viceroy”, said to reside at Nanchang. Zongdu 總督, governor-general. The official at Nanchang was the governor (xunfu) of Jiangxi; the governor-general for Jiangxi sat at Nanking.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "citang",
+  "type": "word",
+  "name": "Sutaó",
+  "forms": [
+   "Sutaó",
+   "Sūtaōns"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Glossed “houses of persons of rank in which they bury those of their family”. Citang 祠堂, ancestral halls. A lighted one stood among the boats near Xiangshan, and the confiscated churches at Anqing had become such halls.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "pusa",
+  "type": "word",
+  "name": "Pussá",
+  "forms": [
+   "Pussá"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "“A Chinese idol”. Pusa 菩薩, bodhisattva, used by missionaries for any image. The festival for one at Lûn iuēn ī filled two days and nights with music.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "pagode",
+  "type": "word",
+  "name": "Pagode",
+  "forms": [
+   "Pagode",
+   "pagode"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The Portuguese word in Asia for an idol and for its temple. The writer uses it in both senses.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "bonzos",
+  "type": "word",
+  "name": "Bonzos",
+  "forms": [
+   "Bonzos",
+   "Bonzo"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Buddhist monks.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "tufao",
+  "type": "word",
+  "name": "Tū fām",
+  "forms": [
+   "Tū fām"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "“Tū fām de Macáo”: typhoon (Portuguese tufão), written as a Chinese word with tone marks. The gale of 2 December on Poyang lake is compared to one.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "toninha",
+  "type": "word",
+  "name": "Toninha",
+  "forms": [
+   "Toninha"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Porpoises, seen leaping where the lake meets the Yangzi at Hukou: the Yangzi finless porpoise.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "veniaga",
+  "type": "word",
+  "name": "Veniaga",
+  "forms": [
+   "Veniaga"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "A word of the Portuguese East for trade or merchandise, from Malay; here used in jest of bean curd eaten with sweet bread.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "nao-do-reino",
+  "type": "ship",
+  "name": "Náo do Reino",
+  "forms": [
+   "Náo do Reino"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The yearly ship from Portugal to Macau. The bishop put off his departure to wait for her; she arrived on 24 August 1745 with his letters. Not named.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "canoa",
+  "type": "ship",
+  "name": "Canoa",
+  "forms": [
+   "Canoa de Gentios",
+   "Canoazinha",
+   "canoazinha",
+   "Canoa",
+   "canoa"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "A small rowing boat with heathen boatmen, hired to carry the party from off Macau past the watch-posts to the Christians' boat. They lay three days and two nights under its bow deck, 21–23 October.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "jangada",
+  "type": "ship",
+  "name": "jangada",
+  "forms": [
+   "jangada"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Raft. Cormorant fishers work from bamboo rafts on the North River, and Nanxiong is “the metropolis of rafts”.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "lorcha",
+  "type": "ship",
+  "name": "Lorxas",
+  "forms": [
+   "Lorxas"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Lorchas. The writer uses the Macau word for the large river boats built on the river front at Nan'an.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "escaler",
+  "type": "ship",
+  "name": "escaler",
+  "forms": [
+   "escaler"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Skiff in which the party and baggage crossed to new boats through the press of the canal at Zhenjiang.",
+  "sources": [],
+  "checked": false
+ }
+]

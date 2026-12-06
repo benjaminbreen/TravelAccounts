@@ -1,0 +1,116 @@
+[
+ {
+  "first": "foi",
+  "second": "fui",
+  "correct": "fui",
+  "verdict": "second"
+ },
+ {
+  "first": "enCavalaõ Sam",
+  "second": "enCarecimto saõ",
+  "correct": "enCarecimto. Sam",
+  "verdict": "neither",
+  "note": "enCarecim with raised to; then Sam"
+ },
+ {
+  "first": "Copiozissimo",
+  "second": "Copiosissimo",
+  "correct": "Copiozissimo",
+  "verdict": "first"
+ },
+ {
+  "first": "m",
+  "second": "em",
+  "correct": "em",
+  "verdict": "second",
+  "note": "e visible at the tear"
+ },
+ {
+  "first": "evirando logo osolhos",
+  "second": "e virando log os olhos",
+  "correct": "evirando logo osolhos",
+  "verdict": "first",
+  "note": "o at the very edge"
+ },
+ {
+  "first": "Kiam",
+  "second": "Kiam̃",
+  "correct": "Kiam̃",
+  "verdict": "second",
+  "note": "a mark stands over the m"
+ },
+ {
+  "first": "divizar",
+  "second": "dimirar",
+  "correct": "dimirar",
+  "verdict": "second",
+  "note": "dotted i, m, i, r"
+ },
+ {
+  "first": "aprima",
+  "second": "a pra",
+  "correct": "apra.",
+  "verdict": "second",
+  "note": "pr with raised a"
+ },
+ {
+  "first": "Nañ gai",
+  "second": "Nam̃ gan",
+  "correct": "Nañ gai",
+  "verdict": "first",
+  "note": "Nañ, then g a and a last stroke with a dot at the tear; gai or gan, still doubtful"
+ },
+ {
+  "first": "vesita ester",
+  "second": "ve sita erter",
+  "correct": "eVe sita [torn]erter",
+  "verdict": "second",
+  "note": "second letter of the scrap is r"
+ },
+ {
+  "first": "thas",
+  "second": "elias",
+  "correct": "[torn]thas[?]",
+  "verdict": "unreadable",
+  "note": "tall letter, then i or h, as; a hole takes the start"
+ },
+ {
+  "first": "aqu",
+  "second": "aq",
+  "correct": "aqu",
+  "verdict": "first"
+ },
+ {
+  "first": "aei",
+  "second": "aci",
+  "correct": "aei",
+  "verdict": "first"
+ },
+ {
+  "first": "naordem daporciçaõ",
+  "second": "na ordem da porCissaõ",
+  "correct": "naordem daporciçaõ",
+  "verdict": "first",
+  "note": "cedilla visible"
+ },
+ {
+  "first": "asua",
+  "second": "ahuá",
+  "correct": "ahuá",
+  "verdict": "second",
+  "note": "a, tall h, u, á"
+ },
+ {
+  "first": "Ignacio pa",
+  "second": "Ignaçio a",
+  "correct": "Ignacio pa",
+  "verdict": "first"
+ },
+ {
+  "first": "emdesConfi",
+  "second": "en desConfi",
+  "correct": "endesConfi",
+  "verdict": "second",
+  "note": "two minims"
+ }
+]

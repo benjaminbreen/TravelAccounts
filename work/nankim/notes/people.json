@@ -1,0 +1,296 @@
+[
+ {
+  "id": "bispo",
+  "type": "person",
+  "name": "Francisco de Santa Rosa de Viterbo, bishop of Nanking",
+  "forms": [
+   "Bispo de Nankim",
+   "S. Exa.",
+   "S. Ex.a"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "D. Fr. Francisco de Santa Rosa de Viterbo (1693–1750), Franciscan of the Arrábida province, bishop of Nanking from 1742. He reached Macau on 15 September 1744, left in disguise in October 1745 and reached Changshu on 19 December. The writer calls him “S. Exa.” throughout.",
+  "sources": [
+   "Moidrey, <i>La hiérarchie catholique en Chine, en Corée et au Japon</i> (1914), pp. 27–28"
+  ],
+  "checked": true
+ },
+ {
+  "id": "flor-da-rosa",
+  "type": "person",
+  "name": "Fr. Bernardo de Nossa Senhora da Flor da Rosa",
+  "forms": [
+   "Fr. Bernard.",
+   "Flor da Roza",
+   "seu Sobro."
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The bishop's nephew, a Franciscan, who went with him for the whole journey. The writer says mass as one of three priests in the party (the bishop, the nephew and Fr. Agostinho Molinó), so the nephew is apparently the writer. Moidrey calls the nephew and secretary François da Flor de Rosa; the manuscript abbreviates his name “Bernard.”",
+  "sources": [
+   "Moidrey, <i>La hiérarchie catholique en Chine, en Corée et au Japon</i> (1914), p. 28"
+  ],
+  "checked": false
+ },
+ {
+  "id": "bom-sucesso-alexandre",
+  "type": "person",
+  "name": "Fr. Alexandre de Nossa Senhora do Bom Sucesso",
+  "forms": [
+   "Fr. Alexandre",
+   "N. S. do Bom Sucesso"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Franciscan, Visitor at Macau in October 1745. With the Guardian of the convent he walked with the bishop from the convent to the boat at the Praia Grande and went in it as far as Outem. Not identified further.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "molino-agostinho",
+  "type": "person",
+  "name": "Fr. Agostinho Molinó",
+  "forms": [
+   "Fr. Agosto. Molinó",
+   "Fr. Agosto. Molinò",
+   "Agosto. Molino",
+   "Fr. Agosto.",
+   "Agos.to"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Spanish Augustinian, superior of the missions of his order in Guangdong. He arranged at Macau to meet the bishop at Sun Xeu, received him there on 25 October, and travelled with the party up the North River to Nanxiong, where he left on 14 November to visit his Christians. The writer's companion in the walk round the Shaozhou custom-house. Not identified further.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "le-ignacio",
+  "type": "person",
+  "name": "Le Ignacio",
+  "forms": [
+   "Le Ignacio",
+   "Ignacio"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Chinese Christian guide (“Conductor”) of the party; Le is his surname, perhaps Li 李. He leads the walk round the Shaozhou custom-house and goes ahead over the pass to find an inn at Nan'an.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "bornay-jose",
+  "type": "person",
+  "name": "Fr. Joze Bornay",
+  "forms": [
+   "Joze Bornay"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Spanish Franciscan on mission at Ganzhou in November 1745; he was ill when the bishop arrived, and came to the Jesuit's house next day to meet him. The surname is a doubtful reading. Not identified.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "simonelli-filippo",
+  "type": "person",
+  "name": "Filippo Simonelli S.J.",
+  "forms": [
+   "Phelipe Simonele",
+   "Simonele"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Italian Jesuit on mission at Ganzhou; the bishop said mass and confirmed about a hundred Christians in his house on 20 November. Probably Giacomo Filippo Simonelli, an Italian Jesuit of the Jiangxi mission; the surname is a doubtful reading (Simonele or Simoncle).",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "henriques-antonio-jose",
+  "type": "person",
+  "name": "António José Henriques S.J.",
+  "forms": [
+   "Supror. das Missoins",
+   "Missoins do Bispado"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Superior of the Jesuit missions of the diocese, to whom the bishop wrote from Macau and whose residence at Changshu was the end of the journey. The text breaks off at his name (“An-to-”). António José Henriques was superior of the Nanking mission and the bishop's vicar general from November 1744; he was executed at Suzhou in 1748.",
+  "sources": [
+   "Dehergne, <i>Répertoire des Jésuites de Chine de 1542 à 1800</i> (1973)",
+   "Moidrey, <i>La hiérarchie catholique en Chine, en Corée et au Japon</i> (1914), p. 28"
+  ],
+  "checked": true
+ },
+ {
+  "id": "hilario-de-santa-rosa",
+  "type": "person",
+  "name": "Bishop of Macau",
+  "forms": [
+   "ao seu Bispo"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The Christians of Sun Xeu, in Guangdong, belonged to the diocese of Macau, and the bishop of Nanking confirmed them with their own bishop's authority. The bishop of Macau in 1745 was the Franciscan D. Fr. Hilário de Santa Rosa, who had reached Macau in 1742.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "yongzheng",
+  "type": "person",
+  "name": "Yongzheng emperor",
+  "forms": [
+   "Vm chīm"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Yongzheng 雍正 (reigned 1723–1735), “predecessor of this Emperor”, whose persecutions destroyed the Christian community at Anqing; the Franciscan and Jesuit churches there were confiscated.",
+  "sources": [],
+  "checked": true,
+  "ref": "wikidata:Q317839"
+ },
+ {
+  "id": "qianlong",
+  "type": "person",
+  "name": "Qianlong emperor",
+  "forms": [
+   "deste Emperador",
+   "annos do Emperador"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The reigning emperor, Qianlong 乾隆 (reigned 1736–1795). The writer was told that the temple festival of 8–9 December was for the emperor's birthday; Qianlong was born on 25 September 1711.",
+  "sources": [],
+  "checked": true,
+  "ref": "wikidata:Q19133"
+ },
+ {
+  "id": "kangxi",
+  "type": "person",
+  "name": "Kangxi emperor",
+  "forms": [
+   "Chām Kī"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The party was told that the emperor “Chām Kī” had once come to the walled island opposite Guazhou for his pleasure. Probably Kangxi 康熙 (reigned 1662–1722), who visited Jinshan on his southern tours.",
+  "sources": [],
+  "checked": false,
+  "ref": "wikidata:Q17790"
+ },
+ {
+  "id": "confucius",
+  "type": "person",
+  "name": "Confucius",
+  "forms": [
+   "Confucio"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The town of Yingde was known for a “Seminario do Confucio”, the county's Confucian school and temple.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "xiannong",
+  "type": "person",
+  "name": "Sien Nuñ Vam",
+  "forms": [
+   "Sien̂ Nuň Vam̀"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The ruined temple in the rice fields outside Shaozhou where the party rested was said to be dedicated to the first inventor of sowing. Xiannong 先農, the First Farmer, usually identified with Shennong 神農; “Vam” is wang 王, king.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "camoes",
+  "type": "person",
+  "name": "Luís de Camões",
+  "forms": [
+   "Camoins"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Quoted by the writer at the meeting with the two missionaries at Ganzhou: nothing is so great as to see a countryman in a foreign land. The source of the lines in Camões was not found.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "bernardes-manuel",
+  "type": "person",
+  "name": "Manuel Bernardes",
+  "forms": [
+   "Pe. Bernardes"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Padre Manuel Bernardes (1644–1710), Oratorian of Lisbon and devotional writer. The writer paraphrases him on how even the best music wearies if heard for a whole day. The passage was not traced.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "jesuits",
+  "type": "people",
+  "name": "Jesuits",
+  "forms": [
+   "Pes. da Compa.",
+   "Compa. de Je"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The Society of Jesus. The Jesuits formerly had an estate at Outem near Macau; an Italian Jesuit was on mission at Ganzhou; their church at Anqing was confiscated under Yongzheng. The missions of the diocese of Nanking were served by Jesuits of the Portuguese vice-province.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "augustinians",
+  "type": "people",
+  "name": "Augustinians",
+  "forms": [
+   "S. Agosto."
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The Order of St Augustine. Spanish Augustinians had missions in Guangdong province; their superior, Fr. Agostinho Molinó, was at Sun Xeu and had Christians at Nanxiong.",
+  "sources": [],
+  "checked": false
+ }
+]

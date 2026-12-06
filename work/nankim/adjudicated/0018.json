@@ -1,0 +1,98 @@
+[
+ {
+  "first": "dista",
+  "second": "distª",
+  "correct": "dista.",
+  "verdict": "equivalent",
+  "note": "superscript a brought down to the line"
+ },
+ {
+  "first": "efiseraõ",
+  "second": "e fizeraõ",
+  "correct": "efizeraõ",
+  "verdict": "second",
+  "note": "the letter is this hand's z (same form as in fazem, ocaziaõ)"
+ },
+ {
+  "first": "&a",
+  "second": "&c",
+  "correct": "&a",
+  "verdict": "first"
+ },
+ {
+  "first": "Tâm̃",
+  "second": "Tam̃",
+  "correct": "Tâm̃",
+  "verdict": "first"
+ },
+ {
+  "first": "oRio barco",
+  "second": "o Rio barca",
+  "correct": "oRio ^barca^",
+  "verdict": "second",
+  "note": "the interlined word ends ca"
+ },
+ {
+  "first": "lhes",
+  "second": "lhe",
+  "correct": "lhe",
+  "verdict": "second"
+ },
+ {
+  "first": "mto",
+  "second": "mte",
+  "correct": "mte.",
+  "verdict": "second",
+  "note": "superscript te: tam só m.te"
+ },
+ {
+  "first": "aCompasso suas",
+  "second": "a Compasso duas",
+  "correct": "aCompasso suas",
+  "verdict": "first"
+ },
+ {
+  "first": "principal motvo",
+  "second": "oprincipal moto",
+  "correct": "oprincipal moto.",
+  "verdict": "second",
+  "note": "an o joined to the p; mot with superscript o"
+ },
+ {
+  "first": "osq̃",
+  "second": "oq̃",
+  "correct": "osq̃",
+  "verdict": "first"
+ },
+ {
+  "first": "antecede",
+  "second": "antecedte",
+  "correct": "antecede",
+  "verdict": "first"
+ },
+ {
+  "first": "tomamos",
+  "second": "tomado",
+  "correct": "tomamos[?]",
+  "verdict": "first"
+ },
+ {
+  "first": "oR",
+  "second": "o M R",
+  "correct": "oR.",
+  "verdict": "first",
+  "note": "one capital only before P."
+ },
+ {
+  "first": "Molinò aCurar",
+  "second": "Molinó a Curar",
+  "correct": "Molinò aCurar",
+  "verdict": "first"
+ },
+ {
+  "first": "osCulles",
+  "second": "os Cules",
+  "correct": "osCulles",
+  "verdict": "first"
+ }
+]

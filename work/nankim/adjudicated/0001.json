@@ -1,0 +1,65 @@
+[
+ {
+  "first": "couzas",
+  "second": "cousas",
+  "correct": "couzas",
+  "verdict": "first",
+  "note": "the letter is this hand's z (as in quazi, perigoza)"
+ },
+ {
+  "first": "concluiraõ",
+  "second": "concluhiraõ",
+  "correct": "concluhiraõ",
+  "verdict": "second",
+  "note": "h (looped, like E) after conclu"
+ },
+ {
+  "first": "sirca",
+  "second": "sirta",
+  "correct": "sirca",
+  "verdict": "first",
+  "note": "c written like l; word itself still doubtful"
+ },
+ {
+  "first": "Sor",
+  "second": "Apor",
+  "correct": "Sor",
+  "verdict": "first",
+  "note": "'do' with a looped d, then S and raised letters; crossed by cracks, not secure, but there is no A or p"
+ },
+ {
+  "first": "offereciam",
+  "second": "ofereciam",
+  "correct": "ofereciam",
+  "verdict": "second",
+  "note": "one f"
+ },
+ {
+  "first": "Religiozo",
+  "second": "Religioso",
+  "correct": "Religiozo",
+  "verdict": "first",
+  "note": "the letter is this hand's z (as in quazi, perigoza)"
+ },
+ {
+  "first": "Or=",
+  "second": "Or",
+  "correct": "Or",
+  "verdict": "second",
+  "note": "no hyphen visible at the torn edge"
+ },
+ {
+  "first": "barco e",
+  "second": "barca de",
+  "correct": "barca [d?]e",
+  "verdict": "neither",
+  "note": "barca ends in a; next line begins with a curl at the torn edge, the top of d or an e"
+ },
+ {
+  "first": "atté as",
+  "second": "atte a su",
+  "correct": "atté a s[torn]",
+  "verdict": "neither",
+  "note": "a, then long s, then the tear"
+ }
+]

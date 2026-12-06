@@ -15,3 +15,11 @@ For each of your leaves:
 4. Then correct the first reading: edit `work/<slug>/tx/NNNN.json` so that its `text` has the correct reading wherever the verdict is `second` or `neither` (keep everything else, keep valid JSON, keep the transcription conventions in `pipeline/TRANSCRIBE.md`). Where the verdict is `unreadable`, mark the word with `[?]`. If the second reading has lat/lon numbers, dates or place_ms that differ and the image shows the first is wrong, fix those fields too.
 
 Reply with counts per leaf of each verdict, and nothing else long.
+
+## Differences of accent and word division
+
+`compare.json` marks a difference `"minor": true` when the two readings are the same letters and differ only in accents, tildes or where words are divided. In a hand that runs words together and scatters its accents these are many. Unless your brief says otherwise, do not adjudicate them one by one: leave the first reading as it stands and write no record for them, EXCEPT where the word is a proper name or a word in a non-European language, which you settle like any other difference. Your `adjudicated/NNNN.json` then has one record per non-minor difference (and per minor difference in a name), in order.
+
+## Translations
+
+If the leaf carries a `translation` and a corrected reading changes the sense, correct the translation of that entry too.

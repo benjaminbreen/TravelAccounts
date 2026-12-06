@@ -1,0 +1,111 @@
+[
+ {
+  "first": "Coizas",
+  "second": "Cousas",
+  "correct": "Coizas",
+  "verdict": "first",
+  "note": "z before as; a crack crosses the word"
+ },
+ {
+  "first": "eraõ osq̃",
+  "second": "heraõ os q̃",
+  "correct": "heraõ osq̃",
+  "verdict": "second",
+  "note": "the word begins with the tall h form; blotted"
+ },
+ {
+  "first": "NaCide deCoimbra sefás aporciçaõ dosnus Comq̃",
+  "second": "Na Cide de Coimbra se faz aporcissaõ dos nús Com q̃",
+  "correct": "NaCide deCoimbra sefás aporciçaõ dosnus Comq̃",
+  "verdict": "first",
+  "note": "cedilla under porciçaõ"
+ },
+ {
+  "first": "salvo",
+  "second": "salv",
+  "correct": "salvo",
+  "verdict": "first",
+  "note": "trace of the o at the tear"
+ },
+ {
+  "first": "osolhos doChaõ sobpena",
+  "second": "os olhos do cham sob pena",
+  "correct": "osolhos doCham sobpena",
+  "verdict": "second",
+  "note": "ends in m, no tilde"
+ },
+ {
+  "first": "Comtudo emterra",
+  "second": "Com tudo em terr",
+  "correct": "Comtudo emterra",
+  "verdict": "first",
+  "note": "a at the edge"
+ },
+ {
+  "first": "m osprincipios q̃ incipiei",
+  "second": "felicid o principio qd rincipiei",
+  "correct": "felicid[?] [torn] osprincipios q̃ [torn]rincipiei",
+  "verdict": "neither",
+  "note": "first scrap reads felicid with a raised ending; second scrap osprincipios, then q with a mark, hole, rincipiei"
+ },
+ {
+  "first": "mei sou",
+  "second": "meipou",
+  "correct": "[torn]mei[?]sou",
+  "verdict": "unreadable",
+  "note": "descender letter after mei could be p or long s"
+ },
+ {
+  "first": "deq̃",
+  "second": "doq̃",
+  "correct": "deq̃",
+  "verdict": "first"
+ },
+ {
+  "first": "passo",
+  "second": "pass",
+  "correct": "pass[torn]",
+  "verdict": "second",
+  "note": "final o abraded away"
+ },
+ {
+  "first": "Rengiaõ",
+  "second": "rangiaõ",
+  "correct": "Rengiaõ",
+  "verdict": "first"
+ },
+ {
+  "first": "osossos eaomo",
+  "second": "os ossos e ao mmo",
+  "correct": "osossos eaomo",
+  "verdict": "first",
+  "note": "one m with raised o"
+ },
+ {
+  "first": "balanço eastripas",
+  "second": "balanso e as tripas",
+  "correct": "balanso eastripas",
+  "verdict": "second",
+  "note": "no cedilla; letter is a long s"
+ },
+ {
+  "first": "Resultava",
+  "second": "rezultava",
+  "correct": "Rezultava",
+  "verdict": "neither",
+  "note": "capital R form, z"
+ },
+ {
+  "first": "oprecepicio",
+  "second": "oprecipicio",
+  "correct": "oprecepicio",
+  "verdict": "first"
+ },
+ {
+  "first": "de",
+  "second": "dei",
+  "correct": "de[?]",
+  "verdict": "unreadable",
+  "note": "catchword at the torn corner, de or dei"
+ }
+]

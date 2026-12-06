@@ -1,0 +1,32 @@
+{
+  "leaf": 4,
+  "kind": "journal",
+  "running_head": "3",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "",
+      "date_iso": null,
+      "place_ms": "",
+      "text": "Deste modo navegamos toda a noite, dormindo pouco, e vellando mto.\nnaõ somte. pelo roim comodo, mas tambem com o cuidado, e receio das Vigi-\nas chinicas, atte q̃ ao amanhecer avistamos huá fortalezazinha chama-\nda _Motao_ sita sobre a agoa na ponta de hum monte, e entaõ soubemos\naq̃ folhas estavamos q̃ atte aquelle tempo naõ se sabiá se navegavamos\npa. o norte ou pa. o sul, logo hum pouco depois já sol fora chegaraõ\na canoazinha a terra em lugar oculto, aonde sahimos fora a arejar, e des=\npachar alguns negocios precisos &a."
+    },
+    {
+      "continued": false,
+      "date_ms": "22.",
+      "date_iso": null,
+      "place_ms": "",
+      "margin": "22.",
+      "text": "Continuando logo a nossa viagem atte as 10. horas do dia 22. viemos\na dar fundo em hum paul mais retirado, e nelle de emboscada estivemos -\nmais resto do dia atte q̃ ao sol posto se fizeraõ ao rio pa. effto. de passarem\nde noite as vigias das Villas de _Hamxan_, e _Hoxan_ naõ menos perigosas,\npouco susto nos cauzaraõ estas a nos porq̃ a privaçaõ do sono q̃ padece=\nmos na noite antecede. se restaurou nesta com tanto primor, e bizarria, q̃ eu\nabsolutamte. naõ dei noticia de coiza alguá, e S. Exa. apenas se recorda\ndeq̃ pela madrugada do dia 23. passamos pelo meio de mta. barca, e por -\nentre ellas divizou huá caza com huns alezas[?] q̃ segdo. notas. erá o Sutaõ,\na roda deste andaraõ os nossos Barqros. fazendo suas moguamguices, e uzando\nlogo de hua escapatoria, assim por modo de esquivaçaõ se fizeraõ na\nvolta a modo de coelhos furtados, e se foraõ por em porto seguro."
+    },
+    {
+      "continued": false,
+      "date_ms": "23.",
+      "date_iso": null,
+      "place_ms": "",
+      "margin": "23.",
+      "text": "O dia 23. continuamos a nossa derrota assim como no antecede. ma-\nis a força de remos q̃ com favor algũ de vento, pouco ou nada vimos di\ngno de nota, porq̃ alem de irmos com o incomodo q̃ se sabe, o rio tam-\nbem era hum pouco fundo, de hua, e outra pte. barreiras q̃ nos impediaõ\na vista, e assim se vai a fallar verde. naõ vi mais q̃ algum pouco de arros\nsemeado junto do rio, e tambẽ algumas cazas q̃ a elle estavaõ mais im-\nmediatas, e naõ sei se tambẽ huá tal ou qual torre. Qdo. foi pelas\n3. da tarde chegamos a nossa barca grande, q̃ no meyo de hũ rio nos es\ntava esperando, pa. ella nos passamos com grde. gosto por nos vermos ja li-\nvres daquelle pequeno purgatorio, emq̃ tinhamos estado dois dias, e duas ~~noites~~\nnoites."
+    }
+  ],
+  "uncertain": "Marginal day numbers 22. and 23. (the margin is cropped, only part of '23.' shows). Place names underlined: Motao (first letter an elaborate M), Hamxan (could be read Hanxan / Elamxan), Hoxan. 'alezas' (alcas? alvezes?) doubtful; 'Sutaõ' as written. 'se vai a fallar verde.' may be 'se vai a fallar verde.' with 'vai' doubtful. YEAR: leaf 9 says the last day of October was a Sunday, which fits 1745, not 1743 or 1744 (and the year digit on leaf 0 is unclear); date_iso left null on this leaf.",
+  "summary": "Night passage past the fort of Motao and the watch-posts of Hamxan and Hoxan; reach the large boat on the 23rd."
+}

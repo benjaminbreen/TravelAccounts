@@ -1,0 +1,111 @@
+[
+ {
+  "first": "respo",
+  "second": "respto",
+  "correct": "respo",
+  "verdict": "first",
+  "note": "no t"
+ },
+ {
+  "first": "==",
+  "second": "=",
+  "correct": "==",
+  "verdict": "equivalent",
+  "note": "length of the dash"
+ },
+ {
+  "first": "&a ==",
+  "second": "&c =",
+  "correct": "&a ==",
+  "verdict": "first",
+  "note": "&a; dash length a convention"
+ },
+ {
+  "first": "onoros",
+  "second": "sonoros",
+  "correct": "[hole]sonoros",
+  "verdict": "second",
+  "note": "the long s stands above the hole"
+ },
+ {
+  "first": "h Laberinto",
+  "second": "hũ Labirinto",
+  "correct": "hu[torn] Laberinto",
+  "verdict": "neither",
+  "note": "hu before the tear, no tilde visible; Laberinto with e"
+ },
+ {
+  "first": "batidas huã",
+  "second": "batiCas hua",
+  "correct": "baticas huã",
+  "verdict": "second",
+  "note": "t, i, then the tall c of this hand, not d; word not understood"
+ },
+ {
+  "first": "a Compasso das",
+  "second": "aCompasso dos",
+  "correct": "aCompasso das",
+  "verdict": "first"
+ },
+ {
+  "first": "das",
+  "second": "dos",
+  "correct": "das",
+  "verdict": "first"
+ },
+ {
+  "first": "vissem &a",
+  "second": "visem &c",
+  "correct": "visem &a",
+  "verdict": "neither",
+  "note": "one long s; &a"
+ },
+ {
+  "first": "novidde",
+  "second": "novide",
+  "correct": "novidde",
+  "verdict": "first",
+  "note": "raised de"
+ },
+ {
+  "first": "o principal mot",
+  "second": "oprincipal moto",
+  "correct": "oprincipal moto",
+  "verdict": "second",
+  "note": "mot with raised o"
+ },
+ {
+  "first": "&a",
+  "second": "&c",
+  "correct": "&a",
+  "verdict": "first",
+  "note": "raised letter after & read as a"
+ },
+ {
+  "first": "pela ta",
+  "second": "pelas 10",
+  "correct": "pelas 10",
+  "verdict": "second",
+  "note": "long s after pela, then 10 written as in \"dia 10.\" above"
+ },
+ {
+  "first": "Chî Xeū fú a qual",
+  "second": "chĭ Xeũ fũ aqual",
+  "correct": "Chî Xeū fú aqual",
+  "verdict": "first"
+ },
+ {
+  "first": "distte",
+  "second": "diste",
+  "correct": "diste",
+  "verdict": "second",
+  "note": "dist with raised e"
+ },
+ {
+  "first": "distte",
+  "second": "diste",
+  "correct": "diste",
+  "verdict": "second",
+  "note": "dist with raised e"
+ }
+]

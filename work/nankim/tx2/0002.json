@@ -1,0 +1,30 @@
+{
+  "leaf": 2,
+  "kind": "journal",
+  "running_head": "2",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "",
+      "date_iso": null,
+      "place_ms": "",
+      "text": "revolvendose aquestaõ por esta parte, selivrou do que o apanhacem porq̃\na barca grde. q̃ era chegada a Alfandega, ou Vigias sinicas, logo os belegins\na vieraõ revistar com baste. aplicaçaõ, e cuido. e tanto q̃ os mesmos barqueiros\nquazi disto enfasteados lhe disseraõ q̃ naõ levavaõ fato, ou fazenda alguma\nde contrabando, aoq̃ elles responderaõ q̃ naõ só procuravaõ fato prohibi-\ndo, mas tambem gente &a."
+    },
+    {
+      "continued": false,
+      "date_ms": "",
+      "date_iso": null,
+      "place_ms": "",
+      "text": "Naõ desanimava porem a S. Exa. da sua partida, porem q̃ uzasse[?]\ntodas as prudencias, e cautelas q̃ tudo era necessro. em semelhante empreza, oq̃\nelle fes deixandose estar por mais alguns dias atte passar a festa de N. S.\nPatriarcha q̃ já era chegada, pa. tambem com a sua preza. tapar a boca ao\npovo pois já nelle havia hum tal rumor deq̃ partia antes da festa, e certa\nmte. se augmentaria mais qdo. senaõ desemganassem com a realide. da vista.\nTambem se principiou logo a deitar voz e fama deq̃ já naõ entrava, e isto\nse fazia de algũ modo crivel, pelo sucedido asima, e pa. maior confirmaçaõ\ndisto mandou S. Exa. tres criados chinas diante huns 8. dias com as bagagens\npa. se despacharem pelas Alfandegas atte a Cide. de Cantam, e depois -\nvirem esperar por nós em hua certa paragem q̃ se ajustou, atte a qual\nhaviamos ir em hua Canoa de gentios embarcados, oq̃ se fes com o fe-\nlix sucesso q̃ se segue deixadas mtas. circunstancias &a."
+    },
+    {
+      "continued": false,
+      "date_ms": "Outubro",
+      "date_iso": null,
+      "place_ms": "",
+      "text": "Outubro\nCom o segredo, e cautela q̃ pedia semelhante nego. partio S. Exa.\ndo Convto. de N. S. dos Anjos de Macaó havendo completado já hum anno hũ\nmes e quatro dias de assista. e acompanhado de seu sobro. o R. P. Fr. Bernard.[?]\nde N. S. de Flor da Roza pa. toda a viagem, e dos RR. PP. Fr. Alexandre de\nN. S. do Bom Sucesso actual Visitador, e o Gam. do mesmo emq̃ o do. Sr. re\nzidia &a. Ja eraõ 9. pa. 10 da noite qdo. sahimos do Convto. e na compa. dos\nreferidos Pes. fomos atte a praia grande junto ao adro do mesmo, aonde\njá nos esperava hua embarcaçaõ, e nella navegando aquelle\nmar entre Ilhas fomos atte o sitio chamado Outem, emq̃ al\n[catchword] gum"
+    }
+  ],
+  "uncertain": "The text does not run on from leaf 1 (a passage seems to be lost between). Date computed from 'hum anno hũ mes e quatro dias' after 15 Sept 1742, i.e. about 19 Oct 1743; the day is not written. Nephew's first name abbreviated (Bernard. / Brard.), small holes at the fold in the first line under 'Outubro'. Place name Outem clear. YEAR: leaf 9 says the last day of October was a Sunday, which fits 1745, not 1743 or 1744 (and the year digit on leaf 0 is unclear); date_iso left null on this leaf.",
+  "summary": "Customs search scare; departure from the convent in Macau at night in October; boat to Outem."
+}

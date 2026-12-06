@@ -1,0 +1,38 @@
+{
+  "leaf": 18,
+  "kind": "journal",
+  "running_head": "10",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "",
+      "date_iso": null,
+      "place_ms": "",
+      "text": "detantos, etaõ grandes montes sem q̃ haja emtanta distª omais minimo\nembaraço ou impedimto para aCarreira dos barcos, naõ nos deichou po\nrem m^tas^ saudes porq̃ as suas impetuosas Correntes q̃ em ptes tem, nos dilata\nraõ, e fizeraõ gastar dobrado tempo doq̃ se Costuma alem de naõ termos tam\nbem vento algũ favoravel &c."
+    },
+    {
+      "continued": false,
+      "date_ms": "",
+      "date_iso": null,
+      "place_ms": "",
+      "text": "Junto das suas praias de legoa, alegoa esta hum _Tam̃ pũ_, ou vigia q̃\nConsiste em hua Caza Caiada tres piramidas á porta, e hũ páo levantado\ne hua invençaõ de madra levantada ao alto em q̃ esta a sintinela, tem ali\nde assista 10. soldados os quais tambẽ tem sobre o Rio ^barca^ pa darem Cassa qdo\nsuas mces mto lhe parecer, porem estaõ hum pouco relaxados nesta materia por\nq̃ raras vezes ofazem, etam só mte Cuidaõ de naõ deixarem passar as bar\ncas adiante depois do sol posto qdo já vem q̃ naõ poderaõ chegar á segte\nvigia, e pa q̃ naõ fiquem nomeio de hũa, e outra, os mandaõ ali parar.\nTambem tem hum páo oCo aq̃ chamam _Tá pam̃_ Com oqual solenizaõ\nás passagens de algumas pessoas grdes dando nelle a Compasso duas\npancadas, esta Ceremonia fizeraõ anossa barca em m^tas^ ptes e suponho\nq̃ oprincipal moto foi o ver q̃ naõ hia Carregada, e de outro naõ sei."
+    },
+    {
+      "continued": false,
+      "date_ms": "14.",
+      "date_iso": null,
+      "place_ms": "",
+      "margin": "14.",
+      "text": "Naõ há acasos na Da Provida Como se sabe, e assim meparece naõ fo\nraõ os referidos motos oq̃ nos impediraõ no dia antecedte anossa jornada, e me\ninclino adizer q̃ opermitio assim Ds pa q̃ no dia 14. q̃ o era do Patrocinio\nde Maria Sma pudesemos ter milhor sahida, oq̃ suposto nos levantamos\nCedo e dizendo Eu amissa da Alva, e por naõ haver tempo pa outra, tomado\nonosso chicolate por Causa dos maos ares, e qdo já era manhãa clara, e se princi\npiava aremexer agente, antes q̃ houvese maior tumulto se despedio pa den\ntro da Cide onosso bom Companheiro o M. R.[?] P. Fr Agosto Molinó a Curar dos seus\nChristaons que ali tem."
+    },
+    {
+      "continued": false,
+      "date_ms": "",
+      "date_iso": null,
+      "place_ms": "",
+      "text": "Pouco depois da sua partida nos deraõ anos tambẽ pte de q̃ estavaõ já\nprontas as nossas Cadras e Com ellas os Cules pa marcharmos; sahimos pa fora\nda barca e qdo Cuido q̃ encontro hua Cadra, dou Com os olhos em hua bem des\nCadeirada fantasma que pelo material naõ era menos q̃ hua jangada de\nCa"
+    }
+  ],
+  "uncertain": "Page numbered 10. '14.' in the left margin; month and year not given on the page, so date_iso is null. 'Tam̃ pũ' and 'Tá pam̃' underlined; the initials could be T or C. 'em ptes' and 'o M. R. P.' doubtful. Catchword 'Ca'.",
+  "summary": "The river, watch-posts (Tam pu), departure on the 14th by chair."
+}

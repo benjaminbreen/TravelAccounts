@@ -1,0 +1,88 @@
+[
+ {
+  "first": "algun precizo ens",
+  "second": "alguns precizos",
+  "correct": "algun~~[illegible]~~ precizo^ens^[?]",
+  "verdict": "first",
+  "note": "heavy deletion; no more can be made out"
+ },
+ {
+  "first": "veria",
+  "second": "devizá",
+  "correct": "deviza",
+  "verdict": "second",
+  "note": "d blotted, then e, v, i, z, a"
+ },
+ {
+  "first": "vizinhan",
+  "second": "vezinhan",
+  "correct": "vezinhan",
+  "verdict": "second"
+ },
+ {
+  "first": "circulaã",
+  "second": "circulaõ",
+  "correct": "circulaõ",
+  "verdict": "second",
+  "note": "ending blotted and overwritten, tilde above"
+ },
+ {
+  "first": "huã mam",
+  "second": "huá maõ",
+  "correct": "huã mam",
+  "verdict": "first"
+ },
+ {
+  "first": "Cousas",
+  "second": "couzas",
+  "correct": "Couzas",
+  "verdict": "second",
+  "note": "the letter is this hand's z (same form as in fazem, ocaziaõ)"
+ },
+ {
+  "first": "ei",
+  "second": "sei",
+  "correct": "[hole]ei",
+  "verdict": "first"
+ },
+ {
+  "first": "do q̃ passase",
+  "second": "deq̃ passasse",
+  "correct": "de q̃ passase",
+  "verdict": "neither",
+  "note": "de, and a single long s before the final e"
+ },
+ {
+  "first": "f",
+  "second": "for",
+  "correct": "f[torn]",
+  "verdict": "first"
+ },
+ {
+  "first": "T em̃",
+  "second": "Sem̃",
+  "correct": "T[?]em̃",
+  "verdict": "first",
+  "note": "same initial as Téu fũ (leaf 0014) and Tâm̃ pũ (leaf 0018); not the long S"
+ },
+ {
+  "first": "Cousa",
+  "second": "couza",
+  "correct": "Couza",
+  "verdict": "second",
+  "note": "the letter is this hand's z (same form as in fazem, ocaziaõ)"
+ },
+ {
+  "first": "religioza",
+  "second": "religiosa",
+  "correct": "religioza",
+  "verdict": "first"
+ },
+ {
+  "first": "necess o",
+  "second": "necessro",
+  "correct": "necessr.o",
+  "verdict": "second",
+  "note": "r on the line before the superscript o"
+ }
+]

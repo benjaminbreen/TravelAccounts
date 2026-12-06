@@ -14,13 +14,21 @@ Editions of manuscript travel accounts that have not been printed. Each text is 
 
 No earlier transcription or edition of the journal was found.
 
-## Status of the text
+**The Bishop of Nanking's journey, 1745.** A Portuguese Franciscan's account of travelling with the bishop of Nanking from Macau to Changshu in Chinese dress, while Christianity was proscribed in China. Biblioteca Nacional de Portugal, MSS. 258, n. 31; images at [purl.pt/37718](https://purl.pt/37718).
 
-The transcription was read from the page images by Claude, an AI model made by Anthropic, under the editor's direction. No person has yet collated it against the manuscript.
+- 34 pages, about 13,000 words of Portuguese, with an English translation beside the text
+- an introduction that corrects the catalogue date to 1745 and sets out what is known of the bishop and the writer
+- notes on people, places and Chinese words, and a map of the halts
 
-Every leaf was read once. Thirty-four leaves (11,744 words) were read a second time independently, the two readings were compared word by word, and each difference was settled against the image. By that test the first reading was wrong in 212 words, an accuracy of 98.2 per cent. The 34 sampled leaves are corrected; the others are not. Names of places and people are the words most often misread.
+No edition or translation was found.
 
-Of the 480 notes, 216 rest on a source that was opened. The rest are marked on the site as not checked or not identified. Several Northwest Coast harbours are placed only approximately.
+## Status of the texts
+
+The transcriptions were read from the page images by Claude, an AI model made by Anthropic, under the editor's direction. No person has yet collated them against the manuscripts. Each account carries one of four labels: read once, sampled, read twice, collated.
+
+Rob Roy journal (sampled): every leaf was read once. Thirty-four leaves (11,744 words) were read a second time independently, the two readings were compared word by word, and each difference was settled against the image. The first reading was wrong in 212 words, an accuracy of 98.2 per cent. The 34 sampled leaves are corrected; the others are not. Of the 480 notes, 216 rest on a source that was opened; the rest are marked as not checked or not identified.
+
+Bishop of Nanking's journey (read twice): every page was read twice and the 504 differences of substance were settled against the image. The first reading was wrong in 399 of 13,049 words, an accuracy of 96.9 per cent. Differences of accent and word division alone were not adjudicated except in names. Tone marks on Chinese names are the least certain readings.
 
 ## Build
 
@@ -33,41 +41,33 @@ The site is built with Astro to static files and is set up for Vercel (`vercel.j
 ## Layout
 
     texts/<slug>/            data the site reads, one folder per account
-      meta.json              title, keeper, repository, sections (leaf ranges), image source
+      meta.json              title, keeper, repository, kind, regions, reading status,
+                             sections (leaf ranges), image source
       introduction.md        the introduction; [^n] footnotes
       leaves.json            built: every leaf, entries as HTML with linked names
       entities.json          built: the notes, with the leaves where each name occurs
-      route.json             built: dated positions, stops, coast itinerary
+      route.json             built: dated positions, stops, itinerary
       maps.json              the maps to draw and their captions
       vocabulary.json        word lists, if the account has any
       entities.src.json      the notes as written (source for entities.json)
-      route.src.json         stops, longitude anchors, days to leave out (source for route.json)
-    public/scans/<slug>/     page images, NNNN.webp (1400 px) and NNNN-t.webp (360 px)
-    work/<slug>/             working files: transcriptions, second readings, adjudications,
-                             notes, research notes. Large source images are not committed.
-    scripts/                 build scripts for the data
+      route.src.json         stops and corrections (source for route.json)
+    public/scans/<slug>/     thumbnails only, NNNN-t.webp. Full page images are loaded
+                             from the holding library through meta.json source.image.
+    work/<slug>/             working files: brief, transcriptions, second readings,
+                             adjudications, notes, research notes. Source images are not committed.
+    pipeline/                instructions the reading agents follow
+    scripts/                 fetch.py, compare_readings.py, accuracy.py, merge_notes.py, build.py
+    candidates/              register of manuscripts considered, with the edition check for each
+    docs/PIPELINE.md         the steps for adding an account
+    docs/authority.md        shared identifiers for the general index
     src/                     the Astro site; pages under src/pages/[slug]/ serve every account
 
-Maps are drawn at build time as SVG (`src/lib/maps.ts`) from `route.json` and Natural Earth coastlines.
-
-## How the Rob Roy text was made
-
-1. Page images from the Internet Archive, cut into overlapping half pages (`scripts/halves.py`).
-2. Each leaf transcribed to `work/robroy/tx/NNNN.json`, following `work/robroy/TRANSCRIBE.md`.
-3. Thirty-four leaves read a second time (`tx2/`), compared (`scripts/compare_readings.py`), and every difference settled against the image (`adjudicated/`, rules in `ADJUDICATE.md`).
-4. Names indexed from the text (`mentions/`, `MENTIONS.md`) and notes written (`notes/`, `ANNOTATE.md`).
-5. `python3 scripts/merge_notes.py`, then `python3 scripts/build_robroy.py`, write the files in `texts/robroy/`.
-
-`work/robroy/research.md` records what was found about earlier use of the journal and about its keeper, and what could not be checked.
+Maps are drawn at build time as SVG (`src/lib/maps.ts`) from `route.json` and Natural Earth coastlines. Search is built by Pagefind during `npm run build` and is not available in `npm run dev`.
 
 ## Adding a text
 
-1. Choose a slug. Make `texts/<slug>/meta.json` on the pattern of `texts/robroy/meta.json`. Sections are leaf ranges; `source.pageUrl` takes `{leaf}`.
-2. Put page images in `public/scans/<slug>/` as `NNNN.webp` and `NNNN-t.webp`.
-3. Produce `leaves.json`, `entities.json` and `route.json` in the same shape as the Rob Roy files. `scripts/build_robroy.py` can be copied with its `SLUG` changed if the transcription is kept in the same per-leaf JSON format.
-4. Write `introduction.md` and `maps.json`. An account with no `vocabulary.json` or no dated positions gets no vocabulary or map page.
-5. `npm run build`. The home page lists every folder in `texts/` that has a `meta.json`.
+Follow `docs/PIPELINE.md`: check that the text is unprinted, set up `meta.json` and a brief, fetch the images, read every leaf, read again and adjudicate, index and annotate names, build, write the introduction. The home page lists every folder in `texts/` that has a `meta.json`.
 
 ## Credits and rights
 
-Made by Benjamin Breen. Page images of the Rob Roy journal are from the Nantucket Historical Association's digitisation, published on the Internet Archive with a public domain mark.
+Made by Benjamin Breen. Page images of the Rob Roy journal are from the Nantucket Historical Association's digitisation, published on the Internet Archive with a public domain mark. Page images of the Bishop of Nanking's journey are served by the Biblioteca Nacional de Portugal.

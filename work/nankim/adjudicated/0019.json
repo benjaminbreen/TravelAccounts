@@ -1,0 +1,106 @@
+[
+ {
+  "first": "especias",
+  "second": "especies",
+  "correct": "especias",
+  "verdict": "first",
+  "note": "penultimate letter looks like a"
+ },
+ {
+  "first": "&a",
+  "second": "&c",
+  "correct": "&a",
+  "verdict": "first",
+  "note": "& with raised a"
+ },
+ {
+  "first": "osCulles",
+  "second": "os Cules",
+  "correct": "osCulles",
+  "verdict": "first"
+ },
+ {
+  "first": "asbagagens efatos Representando",
+  "second": "as bagagens e fatos reprezentando",
+  "correct": "asbagagens efatos Reprezentando",
+  "verdict": "neither",
+  "note": "z, not s; words run together"
+ },
+ {
+  "first": "fermosa porcisaõ delazaros",
+  "second": "fermoza porcissaõ de Lazaros",
+  "correct": "fermoza porcisaõ delazaros",
+  "verdict": "neither",
+  "note": "z in fermoza; one s in porcisaõ; small l"
+ },
+ {
+  "first": "ConCurso",
+  "second": "ConCursso",
+  "correct": "ConCursso",
+  "verdict": "second"
+ },
+ {
+  "first": "fermosa",
+  "second": "fermoza",
+  "correct": "fermoza",
+  "verdict": "second"
+ },
+ {
+  "first": "bastmte",
+  "second": "bastemte",
+  "correct": "baste. mte.",
+  "verdict": "second",
+  "note": "raised e after bast, raised te after m"
+ },
+ {
+  "first": "&a",
+  "second": "&c",
+  "correct": "&a",
+  "verdict": "first"
+ },
+ {
+  "first": "alguas",
+  "second": "alguns",
+  "correct": "alguns",
+  "verdict": "second"
+ },
+ {
+  "first": "destricto &a",
+  "second": "destrito &c",
+  "correct": "destrito &a",
+  "verdict": "neither",
+  "note": "no c; & with raised a"
+ },
+ {
+  "first": "Mô Kòei miaõ",
+  "second": "Mŏ Kŏéi miaũ",
+  "correct": "Mŏ Kŏéi miaõ",
+  "verdict": "neither",
+  "note": "letters as first reading (final o); marks over the two o look like breves and e has an acute; marks small and doubtful"
+ },
+ {
+  "first": "dassuas falsas",
+  "second": "das suas falssas",
+  "correct": "dassuas falssas",
+  "verdict": "second"
+ },
+ {
+  "first": "daporta",
+  "second": "da pte",
+  "correct": "dapte.",
+  "verdict": "second",
+  "note": "p with raised te (da parte)"
+ },
+ {
+  "first": "pecados eCom",
+  "second": "peccados e Com",
+  "correct": "peccados eCom",
+  "verdict": "second"
+ },
+ {
+  "first": "&a",
+  "second": "&c",
+  "correct": "&a",
+  "verdict": "first"
+ }
+]

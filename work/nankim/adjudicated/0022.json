@@ -1,0 +1,68 @@
+[
+ {
+  "first": "Cangado lhefallei",
+  "second": "Cansado lhe fallei",
+  "correct": "Cangado lhefallei",
+  "verdict": "first",
+  "note": "g with descender; word still odd"
+ },
+ {
+  "first": "&a epassado",
+  "second": "&c e passado",
+  "correct": "&a epassado",
+  "verdict": "first"
+ },
+ {
+  "first": "Cõteũ",
+  "second": "Cŏ teŏ",
+  "correct": "Cõ teŏ",
+  "verdict": "neither",
+  "note": "two words, each underlined; mark over first o a flat stroke, final letter o with a breve; marks doubtful"
+ },
+ {
+  "first": "sõ iẽ eoutras",
+  "second": "sŏ iĕ e outras",
+  "correct": "sõ iẽ",
+  "verdict": "unreadable",
+  "note": "letters certain; the marks over o and e cannot be told between tilde, macron and breve"
+ },
+ {
+  "first": "&a",
+  "second": "&c",
+  "correct": "&a",
+  "verdict": "first"
+ },
+ {
+  "first": "praça",
+  "second": "praia",
+  "correct": "praça",
+  "verdict": "first",
+  "note": "fourth letter thickened by correction; tall, so c"
+ },
+ {
+  "first": "& Nodia",
+  "second": "&c No dia",
+  "correct": "& Nodia",
+  "verdict": "first",
+  "note": "& at the page edge, nothing legible after it"
+ },
+ {
+  "first": "&a",
+  "second": "&c",
+  "correct": "&a",
+  "verdict": "first"
+ },
+ {
+  "first": "chieñ",
+  "second": "chièñ",
+  "correct": "chièñ",
+  "verdict": "second",
+  "note": "grave over e and tilde over n"
+ },
+ {
+  "first": "detodo despecienda",
+  "second": "de todo despicienda",
+  "correct": "detodo despecienda",
+  "verdict": "first"
+ }
+]

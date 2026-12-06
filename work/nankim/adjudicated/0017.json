@@ -1,0 +1,120 @@
+[
+ {
+  "first": "de ladrar",
+  "second": "deladras",
+  "correct": "de ladras",
+  "verdict": "second",
+  "note": "final letter has the descender of final s"
+ },
+ {
+  "first": "na estatopia o ser",
+  "second": "naestaõ pa aser",
+  "correct": "na estatopia[?] a ser",
+  "verdict": "neither",
+  "note": "the next line begins a ser"
+ },
+ {
+  "first": "peto",
+  "second": "pecto",
+  "correct": "peto",
+  "verdict": "first"
+ },
+ {
+  "first": "Xam̃",
+  "second": "Xam",
+  "correct": "Xam̃",
+  "verdict": "first"
+ },
+ {
+  "first": "&a",
+  "second": "&c",
+  "correct": "&a",
+  "verdict": "first"
+ },
+ {
+  "first": "resp o",
+  "second": "respto",
+  "correct": "resp o",
+  "verdict": "first"
+ },
+ {
+  "first": "o papel do S r",
+  "second": "opapel de Sto",
+  "correct": "o papel do S.or",
+  "verdict": "neither",
+  "note": "do, and a two-letter superscript or"
+ },
+ {
+  "first": "Concluzaõ",
+  "second": "Conclusaõ",
+  "correct": "Concluzaõ",
+  "verdict": "first"
+ },
+ {
+  "first": "Cazo",
+  "second": "Caso",
+  "correct": "Cazo",
+  "verdict": "first"
+ },
+ {
+  "first": "Comvinha",
+  "second": "Convinha",
+  "correct": "Comvinha",
+  "verdict": "first"
+ },
+ {
+  "first": "algũ Curiozo",
+  "second": "algué Curioso",
+  "correct": "algũ Curiozo",
+  "verdict": "first"
+ },
+ {
+  "first": "a revistar",
+  "second": "aregistar",
+  "correct": "a revistar",
+  "verdict": "first"
+ },
+ {
+  "first": "fato",
+  "second": "facto",
+  "correct": "fato",
+  "verdict": "first"
+ },
+ {
+  "first": "Alcai",
+  "second": "Alar",
+  "correct": "Alcai",
+  "verdict": "first"
+ },
+ {
+  "first": "a Cabeça o",
+  "second": "aCabeça",
+  "correct": "a Cabeça o",
+  "verdict": "first"
+ },
+ {
+  "first": "a propozito e naõ",
+  "second": "aproposito enaõ",
+  "correct": "a propozito e naõ",
+  "verdict": "first"
+ },
+ {
+  "first": "fron",
+  "second": "fren",
+  "correct": "fren",
+  "verdict": "second"
+ },
+ {
+  "first": "olhos",
+  "second": "Rosto",
+  "correct": "olhos",
+  "verdict": "first",
+  "note": "o, lh, o, s"
+ },
+ {
+  "first": "retos",
+  "second": "reto",
+  "correct": "retos",
+  "verdict": "first"
+ }
+]

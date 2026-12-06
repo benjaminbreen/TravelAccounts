@@ -1,0 +1,79 @@
+[
+ {
+  "first": "dezafogo",
+  "second": "desafogo",
+  "correct": "dezafogo",
+  "verdict": "first",
+  "note": "the letter is this hand's z (as in quazi, perigoza)"
+ },
+ {
+  "first": "deliciozas",
+  "second": "deliciosas",
+  "correct": "deliciozas",
+  "verdict": "first",
+  "note": "the letter is this hand's z (as in quazi, perigoza)"
+ },
+ {
+  "first": "tterras",
+  "second": "terras",
+  "correct": "terras",
+  "verdict": "second",
+  "note": "one crossed t and e, not tt"
+ },
+ {
+  "first": "hũ prezidio",
+  "second": "hu peredeo",
+  "correct": "hũ prezidio",
+  "verdict": "first",
+  "note": "rubbed line; doubt marks stand"
+ },
+ {
+  "first": "Macao",
+  "second": "ilhas",
+  "correct": "Macao",
+  "verdict": "first",
+  "note": "M-a-c-a-o faintly; not ilhas"
+ },
+ {
+  "first": "Sun Xeu",
+  "second": "Sunxeu",
+  "correct": "Sun Xeu",
+  "verdict": "equivalent",
+  "note": "same letters; capital X after a small space"
+ },
+ {
+  "first": "Chaúkim",
+  "second": "Cháukim",
+  "correct": "Cháukim",
+  "verdict": "second",
+  "note": "accent over the a; a mark over the m as well"
+ },
+ {
+  "first": "Molinó",
+  "second": "Molino",
+  "correct": "Molinó",
+  "verdict": "first",
+  "note": "accent on the final o"
+ },
+ {
+  "first": "ex",
+  "second": "em",
+  "correct": "ex",
+  "verdict": "first",
+  "note": "x clear"
+ },
+ {
+  "first": "Goeis",
+  "second": "Goeij",
+  "correct": "Goeis",
+  "verdict": "first",
+  "note": "final long s as in seus just before"
+ },
+ {
+  "first": "obstasse",
+  "second": "",
+  "correct": "obstasse",
+  "verdict": "first",
+  "note": "the word is there, its first letters written over"
+ }
+]

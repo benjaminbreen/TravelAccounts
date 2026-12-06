@@ -1,0 +1,85 @@
+[
+ {
+  "first": "encostarmos",
+  "second": "encostarnos",
+  "correct": "encostarnos",
+  "verdict": "second",
+  "note": "two minims before os"
+ },
+ {
+  "first": "ecos",
+  "second": "agudos",
+  "correct": "agudos[?]",
+  "verdict": "second",
+  "note": "a g with descender is clear, so not ecos; the d is doubtful"
+ },
+ {
+  "first": "m te ma ando os Remeiros nizado",
+  "second": "mais o Demonio",
+  "correct": "[illegible] m.te ma[hole][illegible]ando o Demonio[?] [hole]entronizado[?]",
+  "verdict": "neither",
+  "note": "faded and holed line; the capital after o is D, not R"
+ },
+ {
+  "first": "Cǒ těǒ",
+  "second": "Cŏ teŏ",
+  "correct": "Cǒ těǒ",
+  "verdict": "first"
+ },
+ {
+  "first": "de q̃",
+  "second": "doq̃",
+  "correct": "de q̃",
+  "verdict": "first"
+ },
+ {
+  "first": "quilates",
+  "second": "quilhates",
+  "correct": "quilhates",
+  "verdict": "second",
+  "note": "two tall strokes, the lh form"
+ },
+ {
+  "first": "tocinio",
+  "second": "tolinio",
+  "correct": "tocinio[?]",
+  "verdict": "first",
+  "note": "c and l have the same form in this hand"
+ },
+ {
+  "first": "a",
+  "second": "e",
+  "correct": "a",
+  "verdict": "first"
+ },
+ {
+  "first": "ais",
+  "second": "mais",
+  "correct": "[hole]ais",
+  "verdict": "first"
+ },
+ {
+  "first": "o puro emp rraõ",
+  "second": "apuro em",
+  "correct": "o puro[?] emp[hole]rraõ",
+  "verdict": "first"
+ },
+ {
+  "first": "Cometiva",
+  "second": "comitiva",
+  "correct": "Cometiva",
+  "verdict": "first"
+ },
+ {
+  "first": "arredasem",
+  "second": "arredassem",
+  "correct": "arredasem",
+  "verdict": "first"
+ },
+ {
+  "first": "gadelhas",
+  "second": "guedelhas",
+  "correct": "gadelhas",
+  "verdict": "first"
+ }
+]

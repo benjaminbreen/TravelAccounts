@@ -1,0 +1,172 @@
+[
+ {
+  "first": "Goēis chānes",
+  "second": "Gŏeis chañes",
+  "correct": "Goēis chānes",
+  "verdict": "first"
+ },
+ {
+  "first": "Cristandde",
+  "second": "Cristande",
+  "correct": "Cristandde",
+  "verdict": "first",
+  "note": "raised de"
+ },
+ {
+  "first": "athe",
+  "second": "atte",
+  "correct": "atte",
+  "verdict": "second",
+  "note": "tt before the tear"
+ },
+ {
+  "first": "os",
+  "second": "o",
+  "correct": "os",
+  "verdict": "first"
+ },
+ {
+  "first": "mta",
+  "second": "mto",
+  "correct": "mto",
+  "verdict": "second",
+  "note": "raised to"
+ },
+ {
+  "first": "Tān tōu hiēn",
+  "second": "Tañ tŏũ chièñ",
+  "correct": "Tān tōu chiēn",
+  "verdict": "second",
+  "note": "ch, not h"
+ },
+ {
+  "first": "&a",
+  "second": "&c",
+  "correct": "&a",
+  "verdict": "first",
+  "note": "raised letter after & read as a"
+ },
+ {
+  "first": "Pā Sú",
+  "second": "Pá Sũi",
+  "correct": "Jā[?] Sú",
+  "verdict": "neither",
+  "note": "first letter has no bowl; J rather than P; no i after Sú, the stroke is a comma"
+ },
+ {
+  "first": "adiante",
+  "second": "a ante",
+  "correct": "a[hole]ante",
+  "verdict": "second",
+  "note": "the middle of the word is in the hole"
+ },
+ {
+  "first": "o Curso",
+  "second": "oCursso",
+  "correct": "oCursso",
+  "verdict": "second",
+  "note": "two long s"
+ },
+ {
+  "first": "Tān iām hiēn",
+  "second": "Tañ iam̃ chièñ",
+  "correct": "Tăi[?] iām chiēn",
+  "verdict": "neither",
+  "note": "first syllable ends in one dotted minim (Tai), both readers have Tan; ch, not h"
+ },
+ {
+  "first": "&a",
+  "second": "&c",
+  "correct": "&a",
+  "verdict": "first",
+  "note": "raised letter after & read as a"
+ },
+ {
+  "first": "mtos chīns",
+  "second": "m tos e bons",
+  "correct": "mtos e bons",
+  "verdict": "second",
+  "note": "e, b, o, n, s; no dot or bar, and the line beneath is the crease, not an underline"
+ },
+ {
+  "first": "Contratos &a",
+  "second": "Contrato &c",
+  "correct": "Contratos &a",
+  "verdict": "first",
+  "note": "final s present"
+ },
+ {
+  "first": "izoins",
+  "second": "ivizoins",
+  "correct": "[hole]ivizoins",
+  "verdict": "second"
+ },
+ {
+  "first": "devizaõ Pelas",
+  "second": "deviraõ",
+  "correct": "devizaõ [?]",
+  "verdict": "unreadable",
+  "note": "z or r not decidable; the word after the stop is not Pelas for certain"
+ },
+ {
+  "first": "Chām Xēu",
+  "second": "cham̃ Xeũ",
+  "correct": "Chām Xēu",
+  "verdict": "first"
+ },
+ {
+  "first": "anteceddtes",
+  "second": "antecedtes",
+  "correct": "antecedde",
+  "verdict": "neither",
+  "note": "raised ending is \"de\" (as in Cid.de); one d on the line; no s seen"
+ },
+ {
+  "first": "&a",
+  "second": "&c",
+  "correct": "&a",
+  "verdict": "first",
+  "note": "raised letter after & read as a"
+ },
+ {
+  "first": "anteceddte",
+  "second": "antecedte",
+  "correct": "antecedde",
+  "verdict": "neither",
+  "note": "raised ending is \"de\" (as in Cid.de); one d on the line"
+ },
+ {
+  "first": "Fū Lī hiēn",
+  "second": "Vũ Cĭ chièñ",
+  "correct": "Fū[?] Lī[?] chiēn",
+  "verdict": "neither",
+  "note": "ch, not h; F-shaped initial with a cross-stroke; second syllable l or c + i"
+ },
+ {
+  "first": "Chām",
+  "second": "cham̃",
+  "correct": "Chām",
+  "verdict": "first"
+ },
+ {
+  "first": "hiēn",
+  "second": "chièñ",
+  "correct": "chiēn",
+  "verdict": "second",
+  "note": "ch, not h"
+ },
+ {
+  "first": "",
+  "second": "M",
+  "correct": "",
+  "verdict": "first",
+  "note": "no M; one R with raised do"
+ },
+ {
+  "first": "Pe",
+  "second": "P",
+  "correct": "Pe",
+  "verdict": "first",
+  "note": "raised e"
+ }
+]

@@ -1,0 +1,128 @@
+[
+ {
+  "first": "ne",
+  "second": "",
+  "correct": "ne[torn]",
+  "verdict": "first",
+  "note": "a blotted ne at the edge"
+ },
+ {
+  "first": "P Ag or",
+  "second": "Agosto",
+  "correct": "Agos.to",
+  "verdict": "second",
+  "note": "A, g, o, s on the line and a faint superscript to; no P."
+ },
+ {
+  "first": "Pais",
+  "second": "Paix",
+  "correct": "Paix",
+  "verdict": "second"
+ },
+ {
+  "first": "junta m te emcubriamos",
+  "second": "juntamte encubriamos",
+  "correct": "junta m.te encubriamos",
+  "verdict": "second",
+  "note": "one n before c; spacing of m.te is convention"
+ },
+ {
+  "first": "á",
+  "second": "já",
+  "correct": "á",
+  "verdict": "first"
+ },
+ {
+  "first": "se",
+  "second": "hũ",
+  "correct": "hũ[?]",
+  "verdict": "second",
+  "note": "two short letters, not a long s; doubtful"
+ },
+ {
+  "first": "cousas",
+  "second": "couzas",
+  "correct": "couzas",
+  "verdict": "second",
+  "note": "the letter is this hand's z (same form as in fazem, ocaziaõ)"
+ },
+ {
+  "first": "do q̃",
+  "second": "deq̃",
+  "correct": "de q̃",
+  "verdict": "second"
+ },
+ {
+  "first": "resolvem",
+  "second": "rezolvem",
+  "correct": "rezolvem",
+  "verdict": "second",
+  "note": "the letter is this hand's z (same form as in fazem, ocaziaõ)"
+ },
+ {
+  "first": "Cousa",
+  "second": "couza",
+  "correct": "Couza",
+  "verdict": "second",
+  "note": "the letter is this hand's z (same form as in fazem, ocaziaõ); capital C"
+ },
+ {
+  "first": "V l tum̃",
+  "second": "Vt tum",
+  "correct": "V[?]l[?] tum̃",
+  "verdict": "first"
+ },
+ {
+  "first": "Pǒ tũn tě",
+  "second": "Pô tûn te",
+  "correct": "Pǒ [hole]tũn tě",
+  "verdict": "first"
+ },
+ {
+  "first": "eu",
+  "second": "hũ",
+  "correct": "eu[?]",
+  "verdict": "unreadable",
+  "note": "a hole takes most of the word; a stroke with a mark above remains"
+ },
+ {
+  "first": "m moras respostas",
+  "second": "me moraes repostas",
+  "correct": "moras repostas",
+  "verdict": "neither",
+  "note": "moras without e; repostas without s"
+ },
+ {
+  "first": "riosos",
+  "second": "riozos",
+  "correct": "riozos",
+  "verdict": "second",
+  "note": "the letter is this hand's z (same form as in fazem, ocaziaõ)"
+ },
+ {
+  "first": "Mǒ Kǒēi miáo",
+  "second": "Mŏ Koèi miaò",
+  "correct": "Mǒ Kǒèi miào",
+  "verdict": "neither",
+  "note": "grave over the e of Koei and over the a of miao; marks small and doubtful"
+ },
+ {
+  "first": "Xiên Nǔñ Vam̃ Seg do",
+  "second": "Sien̂ Nuň Vam̀ segdo",
+  "correct": "Sien̂ Nuň Vam̀ Seg.do",
+  "verdict": "second",
+  "note": "first letter is the long S of Sementeiras in the same line; marks stand over the final n, n, m"
+ },
+ {
+  "first": "lera",
+  "second": "seita",
+  "correct": "lera[?]",
+  "verdict": "first"
+ },
+ {
+  "first": "rra",
+  "second": "ra",
+  "correct": "rra",
+  "verdict": "first"
+ }
+]

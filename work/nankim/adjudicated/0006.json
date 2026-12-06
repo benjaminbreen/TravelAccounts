@@ -1,0 +1,58 @@
+[
+ {
+  "first": "resolvemos",
+  "second": "rezolvemos",
+  "correct": "rezolvemos",
+  "verdict": "second",
+  "note": "z joined to o"
+ },
+ {
+  "first": "",
+  "second": "confesso q̃ qdo me vi com semelhantes armas cuidei q̃ estavamos pa entrar em alguá dança",
+  "correct": "[confesso q̃ qdo. me vi com semelhantes armas cuidei q̃ estavamos pa. entrar em alguá dança]",
+  "verdict": "equivalent",
+  "note": "in the first reading inside the writer's brackets"
+ },
+ {
+  "first": "mma",
+  "second": "ma",
+  "correct": "ma",
+  "verdict": "second",
+  "note": "m with raised a only (minha)"
+ },
+ {
+  "first": "emq̃ todos",
+  "second": "em qto",
+  "correct": "emqto.",
+  "verdict": "second",
+  "note": "q with raised 'to' and a closing flourish: emquanto; not an interlined todos"
+ },
+ {
+  "first": "os q̃",
+  "second": "aq̃",
+  "correct": "os q̃",
+  "verdict": "first",
+  "note": "o, long s, q̃ run together"
+ },
+ {
+  "first": "o",
+  "second": "",
+  "correct": "",
+  "verdict": "second",
+  "note": "no o between q̃ and sustente here"
+ },
+ {
+  "first": "espaços",
+  "second": "evalios",
+  "correct": "ovalios[?]",
+  "verdict": "neither",
+  "note": "letters o(or e)-v-a-l-i-o-s; no p and no ç; word not identified"
+ },
+ {
+  "first": "caride",
+  "second": "charide",
+  "correct": "charide",
+  "verdict": "second",
+  "note": "c then looped h"
+ }
+]

@@ -1,0 +1,100 @@
+[
+ {
+  "first": "Macaó",
+  "second": "Macao",
+  "correct": "Macao",
+  "verdict": "second",
+  "note": "no accent here; the title has Macáo"
+ },
+ {
+  "first": "174",
+  "second": "1742",
+  "correct": "174[2?]",
+  "verdict": "first",
+  "note": "last digit blotted or written over; the doubt mark stands"
+ },
+ {
+  "first": "couza",
+  "second": "cousa",
+  "correct": "couza",
+  "verdict": "first",
+  "note": "the letter is this hand's z (as in quazi, perigoza)"
+ },
+ {
+  "first": "fervorozo",
+  "second": "fervoroso",
+  "correct": "fervorozo",
+  "verdict": "first",
+  "note": "the letter is this hand's z (as in quazi, perigoza)"
+ },
+ {
+  "first": "p",
+  "second": "q̃",
+  "correct": "o",
+  "verdict": "neither",
+  "note": "an o joined to the next word: 'oproseguir'; no p. or q̃"
+ },
+ {
+  "first": "perigoza",
+  "second": "perigosa",
+  "correct": "perigoza",
+  "verdict": "first",
+  "note": "the letter is this hand's z (as in quazi, perigoza)"
+ },
+ {
+  "first": "desasocego",
+  "second": "desasosego",
+  "correct": "desasocego",
+  "verdict": "first",
+  "note": "c written like l"
+ },
+ {
+  "first": "preca=",
+  "second": "prela=",
+  "correct": "preca=",
+  "verdict": "first",
+  "note": "c written like l"
+ },
+ {
+  "first": "trabalhoza",
+  "second": "trabalhosa",
+  "correct": "trabalhoza",
+  "verdict": "first",
+  "note": "the letter is this hand's z (as in quazi, perigoza)"
+ },
+ {
+  "first": "seacha",
+  "second": "se acha =",
+  "correct": "seacha -",
+  "verdict": "neither",
+  "note": "written as one word; a single dash at the line end, which the first reading left out"
+ },
+ {
+  "first": "couzas e juntamte",
+  "second": "cousas ejuntamte",
+  "correct": "couzas e juntamte",
+  "verdict": "first",
+  "note": "z; the rest is word division"
+ },
+ {
+  "first": "precizas",
+  "second": "precisas",
+  "correct": "precizas",
+  "verdict": "first",
+  "note": "the letter is this hand's z (as in quazi, perigoza)"
+ },
+ {
+  "first": "",
+  "second": "=",
+  "correct": "-",
+  "verdict": "first",
+  "note": "a single dash at the line end, already in the first reading"
+ },
+ {
+  "first": "pasar",
+  "second": "passar",
+  "correct": "pasar",
+  "verdict": "first",
+  "note": "one long s; line at the damaged foot"
+ }
+]

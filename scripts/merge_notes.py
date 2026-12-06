@@ -68,8 +68,8 @@ if os.path.exists(ipath):
         if not e or e.get("lat") is None:
             print("itinerary stop without a located place:", x["stop"], file=sys.stderr); continue
         have.add(x["stop"])
-        r["stops"].append({"id": e["id"], "region": "coast"})
+        r["stops"].append({"id": e["id"], "region": "coast", "leaf": x.get("leaf"), "est": bool(x.get("est") or e.get("approx"))})
     r["itinerary"] = itin
     json.dump(r, open(os.path.join(OUT, "route.src.json"), "w", encoding="utf8"), ensure_ascii=False, indent=1)
 
-print(len(ents), "entities;", len(have), "coast stops;", len(itin), "itinerary records")
+print(len(ents), "entities;", len(have), "itinerary stops;", len(itin), "itinerary records")

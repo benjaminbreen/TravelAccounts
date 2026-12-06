@@ -1,0 +1,40 @@
+{
+  "leaf": 8,
+  "kind": "journal",
+  "running_head": "5",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "",
+      "date_iso": null,
+      "place_ms": "",
+      "text": "Já vinha sahindo o sol, qdo nos despedimos dos Christaons, e tam so mte.\nacompanhados dos _Goei Xanes_, e cathachistas fomos atte a outra barca q̃ o já\nreferido Pe. nos tinha prevenido, aqual tinha hum só barqueiro Christaõ, e os mais\nGentios, porem mansos, e de boa condiçaõ, e nella embarcados com o do. Pe. partimos\npa. a Cide. de _Nanchum_[?] aonde tambem tinha Christande. ~~[illegible]~~ neste dia naõ houve\ncouza de especial nota, e so mte. admirámos a formozura do Rio, e logo a multi-\ndaõ de barcas q̃ por elle desciam."
+    },
+    {
+      "continued": false,
+      "date_ms": "27.",
+      "date_iso": null,
+      "place_ms": "",
+      "margin": "27.",
+      "text": "No dia 27. chegamos a Villa de _Sin joen_, aqual bem mostra ser antigua pela\nmta. caza velha q̃ tem, está situada mta. pte. sobre as praias do mmo. rio aonde tambem\nvimos grde. numero de barcas."
+    },
+    {
+      "continued": false,
+      "date_ms": "A 28. dia dos Apostolos",
+      "date_iso": null,
+      "place_ms": "",
+      "margin": "[2]8.",
+      "text": "A 28. dia dos Apostolos por haver alguá capacide. na barca celebrou missa o R.\nP. Fr. Agosto. e continuando logo o nosso camo. passamos pela tarde defronte de hũ\nbem vistozo monte, oqual pela solidaõ emq̃ está, e logo o frondozo das mtas. arvo\nres q̃ o vestem, naõ está pedindo menos q̃ hũ Convto. serafico, emq̃ se estivesse\ncontinuamte. louvando a Ds. porem (altos os seus juizos) tanto pelo contro. suce\nde q̃ está hum de Bonzos emq̃ se está dando o culto ao Pagode, ou diabo, q̃ só\nse deve a Ds., e taõ obcecados nesta sua cegueira vivem, q̃ estaõ continuamte. mto.[?]\norando e fazendo diabolicos sacrifos. ao Demonio aqm. imploraõ o bom sucesso, e bons\nventos pa. os Navegantes, e destes recebem suas esmolas na passagem q̃ he continua\ne ali fazem sua oraçaõ, lançaõ seus foguetes, segdo. o mais, ou menos fervor de\ncada hú. Nos porem oq̃ ali fizemos, foi hum terrivel exorcismo contra o Dem[torn]\ne a Ds. pedimos o bom sucesso da nossa jornada, e lhe demos do modo q̃ podiamos\ngraças, por nos haver dado huma lus da fe, e livrarnos daquella cegueira, e lhe\nrogamos a comunicasse aquelles mizeraveis, pa. q̃ vendo a verde. dezemparem\naquellas diabruras, e sigam o verdadro. caminho &a."
+    },
+    {
+      "continued": false,
+      "date_ms": "[2]9. [3]0. [3]1.",
+      "date_iso": null,
+      "place_ms": "",
+      "margin": "[2]9.\n[3]0.\n[3]1.",
+      "text": "Os seguintes dias vimos de hua, e outra pte. do Rio mtos. e grandes -\nmontes, os quais ~~[illegible]~~ he pena o naõ estarem em hũ reino de gente, e naõ de Gen\ntio pa. se poderem utilizar da sua pedra por ser toda jaspe de varias cores\nboa, e vistoza pa. fabrica dos edeficios, os quais neste Imperio saõ rediculos pela\nsuma pobreza da gente naõ obste. terem as das. convenias. no ultimo dia do mes tive\n[catchword] mos"
+    }
+  ],
+  "uncertain": "Marginal day numbers are cut by the edge of the image (only the last digits of 28, 29, 30, 31 show). City name underlined: 'Nan' then a small letter and 'hum' or 'chum' (Nanchum; could be Nan hium); town name underlined 'Sin joen' (Sinjoen), letters clear. The first paragraph is the 26th by context. 'continuamte. mto.' at line end: last abbreviation doubtful (mte./mto.). Right edge chipped at 'contra o Dem[onio]'. A small cross-shaped deletion after 'Christande.'. YEAR: leaf 9 says the last day of October was a Sunday, which fits 1745, not 1743 or 1744 (and the year digit on leaf 0 is unclear); date_iso left null on this leaf.",
+  "summary": "26-31 October: by boat with Fr. Agostinho towards Nanchum; Sin joen on the 27th; a hill monastery of bonzes on the 28th; marble hills."
+}

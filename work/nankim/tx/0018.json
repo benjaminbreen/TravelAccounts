@@ -1,0 +1,42 @@
+{
+ "leaf": 18,
+ "kind": "journal",
+ "running_head": "10",
+ "entries": [
+  {
+   "continued": true,
+   "date_ms": "",
+   "date_iso": null,
+   "place_ms": "",
+   "text": "detantos, etaõ grandes montes sem q̃ haja emtanta dista. omais minimo\nembaraço ouimpedimto. para aCarreira dosbarcos, naõ nosdeichou po-\nrem mtas. saudes. porq̃ as suas impetuosas Correntes q̃ emptes. tem, nosdilata-\nraõ, efizeraõ gastar dobrado tempo doq̃ se Costuma alem de naõ termos tam-\nbem vento algũ favoravel &a.",
+   "translation": "of so many and such great mountains without there being in so great a distance the least obstacle or impediment to the passage of the boats, did not however leave us with much longing for it, because its impetuous currents, which it has in places, delayed us and made us spend double the time that is usual, besides our not having any favourable wind either, etc."
+  },
+  {
+   "continued": false,
+   "date_ms": "",
+   "date_iso": null,
+   "place_ms": "",
+   "text": "Junto dassuas praias delegoa, alegoa esta hum _Tâm̃ pũ_, ouvigia q̃\nConsiste emhua Caza Caiada tres piramidas á porta, ehũ páo levantado\nehua invençaõ de madra. levantada aoalto emq̃ esta a sintinela, tem ali\nde assista. 10. soldados osquais tambẽ tem sobre oRio ^barca^ pa. darem Cassa qdo.\nsuas mces. mto. lhe parecer, porem estaõ hum pouco Relaxados nesta materia por\nq̃ Raras vezes ofazem, etam só mte. Cuidaõ denaõ deixarem passar asbar-\ncas adiante depois dosol posto qdo. já vem q̃ naõ poderaõ chegar á segte.\nvigia, epa. q̃ naõ fiquem nomeio dehũa, e outra, osmandaõ ali parar.\nTambem tem hum páo oCo aq̃ chamam _Tá pam̃_ Com oqual solenizaõ\nás passagens dealgumas pessoas grdes. dando nelle aCompasso suas\npancadas, esta Ceremonia fizeraõ anossa barca emmtas. ptes. esuponho[?]\nq̃ oprincipal moto. foi oVer q̃ naõ hia Carregada, ede outro naõ sei.",
+   "translation": "Along its banks, from league to league, there is a Tâm pũ, or watch-post, which consists of a whitewashed house, three pyramids at the door, an upright pole, and a contrivance of wood raised on high in which the sentinel stands. Ten soldiers are stationed there, who also have a boat on the river to give chase whenever their worships see fit; but they are somewhat lax in this matter, because they seldom do it, and they only take care not to let the boats pass onward after sunset when they see that they will not be able to reach the next watch-post, and so that they may not be left midway between the one and the other they order them to stop there. They also have a hollow piece of wood which they call Tá pam, with which they solemnise the passage of certain great persons by striking blows on it in measured time. This ceremony they performed for our boat in many places, and I suppose[?] that the chief reason was seeing that it was not laden; of any other I do not know."
+  },
+  {
+   "continued": false,
+   "date_ms": "14.",
+   "date_iso": "1745-11-14",
+   "place_ms": "",
+   "margin": "14.",
+   "text": "Naõ há acasos nada. Provida. Como se sabe, eassim meparece naõ fo-\nraõ osReferidos motos. osq̃ nos impediraõ no dia antecede. anossa jornada, eme\ninclino adizer q̃ opermitio assim Ds. pa. q̃ nodia 14. q̃ o era do Patrocinio\nde Maria Sma. pudesemos ter milhor sahida, oq̃ suposto noslevantamos\nCedo edizendo Eu amissa da Alva, e pornaõ haver tempo pa. outra, tomamos[?]\nonosso chicolate porCausa dosmaos ares, eqdo. já era manhãa clara, eseprinci-\npiava aRemexer agente, antes q̃ houvese maior tumulto sedespedio pa. den-\ntro daCide. onosso bom Companheiro oR. P. Fr. Agosto. Molinò aCurar dos seus\nChristaons que alitem.",
+   "translation": "There are no chances in Divine Providence, as is known, and so it seems to me that it was not the aforesaid reasons that hindered our journey on the preceding day, and I incline to say that God so permitted it in order that on the 14th, which was the day of the Patronage of Most Holy Mary, we might have a better departure. This being so, we rose early, and I having said the dawn Mass, and there being no time for another, we took[?] our chocolate on account of the bad airs; and when it was already clear morning and the people were beginning to stir, before there should be a greater bustle, our good companion the Reverend Father Fr. Agostinho Molinò took his leave to go into the City, to look after his Christians whom he has there."
+  },
+  {
+   "continued": false,
+   "date_ms": "",
+   "date_iso": null,
+   "place_ms": "",
+   "text": "Pouco depois dasua partida nosderaõ anós tambẽ pte. deq̃ estavaõ já\nprontas asnossas Cadras. eCom ellas osCulles pa. marcharmos, sahimos pa. fora\ndabarca eqdo. Cuido q̃ encontro hua Cadra., dou Com osolhos em hua bem des-\nCadeirada fantasma que pelo material naõ era menos q̃ hua jangada de\nCa",
+   "translation": "A little after his departure they informed us too that our chairs were now ready, and with them the coolies, for us to set out. We went out of the boat, and when I expect to find a chair, I set eyes on a thoroughly broken-down phantom, which in its material was nothing less than a raft of"
+  }
+ ],
+ "uncertain": "Manuscript page 10. The two romanised Chinese words are underlined: 'Tâm̃ pũ' (circumflex on a, a tilde-like stroke over m and over u; the exact diacritics are doubtful) and 'Tá pam̃'. Line-end words at the right edge 'esuponho' and 'tomamos' are cramped and partly abbreviated. 'emptes.' is read as 'em partes' (superscript 'tes'). The marginal '14.' and 'nodia 14.' give a day but no month on this page; year and month not determinable from this leaf, so date_iso is null. Last line ends with catchword 'Ca' (for 'Canas' on the next page).",
+ "summary": "The writer describes the river's currents, the watch-posts (Tâm pũ) placed every league along its banks with ten soldiers each, and the hollow wooden gong (Tá pam). On the 14th, feast of the Patronage of Mary, Fr. Agostinho Molinò leaves for the city and the party leaves the boat to travel on by sedan chair."
+}

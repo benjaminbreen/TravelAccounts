@@ -1,0 +1,40 @@
+[
+ {
+  "first": "procissaõ",
+  "second": "porciçaõ",
+  "correct": "prociçaõ",
+  "verdict": "neither",
+  "note": "pro, then c, i, one ç"
+ },
+ {
+  "first": "Fũiuěn",
+  "second": "Fuiuen",
+  "correct": "Fũiuěn",
+  "verdict": "first"
+ },
+ {
+  "first": "Nañ chum̃",
+  "second": "Nan chum",
+  "correct": "Nañ chum̃",
+  "verdict": "first"
+ },
+ {
+  "first": "&",
+  "second": "e",
+  "correct": "&",
+  "verdict": "first"
+ },
+ {
+  "first": "Fũiuěn",
+  "second": "Fuiuen",
+  "correct": "Fũiuěn",
+  "verdict": "first"
+ },
+ {
+  "first": "loxas",
+  "second": "coxas",
+  "correct": "loxas[?]",
+  "verdict": "unreadable",
+  "note": "first letter l or c, which share a form in this hand"
+ }
+]

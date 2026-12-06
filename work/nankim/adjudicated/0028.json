@@ -1,0 +1,123 @@
+[
+ {
+  "first": "V Keū hiēn a qual",
+  "second": "Û Keũ chièñ aqual",
+  "correct": "V̂ Keū chiēn aqual",
+  "verdict": "second",
+  "note": "V with a small mark above; last syllable begins c + h (the cl-shaped ch), not h alone; marks in the first reader's convention"
+ },
+ {
+  "first": "despropozitados",
+  "second": "desproporcitados",
+  "correct": "despropozitados",
+  "verdict": "first"
+ },
+ {
+  "first": "Kiām",
+  "second": "Kiam̃",
+  "correct": "Kiām",
+  "verdict": "first"
+ },
+ {
+  "first": "Kô Koām",
+  "second": "Kŏ Koam̃",
+  "correct": "Kô Koām",
+  "verdict": "equivalent",
+  "note": "tone marks only"
+ },
+ {
+  "first": "Nān Kim athe",
+  "second": "Nañ Kim̃ atte",
+  "correct": "Nān Kīm atte",
+  "verdict": "second",
+  "note": "bar over im as well; atte"
+ },
+ {
+  "first": "Tūm Leū hiēn emq̃",
+  "second": "Tum̃ Leũ chièñ em q̃",
+  "correct": "Tūm Leū chiēn emq̃",
+  "verdict": "second",
+  "note": "ch, not h"
+ },
+ {
+  "first": "Kiām Sí",
+  "second": "Kiam̃ Sĭ",
+  "correct": "Kiām Sí",
+  "verdict": "first"
+ },
+ {
+  "first": "Gān Kim",
+  "second": "Gañ Kim̃",
+  "correct": "Gān Kīm",
+  "verdict": "second",
+  "note": "bar over im as well"
+ },
+ {
+  "first": "bastte Christandde deq̃",
+  "second": "baste Christande de q̃",
+  "correct": "baste Christandde deq̃",
+  "verdict": "neither",
+  "note": "bast with raised e; Christand with raised de"
+ },
+ {
+  "first": "Comq̃ Vm chīm",
+  "second": "Com q̃ Vm̃ chim̃",
+  "correct": "Comq̃ Vm chīm",
+  "verdict": "first"
+ },
+ {
+  "first": "a",
+  "second": "as",
+  "correct": "as",
+  "verdict": "second",
+  "note": "a, long s, then pr at the edge"
+ },
+ {
+  "first": "Sutaōns",
+  "second": "Sũ taõns",
+  "correct": "Sūtaōns",
+  "verdict": "second",
+  "note": "a short mark over u; one word"
+ },
+ {
+  "first": "a Curiosidde",
+  "second": "aCuriozide",
+  "correct": "aCuriozidde",
+  "verdict": "neither",
+  "note": "z; raised de"
+ },
+ {
+  "first": "anteceddte",
+  "second": "antecedte",
+  "correct": "antecedde",
+  "verdict": "neither",
+  "note": "raised ending is \"de\" (as in Cid.de); one d on the line"
+ },
+ {
+  "first": "athe",
+  "second": "atte",
+  "correct": "atte",
+  "verdict": "second"
+ },
+ {
+  "first": "Lûn iuēn ī",
+  "second": "Lùn iuẽñ ĭ",
+  "correct": "Lûn iuēn ī",
+  "verdict": "equivalent",
+  "note": "tone marks only"
+ },
+ {
+  "first": "anteceddte",
+  "second": "antecedte",
+  "correct": "antecedde",
+  "verdict": "neither",
+  "note": "raised ending is \"de\" (as in Cid.de); one d on the line"
+ },
+ {
+  "first": "embestir",
+  "second": "em vestir",
+  "correct": "emvestir",
+  "verdict": "second",
+  "note": "tall V form, not b; one word"
+ }
+]

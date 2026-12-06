@@ -16,6 +16,7 @@ export interface MapSpec {
   bbox?: [number, number, number, number]; // detail: west, south, east, north
   labels?: Record<string, { dx?: number; dy?: number; anchor?: "start" | "end" | "middle"; hide?: boolean }>;
   colors?: Record<string, string>;        // vessel -> colour of its track
+  connect?: boolean;                     // join the stops in order with a dashed line (a route known only by its halts)
   only?: string;                         // show only stops with this region
   seaLabels?: { text: string; lat: number; lon: number; size?: number }[];
 }
@@ -72,6 +73,11 @@ export function drawMap(slug: string, route: Route, spec: MapSpec): string {
     if (s.pts.length < 2) continue;
     const d = p({ type: "LineString", coordinates: s.pts } as any);
     if (d) out.push(`<path class="m-track" style="stroke:${col(s.vessel)}" d="${d}"/>`);
+  }
+  if (spec.connect) {
+    const pts = route.stops.filter((x) => (!spec.only || x.region === spec.only) && x.lat != null).map((x) => [x.lon, x.lat]);
+    const d = pts.length > 1 ? p({ type: "LineString", coordinates: pts } as any) : null;
+    if (d) out.push(`<path class="m-track m-dash" style="stroke:${col("")}" d="${d}"/>`);
   }
   for (const f of route.track) {
     if (!inBox(f.lat, f.lon)) continue;

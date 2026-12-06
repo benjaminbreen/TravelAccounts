@@ -1,10 +1,10 @@
 ---
 import Base from "../../layouts/Base.astro";
-import { slugs, meta, route, fmtDate } from "../../lib/texts";
+import { slugs, meta, route, fmtDate, hasMap } from "../../lib/texts";
 import { drawMap } from "../../lib/maps";
 import fs from "node:fs";
 import path from "node:path";
-export function getStaticPaths() { return slugs().filter((s) => route(s).track.length > 0).map((slug) => ({ params: { slug } })); }
+export function getStaticPaths() { return slugs().filter((s) => hasMap(s)).map((slug) => ({ params: { slug } })); }
 const { slug } = Astro.params;
 const m = meta(slug!);
 const R = route(slug!) as any;
@@ -50,7 +50,7 @@ const est = R.track.filter((t: any) => t.est).length;
   ))}
   <section class="wrap narrow method">
     <h2>How the maps were made</h2>
-    <div class="prose" set:html={cfg.method.replace("{n}", String(R.track.length)).replace("{est}", String(est))} />
+    <div class="prose" set:html={(cfg.method || "").replace("{n}", String(R.track.length)).replace("{est}", String(est))} />
   </section>
   <div id="tip" class="tip" hidden></div>
   <script is:inline>
@@ -86,6 +86,7 @@ const est = R.track.filter((t: any) => t.est).length;
   .m-sea { font: italic 400 13px var(--f-serif); fill: var(--ink-3); text-anchor: middle; letter-spacing: 0.12em; }
   .m-track { fill: none; stroke-width: 1.3; stroke-linejoin: round; stroke-linecap: round; }
   .m-fix circle { stroke: var(--c, var(--accent)); }
+  .m-dash { stroke-dasharray: 4 5; }
   .m-fix circle { fill: var(--surface); stroke-width: 1; }
   .m-fix:hover circle, .m-fix.on circle { r: 5.5; fill: var(--accent); stroke: var(--accent); }
   .m-stop circle { fill: var(--ink); stroke: var(--surface); stroke-width: 1.4; }

@@ -1,6 +1,6 @@
 ---
 import Base from "../../../layouts/Base.astro";
-import { slugs, meta, leaves, entities, fmtDate, pad, typeLabel, imageUrl, thumbUrl, READING } from "../../../lib/texts";
+import { slugs, meta, leaves, entities, fmtDate, pad, typeLabel, imageUrl, thumbUrl, READING, unit } from "../../../lib/texts";
 export function getStaticPaths() {
   return slugs().flatMap((slug) => leaves(slug).map((l) => ({ params: { slug, leaf: String(l.leaf) } })));
 }
@@ -20,14 +20,15 @@ const range = l.first ? (l.last && l.last !== l.first ? `${fmtDate(l.first)} –
 const src = m.source.pageUrl.replace("{leaf}", String(n));
 const vocab = (l as any).vocab as { id: string; title: string; href: string; rows: any[] }[] | undefined;
 const hasEn = l.entries.some((e) => e.html_en);
-const title = `Leaf ${n}${range ? ` · ${range}` : ""} · ${m.short}`;
+const U = unit(m);
+const title = `${U} ${n}${range ? ` · ${range}` : ""} · ${m.short}`;
 ---
 <Base title={title} description={l.summary} slug={slug} sub="text" image={thumbUrl(m, n)}>
   <div class="bar">
     <div class="wrap">
       <a class="pn" href={n > 0 ? `/${slug}/text/${n - 1}` : undefined} rel="prev" aria-label="Previous leaf" id="prev">←</a>
       <div class="where">
-        <span class="mono lf">Leaf {n} <span class="faint">of {m.leaves - 1}</span></span>
+        <span class="mono lf">{U} {n} <span class="faint">of {m.leaves - 1}</span></span>
         {sec && <a class="sec" href={`/${slug}/text#${sec.id}`}>{sec.title}</a>}
         {range && <span class="dt">{range}</span>}
         {l.place && <span class="pl">{l.place}</span>}
@@ -38,7 +39,7 @@ const title = `Leaf ${n}${range ? ` · ${range}` : ""} · ${m.short}`;
   </div>
   <div class="wrap facing">
     <figure class="scan">
-      <div class="frame" id="frame"><img id="scan" src={imageUrl(m, n, 1400)} alt={`Manuscript leaf ${n}`} width="1400" style={`background-image:url(${thumbUrl(m, n)})`} /></div>
+      <div class="frame" id="frame"><img id="scan" src={imageUrl(m, n, 1400)} alt={`Manuscript, ${U.toLowerCase()} ${n}`} width="1400" style={`background-image:url(${thumbUrl(m, n)})`} /></div>
       <figcaption>
         <button type="button" id="zoom" class="tool">Zoom</button>
         <a class="tool" href={src} target="_blank" rel="noopener">This page at the {m.source.name} ↗</a>
@@ -107,8 +108,8 @@ const title = `Leaf ${n}${range ? ` · ${range}` : ""} · ${m.short}`;
       )}
       {l.kind !== "blank" && <p class="rd" data-pagefind-ignore>{l.readings === 2 ? "This leaf was read twice and the differences settled against the image." : m.reading === "collated" ? READING.collated.long : "This leaf was read once from the image."}</p>}
       <nav class="foot-pn" data-pagefind-ignore>
-        {n > 0 ? <a href={`/${slug}/text/${n - 1}`}>← Leaf {n - 1}</a> : <span />}
-        {n < m.leaves - 1 ? <a href={`/${slug}/text/${n + 1}`}>Leaf {n + 1} →</a> : <span />}
+        {n > 0 ? <a href={`/${slug}/text/${n - 1}`}>← {U} {n - 1}</a> : <span />}
+        {n < m.leaves - 1 ? <a href={`/${slug}/text/${n + 1}`}>{U} {n + 1} →</a> : <span />}
       </nav>
     </article>
   </div>

@@ -1,0 +1,28 @@
+{
+ "slug": "nankim",
+ "short": "The Bishop of Nanking's journey",
+ "title": "Breve notícia da jornada que fez o Bispo de Nankim desde Macau até o seu bispado",
+ "keeper": "Anonymous",
+ "dates": "c. 1743–1744",
+ "years": [1743, 1744],
+ "repository": "Biblioteca Nacional de Portugal",
+ "shelfmark": "MSS. 258, n. 31",
+ "language": "Portuguese",
+ "kind": "Missionary journey",
+ "regions": ["China", "Macau"],
+ "translated": true,
+ "reading": "once",
+ "summary": "",
+ "cover": 0,
+ "leaves": 34,
+ "leafLabel": "Image",
+ "source": {
+  "name": "Biblioteca Nacional de Portugal",
+  "url": "https://purl.pt/37718",
+  "pageUrl": "https://purl.pt/37718",
+  "image": "https://permalinkbnd.bnportugal.gov.pt/i/?IIIF=/5b/ba/53/c2/5bba53c2-abd5-41db-acb2-130801ac722d/iiif/716060_0000_{page6}.tif/full/{w},/0/default.jpg",
+  "rights": "Biblioteca Nacional de Portugal, Biblioteca Nacional Digital"
+ },
+ "facts": [],
+ "sections": [{"id": "all", "title": "The text", "from": 0, "to": 33, "dates": "", "blurb": ""}]
+}

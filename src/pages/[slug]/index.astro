@@ -1,6 +1,6 @@
 ---
 import Base from "../../layouts/Base.astro";
-import { slugs, meta, leaves, entities, route, pad, imageUrl, thumbUrl, READING } from "../../lib/texts";
+import { slugs, meta, leaves, entities, route, pad, imageUrl, thumbUrl, READING, hasMap } from "../../lib/texts";
 export function getStaticPaths() { return slugs().map((slug) => ({ params: { slug } })); }
 const { slug } = Astro.params;
 const m = meta(slug!);
@@ -18,7 +18,7 @@ const count = (t: string) => E.filter((e) => e.type === t).length;
       <p class="acts">
         <a class="btn solid" href={`/${slug}/text`}>Read the text</a>
         <a class="btn" href={`/${slug}/introduction`}>Introduction</a>
-        {route(slug!).track.length > 0 && <a class="btn" href={`/${slug}/map`}>Maps</a>}
+        {hasMap(slug!) && <a class="btn" href={`/${slug}/map`}>Maps</a>}
       </p>
     </div>
     <a class="cover" href={`/${slug}/text/${m.cover}`}><img src={imageUrl(m, m.cover, 840)} alt={`Title page of the manuscript`} width="420" /></a>

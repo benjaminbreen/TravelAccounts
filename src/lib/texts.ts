@@ -53,7 +53,7 @@ export const allMeta = () => slugs().map(meta).sort((a, b) => a.years[0] - b.yea
 // Only thumbnails are kept in the repository, under public/scans/<slug>/.
 export const imageUrl = (m: Meta, leaf: number, w = 1400) =>
   m.source.image
-    ? m.source.image.replace("{leaf4}", String(leaf).padStart(4, "0")).replace("{leaf}", String(leaf)).replace("{w}", String(w))
+    ? m.source.image.replace("{page6}", String(leaf + 1).padStart(6, "0")).replace("{leaf4}", String(leaf).padStart(4, "0")).replace("{leaf}", String(leaf)).replace("{w}", String(w))
     : `/scans/${m.slug}/${String(leaf).padStart(4, "0")}.webp`;
 export const thumbUrl = (m: Meta, leaf: number) => `/scans/${m.slug}/${String(leaf).padStart(4, "0")}-t.webp`;
 
@@ -63,6 +63,8 @@ export const READING: Record<string, { short: string; long: string }> = {
   twice: { short: "Read twice", long: "Every leaf read twice from the page images and the differences settled against the image." },
   collated: { short: "Collated", long: "Checked against the manuscript by a person." },
 };
+export const hasMap = (slug: string) => { const r = route(slug); return r.track.length > 0 || r.stops.length > 0; };
+export const unit = (m: Meta) => ((m as any).leafLabel || "Leaf") as string;
 export const century = (y: number) => `${Math.floor(y / 100) + 1}th century`;
 
 // The general index: one record for each person, vessel, place, people, word or kind of goods across all accounts.

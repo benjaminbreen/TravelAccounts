@@ -1,0 +1,78 @@
+[
+ {
+  "first": "waaren",
+  "second": "waare",
+  "correct": "waaren",
+  "verdict": "equivalent",
+  "note": "final flourish written out"
+ },
+ {
+  "first": "d",
+  "second": "de",
+  "correct": "de",
+  "verdict": "equivalent",
+  "note": "d with final flourish, written out de"
+ },
+ {
+  "first": "vervast",
+  "second": "weer vast",
+  "correct": "vervast",
+  "verdict": "first"
+ },
+ {
+  "first": "Zij",
+  "second": "Sij",
+  "correct": "Zij",
+  "verdict": "first",
+  "note": "capital Z form"
+ },
+ {
+  "first": "15",
+  "second": "",
+  "correct": "",
+  "verdict": "equivalent",
+  "note": "the day number 15 opens the text line; kept in date_ms only"
+ },
+ {
+  "first": "d",
+  "second": "de",
+  "correct": "de",
+  "verdict": "equivalent",
+  "note": "d with final flourish, written out de"
+ },
+ {
+  "first": "wierden",
+  "second": "wierder",
+  "correct": "wierder",
+  "verdict": "second",
+  "note": "last letter is r, not n"
+ },
+ {
+  "first": "d",
+  "second": "de",
+  "correct": "de",
+  "verdict": "equivalent",
+  "note": "d with final flourish, written out de"
+ },
+ {
+  "first": "",
+  "second": "do",
+  "correct": "",
+  "verdict": "first",
+  "note": "a raised flourish and a line-filler after prins, not a word"
+ },
+ {
+  "first": "d andere",
+  "second": "de andre 5",
+  "correct": "de andre 5",
+  "verdict": "second",
+  "note": "d with flourish; andre without a second e; then the figure 5 and a line-filler"
+ },
+ {
+  "first": "d",
+  "second": "de",
+  "correct": "de",
+  "verdict": "equivalent",
+  "note": "d with final flourish, written out de"
+ }
+]

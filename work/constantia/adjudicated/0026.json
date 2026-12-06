@@ -1,0 +1,48 @@
+[
+ {
+  "first": "verleenen",
+  "second": "verleene",
+  "correct": "verleenen",
+  "verdict": "equivalent",
+  "note": "final flourish written out"
+ },
+ {
+  "first": "wel",
+  "second": "well",
+  "correct": "wel 't",
+  "verdict": "neither",
+  "note": "wel followed by 't, joined: wel 't geen"
+ },
+ {
+  "first": "grooten",
+  "second": "groote",
+  "correct": "grooten",
+  "verdict": "first"
+ },
+ {
+  "first": "kreeg",
+  "second": "kreege",
+  "correct": "kreeg",
+  "verdict": "first"
+ },
+ {
+  "first": "knoopen",
+  "second": "knoope",
+  "correct": "knoopen",
+  "verdict": "equivalent",
+  "note": "final flourish written out"
+ },
+ {
+  "first": "ider",
+  "second": "jder",
+  "correct": "jder",
+  "verdict": "second",
+  "note": "initial letter descends below the line: j"
+ },
+ {
+  "first": "had om",
+  "second": "hadden",
+  "correct": "had om",
+  "verdict": "first"
+ }
+]

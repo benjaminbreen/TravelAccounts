@@ -22,6 +22,13 @@ No earlier transcription or edition of the journal was found.
 
 No edition or translation was found.
 
+**The wreck of the Constantia, 1741–1742.** The commander's relation and journal of the loss of a Dutch East India Company yacht off Martaban with envoys of the King of Kandy aboard, and of the survivors' months at Martaban, Syriam and Pegu. Nationaal Archief, The Hague, VOC 1.04.02, inv. 2559, fol. 1422–1457.
+
+- 70 pages, about 12,300 words of Dutch, with an English translation
+- an introduction, 157 notes, and maps of the journey and of the Gulf of Martaban
+
+No edition or translation was found; a machine transcription is online.
+
 ## Status of the texts
 
 The transcriptions were read from the page images by Claude, an AI model made by Anthropic, under the editor's direction. No person has yet collated them against the manuscripts. Each account carries one of four labels: read once, sampled, read twice, collated.
@@ -29,6 +36,9 @@ The transcriptions were read from the page images by Claude, an AI model made by
 Rob Roy journal (sampled): every leaf was read once. Thirty-four leaves (11,744 words) were read a second time independently, the two readings were compared word by word, and each difference was settled against the image. The first reading was wrong in 212 words, an accuracy of 98.2 per cent. The 34 sampled leaves are corrected; the others are not. Of the 480 notes, 216 rest on a source that was opened; the rest are marked as not checked or not identified.
 
 Bishop of Nanking's journey (read twice): every page was read twice and the 504 differences of substance were settled against the image. The first reading was wrong in 399 of 13,049 words, an accuracy of 96.9 per cent. Differences of accent and word division alone were not adjudicated except in names. Tone marks on Chinese names are the least certain readings.
+Wreck of the Constantia (read twice): every page was read twice and 605 differences were settled against the image, 279 of them differences of convention. The first reading was wrong in 272 of 12,271 words, an accuracy of 97.8 per cent. Line ends cut off by the binding on left-hand pages are supplied in square brackets. The village names between the landing place and Martaban are the least certain readings.
+
+A fourth text was read and set aside. The Évora manuscript headed as a relation given by Estêvão Lopes of the Pacheco embassy to Peking (Cod. CXVI/2-11, n.º 45) proved to be a partial copy of a letter printed at Lisbon in 1754. The working files are in `work/lopes/`.
 
 ## Build
 

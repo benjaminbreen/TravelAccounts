@@ -1,0 +1,30 @@
+{
+  "leaf": 42,
+  "kind": "journal",
+  "running_head": "1443",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "",
+      "date_iso": null,
+      "place_ms": "",
+      "text": "Benjamin Gerlag . . van dansiek mattroos\nAbel biescamp . . . \" Leijden do\ndog off haar intentie waar om bij die natien\nteblijven off weeder bij d' E: Comp: tegaan\nwaar ons onbewust:\nden ambass:r was nu weder verandert\nvan gedagten willende weder naar pegu\ngaan, En ook eenige presenten mede nee\"\n\"men om aan den koning tegeven Edog\npraaten hem dat weder uijt 't hooft,\nmet teseggen dat soo lang soude wagten\ntot d'heer smart /: die nu eerstdaags na\ndie plaats stont tevertrekken :/ terug\nquam:"
+    },
+    {
+      "continued": false,
+      "date_ms": "Dinsdag 28. 29 en 30 November\nVrijdag: primo december. 2: 3. 4. 5. en 6.",
+      "date_iso": "1741-11-28",
+      "place_ms": "",
+      "text": "in alle\ndese daage viel 'er niets ons aangaande\nvoor, dog d' gerugte van den oorlog ver\"\nmeerde daagelijks en daar quamen —\nvan dag tot dag veel soldaaten aff die\nhier aan die inwoonders veel overlast\ndeede en baldadigheid pleegden."
+    },
+    {
+      "continued": false,
+      "date_ms": "Donderdag. 7.",
+      "date_iso": "1741-12-07",
+      "place_ms": "",
+      "text": "vertrok d' heer smart naar pegu\nom bij den koning tegaan, versogt hem\ndan om bij dien vorst sooveel teweeg te\"\n\"brengen, soo 't moogelijk waar dat den\nCandiase priester met sijn dienaar gelarri\"\n\"geert wierdt en soo 'er geen andre mid\"\n\"del waar hij dan wanneer 't noodig\n[catchword] agten"
+    }
+  ],
+  "uncertain": "Names: 'Gerlag' (G, e, r, l, a, g; the first letter is a large looped capital, G most likely), 'dansiek', 'biescamp' (b, i, e, s, c, a, m, p). The two date lines (Dinsdag 28. 29 en 30 November; Vrijdag primo december 2 to 6) share one paragraph and are given as one entry.",
+  "summary": "The list of men who left for Bengal ends with Benjamin Gerlag of Danzig and Abel Biescamp of Leiden; the ambassador again wants to go to Pegu with presents and is talked out of it. 28 November to 6 December 1741 nothing but growing rumours of war and unruly soldiers; on 7 December Smart leaves for Pegu, asked to obtain the release of the Candian priest and his servant."
+}

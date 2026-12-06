@@ -1,0 +1,2629 @@
+[
+ {
+  "id": "van-schaik",
+  "type": "person",
+  "name": "Cornelis van Schaik",
+  "forms": [
+   "Cornelis van schaik",
+   "C:s V:n Schaik",
+   "Capt:n",
+   "Schaik"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Of Utrecht, commander (gesaghebber) of the yacht Constantia and writer of the relation and journal. He signs the relation at Syriam on 28 October 1741, the report at Tegenapatnam on 16 February 1742 and the journal at Jaffna on 27 February 1742. Not found in the VOC personnel index.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "de-jong-pieter",
+  "type": "person",
+  "name": "Pieter de Jong",
+  "forms": [
+   "Pieter de Jong",
+   "P:r De Jong",
+   "P:r de Jong",
+   "De Jong:"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Of Rotterdam, second mate (onderstuurman) of the Constantia. He stayed with the commander throughout, went back up to Syriam with him on 24 January 1742 to fetch the ambassador, and signs the relation, the report and Smart's account.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "muller-marten",
+  "type": "person",
+  "name": "Marten Muller",
+  "forms": [
+   "marten muller",
+   "Marten muller",
+   "M:n Muller"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Second mate of the Constantia; he was sounding to starboard when the yacht struck. One of the four officers lodged in Smart's house at Syriam. The roll gives his home as “Luijk”, a doubtful reading.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "ronsdorff-barent-fredrik",
+  "type": "person",
+  "name": "Barent Fredrik Ronsdorff",
+  "forms": [
+   "barent fredrick ronsdorff",
+   "barent fredrick Rontdorff",
+   "B: F: Ronsdorff"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Surgeon of the Constantia, called “meester” in the journal and “onderm[eester]” in the roll. He signs the report of 16 February 1742 and Smart's account, and with the English doctor at Syriam treated the wounded servant of the Kandyan priest. The surname is read Rontdorff once.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "swaardveger-jan",
+  "type": "person",
+  "name": "Jan Swaardveger",
+  "forms": [
+   "Jan Swaardveeger",
+   "Jan swaardveger",
+   "Jan swaardweger"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Sailor of Kolberg who spoke English and sounded with the pilot's own line on the night of the wreck. He drifted ten days on the raft, saw 32 people die on it, and reached Martaban on 27 September 1741. He left Syriam for Bengal in an English ship on 27 November.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "loujes-jan",
+  "type": "person",
+  "name": "Jan Loujes",
+  "forms": [
+   "Loujes"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Quartermaster of the Constantia, drowned on 10 September 1741 when a cannon fell on the boat. The surname may be read Loijes.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "matthijsz-judocus",
+  "type": "person",
+  "name": "Judocus Matthijsz",
+  "forms": [
+   "Judocus Matthijsz",
+   "Judocus mattheijsz"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Carpenter of the Constantia, of Brussels, one of the 23 saved in the boat. He left Syriam for Bengal in an English ship on 27 November 1741. A Judocus Matthijsz was registered at Middelburg in 1739 in the VOC personnel index; not confirmed as the same man.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "van-putten-jacob",
+  "type": "person",
+  "name": "Jacob van Putten",
+  "forms": [
+   "Jacob van Putten",
+   "Jacob van putten"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Sailor of Utrecht. He left Syriam for Bengal in an English ship on 27 November 1741.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "gerlag-benjamin",
+  "type": "person",
+  "name": "Benjamin Gerlag",
+  "forms": [
+   "Benjamin Gerlag",
+   "benjamen gerlag",
+   "Benjamin"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Sailor of Danzig. He left Syriam for Bengal in an English ship on 27 November 1741.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "biescamp-abel",
+  "type": "person",
+  "name": "Abel Biescamp",
+  "forms": [
+   "Abel biescamp",
+   "abel biesCamp"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Sailor of Leiden. He left Syriam for Bengal in an English ship on 27 November 1741.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "govertsz-roelof",
+  "type": "person",
+  "name": "Roelof Govertsz",
+  "forms": [
+   "Roeloff govertse",
+   "Roelof govertsz"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Quartermaster, of Bergen. He left Syriam for Madras on 9 January 1742 in the English ship of Captain Thomas Brisker.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "van-campen-jan",
+  "type": "person",
+  "name": "Jan van Campen",
+  "forms": [
+   "Jan van Campen"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Sailor of Waspik. He left Syriam for Madras in an English ship on 9 January 1742.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "steen-jan",
+  "type": "person",
+  "name": "Jan Steen",
+  "forms": [
+   "Jan steen",
+   "Jan Steen"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Sailor of Deventer. He left Syriam for Madras in an English ship on 9 January 1742.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "cornelisz-dirck",
+  "type": "person",
+  "name": "Dirck Cornelisz",
+  "forms": [
+   "dirck Cornelisz"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Sailor of Nieuwerkerk. He left Syriam for Madras in an English ship on 9 January 1742.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "weijbeeck-hermanus",
+  "type": "person",
+  "name": "Hermanus Weijbeeck",
+  "forms": [
+   "hermanus Weijbeeck",
+   "hermanus weijbeeck"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Sailor of Amsterdam. He left Syriam for Madras in an English ship on 9 January 1742.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "schravelaar-jan",
+  "type": "person",
+  "name": "Jan Schravelaar",
+  "forms": [
+   "Jan schravelaar"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Sailor of Delft. He left Syriam for Madras in an English ship on 9 January 1742.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "visscher-johannes",
+  "type": "person",
+  "name": "Johannes Visscher",
+  "forms": [
+   "Johannes visscher"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Sailor of Schoonhoven. He left Syriam for Madras in an English ship on 9 January 1742.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "van-loenen-jan",
+  "type": "person",
+  "name": "Jan van Loenen",
+  "forms": [
+   "Jan van Loenen",
+   "van Loenen"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Young sailor of Colombo, the only one of the crew left with the officers after 9 January 1742. He went to Pegu with the ambassador on 28 December 1741 to interpret Sinhalese, and came away with the officers in the Broxbournbury.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "hutton-john",
+  "type": "person",
+  "name": "John Hutton",
+  "forms": [
+   "Capt:n John hutton",
+   "Engels Loos",
+   "Englesch Loos"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The English pilot, who was trading at Martaban and came on board on 7 September 1741, agreeing to take the yacht into the Syriam river for 100 rupees. He was saved in the boat with his servant. The journal never names him; the attestation of 10 January 1742 by Smart, Collings and Fernandes clears him of blame for the wreck. Probably the Mr Hutton who was writing to Smart from Pegu in 1742.",
+  "sources": [
+   "<i>Records of Fort St George: Letters from Fort St George 1742–43</i> (1932), no. 60"
+  ],
+  "checked": false
+ },
+ {
+  "id": "smart-jonathan",
+  "type": "person",
+  "name": "Jonathan Smart",
+  "forms": [
+   "Jonatam Smart",
+   "Jona:t: Smart",
+   "heer Smart",
+   "heer smart",
+   "smart"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Madras free merchant and East India Company resident at Syriam, in charge of the factory there from the 1730s until it was burned in 1743. He housed and clothed the survivors, wrote to the king for them, advanced 1,200 ticals for the envoy's presents and passage, and carried them to the Coromandel coast in his own ship. The manuscript writes Jonatam.",
+  "sources": [
+   "Hall, <i>Early English Intercourse with Burma (1587–1743)</i> (1928), pp. 232–240",
+   "<i>Records of Fort St George: Diary and Consultation Book of 1742</i> (1931)"
+  ],
+  "checked": true
+ },
+ {
+  "id": "collings-michael",
+  "type": "person",
+  "name": "Michael Collings",
+  "forms": [
+   "mich:le Collings"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Master of Smart's ship Broxbournbury, and the unnamed captain who went down the river with the party on 22 January 1742. He was in the English factory when the Mon forces took Syriam in December 1740, and signs the attestation for the pilot.",
+  "sources": [
+   "Hall, <i>Early English Intercourse with Burma (1587–1743)</i> (1928), p. 232",
+   "<i>Records of Fort St George: Diary and Consultation Book of 1742</i> (1931)"
+  ],
+  "checked": true
+ },
+ {
+  "id": "fernandes-jono",
+  "type": "person",
+  "name": "Jono Fernandes",
+  "forms": [
+   "Jono fernandes"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Third signatory of the attestation for the pilot, Syriam, 10 January 1742. Presumably one of the Portuguese residents of Syriam. Not identified.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "white-le-blanc-john",
+  "type": "person",
+  "name": "John White Le Blanc",
+  "forms": [
+   "John White Le Blanc",
+   "J: white Le blan"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Factor of the Moorish vessel Fettuchand, who put the English attestation into French. Not identified.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "le-camus",
+  "type": "person",
+  "name": "R. Le Camus",
+  "forms": [
+   "R:s LeCamus"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Translated the attestation from French into Dutch at Colombo on 17 March 1742. Not identified.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "vermont-steven",
+  "type": "person",
+  "name": "Steven Vermont",
+  "forms": [
+   "steven vermont",
+   "steeven vermondt",
+   "Vermondt"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Junior merchant (onderkoopman) and VOC chief of Porto Novo. He received the survivors at Fort St David on 9 February 1742, found the ambassador a house, paid Smart's bill before the order from Nagapattinam came, and took in the journal, relation, report and roll.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "sichterman-jan-albert",
+  "type": "person",
+  "name": "Jan Albert Sichterman",
+  "forms": [
+   "Sicterman"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Director of the VOC in Bengal, 1734–1744. The commander wrote to him from Syriam on 24 October 1741, by a two-masted brigantine, to report the loss of the yacht.",
+  "sources": [
+   "Wikipedia, “Jan Albert Sichterman”",
+   "https://www.wikidata.org/wiki/Q1322066"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q1322066"
+ },
+ {
+  "id": "brisker-thomas",
+  "type": "person",
+  "name": "Thomas Brisker",
+  "forms": [
+   "thomas brisker"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Captain of the English ship, name unknown to the writer, in which seven of the crew left Syriam for Madras on 9 January 1742. The surname is a doubtful reading. Not identified.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "doranegama-muhandiram",
+  "type": "person",
+  "name": "Doranegama Muhandiram (Doranāgama Rāla)",
+  "forms": [
+   "eerste sendeling",
+   "eersten sendeling",
+   "Candiase gesant",
+   "gesant van Candi",
+   "Candiase ambass:",
+   "ambassadeur",
+   "ambass:r",
+   "ambassr:",
+   "ambassr.",
+   "gesant"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "First envoy of the king of Kandy, sent to Pegu for Buddhist monks. The manuscript never names him; the Governor-General's letter of 5 December 1742 calls him Dornegamme Mohandiram. He went up to Pegu on 28 December 1741 and came back with a royal letter, return presents and a promise of monks for the next year. He died at Batavia on the second mission of 1747.",
+  "sources": [
+   "<i>Generale Missiven van Gouverneurs-Generaal en Raden aan Heren XVII</i>, vol. X (1737–1743), p. 897",
+   "Lehrer, “Dangerous Friendships in Eighteenth-Century Buddhist Laṅkā and Siam”, <i>Itinerario</i> 46 (2022), p. 406"
+  ],
+  "checked": true
+ },
+ {
+  "id": "second-envoy",
+  "type": "person",
+  "name": "The second Kandyan envoy",
+  "forms": [
+   "2 sendeling",
+   "2e. sendeling",
+   "2.de ambassadeu"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The second of the two ambassadors of the king of Kandy saved in the boat. He fell sick at Martaban, was carried aboard the boat to Syriam, died there on 29 October 1741 and was cremated by the Malabars at the first envoy's request. Not named in the manuscript or in the sources consulted.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "kandyan-priest",
+  "type": "person",
+  "name": "The Kandyan priest",
+  "forms": [
+   "Candiase Priester",
+   "Candias priester"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "A Buddhist priest of the envoys' retinue who went ashore with his servant on 7 September 1741 and travelled overland to Pegu. Both were wounded with a lance on the way and held by the king until the envoy fetched them in January 1742. Perhaps the “Sāmaṇera of Vaṭavana” who, in the Saṅgharāja Sādhucariyāva, got ashore and was robbed and beaten.",
+  "sources": [
+   "Lehrer, “Dangerous Friendships in Eighteenth-Century Buddhist Laṅkā and Siam”, <i>Itinerario</i> 46 (2022), p. 406"
+  ],
+  "checked": false
+ },
+ {
+  "id": "smim-htaw",
+  "type": "person",
+  "name": "Smim Htaw Buddhaketi, king of Pegu",
+  "forms": [
+   "Peguse koning",
+   "peguse koning",
+   "peguse vorst",
+   "koning tot pegu",
+   "koning op Pegu"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "King of the restored Mon kingdom of Pegu, raised to the throne in December 1740; “Sementho” in the Madras records. Smart calls him a rebel and a set-up prince and says he has no say over the monks. He received the Kandyan envoy, allowed monks to go, and when they declined gave a letter and presents for the king of Kandy.",
+  "sources": [
+   "Hall, <i>Early English Intercourse with Burma (1587–1743)</i> (1928), p. 233",
+   "Wikipedia, “Smim Htaw Buddhaketi”",
+   "https://www.wikidata.org/wiki/Q7544786"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q7544786"
+ },
+ {
+  "id": "vijaya-rajasinha",
+  "type": "person",
+  "name": "Śrī Vijaya Rājasiṃha, king of Kandy",
+  "forms": [
+   "Koning, Van Candia",
+   "koning van Candia",
+   "Candiase vorst",
+   "vorst, van Candia",
+   "vorst in Candia"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "King of Kandy, 1739–1747, who sent the envoys to find monks able to restore higher ordination. The council at Martaban said it knew neither this king nor the land of Candia or Ceylon.",
+  "sources": [
+   "<i>Generale Missiven van Gouverneurs-Generaal en Raden aan Heren XVII</i>, vol. X (1737–1743), p. 770",
+   "Lehrer, “Dangerous Friendships in Eighteenth-Century Buddhist Laṅkā and Siam”, <i>Itinerario</i> 46 (2022), p. 406",
+   "https://www.wikidata.org/wiki/Q7586336"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q7586336"
+ },
+ {
+  "id": "mahadhammaraza-dipadi",
+  "type": "person",
+  "name": "Mahadhammaraza Dipadi, king of Ava",
+  "forms": [
+   "koning van ava"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "King of Ava, 1733–1752, the “former king” whose governors held Pegu and Syriam until the rising of 1740. Smart said that under him the envoy would have had no chance of obtaining monks. Troops went up through Syriam in December 1741 to make war on him.",
+  "sources": [
+   "Wikipedia, “Mahadhammaraza Dipadi”",
+   "https://www.wikidata.org/wiki/Q3056671"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q3056671"
+ },
+ {
+  "id": "batavia",
+  "type": "place",
+  "name": "Batavia",
+  "forms": [
+   "Batavia",
+   "batavias",
+   "batavia"
+  ],
+  "modern": "Jakarta, Indonesia",
+  "lat": -6.13,
+  "lon": 106.81,
+  "approx": false,
+  "note": "Seat of the VOC High Government. The Constantia sailed from Batavia roads on 9 June 1741 with the Kandyan envoys, 2,000 rixdollars and an instruction. The council at Martaban asked the commander why the Dutch had killed the Chinese there.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "malacca",
+  "type": "place",
+  "name": "Malacca",
+  "forms": [
+   "Malacca",
+   "malacca"
+  ],
+  "modern": "Melaka, Malaysia",
+  "lat": 2.19,
+  "lon": 102.25,
+  "approx": false,
+  "note": "The yacht lay here from 19 June to 6 July 1741. The commander engaged a Peguan free man here as servant and interpreter, and the free burgher's sloop took on a Portuguese mate to pilot her into the Syriam river.",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q61089"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q61089"
+ },
+ {
+  "id": "pulau-weh",
+  "type": "place",
+  "name": "P:o waij",
+  "forms": [
+   "P:o waij"
+  ],
+  "modern": "Pulau Weh, Aceh, Indonesia",
+  "lat": 5.84,
+  "lon": 95.31,
+  "approx": false,
+  "note": "Island off the north end of Sumatra, sighted some days after leaving Malacca, when the storm from the west-north-west began.",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q1048813"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q1048813"
+ },
+ {
+  "id": "gulf-of-martaban",
+  "type": "place",
+  "name": "bogt van Pegu",
+  "forms": [
+   "bogt van Pegu"
+  ],
+  "modern": "Gulf of Martaban, Myanmar",
+  "lat": 16.3,
+  "lon": 96.87,
+  "approx": true,
+  "note": "The bight of Pegu, in which the yacht was lost before Martaban. The pilot worked by the lead and not by marks on the land.",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q138708"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q138708"
+ },
+ {
+  "id": "martaban-shoals",
+  "type": "place",
+  "name": "de martabans",
+  "forms": [
+   "martabans"
+  ],
+  "modern": "shoals of the Gulf of Martaban, Myanmar",
+  "lat": 16.4,
+  "lon": 97.0,
+  "approx": true,
+  "note": "The shoals on which the yacht was lost on 10 September 1741, called in the attestation a terror to all seamen. The Governor-General's letter puts the wreck between Martaban and “Timcacq”, 8 Dutch miles off the nearest shore. The position given is a rough estimate from the courses and soundings in the relation.",
+  "sources": [
+   "<i>Generale Missiven van Gouverneurs-Generaal en Raden aan Heren XVII</i>, vol. X (1737–1743), p. 841"
+  ],
+  "checked": true
+ },
+ {
+  "id": "martaban",
+  "type": "place",
+  "name": "Martivaan",
+  "forms": [
+   "martivaan"
+  ],
+  "modern": "Mottama, Mon State, Myanmar",
+  "lat": 16.53,
+  "lon": 97.6,
+  "approx": false,
+  "note": "Town at the mouth of the Salween, seat of a prince and council. The yacht anchored off this coast on 7 September 1741. The survivors reached the town on 22 September, were questioned in open assembly, lodged with the Malabars, and left by boat for Syriam on 16 October.",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q1950091"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q1950091"
+ },
+ {
+  "id": "cotto",
+  "type": "place",
+  "name": "Cotto",
+  "forms": [
+   "Cotto"
+  ],
+  "modern": "",
+  "lat": 16.75,
+  "lon": 97.3,
+  "approx": true,
+  "note": "Village on a small river half a mile from the beach, where the people took the survivors on 11 September 1741 and the headman seized their guns and boat. Not identified. The relation's courses and the high land seen to the north-east put the landing on the coast between the Sittang and Salween mouths; the position given is no closer than that.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "tanjancon",
+  "type": "place",
+  "name": "tanJanCon",
+  "forms": [
+   "JanCon"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Village reached at midday on 14 September 1741 after wading more than half the way from Cotto; its headman went on with the party to Martaban. The name is divided at a line end. Not identified.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "bonnapatnam",
+  "type": "place",
+  "name": "bonnapatnam",
+  "forms": [
+   "onnapatnam"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Village reached by boat on the evening of 14 September 1741, where the survivors were quartered on the inhabitants. The first letter is doubtful: one reading has b, the other C. Not identified.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "marracpoe",
+  "type": "place",
+  "name": "Marracpoe",
+  "forms": [
+   "Marracpoe"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Village up the river, reached on 15 September 1741; the party stayed two nights in a monastery while boats were made ready. The sixth letter may be k. Not identified.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "quos",
+  "type": "place",
+  "name": "quos",
+  "forms": [
+   "quos"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Village reached by boat on the evening of 17 September 1741. Not identified.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "moedon",
+  "type": "place",
+  "name": "moedon",
+  "forms": [
+   "moedon"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Village reached by river on 18 September 1741; from here the party went on foot. The name resembles Mudon, south of Moulmein, but the journal has the party walk from here to Martaban in three and a half days without crossing the Salween, which does not suit that town. Not identified.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "timcaijq",
+  "type": "place",
+  "name": "timcaijq",
+  "forms": [
+   "timcaijq"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Place reached on foot at midday on 19 September 1741, through mud, water up to the neck and over rocks. Probably the “Timcacq” of the Governor-General's letter, which puts the wreck between it and Martaban. The second reading has tincaijq. Perhaps Zingyaik, a town at the foot of the hills between Thaton and Martaban, on the likeness of the name alone. Not identified.",
+  "sources": [
+   "<i>Generale Missiven van Gouverneurs-Generaal en Raden aan Heren XVII</i>, vol. X (1737–1743), p. 841"
+  ],
+  "checked": false
+ },
+ {
+  "id": "tincouw",
+  "type": "place",
+  "name": "tincouw",
+  "forms": [
+   "tincouw"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Village reached on foot on 20 September 1741, where the party lodged with a priest. The reading is doubtful; the machine transcription has lincouw. Not identified.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "matree",
+  "type": "place",
+  "name": "matree",
+  "forms": [
+   "matree"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Village a morning's walk from Martaban, reached on 21 September 1741. Not identified.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "syriam",
+  "type": "place",
+  "name": "Siriam",
+  "forms": [
+   "Siriamse",
+   "Siriam",
+   "siriam",
+   "sirian",
+   "seriam",
+   "Sijriam"
+  ],
+  "modern": "Thanlyin, Yangon Region, Myanmar",
+  "lat": 16.77,
+  "lon": 96.25,
+  "approx": false,
+  "note": "The port of Pegu, with the English factory and a prince and council of its own. The survivors arrived on 20 October 1741 and lived under the protection of the English resident until the night of 22 January 1742.",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q2734515"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q2734515"
+ },
+ {
+  "id": "syriam-river",
+  "type": "place",
+  "name": "Siriamse revier",
+  "forms": [
+   "revier van"
+  ],
+  "modern": "Yangon River below Thanlyin, Myanmar",
+  "lat": 16.5,
+  "lon": 96.3,
+  "approx": true,
+  "note": "The pilot agreed to bring the yacht into this river. In January 1742 the Broxbournbury lay about 6 miles below the English factory; the party reached her by boat on the night of 22 January and she got to sea on the evening of the 25th. The position given is approximate.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "pegu",
+  "type": "place",
+  "name": "Pegu",
+  "forms": [
+   "Pegu",
+   "pegu"
+  ],
+  "modern": "Bago, Myanmar",
+  "lat": 17.34,
+  "lon": 96.5,
+  "approx": false,
+  "note": "The king's seat, about two days' journey from Syriam, and the name of the country. The Kandyan priest reached it overland; Smart was there from 7 to 20 December 1741 and the envoy from 28 December to 13 January. The Dutch officers avoided being sent there.",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q800122"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q800122"
+ },
+ {
+  "id": "ava",
+  "type": "place",
+  "name": "Ava",
+  "forms": [
+   "ava"
+  ],
+  "modern": "Inwa, Mandalay Region, Myanmar",
+  "lat": 21.86,
+  "lon": 95.99,
+  "approx": false,
+  "note": "The Burmese capital. Troops passed through Syriam daily in December 1741 on their way to make war on Ava.",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q2199759"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q2199759"
+ },
+ {
+  "id": "bengal",
+  "type": "place",
+  "name": "Bengaalen",
+  "forms": [
+   "bengaalen",
+   "bengalen"
+  ],
+  "modern": "Bengal; the VOC directorate at Hugli-Chinsura, West Bengal, India",
+  "lat": 22.9,
+  "lon": 88.39,
+  "approx": true,
+  "note": "A brigantine left Syriam for Bengal on 24 October 1741 with the commander's letter to Director Sichterman, and an English ship on 27 November with a letter to the government there and five of the crew.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "coromandel-coast",
+  "type": "place",
+  "name": "Cust Cormandel",
+  "forms": [
+   "Cust Cormandel",
+   "Custcormandel",
+   "Cormandel"
+  ],
+  "modern": "Coromandel Coast, India",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The east coast of southern India, where the VOC government sat at Nagapattinam. The Broxbournbury sighted it south of Madras on 7 February 1742.",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q182561"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q182561"
+ },
+ {
+  "id": "ceylon",
+  "type": "place",
+  "name": "Seijlon",
+  "forms": [
+   "Seijlon",
+   "seijlon",
+   "Ceijlon"
+  ],
+  "modern": "Sri Lanka",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The island, under the VOC government at Colombo, to which the yacht belonged and to which the envoy was to be returned.",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q854"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q854"
+ },
+ {
+  "id": "kandy",
+  "type": "place",
+  "name": "Candia",
+  "forms": [
+   "Candia"
+  ],
+  "modern": "Kandy, Sri Lanka",
+  "lat": 7.29,
+  "lon": 80.64,
+  "approx": false,
+  "note": "The kingdom and its capital in the interior of Ceylon, whose king sent the envoys.",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q203197"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q203197"
+ },
+ {
+  "id": "madras",
+  "type": "place",
+  "name": "Madraspatnam",
+  "forms": [
+   "madraspatnam",
+   "madraspat",
+   "madraspm:",
+   "madras"
+  ],
+  "modern": "Chennai (Fort St George), Tamil Nadu, India",
+  "lat": 13.08,
+  "lon": 80.28,
+  "approx": false,
+  "note": "The English settlement for which the Broxbournbury was bound. Seven of the crew left Syriam for it on 9 January 1742. The ship fell to the south of it and put into Fort St David; Smart went on to Madras on 12 February, and the envoy's three Malabar servants belonged there.",
+  "sources": [
+   "<i>Records of Fort St George: Diary and Consultation Book of 1742</i> (1931)",
+   "https://www.wikidata.org/wiki/Q1352"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q1352"
+ },
+ {
+  "id": "tegenapatnam",
+  "type": "place",
+  "name": "Tegenapatnam",
+  "forms": [
+   "fort St: davidt",
+   "tegenpatnam",
+   "teegenpatnam"
+  ],
+  "modern": "Fort St David and Devanampattinam, Cuddalore, Tamil Nadu, India",
+  "lat": 11.74,
+  "lon": 79.78,
+  "approx": false,
+  "note": "The English Fort St David and the adjoining town, where the Broxbournbury arrived on 9 February 1742 and the party landed by surf boat. The chief of Porto Novo met them here; the report and roll are dated from Tegenapatnam, and they sailed from here for Jaffna on the night of 22 February.",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q3523725"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q3523725"
+ },
+ {
+  "id": "porto-novo",
+  "type": "place",
+  "name": "Porto Novo",
+  "forms": [
+   "portonovos",
+   "portenooves"
+  ],
+  "modern": "Parangipettai, Tamil Nadu, India",
+  "lat": 11.49,
+  "lon": 79.76,
+  "approx": false,
+  "note": "VOC lodge south of Cuddalore. Its chief, Steven Vermont, dealt with the survivors at Tegenapatnam; the journal does not say that they went to Porto Novo itself.",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q2542786"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q2542786"
+ },
+ {
+  "id": "pulicat",
+  "type": "place",
+  "name": "Palliacatta",
+  "forms": [
+   "palliacat"
+  ],
+  "modern": "Pulicat (Pazhaverkadu), Tamil Nadu, India",
+  "lat": 13.42,
+  "lon": 80.32,
+  "approx": false,
+  "note": "VOC fort north of Madras. The bill for the money borrowed from Smart was drawn on its chief, as that suited the holder best.",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q2117793"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q2117793"
+ },
+ {
+  "id": "nagapattinam",
+  "type": "place",
+  "name": "Nagapatnam",
+  "forms": [
+   "nagepatnam",
+   "nagapatnam",
+   "nagapatn:"
+  ],
+  "modern": "Nagapattinam, Tamil Nadu, India",
+  "lat": 10.77,
+  "lon": 79.83,
+  "approx": false,
+  "note": "Seat of the VOC government of Coromandel. The commander wrote to it from Syriam by a French ship on 18 December 1741; Vermont waited for its orders, and it sent the sloop that carried the envoy to Jaffna.",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q695585"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q695585"
+ },
+ {
+  "id": "pondicherry",
+  "type": "place",
+  "name": "Poele Cherien",
+  "forms": [
+   "Poele",
+   "Cherien"
+  ],
+  "modern": "Puducherry (Pondicherry), India",
+  "lat": 11.93,
+  "lon": 79.83,
+  "approx": false,
+  "note": "Destination of the French ship that left Syriam on 18 December 1741 with the commander's letter for Nagapattinam. The name is divided at a line end and its second part is doubtful; taken as Poedechery, the Dutch form of Pondicherry. A French ship, the Bon Voyage, reached Madras from Syriam on 28 December on her way to Pondicherry.",
+  "sources": [
+   "Hall, <i>Early English Intercourse with Burma (1587–1743)</i> (1928), p. 238",
+   "https://www.wikidata.org/wiki/Q639421"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q639421"
+ },
+ {
+  "id": "jaffna",
+  "type": "place",
+  "name": "Jaffenapatnam",
+  "forms": [
+   "Jaffenapatnam",
+   "Jaffenapa",
+   "Jaffanap:"
+  ],
+  "modern": "Jaffna, Sri Lanka",
+  "lat": 9.66,
+  "lon": 80.02,
+  "approx": false,
+  "note": "VOC town in the north of Ceylon. The sloop landed the envoy and the officers here on 26 February 1742, and the journal is signed here the next day.",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q215277"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q215277"
+ },
+ {
+  "id": "colombo",
+  "type": "place",
+  "name": "Colombo",
+  "forms": [
+   "Colombo"
+  ],
+  "modern": "Colombo, Sri Lanka",
+  "lat": 6.93,
+  "lon": 79.86,
+  "approx": false,
+  "note": "Seat of the VOC government of Ceylon. The envoy insisted the officers stay with him as far as Colombo; the attestation was translated there on 17 March 1742, and these copies were made there.",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q35381"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q35381"
+ },
+ {
+  "id": "brussels",
+  "type": "place",
+  "name": "Brussel",
+  "forms": [
+   "brussel"
+  ],
+  "modern": "Brussels, Belgium",
+  "lat": 50.85,
+  "lon": 4.35,
+  "approx": false,
+  "note": "Home of the carpenter Judocus Matthijsz.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "kolberg",
+  "type": "place",
+  "name": "Colbergen",
+  "forms": [
+   "Colbergen"
+  ],
+  "modern": "Kołobrzeg (Kolberg), Poland",
+  "lat": 54.18,
+  "lon": 15.58,
+  "approx": false,
+  "note": "Home of the sailor Jan Swaardveger.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "utrecht",
+  "type": "place",
+  "name": "Uitregt",
+  "forms": [
+   "uitregt"
+  ],
+  "modern": "Utrecht, Netherlands",
+  "lat": 52.09,
+  "lon": 5.12,
+  "approx": false,
+  "note": "Home of the commander Cornelis van Schaik and of the sailor Jacob van Putten.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "danzig",
+  "type": "place",
+  "name": "Dansiek",
+  "forms": [
+   "dansiek",
+   "Dansick"
+  ],
+  "modern": "Gdańsk (Danzig), Poland",
+  "lat": 54.35,
+  "lon": 18.65,
+  "approx": false,
+  "note": "Home of the sailor Benjamin Gerlag.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "leiden",
+  "type": "place",
+  "name": "Leijden",
+  "forms": [
+   "Leijden"
+  ],
+  "modern": "Leiden, Netherlands",
+  "lat": 52.16,
+  "lon": 4.49,
+  "approx": false,
+  "note": "Home of the sailor Abel Biescamp.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "bergen",
+  "type": "place",
+  "name": "Bergen",
+  "forms": [
+   "van bergen"
+  ],
+  "modern": "probably Bergen, Norway",
+  "lat": 60.39,
+  "lon": 5.32,
+  "approx": true,
+  "note": "Home of the quartermaster Roelof Govertsz. Probably Bergen in Norway, a common origin of VOC seamen; Bergen op Zoom and Mons (Bergen in Hainaut) are also possible.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "waspik",
+  "type": "place",
+  "name": "Waspiek",
+  "forms": [
+   "Waspiek",
+   "waijpick"
+  ],
+  "modern": "Waspik, North Brabant, Netherlands",
+  "lat": 51.69,
+  "lon": 4.94,
+  "approx": false,
+  "note": "Home of the sailor Jan van Campen. The roll's spelling is doubtful.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "deventer",
+  "type": "place",
+  "name": "Deventer",
+  "forms": [
+   "deventer"
+  ],
+  "modern": "Deventer, Netherlands",
+  "lat": 52.25,
+  "lon": 6.16,
+  "approx": false,
+  "note": "Home of the sailor Jan Steen.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "nieuwerkerk",
+  "type": "place",
+  "name": "Nieuwerkerk",
+  "forms": [
+   "nieuwerkerk"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Home of the sailor Dirck Cornelisz. Several Dutch villages have this name; which one is meant is not known.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "amsterdam",
+  "type": "place",
+  "name": "Amsterdam",
+  "forms": [
+   "amsterdam"
+  ],
+  "modern": "Amsterdam, Netherlands",
+  "lat": 52.37,
+  "lon": 4.9,
+  "approx": false,
+  "note": "Home of the sailor Hermanus Weijbeeck.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "delft",
+  "type": "place",
+  "name": "Delft",
+  "forms": [
+   "Delft",
+   "delft"
+  ],
+  "modern": "Delft, Netherlands",
+  "lat": 52.01,
+  "lon": 4.36,
+  "approx": false,
+  "note": "Home of the sailor Jan Schravelaar.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "schoonhoven",
+  "type": "place",
+  "name": "Schoonouwen",
+  "forms": [
+   "schoonouwen"
+  ],
+  "modern": "Schoonhoven, Netherlands",
+  "lat": 51.95,
+  "lon": 4.85,
+  "approx": false,
+  "note": "Home of the sailor Johannes Visscher.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "rotterdam",
+  "type": "place",
+  "name": "Rotterdam",
+  "forms": [
+   "Rotterd:"
+  ],
+  "modern": "Rotterdam, Netherlands",
+  "lat": 51.92,
+  "lon": 4.48,
+  "approx": false,
+  "note": "Home of the second mate Pieter de Jong.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "luijk",
+  "type": "place",
+  "name": "Luijk",
+  "forms": [
+   "Luijk"
+  ],
+  "modern": "perhaps Liège (Luik), Belgium",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Home of the second mate Marten Muller in the roll. The reading is doubtful; if right, perhaps Liège.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "ridderhoede",
+  "type": "place",
+  "name": "ridderhoede",
+  "forms": [
+   "ridderhoede"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Home of the surgeon Barent Fredrik Ronsdorff in the roll. The reading is doubtful. Not identified.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "constantia",
+  "type": "ship",
+  "name": "Constantia",
+  "forms": [
+   "Constantia"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Yacht of the VOC's Ceylon establishment, in service from before 1724; 88 by 24 Dutch feet. She left Batavia for Pegu by Malacca in June 1741 with the Kandyan envoys and was lost on the Martaban shoals on 10 September 1741.",
+  "sources": [
+   "De VOCsite, “Constantia (1724)”, https://www.vocsite.nl/schepen/12581/",
+   "<i>Generale Missiven van Gouverneurs-Generaal en Raden aan Heren XVII</i>, vol. X (1737–1743), p. 841"
+  ],
+  "checked": true
+ },
+ {
+  "id": "broxbournbury",
+  "type": "ship",
+  "name": "Broxbournbury",
+  "forms": [
+   "brax bourn berrij",
+   "brax bournberrij",
+   "berrij"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Jonathan Smart's own ship, built at Pegu, master Michael Collings. She carried the envoy and the Dutch officers from Syriam, sailing on 25 January 1742, for 600 ticals for the cabin and a galley, and put into Fort St David on 9 February. At Madras the East India Company bought her in March 1742 and renamed her Sumatra. The manuscript writes “brax bourn berrij”.",
+  "sources": [
+   "<i>Records of Fort St George: Diary and Consultation Book of 1742</i> (1931)"
+  ],
+  "checked": true
+ },
+ {
+  "id": "noodlot",
+  "type": "ship",
+  "name": "Noodlot",
+  "forms": [
+   "lott"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "VOC sloop sent from Nagapattinam, which arrived at Tegenapatnam on 19 February 1742 and carried the envoy and the officers to Jaffna. The name is divided at a line end with a letter lost in the gutter.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "fettuchand",
+  "type": "ship",
+  "name": "Fettuchand",
+  "forms": [
+   "fettuchand"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "A small Moorish ship whose factor, John White Le Blanc, translated the attestation into French. The first letters are doubtful. Not identified.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "chaijloep",
+  "type": "ship",
+  "name": "Chaijloep",
+  "forms": [
+   "Chaijloepen",
+   "Chaijloep",
+   "Craijloepen"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Sloop (chaloep). A free burgher's sloop bound for Pegu sailed from Batavia under the yacht's flag and was driven ashore about twenty days before the wreck; her Portuguese mate reached Syriam. Two one-masted sloops, a Portuguese's and a Chinese's, lay at Syriam in December 1741.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "bregentijn",
+  "type": "ship",
+  "name": "bregentijn",
+  "forms": [
+   "bregentijn",
+   "bregentyn"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Brigantine. A two-masted brigantine left Syriam for Bengal on 24 October 1741 with the commander's letter to Sichterman; an English one left in late December.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "tonij",
+  "type": "ship",
+  "name": "tonij",
+  "forms": [
+   "tonijs",
+   "thonij"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Small boat, from Tamil tōṇi (dhoni). The writer uses it for the river boats of the villagers and for the envoy's boat at Syriam.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "seleng",
+  "type": "ship",
+  "name": "seleng",
+  "forms": [
+   "seleng"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The boat in which the party landed at Fort St David; presumably the masula surf boat of the Coromandel coast, Dutch chialeng or chelinge. The first letter may be f.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "vlodt",
+  "type": "ship",
+  "name": "vlodt",
+  "forms": [
+   "'t vlodt",
+   "een vlodt"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The raft made of the topmast, a yard and planks on 10 September 1741. Thirty-seven people went on it; Jan Swaardveger, the one known survivor, saw 32 of them die.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "sinhalese",
+  "type": "people",
+  "name": "Chinguleesen",
+  "forms": [
+   "Chinguleesen",
+   "Chinguleese",
+   "seijlonnee",
+   "seijlonse"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Sinhalese: the envoys and their retinue, four Ceylonese sailors and an interpreter. Twenty-one of the retinue stayed on the wreck and seven went on the raft.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "kandyans",
+  "type": "people",
+  "name": "Candianen",
+  "forms": [
+   "Candianen"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The people of the king of Kandy's embassy.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "moors",
+  "type": "people",
+  "name": "mooren",
+  "forms": [
+   "mooren",
+   "moorsch",
+   "moorse",
+   "moors",
+   "een moor"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Muslims, here Indian Muslim seamen and shipowners: thirteen of the yacht's crew, the pilot's servant, Smart's servant, and the owner of the ship being built at Syriam.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "malabars",
+  "type": "people",
+  "name": "mallebaaren",
+  "forms": [
+   "mallebaaren",
+   "mallebaarse",
+   "mallebaare",
+   "mallebaar",
+   "mallabaars"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "South Indians, mostly Tamils, living as traders at Martaban and Syriam. They lodged the survivors at Martaban, were asked to stand surety for them, cremated the second envoy, and one who usually went to court for Smart accompanied the envoy to Pegu.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "peguers",
+  "type": "people",
+  "name": "peguneesen",
+  "forms": [
+   "peguneese",
+   "pegunees",
+   "Pegunees"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "People of Pegu, that is Mons. A Peguan free man engaged at Malacca served as the party's interpreter.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "chinese",
+  "type": "people",
+  "name": "Chineesen",
+  "forms": [
+   "Chineesen",
+   "chineesen",
+   "een Chinees"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The council at Martaban had heard that the Dutch had murdered all the Chinese at Batavia, the massacre of October 1740. A Chinese owned one of the sloops at Syriam.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "hollanders",
+  "type": "people",
+  "name": "hollanders",
+  "forms": [
+   "hollanders",
+   "hollanse"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The Dutch. Rumour at Martaban had eight large Dutch ships coming to Pegu.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "english",
+  "type": "people",
+  "name": "Engelsen",
+  "forms": [
+   "Englischen",
+   "Englische",
+   "Englisch",
+   "Englesch",
+   "Engelsche",
+   "Engelse",
+   "Engels",
+   "Engles"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The English had a factory and resident at Syriam; English ships carried off twelve of the crew and then the officers. Some shipwrecked Englishmen had been held about four years by the former government and released for 5,000 or 6,000 rupees.",
+  "sources": [
+   "Hall, <i>Early English Intercourse with Burma (1587–1743)</i> (1928), pp. 232–240"
+  ],
+  "checked": false
+ },
+ {
+  "id": "french",
+  "type": "people",
+  "name": "Fransen",
+  "forms": [
+   "fransch",
+   "frans"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "French ships left Syriam on 18 December 1741 and later that month. The attestation was put into French before it was put into Dutch.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "portuguese",
+  "type": "people",
+  "name": "Portugeesen",
+  "forms": [
+   "portugeesen",
+   "portugees"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "A Portuguese mate piloted the free burgher's sloop; a Portuguese owned a sloop at Syriam.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "europeans",
+  "type": "people",
+  "name": "Europeesen",
+  "forms": [
+   "Europeesen",
+   "Europeese",
+   "Europese"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Twelve Europeans went on the raft. In November 1741 it was rumoured at Syriam that the Peguers meant to kill all Europeans and other foreigners.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "christians",
+  "type": "people",
+  "name": "Christenen",
+  "forms": [
+   "Christe"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Some Christian passengers went down to the Broxbournbury with Smart on 22 January 1742.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "swarte",
+  "type": "people",
+  "name": "swarte",
+  "forms": [
+   "swarte"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Black people, the writer's word for Asians: his drowned slave boy, and the crew of the envoy's boat.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "prins",
+  "type": "word",
+  "name": "prins",
+  "forms": [
+   "prins",
+   "Prins"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The governor of a town: first the prince of Martaban, who sat with his council in public, kept the commander's gun and released the party for 30 rupees; from 20 October 1741 the prince of Syriam. The Burmese title for such a governor is myowun.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "gouverneurs",
+  "type": "word",
+  "name": "gouverneurs",
+  "forms": [
+   "gouvneurs"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Four governors at Martaban, each of whom had to be won over before the party was released, and four at the court of Pegu, each owed a present. The king's letter to Smart of December 1740 names three such “great governours and generals”, with the Mon title binnya.",
+  "sources": [
+   "Hall, <i>Early English Intercourse with Burma (1587–1743)</i> (1928), pp. 234–235"
+  ],
+  "checked": false
+ },
+ {
+  "id": "raaden",
+  "type": "word",
+  "name": "raaden",
+  "forms": [
+   "raaden",
+   "raadspersoonen"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The councillors who sat with the prince at Martaban and at Syriam. Two went with the sailors to look for the wreck; one escorted the party to Syriam.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "secretaris",
+  "type": "word",
+  "name": "schrijvers off secretaris",
+  "forms": [
+   "secretaris",
+   "schrijvers",
+   "secret:"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The four chief clerks of the council at Martaban. The first of them took the commander's hat and later spoke for the party.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "opperhooft",
+  "type": "word",
+  "name": "opperhooft",
+  "forms": [
+   "opperhooft",
+   "opperhoofd",
+   "opperhoofde",
+   "opperh:t",
+   "opperh:"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Chief: the headmen of the villages, and the VOC chiefs of Porto Novo and Pulicat.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "gesaghebber",
+  "type": "word",
+  "name": "gesaghebber",
+  "forms": [
+   "saghebber",
+   "gesaghebbe"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Commander of a small Company vessel, below the rank of skipper: Cornelis van Schaik.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "ondercoopman",
+  "type": "word",
+  "name": "onderCoopman",
+  "forms": [
+   "onderCoopman"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Junior merchant, the Company rank of Steven Vermont.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "resident",
+  "type": "word",
+  "name": "resident",
+  "forms": [
+   "resident",
+   "Resident"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The English resident at Syriam, Jonathan Smart, called in the account “free merchant and English resident”.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "directeur",
+  "type": "word",
+  "name": "Directeur",
+  "forms": [
+   "Directeur"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The VOC director of Bengal, Jan Albert Sichterman.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "hooge-regeering",
+  "type": "word",
+  "name": "hooge regeering",
+  "forms": [
+   "hooge reegeringe",
+   "hooge regeering"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The High Government at Batavia, the Governor-General and Council, which sent the yacht and gave the commander 2,000 rixdollars and an instruction.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "voc",
+  "type": "word",
+  "name": "E: Comp:",
+  "forms": [
+   "E: Comp:",
+   "E Comp:",
+   "E: Comp",
+   "Comp:"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The Dutch East India Company. Smart's ship is distinguished as private and not belonging to the English Company.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "factoor",
+  "type": "word",
+  "name": "factoor",
+  "forms": [
+   "factoor",
+   "Factoirij",
+   "factoireij"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Factor, a merchant's agent; the English factory at Syriam, where the relation was signed.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "vrijman",
+  "type": "word",
+  "name": "vrijman",
+  "forms": [
+   "vrijmans",
+   "Vrijman",
+   "vrije Jongen"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "A free man, not in the Company's service: the free burgher who owned the sloop, and the Peguan interpreter.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "loos",
+  "type": "word",
+  "name": "loos",
+  "forms": [
+   "Loosmans",
+   "Loos",
+   "loots",
+   "de loos"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Pilot (loots), so spelled throughout. The English pilot is Captain John Hutton.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "meester",
+  "type": "word",
+  "name": "meester",
+  "forms": [
+   "meesters",
+   "meester"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Surgeon. The yacht's surgeon was Barent Fredrik Ronsdorff; Smart had his own, and an English doctor at Syriam is also mentioned.",
+  "sources": [],
+  "checked": false,
+  "leaves": [
+   [
+    0,
+    40
+   ],
+   [
+    42,
+    69
+   ]
+  ]
+ },
+ {
+  "id": "ambassadeurs",
+  "type": "word",
+  "name": "ambassadeurs",
+  "forms": [
+   "Ambassadeurs",
+   "ambassadeurs",
+   "ambass:rs",
+   "ambass:s",
+   "sendelingen",
+   "ambassr"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The two envoys of the king of Kandy, also called sendelingen and gesanten. An envoy of the king of Pegu came to Syriam with 600 soldiers on 26 November 1741 to fetch Smart.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "eerste-priester",
+  "type": "word",
+  "name": "eerste priester",
+  "forms": [
+   "eerste priester"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The king of Pegu's chief monk, who wrote to the envoy, promised to help him to monks, and received a letter and a present.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "heijdense-paap",
+  "type": "word",
+  "name": "heijdense paap",
+  "forms": [
+   "heijdense paap",
+   "heijdense priesters",
+   "heijdense priester"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Buddhist monks. The writer says the country is full of them wherever one goes. The monks the envoy sought are “priests of the first and greatest sort”, senior monks able to confer higher ordination.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "talpojereij",
+  "type": "word",
+  "name": "talpojereij",
+  "forms": [
+   "talpojereij"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Glossed “dwelling of a heathen priest”: a monastery, from talapoin, the European word for a Buddhist monk. The survivors were lodged in monasteries on the road to Martaban.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "tolk",
+  "type": "word",
+  "name": "tolk",
+  "forms": [
+   "tolk"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Interpreter: the Peguan engaged at Malacca, who arranged the bribe at Martaban; Smart's interpreter at Syriam; and a paid interpreter at Pegu.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "ropijen",
+  "type": "word",
+  "name": "ropijen",
+  "forms": [
+   "ropijen"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Rupees. The pilotage was 100 rupees, the prince of Martaban's price 30, and the envoys valued a lost diamond at a lakh.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "lacq",
+  "type": "word",
+  "name": "lacq",
+  "forms": [
+   "lacq"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Lakh, one hundred thousand.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "rijksdaalders",
+  "type": "word",
+  "name": "rd:s",
+  "forms": [
+   "rd:s"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Rixdollars. Batavia gave the commander 2,000 for the envoys' needs; they were lost in the wreck.",
+  "sources": [
+   "<i>Generale Missiven van Gouverneurs-Generaal en Raden aan Heren XVII</i>, vol. X (1737–1743), p. 770"
+  ],
+  "checked": true
+ },
+ {
+  "id": "pagood",
+  "type": "word",
+  "name": "pagood",
+  "forms": [
+   "pagooden",
+   "Pagooden",
+   "pagood",
+   "Pagood",
+   "pag:n",
+   "pag:"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Pagoda, the gold coin of Madras and the Coromandel coast. Smart's account reckons 3 ticals to the pagoda and the report 36 fanams.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "ticals",
+  "type": "word",
+  "name": "ticals",
+  "forms": [
+   "ticals",
+   "Ticals"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The tical or kyat of Pegu, a weight of silver, reckoned at 3 to the pagoda. Smart's account comes to 1,200 ticals.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "fanams",
+  "type": "word",
+  "name": "faanems",
+  "forms": [
+   "faanems"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Fanams, the small coin of the Coromandel coast; 12 fanams are here a third of a pagoda.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "schellingen",
+  "type": "word",
+  "name": "schellingen",
+  "forms": [
+   "schellingen"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Dutch schellingen of six stuivers, used to value two schellingen's worth of plantains.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "vadem",
+  "type": "word",
+  "name": "vaam",
+  "forms": [
+   "v:m",
+   "vaam"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Fathom, of six feet. The pilot's own lead line was marked nearly a fathom longer in six than the yacht's.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "mijl",
+  "type": "word",
+  "name": "mijl",
+  "forms": [
+   "mijlen",
+   "mijltje",
+   "mijl"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The Dutch mile of about 7.4 km. The wreck lay about 8 miles off the high land seen to the north-east.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "ps",
+  "type": "word",
+  "name": "ps:",
+  "forms": [
+   "ps:"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Pieces (stuks), the unit in which cloth is counted in the list of presents.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "nelij",
+  "type": "word",
+  "name": "nelij",
+  "forms": [
+   "nelij"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Paddy, rice in the husk, from Tamil nel. At Martaban the survivors' ration was changed from rice to paddy and salt.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "piesang",
+  "type": "word",
+  "name": "piesang",
+  "forms": [
+   "piesang"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Plantains or bananas, Malay pisang. It was the custom to bring some small thing for the prince's servants when asking to speak to him.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "maison",
+  "type": "word",
+  "name": "maison",
+  "forms": [
+   "maison"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Monsoon. The “noorder maison” is the dry season at Martaban; the Moorish ship would lie until the monsoon of December.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "traavaten",
+  "type": "word",
+  "name": "traavaten",
+  "forms": [
+   "traavaten",
+   "travaatige"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Squalls, from Portuguese travado.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "larrigeeren",
+  "type": "word",
+  "name": "larrigeeren",
+  "forms": [
+   "larrigeerden",
+   "larrigeeren",
+   "larigeeren",
+   "gelarrigeert",
+   "gelarrigeer"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "To release (largeeren). The writer's usual word for being let go by the prince or the king.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "siament",
+  "type": "word",
+  "name": "siament",
+  "forms": [
+   "siamente",
+   "siament"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "A word qualifying the strength of the tidal stream; the first letter may be f. Not understood.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "cito-cito",
+  "type": "word",
+  "name": "Cito Cito",
+  "forms": [
+   "Cito Cito"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "With all speed; the usual endorsement on urgent Company letters.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "wissel",
+  "type": "word",
+  "name": "wissel",
+  "forms": [
+   "wissel"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Bill of exchange. The officers drew one on the VOC chief of Pulicat for 433 pagodas 12 fanams in favour of Smart.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "schenkagie",
+  "type": "word",
+  "name": "schenkagie",
+  "forms": [
+   "schenkagie"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Presents. Those the envoys brought from Kandy were lost in the wreck; those bought at Syriam cost 536 ticals.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "seijd-geweeren",
+  "type": "word",
+  "name": "seijd geweeren",
+  "forms": [
+   "seijd geweeren",
+   "seijd Geweeren"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Small arms picked up from the sands, six in all: three of the envoys', two of the surgeon's and the commander's own, silver-mounted, which the prince of Martaban kept.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "houwer",
+  "type": "word",
+  "name": "houwer",
+  "forms": [
+   "houwers",
+   "houwer"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Hanger or cutlass. The villagers carried lances and houwers; the king of Pegu sent one with a gilt hilt to the king of Kandy.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "snaphaan",
+  "type": "word",
+  "name": "snaphaan",
+  "forms": [
+   "snaphaan"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Flintlock gun.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "cabaij",
+  "type": "word",
+  "name": "Cabaij",
+  "forms": [
+   "Cabaij"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "A long open coat (Malay kebaya, from Persian qabā). The king of Pegu's return presents included one of velvet with gold lace, made in the fashion of the country.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "baijtje",
+  "type": "word",
+  "name": "baijtje",
+  "forms": [
+   "baijtje"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "A short jacket (Malay baju). The officers made breeches and a baijtje from cloth bought at Martaban.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "combuijs",
+  "type": "word",
+  "name": "Combuijs",
+  "forms": [
+   "Combuijs"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Galley. The envoy would not sail without a cabin and a galley of his own.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "cajuijt",
+  "type": "word",
+  "name": "Cajuijt",
+  "forms": [
+   "Cajuijt"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The great cabin of Smart's ship, let to the envoy.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "coelijs",
+  "type": "word",
+  "name": "Coelijs",
+  "forms": [
+   "Coelijs"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Coolies, hired porters.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "waatersafier",
+  "type": "word",
+  "name": "waatersafier",
+  "forms": [
+   "waatersafier"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Water sapphire, a pale sapphire of Ceylon, in the ring the commander sold at Martaban.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "feest-tijd",
+  "type": "word",
+  "name": "feest tijd",
+  "forms": [
+   "feest tijd"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "A festival at Martaban in late September 1741, during which the council would not sit.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "chitsen",
+  "type": "goods",
+  "name": "Chitsen",
+  "forms": [
+   "Chitsen"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Chintz, painted Indian cotton cloth. Fifteen pieces of three kinds were bought for the king of Pegu.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "betilles",
+  "type": "goods",
+  "name": "betiles",
+  "forms": [
+   "betiles",
+   "betjeljes"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Betilles, a fine cotton muslin of southern India; twelve pieces among the presents.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "sandel-olij",
+  "type": "goods",
+  "name": "sandel olij",
+  "forms": [
+   "sandel olij"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Sandalwood oil; a small bottle among the presents, valued at 40 ticals.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "brandewijn",
+  "type": "goods",
+  "name": "brandewijn",
+  "forms": [
+   "brandewijn"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Brandy; three bottles among the presents.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "kruijt",
+  "type": "goods",
+  "name": "kruijt",
+  "forms": [
+   "kruijt"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Gunpowder; a keg of 150 pounds among the presents, valued at 100 ticals.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "verrekeijker",
+  "type": "goods",
+  "name": "verrekeijker",
+  "forms": [
+   "verrekeijker",
+   "verkeijker"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Spyglass; one among the presents.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "paarden",
+  "type": "goods",
+  "name": "paarden",
+  "forms": [
+   "paarden"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Horses, carried as freight from Pegu to Madras at 15 pagodas each.",
+  "sources": [],
+  "checked": false
+ }
+]

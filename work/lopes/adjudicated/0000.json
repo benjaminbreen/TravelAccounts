@@ -1,0 +1,44 @@
+[
+ {
+  "first": "sedo",
+  "second": "cedo",
+  "correct": "sedo",
+  "verdict": "first",
+  "note": "Initial is the hand's small s (same form as in 'se', 'sabe', 'sinica'), not its c."
+ },
+ {
+  "first": "Pe Scalesteim",
+  "second": "P Sc alesteim",
+  "correct": "Pe. Scalesteim",
+  "verdict": "first",
+  "note": "Letters S-c-a-l-e-s-t-e-i-m, written as one word. The initial is the same form as the S of 'S. Exa.', 'Sua', 'Superior'; the second letter is a small c at x-height like the c of 'com'. It is not the two-upright barred H of the name on leaf 1. After P. there is a smudged mark above the line, taken as the superscript e (clear on leaf 1); a blot joins it to the foot of the S."
+ },
+ {
+  "first": "do",
+  "second": "de",
+  "correct": "do",
+  "verdict": "first",
+  "note": "Second letter is the closed looped o with exit stroke, as in 'anno' just before; not the e of 'de frio' in the next line."
+ },
+ {
+  "first": "grandessi",
+  "second": "grandissi",
+  "correct": "grandessi",
+  "verdict": "first",
+  "note": "A distinct looped e stands between d and the long s here; in the two instances of 'grandissima' higher on the page the d runs straight into the long s."
+ },
+ {
+  "first": "ChanKinovan",
+  "second": "Chankin ovan",
+  "correct": "ChanKin ovan",
+  "verdict": "neither",
+  "note": "Minor difference in a name. K is the tall form used as a capital on leaf 1; it touches the n before it; a small gap separates 'Kin' from 'ovan'. Letters after K are i (dotted) and n."
+ },
+ {
+  "first": "ChanKinovan",
+  "second": "Chankin ovan",
+  "correct": "Chan Kin ovan",
+  "verdict": "neither",
+  "note": "Minor difference in a name. Here written in three parts with small gaps, as on leaf 1; h in the E-like form; ink has bled over 'Kin'."
+ }
+]

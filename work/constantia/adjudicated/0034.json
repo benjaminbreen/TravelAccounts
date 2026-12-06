@@ -1,0 +1,75 @@
+[
+ {
+  "first": "den",
+  "second": "dien",
+  "correct": "dien",
+  "verdict": "second"
+ },
+ {
+  "first": "meede",
+  "second": "mede",
+  "correct": "meede",
+  "verdict": "first"
+ },
+ {
+  "first": "occasje te soeken",
+  "second": "occasie tesoeken",
+  "correct": "occasje te soeken",
+  "verdict": "first",
+  "note": "ends in j and an e flourish; word division is a convention"
+ },
+ {
+  "first": "te komen 21",
+  "second": "tekomen",
+  "correct": "te komen",
+  "verdict": "equivalent",
+  "note": "word division; the day number 21 opens the next text line and is kept in date_ms only"
+ },
+ {
+  "first": "d",
+  "second": "de",
+  "correct": "de",
+  "verdict": "equivalent",
+  "note": "d with final flourish, written out de"
+ },
+ {
+  "first": "vergadring",
+  "second": "vergadering",
+  "correct": "vergadring",
+  "verdict": "first"
+ },
+ {
+  "first": "",
+  "second": "t",
+  "correct": "",
+  "verdict": "first"
+ },
+ {
+  "first": "Zijn",
+  "second": "Sijn",
+  "correct": "Zijn",
+  "verdict": "first",
+  "note": "capital Z form"
+ },
+ {
+  "first": "komen",
+  "second": "kome",
+  "correct": "komen",
+  "verdict": "equivalent",
+  "note": "final flourish written out"
+ },
+ {
+  "first": "d",
+  "second": "de",
+  "correct": "de",
+  "verdict": "equivalent",
+  "note": "d with final flourish, written out de"
+ },
+ {
+  "first": "weesen te bekomen",
+  "second": "weese tebekomen",
+  "correct": "weesen te bekomen",
+  "verdict": "equivalent",
+  "note": "final flourish written out; word division"
+ }
+]

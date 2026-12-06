@@ -1,0 +1,30 @@
+{
+ "leaf": 27,
+ "kind": "journal",
+ "running_head": "",
+ "entries": [
+  {
+   "continued": true,
+   "date_ms": "",
+   "date_iso": "1741-10-04",
+   "place_ms": "",
+   "text": "wat eeten tekoopen, terwijl seer weijnig\nkreegen, kogten ook 3. a 4. stukken goed en\nmaakten daar een broek en baijtje van\nom ons meede teverschoonen."
+  },
+  {
+   "continued": false,
+   "date_ms": "Donderdag:",
+   "date_iso": "1741-10-05",
+   "place_ms": "",
+   "text": "quam weeder in haar vergadering om\nvoorn: brieffje, dog moest weer onverrigter\nsaaken vertrekken en dit duurde soo van\ndag tot dag, soo dat twijffelde off sij ons wel\nweg soude senden, en schoon de ambassadeurs\ngingen versoeken die kreegen even soo veel\nGehoor als ik.\nwaaren nu van alles raade loos, en wis\"\n\"ten niet watt middel, aan soude van\"\n\"gen off bij der handt neemen, om uijt\ndit heijdense landt tegeraaken, dog den\ntolk seij dat eens bij den eerste secreta\"\n\"ris, soude gaan /: sijnde die Geenen daar\nmij hoed aan had, gegeven:/ alsoo die wel\n't meeste in haar vergadering teseggen\nhadt en versoeken hem dat hij een goed\n\"woord voor ons bij den prins soude doen\nten einde wij wierden gelarrigeert;"
+  },
+  {
+   "continued": false,
+   "date_ms": "Vrijdag 13",
+   "date_iso": "1741-10-13",
+   "place_ms": "",
+   "text": "'smorgens ging met den tolk na den\nvoorn: secret: die ons ook beloofde alle vlijt\naantewenden wat in sijn vermoogen\nwas, seggende dat op de midd: saamen\nin vergadering soude koomen, om nog\neerste versoeken gelarrigeert tewerden:\nop de middag ging ik met den tolk na\nde vergadering en meer gem: secretaris\nbragt 't ook soo ver door sijn voorspraak,\n[catchword] dat"
+  }
+ ],
+ "uncertain": "No day number is written after 'Donderdag:'; the mark after it may be a colon or a small 5. The next dated entries are Friday 13 and Saturday 14, and the text says the delay went on from day to day, so the Thursday could be the 5th or the 12th; date_iso 1741-10-05 is a guess. 'versoeken' in 'gingen versoeken' is written with an abbreviated 'ver'. 'eerste versoeken' is as written. Verso: some line ends are tight against the gutter.",
+ "summary": "They buy food and cloth; the writer keeps asking the council for the letter without result, then on Friday 13 Oct goes with the interpreter to the first secretary, who speaks for them in the council."
+}

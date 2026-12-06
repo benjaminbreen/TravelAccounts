@@ -1,0 +1,41 @@
+{
+  "leaf": 60,
+  "kind": "journal",
+  "running_head": "1452",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "",
+      "date_iso": "1742-02-11",
+      "place_ms": "",
+      "text": "en seijden den 12. moest vertrekken,\nen 't selve wilde hebben vragende off\ndit tot dank waar, voor de dienst\ndie hij voor d' E: Comp: ambass:r en ons\ngedaan hadt, en seijd ook soo 't selve\nhem niet voldaan wierdt, hij genood\"\n\"saakt soud weesen, daar klagtig over\"\n\"te vallen: soo dat door sijn sterk sousee[?]\"\n\"ren, 't portonovos opperh: genoodsaakt\nwierdt die penningen te voldoen, son\"\n\"der te konnen afwagten naa de ordre\nvan nagepatnam waar op voorn:\nheer ook aanstonts na, madraspat\"\n\"nam vertrok:",
+      "translation": "and said [he] had to leave on the 12th and wanted to have it, asking whether this was the thanks for the service that he had done for the Honourable Company, the ambassador and us, and also said that if it were not paid to him, he would be obliged to lodge a complaint about it; so that through his strong insistence [?] the chief of Portonovo was obliged to pay that money, without being able to wait for the order from Nagepatnam, whereupon the aforesaid gentleman also left at once for Madraspatnam."
+    },
+    {
+      "continued": false,
+      "date_ms": "Dinsd: 13.",
+      "date_iso": "1742-02-13",
+      "place_ms": "",
+      "text": "versogt ik aan meergen: opperh:,\nvoor mij d'stuurlieden, en meester\nIder 3. maanden gagie om watt klee\"\n\"deren te koopen, maar voorn: opperh:\nseijd mij sulks hier niet te konnen\nverstrekken en moesten wagten\nop nagepatnam, off seijlon quamen",
+      "translation": "I requested of the oft-mentioned chief, for myself, the mates and the surgeon, 3 months' wages each to buy some clothes, but the aforesaid chief told me [he] could not provide this here and [that we] had to wait [until we] came to Nagepatnam or Seijlon [Ceylon]."
+    },
+    {
+      "continued": false,
+      "date_ms": "Woensdag: 14. Donderdag 15.",
+      "date_iso": "1742-02-14",
+      "place_ms": "",
+      "text": "niets voorgeval\"\n\"len",
+      "translation": "Nothing happened."
+    },
+    {
+      "continued": false,
+      "date_ms": "Vrijdag: 16",
+      "date_iso": "1742-02-16",
+      "place_ms": "",
+      "text": "gaaven d' reecq: van de goederen\ndie door den ambass:r aan den peguse\nvorst waaren geschonken, soo als die\nop seriam waaren in gekogt, nef\"\n\"fens een schriftelijk Raport watt\n[catchword] ons",
+      "translation": "[We] handed over the account of the goods that had been presented by the ambassador to the Pegu prince, as they had been bought at Seriam, together with a written report of what [had happened to] us"
+    }
+  ],
+  "uncertain": "'sousee\" / \"ren' is doubtful: the first letters could be 'forsee' (forceeren) or 'sousee'; the sense is pressing or insisting. 'reecq:' is an abbreviation (reeckening) with a superscript final letter that I read as q. The day number after 'Donderdag' reads 15 (the 5 written like a 2-shaped stroke).",
+  "summary": "Smart, due to leave on the 12th, demands his money and threatens to complain; the chief of Porto Novo pays without waiting for the order from Nagapatnam, and Smart leaves for Madras. On 13 February 1742 the writer asks three months' wages for himself, the mates and the surgeon to buy clothes and is refused. On the 16th they hand in the account of the presents given by the ambassador to the ruler of Pegu, bought at Syriam, with a written report."
+}

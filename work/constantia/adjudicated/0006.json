@@ -1,0 +1,15 @@
+[
+ {
+  "first": "quaade",
+  "second": "quaaden",
+  "correct": "quaaden",
+  "verdict": "second"
+ },
+ {
+  "first": "t",
+  "second": "ten",
+  "correct": "ten",
+  "verdict": "second",
+  "note": "reads ten eerste(n) ten onderste booven"
+ }
+]

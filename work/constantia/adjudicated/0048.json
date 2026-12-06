@@ -1,0 +1,133 @@
+[
+ {
+  "first": "",
+  "second": "„",
+  "correct": "\"",
+  "verdict": "equivalent",
+  "note": "ditto mark, convention"
+ },
+ {
+  "first": "",
+  "second": "„",
+  "correct": "\"",
+  "verdict": "equivalent",
+  "note": "ditto mark, convention"
+ },
+ {
+  "first": "botteltje",
+  "second": "bottelje",
+  "correct": "bottelje",
+  "verdict": "second",
+  "note": "b-o-t-t-e-l-j-e, no t before j"
+ },
+ {
+  "first": "",
+  "second": "„",
+  "correct": "\"",
+  "verdict": "equivalent",
+  "note": "ditto mark, convention"
+ },
+ {
+  "first": "de",
+  "second": "d",
+  "correct": "de",
+  "verdict": "equivalent",
+  "note": "final stroke for e/en; written out in tx"
+ },
+ {
+  "first": "Vrijdag",
+  "second": "",
+  "correct": "Vrijdag",
+  "verdict": "equivalent",
+  "note": "weekday/day number stands in the margin; held in date_ms"
+ },
+ {
+  "first": "maandag",
+  "second": "",
+  "correct": "maandag",
+  "verdict": "equivalent",
+  "note": "weekday/day number stands in the margin; held in date_ms"
+ },
+ {
+  "first": "r Dinsdag",
+  "second": "",
+  "correct": "r Dinsdag",
+  "verdict": "equivalent",
+  "note": "weekday/day number stands in the margin; held in date_ms"
+ },
+ {
+  "first": "mij",
+  "second": "mijn",
+  "correct": "mij",
+  "verdict": "first"
+ },
+ {
+  "first": "volck",
+  "second": "volk",
+  "correct": "volck",
+  "verdict": "first"
+ },
+ {
+  "first": "",
+  "second": "„",
+  "correct": "\"",
+  "verdict": "equivalent",
+  "note": "ditto mark, convention"
+ },
+ {
+  "first": "",
+  "second": "„",
+  "correct": "\"",
+  "verdict": "equivalent",
+  "note": "ditto mark, convention"
+ },
+ {
+  "first": "",
+  "second": "„",
+  "correct": "\"",
+  "verdict": "equivalent",
+  "note": "ditto mark, convention"
+ },
+ {
+  "first": "",
+  "second": "„",
+  "correct": "\"",
+  "verdict": "equivalent",
+  "note": "ditto mark, convention"
+ },
+ {
+  "first": "",
+  "second": "„",
+  "correct": "\"",
+  "verdict": "equivalent",
+  "note": "ditto mark, convention"
+ },
+ {
+  "first": "",
+  "second": "„",
+  "correct": "\"",
+  "verdict": "equivalent",
+  "note": "ditto mark, convention"
+ },
+ {
+  "first": "edog",
+  "second": "dog",
+  "correct": "Edog",
+  "verdict": "first",
+  "note": "capital E is written"
+ },
+ {
+  "first": "intentie",
+  "second": "intentje",
+  "correct": "intentje",
+  "verdict": "second",
+  "note": "j with descender"
+ },
+ {
+  "first": "natie te blijven",
+  "second": "natje teblijven",
+  "correct": "natje te blijven",
+  "verdict": "second",
+  "note": "natje, j with descender; word division left as first"
+ }
+]

@@ -1,0 +1,125 @@
+[
+ {
+  "first": "seijlonnees",
+  "second": "seijlonnee",
+  "correct": "seijlonnee[s]",
+  "verdict": "equivalent",
+  "note": "line end in the gutter; only a difference in letters supplied"
+ },
+ {
+  "first": "d reijse",
+  "second": "de reijsen",
+  "correct": "de reijsen",
+  "verdict": "second",
+  "note": "d with flourish; reijsen ends in n"
+ },
+ {
+  "first": "sijnde een pegunees",
+  "second": "Zijnde ee Peguees",
+  "correct": "Zijnde ee[n] pegunees",
+  "verdict": "neither",
+  "note": "capital Z; n of een in the gutter; p-e-g-u-n-e-e-s"
+ },
+ {
+  "first": "malacca",
+  "second": "malacc",
+  "correct": "malacc[a]",
+  "verdict": "equivalent",
+  "note": "line end in the gutter; only a difference in letters supplied"
+ },
+ {
+  "first": "pegu",
+  "second": "Peg",
+  "correct": "peg[u]",
+  "verdict": "equivalent",
+  "note": "line end in the gutter; only a difference in letters supplied"
+ },
+ {
+  "first": "d",
+  "second": "de",
+  "correct": "de",
+  "verdict": "equivalent",
+  "note": "final flourish on the word stands for e; written out in tx"
+ },
+ {
+  "first": "d",
+  "second": "de",
+  "correct": "de",
+  "verdict": "equivalent",
+  "note": "final flourish on the word stands for e; written out in tx"
+ },
+ {
+  "first": "lant",
+  "second": "la",
+  "correct": "la[nt]",
+  "verdict": "equivalent",
+  "note": "line end in the gutter; only a difference in letters supplied"
+ },
+ {
+  "first": "dus daniger wijse",
+  "second": "duij dangerwijse",
+  "correct": "du[s]\" \"daniger wijse",
+  "verdict": "first",
+  "note": "s of dus in the gutter"
+ },
+ {
+  "first": "aan drijven",
+  "second": "aandrijv",
+  "correct": "aandrijv[en]",
+  "verdict": "equivalent",
+  "note": "line end in the gutter; only a difference in letters supplied"
+ },
+ {
+  "first": "na gissing kond",
+  "second": "nagissing konde",
+  "correct": "nagissing konde",
+  "verdict": "equivalent",
+  "note": "final flourish on the word stands for e; written out in tx"
+ },
+ {
+  "first": "goedheijd gods",
+  "second": "goedhijd god",
+  "correct": "goedhijd go[ds]",
+  "verdict": "second",
+  "note": "goedhijd without e; gods runs into the gutter"
+ },
+ {
+  "first": "kleijn",
+  "second": "klijn",
+  "correct": "klijn",
+  "verdict": "second"
+ },
+ {
+  "first": "vonden",
+  "second": "gevonden",
+  "correct": "gevonden",
+  "verdict": "second"
+ },
+ {
+  "first": "meede",
+  "second": "mede",
+  "correct": "meede",
+  "verdict": "first"
+ },
+ {
+  "first": "neemen",
+  "second": "neeme",
+  "correct": "neeme[n]",
+  "verdict": "equivalent",
+  "note": "line end in the gutter; only a difference in letters supplied"
+ },
+ {
+  "first": "dagelijks",
+  "second": "dagelijk",
+  "correct": "dagelijk[s]",
+  "verdict": "equivalent",
+  "note": "line end in the gutter; only a difference in letters supplied"
+ },
+ {
+  "first": "datt in",
+  "second": "dat i",
+  "correct": "datt i[n]",
+  "verdict": "first",
+  "note": "n in the gutter"
+ }
+]

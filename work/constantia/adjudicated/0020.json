@@ -1,0 +1,37 @@
+[
+ {
+  "first": "wij",
+  "second": "",
+  "correct": "wij",
+  "verdict": "first",
+  "note": "a small blotted word stands here; doubtful"
+ },
+ {
+  "first": "timcaijg",
+  "second": "tincaijq",
+  "correct": "timcaijq[?]",
+  "verdict": "neither",
+  "note": "final letter is q (straight descender hooked right); minims after t ambiguous (tim-/tinn-/tini-)"
+ },
+ {
+  "first": "heijdens",
+  "second": "heijdense",
+  "correct": "heijdense",
+  "verdict": "second",
+  "note": "final e-stroke"
+ },
+ {
+  "first": "tincoims",
+  "second": "tincouw",
+  "correct": "tincouw[?]",
+  "verdict": "second",
+  "note": "u with stroke, then w formed as in wierden beside it"
+ },
+ {
+  "first": "dog",
+  "second": "Edog",
+  "correct": "Edog",
+  "verdict": "second",
+  "note": "a looped E stands before dog"
+ }
+]

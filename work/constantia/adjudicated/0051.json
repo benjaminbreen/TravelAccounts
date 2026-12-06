@@ -1,0 +1,86 @@
+[
+ {
+  "first": "waa Donderdag",
+  "second": "waar",
+  "correct": "waa[r]",
+  "verdict": "equivalent",
+  "note": "line end in the gutter; letters supplied in brackets in tx; Donderdag in margin"
+ },
+ {
+  "first": "Vrijdag",
+  "second": "",
+  "correct": "Vrijdag",
+  "verdict": "equivalent",
+  "note": "weekday/day number stands in the margin; held in date_ms; the margin has Vrijdag level with 13."
+ },
+ {
+  "first": "prie",
+  "second": "pries",
+  "correct": "prie[s]",
+  "verdict": "equivalent",
+  "note": "line end in the gutter; letters supplied in brackets in tx"
+ },
+ {
+  "first": "quetsu ren",
+  "second": "quetsin gen",
+  "correct": "quetsu ren",
+  "verdict": "first",
+  "note": "u-stroke over the last visible letter; next line begins ren"
+ },
+ {
+  "first": "o",
+  "second": "om",
+  "correct": "o[m]",
+  "verdict": "equivalent",
+  "note": "line end in the gutter; letters supplied in brackets in tx"
+ },
+ {
+  "first": "medicamente te versoeken",
+  "second": "medicamenten teversoeken",
+  "correct": "medicamente[n] te versoeken",
+  "verdict": "equivalent",
+  "note": "line end in the gutter; letters supplied in brackets in tx"
+ },
+ {
+  "first": "docte",
+  "second": "docter",
+  "correct": "docte[r]",
+  "verdict": "equivalent",
+  "note": "line end in the gutter; letters supplied in brackets in tx"
+ },
+ {
+  "first": "sonde kijken",
+  "second": "soude keijken",
+  "correct": "soude keijken",
+  "verdict": "second",
+  "note": "u with a stroke over it: soude; k-e-ij-k-e-n"
+ },
+ {
+  "first": "ingerott",
+  "second": "ingerot",
+  "correct": "ingerot[t]",
+  "verdict": "equivalent",
+  "note": "line end in the gutter; letters supplied in brackets in tx"
+ },
+ {
+  "first": "Peguse",
+  "second": "pegise",
+  "correct": "Peguse",
+  "verdict": "first",
+  "note": "u with stroke, long s; initial is the small form of p"
+ },
+ {
+  "first": "fluw",
+  "second": "fluwe",
+  "correct": "fluw[eel]",
+  "verdict": "equivalent",
+  "note": "line end in the gutter; letters supplied in brackets in tx"
+ },
+ {
+  "first": "Chinees",
+  "second": "Chineese",
+  "correct": "Chineese",
+  "verdict": "equivalent",
+  "note": "final stroke for e/en; written out in tx"
+ }
+]

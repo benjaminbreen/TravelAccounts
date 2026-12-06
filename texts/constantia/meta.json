@@ -1,0 +1,249 @@
+{
+ "slug": "constantia",
+ "short": "The wreck of the Constantia",
+ "title": "Waaragtig relaas van het verongelukken van het jacht Constantia",
+ "keeper": "Cornelis van Schaik",
+ "dates": "9 June 1741 – 27 February 1742",
+ "years": [
+  1741,
+  1742
+ ],
+ "repository": "Nationaal Archief, The Hague",
+ "shelfmark": "1.04.02 (VOC), inv. 2559, fol. 1422–1457",
+ "language": "Dutch",
+ "kind": "Shipwreck relation",
+ "regions": [
+  "Burma",
+  "Sri Lanka",
+  "India"
+ ],
+ "translated": true,
+ "reading": "twice",
+ "summary": "The commander's relation and journal of the loss of the Dutch East India Company yacht Constantia on the shoals off Martaban in September 1741, with envoys of the King of Kandy aboard who were going to Pegu for Buddhist monks. Twenty-three people reach land in the boat. The journal follows them through Mon villages to Martaban, to the English resident at Syriam, the envoy's audience at Pegu, and out by an English ship to the Coromandel coast and Jaffna.",
+ "cover": 0,
+ "leaves": 70,
+ "leafLabel": "Scan",
+ "source": {
+  "name": "Nationaal Archief",
+  "url": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/2559/file/NL-HaNA_1.04.02_2559_0845",
+  "pageUrl": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/2559/file/NL-HaNA_1.04.02_2559_{scan4}",
+  "offset": 845,
+  "image": "https://service.archief.nl/iipsrv?IIIF={id}/full/{w},/0/default.jpg",
+  "ids": [
+   "/c1/bf/93/c3/fe/61/48/9f/82/1e/9e/ab/44/a8/67/a8/a9383720-5bcf-450c-9dc4-70f68ec9ac70.jp2",
+   "/c1/bf/93/c3/fe/61/48/9f/82/1e/9e/ab/44/a8/67/a8/38ac68e9-5094-47f9-bfb4-7497f7c2d4f4.jp2",
+   "/c1/bf/93/c3/fe/61/48/9f/82/1e/9e/ab/44/a8/67/a8/a33dbc1a-c0e0-4bfb-9247-5aaed5d57d9d.jp2",
+   "/c1/bf/93/c3/fe/61/48/9f/82/1e/9e/ab/44/a8/67/a8/4f41ff4c-e4f5-4ad0-b0aa-c8805156faf1.jp2",
+   "/c1/bf/93/c3/fe/61/48/9f/82/1e/9e/ab/44/a8/67/a8/045bb874-d3c6-445f-8347-f8472d1ab06e.jp2",
+   "/c1/bf/93/c3/fe/61/48/9f/82/1e/9e/ab/44/a8/67/a8/2dd5667b-0305-42fc-8e2a-e1844aff93cc.jp2",
+   "/c1/bf/93/c3/fe/61/48/9f/82/1e/9e/ab/44/a8/67/a8/65adc837-1479-45ca-9a65-3144ce02a61d.jp2",
+   "/c1/bf/93/c3/fe/61/48/9f/82/1e/9e/ab/44/a8/67/a8/45f8215c-5e11-443f-b89f-1fe7425ededf.jp2",
+   "/c1/bf/93/c3/fe/61/48/9f/82/1e/9e/ab/44/a8/67/a8/fbaeb36d-b0ae-42ef-88c4-8ffb64e81c58.jp2",
+   "/c1/bf/93/c3/fe/61/48/9f/82/1e/9e/ab/44/a8/67/a8/e1233d64-0638-4255-b676-51b5bcc8c192.jp2",
+   "/c1/bf/93/c3/fe/61/48/9f/82/1e/9e/ab/44/a8/67/a8/eba47815-12bc-4664-9646-25c179e641e8.jp2",
+   "/c1/bf/93/c3/fe/61/48/9f/82/1e/9e/ab/44/a8/67/a8/663ca248-35ff-4414-a262-bab15ea8e78a.jp2",
+   "/c1/bf/93/c3/fe/61/48/9f/82/1e/9e/ab/44/a8/67/a8/a946ac94-2452-47ae-acf5-a20a1a3160dc.jp2",
+   "/c1/bf/93/c3/fe/61/48/9f/82/1e/9e/ab/44/a8/67/a8/e4de6163-ba34-42bf-b33a-5e89f57c8fba.jp2",
+   "/c1/bf/93/c3/fe/61/48/9f/82/1e/9e/ab/44/a8/67/a8/3d2e36b5-bd2a-4967-afe7-e2b5ee51def9.jp2",
+   "/c1/bf/93/c3/fe/61/48/9f/82/1e/9e/ab/44/a8/67/a8/fec7e768-4dbc-48b8-a3f1-6ffd47c9bdb9.jp2",
+   "/c1/bf/93/c3/fe/61/48/9f/82/1e/9e/ab/44/a8/67/a8/0732bb39-1af0-471e-b5aa-fa823e8879e9.jp2",
+   "/c1/bf/93/c3/fe/61/48/9f/82/1e/9e/ab/44/a8/67/a8/c2af1e45-2959-4228-81a7-758abde095dd.jp2",
+   "/c1/bf/93/c3/fe/61/48/9f/82/1e/9e/ab/44/a8/67/a8/6c77493e-c780-4b8e-9e9f-9dc96a1d4c1b.jp2",
+   "/c1/bf/93/c3/fe/61/48/9f/82/1e/9e/ab/44/a8/67/a8/cc6fc646-bc05-4849-ae6e-706160461dd0.jp2",
+   "/c1/bf/93/c3/fe/61/48/9f/82/1e/9e/ab/44/a8/67/a8/2de213f4-49e3-4ebc-af01-755f783ad039.jp2",
+   "/c1/bf/93/c3/fe/61/48/9f/82/1e/9e/ab/44/a8/67/a8/b60b44e9-b71a-41d1-a1a2-e412b4c0650f.jp2",
+   "/c1/bf/93/c3/fe/61/48/9f/82/1e/9e/ab/44/a8/67/a8/f9fc945a-9325-41b9-b587-c7430def8c80.jp2",
+   "/c1/bf/93/c3/fe/61/48/9f/82/1e/9e/ab/44/a8/67/a8/39306c95-fec2-4007-9616-94f49d144919.jp2",
+   "/c1/bf/93/c3/fe/61/48/9f/82/1e/9e/ab/44/a8/67/a8/e6ca9a93-f494-42a1-84f5-a00a11164d6c.jp2",
+   "/c1/bf/93/c3/fe/61/48/9f/82/1e/9e/ab/44/a8/67/a8/bc0133c1-45b4-4845-a9b5-0f450dae21d2.jp2",
+   "/c1/bf/93/c3/fe/61/48/9f/82/1e/9e/ab/44/a8/67/a8/2acaa20e-7fb4-430f-aa6f-a034bf193235.jp2",
+   "/c1/bf/93/c3/fe/61/48/9f/82/1e/9e/ab/44/a8/67/a8/558acf6d-61c3-40f2-ac9c-e964f3941637.jp2",
+   "/c1/bf/93/c3/fe/61/48/9f/82/1e/9e/ab/44/a8/67/a8/004d9d1f-9489-4524-ac53-5f36ea7ac514.jp2",
+   "/c1/bf/93/c3/fe/61/48/9f/82/1e/9e/ab/44/a8/67/a8/e6f44815-ed04-4b4b-9494-bf3c65d7c7f3.jp2",
+   "/c1/bf/93/c3/fe/61/48/9f/82/1e/9e/ab/44/a8/67/a8/c7bc0a20-f77b-4b11-b2dd-85da57f21a4c.jp2",
+   "/c1/bf/93/c3/fe/61/48/9f/82/1e/9e/ab/44/a8/67/a8/1a21cedc-f14e-4c2a-8c0e-ffba12d96b6d.jp2",
+   "/c1/bf/93/c3/fe/61/48/9f/82/1e/9e/ab/44/a8/67/a8/4525968b-368f-4a4f-8968-9ad7931255c8.jp2",
+   "/c1/bf/93/c3/fe/61/48/9f/82/1e/9e/ab/44/a8/67/a8/1118b862-ae33-47f6-9330-8d37457970e2.jp2",
+   "/c1/bf/93/c3/fe/61/48/9f/82/1e/9e/ab/44/a8/67/a8/20b37dde-f33e-4add-9d12-e477a8ac82f6.jp2",
+   "/c1/bf/93/c3/fe/61/48/9f/82/1e/9e/ab/44/a8/67/a8/ed92f9f8-36a6-4f74-a4bc-5f4f2d112ac2.jp2",
+   "/c1/bf/93/c3/fe/61/48/9f/82/1e/9e/ab/44/a8/67/a8/881ec4ac-9f2e-42a0-9f63-613ec87dd32e.jp2",
+   "/c1/bf/93/c3/fe/61/48/9f/82/1e/9e/ab/44/a8/67/a8/7479fa06-a35a-463e-9ea0-e935effe2dab.jp2",
+   "/c1/bf/93/c3/fe/61/48/9f/82/1e/9e/ab/44/a8/67/a8/86314b60-1cf5-4cad-b14d-a63ad2eb9e37.jp2",
+   "/c1/bf/93/c3/fe/61/48/9f/82/1e/9e/ab/44/a8/67/a8/e4353d77-a16d-4f59-9245-4512bc9abd90.jp2",
+   "/c1/bf/93/c3/fe/61/48/9f/82/1e/9e/ab/44/a8/67/a8/be54e593-2e8b-40e6-9b3a-15b00f8b311f.jp2",
+   "/c1/bf/93/c3/fe/61/48/9f/82/1e/9e/ab/44/a8/67/a8/53b2f4ad-38c0-46bc-95cb-de42dd1cff9a.jp2",
+   "/c1/bf/93/c3/fe/61/48/9f/82/1e/9e/ab/44/a8/67/a8/beaeff99-7ac9-4269-a5de-b23fb357a045.jp2",
+   "/c1/bf/93/c3/fe/61/48/9f/82/1e/9e/ab/44/a8/67/a8/f2757706-e25b-4e3e-ba5b-b0f832b93964.jp2",
+   "/c1/bf/93/c3/fe/61/48/9f/82/1e/9e/ab/44/a8/67/a8/c0c1eed1-e173-49c0-aa00-28a77d98582d.jp2",
+   "/c1/bf/93/c3/fe/61/48/9f/82/1e/9e/ab/44/a8/67/a8/e4c6f9fc-1a4a-429b-9bcf-cd40879b5fb0.jp2",
+   "/c1/bf/93/c3/fe/61/48/9f/82/1e/9e/ab/44/a8/67/a8/7e3fce8d-5cde-469e-a02b-0f462633d74e.jp2",
+   "/c1/bf/93/c3/fe/61/48/9f/82/1e/9e/ab/44/a8/67/a8/09c2e87d-d1f4-42c5-a459-de099ff7a6ef.jp2",
+   "/c1/bf/93/c3/fe/61/48/9f/82/1e/9e/ab/44/a8/67/a8/3a4176d5-a447-4f8d-ac29-e6c061916289.jp2",
+   "/c1/bf/93/c3/fe/61/48/9f/82/1e/9e/ab/44/a8/67/a8/631fb673-f253-44e3-a49a-4292a2c97d66.jp2",
+   "/c1/bf/93/c3/fe/61/48/9f/82/1e/9e/ab/44/a8/67/a8/5038ea32-c058-46a1-998c-31d4e1642744.jp2",
+   "/c1/bf/93/c3/fe/61/48/9f/82/1e/9e/ab/44/a8/67/a8/b241d32d-3ff6-4c8b-9297-f69dfa1695c1.jp2",
+   "/c1/bf/93/c3/fe/61/48/9f/82/1e/9e/ab/44/a8/67/a8/c52fa95a-f2b2-4e3a-914c-1707b2668e6b.jp2",
+   "/c1/bf/93/c3/fe/61/48/9f/82/1e/9e/ab/44/a8/67/a8/1c149dfe-9781-416f-8fc2-70378f645cc6.jp2",
+   "/c1/bf/93/c3/fe/61/48/9f/82/1e/9e/ab/44/a8/67/a8/d5322ed8-dc59-447e-8751-c9e5459279f9.jp2",
+   "/c1/bf/93/c3/fe/61/48/9f/82/1e/9e/ab/44/a8/67/a8/b2c1d621-3282-4640-bfe9-835f6fe80f3f.jp2",
+   "/c1/bf/93/c3/fe/61/48/9f/82/1e/9e/ab/44/a8/67/a8/420ca734-8586-430c-aa0f-fe664f37c74a.jp2",
+   "/c1/bf/93/c3/fe/61/48/9f/82/1e/9e/ab/44/a8/67/a8/d572b4df-f133-455b-ad59-027b1a0da2a3.jp2",
+   "/c1/bf/93/c3/fe/61/48/9f/82/1e/9e/ab/44/a8/67/a8/e2d69ea6-d06b-42eb-ac07-3cfbf1568325.jp2",
+   "/c1/bf/93/c3/fe/61/48/9f/82/1e/9e/ab/44/a8/67/a8/c1c643d4-85c9-43a8-8c15-54b45ffa2c58.jp2",
+   "/c1/bf/93/c3/fe/61/48/9f/82/1e/9e/ab/44/a8/67/a8/3e01fd70-2717-4921-8986-2269900bf6a4.jp2",
+   "/c1/bf/93/c3/fe/61/48/9f/82/1e/9e/ab/44/a8/67/a8/b606f5a4-384f-4251-b651-a7e9263c0f19.jp2",
+   "/c1/bf/93/c3/fe/61/48/9f/82/1e/9e/ab/44/a8/67/a8/bbf8bbcc-1db0-4985-a905-675df2415b5e.jp2",
+   "/c1/bf/93/c3/fe/61/48/9f/82/1e/9e/ab/44/a8/67/a8/b3ae7d0e-ccee-4d34-82f1-84d9dbee3440.jp2",
+   "/c1/bf/93/c3/fe/61/48/9f/82/1e/9e/ab/44/a8/67/a8/5182c061-c7aa-44da-bd9d-b19de8509069.jp2",
+   "/c1/bf/93/c3/fe/61/48/9f/82/1e/9e/ab/44/a8/67/a8/d66942d4-2463-4e69-9ca4-3657ef0eefca.jp2",
+   "/c1/bf/93/c3/fe/61/48/9f/82/1e/9e/ab/44/a8/67/a8/e738ab49-dc32-4c2e-bbdb-04d7e5904862.jp2",
+   "/c1/bf/93/c3/fe/61/48/9f/82/1e/9e/ab/44/a8/67/a8/4790447d-9ac5-4dc7-b083-c3dad003d932.jp2",
+   "/c1/bf/93/c3/fe/61/48/9f/82/1e/9e/ab/44/a8/67/a8/09bbeda1-081a-4f15-b4fa-778a830e46bf.jp2",
+   "/c1/bf/93/c3/fe/61/48/9f/82/1e/9e/ab/44/a8/67/a8/ed99d156-671c-4b96-b4f7-92804ea1b0db.jp2"
+  ],
+  "rights": "Nationaal Archief, The Hague; public domain"
+ },
+ "facts": [
+  [
+   "Manuscript",
+   "Nationaal Archief, The Hague, VOC archive (1.04.02), inv. 2559, fol. 1422–1457. 70 page images. Clerks' copies made at Colombo in 1742."
+  ],
+  [
+   "Images",
+   "<a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/2559/file/NL-HaNA_1.04.02_2559_0845\">Nationaal Archief, inv. 2559, scans 845–914</a>"
+  ],
+  [
+   "Written by",
+   "Cornelis van Schaik of Utrecht, commander of the yacht; the relation also signed by the mates Pieter de Jong and Marten Muller"
+  ],
+  [
+   "Vessels",
+   "Yacht Constantia of the Ceylon establishment; ship Broxbournbury of Jonathan Smart, Michael Collings master"
+  ],
+  [
+   "Earlier editions",
+   "None found. A machine transcription is online at Open Archives."
+  ],
+  [
+   "Transcription",
+   "About 12,300 words of Dutch, with an English translation."
+  ]
+ ],
+ "sections": [
+  {
+   "id": "relation",
+   "title": "The relation of the wreck",
+   "from": 0,
+   "to": 11,
+   "dates": "9 June – 10 Sept 1741",
+   "blurb": "From Batavia by Malacca to the Gulf of Martaban, the English pilot, the loss of the rudder and the mast, the raft and the boat. Signed at the English factory at Syriam on 28 October 1741."
+  },
+  {
+   "id": "report",
+   "title": "Report on the money borrowed",
+   "from": 12,
+   "to": 15,
+   "dates": "16 Feb 1742",
+   "blurb": "A report to Steven Vermont, chief at Porto Novo, on why money was raised on the Company's account for the Kandyan ambassador."
+  },
+  {
+   "id": "landing",
+   "title": "The landing and the road to Martaban",
+   "from": 16,
+   "to": 20,
+   "dates": "11 – 22 Sept 1741",
+   "blurb": "The journal begins. Villagers find the survivors and pass them from village to village, by boat and through water and mud, lodging them in monasteries."
+  },
+  {
+   "id": "martaban",
+   "title": "At Martaban",
+   "from": 21,
+   "to": 32,
+   "dates": "22 Sept – 16 Oct 1741",
+   "blurb": "Questioned before the prince and his council, lodged with South Indian merchants, and released after a payment of thirty rupees."
+  },
+  {
+   "id": "syriam",
+   "title": "At Syriam",
+   "from": 33,
+   "to": 46,
+   "dates": "20 Oct – 27 Dec 1741",
+   "blurb": "The English resident Jonathan Smart houses and clothes the party. The second envoy dies, sailors leave for Bengal, and the King of Pegu summons the first envoy."
+  },
+  {
+   "id": "pegu",
+   "title": "The envoy at Pegu",
+   "from": 47,
+   "to": 52,
+   "dates": "28 Dec 1741 – 14 Jan 1742",
+   "blurb": "The first envoy goes up to Pegu with presents. The king agrees to send monks; the monks ask to wait until the war is over. The king's letter and return presents."
+  },
+  {
+   "id": "passage",
+   "title": "Leaving Syriam",
+   "from": 53,
+   "to": 58,
+   "dates": "15 – 25 Jan 1742",
+   "blurb": "A passage bargained for on Smart's ship, a departure by night against the king's order, the envoy stopped and released."
+  },
+  {
+   "id": "coromandel",
+   "title": "Fort St David to Jaffna",
+   "from": 59,
+   "to": 63,
+   "dates": "7 – 27 Feb 1742",
+   "blurb": "The landing at Fort St David, payment of Smart by the chief of Porto Novo, and the passage by sloop to Jaffna, where the journal is signed."
+  },
+  {
+   "id": "papers",
+   "title": "Accounts, roll and attestation",
+   "from": 64,
+   "to": 69,
+   "dates": "Jan – March 1742",
+   "blurb": "Smart's account of the presents and travel costs, the roll of the men saved, and a certificate in favour of the pilot, John Hutton, translated at Colombo."
+  }
+ ],
+ "accuracy": "97.8 per cent on 70 pages read twice",
+ "places": [
+  {
+   "name": "Jakarta, Indonesia",
+   "lat": -6.13,
+   "lon": 106.81
+  },
+  {
+   "name": "Melaka, Malaysia",
+   "lat": 2.19,
+   "lon": 102.25
+  },
+  {
+   "name": "Pulau Weh, Aceh, Indonesia",
+   "lat": 5.84,
+   "lon": 95.31
+  },
+  {
+   "name": "shoals of the Gulf of Martaban, Myanmar",
+   "lat": 16.4,
+   "lon": 97.0
+  },
+  {
+   "name": "Mottama, Mon State, Myanmar",
+   "lat": 16.53,
+   "lon": 97.6
+  },
+  {
+   "name": "Thanlyin, Yangon Region, Myanmar",
+   "lat": 16.77,
+   "lon": 96.25
+  },
+  {
+   "name": "Fort St David and Devanampattinam, Cuddalore, Tamil Nadu, India",
+   "lat": 11.74,
+   "lon": 79.78
+  },
+  {
+   "name": "Jaffna, Sri Lanka",
+   "lat": 9.66,
+   "lon": 80.02
+  }
+ ]
+}

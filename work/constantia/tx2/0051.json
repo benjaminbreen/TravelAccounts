@@ -1,0 +1,30 @@
+{
+  "leaf": 51,
+  "kind": "journal",
+  "running_head": "",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "",
+      "date_iso": null,
+      "place_ms": "",
+      "text": "om die priesters in dit landt te\nverkrijgen voor ditt maal uijt waar"
+    },
+    {
+      "continued": false,
+      "date_ms": "Donderdag Vrijdag 11. en 12.",
+      "date_iso": "1742-01-11",
+      "place_ms": "",
+      "text": "11. en 12. niets ons aangaande voor\n\"gevallen,"
+    },
+    {
+      "continued": false,
+      "date_ms": "13.",
+      "date_iso": "1742-01-13",
+      "place_ms": "",
+      "text": "13. quam den ambass:r van pegu op\nsiriam weder terug en bragt sijn\npriester en dienaar meede den pries[cut]\n\"ter was van sijn bekomen quetsin[cut]\n\"gen in pegu volkomen herstelt\nmaar de dienaar had met de\nmallebaaren gemidiseneert en\ndie wont was geheel ingerott, en\nbedorven was dan genoodsaakt\nop 't versoek vanden ambass:r om\nvoor hem eenige medicamenten\nteversoeken aan den Englisch docter\nalhier, die met den meester va[cut]\nden verongelukten boodem, saa[cut]\n\"men naar de wont, en sijn\n\"geneesinge soude keijken bevond[cut]\ndan die wont sodanig ingerot[cut]\nen verdorven, dat hem de vinge[cut]\nnageheel langs moest open gesnee[cut]\nden werden\nden ambass:r hadde volgende geschenke[cut]\nvan den pegise koning terug ge\"\n\"kreegen, als een Cabaij van fluwe[cut]\n\"met goude passementen na des[cut]\nlands wijse gemaakt\neen rol Chineese gebloemde seijd[cut]\n[catchword] stoff"
+    }
+  ],
+  "uncertain": "Verso page: line ends lost in the gutter are marked [cut]. The margin has Donderdag and Vrijdag against '11. en 12.'; the entry for the 13th has no weekday written. 'gemidiseneert' read letter by letter (medicineert). 'Cabaij' final letters doubtful (Cabay / Cabaij). 'nageheel' as written.",
+  "summary": "Nothing on 11 and 12 January; on the 13th the ambassador returns from Pegu to Siriam with his priest and servant, the servant's wound has festered and the English doctor and the ship's surgeon must cut open his finger; presents received back from the king of Pegu begin to be listed."
+}

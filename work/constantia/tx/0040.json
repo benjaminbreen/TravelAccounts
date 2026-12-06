@@ -1,0 +1,33 @@
+{
+  "leaf": 40,
+  "kind": "journal",
+  "running_head": "1442",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "",
+      "date_iso": null,
+      "place_ms": "",
+      "text": "maar den eenen dag was hij soo gesint\nen den andre weer anders, soo dat wij\"\n\"nig staat op sijn seggen te maken waar:\naldie hier scheepen off Craijloepen[?] hadde\nbragten haar beste goederen aan boord, ter\"\n\"wijl daagelijks den oorlog tegemoedt gesien\nwierdt, om soo spoedig als 't mogelijk, off\nop 't eerste gerugt te konnen vlugten, soo\ndat jder in groote ongerustheijd leefde, om\nwelke reeden ik soo veel in mij vermo\"\ngen was den ambassr. sogt hier tehouden\nom bij aldien genoodsaakt wierdt op d'\nscheepen en hier van daan te vlugten, hem\nmede te konnen neemen,",
+      "translation": "but one day he was of one mind and the next of another again, so that little reliance was to be placed on what he said.\n\nAll who had ships or sloops [?] here brought their best goods on board, since war was daily expected, in order to be able to flee as speedily as possible, or at the first rumour, so that everyone lived in great unease; for which reason I sought, as far as was in my power, to keep the ambassador here, so that, if I were obliged to flee to the ships and away from here, I could take him along."
+    },
+    {
+      "continued": false,
+      "date_ms": "Dinsdag. 21.",
+      "date_iso": "1741-11-21",
+      "place_ms": "",
+      "text": "sondt d'heer smart weeder een brieff\nmet sijn dienaar, /: op mij versoek :/ naa\nden Peguse koning, om aan die vorst te\nversoeken dat den Candiase Priester met\nsijn dienaar geliefde, te larrigeeren en op\nsiriam bij haar ambassr. senden:",
+      "translation": "Tuesday the 21st Mr Smart again sent a letter by his servant (at my request) to the King of Pegu, to request that prince that he would be pleased to release the Candian priest with his servant and send them to Siriam [Syriam] to their ambassador."
+    },
+    {
+      "continued": false,
+      "date_ms": "Woensdag: 22. 23 24, en 25.,",
+      "date_iso": "1741-11-22",
+      "place_ms": "",
+      "text": "alle dese dagen niets\nannotabels voorgevallen: Edog 't gerugt\nvan den oorlog begon dagelijks meerder,\ndaar wierdt ook gerugt uijt gestroijt\ndat d' Pegunees, alle Europeese, en andre\nnation, wilde vermoorden, 't welk\njder Even seer op sijn hoede deed weesen,\nen men hoorde dagelijks nieuwe ^\"swaregeden en quaade tijdinge terwijl de nieuwe^ \"Pe\"\nguse koning, sig verbeelden en had laa\"\n\"ten wijs maaken, dat d' vreemde\n[catchword] natien",
+      "translation": "Wednesday the 22nd, 23rd, 24th and 25th: all these days nothing noteworthy occurred. But the rumour of the war grew daily greater; a rumour was also spread that the Peguers wanted to murder all Europeans and other nations, which made everyone equally very much on his guard, and one heard daily new difficulties and bad tidings, since the new King of Pegu imagined, and had let himself be persuaded, that the foreign nations"
+    }
+  ],
+  "uncertain": "'Craijloepen' (line 4) is doubtful in its second letter; the sense is small vessels (sloops). Near the foot a line in smaller writing ('swaregeden en quaade tijdinge terwijl de nieuwe') is inserted between two lines; it is placed after 'nieuwe' where the sense requires it, but 'nieuwe' may be meant to be replaced by it. 'ambassr.' has superscript letters brought down. The entry headed Woensdag covers 22 to 25 November.",
+  "summary": "At Syriam, late November 1741: shipowners move their goods aboard for fear of war, and the writer tries to keep the ambassador at hand in case of flight. 21 Nov Mr Smart writes again to the King of Pegu asking for the release of the Kandyan priest and his servant. 22-25 Nov: growing rumours of war and that the Peguers mean to kill all Europeans and other foreigners."
+}

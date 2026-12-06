@@ -1,0 +1,41 @@
+{
+  "leaf": 19,
+  "kind": "journal",
+  "running_head": "",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "",
+      "date_iso": "1741-09-14",
+      "place_ms": "",
+      "text": "water Genoeg was moesten meer dand\nhalve weg door 't water en modder tot\naan de knien toe marseeren, op de midd:\nquamen aan een dorpje Genaamt tan\"\n\"JanCon, daar ons eeten wierdt gegeven\nals vooren voeren inde namiddags\nweer met tonijs door een ander revier\"\n\"tje off spruijtje dog daar was meer\nwater, 't opperh:t van voorn: dorp voer\nmede om ons op martivaan, bij haar\nprins tebrengen\nTegen den avond, quamen op een Genaamt\nb[?]onnapatnam, daar wij bij de inwoonders in\nhuijs verdeelt wierden, die ons eeten en slaap\nplaats moesten Geeven",
+      "translation": "water enough, we had to march more than half the way through the water and mud up to the knees. At midday we came to a little village named tanJanCon, where food was given to us as before. In the afternoon we again went by tonijs through another little river or creek, but there was more water there. The chief of the aforesaid village went along to bring us to Martivaan [Martaban], to their prince.\n\nTowards evening we came to a [village] named b[?]onnapatnam, where we were distributed among the inhabitants in their houses, who had to give us food and a sleeping place."
+    },
+    {
+      "continued": false,
+      "date_ms": "Vrijdag 15.",
+      "date_iso": "1741-09-15",
+      "place_ms": "",
+      "text": "'smorgens wierden ons weer eeten gege\"\n\"ven, en daar na in 3. klijnen vaar\n\"tuijgen verdeelt voeren daar mede de\nrivier op quamen inde namidd: in\ndorp Genaamt Marracpoe[?] wierden\ndaar weder in een woning van een heij\"\n\"dens paap Gebragt daar ons eeten en\nslaap plaats gegeven wierdt als vooren\ndit landt is door Gaande waar men\nkoomt over vol van heijdense priesters",
+      "translation": "In the morning food was again given to us, and afterwards, divided among 3 small vessels, we went up the river with them and came in the afternoon to [a] village named Marracpoe [?]. There we were again taken to a dwelling of a heathen priest, where food and a sleeping place were given to us as before. This country is generally, wherever one comes, overfull of heathen priests."
+    },
+    {
+      "continued": false,
+      "date_ms": "Saturdag 17.",
+      "date_iso": "1741-09-16",
+      "place_ms": "",
+      "text": "bleven op 't voorn: dorpje terwijl de\nvaartuijgen tot ons vertrek klaar ge\"\n\"maakt wierden",
+      "translation": "We remained at the aforesaid little village while the vessels were made ready for our departure."
+    },
+    {
+      "continued": false,
+      "date_ms": "Sondag 17",
+      "date_iso": "1741-09-17",
+      "place_ms": "",
+      "text": "voeren weder door een reviertje,\nmet 3. klijnen vaartuijgen en qua\"\n\"men tegen den avondt op een dorpje\n[catchword] genaamt",
+      "translation": "We again went along a little river with 3 small vessels and came towards evening to a little village named"
+    }
+  ],
+  "uncertain": "The village name broken over lines 4-5 reads 'tan\" / \"JanCon'; the first letter of the second part could be J or S. 'Marracpoe': the sixth letter is p or k. The Saturday entry is numbered 17 in the manuscript (apparently for 16), the same as Sunday; the Friday number reads 15. 'op een Genaamt' lacks the noun (dorp). Final -en abbreviation flourishes given in full.",
+  "summary": "14-17 September 1741: the survivors wade through water and mud, pass the villages of tanJanCon, bonnapatnam and Marracpoe by small river boats (tonijs), are fed and lodged by villagers and in the houses of Buddhist priests, and continue upriver towards Martaban escorted by a village chief."
+}

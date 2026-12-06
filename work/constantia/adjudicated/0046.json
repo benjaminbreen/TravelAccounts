@@ -1,0 +1,53 @@
+[
+ {
+  "first": "sonde",
+  "second": "soude",
+  "correct": "soude",
+  "verdict": "second"
+ },
+ {
+  "first": "meede",
+  "second": "mede",
+  "correct": "meede",
+  "verdict": "first"
+ },
+ {
+  "first": "meede",
+  "second": "mede",
+  "correct": "mede",
+  "verdict": "second"
+ },
+ {
+  "first": "meede",
+  "second": "mede",
+  "correct": "mede",
+  "verdict": "second"
+ },
+ {
+  "first": "wild",
+  "second": "wilde",
+  "correct": "wilde",
+  "verdict": "equivalent",
+  "note": "final flourish stands for e; written out"
+ },
+ {
+  "first": "meede",
+  "second": "mede",
+  "correct": "mede",
+  "verdict": "second"
+ },
+ {
+  "first": "te onderrigten Vrijdag 22 23 24 25 26 en 27",
+  "second": "teonderrigten",
+  "correct": "te onderrigten",
+  "verdict": "equivalent",
+  "note": "date heading: first reader repeats it in the text, second keeps it in date_ms only; removed from text"
+ },
+ {
+  "first": "de",
+  "second": "d",
+  "correct": "de",
+  "verdict": "equivalent",
+  "note": "final flourish stands for e; written out"
+ }
+]

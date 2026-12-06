@@ -1,0 +1,57 @@
+[
+ {
+  "first": "swooren",
+  "second": "swoorven",
+  "correct": "swoorven",
+  "verdict": "second",
+  "note": "s-w-o-o-r-v-e-n"
+ },
+ {
+  "first": "Candiase",
+  "second": "Candiasz",
+  "correct": "Candiase",
+  "verdict": "first",
+  "note": "long s and final e-flourish"
+ },
+ {
+  "first": "&",
+  "second": "d",
+  "correct": "de",
+  "verdict": "second",
+  "note": "the d-with-flourish sign, not &"
+ },
+ {
+  "first": "mallebaarse",
+  "second": "mallebaarsz",
+  "correct": "mallebaarse",
+  "verdict": "first",
+  "note": "long s and final e-flourish"
+ },
+ {
+  "first": "m",
+  "second": "in",
+  "correct": "in",
+  "verdict": "second",
+  "note": "dotted i and n with end flourish"
+ },
+ {
+  "first": "wilde",
+  "second": "wild",
+  "correct": "wilde",
+  "verdict": "equivalent",
+  "note": "final flourish written out"
+ },
+ {
+  "first": "vanden boodem",
+  "second": "van den booden",
+  "correct": "vanden booden",
+  "verdict": "second",
+  "note": "final n; 'vanden' written as one word"
+ },
+ {
+  "first": "plaatse",
+  "second": "plaatsen",
+  "correct": "plaatsen",
+  "verdict": "second"
+ }
+]

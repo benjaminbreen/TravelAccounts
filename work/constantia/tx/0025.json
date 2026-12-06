@@ -1,0 +1,25 @@
+{
+  "leaf": 25,
+  "kind": "journal",
+  "running_head": "",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "",
+      "date_iso": "1741-10-03",
+      "place_ms": "",
+      "text": "off Englisch schip, naa de Custcormandel\noff bengaalen te geraaken, om op 't spoedigst[e]\nweer bij onse Comp: en met d' ambassadeu[rs]\nop seijlon te komen, dog wierd afgeslaage[n]\nen geseijt dat sij ons op pegu bij den ko[\"]\n\"ning soude brengen; alsoo dat order va[n]\ndien vorst waar 't welk seer droevig[e]\nvoortekenen voor ons waren, alsoo\nde Loos[?] en andre menschen ons seijden\ndat dien koning, wanneer der Europ[e\"]\n\"sen in sijn landt quamen 't sij door\nschipbreuk off andersints, hij die niet\nligt larrigeerden, maar 8. a 10. Ja meer\nJaaren daar aan hielt, en dan nog\neerst een aansienelijk present voor\nhaar verlossing moest werden gegev[en]\ngelijk sij aan eenige Englischen van\nscheepen die hier gebleven waaren\nhadde gedaan hebbende deselve bij de 4.\nJaaren aangehouden, en toe nog een ge[\"]\n\"schenk van 5. à 6: duijsent ropijen\nmoeten stuuren voor haar verlossi[ng]\nal hoe wel sij niet wisten wat de[se]\nkoning soude doen terwijl hij eerst nie[u]\naangekomen was: daar wierd ook\neen uijt haar raaden, g'ordineert om\nmet ons na haar koning tot pegu te\n\"gaan:",
+      "translation": "or English ship to get to the Coromandel Coast or Bengal, so as to come as speedily as possible back to our Company, and with the ambassadors to Ceylon. But this was refused, and we were told that they would bring us to Pegu to the king, as that was the order of that sovereign; which were very sad omens for us, since de Loos [?] and other people told us that that king, when Europeans came into his land, whether by shipwreck or otherwise, did not readily release them, but kept them there 8 to 10, yes more, years, and that then a considerable present still had first to be given for their release, as they had done to some English from ships that had been wrecked here, having detained them about 4 years, and they had moreover had to send a gift of 5 to 6 thousand rupees for their release; although they did not know what this king would do, since he had only newly come in. One of their councillors was also ordered to go with us to their king at Pegu."
+    },
+    {
+      "continued": false,
+      "date_ms": "Woensdag 4.",
+      "date_iso": "1741-10-04",
+      "place_ms": "",
+      "text": "moesten weer in haar vergadering\nkoomen, om een brieff te haalen door\nden prins en sijn raaden getekent\n[catchword] waar",
+      "translation": "We had to come into their assembly again, to fetch a letter signed by the prince and his councillors, in which"
+    }
+  ],
+  "uncertain": "The right edge of the text runs into the gutter of the binding, so the last one to three letters of many lines are hidden; letters supplied are in square brackets (spoedigst[e], ambassadeu[rs], afgeslaage[n], ko[\"], va[n], droevig[e], Europ[e\"], gegev[en], ge[\"], verlossi[ng], de[se], nie[u]). 'de Loos' reads so with a capital L; it is not clear whether this is a person's name or another word. 'larrigeerden' as written. 'Custcormandel' is written as one word. 'toe nog' as written. Final -en flourishes given in full.",
+  "summary": "3-4 October 1741, at Martaban: the request to go to Syriam and leave by a French or English ship for Coromandel or Bengal is refused; they are to be taken to the king at Pegu. They are told the king holds shipwrecked Europeans for eight or ten years and demands a present for release, as with some English held four years and ransomed for 5,000-6,000 rupees. On 4 October they are called to collect a letter signed by the prince and council."
+}

@@ -1,0 +1,86 @@
+[
+ {
+  "first": "dienaa",
+  "second": "dienaar",
+  "correct": "dienaa[r]",
+  "verdict": "equivalent",
+  "note": "gutter: one reader supplies the hidden letters"
+ },
+ {
+  "first": "wier",
+  "second": "wierd",
+  "correct": "wier[d]",
+  "verdict": "equivalent",
+  "note": "gutter: one reader supplies the hidden letters"
+ },
+ {
+  "first": "daag",
+  "second": "daage",
+  "correct": "daag[e]",
+  "verdict": "equivalent",
+  "note": "gutter: one reader supplies the hidden letters"
+ },
+ {
+  "first": "Comps",
+  "second": "Comp",
+  "correct": "Comp",
+  "verdict": "second",
+  "note": "the tall last letter is the p itself, no s; edition form Comp:"
+ },
+ {
+  "first": "dan",
+  "second": "da",
+  "correct": "da[n]",
+  "verdict": "equivalent",
+  "note": "gutter: one reader supplies the hidden letters"
+ },
+ {
+  "first": "ee",
+  "second": "een",
+  "correct": "ee[n]",
+  "verdict": "equivalent",
+  "note": "gutter: one reader supplies the hidden letters"
+ },
+ {
+  "first": "Comps",
+  "second": "Comp",
+  "correct": "Comp",
+  "verdict": "second",
+  "note": "the tall last letter is the p itself, no s; edition form Comp:"
+ },
+ {
+  "first": "te mee",
+  "second": "temeer",
+  "correct": "temee[r]",
+  "verdict": "equivalent",
+  "note": "gutter: one reader supplies the hidden letters; word division"
+ },
+ {
+  "first": "Comps",
+  "second": "Comp",
+  "correct": "Comp",
+  "verdict": "second",
+  "note": "the tall last letter is the p itself, no s; edition form Comp:"
+ },
+ {
+  "first": "verpasteneren te meer",
+  "second": "vergasteneren temeer",
+  "correct": "vergasteneren te meer",
+  "verdict": "second",
+  "note": "g, not p; temeer written as one word"
+ },
+ {
+  "first": "d een a",
+  "second": "t aan",
+  "correct": "d' en an",
+  "verdict": "neither",
+  "note": "d with stroke, then en, then an in full; der on next line"
+ },
+ {
+  "first": "ko",
+  "second": "kon",
+  "correct": "ko[n]",
+  "verdict": "equivalent",
+  "note": "gutter: one reader supplies the hidden letters"
+ }
+]

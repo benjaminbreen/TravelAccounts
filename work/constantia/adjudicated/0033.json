@@ -1,0 +1,37 @@
+[
+ {
+  "first": "kla",
+  "second": "klaa",
+  "correct": "kla[ar]",
+  "verdict": "equivalent",
+  "note": "line end in the gutter; letters supplied in brackets"
+ },
+ {
+  "first": "do=",
+  "second": "do",
+  "correct": "do=",
+  "verdict": "equivalent",
+  "note": "the = is the stroke under the raised o"
+ },
+ {
+  "first": "d",
+  "second": "de",
+  "correct": "de",
+  "verdict": "equivalent",
+  "note": "d with final flourish, written out de"
+ },
+ {
+  "first": "s",
+  "second": "",
+  "correct": "s",
+  "verdict": "first",
+  "note": "an s with a descender stands after maal, against the gutter"
+ },
+ {
+  "first": "gesondheij te raaken",
+  "second": "gesondhijd teraaken",
+  "correct": "gesondhijd te raaken",
+  "verdict": "second",
+  "note": "h, ij, d: no e before ij, and the d is visible; word division is a convention"
+ }
+]

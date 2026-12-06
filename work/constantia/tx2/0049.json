@@ -1,0 +1,23 @@
+{
+  "leaf": 49,
+  "kind": "journal",
+  "running_head": "",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "",
+      "date_iso": null,
+      "place_ms": "",
+      "text": "van 't gebleven scheepsvolk meer bij[?]\nons bleeff, als den Jong matroos Jan\nvan Loenen, van Colombo die met de\nambass:r naar pegu waar,"
+    },
+    {
+      "continued": false,
+      "date_ms": "Woensdag: 10.",
+      "date_iso": "1742-01-10",
+      "place_ms": "",
+      "text": "10. quam den mallebaar die met den\nambass:r naar pegu, waar geweest, hi[cut]\nweder terug[?], en bragt de tijding dat d[cut]\nambass:r met den Candias priester e[cut]\ndienaar gelarrigeert waare, om tek[cut]\n\"nen gaan waar heen en wanneer\nhij wilde.\nden boovengem: mallebaar, seijde ook\ndat den koning, hadde toegestaan, aan\nden ambass:r om soo veel priesters, va[cut]\nde eerste en grootste soort uijt sijn la[cut]\ntevoeren als voor sijn vorst benoodigt\nwaar, en ten dien einde vier van\ndito priesters, met haar gevolg en d[cut]\n\"naaren, en eenige kleijnen Jongens\nom, tot priesters op gevoed en onder\nweesen tewerden en had alhaar na[cut]\n\"men laaten op schrijven, en een ge[cut]\n\"brieff klaar maaken om tekonnen\nvertrekken maar die priesters, wa[cut]\n\"ren bij den koning, gekomen en ds[?][cut]\nom voor deesen teegenvoordigen t[cut]\ndaar van bevrijt teweesen voorge[cut]\nvende dat sij haar vrinden en bl[cut]\nverwanten, soo niet konde verlaat[cut]\nvermits den oorlog maar dat sij we[cut]\n[catchword] geneegen"
+    }
+  ],
+  "uncertain": "Verso page: the right-hand line ends run into the gutter and are cut off in the scan; marked [cut] where letters are lost. 'terug' looks like 'tering' on the page. 'gelarrigeert' read letter by letter (for gelargeert?). 'ds' before the cut in 'gekomen en ds' is doubtful.",
+  "summary": "Only the boy sailor Jan van Loenen of Colombo remains; on 10 January the Malabar returns from Pegu reporting that the ambassador and the Kandyan priest have leave to depart, and that the Pegu priests chosen to go asked the king to be excused because of the war."
+}

@@ -1,0 +1,30 @@
+{
+  "leaf": 45,
+  "kind": "journal",
+  "running_head": "",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "",
+      "date_iso": null,
+      "place_ms": "",
+      "text": "oordeelde soude aan wenden om ons te b[e]\"\n\"vrijen van daar temoeten koomen\n\"almoest er ook soo 't niet anders we[e]\"\n\"sen, konde een klijn presentie voorgege[ven]\nwerden, maar soo 't voor niet konde\nverkrijgen sulks deste beeter waar"
+    },
+    {
+      "continued": false,
+      "date_ms": "Woensdag: 20.",
+      "date_iso": "1741-12-20",
+      "place_ms": "",
+      "text": ""
+    },
+    {
+      "continued": false,
+      "date_ms": "Donderdag 21.",
+      "date_iso": "1741-12-21",
+      "place_ms": "",
+      "text": "quam d' heer sma[rt]\nhier weeder terug en seijde dat den\nambass: naar pegu, moest gaan, te[r]\"\n\"wijl ^den^ koning hem nog sijn volk a[n]\"\n\"ders niet wilde larrigeeren, maar\nwat ons belangde, dat dien vorst, daa[r]\nniet verder van gesproken had soo\ndat wij wel van hier konde gaan:\nen dat 't ook wel soude konnen\ngebeuren, dat die priesters daar om\nuijt gesonden waar soude erlangen\ndog dat sulks niet voor vast konde\nversekeren vermits den koning, daa[r]\nsijn woord niet hadt toe willen ge\"\nven, voor aleer den ambass:r self[s]\n\"mondeling gesproken hadt, maar\nmoest eenige presente mede neem[en]\nsoo aan den koning als hofsgrooten\nen seijde dat aan 4. gouverneurs, di[e]\ndaar waaren jder een klijn gesche[nk]\nmoest doen en aan den eerste\npriester van den koning, aan den\nkoning selfs watt grooter en bet[er]\nen verders eenige klijnigheeden\n[catchword] aan"
+    }
+  ],
+  "uncertain": "Right-hand line ends are lost in the gutter; bracketed letters are not visible. 'Woensdag: 20.' and 'Donderdag 21.' stand on one line with no text for the 20th. 'gouverneurs' is written in a contracted form (gouvneurs with an abbreviation stroke). 'sen, konde' could be 'sen, konde er'.",
+  "summary": "21 December 1741: Smart returns from Pegu and reports that the ambassador must go there himself with presents for the king, four governors, the chief priest and court grandees, since the king will not otherwise release his people; the shipwrecked Dutch are free to leave."
+}

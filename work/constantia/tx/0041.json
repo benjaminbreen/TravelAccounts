@@ -1,0 +1,33 @@
+{
+  "leaf": 41,
+  "kind": "journal",
+  "running_head": "",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "",
+      "date_iso": null,
+      "place_ms": "",
+      "text": "natjen die hier waaren hem wilde verraa[den]\nen meester van dit landt maaken:",
+      "translation": "nations who were here wanted to betray him and make themselves master of this country."
+    },
+    {
+      "continued": false,
+      "date_ms": "Sondag: 26.",
+      "date_iso": "1741-11-26",
+      "place_ms": "",
+      "text": "quam den dienaar van bovengem: heer sm[art]\ndie met den brieff naar den koning had [ge]\n\"weest hier weder terug, Edog met d' tijdin[g]\ndat voorn: vorst tot nog toe geen, Consent\nwilde verleenen aan d' Candianen om [te]\nvertrekken, d'heer smart wierdt nu self[s]\nook bij den koning op Pegu ontbooden, o[m]\nvan alles saaken mondeling met dien vo[rst]\nte spreeken terwijl hij door quaade mens[en]\nonderrigt waar, dat dien heer aanleij\"\n\"ding soude hebben gegeven aan d' vreem[de]\nnatien om dit landt met geweldt te\nvermeesteren, sijnde dit dan weer ee[n]\nswaarigheijd op nieuws, daar quam ook\ndien selfde dato een ambassr van Pegu\nop Siriam, met 600 gewapende solda\"\nten, bij hem, om meergem: heer sma[rt]\nna Pegu te geleijden, dan wel 't sij med\noff teegen, sijn sin aldaar te brengen.",
+      "translation": "Sunday the 26th the servant of the above-mentioned Mr Smart, who had been to the king with the letter, came back here again, but with the news that the aforesaid prince would so far grant no consent to the Candians to depart. Mr Smart himself was now also summoned to the king at Pegu, to speak with that prince by word of mouth about all matters, since he had been informed by evil people that that gentleman had given occasion to the foreign nations to take possession of this country by force, this then being once more a new difficulty. On the same date there also came an ambassador from Pegu to Siriam [Syriam], with 600 armed soldiers with him, to conduct the oft-mentioned Mr Smart to Pegu, or else to bring him there whether with or against his will."
+    },
+    {
+      "continued": false,
+      "date_ms": "Maandag. 27.",
+      "date_iso": "1741-11-27",
+      "place_ms": "",
+      "text": "vertrok van hier naar bengaa\"\n\"len een Englisch schip sondt met 't selv[e]\neen brieff mede aan d' Regering aldaar\nverstonde ook dat met 't selfde schip, waa[ren]\nvertrokken 5. van mij bij hebbende volk\nals namentlijk.\nJudocus Matthijsz. timmerman van brusse[l]\nJan swaardweger . . van Colbergen mattro[os]\nJacob van Putten . . „ uitregt do\n[catchword] Benjamin",
+      "translation": "Monday the 27th an English ship left here for Bengaalen [Bengal]. Sent a letter along with it to the government there. Also learned that with the same ship there had departed 5 of the people I had with me, namely:\n\nJudocus Matthijsz., carpenter, of Brussel [Brussels]\n\nJan Swaardweger, of Colbergen, sailor\n\nJacob van Putten, of Uitregt [Utrecht], ditto"
+    }
+  ],
+  "uncertain": "Verso: many line ends are hidden in the gutter; the missing letters are supplied in square brackets ('brusse[l]', 'mattro[os]' included). The figure after 'vertrokken' is read as 5 (this hand's 5 is an open hooked form; five names are listed, the last two on the next leaf). 'onderrigt waar' as written (for was). 'Judocus Matthijsz.' ends in an sz-like abbreviation; 'swaardweger' with a small initial.",
+  "summary": "26 Nov 1741: Smart's servant returns from Pegu; the king refuses to let the Kandyans leave and summons Smart, suspecting him of inciting foreigners to seize the country; an envoy with 600 armed men arrives at Syriam to take Smart to Pegu. 27 Nov: an English ship sails for Bengal carrying a letter and five of the writer's men, who left on it (Judocus Matthijsz., Jan Swaardweger, Jacob van Putten; two more named on the next leaf)."
+}

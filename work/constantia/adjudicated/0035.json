@@ -1,0 +1,16 @@
+[
+ {
+  "first": "prijkel",
+  "second": "perijkel",
+  "correct": "prijkel",
+  "verdict": "first",
+  "note": "begins with the same crossed p as present and priesters on this page"
+ },
+ {
+  "first": "konin te geeven",
+  "second": "koning tegeven",
+  "correct": "konin[g] te geven",
+  "verdict": "second",
+  "note": "geven with a single e; the g of koning is in the gutter; word division is a convention"
+ }
+]

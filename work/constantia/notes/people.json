@@ -1,0 +1,578 @@
+[
+ {
+  "id": "van-schaik",
+  "type": "person",
+  "name": "Cornelis van Schaik",
+  "forms": [
+   "Cornelis van schaik",
+   "C:s V:n Schaik",
+   "Capt:n",
+   "Schaik"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Of Utrecht, commander (gesaghebber) of the yacht Constantia and writer of the relation and journal. He signs the relation at Syriam on 28 October 1741, the report at Tegenapatnam on 16 February 1742 and the journal at Jaffna on 27 February 1742. Not found in the VOC personnel index.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "de-jong-pieter",
+  "type": "person",
+  "name": "Pieter de Jong",
+  "forms": [
+   "Pieter de Jong",
+   "P:r De Jong",
+   "P:r de Jong",
+   "De Jong:"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Of Rotterdam, second mate (onderstuurman) of the Constantia. He stayed with the commander throughout, went back up to Syriam with him on 24 January 1742 to fetch the ambassador, and signs the relation, the report and Smart's account.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "muller-marten",
+  "type": "person",
+  "name": "Marten Muller",
+  "forms": [
+   "marten muller",
+   "Marten muller",
+   "M:n Muller"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Second mate of the Constantia; he was sounding to starboard when the yacht struck. One of the four officers lodged in Smart's house at Syriam. The roll gives his home as “Luijk”, a doubtful reading.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "ronsdorff-barent-fredrik",
+  "type": "person",
+  "name": "Barent Fredrik Ronsdorff",
+  "forms": [
+   "barent fredrick ronsdorff",
+   "barent fredrick Rontdorff",
+   "B: F: Ronsdorff"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Surgeon of the Constantia, called “meester” in the journal and “onderm[eester]” in the roll. He signs the report of 16 February 1742 and Smart's account, and with the English doctor at Syriam treated the wounded servant of the Kandyan priest. The surname is read Rontdorff once.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "swaardveger-jan",
+  "type": "person",
+  "name": "Jan Swaardveger",
+  "forms": [
+   "Jan Swaardveeger",
+   "Jan swaardveger",
+   "Jan swaardweger"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Sailor of Kolberg who spoke English and sounded with the pilot's own line on the night of the wreck. He drifted ten days on the raft, saw 32 people die on it, and reached Martaban on 27 September 1741. He left Syriam for Bengal in an English ship on 27 November.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "loujes-jan",
+  "type": "person",
+  "name": "Jan Loujes",
+  "forms": [
+   "Loujes"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Quartermaster of the Constantia, drowned on 10 September 1741 when a cannon fell on the boat. The surname may be read Loijes.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "matthijsz-judocus",
+  "type": "person",
+  "name": "Judocus Matthijsz",
+  "forms": [
+   "Judocus Matthijsz",
+   "Judocus mattheijsz"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Carpenter of the Constantia, of Brussels, one of the 23 saved in the boat. He left Syriam for Bengal in an English ship on 27 November 1741. A Judocus Matthijsz was registered at Middelburg in 1739 in the VOC personnel index; not confirmed as the same man.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "van-putten-jacob",
+  "type": "person",
+  "name": "Jacob van Putten",
+  "forms": [
+   "Jacob van Putten",
+   "Jacob van putten"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Sailor of Utrecht. He left Syriam for Bengal in an English ship on 27 November 1741.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "gerlag-benjamin",
+  "type": "person",
+  "name": "Benjamin Gerlag",
+  "forms": [
+   "Benjamin Gerlag",
+   "benjamen gerlag",
+   "Benjamin"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Sailor of Danzig. He left Syriam for Bengal in an English ship on 27 November 1741.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "biescamp-abel",
+  "type": "person",
+  "name": "Abel Biescamp",
+  "forms": [
+   "Abel biescamp",
+   "abel biesCamp"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Sailor of Leiden. He left Syriam for Bengal in an English ship on 27 November 1741.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "govertsz-roelof",
+  "type": "person",
+  "name": "Roelof Govertsz",
+  "forms": [
+   "Roeloff govertse",
+   "Roelof govertsz"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Quartermaster, of Bergen. He left Syriam for Madras on 9 January 1742 in the English ship of Captain Thomas Brisker.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "van-campen-jan",
+  "type": "person",
+  "name": "Jan van Campen",
+  "forms": [
+   "Jan van Campen"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Sailor of Waspik. He left Syriam for Madras in an English ship on 9 January 1742.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "steen-jan",
+  "type": "person",
+  "name": "Jan Steen",
+  "forms": [
+   "Jan steen",
+   "Jan Steen"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Sailor of Deventer. He left Syriam for Madras in an English ship on 9 January 1742.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "cornelisz-dirck",
+  "type": "person",
+  "name": "Dirck Cornelisz",
+  "forms": [
+   "dirck Cornelisz"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Sailor of Nieuwerkerk. He left Syriam for Madras in an English ship on 9 January 1742.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "weijbeeck-hermanus",
+  "type": "person",
+  "name": "Hermanus Weijbeeck",
+  "forms": [
+   "hermanus Weijbeeck",
+   "hermanus weijbeeck"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Sailor of Amsterdam. He left Syriam for Madras in an English ship on 9 January 1742.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "schravelaar-jan",
+  "type": "person",
+  "name": "Jan Schravelaar",
+  "forms": [
+   "Jan schravelaar"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Sailor of Delft. He left Syriam for Madras in an English ship on 9 January 1742.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "visscher-johannes",
+  "type": "person",
+  "name": "Johannes Visscher",
+  "forms": [
+   "Johannes visscher"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Sailor of Schoonhoven. He left Syriam for Madras in an English ship on 9 January 1742.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "van-loenen-jan",
+  "type": "person",
+  "name": "Jan van Loenen",
+  "forms": [
+   "Jan van Loenen",
+   "van Loenen"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Young sailor of Colombo, the only one of the crew left with the officers after 9 January 1742. He went to Pegu with the ambassador on 28 December 1741 to interpret Sinhalese, and came away with the officers in the Broxbournbury.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "hutton-john",
+  "type": "person",
+  "name": "John Hutton",
+  "forms": [
+   "Capt:n John hutton",
+   "Engels Loos",
+   "Englesch Loos"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The English pilot, who was trading at Martaban and came on board on 7 September 1741, agreeing to take the yacht into the Syriam river for 100 rupees. He was saved in the boat with his servant. The journal never names him; the attestation of 10 January 1742 by Smart, Collings and Fernandes clears him of blame for the wreck. Probably the Mr Hutton who was writing to Smart from Pegu in 1742.",
+  "sources": [
+   "<i>Records of Fort St George: Letters from Fort St George 1742–43</i> (1932), no. 60"
+  ],
+  "checked": false
+ },
+ {
+  "id": "smart-jonathan",
+  "type": "person",
+  "name": "Jonathan Smart",
+  "forms": [
+   "Jonatam Smart",
+   "Jona:t: Smart",
+   "heer Smart",
+   "heer smart",
+   "smart"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Madras free merchant and East India Company resident at Syriam, in charge of the factory there from the 1730s until it was burned in 1743. He housed and clothed the survivors, wrote to the king for them, advanced 1,200 ticals for the envoy's presents and passage, and carried them to the Coromandel coast in his own ship. The manuscript writes Jonatam.",
+  "sources": [
+   "Hall, <i>Early English Intercourse with Burma (1587–1743)</i> (1928), pp. 232–240",
+   "<i>Records of Fort St George: Diary and Consultation Book of 1742</i> (1931)"
+  ],
+  "checked": true
+ },
+ {
+  "id": "collings-michael",
+  "type": "person",
+  "name": "Michael Collings",
+  "forms": [
+   "mich:le Collings"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Master of Smart's ship Broxbournbury, and the unnamed captain who went down the river with the party on 22 January 1742. He was in the English factory when the Mon forces took Syriam in December 1740, and signs the attestation for the pilot.",
+  "sources": [
+   "Hall, <i>Early English Intercourse with Burma (1587–1743)</i> (1928), p. 232",
+   "<i>Records of Fort St George: Diary and Consultation Book of 1742</i> (1931)"
+  ],
+  "checked": true
+ },
+ {
+  "id": "fernandes-jono",
+  "type": "person",
+  "name": "Jono Fernandes",
+  "forms": [
+   "Jono fernandes"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Third signatory of the attestation for the pilot, Syriam, 10 January 1742. Presumably one of the Portuguese residents of Syriam. Not identified.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "white-le-blanc-john",
+  "type": "person",
+  "name": "John White Le Blanc",
+  "forms": [
+   "John White Le Blanc",
+   "J: white Le blan"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Factor of the Moorish vessel Fettuchand, who put the English attestation into French. Not identified.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "le-camus",
+  "type": "person",
+  "name": "R. Le Camus",
+  "forms": [
+   "R:s LeCamus"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Translated the attestation from French into Dutch at Colombo on 17 March 1742. Not identified.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "vermont-steven",
+  "type": "person",
+  "name": "Steven Vermont",
+  "forms": [
+   "steven vermont",
+   "steeven vermondt",
+   "Vermondt"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Junior merchant (onderkoopman) and VOC chief of Porto Novo. He received the survivors at Fort St David on 9 February 1742, found the ambassador a house, paid Smart's bill before the order from Nagapattinam came, and took in the journal, relation, report and roll.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "sichterman-jan-albert",
+  "type": "person",
+  "name": "Jan Albert Sichterman",
+  "forms": [
+   "Sicterman"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Director of the VOC in Bengal, 1734–1744. The commander wrote to him from Syriam on 24 October 1741, by a two-masted brigantine, to report the loss of the yacht.",
+  "sources": [
+   "Wikipedia, “Jan Albert Sichterman”",
+   "https://www.wikidata.org/wiki/Q1322066"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q1322066"
+ },
+ {
+  "id": "brisker-thomas",
+  "type": "person",
+  "name": "Thomas Brisker",
+  "forms": [
+   "thomas brisker"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Captain of the English ship, name unknown to the writer, in which seven of the crew left Syriam for Madras on 9 January 1742. The surname is a doubtful reading. Not identified.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "doranegama-muhandiram",
+  "type": "person",
+  "name": "Doranegama Muhandiram (Doranāgama Rāla)",
+  "forms": [
+   "eerste sendeling",
+   "eersten sendeling",
+   "Candiase gesant",
+   "gesant van Candi",
+   "Candiase ambass:",
+   "ambassadeur",
+   "ambass:r",
+   "ambassr:",
+   "ambassr.",
+   "gesant"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "First envoy of the king of Kandy, sent to Pegu for Buddhist monks. The manuscript never names him; the Governor-General's letter of 5 December 1742 calls him Dornegamme Mohandiram. He went up to Pegu on 28 December 1741 and came back with a royal letter, return presents and a promise of monks for the next year. He died at Batavia on the second mission of 1747.",
+  "sources": [
+   "<i>Generale Missiven van Gouverneurs-Generaal en Raden aan Heren XVII</i>, vol. X (1737–1743), p. 897",
+   "Lehrer, “Dangerous Friendships in Eighteenth-Century Buddhist Laṅkā and Siam”, <i>Itinerario</i> 46 (2022), p. 406"
+  ],
+  "checked": true
+ },
+ {
+  "id": "second-envoy",
+  "type": "person",
+  "name": "The second Kandyan envoy",
+  "forms": [
+   "2 sendeling",
+   "2e. sendeling",
+   "2.de ambassadeu"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The second of the two ambassadors of the king of Kandy saved in the boat. He fell sick at Martaban, was carried aboard the boat to Syriam, died there on 29 October 1741 and was cremated by the Malabars at the first envoy's request. Not named in the manuscript or in the sources consulted.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "kandyan-priest",
+  "type": "person",
+  "name": "The Kandyan priest",
+  "forms": [
+   "Candiase Priester",
+   "Candias priester"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "A Buddhist priest of the envoys' retinue who went ashore with his servant on 7 September 1741 and travelled overland to Pegu. Both were wounded with a lance on the way and held by the king until the envoy fetched them in January 1742. Perhaps the “Sāmaṇera of Vaṭavana” who, in the Saṅgharāja Sādhucariyāva, got ashore and was robbed and beaten.",
+  "sources": [
+   "Lehrer, “Dangerous Friendships in Eighteenth-Century Buddhist Laṅkā and Siam”, <i>Itinerario</i> 46 (2022), p. 406"
+  ],
+  "checked": false
+ },
+ {
+  "id": "smim-htaw",
+  "type": "person",
+  "name": "Smim Htaw Buddhaketi, king of Pegu",
+  "forms": [
+   "Peguse koning",
+   "peguse koning",
+   "peguse vorst",
+   "koning tot pegu",
+   "koning op Pegu"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "King of the restored Mon kingdom of Pegu, raised to the throne in December 1740; “Sementho” in the Madras records. Smart calls him a rebel and a set-up prince and says he has no say over the monks. He received the Kandyan envoy, allowed monks to go, and when they declined gave a letter and presents for the king of Kandy.",
+  "sources": [
+   "Hall, <i>Early English Intercourse with Burma (1587–1743)</i> (1928), p. 233",
+   "Wikipedia, “Smim Htaw Buddhaketi”",
+   "https://www.wikidata.org/wiki/Q7544786"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q7544786"
+ },
+ {
+  "id": "vijaya-rajasinha",
+  "type": "person",
+  "name": "Śrī Vijaya Rājasiṃha, king of Kandy",
+  "forms": [
+   "Koning, Van Candia",
+   "koning van Candia",
+   "Candiase vorst",
+   "vorst, van Candia",
+   "vorst in Candia"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "King of Kandy, 1739–1747, who sent the envoys to find monks able to restore higher ordination. The council at Martaban said it knew neither this king nor the land of Candia or Ceylon.",
+  "sources": [
+   "<i>Generale Missiven van Gouverneurs-Generaal en Raden aan Heren XVII</i>, vol. X (1737–1743), p. 770",
+   "Lehrer, “Dangerous Friendships in Eighteenth-Century Buddhist Laṅkā and Siam”, <i>Itinerario</i> 46 (2022), p. 406",
+   "https://www.wikidata.org/wiki/Q7586336"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q7586336"
+ },
+ {
+  "id": "mahadhammaraza-dipadi",
+  "type": "person",
+  "name": "Mahadhammaraza Dipadi, king of Ava",
+  "forms": [
+   "koning van ava"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "King of Ava, 1733–1752, the “former king” whose governors held Pegu and Syriam until the rising of 1740. Smart said that under him the envoy would have had no chance of obtaining monks. Troops went up through Syriam in December 1741 to make war on him.",
+  "sources": [
+   "Wikipedia, “Mahadhammaraza Dipadi”",
+   "https://www.wikidata.org/wiki/Q3056671"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q3056671"
+ }
+]

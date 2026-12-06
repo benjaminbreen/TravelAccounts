@@ -1,0 +1,21 @@
+[
+ {
+  "first": "somtijdts",
+  "second": "somtijds",
+  "correct": "somtijdts",
+  "verdict": "first"
+ },
+ {
+  "first": "Loosmans Costu",
+  "second": "Lootsmans Constu",
+  "correct": "Loosmans Constu",
+  "verdict": "neither",
+  "note": "one tall long s, no t, in Loosmans; C-o-n-s-t-u at the line end"
+ },
+ {
+  "first": "s",
+  "second": "t",
+  "correct": "'s",
+  "verdict": "first"
+ }
+]

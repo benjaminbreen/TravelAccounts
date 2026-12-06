@@ -1,0 +1,51 @@
+[
+ {
+  "first": "hadd",
+  "second": "hadde",
+  "correct": "hadde",
+  "verdict": "equivalent",
+  "note": "final stroke for e/en; written out in tx"
+ },
+ {
+  "first": "sonde",
+  "second": "soude",
+  "correct": "soude",
+  "verdict": "second",
+  "note": "u with a stroke over it: soude"
+ },
+ {
+  "first": "Sondag",
+  "second": "",
+  "correct": "Sondag",
+  "verdict": "equivalent",
+  "note": "weekday/day number stands in the margin; held in date_ms"
+ },
+ {
+  "first": "van d",
+  "second": "vande",
+  "correct": "van de",
+  "verdict": "equivalent",
+  "note": "final stroke for e/en; written out in tx"
+ },
+ {
+  "first": "sonde",
+  "second": "soude",
+  "correct": "soude",
+  "verdict": "second",
+  "note": "u with a stroke over it: soude"
+ },
+ {
+  "first": "edog",
+  "second": "dog",
+  "correct": "Edog",
+  "verdict": "first",
+  "note": "capital E is written"
+ },
+ {
+  "first": "sonde",
+  "second": "soude",
+  "correct": "soude",
+  "verdict": "second",
+  "note": "u with a stroke over it: soude"
+ }
+]

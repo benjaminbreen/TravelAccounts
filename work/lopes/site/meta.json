@@ -1,0 +1,43 @@
+{
+ "slug": "lopes",
+ "short": "Lopes on the Pacheco embassy",
+ "title": "Cópia da relação que o Padre Estêvão Lopes dá do embaixador da China Francisco Xavier de Assis Pacheco",
+ "keeper": "Estêvão Lopes, S.J.",
+ "dates": "1752–1753",
+ "years": [
+  1752,
+  1753
+ ],
+ "repository": "Biblioteca Pública de Évora",
+ "shelfmark": "Cod. CXVI/2-11, n.º 45",
+ "language": "Portuguese",
+ "kind": "Embassy relation",
+ "regions": [
+  "China",
+  "Macau"
+ ],
+ "translated": true,
+ "reading": "once",
+ "summary": "",
+ "cover": 0,
+ "leaves": 4,
+ "leafLabel": "Image",
+ "source": {
+  "name": "Biblioteca Nacional Digital",
+  "url": "https://purl.pt/32781",
+  "pageUrl": "https://purl.pt/32781",
+  "image": "https://permalinkbnd.bnportugal.gov.pt/i/?IIIF=/06/92/f7/42/0692f742-73c0-4cf0-ae30-3280d4eeb749/iiif/1997318_0000_{page6}.tif/full/{w},/0/default.jpg",
+  "rights": "Biblioteca Pública de Évora; Biblioteca Nacional Digital"
+ },
+ "facts": [],
+ "sections": [
+  {
+   "id": "all",
+   "title": "The text",
+   "from": 0,
+   "to": 3,
+   "dates": "",
+   "blurb": ""
+  }
+ ]
+}

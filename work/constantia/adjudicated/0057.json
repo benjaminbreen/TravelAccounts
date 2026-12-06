@@ -1,0 +1,120 @@
+[
+ {
+  "first": "van d",
+  "second": "vande",
+  "correct": "van de",
+  "verdict": "equivalent",
+  "note": "final stroke for e/en; written out in tx"
+ },
+ {
+  "first": "d",
+  "second": "de",
+  "correct": "de",
+  "verdict": "equivalent",
+  "note": "final stroke for e/en; written out in tx"
+ },
+ {
+  "first": "/",
+  "second": "",
+  "correct": "/",
+  "verdict": "first",
+  "note": "closing stroke after aanhielden at the line end"
+ },
+ {
+  "first": "ambass r wild largeeren",
+  "second": "ambass= wilde larrigeeren",
+  "correct": "ambass:r wilde larrigeeren",
+  "verdict": "second",
+  "note": "l-a-r-r-i-g-e-e-r-e-n; wilde by final stroke; ambass has superscript r and a line-filling ="
+ },
+ {
+  "first": "soud",
+  "second": "soude",
+  "correct": "soude",
+  "verdict": "equivalent",
+  "note": "final stroke for e/en; written out in tx"
+ },
+ {
+  "first": "deed",
+  "second": "deede",
+  "correct": "deede",
+  "verdict": "equivalent",
+  "note": "final stroke for e/en; written out in tx"
+ },
+ {
+  "first": "voor",
+  "second": "vor",
+  "correct": "voor[?][cut]",
+  "verdict": "first",
+  "note": "v-o-o-r visible, rest in the gutter"
+ },
+ {
+  "first": "",
+  "second": "23",
+  "correct": "23",
+  "verdict": "equivalent",
+  "note": "weekday/day number stands in the margin; held in date_ms"
+ },
+ {
+  "first": "d",
+  "second": "de",
+  "correct": "de",
+  "verdict": "equivalent",
+  "note": "final stroke for e/en; written out in tx"
+ },
+ {
+  "first": "wild",
+  "second": "wilde",
+  "correct": "wilde",
+  "verdict": "equivalent",
+  "note": "final stroke for e/en; written out in tx"
+ },
+ {
+  "first": "wild",
+  "second": "wilde",
+  "correct": "wilde",
+  "verdict": "equivalent",
+  "note": "final stroke for e/en; written out in tx"
+ },
+ {
+  "first": "d",
+  "second": "de",
+  "correct": "de",
+  "verdict": "equivalent",
+  "note": "final stroke for e/en; written out in tx"
+ },
+ {
+  "first": "resolveerd",
+  "second": "24 resolveerde",
+  "correct": "resolveerde",
+  "verdict": "equivalent",
+  "note": "final stroke for e/en; written out in tx; 24 is the marginal date"
+ },
+ {
+  "first": "gelargeer",
+  "second": "gelarrigeer",
+  "correct": "gelarrigeer",
+  "verdict": "second"
+ },
+ {
+  "first": "kond",
+  "second": "konde",
+  "correct": "konde",
+  "verdict": "equivalent",
+  "note": "final stroke for e/en; written out in tx"
+ },
+ {
+  "first": "d",
+  "second": "de",
+  "correct": "de",
+  "verdict": "equivalent",
+  "note": "final stroke for e/en; written out in tx"
+ },
+ {
+  "first": "d",
+  "second": "de",
+  "correct": "de",
+  "verdict": "equivalent",
+  "note": "final stroke for e/en; written out in tx"
+ }
+]

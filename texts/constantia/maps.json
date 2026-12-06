@@ -1,0 +1,69 @@
+{
+ "lede": "The relation and journal name the places the yacht and then the survivors passed. The first map shows the whole journey from Batavia to Jaffna; the second shows the Gulf of Martaban, where the yacht was lost. Every point opens the page it comes from.",
+ "method": "Each place is put at the modern town identified with the name in the manuscript. The anchorage, the wreck and the landing place are estimates from the courses and tides the relation describes and are no closer than the stretch of coast between the mouths of the Sittang and the Salween. The villages on the road to Martaban are not identified and are not drawn. The dashed line joins the places in order; it does not trace the course sailed.",
+ "colors": {},
+ "maps": [
+  {
+   "id": "journey",
+   "kind": "detail",
+   "title": "Batavia to Jaffna, June 1741 – February 1742",
+   "width": 1000,
+   "height": 900,
+   "bbox": [
+    76.0,
+    -8.5,
+    109.5,
+    22.5
+   ],
+   "connect": true,
+   "caption": "Out in the Constantia from Batavia by Malacca and Pulau Weh to the Gulf of Martaban; back in the Broxbournbury from Syriam to Fort St David, and by sloop to Jaffna.",
+   "labels": {},
+   "seaLabels": [
+    {
+     "text": "BAY OF BENGAL",
+     "lat": 13.5,
+     "lon": 88.5,
+     "size": 12
+    },
+    {
+     "text": "Andaman Sea",
+     "lat": 10.5,
+     "lon": 96.3,
+     "size": 11
+    },
+    {
+     "text": "INDIAN OCEAN",
+     "lat": -3.0,
+     "lon": 88.0,
+     "size": 12
+    }
+   ],
+   "itineraryTitle": "Movements"
+  },
+  {
+   "id": "gulf",
+   "kind": "detail",
+   "title": "The Gulf of Martaban",
+   "width": 900,
+   "height": 760,
+   "bbox": [
+    95.2,
+    15.4,
+    98.4,
+    17.8
+   ],
+   "connect": true,
+   "caption": "The wreck, the landing, Martaban, Syriam and Pegu. The positions of the wreck and the landing are estimates.",
+   "labels": {},
+   "seaLabels": [
+    {
+     "text": "Gulf of Martaban",
+     "lat": 15.9,
+     "lon": 96.6,
+     "size": 12
+    }
+   ],
+   "itinerary": false
+  }
+ ]
+}

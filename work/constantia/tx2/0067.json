@@ -1,0 +1,23 @@
+{
+  "leaf": 67,
+  "kind": "list",
+  "running_head": "",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "",
+      "date_iso": null,
+      "place_ms": "",
+      "text": "persoonen als:\nCornelis van schaik | van utregt gesaghebbe[r]\nPieter de Jong | \" Rotterd: onderstier[man]\nmarten muller | \" Luijk[?] do\nbarent fredrick ronsdorff | ridderhoede[?] onderm[eester]\nJan van Loenen | \" Colombo . Jonge[n]"
+    },
+    {
+      "continued": false,
+      "date_ms": "teegenpatnam den 15. februarij 174[2]",
+      "date_iso": "1742-02-15",
+      "place_ms": "",
+      "text": "/: onderstondt:/ teegenpatnam den 15. februarij 174[2]\n/: was getekend:/ C:s V:n schaik.\nAccordeert\n[signature with flourishes, illegible] Clercq[?]"
+    }
+  ],
+  "uncertain": "The ends of the right-hand column are lost in the gutter (ranks and the last digit of the year); bracketed letters supplied. 'Luijk' may be 'Luijt'. Ronsdorff's place reads 'ridderhoede', doubtful. The 5 of '15.' is written like a long s. 'utregt' has a stroke over the u and no i visible. Attesting signature illegible as before.",
+  "summary": "End of the roll: the five who arrived on 9 February 1742, Cornelis van Schaik commander, Pieter de Jong and Marten Muller mates, Barent Fredrick Ronsdorff surgeon's mate, and Jan van Loenen boy; dated Tegenapatnam 15 February 1742, with the clerk's attestation."
+}

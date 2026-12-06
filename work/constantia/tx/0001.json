@@ -1,0 +1,33 @@
+{
+  "leaf": 1,
+  "kind": "journal",
+  "running_head": "",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "",
+      "date_iso": null,
+      "place_ms": "",
+      "text": "Geen seijl konde voeren, is ook alsoo, na\nalsijn ankers verlooren te hebben, op\nstrant geset.\nwij boegde 't bij de wint op stuurboort,\nmet de steven om de noord Eijndelijk\n't landt van martivaan in 't gesigt\ngeloopen, sukkelende, aldaar met varia\"\n\"ble, travaatige winden, somtijdts ge\"\n\"ankert, wanneer geen baat konde doen\n\"met seijlen, een anker verlooren en een\nonbequaam tuijs gekreegen, hebbende maar\ntwee bequaamen ankers meer, is:",
+      "translation": "could carry no sail, was accordingly, after losing all her anchors, run ashore.\n\nWe hauled by the wind on the starboard [tack], with the stem to the north, and at last ran in sight of the land of Martivaan [Martaban], struggling along there with variable, squally winds, sometimes anchoring when we could gain nothing by sailing; lost one anchor and got one back unserviceable [?], having only two serviceable anchors left."
+    },
+    {
+      "continued": false,
+      "date_ms": "Den 7. September: 1741.",
+      "date_iso": "1741-09-07",
+      "place_ms": "",
+      "text": "ten anker leggende onder marti\"\n\"vaan een Engels Loos bij ons aanboort\n\"gekomen, die daar bij geval was, om\neenige Coopmanschap te drijven en accor\"\n\"deerde met ons 't Jagt inde Siriamse\n\"revier te brengen, naa Loosmans Constu\"\nmen, voor hondert ropijen resolveer\"\n\"de om 't spring vande nieuwe maan\nop ten ankert te blijven leggen alsoo\nde loos ons seijde dat 't met spring\"\n\"tij wat gevaarlijk waar, inde re\"\n\"vier te koomen,",
+      "translation": "Lying at anchor under Martivaan, an English pilot came on board us, who happened to be there to carry on some trade, and agreed with us to bring the yacht into the Siriam river, according to pilots' custom, for one hundred rupees. Resolved, because of the spring tide of the new moon, to remain lying at anchor, as the pilot told us that at spring tide it was somewhat dangerous to enter the river."
+    },
+    {
+      "continued": false,
+      "date_ms": "Den 9: September",
+      "date_iso": "1741-09-09",
+      "place_ms": "",
+      "text": "op de midd: quam ons touw te breeken\ndoor de siamente[?] sterke stroom van\nde vloed, sijnde een hollandts touw\nen 't swaarste anker dat aanboord\ngeweest had, soo dat nu niet meer\nals een goed anker hadden, daar\n[catchword] 's E Comp:",
+      "translation": "At midday our cable parted through the vehemently [?] strong current of the flood, it being a Dutch cable and the heaviest anchor that had been on board, so that we now had no more than one good anchor, on which"
+    }
+  ],
+  "uncertain": "Verso; the line ends run into the gutter and the last letters of several lines are cramped. 'op stuurboort': the first word is read as 'op' (could be an abbreviated 'over'). 'onbequaam tuijs gekreegen': read so, sense uncertain (an anchor recovered unserviceable?). 'siamente': first letters doubtful; an adverb or adjective qualifying 'sterke stroom'. 'Loos' is written for 'loots' (pilot) throughout. 'breeken': ending squeezed at the edge.",
+  "summary": "The sloop is run ashore after losing her anchors. The Constantia works up to the land of Martaban; on 7 September 1741 an English pilot agrees to take her into the Syriam river for 100 rupees after the spring tide; on 9 September the cable parts in the flood and the heaviest anchor is lost."
+}

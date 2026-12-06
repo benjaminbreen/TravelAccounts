@@ -1,0 +1,69 @@
+[
+ {
+  "first": "droge",
+  "second": "drooge",
+  "correct": "drooge",
+  "verdict": "second"
+ },
+ {
+  "first": "andere",
+  "second": "anderen",
+  "correct": "anderen",
+  "verdict": "second"
+ },
+ {
+  "first": "meed",
+  "second": "mede",
+  "correct": "meede",
+  "verdict": "neither",
+  "note": "meed with final stroke"
+ },
+ {
+  "first": "dorps",
+  "second": "dorpje",
+  "correct": "dorpje",
+  "verdict": "second"
+ },
+ {
+  "first": "naamd",
+  "second": "nam de",
+  "correct": "nam de",
+  "verdict": "second",
+  "note": "one a; d' written out"
+ },
+ {
+  "first": "heijdens paap ge",
+  "second": "heijdense paapge",
+  "correct": "heijdense paap ge",
+  "verdict": "second",
+  "note": "heijdens with final e-stroke; word division is convention"
+ },
+ {
+  "first": "",
+  "second": "t",
+  "correct": "opperh:t",
+  "verdict": "second",
+  "note": "superscript t written"
+ },
+ {
+  "first": "",
+  "second": "t",
+  "correct": "opperh:t",
+  "verdict": "second",
+  "note": "superscript t written"
+ },
+ {
+  "first": "",
+  "second": "t",
+  "correct": "opperh:t",
+  "verdict": "second",
+  "note": "superscript t written"
+ },
+ {
+  "first": "vermits",
+  "second": "smits",
+  "correct": "vermits",
+  "verdict": "first",
+  "note": "crossed ver- sign before mits, expanded"
+ }
+]

@@ -1,0 +1,33 @@
+{
+ "leaf": 51,
+ "kind": "journal",
+ "running_head": "",
+ "entries": [
+  {
+   "continued": true,
+   "date_ms": "",
+   "date_iso": null,
+   "text": "om die priesters in dit landt te\nverkrijgen voor ditt maal uijt waa[r]",
+   "translation": "of obtaining those priests in this country was, for this time, at an end.",
+   "place_ms": ""
+  },
+  {
+   "continued": false,
+   "date_ms": "Donderdag 11. en 12.",
+   "date_iso": "1742-01-11",
+   "text": "Donderdag 11. en 12. niets ons aangaande voor\n\"gevallen,",
+   "translation": "Thursday the 11th and 12th. Nothing happened concerning us.",
+   "place_ms": ""
+  },
+  {
+   "continued": false,
+   "date_ms": "Vrijdag 13.",
+   "date_iso": "1742-01-13",
+   "text": "Vrijdag 13. quam den ambass:r van Pegu op\nsiriam weder terug en bragt sijn\npriester en dienaar meede den prie[s]\n\"ter was van sijn bekomen quetsu\n\"ren in Pegu volkomen herstelt\nmaar de dienaar had met de\nmallebaaren gemidiseneert en\ndie wont was geheel ingerott, en\nbedorven, was dan genoodsaakt\nop 't versoek van den ambass:r o[m]\nvoor hem eenige medicamente[n]\nte versoeken aan den Englisch docte[r]\nalhier, die met den meester va[n]\nden verongelukten boodem, saa\n\"men naar de wont, en sijn\n\"geneesinge soude keijken bevond[cut]\ndan die wont sodanig ingerot[t]\nen verdorven, dat hem de vinge[?][cut]\nnageheel langs moest open gesnee[cut]\nden werden\nden ambass:r hadde volgende geschenke[n]\nvan den Peguse koning terug ge\"\n\"kreegen, als een Cabaij van fluw[eel]\n\"met goude passementen na des\nlands wijse gemaakt\nEen rol Chineese gebloemde seijd[e]\n[catchword] stoff",
+   "translation": "Friday the 13th. The ambassador came back again from Pegu to Siriam and brought his priest and servant with him. The priest had been fully cured in Pegu of the wounds he had received, but the servant had been physicked with the Mallebaars [by Malabar doctors] and that wound was wholly festered and corrupted. I was then obliged, at the request of the ambassador, to ask for some medicaments for him from the English doctor here, who together with the surgeon of the wrecked ship would look at the wound and his cure. They then found that wound so festered and corrupted that his finger [?] had to be cut open almost along its whole length.\n\nThe ambassador had received back the following presents from the Peguse king, namely: a cabaij [long coat] of velvet with gold lace, made after the fashion of the country;\n\na roll of Chinese flowered silk stuff",
+   "place_ms": ""
+  }
+ ],
+ "uncertain": "Line ends run into the gutter and the image cuts off the last letters of many lines; marked [cut off]. The margin has 'Donderdag' against '11. en 12.' and 'Vrijdag' against '13.'; by the calendar 13 January 1742 was a Saturday, so the weekday names sit one line low. Doubtful: 'quetsu..ren' (wounds; could be 'quetsin..'); 'vinge..' before 'nageheel langs' (vinger [bij]na geheel?); the stuff of the cabaij, which begins 'fluw' or 'Chin' and is cut off (velvet is the likelier reading). 'gemidiseneert' read letter by letter.",
+ "summary": "Hope of getting priests from Pegu this time is at an end. On 13 January 1742 the ambassador returns from Pegu to Syriam with the Kandyan priest, cured, and the servant, whose wound has festered; the English doctor and the Constantia's surgeon have to cut it open. A list begins of the presents the king of Pegu gave the ambassador in return (a cabaij with gold lace, a roll of Chinese flowered silk)."
+}

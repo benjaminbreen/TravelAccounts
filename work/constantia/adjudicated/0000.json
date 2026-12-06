@@ -1,0 +1,50 @@
+[
+ {
+  "first": "reed",
+  "second": "reede",
+  "correct": "reede",
+  "verdict": "equivalent",
+  "note": "final flourish on the word stands for e; written out in tx"
+ },
+ {
+  "first": "Chialoep meed",
+  "second": "Chajloep meede",
+  "correct": "Chaijloep meede",
+  "verdict": "neither",
+  "note": "Ch-a-ij-l-o-e-p, dotted ij; meed with final flourish"
+ },
+ {
+  "first": "d",
+  "second": "de",
+  "correct": "de",
+  "verdict": "equivalent",
+  "note": "final flourish on the word stands for e; written out in tx"
+ },
+ {
+  "first": "P o",
+  "second": "Po",
+  "correct": "P:o",
+  "verdict": "equivalent",
+  "note": "superscript o; name Po waij (Pulo Way)"
+ },
+ {
+  "first": "traavaten",
+  "second": "travaten",
+  "correct": "traavaten",
+  "verdict": "first"
+ },
+ {
+  "first": "Eemels",
+  "second": "hemels",
+  "correct": "hemels",
+  "verdict": "second",
+  "note": "initial is the h of this hand, as in hooge, hebbende"
+ },
+ {
+  "first": "dueraen v mits",
+  "second": "dueven smits",
+  "correct": "dueven v'mits",
+  "verdict": "neither",
+  "note": "d-u-e-v-e-n; last word is mits preceded by the looped ver- abbreviation sign, the same sign as in v'haalt on leaf 10"
+ }
+]

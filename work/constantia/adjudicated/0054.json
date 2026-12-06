@@ -1,0 +1,144 @@
+[
+ {
+  "first": "Dechs",
+  "second": "deeks",
+  "correct": "Decks",
+  "verdict": "neither",
+  "note": "D-e-c, then k or h, then s; same word as the catchword of leaf 53"
+ },
+ {
+  "first": "kond",
+  "second": "konde",
+  "correct": "konde",
+  "verdict": "equivalent",
+  "note": "final stroke for e/en; written out in tx"
+ },
+ {
+  "first": "paard",
+  "second": "paardt",
+  "correct": "paardt",
+  "verdict": "second"
+ },
+ {
+  "first": "vraagd",
+  "second": "vraagde",
+  "correct": "vraagde",
+  "verdict": "equivalent",
+  "note": "final stroke for e/en; written out in tx"
+ },
+ {
+  "first": "antwoord",
+  "second": "antwoorde",
+  "correct": "antwoorde",
+  "verdict": "equivalent",
+  "note": "final stroke for e/en; written out in tx"
+ },
+ {
+  "first": "meed wild",
+  "second": "meede wilde",
+  "correct": "meede wilde",
+  "verdict": "equivalent",
+  "note": "final stroke for e/en; written out in tx"
+ },
+ {
+  "first": "kond",
+  "second": "konde",
+  "correct": "konde",
+  "verdict": "equivalent",
+  "note": "final stroke for e/en; written out in tx"
+ },
+ {
+  "first": "wild",
+  "second": "wilde",
+  "correct": "wilde",
+  "verdict": "equivalent",
+  "note": "final stroke for e/en; written out in tx"
+ },
+ {
+  "first": "meed",
+  "second": "meede",
+  "correct": "meede",
+  "verdict": "equivalent",
+  "note": "final stroke for e/en; written out in tx"
+ },
+ {
+  "first": "bedragend",
+  "second": "bedragende",
+  "correct": "bedragende",
+  "verdict": "equivalent",
+  "note": "final stroke for e/en; written out in tx"
+ },
+ {
+  "first": "fanems",
+  "second": "faanems",
+  "correct": "faanems",
+  "verdict": "second",
+  "note": "f-a-a-n-e-m-s"
+ },
+ {
+  "first": "",
+  "second": "16",
+  "correct": "16",
+  "verdict": "equivalent",
+  "note": "weekday/day number stands in the margin; held in date_ms"
+ },
+ {
+  "first": "gedagten",
+  "second": "gedagte",
+  "correct": "gedagten",
+  "verdict": "equivalent",
+  "note": "final stroke for e/en; written out in tx"
+ },
+ {
+  "first": "wispeltuirig",
+  "second": "wisseltuurig",
+  "correct": "wispeltuirig",
+  "verdict": "first",
+  "note": "u with stroke, then dotted i"
+ },
+ {
+  "first": "meed",
+  "second": "meede",
+  "correct": "meede",
+  "verdict": "equivalent",
+  "note": "final stroke for e/en; written out in tx"
+ },
+ {
+  "first": "seijd",
+  "second": "seijde",
+  "correct": "seijde",
+  "verdict": "equivalent",
+  "note": "final stroke for e/en; written out in tx"
+ },
+ {
+  "first": "niet",
+  "second": "met",
+  "correct": "met",
+  "verdict": "second"
+ },
+ {
+  "first": "voorsz",
+  "second": "moorse schip",
+  "correct": "moorse schip",
+  "verdict": "second"
+ },
+ {
+  "first": "nieuw",
+  "second": "nieuws",
+  "correct": "nieuws",
+  "verdict": "second"
+ },
+ {
+  "first": "meed wild",
+  "second": "meede wilde",
+  "correct": "meede wilde",
+  "verdict": "equivalent",
+  "note": "final stroke for e/en; written out in tx"
+ },
+ {
+  "first": "terwijl",
+  "second": "teewijl",
+  "correct": "terwijl",
+  "verdict": "first"
+ }
+]

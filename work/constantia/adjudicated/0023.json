@@ -1,0 +1,37 @@
+[
+ {
+  "first": "t",
+  "second": "",
+  "correct": "'t",
+  "verdict": "first",
+  "note": "written wast"
+ },
+ {
+  "first": "te komen vermits",
+  "second": "tekomen smits",
+  "correct": "te komen vermits",
+  "verdict": "first",
+  "note": "ver- sign, expanded"
+ },
+ {
+  "first": "Gewelt",
+  "second": "Gewoelt",
+  "correct": "Gewelt",
+  "verdict": "first",
+  "note": "the loop is that of the w; doubtful"
+ },
+ {
+  "first": "waren dog",
+  "second": "waare Edog",
+  "correct": "waaren Edog",
+  "verdict": "neither",
+  "note": "waar + -en sign at the line end; Edog begins the next line"
+ },
+ {
+  "first": "wieden",
+  "second": "wilden",
+  "correct": "wieden",
+  "verdict": "first",
+  "note": "no tall l"
+ }
+]

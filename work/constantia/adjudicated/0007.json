@@ -1,0 +1,42 @@
+[
+ {
+  "first": "mee",
+  "second": "me",
+  "correct": "me[er]",
+  "verdict": "equivalent",
+  "note": "line end in the gutter; only a difference in letters supplied"
+ },
+ {
+  "first": "nergens",
+  "second": "nergen",
+  "correct": "nergen[s]",
+  "verdict": "equivalent",
+  "note": "line end in the gutter; only a difference in letters supplied"
+ },
+ {
+  "first": "verleege",
+  "second": "verleeg",
+  "correct": "verleeg[en]",
+  "verdict": "equivalent",
+  "note": "line end in the gutter; only a difference in letters supplied"
+ },
+ {
+  "first": "dog",
+  "second": "Edog",
+  "correct": "Edog",
+  "verdict": "second"
+ },
+ {
+  "first": "moet",
+  "second": "moe",
+  "correct": "moet",
+  "verdict": "first"
+ },
+ {
+  "first": "schuij",
+  "second": "schui",
+  "correct": "schuij[t]",
+  "verdict": "equivalent",
+  "note": "line end in the gutter; only a difference in letters supplied"
+ }
+]

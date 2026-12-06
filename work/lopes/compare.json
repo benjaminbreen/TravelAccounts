@@ -1,0 +1,170 @@
+[
+ {
+  "leaf": 0,
+  "words": 361,
+  "words2": 363,
+  "differing_words": 14,
+  "substantive_words": 6,
+  "diffs": [
+   {
+    "first": "dá",
+    "second": "dà",
+    "before": "pela Congregação Provincial do Japão",
+    "after": "do Embayxador da China Francisco",
+    "minor": true
+   },
+   {
+    "first": "por se",
+    "second": "porse",
+    "before": "queria com toda a preça",
+    "after": "a caminho pa chegar o",
+    "minor": true
+   },
+   {
+    "first": "sedo",
+    "second": "cedo",
+    "before": "caminho pa chegar o mais",
+    "after": "q̃ podesse ao trono do",
+    "minor": false
+   },
+   {
+    "first": "Pe Scalesteim",
+    "second": "P Sc alesteim",
+    "before": "aos 29 com o Rdo",
+    "after": "e o Manda rim Tartaro",
+    "minor": false
+   },
+   {
+    "first": "do",
+    "second": "de",
+    "before": "mais terrivel este anno q̃",
+    "after": "custume Deyxemos o Roteyro q̃",
+    "minor": false
+   },
+   {
+    "first": "grandessi",
+    "second": "grandissi",
+    "before": "o mayor Lustre e honras",
+    "after": "mas muyto extraordinarias e nunca",
+    "minor": false
+   },
+   {
+    "first": "até",
+    "second": "atè",
+    "before": "mas muyto extraordinarias e nunca",
+    "after": "agora vis tas nesta Corte",
+    "minor": true
+   },
+   {
+    "first": "ChanKinovan",
+    "second": "Chankin ovan",
+    "before": "Exa não distava mto de",
+    "after": "lugar aonde devia dezembarcar e",
+    "minor": true
+   },
+   {
+    "first": "ChanKinovan",
+    "second": "Chankin ovan",
+    "before": "3 Igrejas mtos forão pa",
+    "after": "para receber e comprimentar a",
+    "minor": true
+   }
+  ]
+ },
+ {
+  "leaf": 1,
+  "words": 393,
+  "words2": 388,
+  "differing_words": 15,
+  "substantive_words": 5,
+  "diffs": [
+   {
+    "first": "El Rey",
+    "second": "ElRey",
+    "before": "eley ção q̃ tinha feyto",
+    "after": "Sua Cortezia e afabalidade prudencia",
+    "minor": true
+   },
+   {
+    "first": "Chan Kin ovan",
+    "second": "Chankinovan",
+    "before": "de chegar tão sedo a",
+    "after": "impaciente de ver S Exa",
+    "minor": true
+   },
+   {
+    "first": "agazalhar",
+    "second": "agasalhar",
+    "before": "preparado huã caza para o",
+    "after": "Ali se preparou a entrada",
+    "minor": false
+   },
+   {
+    "first": "Harslersteim",
+    "second": "Halrslersteim",
+    "before": "no meyo estava o Pe",
+    "after": "e o Mandarim Tartaro enviados",
+    "minor": false
+   },
+   {
+    "first": "del Rey",
+    "second": "delRey",
+    "before": "dos 29 Cayxoens de prezente",
+    "after": "cobertos de se da amarella",
+    "minor": true
+   },
+   {
+    "first": "amarella",
+    "second": "àmarella",
+    "before": "Rey cobertos de se da",
+    "after": "levados por Culi Xinas vestidos",
+    "minor": true
+   },
+   {
+    "first": "grande fileyra De",
+    "second": "grandes fileyras Des",
+    "before": "gosto o q̃ fazia huã",
+    "after": "pois estava a Comitiva de",
+    "minor": false
+   },
+   {
+    "first": "gentis homens",
+    "second": "gentishomens",
+    "before": "e timbaleyros e detras os",
+    "after": "cada hũ tinha a seu",
+    "minor": true
+   }
+  ]
+ },
+ {
+  "leaf": 2,
+  "words": 126,
+  "words2": 126,
+  "differing_words": 2,
+  "substantive_words": 2,
+  "diffs": [
+   {
+    "first": "agaloadas",
+    "second": "agaloados",
+    "before": "zarramte",
+    "after": "Despois o Sr Secretario montado",
+    "minor": false
+   },
+   {
+    "first": "Sr",
+    "second": "S",
+    "before": "zarramte agaloadas Despois o",
+    "after": "Secretario montado a Caval lo",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 3,
+  "words": 0,
+  "words2": 0,
+  "differing_words": 0,
+  "substantive_words": 0,
+  "diffs": []
+ }
+]

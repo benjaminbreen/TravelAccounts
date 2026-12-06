@@ -1,0 +1,68 @@
+[
+ {
+  "first": "weij",
+  "second": "wij",
+  "correct": "wij",
+  "verdict": "second"
+ },
+ {
+  "first": "alle",
+  "second": "aldie",
+  "correct": "aldie",
+  "verdict": "second"
+ },
+ {
+  "first": "tegemoett",
+  "second": "tegemoedt",
+  "correct": "tegemoedt",
+  "verdict": "second",
+  "note": "dt ligature"
+ },
+ {
+  "first": "Pegus",
+  "second": "peguse",
+  "correct": "Peguse",
+  "verdict": "equivalent",
+  "note": "final flourish stands for e; written out (capital P)"
+ },
+ {
+  "first": "Europees",
+  "second": "Europeese",
+  "correct": "Europeese",
+  "verdict": "equivalent",
+  "note": "final flourish stands for e; written out"
+ },
+ {
+  "first": "nation",
+  "second": "natien",
+  "correct": "nation",
+  "verdict": "first"
+ },
+ {
+  "first": "nieuws swaaregeden",
+  "second": "nieuwe swaregeden",
+  "correct": "nieuwe swaregeden",
+  "verdict": "second",
+  "note": "nieuwe ends in the e flourish; swaregeden with one a"
+ },
+ {
+  "first": "quaad",
+  "second": "quade",
+  "correct": "quaade",
+  "verdict": "equivalent",
+  "note": "aa as first reader; final flourish stands for e; written out"
+ },
+ {
+  "first": "den",
+  "second": "de",
+  "correct": "de",
+  "verdict": "second"
+ },
+ {
+  "first": "gus",
+  "second": "guse",
+  "correct": "guse",
+  "verdict": "equivalent",
+  "note": "final flourish stands for e; written out"
+ }
+]

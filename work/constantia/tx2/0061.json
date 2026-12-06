@@ -1,0 +1,37 @@
+{
+  "leaf": 61,
+  "kind": "journal",
+  "running_head": "",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "",
+      "date_iso": null,
+      "place_ms": "",
+      "text": "ons beweegt had eenig geldt voor\nreecq: van d' E: Comp: op te neemen,\nen een naam rolletje van 't gebo[r]\n\"gen scheeps volk; waar heen en w[an]\nneer die van ons waaren gegaan\n\"over aan 't portonovos opperhooft d'\nheer steeven vermondt, alsoo die mij\nd' selven afeijsten:"
+    },
+    {
+      "continued": false,
+      "date_ms": "Sondag 18.",
+      "date_iso": "1742-02-18",
+      "place_ms": "",
+      "text": "gaaven dit voorsz: Journaal,\nneevens 't relaas van den 9. en 1[?]\nseptember in Copeij over aan voorn\nopperhooft wijl mij 't selve afeijste[n]\nseggende 't naar nagepatnam mo[est]\nsenden:"
+    },
+    {
+      "continued": false,
+      "date_ms": "Maandag: 19.",
+      "date_iso": "1742-02-19",
+      "place_ms": "",
+      "text": "arriveert alhier d' Chaijloep 't noo[d?]\nlott om den ambass:r naa Jaffenapa[?]\nover te voeren:"
+    },
+    {
+      "continued": false,
+      "date_ms": "Dingsdag: 20.",
+      "date_iso": "1742-02-20",
+      "place_ms": "",
+      "text": "ging voorn: opperhoofd, bij den\nambass:r om aan te dienen, dat een\nChaijloep was gesonden die hem na\nJaffanap: soud brengen, en vraagd[e]\noff 't met sijn sin waar, wij ook\nmet die Chaijloep over voeren, soo niet\nen liever alleen wild gaan, ons\ndan na nagapatn: soud senden\nwij[l?] daar order toe had, waar op de\nambass:r antwoorden, hij niet van\nhier wild gaan, sonder dat wij me[e]\n\"de gingen, en ook bij hem moeste[n]\nblijven tot Colombo, wijl bereijts\n[catchword] samen"
+    }
+  ],
+  "uncertain": "Right-hand line ends run into the gutter; bracketed letters are hidden. The second date after 'den 9. en' is cut off (a 1 and perhaps another digit). The sloop's name reads ''t noo.. / lott'. 'Jaffenapa' is cut at the edge. 'wij daar order toe had' probably for 'wijl'.",
+  "summary": "16 to 20 February 1742: the report, a roll of the saved crew, the journal and the relation are handed to Steven Vermont at Porto Novo; a sloop arrives to carry the ambassador to Jaffnapatnam, and he refuses to go without the Dutch survivors."
+}

@@ -1,0 +1,37 @@
+[
+ {
+  "first": "",
+  "second": "|",
+  "correct": "",
+  "verdict": "equivalent",
+  "note": "column bar"
+ },
+ {
+  "first": "",
+  "second": "|",
+  "correct": "",
+  "verdict": "equivalent",
+  "note": "column bar"
+ },
+ {
+  "first": "bovengem",
+  "second": "boovengen",
+  "correct": "boovengen:",
+  "verdict": "second",
+  "note": "double o; n with bar over"
+ },
+ {
+  "first": "",
+  "second": "|",
+  "correct": "",
+  "verdict": "equivalent",
+  "note": "column bar"
+ },
+ {
+  "first": "",
+  "second": "|",
+  "correct": "",
+  "verdict": "equivalent",
+  "note": "column bar"
+ }
+]

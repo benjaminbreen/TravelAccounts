@@ -1,0 +1,16 @@
+[
+ {
+  "first": "agaloadas",
+  "second": "agaloados",
+  "correct": "agaloadas",
+  "verdict": "first",
+  "note": "Penultimate letter is a closed a like the a before d, not the open o of 'galo'."
+ },
+ {
+  "first": "Sr",
+  "second": "S",
+  "correct": "Sr.",
+  "verdict": "first",
+  "note": "A small r is written above the line between 'o' and 'S.'"
+ }
+]

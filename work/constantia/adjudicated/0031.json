@@ -1,0 +1,30 @@
+[
+ {
+  "first": "d",
+  "second": "de",
+  "correct": "de",
+  "verdict": "equivalent",
+  "note": "d with final flourish, written out de"
+ },
+ {
+  "first": "gaan",
+  "second": "gaa",
+  "correct": "gaan",
+  "verdict": "first",
+  "note": "the final n is visible at the edge of the gutter"
+ },
+ {
+  "first": "hebben",
+  "second": "hebbe",
+  "correct": "hebbe[n]",
+  "verdict": "equivalent",
+  "note": "line end in the gutter; letter supplied in brackets"
+ },
+ {
+  "first": "houdig",
+  "second": "housig",
+  "correct": "housig",
+  "verdict": "second",
+  "note": "long s with descender after hou, no d"
+ }
+]

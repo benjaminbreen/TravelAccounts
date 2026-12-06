@@ -1,0 +1,25 @@
+{
+  "leaf": 29,
+  "kind": "journal",
+  "running_head": "",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "",
+      "date_iso": "1741-10-13",
+      "place_ms": "",
+      "text": "kort na dato quam den tolk weeder ter[ug]\nen seijde dat hij 't soo vergebragt had: dat\nden geldt Jabloep[?] gierigen prins, ons soud[e]\nlarigeeren als hem 30. ropijen wilde g[cut]\neeven;\n\"soo ik daar meede te vreede was: kon\nik op morgen in haar vergadering k[o\"]\n\"men, en dat versoeken:\ndog nu moesten de gouvneurs /: die\nhier 4. in getal sijn :/ te vreeden wer[\"]\n\"den gesteldt, op dat die haar stem daar\n\"meede toe mogten geeven waar den\ntolk ook aanstons natoe ging, en\nhaalde haar alle over, dog moest een\nvan haar nog 3. ropijen vereeren",
+      "translation": "Shortly afterwards the interpreter came back again and said that he had brought it so far that the money-[?]greedy prince would release us if I would give him 30 rupees; if I was content with that, I could come into their assembly tomorrow and request it.\n\nBut now the governors (who are 4 in number here) had to be satisfied, so that they too might give their vote to it; to whom the interpreter also went at once, and won them all over, but had to make one of them a further present of 3 rupees."
+    },
+    {
+      "continued": false,
+      "date_ms": "Saturdag 14.",
+      "date_iso": "1741-10-14",
+      "place_ms": "",
+      "text": "ging ik met den tolk na de ver\"\n\"gadering en kreeg nog dien selven dag\nverloff te mogen vertrekken na sirian\ndog op mijn eijgen kosten en mits dien\nbeloovende dat gesamentlijk van sirian\nna pegu bij haar koning soude gaan\nen vermits sij bang waaren dat 't niet\nsoude doen maar tot Siriam onder be\"\nScherminge van d' Engelse: souw gaan,\n\"wilde sij hebben dat alde mallebaaren\ndie hier woonen, daar borg voor soude\nblijven, dog ik verontschuldigde dat\n^\"dat de mallebaaren mij niet kenden; soo seijde sij^\nmet te seggen, dat de 2. ambassadeurs\nZoo lang hier soude houden tot dat sij\n[catchword] hoorden",
+      "translation": "I went with the interpreter to the assembly and obtained that same day leave to depart for Sirian [Syriam], but at my own cost, and on condition of promising that we would go together from Sirian to Pegu to their king. And since they were afraid that I would not do so, but at Siriam would go under the protection of the English, they wanted all the Mallebaaren [Malabars] who live here to stand surety for it; but I excused myself from that by saying that the Mallebaaren did not know me; so they said that they would keep the 2 ambassadors here until they heard"
+    }
+  ],
+  "uncertain": "Verso page; the ends of several lines at the top run into the gutter: 'ter[ug]', 'soud[e]', 'g[cut]', 'k[o\"]', 'wer[\"]'. The word between 'geldt' and 'gierigen' reads letter by letter 'Jabloep' (the last letter has a descender and a curl and could be a long s) and is not understood; 'Jaloers' may be meant. 'gouvneurs' is a contracted form of 'gouverneurs' with a mark written above it. 'sirian' is written twice at a line end against the gutter, which may hide a last minim; the third time 'Siriam' is clear, with m. A blot covers the end of 'Engelse'. One line is inserted in a smaller script between the last lines ('dat de mallebaaren mij niet kenden; soo seijde sij'). The day number 14 opens the text line of the Saturday entry and is given in date_ms only. Month not written; October 1741 from the weekday.",
+  "summary": "The interpreter reports that the prince will release them for 30 rupees, and wins over the four governors, one for 3 rupees more. On Saturday the 14th the writer gets leave to go to Sirian at his own cost, promising to go on to the king at Pegu; the Malabars are asked to stand surety and the two ambassadors are to be held back."
+}

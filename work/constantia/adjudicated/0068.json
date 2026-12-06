@@ -1,0 +1,42 @@
+[
+ {
+  "first": "ondergeschreevenen",
+  "second": "ondergeschreeven",
+  "correct": "ondergeschreevenen",
+  "verdict": "equivalent",
+  "note": "final -en abbreviation mark written out"
+ },
+ {
+  "first": "Commanderen",
+  "second": "Commandeeren",
+  "correct": "Commanderen",
+  "verdict": "first"
+ },
+ {
+  "first": "varen",
+  "second": "vaaren",
+  "correct": "varen",
+  "verdict": "first"
+ },
+ {
+  "first": "opgekomen",
+  "second": "overgekomen",
+  "correct": "overgekomen",
+  "verdict": "second",
+  "note": "o with the looped 'ver' contraction, same sign as in 'overmorgen' on leaf 59; not the crossed p of 'op'"
+ },
+ {
+  "first": "174½",
+  "second": "174 1/2",
+  "correct": "174½",
+  "verdict": "equivalent",
+  "note": "split year written as a fraction"
+ },
+ {
+  "first": "le",
+  "second": "l",
+  "correct": "mich:le",
+  "verdict": "first",
+  "note": "two superscript letters"
+ }
+]

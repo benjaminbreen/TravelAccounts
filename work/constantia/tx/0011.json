@@ -1,0 +1,17 @@
+{
+  "leaf": 11,
+  "kind": "other",
+  "running_head": "",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "",
+      "date_iso": null,
+      "place_ms": "",
+      "text": "Coll:",
+      "translation": "Collated."
+    }
+  ],
+  "uncertain": "The page is blank apart from the clerk's note 'Coll:' in the bottom left corner. Everything else visible is show-through from the recto (leaf 10).",
+  "summary": "Blank verso after the end of the relation, with only the collation mark 'Coll:' at the foot."
+}

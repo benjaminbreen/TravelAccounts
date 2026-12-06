@@ -1,0 +1,23 @@
+[
+ {
+  "first": "16",
+  "second": "",
+  "correct": "",
+  "verdict": "equivalent",
+  "note": "the day number is written once, after the weekday; kept in date_ms only"
+ },
+ {
+  "first": "20",
+  "second": "",
+  "correct": "",
+  "verdict": "equivalent",
+  "note": "the day number is written once, after the weekday; kept in date_ms only"
+ },
+ {
+  "first": "waaren",
+  "second": "waare",
+  "correct": "waaren",
+  "verdict": "equivalent",
+  "note": "final flourish written out"
+ }
+]

@@ -1,0 +1,57 @@
+[
+ {
+  "first": "d loots",
+  "second": "de loos",
+  "correct": "de loos",
+  "verdict": "second",
+  "note": "d with flourish; l-o-o-s without t"
+ },
+ {
+  "first": "d",
+  "second": "de",
+  "correct": "de",
+  "verdict": "equivalent",
+  "note": "final flourish on the word stands for e; written out in tx"
+ },
+ {
+  "first": "Verhaalt",
+  "second": "staalt",
+  "correct": "v'haalt",
+  "verdict": "neither",
+  "note": "haalt preceded by the looped ver- abbreviation sign (verhaalt)"
+ },
+ {
+  "first": "d",
+  "second": "de",
+  "correct": "de",
+  "verdict": "equivalent",
+  "note": "final flourish on the word stands for e; written out in tx"
+ },
+ {
+  "first": "waarheijd",
+  "second": "waarhijd",
+  "correct": "waarhijd",
+  "verdict": "second"
+ },
+ {
+  "first": "C s V n",
+  "second": "Cs Vn",
+  "correct": "C:s V:n",
+  "verdict": "equivalent",
+  "note": "superscript letters"
+ },
+ {
+  "first": "P r De Jong M n",
+  "second": "Pr DeJong Mn",
+  "correct": "P:r DeJong M:n",
+  "verdict": "equivalent",
+  "note": "superscripts and word division"
+ },
+ {
+  "first": "not read]",
+  "second": "",
+  "correct": "",
+  "verdict": "equivalent",
+  "note": "editorial note on the unread signature, not manuscript text"
+ }
+]

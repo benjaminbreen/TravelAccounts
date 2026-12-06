@@ -1,0 +1,36 @@
+[
+ {
+  "first": "optenemen",
+  "second": "op te neemen",
+  "correct": "optenemen",
+  "verdict": "first"
+ },
+ {
+  "first": "mi",
+  "second": "mij",
+  "correct": "mi[j]",
+  "verdict": "equivalent",
+  "note": "line end lost in gutter; letters supplied"
+ },
+ {
+  "first": "seggend",
+  "second": "seggende",
+  "correct": "seggende",
+  "verdict": "equivalent",
+  "note": "final flourish written out"
+ },
+ {
+  "first": "no",
+  "second": "noo",
+  "correct": "noo",
+  "verdict": "second",
+  "note": "n-o-o visible before the gutter; name continues 'lott' on next line"
+ },
+ {
+  "first": "d",
+  "second": "de",
+  "correct": "de",
+  "verdict": "equivalent",
+  "note": "final flourish written out"
+ }
+]

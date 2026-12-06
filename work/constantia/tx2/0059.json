@@ -1,0 +1,44 @@
+{
+  "leaf": 59,
+  "kind": "journal",
+  "running_head": "",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "",
+      "date_iso": null,
+      "place_ms": "",
+      "text": "tot dus verre al die ongemakken te\nbooven waaren gekomen"
+    },
+    {
+      "continued": false,
+      "date_ms": "Woensdag den 7. feb: 1742.",
+      "date_iso": "1742-02-07",
+      "place_ms": "",
+      "text": "smorgens kreegen 't\nlandt van de Cust Cormandel in 't\ngesigt, en terwijl besuijden madras\npatnam vervielen, en de noordelijk\nwind doorwaijden[?], alsoo den Eijge\"\n\"naar bevreest waar, dat nog lang so[u]\n\"de moeten sukkelen, eer op madras\nkond koomen resolveerde hij om met\nsijn schip naa 't fort St: Davidt te gaa[n]"
+    },
+    {
+      "continued": false,
+      "date_ms": "Vrijdag: 9:",
+      "date_iso": "1742-02-09",
+      "place_ms": "",
+      "text": "quamen ter plaatsen voorn: en\nvoeren met een seleng naar land\ndaar 't portenooves opperhooft van[?]\nden d'heer steven vermont die\nden ambass:r een huijs versorgden:"
+    },
+    {
+      "continued": false,
+      "date_ms": "Saturdag: 10:",
+      "date_iso": "1742-02-10",
+      "place_ms": "",
+      "text": "vraagde d'heer smart off 't geld\nnu niet voldaan kond werden\nwijl bedienden van onse E:, Comp:\nhier waaren: alsoo 't selve benoodig\nwaar 't boovengen: opperhoofd, seijd\ndaar eerst order van de reegering va[n]\nnagapatnam moest koomen: waa[r]\nop dien heer seijd dat op morgen\noff ten uijterste overmorgen[?], na m[a]\n\"draspatnam moest vertrekken\nen daar niet naa wagten kon"
+    },
+    {
+      "continued": false,
+      "date_ms": "Sondag: 11: en Maandag: 12.",
+      "date_iso": "1742-02-11",
+      "place_ms": "",
+      "text": "was d'heer\nsmart, nog even sterk om 't geldt aan\n[catchword] en"
+    }
+  ],
+  "uncertain": "Line ends at the right run into the gutter; letters supplied in square brackets are hidden there. 'Eijge\"naar' could be read 'bijge\"naar' (initial letter like the E of 'E:, Comp:'). 'doorwaijden' looks like 'doorwaijgen'. 'opperhooft van' at the line end may be 'vand[en]' or 'vond'. 'overmorgen' is written in a contracted form (ov'morgen). 'portenooves' and 'seleng' read letter by letter.",
+  "summary": "7 to 12 February 1742: the ship sights the Coromandel coast south of Madras and goes to Fort St David; the Porto Novo chief Steven Vermont houses the ambassador; Mr Smart presses for his money."
+}

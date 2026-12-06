@@ -1,0 +1,22 @@
+[
+ {
+  "first": "a o 1742",
+  "second": "Ao 174",
+  "correct": "a:o 174[2]",
+  "verdict": "equivalent",
+  "note": "last figure in the gutter"
+ },
+ {
+  "first": "getekend",
+  "second": "geteekend",
+  "correct": "getekend",
+  "verdict": "first"
+ },
+ {
+  "first": "accordeert not read]",
+  "second": "Geaccordeert J",
+  "correct": "g[?]accordeert",
+  "verdict": "neither",
+  "note": "a small g-shaped letter stands before 'accordeert' (no capital G, no separate e); the signature is an unread paraph in both readings (initial G or J)"
+ }
+]

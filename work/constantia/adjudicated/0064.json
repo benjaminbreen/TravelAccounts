@@ -1,0 +1,42 @@
+[
+ {
+  "first": "Copia",
+  "second": "",
+  "correct": "Copia",
+  "verdict": "equivalent",
+  "note": "marginal word; second reader put it in a margin field"
+ },
+ {
+  "first": "sijde",
+  "second": "seijde",
+  "correct": "seijde",
+  "verdict": "second",
+  "note": "s-e-ij-d with final flourish"
+ },
+ {
+  "first": "klijnen",
+  "second": "kleijnen",
+  "correct": "klijnen",
+  "verdict": "first"
+ },
+ {
+  "first": "klijn",
+  "second": "kleijn",
+  "correct": "klijn",
+  "verdict": "first"
+ },
+ {
+  "first": "",
+  "second": "|",
+  "correct": "",
+  "verdict": "equivalent",
+  "note": "column bar"
+ },
+ {
+  "first": "",
+  "second": "|",
+  "correct": "",
+  "verdict": "equivalent",
+  "note": "column bar"
+ }
+]

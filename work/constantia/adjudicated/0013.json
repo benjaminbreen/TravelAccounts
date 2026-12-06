@@ -1,0 +1,126 @@
+[
+ {
+  "first": "hebben te geeven",
+  "second": "hebbe tegeeven",
+  "correct": "hebbe[n] te geeven",
+  "verdict": "equivalent",
+  "note": "line end lost in the gutter; letters supplied in brackets"
+ },
+ {
+  "first": "d meede",
+  "second": "de mede",
+  "correct": "de meede",
+  "verdict": "first",
+  "note": "d' and meed both with final stroke, written out"
+ },
+ {
+  "first": "somma",
+  "second": "som",
+  "correct": "som[ma]",
+  "verdict": "equivalent",
+  "note": "line end lost in the gutter; letters supplied in brackets"
+ },
+ {
+  "first": "reijken",
+  "second": "reijke",
+  "correct": "reijke[n]",
+  "verdict": "equivalent",
+  "note": "line end lost in the gutter; letters supplied in brackets"
+ },
+ {
+  "first": "Comp",
+  "second": "Com",
+  "correct": "Com[p]",
+  "verdict": "equivalent",
+  "note": "line end lost in the gutter; letters supplied in brackets"
+ },
+ {
+  "first": "d",
+  "second": "de",
+  "correct": "de",
+  "verdict": "equivalent",
+  "note": "final stroke of d' written out as de (edition convention)"
+ },
+ {
+  "first": "best",
+  "second": "bes",
+  "correct": "bes[t]",
+  "verdict": "equivalent",
+  "note": "line end lost in the gutter; letters supplied in brackets"
+ },
+ {
+  "first": "penningen",
+  "second": "penninge",
+  "correct": "penninge[n]",
+  "verdict": "equivalent",
+  "note": "line end lost in the gutter; letters supplied in brackets"
+ },
+ {
+  "first": "d",
+  "second": "de",
+  "correct": "de",
+  "verdict": "equivalent",
+  "note": "final stroke of d' written out as de (edition convention)"
+ },
+ {
+  "first": "d",
+  "second": "de",
+  "correct": "de",
+  "verdict": "equivalent",
+  "note": "final stroke of d' written out as de (edition convention)"
+ },
+ {
+  "first": "ver",
+  "second": "ve",
+  "correct": "ve[r]",
+  "verdict": "equivalent",
+  "note": "line end lost in the gutter; letters supplied in brackets"
+ },
+ {
+  "first": "boodem",
+  "second": "bodem",
+  "correct": "boodem",
+  "verdict": "first"
+ },
+ {
+  "first": "meede te neemen",
+  "second": "mede teneemen",
+  "correct": "meede te neemen",
+  "verdict": "first"
+ },
+ {
+  "first": "hier",
+  "second": "hie",
+  "correct": "hie[r]",
+  "verdict": "equivalent",
+  "note": "line end lost in the gutter; letters supplied in brackets"
+ },
+ {
+  "first": "ge",
+  "second": "g",
+  "correct": "g[e]",
+  "verdict": "equivalent",
+  "note": "line end lost in the gutter; letters supplied in brackets"
+ },
+ {
+  "first": "meede te neemen",
+  "second": "mede teneemen",
+  "correct": "meede te nemen",
+  "verdict": "neither",
+  "note": "meed with final stroke; nemen with single e here"
+ },
+ {
+  "first": "ge",
+  "second": "g",
+  "correct": "g[e]",
+  "verdict": "equivalent",
+  "note": "line end lost in the gutter; letters supplied in brackets"
+ },
+ {
+  "first": "palliacatta",
+  "second": "palliacat",
+  "correct": "palliacat[ta]",
+  "verdict": "equivalent",
+  "note": "line end lost in the gutter; letters supplied in brackets"
+ }
+]

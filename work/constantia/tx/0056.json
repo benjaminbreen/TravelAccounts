@@ -1,0 +1,41 @@
+{
+ "leaf": 56,
+ "kind": "journal",
+ "running_head": "1450",
+ "entries": [
+  {
+   "continued": true,
+   "date_ms": "",
+   "date_iso": "1742-01-16",
+   "place_ms": "",
+   "text": "mede tegaan",
+   "translation": "to go along."
+  },
+  {
+   "continued": false,
+   "date_ms": "Woensdag 17. 18. 19. en 20",
+   "date_iso": "1742-01-17",
+   "place_ms": "",
+   "text": "alle dese daage ons aan\"\ngaande niets voorgevallen: kogten eenige\"\nmont kost voor den ambass:r op de reijs\nnaar madras",
+   "translation": "On all these days nothing happened concerning us. [We] bought some provisions for the ambassador for the voyage to Madras."
+  },
+  {
+   "continued": false,
+   "date_ms": "Sondag: 21.",
+   "date_iso": "1742-01-21",
+   "place_ms": "",
+   "text": "wierdt de wissel Gemaakt en wij teeken\"\nde",
+   "translation": "The bill of exchange was made out and we signed."
+  },
+  {
+   "continued": false,
+   "date_ms": "Maandag: 22.",
+   "date_iso": "1742-01-22",
+   "place_ms": "",
+   "text": "savonds omtrent 8 uuren voeren\nwij tesaamen, namentlijk de 2. stuurlie\"\n\"den meester en ik, met de heer smart,\nCapteijn van 't schip en eenige Christe\"\n\"nen pass:rs na boord, van 't schip brax[?]\nbouron[?] berrij Leggende beneede in de revier\nomtrent 6. mijl van de Englisch factoireij\ndog wel gewaapent met twee pistoolen\nsnaphaan, en houwer om bij aldien de\npeguneese ons wilde aandoen te konnen\ntegen gaan, en verweeren vermits\nden peguse koning hadt order gegeven,\nom den Englisch resident, niet te laaten\nvertrekken sonder sijn speciaal Consent,\nsoo dat van hier moesten vlugten, den\nambass:r, met sijn gevolg waar om\"\ntrent een halff uur voor ons met,\n\"een thonij van Landt gegaan, maar\nvermits dat vaartuijg soo ras als wij\nniet roeijen konde en der niets dan\nswarte op waaren, wierdt 't selve van\nde Inwoonders, agterhaalt, en weeder\n[catchword] aan",
+   "translation": "In the evening at about 8 o'clock we went together, namely the 2 mates, the surgeon and I, with Mr Smart, the captain of the ship and some Christian passengers, on board the ship Brax bouron berrij [?], lying down the river about 6 miles from the English factory, but well armed with two pistols, a flintlock and a cutlass, so as to be able to resist and defend ourselves in case the Peguans wanted to do us harm, since the Pegu king had given order not to let the English resident depart without his special consent, so that [we] had to flee from here. The ambassador with his retinue had left the shore about half an hour before us in a thonij, but since that vessel could not row as fast as we, and there were none but blacks on it, it was overtaken by the inhabitants and again"
+  }
+ ],
+ "uncertain": "Month and year are not written; January 1742 fits the weekdays. The ship's name at the line break ('brax / bouron berrij' (after adjudication; earlier read 'braq / boiren bervij')) is very doubtful: the letters are clear in shape but I cannot resolve them into a known name. 'teeken\" / d'' is 'teekend' divided, the second part written as d' alone. 'Englische' / 'Englise' endings are abbreviated strokes. 'swarte' translated literally.",
+ "summary": "17-20 January 1742: nothing happens; provisions are bought for the ambassador for the voyage to Madras. On the 21st the bill of exchange is signed. On the evening of Monday the 22nd the two mates, the surgeon and the writer, with Mr Smart (the English resident), the ship's captain and some Christian passengers, flee armed down the river to the ship lying about 6 miles below the English factory, the king of Pegu having forbidden the resident to leave; the ambassador's slower boat is overtaken by the inhabitants."
+}

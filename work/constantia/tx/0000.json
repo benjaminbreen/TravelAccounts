@@ -1,0 +1,41 @@
+{
+  "leaf": 0,
+  "kind": "journal",
+  "running_head": "1422",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "",
+      "date_iso": null,
+      "place_ms": "",
+      "text": "Waar en Waaragtig\nRelaas van 't Jagt Constantia\nGedestineert van Batavia,\nover Malacca: naar Pegu\nen inde bogt van Pegu voor\nmartivaan verongelukt,",
+      "translation": "True and truthful relation of the yacht Constantia, bound from Batavia by way of Malacca to Pegu, and wrecked in the bight of Pegu off Martivaan [Martaban]."
+    },
+    {
+      "continued": false,
+      "date_ms": "den 9: Junij 1741.",
+      "date_iso": "1741-06-09",
+      "place_ms": "",
+      "text": "van batavias, reede geseijlt, nevens\neen vrijmans Chaijloep, meede na Pegu\ngedestineert, en van de hooge reegeringe,\nen gerecommandeert, onder onse vlagte\nschuijlen;",
+      "translation": "Sailed from the roads of Batavia, together with a free burgher's sloop, likewise bound for Pegu, and recommended by the High Government to shelter under our flag."
+    },
+    {
+      "continued": false,
+      "date_ms": "den 19: do",
+      "date_iso": "1741-06-19",
+      "place_ms": "",
+      "text": "behouden op malacca gearriveert, niets\nannotabels ontmoet, hebbende aldaar\nmet ons alle spoed gemaakt;",
+      "translation": "Arrived safely at Malacca, having met with nothing worth noting; we made all haste there."
+    },
+    {
+      "continued": false,
+      "date_ms": "den 6: Julij:",
+      "date_iso": "1741-07-06",
+      "place_ms": "",
+      "text": "sijn wij alweeder vertrokken, met een\nvoordeligen wint, vervorderende onse\nreijse saagen naa verloop van eenige da\"\n\"gen, 't Eijlandt P:o waij, wanneer wij\neen storm beliepen, uijt den W:N:W: som\"\n\"tijds een onderseijls somtijds een stijve\ngereefde marsZeijls Coelte, met swaare\ntraavaten, reegen, en Continueel don\"\nker hebbende in 6. a 7. weeken, geen\neen hemels ligt gesien, dit onweer\nnoodsaakten, voorn: Chaijloep ons te\nverlaaten en op te gaan dueven[?] v'mits\n[catchword] Geen",
+      "translation": "We left again, with a favourable wind. Continuing our voyage, after some days we saw the island Pulo Waij [Pulau Weh], when we ran into a storm out of the west-north-west, sometimes a gale for courses only, sometimes a stiff reefed-topsail gale, with heavy squalls, rain, and continual darkness, having seen not a single light of heaven in 6 or 7 weeks. This foul weather forced the aforesaid sloop to leave us and bear up [?]; which, since it"
+    }
+  ],
+  "uncertain": "Entry of 9 June: 'en gerecommandeert' begins with a superfluous 'en'; 'vlagte schuijlen' is written so (for 'vlagge te schuijlen'). Last line: the last word is 'vmits' with an abbreviation loop on the v (vermits), as on leaf 4. 'P:o waij': 'Po' with superscript o, for Pulo. Adjudicated: 'hemels' (initial h); the word after 'op te gaan' reads d-u-e-v-e-n; 'v'mits' confirmed (looped ver- sign, as in 'v'haalt' on leaf 10); final flourishes written out (reede, meede, de).",
+  "summary": "Title of the relation, and its opening: the yacht Constantia sails from Batavia on 9 June 1741 with a free burgher's sloop, reaches Malacca on 19 June, leaves on 6 July, and after sighting Pulo Way meets weeks of storm that force the sloop to part company."
+}

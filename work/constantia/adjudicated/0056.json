@@ -1,0 +1,152 @@
+[
+ {
+  "first": "meed",
+  "second": "mede",
+  "correct": "mede",
+  "verdict": "second",
+  "note": "m-e-d and final stroke, one e"
+ },
+ {
+  "first": "",
+  "second": "17 18 19 en 20",
+  "correct": "17 18 19 en 20",
+  "verdict": "equivalent",
+  "note": "weekday/day number stands in the margin; held in date_ms"
+ },
+ {
+  "first": "d",
+  "second": "de",
+  "correct": "de",
+  "verdict": "equivalent",
+  "note": "final stroke for e/en; written out in tx"
+ },
+ {
+  "first": "",
+  "second": "21",
+  "correct": "21",
+  "verdict": "equivalent",
+  "note": "weekday/day number stands in the margin; held in date_ms"
+ },
+ {
+  "first": "d",
+  "second": "de",
+  "correct": "de",
+  "verdict": "equivalent",
+  "note": "final stroke for e/en; written out in tx"
+ },
+ {
+  "first": "d",
+  "second": "de 22",
+  "correct": "de",
+  "verdict": "equivalent",
+  "note": "second half of teeken/de divided over the line, written with the de stroke; 22 is the marginal date"
+ },
+ {
+  "first": "d",
+  "second": "",
+  "correct": "",
+  "verdict": "second",
+  "note": "no d before the 8"
+ },
+ {
+  "first": "tsaamen",
+  "second": "tesaamen",
+  "correct": "tesaamen",
+  "verdict": "second"
+ },
+ {
+  "first": "d",
+  "second": "de",
+  "correct": "de",
+  "verdict": "equivalent",
+  "note": "final stroke for e/en; written out in tx"
+ },
+ {
+  "first": "d",
+  "second": "de",
+  "correct": "de",
+  "verdict": "equivalent",
+  "note": "final stroke for e/en; written out in tx"
+ },
+ {
+  "first": "braq boiren bervij",
+  "second": "bray bouwan bevrij",
+  "correct": "brax[?] bouron[?] berrij",
+  "verdict": "neither",
+  "note": "b-r-a-x (x with looped descender, as in verexcuseeren on leaf 50); b-o-u(stroke)-r-o or a-n; b-e-r-r-ij, the two r alike"
+ },
+ {
+  "first": "d revier",
+  "second": "de rivier",
+  "correct": "de revier",
+  "verdict": "first",
+  "note": "r-e-v-i-e-r, one dot; de by final stroke"
+ },
+ {
+  "first": "Englische",
+  "second": "Englisch",
+  "correct": "Englisch",
+  "verdict": "second",
+  "note": "ends in ch, no e"
+ },
+ {
+  "first": "d",
+  "second": "de",
+  "correct": "de",
+  "verdict": "equivalent",
+  "note": "final stroke for e/en; written out in tx"
+ },
+ {
+  "first": "wild",
+  "second": "wilde",
+  "correct": "wilde",
+  "verdict": "equivalent",
+  "note": "final stroke for e/en; written out in tx"
+ },
+ {
+  "first": "te kounen tegen gaan",
+  "second": "tekonnen tegengaan",
+  "correct": "te konnen tegen gaan",
+  "verdict": "second",
+  "note": "konn and final stroke, no u-stroke; word division left as first"
+ },
+ {
+  "first": "peguse",
+  "second": "pegise",
+  "correct": "peguse",
+  "verdict": "first",
+  "note": "u with stroke"
+ },
+ {
+  "first": "hadt",
+  "second": "hatt",
+  "correct": "hadt",
+  "verdict": "first"
+ },
+ {
+  "first": "Englise",
+  "second": "Englisch",
+  "correct": "Englisch",
+  "verdict": "second"
+ },
+ {
+  "first": "half",
+  "second": "halff",
+  "correct": "halff",
+  "verdict": "second"
+ },
+ {
+  "first": "kond",
+  "second": "konde",
+  "correct": "konde",
+  "verdict": "equivalent",
+  "note": "final stroke for e/en; written out in tx"
+ },
+ {
+  "first": "d",
+  "second": "de",
+  "correct": "de",
+  "verdict": "equivalent",
+  "note": "final stroke for e/en; written out in tx"
+ }
+]

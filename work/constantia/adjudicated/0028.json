@@ -1,0 +1,41 @@
+[
+ {
+  "first": "d",
+  "second": "de",
+  "correct": "de",
+  "verdict": "equivalent",
+  "note": "d with final flourish, written out de"
+ },
+ {
+  "first": "seijnde",
+  "second": "sijnde",
+  "correct": "seijnde",
+  "verdict": "first"
+ },
+ {
+  "first": "iets",
+  "second": "jets",
+  "correct": "jets",
+  "verdict": "second",
+  "note": "initial letter descends below the line: j"
+ },
+ {
+  "first": "werkstellig maken",
+  "second": "werk stellig make",
+  "correct": "werkstellig maken",
+  "verdict": "equivalent",
+  "note": "word division; final flourish"
+ },
+ {
+  "first": "gouden",
+  "second": "goude",
+  "correct": "gouden",
+  "verdict": "first"
+ },
+ {
+  "first": "na",
+  "second": "naa",
+  "correct": "naa",
+  "verdict": "second"
+ }
+]

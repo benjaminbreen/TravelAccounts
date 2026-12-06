@@ -1,0 +1,37 @@
+{
+  "leaf": 44,
+  "kind": "journal",
+  "running_head": "1444",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "",
+      "date_iso": null,
+      "place_ms": "",
+      "text": "tijd liet vernoegen:"
+    },
+    {
+      "continued": false,
+      "date_ms": "Maandag. 11. 12. 13. 14. 15. 16. en 17.",
+      "date_iso": "1741-12-11",
+      "place_ms": "",
+      "text": "dese tijd niets\nons raaken d' voorgevallen, daar trok\nhier nu daagelijks veel krijgsvolk door\nom na ava tegaan, en dien vorst den\noorlog aantedoen:"
+    },
+    {
+      "continued": false,
+      "date_ms": "Maandag 18.",
+      "date_iso": "1741-12-18",
+      "place_ms": "",
+      "text": "bequamen een brieff van d' heer\nsmart, uijt pegu in welke bekent\nmaakten, dat den koning ons booven\nbij hem wilde ontbieden off laten haa\"\n\"len met den ambass:r en terwijl hij\nbevreest waar dat wij daar soo ligt\nniet van daan soude koomen, schreeff\ndien heer, dat soo veel vlijt aan soude\nwenden, als in sijn vermogen waar,\nom ons daar van te bevrijden, Edog\ndat 't wel soude konnen gebeuren daar\neen klijn present, voor soude moeten\nwerden gegeven, en soo daar toe genee\"\n\"gen waaren sulks hem ten eerste moes\"\n\"ten laaten weeten, maar dat eerst\nalle devoir, soude aan wenden om\nsulks voor niet te erlangen:\nop dato vertrok van hier na poele[?]\nCherien een frans schip, met welke\neen brieff, mede sondt aan d' regering\ntot nagepatnam:"
+    },
+    {
+      "continued": false,
+      "date_ms": "Dinsdag. 19.",
+      "date_iso": "1741-12-19",
+      "place_ms": "",
+      "text": "sonden een brieff aan de heer smart\nop pegu ten einden te vertolken[?] dat\nalwatt doenlijk was en raadsaam\n[catchword] oordeelde"
+    }
+  ],
+  "uncertain": "'poele / Cherien': the first word is p, o, then two doubtful letters (poele / poede), then 'Cherien' on the next line. 'nagepatnam' as written. 'vertolken' doubtful (could be 'versoeken'). 'raaken d'' in the 11 to 17 December entry read as written.",
+  "summary": "11 to 17 December 1741: troops pass daily on their way to make war on Ava. 18 December: a letter from Smart at Pegu says the king wants the survivors and the ambassador brought up, and that a small present may be needed to prevent it; a French ship leaves for Pondicherry with a letter to the government at Nagapatnam. 19 December: a letter is sent to Smart at Pegu."
+}

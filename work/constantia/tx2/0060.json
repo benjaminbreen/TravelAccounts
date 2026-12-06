@@ -1,0 +1,37 @@
+{
+  "leaf": 60,
+  "kind": "journal",
+  "running_head": "1452",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "",
+      "date_iso": null,
+      "place_ms": "",
+      "text": "en seijden den 12. moest vertrekken,\nen 't selve wilde hebben vragende off\ndit tot dank waar, voor de dienst\ndie hij voor d' E:, Comp: ambass:r en ons\ngedaan hadt, en seijd ook soo 't selve\nhem niet voldaan wierdt, hij genood\"\n\"saakt soud weesen, daar klagtig over\"\n\"te vallen: soo dat door sijn sterk sousee[?]\"\n\"ren, 't portonovos opperh: genoodsaakt\nwierdt die penningen te voldoen, son\"\n\"der te konnen afwagten naa de ordre\nvan nagepatnam waar op voorn:\nheer ook aanstonts na, madraspat\"\n\"nam vertrok:"
+    },
+    {
+      "continued": false,
+      "date_ms": "Dinsd: 13.",
+      "date_iso": "1742-02-13",
+      "place_ms": "",
+      "text": "versogt ik aan meergen: opperh:,\nvoor mij d'Stuurlieden, en meester\nIder 3. maanden gagie om watt klee\"\n\"deren te koopen, maar voorn: opperh:\nseijd mij sulks hier niet te konnen\nverstrekken en moesten wagten\nop nagepatnam, off Ceijlon quamen"
+    },
+    {
+      "continued": false,
+      "date_ms": "Woensdag: 14. Donderdag 15.",
+      "date_iso": "1742-02-14",
+      "place_ms": "",
+      "text": "niets voorgeval\"\n\"len"
+    },
+    {
+      "continued": false,
+      "date_ms": "Vrijdag: 16",
+      "date_iso": "1742-02-16",
+      "place_ms": "",
+      "text": "gaaven d' reecq: van de goederen\ndie door den ambass:r aan den pegusen\nvorst waaren geschonken, soo als die\nop seriam waaren in gekogt[?], nef\"\n\"fens een schriftelijk Raport watt\n[catchword] ons"
+    }
+  ],
+  "uncertain": "'sousee\"ren' doubtful (sterk s..seeren, pressing hard). 'Donderdag 15.' the 5 is written like a 2. 'in gekogt' could be read 'in gebogt'. 'Ceijlon' initial could be S.",
+  "summary": "12 to 16 February 1742: Smart insists on payment and the Porto Novo chief pays him before he leaves for Madras; the writer asks for three months' wages and is refused; the account of the presents to the Pegu ruler is handed in."
+}

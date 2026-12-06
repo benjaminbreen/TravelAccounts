@@ -1,0 +1,64 @@
+[
+ {
+  "first": "daar",
+  "second": "haar",
+  "correct": "daar",
+  "verdict": "first"
+ },
+ {
+  "first": "sei",
+  "second": "seij",
+  "correct": "sei[j]",
+  "verdict": "equivalent",
+  "note": "gutter: one reader supplies the hidden letters"
+ },
+ {
+  "first": "hoope",
+  "second": "hoop",
+  "correct": "hoope",
+  "verdict": "first",
+  "note": "final flourish stands for e; written out"
+ },
+ {
+  "first": "te krijgen versog",
+  "second": "tekrijgen so",
+  "correct": "te krijgen [ver]so[gt]",
+  "verdict": "neither",
+  "note": "after a blot only so is visible before the gutter"
+ },
+ {
+  "first": "eens te onderzoeken",
+  "second": "eerste ondersoeken",
+  "correct": "eens te ondersoeken",
+  "verdict": "neither",
+  "note": "eenste written together; long s, not z"
+ },
+ {
+  "first": "respec",
+  "second": "respect",
+  "correct": "respec[t]",
+  "verdict": "equivalent",
+  "note": "gutter: one reader supplies the hidden letters"
+ },
+ {
+  "first": "Comps",
+  "second": "Comp",
+  "correct": "Comp",
+  "verdict": "second",
+  "note": "the tall last letter is the p itself, no s; edition form Comp:"
+ },
+ {
+  "first": "vo",
+  "second": "voo",
+  "correct": "vo[or]",
+  "verdict": "equivalent",
+  "note": "gutter: one reader supplies the hidden letters"
+ },
+ {
+  "first": "he",
+  "second": "hem",
+  "correct": "he[m]",
+  "verdict": "equivalent",
+  "note": "gutter: one reader supplies the hidden letters"
+ }
+]

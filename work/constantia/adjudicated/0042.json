@@ -1,0 +1,36 @@
+[
+ {
+  "first": "„",
+  "second": "",
+  "correct": "„",
+  "verdict": "equivalent",
+  "note": "ditto mark, convention"
+ },
+ {
+  "first": "nation te blijven",
+  "second": "natien teblijven",
+  "correct": "nation te blijven",
+  "verdict": "first",
+  "note": "nation with o; word division only"
+ },
+ {
+  "first": "Comps te gaan",
+  "second": "Comp tegaan",
+  "correct": "Comp te gaan",
+  "verdict": "second",
+  "note": "the tall last letter is the p itself, no s; edition form Comp:"
+ },
+ {
+  "first": "stint te vertrekken",
+  "second": "stont tevertrekken",
+  "correct": "stint te vertrekken",
+  "verdict": "first",
+  "note": "stint with dotted i; word division only"
+ },
+ {
+  "first": "meerderde",
+  "second": "meerde",
+  "correct": "meerderde",
+  "verdict": "first"
+ }
+]

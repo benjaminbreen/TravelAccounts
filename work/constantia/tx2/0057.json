@@ -1,0 +1,30 @@
+{
+  "leaf": 57,
+  "kind": "journal",
+  "running_head": "",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "",
+      "date_iso": null,
+      "place_ms": "",
+      "text": "aan landt gebragt, wij quamen omtrent\n2. uuren vande nagt aan boord, van wa[cut]\nden heer smart ten eersten weeder een[?]\n\"vaartuijg sondt naa booven met een\nbrieff aan de prins, en Regeering op\nsiriam /: die den ambass:r aanhielden[cut]\nom teversoeken dat sij den ambass=\nwilde larrigeeren en aan boord send[cut]\nhaar voorstellende dat sij soude toesien\nwat sij deede alsoo dien ambass:r een\nbrieff van haar koning, aan sijn vor[cut]\nhadt,"
+    },
+    {
+      "continued": false,
+      "date_ms": "Dingsdag: 23.",
+      "date_iso": "1742-01-23",
+      "place_ms": "",
+      "text": "23. s'avonts quam 't vaartuijg dat naa\nboven waar geweest weeder terug, en br[cut]\nde tijding dat sij den gesant van Candi[cut]\nniet wilde laaten vertrekken, voor\ndat sij daar over aan haar koning ge[cut]\n\"schreven hadde, en ook wilde hebben da[cut]\nde heer smart weeder op siriam sou[cut]\nkomen, soo dat sulks ons weder in\nnieuwe verleegentheijd bragt,"
+    },
+    {
+      "continued": false,
+      "date_ms": "Woensdag: 24.",
+      "date_iso": "1742-01-24",
+      "place_ms": "",
+      "text": "24. resolveerde ik om weeder na sir[cut]\n\"am tegaan, om tesien off den amba[cut]\ngelarrigeer kon krijgen, dan wel soo\nsulks niet konde erlangen bij hem\naldaar teblijven, terwijl sonder hem\nniet durfde onderstaan te vertrekken\nvoer dan op de midd: soo als de vloed\nbegon met den onderstuurman piet[cut]\n[catchword] De"
+    }
+  ],
+  "uncertain": "Verso page: line ends lost in the gutter are marked [cut]. The last word of line 3 ('weeder een') is cramped at the gutter and doubtful. 'gelarrigeer' as written, without final t. The onderstuurman's name begins 'piet' and is cut off; the catchword 'De' may begin his surname.",
+  "summary": "The ambassador's boat is brought back to land; the others reach the ship at two in the night and Mr Smart sends a letter to the prince and government of Siriam asking for his release; on 23 January they refuse until their king has been written to and want Smart back at Siriam; on the 24th the writer resolves to return to Siriam with the under-mate."
+}

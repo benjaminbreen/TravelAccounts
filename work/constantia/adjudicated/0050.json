@@ -1,0 +1,71 @@
+[
+ {
+  "first": "sonde",
+  "second": "soude",
+  "correct": "soude",
+  "verdict": "second",
+  "note": "u with a stroke over it: soude"
+ },
+ {
+  "first": "te segge",
+  "second": "teseggen",
+  "correct": "te segge",
+  "verdict": "equivalent",
+  "note": "final stroke after segg, e or en; word division"
+ },
+ {
+  "first": "fortie",
+  "second": "fortsie",
+  "correct": "forsie[?]",
+  "verdict": "neither",
+  "note": "f-o-r-long s-i-e; no t visible"
+ },
+ {
+  "first": "sonde",
+  "second": "soude",
+  "correct": "soude",
+  "verdict": "second",
+  "note": "u with a stroke over it: soude"
+ },
+ {
+  "first": "sonde koomen te eijssen",
+  "second": "soude koome teijsen",
+  "correct": "soude koomen teijsen",
+  "verdict": "second",
+  "note": "soude; koome with final stroke at line end; t-e-ij-s-e-n with one long s"
+ },
+ {
+  "first": "meede",
+  "second": "mede",
+  "correct": "meede",
+  "verdict": "first"
+ },
+ {
+  "first": "te versoe",
+  "second": "tesoe",
+  "correct": "te versoe",
+  "verdict": "first",
+  "note": "ver written as v with an abbreviation sign"
+ },
+ {
+  "first": "ambass r",
+  "second": "ambass=",
+  "correct": "ambass:r",
+  "verdict": "equivalent",
+  "note": "superscript r with a line-filling = at the line end, as on leaf 57"
+ },
+ {
+  "first": "vertoeven",
+  "second": "vertoeve",
+  "correct": "vertoeven",
+  "verdict": "equivalent",
+  "note": "final stroke for e/en; written out in tx"
+ },
+ {
+  "first": "alles",
+  "second": "alle",
+  "correct": "alle",
+  "verdict": "second",
+  "note": "a-l-l-e and a final curl, no s"
+ }
+]

@@ -1,0 +1,40 @@
+[
+ {
+  "first": "geset",
+  "second": "gesett",
+  "correct": "gesett",
+  "verdict": "second"
+ },
+ {
+  "first": "gels",
+  "second": "gelse",
+  "correct": "gelse",
+  "verdict": "equivalent",
+  "note": "final flourish on the word stands for e; written out in tx"
+ },
+ {
+  "first": "leegentheijd",
+  "second": "leegenthijd",
+  "correct": "leegenthijd",
+  "verdict": "second"
+ },
+ {
+  "first": "dog",
+  "second": "edog",
+  "correct": "Edog",
+  "verdict": "second"
+ },
+ {
+  "first": "v mits",
+  "second": "smits",
+  "correct": "v'mits",
+  "verdict": "first",
+  "note": "looped ver- abbreviation sign before mits, not a long s"
+ },
+ {
+  "first": "te",
+  "second": "ten",
+  "correct": "ten",
+  "verdict": "second"
+ }
+]

@@ -1,0 +1,37 @@
+{
+  "leaf": 0,
+  "kind": "journal",
+  "running_head": "1422",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "",
+      "date_iso": null,
+      "place_ms": "",
+      "text": "Waar en Waaragtig\nRelaas van 't Jagt Constantia\nGedestineert van Batavia,\nover Malacca: naar Pegu\nen inde bogt van Pegu voor\nmartivaan verongelukt,"
+    },
+    {
+      "continued": false,
+      "date_ms": "Den 9: Junij 1741.",
+      "date_iso": "1741-06-09",
+      "place_ms": "",
+      "text": "van batavias, reede geseijlt, nevens\neen vrijmans Chajloep, meede na Pegu\ngedestineert, en van de hooge reegeringe,\nen gerecommandeert, onder onse vlagte\nschuijlen;"
+    },
+    {
+      "continued": false,
+      "date_ms": "Den 19: do",
+      "date_iso": "1741-06-19",
+      "place_ms": "",
+      "text": "behouden op malacca gearriveert, niets\nannotabels ontmoet, hebbende aldaar\nmet ons alle spoed gemaakt;"
+    },
+    {
+      "continued": false,
+      "date_ms": "den 6: Julij:",
+      "date_iso": "1741-07-06",
+      "place_ms": "",
+      "text": "sijn wij alweeder vertrokken, met een\nvoordeligen wint, vervorderende onse\nreijse saagen naa verloop van eenige da\"\n\"gen, 't Eijlandt Po: waij, wanneer wij\neen storm beliepen, uijt den W:N:W: som\"\n\"tijds een onderseijls somtijds een stijve\ngereefde marsZeijls Coelte, met swaare\ntravaten, reegen, en Continueel don\"\nker hebbende in 6. a 7. weeken, geen\neen hemels ligt gesien, dit onweer\nnoodsaakten, voorn: Chaijloep ons te\nverlaaten en opte gaan dueven[?] smits\n[catchword] Geen"
+    }
+  ],
+  "uncertain": "Entry 2 'en gerecommandeert': 'gere' and 'Commandeert' are written slightly apart. 'Chajloep' / 'Chaijloep': the vowels after Ch are doubtful (could be Chialoep). 'Po: waij': island name, abbreviation mark after P then 'waij'. Last line 'dueven smits': the word after 'gaan' is unclear (d, u with stroke, e, then r or v, a or e, n); 'smits' clear.",
+  "summary": "Title of the relation; the Constantia sails from Batavia 9 June 1741 with a free burgher's sloop, reaches Malacca 19 June, leaves 6 July, sights the island Po: waij and meets a long WNW storm."
+}

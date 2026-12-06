@@ -1,0 +1,57 @@
+{
+  "leaf": 36,
+  "kind": "journal",
+  "running_head": "1440",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "",
+      "date_iso": null,
+      "place_ms": "",
+      "text": "weg voorn: heer, heeft 't selfde ook soo tee\"\n\"gen den ambassadeur geseyt dog hij antwoor\"\n\"de niets als dat ik hem moest helpen\nen dat ik wel wist dat wij daar om\nuijtgesond waaren",
+      "translation": "... the aforesaid gentleman has also said the same to the ambassador, but he answered nothing except that I must help him, and that I well knew that we had been sent out for that purpose."
+    },
+    {
+      "continued": false,
+      "date_ms": "Sondag en Maandag den 22: en 23.",
+      "date_iso": "1741-10-22",
+      "place_ms": "",
+      "text": "niets van\nbelangen voorgevallen:",
+      "translation": "Sunday and Monday the 22nd and 23rd: nothing of importance occurred."
+    },
+    {
+      "continued": false,
+      "date_ms": "Dinsdag. 24",
+      "date_iso": "1741-10-24",
+      "place_ms": "",
+      "text": "vertrok van hier na bengalen een 2.\nmasten bregentyn: sond met denselven\neen brieff aan d' Edelen heer Directeur\nSicterman om 't droevige 'ongeluk\"\n\"ken van d' E: Comp: bodem bekendt\n\"temaken, als med hoe veel volk dat er\ngeborgen en verdronken was.",
+      "translation": "A two-masted brigantine left here for Bengalen [Bengal]. Sent by the same a letter to the Honourable Director Sicterman, to make known the sad misfortunes of the Honourable Company's vessel, as also how many people had been saved and drowned."
+    },
+    {
+      "continued": false,
+      "date_ms": "Woensdag. 25.",
+      "date_iso": "1741-10-25",
+      "place_ms": "",
+      "text": "begonde eerste sendeling med siek te\nwerden, en terwijl hij van d' Europeese\nmeesters, geen medicamenten wilde\nhebben, liet d' heer smart een malla\"\n\"baars, voor haar versorgen en ordi\"\n\"neerd die om goed sorg voor haar tedra\"\n\"gen, en goed medicamenten te geeven",
+      "translation": "The first envoy also began to fall sick, and since he would have no medicines from the European surgeons, Mr Smart had a Mallabaar [Malabar physician] provided for them and ordered him to take good care of them and to give good medicines."
+    },
+    {
+      "continued": false,
+      "date_ms": "Sondag. 29.",
+      "date_iso": "1741-10-29",
+      "place_ms": "",
+      "text": "sturff den 2e. sendeling, en d'heer smart\nliet hem door de mallebaare, volgens haar\nheijdens wijs en op 't versoek van den\neersten sendeling verbranden, en 't no\"\n\"dige linnen en speceryen daar toe besor\"\n\"gen",
+      "translation": "The second envoy died, and Mr Smart had him burnt by the Mallebaare [Malabars], according to their heathen manner and at the request of the first envoy, and had the necessary linen and spices provided for it."
+    },
+    {
+      "continued": false,
+      "date_ms": "Saturdag. den 4 november",
+      "date_iso": "1741-11-04",
+      "place_ms": "",
+      "text": "quam hier d' tijding\ndat den Priester, van den koning, van\nCandia die op Pegu was, sijnde van\nboord na Landt gevaaren toenden\n[catchword] 7 septemb:",
+      "translation": "Saturday the 4th of November the news came here that the priest of the King of Candia [Kandy] who was at Pegu, having gone from on board to land when on the"
+    }
+  ],
+  "uncertain": "Year and month (October 1741) taken from context; no month is written on this page before 4 November. 'droevige' and 'toenden' as written. 'mallabaars' taken as a Malabar (Tamil) physician; the word after it is not a noun in the manuscript. Dotting of ij/y not always distinguishable at this resolution.",
+  "summary": "At Syriam: the ambassador insists on being helped; 24 Oct a brigantine leaves for Bengal with a letter to Director Sicterman reporting the wreck; 25 Oct the first envoy falls sick and Mr Smart provides a Malabar physician; 29 Oct the second envoy dies and is cremated; 4 Nov news arrives of the Kandyan king's priest at Pegu."
+}

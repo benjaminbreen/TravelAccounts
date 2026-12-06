@@ -1,0 +1,23 @@
+{
+  "leaf": 69,
+  "kind": "other",
+  "running_head": "",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "",
+      "date_iso": null,
+      "place_ms": "",
+      "text": "Jono fernandes /: Lager:/ voor de ov[er]\nZetting /: geteken[d]:/ J: White Le blan[c]"
+    },
+    {
+      "continued": false,
+      "date_ms": "Colombo den 17: maart 1742.",
+      "date_iso": "1742-03-17",
+      "place_ms": "",
+      "text": "Aldus uijt het fransch vertaa[lt]\nen ten papiere Gebragt\nColombo den 17: maart 1742.\n/:was Getekend:/ R:s Le Camus\nAccordeert\n[signature with flourishes, illegible] Clercq[?]"
+    }
+  ],
+  "uncertain": "Line ends at the right are lost in the gutter; bracketed letters supplied. 'Jono' could be read 'Jovo'. The initial before 'Le Camus' reads 'R:s' with a double stroke under the superscript; it could be another capital. The attesting signature is the same illegible flourished autograph as on leaves 62, 65 and 67, with 'Clercq' beneath. The lower half of the page is blank apart from show-through.",
+  "summary": "End of the attestation: translation signed by J. White Le Blanc; put into Dutch from the French at Colombo, 17 March 1742, signed Le Camus, with the clerk's attestation of the copy."
+}

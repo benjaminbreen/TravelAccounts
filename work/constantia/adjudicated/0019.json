@@ -1,0 +1,37 @@
+[
+ {
+  "first": "Jan Con",
+  "second": "JanCon",
+  "correct": "JanCon",
+  "verdict": "second",
+  "note": "one word, capital C; with tan\" of the line above one name, tanJanCon"
+ },
+ {
+  "first": "",
+  "second": "t",
+  "correct": "opperh:t",
+  "verdict": "second",
+  "note": "superscript t written"
+ },
+ {
+  "first": "Conna patnam",
+  "second": "Connapatnam",
+  "correct": "b[?]onnapatnam",
+  "verdict": "neither",
+  "note": "one word; the initial has the form of this hand's b (bleven, bragt), not its C (Cotto, Cant); four minims between o and a"
+ },
+ {
+  "first": "wooning",
+  "second": "woning",
+  "correct": "woning",
+  "verdict": "second",
+  "note": "one o after the w"
+ },
+ {
+  "first": "Gaans",
+  "second": "Gaande",
+  "correct": "Gaande",
+  "verdict": "second",
+  "note": "Gaan + d with final stroke"
+ }
+]

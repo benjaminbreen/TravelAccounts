@@ -1,0 +1,86 @@
+[
+ {
+  "first": "d",
+  "second": "de",
+  "correct": "de",
+  "verdict": "equivalent",
+  "note": "final stroke for e/en; written out in tx"
+ },
+ {
+  "first": "soud",
+  "second": "soude",
+  "correct": "soude",
+  "verdict": "equivalent",
+  "note": "final stroke for e/en; written out in tx"
+ },
+ {
+  "first": "soud",
+  "second": "soude",
+  "correct": "soude",
+  "verdict": "equivalent",
+  "note": "final stroke for e/en; written out in tx"
+ },
+ {
+  "first": "komend",
+  "second": "komende",
+  "correct": "komende",
+  "verdict": "equivalent",
+  "note": "final stroke for e/en; written out in tx"
+ },
+ {
+  "first": "hadd",
+  "second": "hadde",
+  "correct": "hadde",
+  "verdict": "equivalent",
+  "note": "final stroke for e/en; written out in tx"
+ },
+ {
+  "first": "meed",
+  "second": "meede",
+  "correct": "meede",
+  "verdict": "equivalent",
+  "note": "final stroke for e/en; written out in tx"
+ },
+ {
+  "first": "van d",
+  "second": "vande",
+  "correct": "van de",
+  "verdict": "equivalent",
+  "note": "final stroke for e/en; written out in tx"
+ },
+ {
+  "first": "bestaand",
+  "second": "bestaande",
+  "correct": "bestaande",
+  "verdict": "equivalent",
+  "note": "final stroke for e/en; written out in tx"
+ },
+ {
+  "first": "van d",
+  "second": "vande",
+  "correct": "van de",
+  "verdict": "equivalent",
+  "note": "final stroke for e/en; written out in tx"
+ },
+ {
+  "first": "d",
+  "second": "de",
+  "correct": "de",
+  "verdict": "equivalent",
+  "note": "final stroke for e/en; written out in tx"
+ },
+ {
+  "first": "meed",
+  "second": "meede",
+  "correct": "meede",
+  "verdict": "equivalent",
+  "note": "final stroke for e/en; written out in tx"
+ },
+ {
+  "first": "aan boord",
+  "second": "aanboord 25",
+  "correct": "aan boord",
+  "verdict": "equivalent",
+  "note": "word division; 25 is the marginal date"
+ }
+]

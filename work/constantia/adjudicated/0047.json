@@ -1,0 +1,109 @@
+[
+ {
+  "first": "meede",
+  "second": "mede",
+  "correct": "mede",
+  "verdict": "second"
+ },
+ {
+  "first": "nie",
+  "second": "ni",
+  "correct": "nie[t]",
+  "verdict": "equivalent",
+  "note": "gutter: one reader supplies the hidden letters"
+ },
+ {
+  "first": "Chaijloepen",
+  "second": "Craijloepen",
+  "correct": "Craijloepen",
+  "verdict": "second",
+  "note": "second letter r, no ascender"
+ },
+ {
+  "first": "Donderdag 28",
+  "second": "",
+  "correct": "",
+  "verdict": "equivalent",
+  "note": "date heading: first reader repeats it in the text, second keeps it in date_ms only; removed from text"
+ },
+ {
+  "first": "meede",
+  "second": "mede",
+  "correct": "meede",
+  "verdict": "first"
+ },
+ {
+  "first": "eijnde t",
+  "second": "einde te",
+  "correct": "einde te",
+  "verdict": "second"
+ },
+ {
+  "first": "meede",
+  "second": "mede",
+  "correct": "meede",
+  "verdict": "first"
+ },
+ {
+  "first": "de",
+  "second": "d",
+  "correct": "de",
+  "verdict": "equivalent",
+  "note": "final flourish stands for e; written out"
+ },
+ {
+  "first": "de Chingulees",
+  "second": "d Cinguleese",
+  "correct": "de Chinguleese",
+  "verdict": "neither",
+  "note": "Ch with looped h; final flourish stands for e; written out"
+ },
+ {
+  "first": "vertolk",
+  "second": "vertolke",
+  "correct": "vertolk[en]",
+  "verdict": "equivalent",
+  "note": "gutter: one reader supplies the hidden letters"
+ },
+ {
+  "first": "nimandt",
+  "second": "niemandt",
+  "correct": "nimandt",
+  "verdict": "first"
+ },
+ {
+  "first": "meede de",
+  "second": "mede d",
+  "correct": "meede de",
+  "verdict": "first",
+  "note": "final flourish stands for e; written out"
+ },
+ {
+  "first": "goedern",
+  "second": "goederen",
+  "correct": "goeder[en]",
+  "verdict": "equivalent",
+  "note": "gutter: one reader supplies the hidden letters"
+ },
+ {
+  "first": "Peguuw",
+  "second": "feguur",
+  "correct": "P[?]eguur[?]",
+  "verdict": "unreadable",
+  "note": "initial shaped like the P of Pegu rather than the f of fijner; two u, then r or w, end lost in gutter"
+ },
+ {
+  "first": "bengaals",
+  "second": "bengaalse",
+  "correct": "bengaalse",
+  "verdict": "equivalent",
+  "note": "final flourish stands for e; written out"
+ },
+ {
+  "first": "Chinees",
+  "second": "Chineese",
+  "correct": "Chineese",
+  "verdict": "equivalent",
+  "note": "final flourish stands for e; written out"
+ }
+]

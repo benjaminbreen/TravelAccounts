@@ -1,0 +1,78 @@
+[
+ {
+  "first": "d",
+  "second": "de",
+  "correct": "de",
+  "verdict": "equivalent",
+  "note": "final stroke for e/en; written out in tx"
+ },
+ {
+  "first": "sonde",
+  "second": "soude",
+  "correct": "soude",
+  "verdict": "second",
+  "note": "u with a stroke over it: soude"
+ },
+ {
+  "first": "Maandag",
+  "second": "",
+  "correct": "Maandag",
+  "verdict": "equivalent",
+  "note": "weekday/day number stands in the margin; held in date_ms"
+ },
+ {
+  "first": "d",
+  "second": "de",
+  "correct": "de",
+  "verdict": "equivalent",
+  "note": "final stroke for e/en; written out in tx"
+ },
+ {
+  "first": "sonde",
+  "second": "soude",
+  "correct": "soude",
+  "verdict": "second",
+  "note": "u with a stroke over it: soude"
+ },
+ {
+  "first": "sonde",
+  "second": "soude",
+  "correct": "soude",
+  "verdict": "second",
+  "note": "u with a stroke over it: soude"
+ },
+ {
+  "first": "eijs",
+  "second": "eijst",
+  "correct": "eijs[t]",
+  "verdict": "equivalent",
+  "note": "line end in the gutter; letters supplied in brackets in tx"
+ },
+ {
+  "first": "weijders",
+  "second": "wijders",
+  "correct": "wijders",
+  "verdict": "second",
+  "note": "w-ij-d-e-r-s"
+ },
+ {
+  "first": "dogt",
+  "second": "dagt",
+  "correct": "dagt",
+  "verdict": "second"
+ },
+ {
+  "first": "wild",
+  "second": "wilde",
+  "correct": "wild[e]",
+  "verdict": "equivalent",
+  "note": "line end in the gutter; letters supplied in brackets in tx"
+ },
+ {
+  "first": "tuss decks",
+  "second": "tusse deeks",
+  "correct": "tuss[en] decks",
+  "verdict": "first",
+  "note": "tuss cut in the gutter; catchword d-e-c-k-s"
+ }
+]

@@ -1,0 +1,33 @@
+[
+ {
+  "first": "Engelsch Loots",
+  "second": "Englesch Loos",
+  "correct": "Englesch Loos",
+  "verdict": "second"
+ },
+ {
+  "first": "loots",
+  "second": "loos",
+  "correct": "loos",
+  "verdict": "second"
+ },
+ {
+  "first": "bekent",
+  "second": "bekendt",
+  "correct": "bekendt",
+  "verdict": "second"
+ },
+ {
+  "first": "d",
+  "second": "de",
+  "correct": "de",
+  "verdict": "equivalent",
+  "note": "final stroke of d' written out as de (edition convention)"
+ },
+ {
+  "first": "kleijn",
+  "second": "klijn",
+  "correct": "klijn",
+  "verdict": "second"
+ }
+]

@@ -1,0 +1,57 @@
+[
+ {
+  "first": "aanlei",
+  "second": "aanleij",
+  "correct": "aanleij",
+  "verdict": "second"
+ },
+ {
+  "first": "gewelt",
+  "second": "geweldt",
+  "correct": "geweldt",
+  "verdict": "second",
+  "note": "dt ligature"
+ },
+ {
+  "first": "ee",
+  "second": "een",
+  "correct": "ee[n]",
+  "verdict": "equivalent",
+  "note": "gutter: one reader supplies the hidden letters"
+ },
+ {
+  "first": "sma",
+  "second": "smar",
+  "correct": "sma[rt]",
+  "verdict": "equivalent",
+  "note": "gutter: one reader supplies the hidden letters"
+ },
+ {
+  "first": "waa",
+  "second": "wa",
+  "correct": "waa[ren]",
+  "verdict": "equivalent",
+  "note": "gutter: one reader supplies the hidden letters"
+ },
+ {
+  "first": "5",
+  "second": "4",
+  "correct": "5",
+  "verdict": "first",
+  "note": "open hooked 5 of this hand; 4 is q-shaped"
+ },
+ {
+  "first": "matro",
+  "second": "matroo",
+  "correct": "mattro[os]",
+  "verdict": "neither",
+  "note": "double t"
+ },
+ {
+  "first": "„",
+  "second": "",
+  "correct": "„",
+  "verdict": "equivalent",
+  "note": "ditto mark, convention"
+ }
+]

@@ -1,0 +1,120 @@
+[
+ {
+  "first": "Copia",
+  "second": "",
+  "correct": "Copia",
+  "verdict": "equivalent",
+  "note": "marginal word; second reader put it in a margin field"
+ },
+ {
+  "first": "|",
+  "second": "",
+  "correct": "",
+  "verdict": "equivalent",
+  "note": "column bar"
+ },
+ {
+  "first": "swaardvegen",
+  "second": "swaardveger",
+  "correct": "swaardveger",
+  "verdict": "second",
+  "note": "final letter is r"
+ },
+ {
+  "first": "|",
+  "second": "",
+  "correct": "",
+  "verdict": "equivalent",
+  "note": "column bar"
+ },
+ {
+  "first": "|",
+  "second": "",
+  "correct": "",
+  "verdict": "equivalent",
+  "note": "column bar"
+ },
+ {
+  "first": "|",
+  "second": "",
+  "correct": "",
+  "verdict": "equivalent",
+  "note": "column bar"
+ },
+ {
+  "first": "biesCamp",
+  "second": "bies Camp",
+  "correct": "biesCamp",
+  "verdict": "first",
+  "note": "written joined, capital C mid-word"
+ },
+ {
+  "first": "|",
+  "second": "",
+  "correct": "",
+  "verdict": "equivalent",
+  "note": "column bar"
+ },
+ {
+  "first": "deese",
+  "second": "dese",
+  "correct": "deese",
+  "verdict": "first"
+ },
+ {
+  "first": "|",
+  "second": "",
+  "correct": "",
+  "verdict": "equivalent",
+  "note": "column bar"
+ },
+ {
+  "first": "waijpick |",
+  "second": "waijsick",
+  "correct": "waijpick",
+  "verdict": "first",
+  "note": "fourth letter has the crossed descender of p (as in Campen), not long s; doubtful, [?] kept"
+ },
+ {
+  "first": "|",
+  "second": "",
+  "correct": "",
+  "verdict": "equivalent",
+  "note": "column bar"
+ },
+ {
+  "first": "|",
+  "second": "",
+  "correct": "",
+  "verdict": "equivalent",
+  "note": "column bar"
+ },
+ {
+  "first": "|",
+  "second": "",
+  "correct": "",
+  "verdict": "equivalent",
+  "note": "column bar"
+ },
+ {
+  "first": "|",
+  "second": "",
+  "correct": "",
+  "verdict": "equivalent",
+  "note": "column bar"
+ },
+ {
+  "first": "|",
+  "second": "",
+  "correct": "",
+  "verdict": "equivalent",
+  "note": "column bar"
+ },
+ {
+  "first": "deese",
+  "second": "dese",
+  "correct": "dese",
+  "verdict": "second",
+  "note": "one e before the long s here"
+ }
+]

@@ -1,0 +1,22 @@
+[
+ {
+  "first": "Englisse",
+  "second": "Englisch",
+  "correct": "Englisch",
+  "verdict": "second"
+ },
+ {
+  "first": "order",
+  "second": "ordre",
+  "correct": "order",
+  "verdict": "first",
+  "note": "the e is written over"
+ },
+ {
+  "first": "hij",
+  "second": "sij",
+  "correct": "sij",
+  "verdict": "second",
+  "note": "long s"
+ }
+]

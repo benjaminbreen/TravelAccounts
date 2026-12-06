@@ -1,0 +1,88 @@
+[
+ {
+  "first": "Comps",
+  "second": "Comp",
+  "correct": "Comp",
+  "verdict": "second",
+  "note": "the tall last letter is the p itself, no s; edition form Comp:"
+ },
+ {
+  "first": "te nemen",
+  "second": "teneemen",
+  "correct": "te nemen",
+  "verdict": "first",
+  "note": "one e (tenemen written as one word)"
+ },
+ {
+  "first": "med",
+  "second": "mede",
+  "correct": "mede",
+  "verdict": "equivalent",
+  "note": "final flourish stands for e; written out"
+ },
+ {
+  "first": "andre",
+  "second": "andere",
+  "correct": "andre",
+  "verdict": "first"
+ },
+ {
+  "first": "weijnig",
+  "second": "wijnig",
+  "correct": "wijnig",
+  "verdict": "second"
+ },
+ {
+  "first": "dren",
+  "second": "deren",
+  "correct": "dren",
+  "verdict": "first"
+ },
+ {
+  "first": "eenigs",
+  "second": "eenige",
+  "correct": "eenige",
+  "verdict": "second",
+  "note": "final stroke is the e flourish"
+ },
+ {
+  "first": "resollutie",
+  "second": "resolutie",
+  "correct": "resollutie",
+  "verdict": "first"
+ },
+ {
+  "first": "geeren",
+  "second": "gerne",
+  "correct": "gernen",
+  "verdict": "neither",
+  "note": "g-e-r-n-e-n; doubtful"
+ },
+ {
+  "first": "proffijtelijkste",
+  "second": "profijtelijkste",
+  "correct": "profijtelijkste",
+  "verdict": "second",
+  "note": "one f"
+ },
+ {
+  "first": "Comps",
+  "second": "Comp",
+  "correct": "Comp",
+  "verdict": "second",
+  "note": "the tall last letter is the p itself, no s; edition form Comp:"
+ },
+ {
+  "first": "betragten",
+  "second": "betragtigen",
+  "correct": "betragtigen",
+  "verdict": "second"
+ },
+ {
+  "first": "nueelijk",
+  "second": "nueelyk",
+  "correct": "nueelyk",
+  "verdict": "second",
+  "note": "no dots"
+ }
+]

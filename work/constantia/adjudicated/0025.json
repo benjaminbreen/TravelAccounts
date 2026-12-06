@@ -1,0 +1,55 @@
+[
+ {
+  "first": "sij",
+  "second": "hij",
+  "correct": "sij",
+  "verdict": "first"
+ },
+ {
+  "first": "brengen",
+  "second": "brenge",
+  "correct": "brengen",
+  "verdict": "equivalent",
+  "note": "final flourish written out"
+ },
+ {
+  "first": "menschen",
+  "second": "mensche",
+  "correct": "menschen",
+  "verdict": "equivalent",
+  "note": "final flourish written out"
+ },
+ {
+  "first": "Europ",
+  "second": "Europe",
+  "correct": "Europ[e\"]",
+  "verdict": "equivalent",
+  "note": "letters at the gutter supplied in brackets by first reader"
+ },
+ {
+  "first": "sij",
+  "second": "hij",
+  "correct": "sij",
+  "verdict": "first"
+ },
+ {
+  "first": "Englisschen",
+  "second": "Englischen",
+  "correct": "Englischen",
+  "verdict": "second"
+ },
+ {
+  "first": "gebleven",
+  "second": "gebleeve",
+  "correct": "gebleven",
+  "verdict": "first",
+  "note": "single e; final flourish"
+ },
+ {
+  "first": "de",
+  "second": "dese",
+  "correct": "de[se]",
+  "verdict": "equivalent",
+  "note": "letters at the gutter supplied in brackets by first reader"
+ }
+]

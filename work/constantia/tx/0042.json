@@ -1,0 +1,33 @@
+{
+  "leaf": 42,
+  "kind": "journal",
+  "running_head": "1443",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "",
+      "date_iso": null,
+      "place_ms": "",
+      "text": "Benjamin Gerlag . . van dansiek mattroos\nAbel biescamp . . . „ Leijden do\ndog off haar intentie waar om bij die nation\nte blijven off weeder bij d' E: Comp: te gaan\nwaar ons onbewust:\nden ambassr: was nu weder verandert\nvan gedagten willende weder naar Pegu\ngaan, en ook eenige presenten mede nee\"\n\"men om aan den koning te geven Edog\npraaten hem dat weder uijt 't hooft,\nmet te seggen dat soo lang soude wagten\ntot d'heer smart /: die nu eerst daags na\ndie plaats stint te vertrekken :/ terug\nquam:",
+      "translation": "Benjamin Gerlag, of Dansiek [Danzig], sailor\n\nAbel Biescamp, of Leijden [Leiden], ditto\n\nbut whether their intention was to stay with that nation or to go back to the Honourable Company was unknown to us.\n\nThe ambassador had now again changed his mind, wanting to go to Pegu again, and also to take some presents along to give to the king; but I talked him out of that again, by saying that he should wait until Mr Smart (who was now about to leave for that place at the first opportunity) came back."
+    },
+    {
+      "continued": false,
+      "date_ms": "Dinsdag 28. 29 en 30 November\nVrijdag: Primo desember: 2: 3. 4. 5. en 6.",
+      "date_iso": "1741-11-28",
+      "place_ms": "",
+      "text": "in alle\ndese daage viel 'er niets ons aangaande\nvoor, dog d' gerugte van den oorlog ver\"\nmeerderde daagelijks en daar quamen\nvan dag tot dag veel soldaaten aff die\nhier aan die inwoonders veel overlast\ndeede en baldadigheid pleegden.",
+      "translation": "Tuesday the 28th, 29th and 30th of November; Friday the first of December, the 2nd, 3rd, 4th, 5th and 6th: in all these days nothing occurred concerning us, but the rumours of the war increased daily, and from day to day many soldiers came down who caused the inhabitants here much trouble and committed outrages."
+    },
+    {
+      "continued": false,
+      "date_ms": "Donderdag. 7.",
+      "date_iso": "1741-12-07",
+      "place_ms": "",
+      "text": "vertrok d' heer smart naar Pegu\nom bij den koning te gaan, versogt hem\ndan om bij dien vorst soo veel te weeg te\"\n\"brengen, soo 't moogelijk waar dat den\nCandiase Priester met sijn dienaar gelarri\"\n\"geert wierdt en soo 'er geen andre mid\"\n\"del waar hij dan wanneer 't noodig\n[catchword] agten",
+      "translation": "Thursday the 7th Mr Smart left for Pegu to go to the king. I then requested him to bring about so much with that prince, if it were possible, that the Candian priest with his servant should be released, and, if there were no other means, that he then, if he judged it necessary"
+    }
+  ],
+  "uncertain": "'Gerlag' and 'biescamp' are read letter by letter and fairly clear; 'dansiek' as written. 'eerst daags na die plaats stint te vertrekken' is taken as 'was about to leave for that place shortly'. The two date headings (28-30 November and 1-6 December) share one paragraph and are given as one entry.",
+  "summary": "End of the list of five men who left on the English ship for Bengal (Benjamin Gerlag of Danzig, Abel Biescamp of Leiden). The ambassador again wants to go to Pegu with presents and is talked out of it. 28 Nov - 6 Dec 1741: nothing but war rumours and unruly soldiers arriving at Syriam. 7 Dec: Mr Smart leaves for Pegu, asked to obtain the release of the Kandyan priest and his servant."
+}

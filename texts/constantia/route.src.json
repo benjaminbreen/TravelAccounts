@@ -1,0 +1,366 @@
+{
+ "stops": [
+  {
+   "id": "batavia",
+   "region": "coast",
+   "leaf": 0,
+   "est": false
+  },
+  {
+   "id": "malacca",
+   "region": "coast",
+   "leaf": 0,
+   "est": false
+  },
+  {
+   "id": "pulau-weh",
+   "region": "coast",
+   "leaf": 0,
+   "est": false
+  },
+  {
+   "id": "gulf-of-martaban",
+   "region": "coast",
+   "leaf": 1,
+   "est": true
+  },
+  {
+   "id": "martaban-shoals",
+   "region": "coast",
+   "leaf": 4,
+   "est": true
+  },
+  {
+   "id": "cotto",
+   "region": "coast",
+   "leaf": 9,
+   "est": true
+  },
+  {
+   "id": "martaban",
+   "region": "coast",
+   "leaf": 21,
+   "est": false
+  },
+  {
+   "id": "syriam",
+   "region": "coast",
+   "leaf": 32,
+   "est": false
+  },
+  {
+   "id": "pegu",
+   "region": "coast",
+   "leaf": 47,
+   "est": false
+  },
+  {
+   "id": "syriam-river",
+   "region": "coast",
+   "leaf": 56,
+   "est": true
+  },
+  {
+   "id": "tegenapatnam",
+   "region": "coast",
+   "leaf": 59,
+   "est": false
+  },
+  {
+   "id": "jaffna",
+   "region": "coast",
+   "leaf": 62,
+   "est": false
+  }
+ ],
+ "anchors": [],
+ "drop": [],
+ "itinerary": [
+  {
+   "d": "1741-06-09",
+   "to": "1741-06-09",
+   "stop": "batavia",
+   "leaf": 0,
+   "text": "Sailed from Batavia roads with a free burgher's sloop in company.",
+   "name": "Batavia",
+   "ms": "Batavia",
+   "modern": "Jakarta, Indonesia",
+   "lat": -6.13,
+   "lon": 106.81,
+   "est": false
+  },
+  {
+   "d": "1741-06-19",
+   "to": "1741-07-06",
+   "stop": "malacca",
+   "leaf": 0,
+   "text": "Arrived 19 June; sailed again 6 July.",
+   "name": "Malacca",
+   "ms": "Malacca",
+   "modern": "Melaka, Malaysia",
+   "lat": 2.19,
+   "lon": 102.25,
+   "est": false
+  },
+  {
+   "d": "1741-07-10",
+   "to": "1741-07-10",
+   "stop": "pulau-weh",
+   "leaf": 0,
+   "text": "Island sighted some days after leaving Malacca; the day is not given. A storm from the west-north-west follows, and six or seven weeks of thick weather.",
+   "name": "P:o waij",
+   "ms": "P:o waij",
+   "modern": "Pulau Weh, Aceh, Indonesia",
+   "lat": 5.84,
+   "lon": 95.31,
+   "est": false
+  },
+  {
+   "d": "1741-09-07",
+   "to": "1741-09-09",
+   "stop": "gulf-of-martaban",
+   "leaf": 1,
+   "text": "At anchor off the land of Martaban. The English pilot comes on board on the 7th; the cable parts on the 9th and the yacht sails on the ebb.",
+   "name": "bogt van Pegu",
+   "ms": "bogt van Pegu",
+   "modern": "Gulf of Martaban, Myanmar",
+   "lat": 16.3,
+   "lon": 96.87,
+   "est": true
+  },
+  {
+   "d": "1741-09-09",
+   "to": "1741-09-10",
+   "stop": "martaban-shoals",
+   "leaf": 4,
+   "text": "Struck after midnight and lost the rudder; on the morning of the 10th the mainmast broke through the side and the hull filled. Raft and boat left the wreck before noon.",
+   "name": "de martabans",
+   "ms": "de martabans",
+   "modern": "shoals of the Gulf of Martaban, Myanmar",
+   "lat": 16.4,
+   "lon": 97.0,
+   "est": true
+  },
+  {
+   "d": "1741-09-10",
+   "to": "1741-09-11",
+   "stop": "cotto",
+   "leaf": 9,
+   "text": "The boat with 23 people drifted ashore at seven in the evening into a small creek; the night spent in the wood.",
+   "name": "Cotto",
+   "ms": "Cotto",
+   "modern": "",
+   "lat": 16.75,
+   "lon": 97.3,
+   "est": true
+  },
+  {
+   "d": "1741-09-11",
+   "to": "1741-09-14",
+   "stop": "cotto",
+   "leaf": 17,
+   "text": "Found by armed villagers and taken to Cotto, half a mile from the beach; lodged in a monastery while two headmen decide to send them to Martaban.",
+   "name": "Cotto",
+   "ms": "Cotto",
+   "modern": "",
+   "lat": 16.75,
+   "lon": 97.3,
+   "est": true
+  },
+  {
+   "d": "1741-09-14",
+   "to": "1741-09-14",
+   "stop": "tanjancon",
+   "leaf": 19,
+   "text": "Reached at midday after wading through water and mud.",
+   "name": "tanJanCon",
+   "ms": "tanJanCon",
+   "modern": "",
+   "lat": null,
+   "lon": null,
+   "est": true
+  },
+  {
+   "d": "1741-09-14",
+   "to": "1741-09-15",
+   "stop": "bonnapatnam",
+   "leaf": 19,
+   "text": "By boat in the afternoon; quartered on the inhabitants.",
+   "name": "bonnapatnam",
+   "ms": "bonnapatnam",
+   "modern": "",
+   "lat": null,
+   "lon": null,
+   "est": true
+  },
+  {
+   "d": "1741-09-15",
+   "to": "1741-09-17",
+   "stop": "marracpoe",
+   "leaf": 19,
+   "text": "Up the river in three small boats; two nights in a monastery.",
+   "name": "Marracpoe",
+   "ms": "Marracpoe",
+   "modern": "",
+   "lat": null,
+   "lon": null,
+   "est": true
+  },
+  {
+   "d": "1741-09-17",
+   "to": "1741-09-18",
+   "stop": "quos",
+   "leaf": 20,
+   "text": "By boat through a small river.",
+   "name": "quos",
+   "ms": "quos",
+   "modern": "",
+   "lat": null,
+   "lon": null,
+   "est": true
+  },
+  {
+   "d": "1741-09-18",
+   "to": "1741-09-19",
+   "stop": "moedon",
+   "leaf": 20,
+   "text": "Up the river; the last stage by boat.",
+   "name": "moedon",
+   "ms": "moedon",
+   "modern": "",
+   "lat": null,
+   "lon": null,
+   "est": true
+  },
+  {
+   "d": "1741-09-19",
+   "to": "1741-09-20",
+   "stop": "timcaijq",
+   "leaf": 20,
+   "text": "On foot through mud, water and over rocks; reached at midday.",
+   "name": "timcaijq",
+   "ms": "timcaijq",
+   "modern": "",
+   "lat": null,
+   "lon": null,
+   "est": true
+  },
+  {
+   "d": "1741-09-20",
+   "to": "1741-09-21",
+   "stop": "tincouw",
+   "leaf": 20,
+   "text": "On foot; lodged with a priest.",
+   "name": "tincouw",
+   "ms": "tincouw",
+   "modern": "",
+   "lat": null,
+   "lon": null,
+   "est": true
+  },
+  {
+   "d": "1741-09-21",
+   "to": "1741-09-22",
+   "stop": "matree",
+   "leaf": 20,
+   "text": "On foot, by better roads.",
+   "name": "matree",
+   "ms": "matree",
+   "modern": "",
+   "lat": null,
+   "lon": null,
+   "est": true
+  },
+  {
+   "d": "1741-09-22",
+   "to": "1741-10-16",
+   "stop": "martaban",
+   "leaf": 21,
+   "text": "Brought before the prince and council; quartered on the Malabars. Released for 30 rupees and a gun; left by boat at 8 in the evening of 16 October.",
+   "name": "Martivaan",
+   "ms": "Martivaan",
+   "modern": "Mottama, Mon State, Myanmar",
+   "lat": 16.53,
+   "lon": 97.6,
+   "est": false
+  },
+  {
+   "d": "1741-10-20",
+   "to": "1741-12-28",
+   "stop": "syriam",
+   "leaf": 32,
+   "text": "Taken in by the English resident Jonathan Smart. The second envoy dies on 29 October; twelve of the crew leave in English ships.",
+   "name": "Siriam",
+   "ms": "Siriam",
+   "modern": "Thanlyin, Yangon Region, Myanmar",
+   "lat": 16.77,
+   "lon": 96.25,
+   "est": false
+  },
+  {
+   "d": "1741-12-28",
+   "to": "1742-01-13",
+   "stop": "pegu",
+   "leaf": 47,
+   "text": "The first envoy goes up to the king with presents, with a Malabar of Smart's and the sailor Jan van Loenen as interpreter; the officers stay at Syriam. He returns on 13 January with his priest and servant, a royal letter and return presents.",
+   "name": "Pegu",
+   "ms": "Pegu",
+   "modern": "Bago, Myanmar",
+   "lat": 17.34,
+   "lon": 96.5,
+   "est": false
+  },
+  {
+   "d": "1742-01-13",
+   "to": "1742-01-22",
+   "stop": "syriam",
+   "leaf": 51,
+   "text": "Passage arranged in Smart's ship; the bill signed on 21 January. The officers leave secretly at 8 in the evening of the 22nd.",
+   "name": "Siriam",
+   "ms": "Siriam",
+   "modern": "Thanlyin, Yangon Region, Myanmar",
+   "lat": 16.77,
+   "lon": 96.25,
+   "est": false
+  },
+  {
+   "d": "1742-01-22",
+   "to": "1742-01-25",
+   "stop": "syriam-river",
+   "leaf": 56,
+   "text": "On board the Broxbournbury about 6 miles below the factory. The envoy is stopped and released; the commander fetches him on the 24th. Sailed on the morning of 25 January and reached the sea that evening.",
+   "name": "Siriamse revier",
+   "ms": "Siriamse revier",
+   "modern": "Yangon River below Thanlyin, Myanmar",
+   "lat": 16.5,
+   "lon": 96.3,
+   "est": true
+  },
+  {
+   "d": "1742-02-09",
+   "to": "1742-02-22",
+   "stop": "tegenapatnam",
+   "leaf": 59,
+   "text": "The coast was sighted south of Madras on 7 February. Landed at Fort St David on the 9th and received by the VOC chief of Porto Novo; embarked in the sloop Noodlot at 11 at night on the 22nd.",
+   "name": "Tegenapatnam",
+   "ms": "Tegenapatnam",
+   "modern": "Fort St David and Devanampattinam, Cuddalore, Tamil Nadu, India",
+   "lat": 11.74,
+   "lon": 79.78,
+   "est": false
+  },
+  {
+   "d": "1742-02-26",
+   "to": "1742-02-27",
+   "stop": "jaffna",
+   "leaf": 62,
+   "text": "Arrived on 26 February; the journal signed on the 27th.",
+   "name": "Jaffenapatnam",
+   "ms": "Jaffenapatnam",
+   "modern": "Jaffna, Sri Lanka",
+   "lat": 9.66,
+   "lon": 80.02,
+   "est": false
+  }
+ ]
+}

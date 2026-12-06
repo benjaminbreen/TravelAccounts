@@ -1,0 +1,21 @@
+[
+ {
+  "first": "boodem",
+  "second": "bodem",
+  "correct": "boodem",
+  "verdict": "first"
+ },
+ {
+  "first": "onderZ",
+  "second": "onderZl",
+  "correct": "onderZl:",
+  "verdict": "second",
+  "note": "small superscript l after Z"
+ },
+ {
+  "first": "waa",
+  "second": "wa",
+  "correct": "waa",
+  "verdict": "first"
+ }
+]

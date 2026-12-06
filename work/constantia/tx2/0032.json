@@ -1,0 +1,30 @@
+{
+ "leaf": 32,
+ "kind": "journal",
+ "running_head": "1438",
+ "entries": [
+  {
+   "continued": true,
+   "date_ms": "",
+   "date_iso": "1741-10-15",
+   "place_ms": "",
+   "text": "wij Getracteert hij wilde hebben dat\nik hem helpen soude, daar ik selfs —\nniets in de wereld had, en nog van\n't Geen ik had haar Continueelijk\nmede Gedeelt hadde"
+  },
+  {
+   "continued": false,
+   "date_ms": "Maandag: 16:",
+   "date_iso": "1741-10-16",
+   "place_ms": "",
+   "text": "'savonts om 8 uuren vertrok\"\n\"ken dan Gesamentlijk, met een vaar\"\n\"tuijg, van martivaan naa Siriam,\nsijnde 22. Coppen sterk: daar wierd dan\neen van haar raaden, met 6. gewaa\"\n\"pende soldaaten bij hem met ons geson\"\n\"den, om ons op Siriam aan den prins\n\"overteleeveren, met een brieff, aan\nvoorn: prins bij haar: den 2. sen\"\n\"deling was nog heel siek, soo dat hem\n\"in 't vaartuijg moesten draagen."
+  },
+  {
+   "continued": false,
+   "date_ms": "Vrijdag: 20",
+   "date_iso": "1741-10-20",
+   "place_ms": "",
+   "text": "quaamen op Siriam, en gingen\nten eersten naa d'Englische resident\nde heer Jonatam Smart. wien ons seer\nvriendelijk ontfing, en onder sijn be\"\n\"scherming nam: dog den prins liet\nmij aanstons roepen, om in sijn —\nvergadering tekoomen —: maar voorn:\nheer Smart liet met sijn tolk aanstons\naan de vergadering weeten dat nu\nniet koomen kon alsoo door de onge\"\n\"makken van de reijs als ander\"\n\"sints, een weijnig onpasselijk waare\nmaar dat morgen soude koomen\nen dat sij niet ongerust behoefde\n[catchword] te"
+  }
+ ],
+ "uncertain": "'martivaan' and 'Jonatam Smart' are clear, letter by letter; the given name ends in m. 'wien ons' as written. 'waare' and 'hadde' carry the final -n loop, not expanded.",
+ "summary": "On Monday 16 Oct at 8 in the evening all 22 leave Martivaan by boat for Siriam with a councillor and six armed soldiers; on Friday 20 Oct they reach Siriam and go to the English resident Jonatam Smart, who takes them under his protection."
+}

@@ -1,0 +1,104 @@
+[
+ {
+  "first": "oordeeld sond aanwenden",
+  "second": "oordeelde soude aan wenden",
+  "correct": "oordeelde soude aanwenden",
+  "verdict": "second",
+  "note": "soude with u-stroke; final flourish stands for e; written out"
+ },
+ {
+  "first": "kon",
+  "second": "konde",
+  "correct": "kon",
+  "verdict": "first",
+  "note": "kon followed by a blotted stroke"
+ },
+ {
+  "first": "Woensdag 20 Donderdag 21",
+  "second": "",
+  "correct": "",
+  "verdict": "equivalent",
+  "note": "date heading: first reader repeats it in the text, second keeps it in date_ms only; removed from text"
+ },
+ {
+  "first": "seijd",
+  "second": "seijde",
+  "correct": "seijde",
+  "verdict": "equivalent",
+  "note": "final flourish stands for e; written out"
+ },
+ {
+  "first": "wild largeeren",
+  "second": "wilde larrigeeren",
+  "correct": "wilde larrigeeren",
+  "verdict": "second"
+ },
+ {
+  "first": "belangd",
+  "second": "belangde",
+  "correct": "belangde",
+  "verdict": "equivalent",
+  "note": "final flourish stands for e; written out"
+ },
+ {
+  "first": "kond",
+  "second": "konde",
+  "correct": "konde",
+  "verdict": "equivalent",
+  "note": "final flourish stands for e; written out"
+ },
+ {
+  "first": "sond",
+  "second": "soude",
+  "correct": "soude",
+  "verdict": "second"
+ },
+ {
+  "first": "sams erlange",
+  "second": "soude erlangen",
+  "correct": "sams erlange[n]",
+  "verdict": "first",
+  "note": "s-a-m-s, no d"
+ },
+ {
+  "first": "kond verseekeren",
+  "second": "konde versekeren",
+  "correct": "konde versekeren",
+  "verdict": "second",
+  "note": "one e"
+ },
+ {
+  "first": "g",
+  "second": "ge",
+  "correct": "g[e]",
+  "verdict": "equivalent",
+  "note": "gutter: one reader supplies the hidden letters"
+ },
+ {
+  "first": "meede",
+  "second": "mede",
+  "correct": "meede",
+  "verdict": "first"
+ },
+ {
+  "first": "seijd",
+  "second": "seijde",
+  "correct": "seijde",
+  "verdict": "equivalent",
+  "note": "final flourish stands for e; written out"
+ },
+ {
+  "first": "gouvneurs",
+  "second": "gouverneurs",
+  "correct": "gouvneurs",
+  "verdict": "first",
+  "note": "v carries a hook, perhaps an abbreviation"
+ },
+ {
+  "first": "geshe",
+  "second": "gesche",
+  "correct": "gesche[nk]",
+  "verdict": "second",
+  "note": "sch ligature as in schip"
+ }
+]

@@ -1,0 +1,78 @@
+[
+ {
+  "first": "tee",
+  "second": "te",
+  "correct": "tee",
+  "verdict": "first"
+ },
+ {
+  "first": "gesegt",
+  "second": "geseyt",
+  "correct": "geseyt",
+  "verdict": "second",
+  "note": "undotted y"
+ },
+ {
+  "first": "bregentijn",
+  "second": "bregentyn",
+  "correct": "bregentyn",
+  "verdict": "second",
+  "note": "undotted y"
+ },
+ {
+  "first": "Sichterman",
+  "second": "Sicterman",
+  "correct": "Sicterman",
+  "verdict": "second",
+  "note": "S-i-c-t: c then crossed t, no h"
+ },
+ {
+  "first": "droevigs",
+  "second": "droevige",
+  "correct": "droevige",
+  "verdict": "second",
+  "note": "3-shaped final stroke is the e flourish, not s"
+ },
+ {
+  "first": "hen",
+  "second": "ken",
+  "correct": "ken",
+  "verdict": "second",
+  "note": "ongeluk\"ken divided over the line"
+ },
+ {
+  "first": "Comps",
+  "second": "Comp",
+  "correct": "Comp",
+  "verdict": "second",
+  "note": "the tall last letter is the p itself, no s; edition form Comp:"
+ },
+ {
+  "first": "Europees",
+  "second": "Europeese",
+  "correct": "Europeese",
+  "verdict": "equivalent",
+  "note": "final flourish stands for e; written out"
+ },
+ {
+  "first": "digs",
+  "second": "dige",
+  "correct": "dige",
+  "verdict": "second",
+  "note": "final stroke is the e flourish"
+ },
+ {
+  "first": "speserijen",
+  "second": "speceryen",
+  "correct": "speceryen",
+  "verdict": "second",
+  "note": "c not s; no dots on y"
+ },
+ {
+  "first": "d",
+  "second": "de",
+  "correct": "d'",
+  "verdict": "first",
+  "note": "plain d, no added stroke"
+ }
+]

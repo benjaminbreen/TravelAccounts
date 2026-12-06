@@ -1,0 +1,41 @@
+{
+  "leaf": 44,
+  "kind": "journal",
+  "running_head": "1444",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "",
+      "date_iso": null,
+      "place_ms": "",
+      "text": "tijd liet vernoegen:",
+      "translation": "time let himself be satisfied."
+    },
+    {
+      "continued": false,
+      "date_ms": "Maandag. 11. 12. 13. 14. 15. 16. en 17.",
+      "date_iso": "1741-12-11",
+      "place_ms": "",
+      "text": "dese tijd niets\nons raaken d' voorgevallen, daar trok\nhier nu daagelijks veel krijgsvolk door\nom na ava tegaan, en dien vorst den\noorlog aan te doen:",
+      "translation": "Monday the 11th, 12th, 13th, 14th, 15th, 16th and 17th: in this time nothing occurred touching us. Many troops now passed through here daily to go to Ava and make war on that prince."
+    },
+    {
+      "continued": false,
+      "date_ms": "Maandag 18.",
+      "date_iso": "1741-12-18",
+      "place_ms": "",
+      "text": "bequamen een brieff van d' heer\nsmart, uijt Pegu in welke bekent\nmaakten, dat den koning ons booven\nbij hem wilde ontbieden off laten haa\"\n\"len met den ambassr: en terwijl hij\nbevreest waar dat wij daar soo ligt\nniet van daan soude koomen, schreeff\ndien heer, dat soo veel vlijt aan soude\nwenden als in sijn vermogen waar,\nom ons daar van te bevrijden, Edog\ndat 't wel soude konnen gebeuren daar\neen klijn present, voor soude moeten\nwerden gegeven, en soo daar toe genee\"\n\"gen waaren sulks hem ten eerste moes\"\n\"ten laaten weeten, maar dat eerst\nalle devoir, soude aan wenden om\nsulks voor niet te erlangen:\nop dato vertrok van hier na Poele\nCherien[?] een frans schip, met welke\neen brieff, mede sondt aan d' regering\ntot nagepatnam:",
+      "translation": "Monday the 18th we received a letter from Mr Smart from Pegu, in which he made known that the king wanted to summon us up to him, or have us fetched, with the ambassador; and since he was afraid that we would not so easily get away from there, that gentleman wrote that he would apply as much diligence as was in his power to free us from it, but that it might well happen that a small present would have to be given for it, and if we were inclined to that we must let him know at once, but that he would first use every effort to obtain it for nothing.\n\nOn this date a French ship left here for Poele Cherien [?], with which I sent along a letter to the government at Nagepatnam [Negapatnam]."
+    },
+    {
+      "continued": false,
+      "date_ms": "Dinsdag. 19.",
+      "date_iso": "1741-12-19",
+      "place_ms": "",
+      "text": "sonden een brieff aan de heer smart\nop Pegu ten einden te vertolken[?] dat\nal watt doenlijk was en raadsaam\n[catchword] oordeelde",
+      "translation": "Tuesday the 19th we sent a letter to Mr Smart at Pegu, in order to convey [?] that whatever was feasible and he judged advisable"
+    }
+  ],
+  "uncertain": "'Poele Cherien' (destination of the French ship) is written over a line break and the second word's letters after C are doubtful. 'vertolken' in the last entry is doubtful. 'ons raaken d'' as written (for ons rakende). The first Maandag heading covers 11 to 17 December.",
+  "summary": "11-17 December 1741: nothing concerning the survivors; troops pass daily through Syriam on their way to make war on Ava. 18 Dec: letter from Mr Smart at Pegu that the king wants the survivors and the ambassador brought up; Smart will try to prevent it, perhaps at the cost of a small present. A French ship leaves carrying a letter for the government at Negapatnam. 19 Dec: reply sent to Smart."
+}

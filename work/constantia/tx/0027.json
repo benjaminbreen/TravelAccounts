@@ -1,0 +1,33 @@
+{
+  "leaf": 27,
+  "kind": "journal",
+  "running_head": "",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "",
+      "date_iso": "1741-10-04",
+      "place_ms": "",
+      "text": "wat eeten te koopen, terwyl seer weijnig\nkreegen, kogten ook 3. a 4. stukken goed en\nmaakten daar een broek en baijtje van\nom ons meede te verschoonen.",
+      "translation": "to buy some food, since we received very little; we also bought 3 or 4 pieces of cloth and made from them a pair of breeches and a jacket, to have a change of clothing."
+    },
+    {
+      "continued": false,
+      "date_ms": "Donderdag 5.",
+      "date_iso": "1741-10-05",
+      "place_ms": "",
+      "text": "quam weeder in haar vergadering om\nvoorn: briefje, dog moest weer onverrigter\nsaaken vertrekken en dit duurde soo van\ndag tot dag, soo dat twijffelde off sij ons wel\nweg soude senden, en schoon de ambassadeurs\ngingen versoeken die kreegen even soo veel\nGehoor als ik.\nwaaren nu van alles raade loos, en wis\"\n\"ten niet watt middel, aansoude van\"\n\"gen off bij der handt neemen, om uijt\ndit heijdense landt te geraaken dog den\ntolk seij dat eens bij den eerste secreta\"\n\"ris, soude gaan /: Zijnde die Geenen daar\nmij hoed aan had, gegeven :/ alsoo die wel\n't meeste in haar vergadering te seggen\nhadt en versoeken hem dat hij een goed\n\"woord voor ons bij den prins soude doen\nTen einde wij wierden gelarrigeert;",
+      "translation": "I came again into their assembly for the aforesaid note, but had to leave again with nothing achieved, and this went on so from day to day, so that I doubted whether they would indeed send us away; and although the ambassadors went to make the request, they got just as much of a hearing as I did.\n\nWe were now at our wits' end in everything, and did not know what means to begin with or take in hand to get out of this heathen land; but the interpreter said that I should go once to the first secretary (being the one to whom I had given my hat), since he had the most to say in their assembly, and ask him to put in a good word for us with the prince, so that we might be released."
+    },
+    {
+      "continued": false,
+      "date_ms": "Vrijdag 13",
+      "date_iso": "1741-10-13",
+      "place_ms": "",
+      "text": "'smorgens ging met den tolk na den\nvoorn: secret: die ons ook beloofde alle veijt[?]\naantewenden wat in sijn vermoogen\nwas, seggende dat op de midd: saamen\nin vergadering soude koomen, om nog\neens te versoeken gelarrigeert te werden:\nop de middag ging ik met den tolk na\nde vergadering en meer gem: secretaris\nbragt 't ook soo ver door Zijn voorspraak,\n[catchword] dat",
+      "translation": "In the morning I went with the interpreter to the aforesaid secretary, who also promised us to apply all diligence [?] that was in his power, saying that at midday we should come together into the assembly, to ask once more to be released. At midday I went with the interpreter to the assembly, and the said secretary by his intercession indeed brought it so far, that"
+    }
+  ],
+  "uncertain": "Verso page, no folio number. The weekday names stand in the margin in a large display hand. After 'Donderdag' stands a small 5 with a point (the same form as the 5 in '5. à 6:' on leaf 0025); the entry follows Wednesday 4 October and says the delay went on from day to day, and the next entry is Friday 13. The day number 13 opens the text line of the Friday entry and is given in date_ms only. 'alle veijt' is read so letter by letter (second letter small, not a tall l); 'vlijt' may be meant. 'eens te' is written joined ('eenste'). 'Zijnde' and 'Zijn' have a capital Z form. Final flourishes given in full (de ambassadeurs, heijdense).",
+  "summary": "The survivors buy food and cloth for clothes. The writer keeps asking the assembly for a written pass without result; on Friday the 13th the first secretary, to whom he had given his hat, speaks for them in the assembly."
+}

@@ -1,0 +1,51 @@
+[
+ {
+  "first": "wild",
+  "second": "wilde",
+  "correct": "wilde",
+  "verdict": "equivalent",
+  "note": "final flourish written out"
+ },
+ {
+  "first": "vragend",
+  "second": "vragende",
+  "correct": "vragende",
+  "verdict": "equivalent",
+  "note": "final flourish written out"
+ },
+ {
+  "first": "d",
+  "second": "de",
+  "correct": "de",
+  "verdict": "equivalent",
+  "note": "final flourish written out"
+ },
+ {
+  "first": "meergem",
+  "second": "meergen",
+  "correct": "meergen:",
+  "verdict": "second",
+  "note": "g-e-n with bar over"
+ },
+ {
+  "first": "seijlon",
+  "second": "Ceijlon",
+  "correct": "seijlon",
+  "verdict": "first",
+  "note": "long s, not C"
+ },
+ {
+  "first": "d",
+  "second": "de",
+  "correct": "de",
+  "verdict": "equivalent",
+  "note": "final flourish written out"
+ },
+ {
+  "first": "peguse",
+  "second": "pegusen",
+  "correct": "peguse",
+  "verdict": "first",
+  "note": "long s and final e-flourish, no n"
+ }
+]

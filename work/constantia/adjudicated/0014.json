@@ -1,0 +1,36 @@
+[
+ {
+  "first": "p",
+  "second": "",
+  "correct": "ver",
+  "verdict": "neither",
+  "note": "the crossed abbreviation sign for ver- (as in vermits, vergadert, versekerde on later leaves) stands before vallende: vervallende"
+ },
+ {
+  "first": "d",
+  "second": "de",
+  "correct": "de",
+  "verdict": "equivalent",
+  "note": "final stroke of d' written out as de (edition convention)"
+ },
+ {
+  "first": "meede",
+  "second": "mede",
+  "correct": "meede",
+  "verdict": "first",
+  "note": "meed with final stroke"
+ },
+ {
+  "first": "UE",
+  "second": "de",
+  "correct": "UE",
+  "verdict": "first",
+  "note": "doubtful; a capital E-loop follows, which 'de' does not account for"
+ },
+ {
+  "first": "te hebben dierhalven",
+  "second": "tehebben derhalven",
+  "correct": "te hebben dierhalven",
+  "verdict": "first"
+ }
+]

@@ -1,0 +1,25 @@
+{
+  "leaf": 5,
+  "kind": "journal",
+  "running_head": "",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "",
+      "date_iso": "1741-09-09",
+      "place_ms": "",
+      "text": "Jagt, maar hadde aanstonts groote v[er]\nbaasthijd, binnen boord, door 't gelui[cut]\n\"en geschrij, van de Chinguleesen;\nde Loos seijde ons wijders dat die droo[gte]\nmaar een klijn verlaat was en hoo[pte]\nte morgen met den dag, als 't wa[a]\n\"ter op sijn hoogste waar daar wel o[ver]\n\"te komen, konde met de donkeren n[agt]\nen reegen, niets uijtregten 't blee[ff]\nmeest een labber lugje, ende win[t]\nliep van 't W: WZW Z. tot ZZO: Edo[g]\nhadde een schrikkelijken holle see en\nkreegen veel waater binnen boord, d[og]\nmet de stroom over spoelden, 't waa[ter]\nwasten nu niet meer als toe 5 v:m\nschaars.",
+      "translation": "yacht, but at once had great consternation on board, through the noise and screaming of the Chinguleesen [Sinhalese].\n\nThe pilot told us further that this shoal was only a small bar [?], and that he hoped tomorrow at daybreak, when the water was at its highest, to get over it well enough; in the dark night and rain nothing could be done. It remained mostly a light air, and the wind ran from west, west-south-west and south to south-south-east; but we had a terribly hollow sea and took much water on board, which however washed over with the current. The water now rose no higher than to barely 5 fathoms."
+    },
+    {
+      "continued": false,
+      "date_ms": "Den 10 Septemb:",
+      "date_iso": "1741-09-10",
+      "place_ms": "",
+      "text": "smorgens om 5. uuren de win[t]\nals vooren met gem: bramZ: Coel[te]\nen 't aankomen, van den dag, ke[n]\nterde de stroom om de ZW: /: Zijnde D[']\nE:b: :/ hadde toen nog de diepte van\n3[?]:m dog saagen aan bacqboord seij[de]\ngeen Cabellengte van 't Jagt, een\nbranding off droogte daar naa gissi[ng]\ngeen 6. voeten waater, op waar, ma[ar]\nterwijl niet konde blijven leggen\nvermits 't Jagt met laag waat[er]\nstukkent soude sijn gestooten, en\ngeen tijd off middel hebbende om 't\n[catchword] een",
+      "translation": "In the morning at 5 o'clock, the wind as before with a moderate topgallant-sail breeze, and at the coming of day, the current turned to the south-west (being the ebb). We then still had the depth of 3 [?] fathoms, but saw on the port side, not a cable's length from the yacht, a surf or shoal on which by estimate there was not 6 feet of water. But as we could not remain lying there, because at low water the yacht would have been beaten to pieces, and having no time or means to"
+    }
+  ],
+  "uncertain": "Verso: the ends of most lines disappear into the binding. Letters in square brackets at line ends are hidden in the gutter and supplied from the sense; they are not visible. First line: the word begun at the edge is taken as 'ver' + 'baastheijd' (verbaastheijd). 'klijn verlaat': read so; 'verlaat' translated 'bar' with doubt. In the 10 September entry the figure before the fathoms sign at the start of line 6 looks like a 3 run together with the 'v:m' abbreviation; a figure may also be lost at the end of the line above. 'gem: bramZ: Coelte' = gemeene bramzeijls coelte. Adjudicated: the name reads 'Chinguleesen' (u with its stroke), not 'Chingaleesen'; 'baasthijd', 'geschrij', 'Edo[g]', 'waater'.",
+  "summary": "The Sinhalese on board cry out in alarm; the pilot calls the shoal a small bar he hopes to cross at high water by daylight. At 5 in the morning of 10 September 1741, with the ebb, a surf or shoal with less than 6 feet of water is seen a cable's length to port."
+}

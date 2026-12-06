@@ -53,8 +53,10 @@ export const allMeta = () => slugs().map(meta).sort((a, b) => a.years[0] - b.yea
 // Only thumbnails are kept in the repository, under public/scans/<slug>/.
 export const imageUrl = (m: Meta, leaf: number, w = 1400) =>
   m.source.image
-    ? m.source.image.replace("{page6}", String(leaf + 1).padStart(6, "0")).replace("{leaf4}", String(leaf).padStart(4, "0")).replace("{leaf}", String(leaf)).replace("{w}", String(w))
+    ? m.source.image.replace("{id}", (m.source as any).ids?.[leaf] ?? "").replace("{page6}", String(leaf + 1).padStart(6, "0")).replace("{leaf4}", String(leaf).padStart(4, "0")).replace("{leaf}", String(leaf)).replace("{w}", String(w))
     : `/scans/${m.slug}/${String(leaf).padStart(4, "0")}.webp`;
+export const pageUrl = (m: Meta, leaf: number) =>
+  m.source.pageUrl.replace("{scan4}", String(leaf + ((m.source as any).offset || 0)).padStart(4, "0")).replace("{leaf}", String(leaf));
 export const thumbUrl = (m: Meta, leaf: number) => `/scans/${m.slug}/${String(leaf).padStart(4, "0")}-t.webp`;
 
 export const READING: Record<string, { short: string; long: string }> = {

@@ -1,0 +1,57 @@
+{
+  "leaf": 20,
+  "kind": "journal",
+  "running_head": "1432",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "",
+      "date_iso": "1741-09-17",
+      "place_ms": "",
+      "text": "Genaamt quos, worden daar weder\nals vooren Getracteerd",
+      "translation": "named quos; we were there again treated as before."
+    },
+    {
+      "continued": false,
+      "date_ms": "Maandag 18.",
+      "date_iso": "1741-09-18",
+      "place_ms": "",
+      "text": "voeren weer als voren de revier\nop en quamen tegen den avond op een\ndorpje genaamt moedon, worden daar\nbij d'inwoonders in huijs Geplaats en\nals voren gehandelt.",
+      "translation": "We again went up the river as before and came towards evening to a little village named moedon; we were there placed with the inhabitants in their houses and dealt with as before."
+    },
+    {
+      "continued": false,
+      "date_ms": "Dingsdag 19.",
+      "date_iso": "1741-09-19",
+      "place_ms": "",
+      "text": "'smorgens moesten wij[?] van daar te voet\ngaan /: alsoo sij ons seijde dat er geen\nvaartuijgen waaren te krijgen :/ quamen\nop de midd: op timcaijq[?] hadde door seer\ndroevige weegen moeten marseeren,\nsomtijds door de modder, dan tot den\nhals toe door 't waater, en over har\"\nde klippen en steenen bloots voets en\nbij na sonder kleederen aan 't lig\"\nhaam wierden daar weer in een\n\"heijdense priester sijn wooning gebragt\nen als vooren. Gehandelt",
+      "translation": "In the morning we had to go on foot from there (as they told us that there were no vessels to be had). We came at midday to timcaijq [?], having had to march along very wretched roads, sometimes through the mud, then up to the neck through the water, and over hard rocks and stones, barefoot and almost without clothes on our bodies. We were there again taken into a heathen priest's dwelling and dealt with as before."
+    },
+    {
+      "continued": false,
+      "date_ms": "Woensdag 20.",
+      "date_iso": "1741-09-20",
+      "place_ms": "",
+      "text": "gingen als voren te voet door alsoo\nslimme weegen en quamen dien dag\nop 't dorp tincouw[?] wierden en als\nvoren bij een priester Geloogeert",
+      "translation": "We went on foot as before along equally bad roads and came that day to the village tincouw [?], and were, as before, lodged with a priest."
+    },
+    {
+      "continued": false,
+      "date_ms": "Donderdag 21.",
+      "date_iso": "1741-09-21",
+      "place_ms": "",
+      "text": "gingen weder te voet na een\ndorp matree Genaamt daar bij d'\ninwoonders in huijs verdeelt wier\n\"den Edog de weegen waaren nu\"\n\"wat beter",
+      "translation": "We again went on foot to a village named matree, where we were distributed among the inhabitants in their houses; but the roads were now somewhat better."
+    },
+    {
+      "continued": false,
+      "date_ms": "Vrijdag 22.",
+      "date_iso": "1741-09-22",
+      "place_ms": "",
+      "text": "'smorgens met breeken dag gingen\n[catchword] na",
+      "translation": "In the morning at break of day we went to"
+    }
+  ],
+  "uncertain": "Village names: 'quos' (clear but short), 'moedon' (last letter n or u), 'matree'. In the 19th entry the small word before 'van daar' is read 'wij' with doubt. 'met breeken dag' could be read 'met kreeken dag'. Final -en flourishes given in full.",
+  "summary": "17-22 September 1741: the survivors continue upriver to the villages quos and moedon, then for lack of boats go on foot over very bad roads, through mud and water and over rocks, barefoot and nearly naked, to timcaijq, tincouw and matree, lodged each night with villagers or Buddhist priests."
+}

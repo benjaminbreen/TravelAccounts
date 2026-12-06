@@ -1,0 +1,16 @@
+[
+ {
+  "first": "li",
+  "second": "le",
+  "correct": "l[cut]",
+  "verdict": "unreadable",
+  "note": "l followed by a letter lost in the gutter"
+ },
+ {
+  "first": "gront",
+  "second": "grond",
+  "correct": "gron[cut]",
+  "verdict": "unreadable",
+  "note": "last letter (t or d) lost in the gutter"
+ }
+]

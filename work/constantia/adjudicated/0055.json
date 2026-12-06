@@ -1,0 +1,184 @@
+[
+ {
+  "first": "weynig",
+  "second": "weijnig",
+  "correct": "weynig",
+  "verdict": "first",
+  "note": "y undotted"
+ },
+ {
+  "first": "wild",
+  "second": "wilde",
+  "correct": "wilde",
+  "verdict": "equivalent",
+  "note": "final stroke for e/en; written out in tx"
+ },
+ {
+  "first": "d Command",
+  "second": "de Commande",
+  "correct": "de Commande",
+  "verdict": "equivalent",
+  "note": "final stroke for e/en; written out in tx"
+ },
+ {
+  "first": "wild",
+  "second": "wilde",
+  "correct": "wilde",
+  "verdict": "equivalent",
+  "note": "final stroke for e/en; written out in tx"
+ },
+ {
+  "first": "d",
+  "second": "de",
+  "correct": "de",
+  "verdict": "equivalent",
+  "note": "final stroke for e/en; written out in tx"
+ },
+ {
+  "first": "of",
+  "second": "op",
+  "correct": "op",
+  "verdict": "second",
+  "note": "p with descender, as in op mij two lines below"
+ },
+ {
+  "first": "noords",
+  "second": "moors",
+  "correct": "moors",
+  "verdict": "second",
+  "note": "three minims at the start"
+ },
+ {
+  "first": "seijd",
+  "second": "seijde",
+  "correct": "seijde",
+  "verdict": "equivalent",
+  "note": "final stroke for e/en; written out in tx"
+ },
+ {
+  "first": "dorfde",
+  "second": "durfde",
+  "correct": "durfde",
+  "verdict": "second",
+  "note": "u with stroke"
+ },
+ {
+  "first": "d Command",
+  "second": "de Commande",
+  "correct": "de Commande",
+  "verdict": "equivalent",
+  "note": "final stroke for e/en; written out in tx"
+ },
+ {
+  "first": "wild",
+  "second": "wilde",
+  "correct": "wilde",
+  "verdict": "equivalent",
+  "note": "final stroke for e/en; written out in tx"
+ },
+ {
+  "first": "aand",
+  "second": "aande",
+  "correct": "aande",
+  "verdict": "equivalent",
+  "note": "final stroke for e/en; written out in tx"
+ },
+ {
+  "first": "kond",
+  "second": "konde",
+  "correct": "konde",
+  "verdict": "equivalent",
+  "note": "final stroke for e/en; written out in tx"
+ },
+ {
+  "first": "meed",
+  "second": "meede",
+  "correct": "meede",
+  "verdict": "equivalent",
+  "note": "final stroke for e/en; written out in tx"
+ },
+ {
+  "first": "kond",
+  "second": "konde",
+  "correct": "konde",
+  "verdict": "equivalent",
+  "note": "final stroke for e/en; written out in tx"
+ },
+ {
+  "first": "d",
+  "second": "de",
+  "correct": "de",
+  "verdict": "equivalent",
+  "note": "final stroke for e/en; written out in tx"
+ },
+ {
+  "first": "stond",
+  "second": "stonde",
+  "correct": "stond",
+  "verdict": "first",
+  "note": "plain d, no final stroke"
+ },
+ {
+  "first": "d",
+  "second": "de",
+  "correct": "de",
+  "verdict": "equivalent",
+  "note": "final stroke for e/en; written out in tx"
+ },
+ {
+  "first": "d",
+  "second": "de",
+  "correct": "de",
+  "verdict": "equivalent",
+  "note": "final stroke for e/en; written out in tx; this de is the end of aanstaa[n]de divided over the line"
+ },
+ {
+  "first": "soud",
+  "second": "soude",
+  "correct": "soude",
+  "verdict": "equivalent",
+  "note": "final stroke for e/en; written out in tx"
+ },
+ {
+  "first": "d",
+  "second": "de",
+  "correct": "de",
+  "verdict": "equivalent",
+  "note": "final stroke for e/en; written out in tx"
+ },
+ {
+  "first": "nieman",
+  "second": "niema",
+  "correct": "nieman[d]",
+  "verdict": "equivalent",
+  "note": "line end in the gutter; letters supplied in brackets in tx"
+ },
+ {
+  "first": "soud",
+  "second": "soude",
+  "correct": "soude",
+  "verdict": "equivalent",
+  "note": "final stroke for e/en; written out in tx"
+ },
+ {
+  "first": "seijd",
+  "second": "seijde",
+  "correct": "seijde",
+  "verdict": "equivalent",
+  "note": "final stroke for e/en; written out in tx"
+ },
+ {
+  "first": "resolveerd",
+  "second": "resolveerde",
+  "correct": "resolveerde",
+  "verdict": "equivalent",
+  "note": "final stroke for e/en; written out in tx"
+ },
+ {
+  "first": "meed",
+  "second": "mede",
+  "correct": "mede",
+  "verdict": "second",
+  "note": "catchword m-e-d and final stroke, one e"
+ }
+]

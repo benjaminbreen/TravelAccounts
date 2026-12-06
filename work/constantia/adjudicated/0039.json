@@ -1,0 +1,44 @@
+[
+ {
+  "first": "aanhiell",
+  "second": "aanhielt",
+  "correct": "aanhielt",
+  "verdict": "second",
+  "note": "final letter crossed; possibly aanhieltt"
+ },
+ {
+  "first": "med",
+  "second": "mede",
+  "correct": "mede",
+  "verdict": "equivalent",
+  "note": "final flourish stands for e; written out"
+ },
+ {
+  "first": "we",
+  "second": "wee",
+  "correct": "we[e]",
+  "verdict": "equivalent",
+  "note": "gutter: one reader supplies the hidden letters"
+ },
+ {
+  "first": "e",
+  "second": "er",
+  "correct": "e[r]",
+  "verdict": "equivalent",
+  "note": "gutter: one reader supplies the hidden letters"
+ },
+ {
+  "first": "kond",
+  "second": "konde",
+  "correct": "konde",
+  "verdict": "equivalent",
+  "note": "final flourish stands for e; written out"
+ },
+ {
+  "first": "gewellt",
+  "second": "geweldt",
+  "correct": "geweldt",
+  "verdict": "second",
+  "note": "dt ligature as in geldt"
+ }
+]

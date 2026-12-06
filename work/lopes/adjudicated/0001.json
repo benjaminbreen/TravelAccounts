@@ -1,0 +1,30 @@
+[
+ {
+  "first": "Chan Kin ovan",
+  "second": "Chankinovan",
+  "correct": "Chan Kin ovan",
+  "verdict": "first",
+  "note": "Minor difference in a name. Three separate parts under one underline, capital K, 'in' with dotted i, 'ovan' clear."
+ },
+ {
+  "first": "agazalhar",
+  "second": "agasalhar",
+  "correct": "agazalhar",
+  "verdict": "first",
+  "note": "Fourth letter is the hand's r-like z, the same as in 'caza' in the line above."
+ },
+ {
+  "first": "Harslersteim",
+  "second": "Halrslersteim",
+  "correct": "Hal[?]rslersteim",
+  "verdict": "second",
+  "note": "Initial is a capital H: two tall uprights joined by a bar near the top (the left upright alone resembles the hand's S). After 'a' a tall stroke rises to a forked top and crosses the tail of the s of 'montados' from the line above; read as l, doubtful. Then r-s-l-e-r-s-t-e-i-m, clear."
+ },
+ {
+  "first": "grande fileyra De",
+  "second": "grandes fileyras Des",
+  "correct": "grande fileyras. Des-",
+  "verdict": "neither",
+  "note": "The descender after 'grande' has the closed loop of f (its top is lost in the small hole), so 'grande' has no s; 'fileyras' ends in a clear round s before the stop; 'Des-' ends in the j-shaped final s before the hyphen (Des-pois, as 'Despois' on leaf 2)."
+ }
+]

@@ -1,0 +1,113 @@
+[
+ {
+  "first": "vlodt",
+  "second": "vlott",
+  "correct": "vlodt",
+  "verdict": "first"
+ },
+ {
+  "first": "leven",
+  "second": "leeve",
+  "correct": "leven",
+  "verdict": "first",
+  "note": "lev + final flourish; single e"
+ },
+ {
+  "first": "verbij drijven",
+  "second": "verbeijdrijven",
+  "correct": "verbeijdrijven",
+  "verdict": "second"
+ },
+ {
+  "first": "menschen",
+  "second": "mensche",
+  "correct": "menschen",
+  "verdict": "equivalent",
+  "note": "final flourish written out"
+ },
+ {
+  "first": "vlodt",
+  "second": "vlott",
+  "correct": "vlodt",
+  "verdict": "first"
+ },
+ {
+  "first": "sterven",
+  "second": "sterve",
+  "correct": "sterven",
+  "verdict": "equivalent",
+  "note": "final flourish written out"
+ },
+ {
+  "first": "4 weg geswommen waaren",
+  "second": "9 weggeswommen waare",
+  "correct": "4 weggeswommen waaren",
+  "verdict": "first",
+  "note": "digit is this hand's 4 (same form as in the margin date 'Woensdag 4.' on leaf 25); word division and final flourish are conventions"
+ },
+ {
+  "first": "luijseijl",
+  "second": "heijseijl",
+  "correct": "leijseijl",
+  "verdict": "neither"
+ },
+ {
+  "first": "waaren gekomen",
+  "second": "waare gekome",
+  "correct": "waaren gekomen",
+  "verdict": "equivalent",
+  "note": "final flourish written out"
+ },
+ {
+  "first": "sulks",
+  "second": "selfs",
+  "correct": "sulks",
+  "verdict": "first"
+ },
+ {
+  "first": "knies",
+  "second": "knien",
+  "correct": "knien",
+  "verdict": "second"
+ },
+ {
+  "first": "drijven",
+  "second": "drijve",
+  "correct": "drijven",
+  "verdict": "equivalent",
+  "note": "final flourish written out"
+ },
+ {
+  "first": "straant leggen",
+  "second": "strant legge",
+  "correct": "straant leggen",
+  "verdict": "first",
+  "note": "straant with aa; leggen flourish"
+ },
+ {
+  "first": "voren",
+  "second": "vooren",
+  "correct": "voren",
+  "verdict": "first"
+ },
+ {
+  "first": "quamen de",
+  "second": "quame d",
+  "correct": "quamen de",
+  "verdict": "equivalent",
+  "note": "final flourish written out"
+ },
+ {
+  "first": "sij",
+  "second": "hij",
+  "correct": "sij",
+  "verdict": "first"
+ },
+ {
+  "first": "einde",
+  "second": "einden",
+  "correct": "einde",
+  "verdict": "equivalent",
+  "note": "einde with final flourish"
+ }
+]

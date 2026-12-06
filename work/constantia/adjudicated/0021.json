@@ -1,0 +1,42 @@
+[
+ {
+  "first": "aanstons",
+  "second": "aanstonds",
+  "correct": "aanstons",
+  "verdict": "first"
+ },
+ {
+  "first": "vergadert",
+  "second": "vgadert",
+  "correct": "vergadert",
+  "verdict": "first",
+  "note": "ver- abbreviation sign, expanded"
+ },
+ {
+  "first": "meede",
+  "second": "mede",
+  "correct": "meede",
+  "verdict": "first",
+  "note": "meed with final stroke"
+ },
+ {
+  "first": "stinde",
+  "second": "stonde",
+  "correct": "stinde",
+  "verdict": "first",
+  "note": "no o; minims i-n"
+ },
+ {
+  "first": "dog",
+  "second": "Edog",
+  "correct": "Edog",
+  "verdict": "second"
+ },
+ {
+  "first": "onse",
+  "second": "ons",
+  "correct": "onse",
+  "verdict": "equivalent",
+  "note": "final stroke written out"
+ }
+]

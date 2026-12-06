@@ -1,0 +1,56 @@
+[
+ {
+  "first": "",
+  "second": "Copia",
+  "correct": "Copia",
+  "verdict": "equivalent",
+  "note": "marginal word; first reading has it in the margin field"
+ },
+ {
+  "first": "op te neemen",
+  "second": "optenemen",
+  "correct": "op te nemen",
+  "verdict": "second",
+  "note": "single e in nemen; word division kept as in first"
+ },
+ {
+  "first": "te doen om bij die",
+  "second": "tedoen ombij dien",
+  "correct": "te doen om bij dien",
+  "verdict": "second",
+  "note": "dien with final n"
+ },
+ {
+  "first": "meede",
+  "second": "mede",
+  "correct": "meede",
+  "verdict": "first",
+  "note": "meed with final stroke"
+ },
+ {
+  "first": "gelargeert te krijgen",
+  "second": "gelarrigeert tekrijgen",
+  "correct": "gelarrigeert te krijgen",
+  "verdict": "second"
+ },
+ {
+  "first": "meede",
+  "second": "mede",
+  "correct": "meede",
+  "verdict": "first",
+  "note": "meed with final stroke"
+ },
+ {
+  "first": "neevens",
+  "second": "nevens",
+  "correct": "nevens",
+  "verdict": "second"
+ },
+ {
+  "first": "niet",
+  "second": "met",
+  "correct": "niet",
+  "verdict": "first",
+  "note": "undotted minims; identical in form to 'niet konde' on the next leaf"
+ }
+]

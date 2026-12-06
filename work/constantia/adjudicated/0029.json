@@ -1,0 +1,95 @@
+[
+ {
+  "first": "ter",
+  "second": "teru",
+  "correct": "ter[ug]",
+  "verdict": "equivalent",
+  "note": "line end in the gutter; missing letters supplied in brackets"
+ },
+ {
+  "first": "Jabloep",
+  "second": "Jaloese",
+  "correct": "Jabloep",
+  "verdict": "first",
+  "note": "J, a, b, l, o, e, then a letter with a descender and curl (p, or a long s); not understood"
+ },
+ {
+  "first": "soud largeeren",
+  "second": "soude larigeeren",
+  "correct": "soud[e] larigeeren",
+  "verdict": "second",
+  "note": "larigeeren has an i after r; soude ends in the gutter"
+ },
+ {
+  "first": "k",
+  "second": "ko",
+  "correct": "k[o\"]",
+  "verdict": "equivalent",
+  "note": "line end in the gutter; missing letters supplied in brackets"
+ },
+ {
+  "first": "d gouqueurs",
+  "second": "de gouverneurs",
+  "correct": "de gouvneurs",
+  "verdict": "neither",
+  "note": "d with final flourish; gouvneurs contracted, with a mark above, for gouverneurs"
+ },
+ {
+  "first": "mede",
+  "second": "meede",
+  "correct": "meede",
+  "verdict": "second"
+ },
+ {
+  "first": "aanstons",
+  "second": "aanstonts",
+  "correct": "aanstons",
+  "verdict": "first"
+ },
+ {
+  "first": "14",
+  "second": "",
+  "correct": "",
+  "verdict": "equivalent",
+  "note": "the day number 14 opens the text line; kept in date_ms only"
+ },
+ {
+  "first": "Sirian",
+  "second": "Siriam",
+  "correct": "Siriam",
+  "verdict": "second",
+  "note": "three minims: m"
+ },
+ {
+  "first": "souw",
+  "second": "soude",
+  "correct": "souw",
+  "verdict": "first"
+ },
+ {
+  "first": "d",
+  "second": "de",
+  "correct": "de",
+  "verdict": "equivalent",
+  "note": "d with final flourish, written out de"
+ },
+ {
+  "first": "hij",
+  "second": "sij",
+  "correct": "sij",
+  "verdict": "second"
+ },
+ {
+  "first": "d",
+  "second": "de",
+  "correct": "de",
+  "verdict": "equivalent",
+  "note": "d with final flourish, written out de"
+ },
+ {
+  "first": "hoorden",
+  "second": "hooren",
+  "correct": "hoorden",
+  "verdict": "first"
+ }
+]

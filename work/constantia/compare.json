@@ -1,0 +1,6055 @@
+[
+ {
+  "leaf": 0,
+  "words": 138,
+  "words2": 135,
+  "differing_words": 13,
+  "substantive_words": 9,
+  "diffs": [
+   {
+    "first": "reed",
+    "second": "reede",
+    "before": "voor martivaan verongelukt van batavias",
+    "after": "geseijlt nevens een vrijmans Chialoep",
+    "minor": false
+   },
+   {
+    "first": "Chialoep meed",
+    "second": "Chajloep meede",
+    "before": "reed geseijlt nevens een vrijmans",
+    "after": "na Pegu gedestineert en van",
+    "minor": false
+   },
+   {
+    "first": "d",
+    "second": "de",
+    "before": "na Pegu gedestineert en van",
+    "after": "hooge reegeringe en gerecommandeert onder",
+    "minor": false
+   },
+   {
+    "first": "P o",
+    "second": "Po",
+    "before": "eenige da gen t Eijlandt",
+    "after": "waij wanneer wij een storm",
+    "minor": true
+   },
+   {
+    "first": "traavaten",
+    "second": "travaten",
+    "before": "gereefde marsZeijls Coelte met swaare",
+    "after": "reegen en Continueel don ker",
+    "minor": false
+   },
+   {
+    "first": "Eemels",
+    "second": "hemels",
+    "before": "a 7 weeken geen een",
+    "after": "ligt gesien dit onweer noodsaakten",
+    "minor": false
+   },
+   {
+    "first": "op te",
+    "second": "opte",
+    "before": "Chaijloep ons te verlaaten en",
+    "after": "gaan dueraen v mits Geen",
+    "minor": true
+   },
+   {
+    "first": "dueraen v mits",
+    "second": "dueven smits",
+    "before": "verlaaten en op te gaan",
+    "after": "Geen",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 1,
+  "words": 187,
+  "words2": 187,
+  "differing_words": 4,
+  "substantive_words": 4,
+  "diffs": [
+   {
+    "first": "somtijdts",
+    "second": "somtijds",
+    "before": "met varia ble travaatige winden",
+    "after": "ge ankert wanneer geen baat",
+    "minor": false
+   },
+   {
+    "first": "Loosmans Costu",
+    "second": "Lootsmans Constu",
+    "before": "Siriamse revier te brengen naa",
+    "after": "men voor hondert ropijen resolveer",
+    "minor": false
+   },
+   {
+    "first": "s",
+    "second": "t",
+    "before": "een goed anker hadden daar",
+    "after": "E Comp",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 2,
+  "words": 197,
+  "words2": 197,
+  "differing_words": 7,
+  "substantive_words": 3,
+  "diffs": [
+   {
+    "first": "boodem",
+    "second": "bodem",
+    "before": "s E Comp",
+    "after": "aan vertrouwen kon dat op",
+    "minor": false
+   },
+   {
+    "first": "onderZ",
+    "second": "onderZl",
+    "before": "om met d E b",
+    "after": "te gaan alsoo bevrees waar",
+    "minor": false
+   },
+   {
+    "first": "v m",
+    "second": "vm",
+    "before": "der en 5 a 6",
+    "after": "diep met laag waa ter",
+    "minor": true
+   },
+   {
+    "first": "waa",
+    "second": "wa",
+    "before": "v m diep met laag",
+    "after": "ter en hadde hier harde",
+    "minor": false
+   },
+   {
+    "first": "ende",
+    "second": "en de",
+    "before": "harde kleij met sandt vermengt",
+    "after": "diepte van 11 vaam met",
+    "minor": true
+   }
+  ]
+ },
+ {
+  "leaf": 3,
+  "words": 217,
+  "words2": 215,
+  "differing_words": 6,
+  "substantive_words": 2,
+  "diffs": [
+   {
+    "first": "li",
+    "second": "le",
+    "before": "sijnde D E b /",
+    "after": "den t op stont seijl",
+    "minor": false
+   },
+   {
+    "first": "v m",
+    "second": "vm",
+    "before": "6 5 4 tot 3",
+    "after": "alle sandt grondt met kleij",
+    "minor": true
+   },
+   {
+    "first": "gront",
+    "second": "grond",
+    "before": "tot 11 en 12 vaam",
+    "after": "als vooren wanneer de Loos",
+    "minor": false
+   },
+   {
+    "first": "v m",
+    "second": "vm",
+    "before": "dat over 3 en 3½",
+    "after": "passeeren moesten kreegen dan vervolgens",
+    "minor": true
+   }
+  ]
+ },
+ {
+  "leaf": 4,
+  "words": 202,
+  "words2": 197,
+  "differing_words": 15,
+  "substantive_words": 7,
+  "diffs": [
+   {
+    "first": "geset",
+    "second": "gesett",
+    "before": "niet weder op t drooge",
+    "after": "te werden / sijnde de",
+    "minor": false
+   },
+   {
+    "first": "gels",
+    "second": "gelse",
+    "before": "swaardveger / die de En",
+    "after": "taal kon spreeken alsoo de",
+    "minor": false
+   },
+   {
+    "first": "v m",
+    "second": "vm",
+    "before": "merkt en op de 6",
+    "after": "bij na een vaam langer",
+    "minor": true
+   },
+   {
+    "first": "v m",
+    "second": "vm",
+    "before": "diepte van 3 en 3½",
+    "after": "aan stuurboord inde groote rust",
+    "minor": true
+   },
+   {
+    "first": "v m",
+    "second": "vm",
+    "before": "diepte van 3½ en 4",
+    "after": "schaars op welke diepte tussen",
+    "minor": true
+   },
+   {
+    "first": "v m",
+    "second": "vm",
+    "before": "hieuw en om trent 30",
+    "after": "van t touw gestooken hebbende",
+    "minor": true
+   },
+   {
+    "first": "leegentheijd",
+    "second": "leegenthijd",
+    "before": "ten eersten in groote ver",
+    "after": "bragt dog bleeven v mits",
+    "minor": false
+   },
+   {
+    "first": "dog",
+    "second": "edog",
+    "before": "in groote ver leegentheijd bragt",
+    "after": "bleeven v mits t waater",
+    "minor": false
+   },
+   {
+    "first": "v mits",
+    "second": "smits",
+    "before": "ver leegentheijd bragt dog bleeven",
+    "after": "t waater seer sterk en",
+    "minor": false
+   },
+   {
+    "first": "te",
+    "second": "ten",
+    "before": "seer sterk en schielijk was",
+    "after": "vervolgens weer vlott leggen bevonden",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 5,
+  "words": 192,
+  "words2": 198,
+  "differing_words": 27,
+  "substantive_words": 18,
+  "diffs": [
+   {
+    "first": "ver baastheijd",
+    "second": "ve baasthijd",
+    "before": "Jagt maar hadde aanstonts groote",
+    "after": "binnen boord door t geluij",
+    "minor": false
+   },
+   {
+    "first": "geluij",
+    "second": "gelui",
+    "before": "baastheijd binnen boord door t",
+    "after": "en geschreij van de Chingaleesen",
+    "minor": false
+   },
+   {
+    "first": "geschreij",
+    "second": "geschrij",
+    "before": "boord door t geluij en",
+    "after": "van de Chingaleesen de Loos",
+    "minor": false
+   },
+   {
+    "first": "Chingaleesen",
+    "second": "Chinguleesen",
+    "before": "geluij en geschreij van de",
+    "after": "de Loos seijde ons wijders",
+    "minor": false
+   },
+   {
+    "first": "o",
+    "second": "ov",
+    "before": "sijn hoogste waar daar wel",
+    "after": "te komen konde met de",
+    "minor": false
+   },
+   {
+    "first": "blee",
+    "second": "bleef",
+    "before": "en reegen niets uijtregten t",
+    "after": "meest een labber lugje ende",
+    "minor": false
+   },
+   {
+    "first": "ende",
+    "second": "en de",
+    "before": "blee meest een labber lugje",
+    "after": "win liep van t W",
+    "minor": true
+   },
+   {
+    "first": "WZW",
+    "second": "W Z W",
+    "before": "win liep van t W",
+    "after": "Z tot ZZO do hadde",
+    "minor": true
+   },
+   {
+    "first": "ZZO do",
+    "second": "Z Z O edo",
+    "before": "t W WZW Z tot",
+    "after": "hadde een schrikkelijken holle see",
+    "minor": false
+   },
+   {
+    "first": "v m",
+    "second": "vm",
+    "before": "niet meer als toe 5",
+    "after": "schaars smorgens om 5 uuren",
+    "minor": true
+   },
+   {
+    "first": "bramZ Coel",
+    "second": "bram Zl Coelt",
+    "before": "win als vooren met gem",
+    "after": "en t aankomen van den",
+    "minor": false
+   },
+   {
+    "first": "terde",
+    "second": "tende",
+    "before": "aankomen van den dag ke",
+    "after": "de stroom om de ZW",
+    "minor": false
+   },
+   {
+    "first": "ZW",
+    "second": "Z W",
+    "before": "terde de stroom om de",
+    "after": "/ Zijnde D E b",
+    "minor": true
+   },
+   {
+    "first": "m",
+    "second": "vm",
+    "before": "nog de diepte van 3",
+    "after": "dog saagen aan bacqboord seij",
+    "minor": false
+   },
+   {
+    "first": "gissi",
+    "second": "giss",
+    "before": "branding off droogte daar naa",
+    "after": "geen 6 voeten water op",
+    "minor": false
+   },
+   {
+    "first": "water",
+    "second": "waater",
+    "before": "naa gissi geen 6 voeten",
+    "after": "op waar ma terwijl niet",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 6,
+  "words": 200,
+  "words2": 198,
+  "differing_words": 6,
+  "substantive_words": 2,
+  "diffs": [
+   {
+    "first": "quaade",
+    "second": "quaaden",
+    "before": "ge noodsaakt waaren van twee",
+    "after": "een te kiesen en sien",
+    "minor": false
+   },
+   {
+    "first": "op stont",
+    "second": "opstont",
+    "before": "t drooge toe viel lieten",
+    "after": "beijde ankers vallen dog eer",
+    "minor": true
+   },
+   {
+    "first": "de selve",
+    "second": "deselve",
+    "before": "beijde ankers vallen dog eer",
+    "after": "hieuwe stieten weeder en naa",
+    "minor": true
+   },
+   {
+    "first": "t",
+    "second": "ten",
+    "before": "schuijt kenterde meede ten eersten",
+    "after": "onder ste booven sijnde veroorsaakt",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 7,
+  "words": 204,
+  "words2": 203,
+  "differing_words": 8,
+  "substantive_words": 6,
+  "diffs": [
+   {
+    "first": "droog voets",
+    "second": "droogvoets",
+    "before": "t Jagt in t rondt",
+    "after": "gaan / soo sterk viel",
+    "minor": true
+   },
+   {
+    "first": "mee",
+    "second": "me",
+    "before": "nu aan dit boodemtje niets",
+    "after": "te doen off te redde",
+    "minor": false
+   },
+   {
+    "first": "nergens",
+    "second": "nergen",
+    "before": "best te salveeren konde toen",
+    "after": "in t rondt hoog nog",
+    "minor": false
+   },
+   {
+    "first": "verleege",
+    "second": "verleeg",
+    "before": "dat ons meede niet wijnig",
+    "after": "maakten dog spraaken soo veel",
+    "minor": false
+   },
+   {
+    "first": "dog",
+    "second": "Edog",
+    "before": "meede niet wijnig verleege maakten",
+    "after": "spraaken soo veel moet in",
+    "minor": false
+   },
+   {
+    "first": "moet",
+    "second": "moe",
+    "before": "maakten dog spraaken soo veel",
+    "after": "in t volk als doenelijk",
+    "minor": false
+   },
+   {
+    "first": "schuij",
+    "second": "schui",
+    "before": "t op regten van de",
+    "after": "t maaken van een vlodt",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 8,
+  "words": 185,
+  "words2": 184,
+  "differing_words": 5,
+  "substantive_words": 3,
+  "diffs": [
+   {
+    "first": "gelegentheijd",
+    "second": "gelegenthijd",
+    "before": "aan den anderen naar tijds",
+    "after": "met t touwwerk dat bekomen",
+    "minor": false
+   },
+   {
+    "first": "also",
+    "second": "als",
+    "before": "t touwwerk dat bekomen kon",
+    "after": "der uijt den verongelukten boodem",
+    "minor": false
+   },
+   {
+    "first": "op klaa",
+    "second": "opklaa",
+    "before": "dato de lugt een wijnig",
+    "after": "rende sien hoog landt in",
+    "minor": true
+   },
+   {
+    "first": "vlodt",
+    "second": "vlot",
+    "before": "was nu klaar en raakten",
+    "after": "als mede de schuijt en",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 9,
+  "words": 189,
+  "words2": 185,
+  "differing_words": 30,
+  "substantive_words": 28,
+  "diffs": [
+   {
+    "first": "seijlonnees",
+    "second": "seijlonnee",
+    "before": "9 Europese matroosen een do",
+    "after": "sijnde die geduurende d reijse",
+    "minor": false
+   },
+   {
+    "first": "d reijse",
+    "second": "de reijsen",
+    "before": "do seijlonnees sijnde die geduurende",
+    "after": "voor tolk van de sendelingen",
+    "minor": false
+   },
+   {
+    "first": "sijnde een pegunees",
+    "second": "Zijnde ee Peguees",
+    "before": "een vrije Jongen off dienaar",
+    "after": "en met mij van malacca",
+    "minor": false
+   },
+   {
+    "first": "malacca",
+    "second": "malacc",
+    "before": "pegunees en met mij van",
+    "after": "meede gevaaren om als tolk",
+    "minor": false
+   },
+   {
+    "first": "pegu",
+    "second": "Peg",
+    "before": "gevaaren om als tolk in",
+    "after": "voor d sendelingen te dienen",
+    "minor": false
+   },
+   {
+    "first": "d",
+    "second": "de",
+    "before": "als tolk in pegu voor",
+    "after": "sendelingen te dienen nog een",
+    "minor": false
+   },
+   {
+    "first": "van de",
+    "second": "vande",
+    "before": "gevaaren en een slaave Jonge",
+    "after": "meester saa men drie en",
+    "minor": true
+   },
+   {
+    "first": "d",
+    "second": "de",
+    "before": "mast riemen nog seijl bij",
+    "after": "schuijt soo dat t op",
+    "minor": false
+   },
+   {
+    "first": "lant",
+    "second": "la",
+    "before": "en soo sien off aan",
+    "after": "konden komen t vlodt quam",
+    "minor": false
+   },
+   {
+    "first": "dus daniger wijse",
+    "second": "duij dangerwijse",
+    "before": "komen t vlodt quam op",
+    "after": "meede agter ons aan drijven",
+    "minor": false
+   },
+   {
+    "first": "aan drijven",
+    "second": "aandrijv",
+    "before": "daniger wijse meede agter ons",
+    "after": "om 4 uuren na gissing",
+    "minor": false
+   },
+   {
+    "first": "na gissing kond",
+    "second": "nagissing konde",
+    "before": "aan drijven om 4 uuren",
+    "after": "t selve niet meer sien",
+    "minor": false
+   },
+   {
+    "first": "goedheijd gods",
+    "second": "goedhijd god",
+    "before": "S avonds quamen door de",
+    "after": "behouden aan landt in een",
+    "minor": false
+   },
+   {
+    "first": "kleijn",
+    "second": "klijn",
+    "before": "behouden aan landt in een",
+    "after": "reviertje off spruijtje dog vonden",
+    "minor": false
+   },
+   {
+    "first": "vonden",
+    "second": "gevonden",
+    "before": "kleijn reviertje off spruijtje dog",
+    "after": "daar geen menschen en hadden",
+    "minor": false
+   },
+   {
+    "first": "meede",
+    "second": "mede",
+    "before": "jets uijt t verongelukte scheepje",
+    "after": "te neemen gingen dan heenen",
+    "minor": false
+   },
+   {
+    "first": "neemen",
+    "second": "neeme",
+    "before": "t verongelukte scheepje meede te",
+    "after": "gingen dan heenen gelijk dagelijks",
+    "minor": false
+   },
+   {
+    "first": "dagelijks",
+    "second": "dagelijk",
+    "before": "neemen gingen dan heenen gelijk",
+    "after": "aan boord gekleed gingen soo",
+    "minor": false
+   },
+   {
+    "first": "datt in",
+    "second": "dat i",
+    "before": "aan boord gekleed gingen soo",
+    "after": "een",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 10,
+  "words": 143,
+  "words2": 135,
+  "differing_words": 20,
+  "substantive_words": 8,
+  "diffs": [
+   {
+    "first": "d loots",
+    "second": "de loos",
+    "before": "op den 7 septemb wanneer",
+    "after": "aan boord quam naar landt",
+    "minor": false
+   },
+   {
+    "first": "d",
+    "second": "de",
+    "before": "naar landt gevaren en op",
+    "after": "landt weg naar pegu gegaen",
+    "minor": false
+   },
+   {
+    "first": "Verhaalt",
+    "second": "staalt",
+    "before": "Jagt verongelukt is en ons",
+    "after": "van den portugeesen stuurman die",
+    "minor": false
+   },
+   {
+    "first": "in de",
+    "second": "inde",
+    "before": "Chaijloep op malacca had aangenomen",
+    "after": "revier van siriam te lootsen",
+    "minor": true
+   },
+   {
+    "first": "d",
+    "second": "de",
+    "before": "gunt voorschreeven staat betuijgen wij",
+    "after": "opregten en suijveren waarheijd te",
+    "minor": false
+   },
+   {
+    "first": "waarheijd",
+    "second": "waarhijd",
+    "before": "wij d opregten en suijveren",
+    "after": "te behelsen en des noods",
+    "minor": false
+   },
+   {
+    "first": "C s V n",
+    "second": "Cs Vn",
+    "before": "1741 / was getekend /",
+    "after": "Schaik P r De Jong",
+    "minor": true
+   },
+   {
+    "first": "P r De Jong M n",
+    "second": "Pr DeJong Mn",
+    "before": "C s V n Schaik",
+    "after": "Muller accordeert not read] Clercq",
+    "minor": true
+   },
+   {
+    "first": "not read]",
+    "second": "",
+    "before": "Jong M n Muller accordeert",
+    "after": "Clercq",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 11,
+  "words": 1,
+  "words2": 1,
+  "differing_words": 0,
+  "substantive_words": 0,
+  "diffs": []
+ },
+ {
+  "leaf": 12,
+  "words": 152,
+  "words2": 149,
+  "differing_words": 18,
+  "substantive_words": 16,
+  "diffs": [
+   {
+    "first": "",
+    "second": "Copia",
+    "before": "",
+    "after": "Rapport Gedaan en door ons",
+    "minor": false
+   },
+   {
+    "first": "onderCoopman",
+    "second": "onder Coopman",
+    "before": "aan t portonovos opperhooft den",
+    "after": "steven Vermondt aangaande de opgeno",
+    "minor": true
+   },
+   {
+    "first": "op te neemen",
+    "second": "optenemen",
+    "before": "reecq van d E Comp",
+    "after": "ten eijnde eenige geschenken aan",
+    "minor": false
+   },
+   {
+    "first": "te doen om bij die",
+    "second": "tedoen ombij dien",
+    "before": "aan den koning van pegu",
+    "after": "vorst te ondersoeken off die",
+    "minor": false
+   },
+   {
+    "first": "meede",
+    "second": "mede",
+    "before": "gesonden waar kon bekomen des",
+    "after": "om twee van sijn gevolg",
+    "minor": false
+   },
+   {
+    "first": "gelargeert te krijgen",
+    "second": "gelarrigeert tekrijgen",
+    "before": "den peguse vorst wierden aangehouden",
+    "after": "en alsoo ons van de",
+    "minor": false
+   },
+   {
+    "first": "meede",
+    "second": "mede",
+    "before": "hooge regeering tot batavia is",
+    "after": "gegeven een somma van tweeduijsent",
+    "minor": false
+   },
+   {
+    "first": "neevens",
+    "second": "nevens",
+    "before": "somma van tweeduijsent rd s",
+    "after": "een In structie dat bij",
+    "minor": false
+   },
+   {
+    "first": "niet",
+    "second": "met",
+    "before": "ambass r Contrarie sijn sustenue",
+    "after": "door de vorsten van de",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 13,
+  "words": 192,
+  "words2": 186,
+  "differing_words": 31,
+  "substantive_words": 25,
+  "diffs": [
+   {
+    "first": "hebben te geeven",
+    "second": "hebbe tegeeven",
+    "before": "vraagen t selven hem souden",
+    "after": "en soo d meede gegeven",
+    "minor": false
+   },
+   {
+    "first": "d meede",
+    "second": "de mede",
+    "before": "hebben te geeven en soo",
+    "after": "gegeven somma van tweeduijsent rd",
+    "minor": false
+   },
+   {
+    "first": "somma",
+    "second": "som",
+    "before": "en soo d meede gegeven",
+    "after": "van tweeduijsent rd s niet",
+    "minor": false
+   },
+   {
+    "first": "reijken",
+    "second": "reijke",
+    "before": "tweeduijsent rd s niet konde",
+    "after": "van gelijke een somma op",
+    "minor": false
+   },
+   {
+    "first": "Comp",
+    "second": "Com",
+    "before": "voor reecq van d E",
+    "after": "en die wissel te trekken",
+    "minor": false
+   },
+   {
+    "first": "d",
+    "second": "de",
+    "before": "of Cust Cormandel waar t",
+    "after": "Cooplieden best soude geleegen komen",
+    "minor": false
+   },
+   {
+    "first": "best",
+    "second": "bes",
+    "before": "Cormandel waar t d Cooplieden",
+    "after": "soude geleegen komen die penningen",
+    "minor": false
+   },
+   {
+    "first": "penningen",
+    "second": "penninge",
+    "before": "best soude geleegen komen die",
+    "after": "te ontfangen en terwijl d",
+    "minor": false
+   },
+   {
+    "first": "d",
+    "second": "de",
+    "before": "penningen te ontfangen en terwijl",
+    "after": "voorn= 2000 rd s met",
+    "minor": false
+   },
+   {
+    "first": "d",
+    "second": "de",
+    "before": "voorn= 2000 rd s met",
+    "after": "Instructie door t ver ongelukken",
+    "minor": false
+   },
+   {
+    "first": "ver",
+    "second": "ve",
+    "before": "met d Instructie door t",
+    "after": "ongelukken van den boodem waar",
+    "minor": false
+   },
+   {
+    "first": "boodem",
+    "second": "bodem",
+    "before": "t ver ongelukken van den",
+    "after": "waar weg geraakt en den",
+    "minor": false
+   },
+   {
+    "first": "meede te neemen",
+    "second": "mede teneemen",
+    "before": "ambass r sonder sijn volk",
+    "after": "niet van hier wilden vertrekken",
+    "minor": false
+   },
+   {
+    "first": "hier",
+    "second": "hie",
+    "before": "meede te neemen niet van",
+    "after": "wilden vertrekken en den koning",
+    "minor": false
+   },
+   {
+    "first": "ge",
+    "second": "g",
+    "before": "wilden vertrekken en den koning",
+    "after": "sproken te hebben ten einde",
+    "minor": false
+   },
+   {
+    "first": "te hebben",
+    "second": "tehebben",
+    "before": "en den koning ge sproken",
+    "after": "ten einde daar van rapport",
+    "minor": true
+   },
+   {
+    "first": "te konnen",
+    "second": "tekonnen",
+    "before": "aan sijn vorst in Candia",
+    "after": "doen en hij niet na",
+    "minor": true
+   },
+   {
+    "first": "meede te neemen",
+    "second": "mede teneemen",
+    "before": "gaan sonder eenige pre sente",
+    "after": "soo bennen genoodsaakt geweest om",
+    "minor": false
+   },
+   {
+    "first": "te vernegotieeren",
+    "second": "tevernegotieeren",
+    "before": "d E Comp op wissel",
+    "after": "en heb die wissel ge",
+    "minor": true
+   },
+   {
+    "first": "ge",
+    "second": "g",
+    "before": "vernegotieeren en heb die wissel",
+    "after": "maakt op t opperh t",
+    "minor": false
+   },
+   {
+    "first": "palliacatta",
+    "second": "palliacat",
+    "before": "op t opperh t van",
+    "after": "terwijl den houder van dien",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 14,
+  "words": 161,
+  "words2": 158,
+  "differing_words": 13,
+  "substantive_words": 7,
+  "diffs": [
+   {
+    "first": "te navigeeren",
+    "second": "tenavigeeren",
+    "before": "sijn schip na ma draspatnam",
+    "after": "dog hier ter plaatse p",
+    "minor": true
+   },
+   {
+    "first": "p",
+    "second": "",
+    "before": "navigeeren dog hier ter plaatse",
+    "after": "vallende en sComp be diende",
+    "minor": false
+   },
+   {
+    "first": "sComp",
+    "second": "s Comp",
+    "before": "ter plaatse p vallende en",
+    "after": "be diende vindende versogt ten",
+    "minor": true
+   },
+   {
+    "first": "d",
+    "second": "de",
+    "before": "vertrekken hij mogt voldaan werden",
+    "after": "reecq van de goederen door",
+    "minor": false
+   },
+   {
+    "first": "meede",
+    "second": "mede",
+    "before": "alsoo dien ge sant niet",
+    "after": "wilden gaan wan neer geen",
+    "minor": false
+   },
+   {
+    "first": "te koopen",
+    "second": "tekoopen",
+    "before": "vieren opgenomen om wat verschoning",
+    "after": "nog moet den bengelse meester",
+    "minor": true
+   },
+   {
+    "first": "UE",
+    "second": "de",
+    "before": "pegu swaar gequest verhopen hiermeede",
+    "after": "ordre voldaan te hebben dierhalven",
+    "minor": false
+   },
+   {
+    "first": "te hebben dierhalven",
+    "second": "tehebben derhalven",
+    "before": "verhopen hiermeede UE ordre voldaan",
+    "after": "ons onderschrij ven / onderstond",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 15,
+  "words": 42,
+  "words2": 39,
+  "differing_words": 9,
+  "substantive_words": 7,
+  "diffs": [
+   {
+    "first": "ter seijden",
+    "second": "terseijden",
+    "before": "UE D W dienaren /",
+    "after": "tegenpatnam den 16 februarij a",
+    "minor": true
+   },
+   {
+    "first": "a o 1742",
+    "second": "Ao 174",
+    "before": "seijden tegenpatnam den 16 februarij",
+    "after": "/ was getekend / C",
+    "minor": false
+   },
+   {
+    "first": "getekend",
+    "second": "geteekend",
+    "before": "a o 1742 / was",
+    "after": "/ C s V n",
+    "minor": false
+   },
+   {
+    "first": "accordeert not read]",
+    "second": "Geaccordeert J",
+    "before": "Muller en barent fredrick Rontdorff",
+    "after": "Clercq Coll",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 16,
+  "words": 210,
+  "words2": 209,
+  "differing_words": 8,
+  "substantive_words": 6,
+  "diffs": [
+   {
+    "first": "Engelsch Loots",
+    "second": "Englesch Loos",
+    "before": "Quartiermeester timmerman 10 Mattroosen d",
+    "after": "met Sijn dienaar een Vrijman",
+    "minor": false
+   },
+   {
+    "first": "te dienen",
+    "second": "tedienen",
+    "before": "pegu Voor de ambass rs",
+    "after": "een Kleijn Jongetje Van Seijlon",
+    "minor": true
+   },
+   {
+    "first": "loots",
+    "second": "loos",
+    "before": "den 7 September toen de",
+    "after": "aan boord quam na Landt",
+    "minor": false
+   },
+   {
+    "first": "bekent",
+    "second": "bekendt",
+    "before": "van den 9 en 10",
+    "after": "staat voeren smorgens met t",
+    "minor": false
+   },
+   {
+    "first": "d",
+    "second": "de",
+    "before": "E b liep soo Raakten",
+    "after": "schuijt vast en viel vervolgens",
+    "minor": false
+   },
+   {
+    "first": "kleijn",
+    "second": "klijn",
+    "before": "vervolgens droog sien toen een",
+    "after": "vaartuijgje langs strand komen aan",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 17,
+  "words": 208,
+  "words2": 207,
+  "differing_words": 13,
+  "substantive_words": 11,
+  "diffs": [
+   {
+    "first": "magt",
+    "second": "mag",
+    "before": "schoon wij haar uijt ons",
+    "after": "toe riepen en dat nog",
+    "minor": false
+   },
+   {
+    "first": "hadde",
+    "second": "hadd",
+    "before": "alsoo niet anders te eeten",
+    "after": "als wat nat geworde beschuijt",
+    "minor": false
+   },
+   {
+    "first": "d Loots",
+    "second": "de Loos",
+    "before": "ons toe kom gaan daar",
+    "after": "stuurlieden en mees ter en",
+    "minor": false
+   },
+   {
+    "first": "d",
+    "second": "de",
+    "before": "latende volk soo lang bij",
+    "after": "schuijt dog eer wij haar",
+    "minor": false
+   },
+   {
+    "first": "d",
+    "second": "de",
+    "before": "dorpje genaamt Cotto dat op",
+    "after": "Cant van een rivierje lag",
+    "minor": false
+   },
+   {
+    "first": "rivierje",
+    "second": "riviertje",
+    "before": "op d Cant van een",
+    "after": "lag en stuurde eenige van",
+    "minor": false
+   },
+   {
+    "first": "d",
+    "second": "de",
+    "before": "eenige van haar volk om",
+    "after": "schuijt mede in t reviertje",
+    "minor": false
+   },
+   {
+    "first": "te brengen",
+    "second": "tebrengen",
+    "before": "schuijt mede in t reviertje",
+    "after": "met hoog water daar laagen",
+    "minor": true
+   },
+   {
+    "first": "d",
+    "second": "de",
+    "before": "hoog water daar laagen in",
+    "after": "schuijt 6 seijd Geweeren als",
+    "minor": false
+   },
+   {
+    "first": "linge",
+    "second": "lings",
+    "before": "als 3 van de sende",
+    "after": "2 van d meester en",
+    "minor": false
+   },
+   {
+    "first": "d",
+    "second": "de",
+    "before": "de sende linge 2 van",
+    "after": "meester en een van mij",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 18,
+  "words": 188,
+  "words2": 191,
+  "differing_words": 13,
+  "substantive_words": 13,
+  "diffs": [
+   {
+    "first": "droge",
+    "second": "drooge",
+    "before": "door de mattroosen van t",
+    "after": "opgeraapt en in de schuijt",
+    "minor": false
+   },
+   {
+    "first": "andere",
+    "second": "anderen",
+    "before": "met nog eenige kisten en",
+    "after": "goede ren die op t",
+    "minor": false
+   },
+   {
+    "first": "meed",
+    "second": "mede",
+    "before": "3 uuren quam de schuijt",
+    "after": "in t reviertje t opperhooft",
+    "minor": false
+   },
+   {
+    "first": "dorps",
+    "second": "dorpje",
+    "before": "reviertje t opperhooft van voorn",
+    "after": "eijste ons aanstons de seijd",
+    "minor": false
+   },
+   {
+    "first": "naamd",
+    "second": "nam de",
+    "before": "hem op moesten Geeven en",
+    "after": "schuijt ook in sijn bewaring",
+    "minor": false
+   },
+   {
+    "first": "heijdens paap ge",
+    "second": "heijdense paapge",
+    "before": "talpojereij off wooning van een",
+    "after": "bragt daar ons eeten wierd",
+    "minor": false
+   },
+   {
+    "first": "",
+    "second": "t",
+    "before": "Cotto voorn alsoo t opperh",
+    "after": "nog een ander opperh liet",
+    "minor": false
+   },
+   {
+    "first": "",
+    "second": "t",
+    "before": "opperh nog een ander opperh",
+    "after": "liet haalen van een dorp",
+    "minor": false
+   },
+   {
+    "first": "",
+    "second": "t",
+    "before": "martivaan brengen quamen de opperh",
+    "after": "van beijde dorpen bij den",
+    "minor": false
+   },
+   {
+    "first": "vermits",
+    "second": "smits",
+    "before": "de revier opte varen maar",
+    "after": "er Geen waater",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 19,
+  "words": 194,
+  "words2": 196,
+  "differing_words": 13,
+  "substantive_words": 3,
+  "diffs": [
+   {
+    "first": "dand",
+    "second": "dan d",
+    "before": "water Genoeg was moesten meer",
+    "after": "halve weg door t water",
+    "minor": true
+   },
+   {
+    "first": "Jan Con",
+    "second": "JanCon",
+    "before": "aan een dorpje Genaamt tan",
+    "after": "daar ons eeten wierdt gegeven",
+    "minor": true
+   },
+   {
+    "first": "inde",
+    "second": "in de",
+    "before": "wierdt gegeven als vooren voeren",
+    "after": "namiddags weer met tonijs door",
+    "minor": true
+   },
+   {
+    "first": "",
+    "second": "t",
+    "before": "was meer water t opperh",
+    "after": "van voorn dorp voer mede",
+    "minor": false
+   },
+   {
+    "first": "Conna patnam",
+    "second": "Connapatnam",
+    "before": "avond quamen op een Genaamt",
+    "after": "daar wij bij de inwoonders",
+    "minor": true
+   },
+   {
+    "first": "inde",
+    "second": "in de",
+    "before": "mede de rivier op quamen",
+    "after": "namidd in dorp Genaamt Marracpoe",
+    "minor": true
+   },
+   {
+    "first": "wooning",
+    "second": "woning",
+    "before": "wierden daar weder in een",
+    "after": "van een heij dens paap",
+    "minor": false
+   },
+   {
+    "first": "Gaans",
+    "second": "Gaande",
+    "before": "vooren dit landt is door",
+    "after": "waar men koomt over vol",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 20,
+  "words": 171,
+  "words2": 170,
+  "differing_words": 5,
+  "substantive_words": 5,
+  "diffs": [
+   {
+    "first": "wij",
+    "second": "",
+    "before": "als voren gehandelt smorgens moesten",
+    "after": "van daar te voet gaan",
+    "minor": false
+   },
+   {
+    "first": "timcaijg",
+    "second": "tincaijq",
+    "before": "quamen op de midd op",
+    "after": "hadde door seer droevige weegen",
+    "minor": false
+   },
+   {
+    "first": "heijdens",
+    "second": "heijdense",
+    "before": "wierden daar weer in een",
+    "after": "priester sijn wooning gebragt en",
+    "minor": false
+   },
+   {
+    "first": "tincoims",
+    "second": "tincouw",
+    "before": "dien dag op t dorp",
+    "after": "wierden en als voren bij",
+    "minor": false
+   },
+   {
+    "first": "dog",
+    "second": "Edog",
+    "before": "in huijs verdeelt wier den",
+    "after": "de weegen waaren nu wat",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 21,
+  "words": 209,
+  "words2": 205,
+  "differing_words": 14,
+  "substantive_words": 6,
+  "diffs": [
+   {
+    "first": "aanstons",
+    "second": "aanstonds",
+    "before": "droevige weg moeten marseeren worden",
+    "after": "bij den prins Gebragt als",
+    "minor": false
+   },
+   {
+    "first": "vergadert",
+    "second": "vgadert",
+    "before": "raad en bij den andre",
+    "after": "vroegen na de naam van",
+    "minor": false
+   },
+   {
+    "first": "meede",
+    "second": "mede",
+    "before": "ambassadeurs en mij / als",
+    "after": "mij bij hebbende volk die",
+    "minor": false
+   },
+   {
+    "first": "te kennen",
+    "second": "tekennen",
+    "before": "den sij die koning niet",
+    "after": "nog t landt van Candia",
+    "minor": true
+   },
+   {
+    "first": "te hebben",
+    "second": "tehebben",
+    "before": "hollanders waaren seijden Zij gehoort",
+    "after": "dat de hollanders alle de",
+    "minor": true
+   },
+   {
+    "first": "te maken",
+    "second": "temaken",
+    "before": "seggen dat die verraad sogten",
+    "after": "om de hollanders te vermoorden",
+    "minor": true
+   },
+   {
+    "first": "te hebben",
+    "second": "tehebben",
+    "before": "hollanders vervolgens seijde sij Gehoord",
+    "after": "dat er nog 8 groote",
+    "minor": true
+   },
+   {
+    "first": "stinde",
+    "second": "stonde",
+    "before": "nog 8 groote hollanse scheepen",
+    "after": "te komen en vroegen wat",
+    "minor": false
+   },
+   {
+    "first": "dog",
+    "second": "Edog",
+    "before": "die in pegu moesten doen",
+    "after": "ik verseker de haar dat",
+    "minor": false
+   },
+   {
+    "first": "onse",
+    "second": "ons",
+    "before": "dat sij slegten Gevoelens van",
+    "after": "natje",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 22,
+  "words": 183,
+  "words2": 184,
+  "differing_words": 9,
+  "substantive_words": 3,
+  "diffs": [
+   {
+    "first": "Englisse",
+    "second": "Englisch",
+    "before": "gelijk ook naderhand van de",
+    "after": "wel Gehoort hebben dat sij",
+    "minor": false
+   },
+   {
+    "first": "opnoemden",
+    "second": "op noemden",
+    "before": "welke haar veel kostelijk heden",
+    "after": "als onder andere een diamant",
+    "minor": true
+   },
+   {
+    "first": "order",
+    "second": "ordre",
+    "before": "hier moesten blijven tot nader",
+    "after": "terwijl t nu feest tijd",
+    "minor": false
+   },
+   {
+    "first": "hij",
+    "second": "sij",
+    "before": "als dat over was soude",
+    "after": "ons nader laaten roepen wierden",
+    "minor": false
+   },
+   {
+    "first": "inde",
+    "second": "in de",
+    "before": "hier veel in Getal sijn",
+    "after": "huij sen verdeelt die ons",
+    "minor": true
+   },
+   {
+    "first": "te hebben",
+    "second": "tehebben",
+    "before": "om de seijd geweeren weerom",
+    "after": "dog hij antwoorden dat eerst",
+    "minor": true
+   }
+  ]
+ },
+ {
+  "leaf": 23,
+  "words": 202,
+  "words2": 195,
+  "differing_words": 18,
+  "substantive_words": 8,
+  "diffs": [
+   {
+    "first": "t",
+    "second": "",
+    "before": "25 niets voorge vallen was",
+    "after": "weer open vergadering bij den",
+    "minor": false
+   },
+   {
+    "first": "te houden",
+    "second": "tehouden",
+    "before": "heele weerelt siet en hoordt",
+    "after": "ik wierd daar met d",
+    "minor": true
+   },
+   {
+    "first": "te geeven",
+    "second": "tegeeven",
+    "before": "Ge ordineerd om 2 matroosen",
+    "after": "die met 2 van haaren",
+    "minor": true
+   },
+   {
+    "first": "te sien",
+    "second": "tesien",
+    "before": "revier soude vaaren ten einde",
+    "after": "waar t schip gebleven was",
+    "minor": true
+   },
+   {
+    "first": "te vinden",
+    "second": "tevinden",
+    "before": "er niets van de goederen",
+    "after": "wa ren die den koning",
+    "minor": true
+   },
+   {
+    "first": "te komen vermits",
+    "second": "tekomen smits",
+    "before": "was met haar vaartuijgen daar",
+    "after": "t te ver van hier",
+    "minor": false
+   },
+   {
+    "first": "te vinden",
+    "second": "tevinden",
+    "before": "dat er niets meer van",
+    "after": "soude wesen ver mits den",
+    "minor": true
+   },
+   {
+    "first": "Gewelt",
+    "second": "Gewoelt",
+    "before": "en al onder t sandt",
+    "after": "soude Zijn ten seij eenige",
+    "minor": false
+   },
+   {
+    "first": "waren dog",
+    "second": "waare Edog",
+    "before": "vaaten die op strant gespoelt",
+    "after": "Zij wieden daar niet na",
+    "minor": false
+   },
+   {
+    "first": "wieden",
+    "second": "wilden",
+    "before": "strant gespoelt waren dog Zij",
+    "after": "daar niet na luijsteren sondt",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 24,
+  "words": 199,
+  "words2": 195,
+  "differing_words": 28,
+  "substantive_words": 24,
+  "diffs": [
+   {
+    "first": "aan genaamt",
+    "second": "aangenaamt",
+    "before": "quam een matroos hier",
+    "after": "Jan Swaardveeger die meede op",
+    "minor": true
+   },
+   {
+    "first": "vlodt",
+    "second": "vlott",
+    "before": "Swaardveeger die meede op t",
+    "after": "had Geweest hebbende 10 daagen",
+    "minor": false
+   },
+   {
+    "first": "ge dreven",
+    "second": "gedreven",
+    "before": "op t selve in see",
+    "after": "en t leven op Gehouden",
+    "minor": true
+   },
+   {
+    "first": "leven",
+    "second": "leeve",
+    "before": "see ge dreven en t",
+    "after": "op Gehouden met vuijlig hijd",
+    "minor": false
+   },
+   {
+    "first": "verbij drijven",
+    "second": "verbeijdrijven",
+    "before": "vuijlig hijd die in t",
+    "after": "konde visschen deese seij ons",
+    "minor": false
+   },
+   {
+    "first": "menschen",
+    "second": "mensche",
+    "before": "seij ons dat hij 32",
+    "after": "die bij hem op t",
+    "minor": false
+   },
+   {
+    "first": "vlodt",
+    "second": "vlott",
+    "before": "die bij hem op t",
+    "after": "waaren Geweest had sien sterven",
+    "minor": false
+   },
+   {
+    "first": "sterven",
+    "second": "sterve",
+    "before": "vlodt waaren Geweest had sien",
+    "after": "dat er 4 weg geswommen",
+    "minor": false
+   },
+   {
+    "first": "4 weg geswommen waaren",
+    "second": "9 weggeswommen waare",
+    "before": "had sien sterven dat er",
+    "after": "met de luijseijl spieren dog",
+    "minor": false
+   },
+   {
+    "first": "luijseijl",
+    "second": "heijseijl",
+    "before": "weg geswommen waaren met de",
+    "after": "spieren dog off die behouden",
+    "minor": false
+   },
+   {
+    "first": "waaren gekomen",
+    "second": "waare gekome",
+    "before": "off die behouden aan landt",
+    "after": "dat hij sulks niet kon",
+    "minor": false
+   },
+   {
+    "first": "sulks",
+    "second": "selfs",
+    "before": "landt waaren gekomen dat hij",
+    "after": "niet kon seggen dog dat",
+    "minor": false
+   },
+   {
+    "first": "knies",
+    "second": "knien",
+    "before": "geweest had ook verscheijden planken",
+    "after": "kisten en vaaten van t",
+    "minor": false
+   },
+   {
+    "first": "drijven",
+    "second": "drijve",
+    "before": "vaaten van t Jagt sien",
+    "after": "en op straant leggen die",
+    "minor": false
+   },
+   {
+    "first": "straant leggen",
+    "second": "strant legge",
+    "before": "Jagt sien drijven en op",
+    "after": "die aan waaren ge spoelt",
+    "minor": false
+   },
+   {
+    "first": "voren",
+    "second": "vooren",
+    "before": "dag tot dag slimmer als",
+    "after": "smorgens quamen de twee raadspersoonen",
+    "minor": false
+   },
+   {
+    "first": "quamen de",
+    "second": "quame d",
+    "before": "dag slimmer als voren smorgens",
+    "after": "twee raadspersoonen met de matroosen",
+    "minor": false
+   },
+   {
+    "first": "sij",
+    "second": "hij",
+    "before": "na toe en versogt dat",
+    "after": "ons na siriam wilden senden",
+    "minor": false
+   },
+   {
+    "first": "einde",
+    "second": "einden",
+    "before": "na siriam wilden senden ten",
+    "after": "van daar bij occasie met",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 25,
+  "words": 202,
+  "words2": 199,
+  "differing_words": 14,
+  "substantive_words": 8,
+  "diffs": [
+   {
+    "first": "te geraaken",
+    "second": "tegeraaken",
+    "before": "naa de Custcormandel off bengaalen",
+    "after": "om op t spoedigst weer",
+    "minor": true
+   },
+   {
+    "first": "te komen",
+    "second": "tekomen",
+    "before": "met d ambassadeu op seijlon",
+    "after": "dog wierd afgeslaage en geseijt",
+    "minor": true
+   },
+   {
+    "first": "sij",
+    "second": "hij",
+    "before": "wierd afgeslaage en geseijt dat",
+    "after": "ons op pegu bij den",
+    "minor": false
+   },
+   {
+    "first": "brengen",
+    "second": "brenge",
+    "before": "bij den ko ning soude",
+    "after": "alsoo dat order va dien",
+    "minor": false
+   },
+   {
+    "first": "menschen",
+    "second": "mensche",
+    "before": "alsoo de Loos en andre",
+    "after": "ons seijden dat dien koning",
+    "minor": false
+   },
+   {
+    "first": "Europ",
+    "second": "Europe",
+    "before": "dat dien koning wanneer der",
+    "after": "sen in sijn landt quamen",
+    "minor": false
+   },
+   {
+    "first": "sij",
+    "second": "hij",
+    "before": "verlossing moest werden gegev gelijk",
+    "after": "aan eenige Englisschen van scheepen",
+    "minor": false
+   },
+   {
+    "first": "Englisschen",
+    "second": "Englischen",
+    "before": "gegev gelijk sij aan eenige",
+    "after": "van scheepen die hier gebleven",
+    "minor": false
+   },
+   {
+    "first": "gebleven",
+    "second": "gebleeve",
+    "before": "Englisschen van scheepen die hier",
+    "after": "waaren hadde gedaan hebbende deselve",
+    "minor": false
+   },
+   {
+    "first": "de",
+    "second": "dese",
+    "before": "wel sij niet wisten wat",
+    "after": "koning soude doen terwijl hij",
+    "minor": false
+   },
+   {
+    "first": "te haalen",
+    "second": "tehaalen",
+    "before": "vergadering koomen om een brieff",
+    "after": "door den prins en sijn",
+    "minor": true
+   }
+  ]
+ },
+ {
+  "leaf": 26,
+  "words": 211,
+  "words2": 204,
+  "differing_words": 20,
+  "substantive_words": 8,
+  "diffs": [
+   {
+    "first": "verleenen",
+    "second": "verleene",
+    "before": "eeten en slaap plaats moesten",
+    "after": "dog moest onverrigter saaken weer",
+    "minor": false
+   },
+   {
+    "first": "on meedoogende",
+    "second": "onmeedoogende",
+    "before": "t volk is hier seer",
+    "after": "en gierig en soude wel",
+    "minor": true
+   },
+   {
+    "first": "wel",
+    "second": "well",
+    "before": "meedoogende en gierig en soude",
+    "after": "geen aan ons lijff hadde",
+    "minor": false
+   },
+   {
+    "first": "uijt getrokken",
+    "second": "uijtgetrokken",
+    "before": "geen aan ons lijff hadde",
+    "after": "hebben in dien sij t",
+    "minor": true
+   },
+   {
+    "first": "uijt te",
+    "second": "uijtte",
+    "before": "ons deed resolveeren t selve",
+    "after": "trecken en sonder hemdt te",
+    "minor": true
+   },
+   {
+    "first": "te loopen",
+    "second": "teloopen",
+    "before": "te trecken en sonder hemdt",
+    "after": "de hoed die op mijn",
+    "minor": true
+   },
+   {
+    "first": "grooten",
+    "second": "groote",
+    "before": "mij van een van haar",
+    "after": "schrijvers off secretaris / die",
+    "minor": false
+   },
+   {
+    "first": "sijn /",
+    "second": "sijn/",
+    "before": "die hier 4 in getal",
+    "after": "afgevraagt en gaff mij een",
+    "minor": true
+   },
+   {
+    "first": "kreeg",
+    "second": "kreege",
+    "before": "lijff toen t onge luk",
+    "after": "van t Jagt te verliesen",
+    "minor": false
+   },
+   {
+    "first": "te verliesen",
+    "second": "teverliesen",
+    "before": "luk kreeg van t Jagt",
+    "after": "een hemdtrok met 20 goude",
+    "minor": true
+   },
+   {
+    "first": "knoopen",
+    "second": "knoope",
+    "before": "een hemdtrok met 20 goude",
+    "after": "2 do in t hemdt",
+    "minor": false
+   },
+   {
+    "first": "ider",
+    "second": "jder",
+    "before": "en de stuurman en meester",
+    "after": "2 paar goude knoopen in",
+    "minor": false
+   },
+   {
+    "first": "had om",
+    "second": "hadden",
+    "before": "goud en ring tesaamen verkogt",
+    "after": "wat",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 27,
+  "words": 220,
+  "words2": 214,
+  "differing_words": 26,
+  "substantive_words": 18,
+  "diffs": [
+   {
+    "first": "te koopen terwyl",
+    "second": "tekoopen terwijl",
+    "before": "wat eeten",
+    "after": "seer weijnig kreegen kogten ook",
+    "minor": false
+   },
+   {
+    "first": "te verschoonen",
+    "second": "teverschoonen",
+    "before": "baijtje van om ons meede",
+    "after": "quam weeder in haar vergadering",
+    "minor": true
+   },
+   {
+    "first": "briefje",
+    "second": "brieffje",
+    "before": "in haar vergadering om voorn",
+    "after": "dog moest weer onverrigter saaken",
+    "minor": false
+   },
+   {
+    "first": "hij",
+    "second": "sij",
+    "before": "dag soo dat twijffelde off",
+    "after": "ons wel weg soude senden",
+    "minor": false
+   },
+   {
+    "first": "d",
+    "second": "de",
+    "before": "weg soude senden en schoon",
+    "after": "ambassadeurs gingen versoeken die kreegen",
+    "minor": false
+   },
+   {
+    "first": "aansoude",
+    "second": "aan soude",
+    "before": "wis ten niet watt middel",
+    "after": "van gen off bij der",
+    "minor": true
+   },
+   {
+    "first": "leijdens",
+    "second": "heijdense",
+    "before": "handt neemen om uijt dit",
+    "after": "landt te geraaken dog den",
+    "minor": false
+   },
+   {
+    "first": "te geraaken",
+    "second": "tegeraaken",
+    "before": "om uijt dit leijdens landt",
+    "after": "dog den tolk seij dat",
+    "minor": true
+   },
+   {
+    "first": "Zijnde",
+    "second": "sijnde",
+    "before": "secreta ris soude gaan /",
+    "after": "die Geenen daar mij hoed",
+    "minor": false
+   },
+   {
+    "first": "te seggen",
+    "second": "teseggen",
+    "before": "t meeste in haar vergadering",
+    "after": "hadt en versoeken hem dat",
+    "minor": true
+   },
+   {
+    "first": "gelargeert 13",
+    "second": "gelarrigeert",
+    "before": "doen Ten einde wij wierden",
+    "after": "smorgens ging met den tolk",
+    "minor": false
+   },
+   {
+    "first": "alles veijl",
+    "second": "alle vlijt",
+    "before": "secret die ons ook beloofde",
+    "after": "aantewenden wat in sijn vermoogen",
+    "minor": false
+   },
+   {
+    "first": "eens te",
+    "second": "eerste",
+    "before": "vergadering soude koomen om nog",
+    "after": "versoeken gelargeert te werden op",
+    "minor": false
+   },
+   {
+    "first": "gelargeert te werden",
+    "second": "gelarrigeert tewerden",
+    "before": "om nog eens te versoeken",
+    "after": "op de middag ging ik",
+    "minor": false
+   },
+   {
+    "first": "zijn",
+    "second": "sijn",
+    "before": "t ook soo ver door",
+    "after": "voorspraak dat",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 28,
+  "words": 207,
+  "words2": 209,
+  "differing_words": 14,
+  "substantive_words": 8,
+  "diffs": [
+   {
+    "first": "soudraagen",
+    "second": "sou draagen",
+    "before": "prins seijde dat hij sorg",
+    "after": "dat wij na pegu quamen",
+    "minor": true
+   },
+   {
+    "first": "d",
+    "second": "de",
+    "before": "waagens van buffels Getrokken terwijl",
+    "after": "reegen tijd bij na over",
+    "minor": false
+   },
+   {
+    "first": "seijnde",
+    "second": "sijnde",
+    "before": "alleen van den reegen komen",
+    "after": "in de droogetijdt off noorder",
+    "minor": false
+   },
+   {
+    "first": "droogetijdt",
+    "second": "drooge tijdt",
+    "before": "reegen komen seijnde in de",
+    "after": "off noorder mai son geheel",
+    "minor": true
+   },
+   {
+    "first": "iets",
+    "second": "jets",
+    "before": "tolk seij mij dat nog",
+    "after": "gepracti seert had en wilde",
+    "minor": false
+   },
+   {
+    "first": "werkstellig maken",
+    "second": "werk stellig make",
+    "before": "te vreede was t selve",
+    "after": "t welk was terwijl hij",
+    "minor": false
+   },
+   {
+    "first": "gouden",
+    "second": "goude",
+    "before": "en wij van t verkogten",
+    "after": "ring nog wat geldt hadde",
+    "minor": false
+   },
+   {
+    "first": "na",
+    "second": "naa",
+    "before": "nog dien selve avondt alleen",
+    "after": "den prins toe meede neemende",
+    "minor": false
+   },
+   {
+    "first": "te neemen",
+    "second": "teneemen",
+    "before": "een off ander klijnigheijd mede",
+    "after": "als men den prins wil",
+    "minor": true
+   }
+  ]
+ },
+ {
+  "leaf": 29,
+  "words": 206,
+  "words2": 203,
+  "differing_words": 26,
+  "substantive_words": 16,
+  "diffs": [
+   {
+    "first": "ter",
+    "second": "teru",
+    "before": "dato quam den tolk weeder",
+    "after": "en seijde dat hij t",
+    "minor": false
+   },
+   {
+    "first": "Jabloep",
+    "second": "Jaloese",
+    "before": "vergebragt had dat den geldt",
+    "after": "gierigen prins ons soud largeeren",
+    "minor": false
+   },
+   {
+    "first": "soud largeeren",
+    "second": "soude larigeeren",
+    "before": "geldt Jabloep gierigen prins ons",
+    "after": "als hem 30 ropijen wilde",
+    "minor": false
+   },
+   {
+    "first": "g eeven",
+    "second": "ge even",
+    "before": "als hem 30 ropijen wilde",
+    "after": "soo ik daar meede te",
+    "minor": true
+   },
+   {
+    "first": "te vreede",
+    "second": "tevreede",
+    "before": "eeven soo ik daar meede",
+    "after": "was kon ik op morgen",
+    "minor": true
+   },
+   {
+    "first": "k",
+    "second": "ko",
+    "before": "op morgen in haar vergadering",
+    "after": "men en dat versoeken dog",
+    "minor": false
+   },
+   {
+    "first": "d gouqueurs",
+    "second": "de gouverneurs",
+    "before": "dat versoeken dog nu moesten",
+    "after": "/ die hier 4 in",
+    "minor": false
+   },
+   {
+    "first": "mede",
+    "second": "meede",
+    "before": "dat die haar stem daar",
+    "after": "toe mogten geeven waar den",
+    "minor": false
+   },
+   {
+    "first": "aanstons",
+    "second": "aanstonts",
+    "before": "geeven waar den tolk ook",
+    "after": "natoe ging en haalde haar",
+    "minor": false
+   },
+   {
+    "first": "14",
+    "second": "",
+    "before": "haar nog 3 ropijen vereeren",
+    "after": "ging ik met den tolk",
+    "minor": false
+   },
+   {
+    "first": "te mogen",
+    "second": "temogen",
+    "before": "nog dien selven dag verloff",
+    "after": "vertrekken na sirian dog op",
+    "minor": true
+   },
+   {
+    "first": "Sirian",
+    "second": "Siriam",
+    "before": "niet soude doen maar tot",
+    "after": "onder be Scherminge van d",
+    "minor": false
+   },
+   {
+    "first": "souw",
+    "second": "soude",
+    "before": "be Scherminge van d Engelse",
+    "after": "gaan wilde sij hebben dat",
+    "minor": false
+   },
+   {
+    "first": "alde",
+    "second": "al de",
+    "before": "gaan wilde sij hebben dat",
+    "after": "mallebaaren die hier woonen daar",
+    "minor": true
+   },
+   {
+    "first": "d",
+    "second": "de",
+    "before": "dog ik verontschuldigde dat dat",
+    "after": "mallebaaren mij niet kenden soo",
+    "minor": false
+   },
+   {
+    "first": "hij",
+    "second": "sij",
+    "before": "mij niet kenden soo seijde",
+    "after": "met te seggen dat d",
+    "minor": false
+   },
+   {
+    "first": "te seggen",
+    "second": "teseggen",
+    "before": "kenden soo seijde hij met",
+    "after": "dat d 2 ambassadeurs Zoo",
+    "minor": true
+   },
+   {
+    "first": "d",
+    "second": "de",
+    "before": "hij met te seggen dat",
+    "after": "2 ambassadeurs Zoo lang hier",
+    "minor": false
+   },
+   {
+    "first": "hoorden",
+    "second": "hooren",
+    "before": "soude houden tot dat sij",
+    "after": "",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 30,
+  "words": 194,
+  "words2": 194,
+  "differing_words": 22,
+  "substantive_words": 14,
+  "diffs": [
+   {
+    "first": "waaren",
+    "second": "waare",
+    "before": "dat wij bij haar koning",
+    "after": "dog den tolk bragt t",
+    "minor": false
+   },
+   {
+    "first": "d",
+    "second": "de",
+    "before": "mij ver soek dat Sij",
+    "after": "sendelingen ook larrigeer den maar",
+    "minor": false
+   },
+   {
+    "first": "vervast",
+    "second": "weer vast",
+    "before": "larrigeer den maar moest haar",
+    "after": "beloo ven dat wij Gesamentlijk",
+    "minor": false
+   },
+   {
+    "first": "Zij",
+    "second": "Sij",
+    "before": "andre ge dagten verders ordineerde",
+    "after": "een van haar raa den",
+    "minor": false
+   },
+   {
+    "first": "te werden",
+    "second": "tewerden",
+    "before": "daar na pegu ge sonden",
+    "after": "ging in de namidd dan",
+    "minor": true
+   },
+   {
+    "first": "namidd",
+    "second": "na midd",
+    "before": "te werden ging in de",
+    "after": "dan nog een vaartuijg huuren",
+    "minor": true
+   },
+   {
+    "first": "15",
+    "second": "",
+    "before": "see na siriam soude brengen",
+    "after": "gingen weeder in de vergadering",
+    "minor": false
+   },
+   {
+    "first": "d",
+    "second": "de",
+    "before": "weeder in de vergadering om",
+    "after": "Consent brieff tot ons vertrek",
+    "minor": false
+   },
+   {
+    "first": "te haalen",
+    "second": "tehaalen",
+    "before": "Consent brieff tot ons vertrek",
+    "after": "die ook gegeven wierdt in",
+    "minor": true
+   },
+   {
+    "first": "wierden",
+    "second": "wierder",
+    "before": "verhuurder van t vaartuijg verders",
+    "after": "klaarigheid Gemaakt om op morgen",
+    "minor": false
+   },
+   {
+    "first": "te vertrekken",
+    "second": "tevertrekken",
+    "before": "Gemaakt om op morgen avondt",
+    "after": "verders vroeg mij den tolk",
+    "minor": true
+   },
+   {
+    "first": "d",
+    "second": "de",
+    "before": "tolk off ik een van",
+    "after": "seijd geweeren aan den prins",
+    "minor": false
+   },
+   {
+    "first": "",
+    "second": "do",
+    "before": "seijd geweeren aan den prins",
+    "after": "wilde vereeren als hij d",
+    "minor": false
+   },
+   {
+    "first": "d andere",
+    "second": "de andre 5",
+    "before": "prins wilde vereeren als hij",
+    "after": "weer om gaff en terwijl",
+    "minor": false
+   },
+   {
+    "first": "d",
+    "second": "de",
+    "before": "en terwijl er 3 van",
+    "after": "sendelingen bij waaren soo vroeg",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 31,
+  "words": 222,
+  "words2": 222,
+  "differing_words": 12,
+  "substantive_words": 4,
+  "diffs": [
+   {
+    "first": "uijtgegeven",
+    "second": "uijt gegeven",
+    "before": "ring gemaakt hadde bij na",
+    "after": "en moest voor de rest",
+    "minor": true
+   },
+   {
+    "first": "d",
+    "second": "de",
+    "before": "avont bij den prins om",
+    "after": "5 seijdge weeren te haalen",
+    "minor": false
+   },
+   {
+    "first": "te haalen",
+    "second": "tehaalen",
+    "before": "om d 5 seijdge weeren",
+    "after": "alsoo hij mij liet roe",
+    "minor": true
+   },
+   {
+    "first": "welgemaakt",
+    "second": "wel gemaakt",
+    "before": "swaarste van silver en seer",
+    "after": "schoon den tolk hem genoeg",
+    "minor": true
+   },
+   {
+    "first": "gaan",
+    "second": "gaa",
+    "before": "hier meede kon ik weg",
+    "after": "Egter was ik verheugt dat",
+    "minor": false
+   },
+   {
+    "first": "hebben",
+    "second": "hebbe",
+    "before": "terwijl sij mogelijk soude gedagt",
+    "after": "dat ik t haaren had",
+    "minor": false
+   },
+   {
+    "first": "te hebben",
+    "second": "tehebben",
+    "before": "gegeven om t mijnen weerom",
+    "after": "alsoo t mede een seer",
+    "minor": true
+   },
+   {
+    "first": "houdig",
+    "second": "housig",
+    "before": "t mede een seer agter",
+    "after": "volk is d eerste sendeling",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 32,
+  "words": 186,
+  "words2": 183,
+  "differing_words": 5,
+  "substantive_words": 3,
+  "diffs": [
+   {
+    "first": "16",
+    "second": "",
+    "before": "haar Continueelijk mede Gedeelt hadde",
+    "after": "savonts om 8 uuren vertrok",
+    "minor": false
+   },
+   {
+    "first": "20",
+    "second": "",
+    "before": "in t vaartuijg moesten draagen",
+    "after": "quaamen op Siriam en gingen",
+    "minor": false
+   },
+   {
+    "first": "te koomen",
+    "second": "tekoomen",
+    "before": "roepen om in sijn vergadering",
+    "after": "maar voorn heer smart liet",
+    "minor": true
+   },
+   {
+    "first": "waaren",
+    "second": "waare",
+    "before": "ander sints een weijnig onpasselijk",
+    "after": "maar dat morgen soude koomen",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 33,
+  "words": 204,
+  "words2": 195,
+  "differing_words": 21,
+  "substantive_words": 7,
+  "diffs": [
+   {
+    "first": "te weesen",
+    "second": "teweesen",
+    "before": "",
+    "after": "dat hij er voor instont",
+    "minor": true
+   },
+   {
+    "first": "kla",
+    "second": "klaa",
+    "before": "een huijs voor de sendelingen",
+    "after": "maaken en van al t",
+    "minor": false
+   },
+   {
+    "first": "do=",
+    "second": "do",
+    "before": "stuk fijn linnen en een",
+    "after": "Chinees stoff en sond een",
+    "minor": false
+   },
+   {
+    "first": "te maken",
+    "second": "temaken",
+    "before": "bij haar om daar van",
+    "after": "dat sij hebben wilden ten",
+    "minor": true
+   },
+   {
+    "first": "d",
+    "second": "de",
+    "before": "ten sij nen kosten terwijl",
+    "after": "2 de ambassadeu seer Ziek",
+    "minor": false
+   },
+   {
+    "first": "s",
+    "second": "",
+    "before": "om 2 a 3 maal",
+    "after": "daags na hem te sien",
+    "minor": false
+   },
+   {
+    "first": "te sien",
+    "second": "tesien",
+    "before": "maal s daags na hem",
+    "after": "en de nodige me dicamenten",
+    "minor": true
+   },
+   {
+    "first": "te geven",
+    "second": "tegeven",
+    "before": "en de nodige me dicamenten",
+    "after": "ten einde weder tot sijn",
+    "minor": true
+   },
+   {
+    "first": "gesondheij te raaken",
+    "second": "gesondhijd teraaken",
+    "before": "tot sijn voorige staat van",
+    "after": "gaff ook order aan sijn",
+    "minor": false
+   },
+   {
+    "first": "te sien",
+    "second": "tesien",
+    "before": "daagelijks na d ambass s",
+    "after": "en te versorgen wat sij",
+    "minor": true
+   },
+   {
+    "first": "te versorgen",
+    "second": "teversorgen",
+    "before": "ambass s te sien en",
+    "after": "wat sij benoodigt waaren wij",
+    "minor": true
+   },
+   {
+    "first": "te blijven",
+    "second": "teblijven",
+    "before": "ook een huijs om in",
+    "after": "en daagelijks eeten terwijl dien",
+    "minor": true
+   }
+  ]
+ },
+ {
+  "leaf": 34,
+  "words": 207,
+  "words2": 202,
+  "differing_words": 21,
+  "substantive_words": 17,
+  "diffs": [
+   {
+    "first": "den",
+    "second": "dien",
+    "before": "wilde eerst een brieff aan",
+    "after": "vorst selfs schrijven en ons",
+    "minor": false
+   },
+   {
+    "first": "meede",
+    "second": "mede",
+    "before": "ons ongeluk bekent maaken als",
+    "after": "in watt slegten staat wij",
+    "minor": false
+   },
+   {
+    "first": "occasje te soeken",
+    "second": "occasie tesoeken",
+    "before": "Siriam mogten blijven ten einde",
+    "after": "weer bij onse natie te",
+    "minor": false
+   },
+   {
+    "first": "te komen 21",
+    "second": "tekomen",
+    "before": "soeken weer bij onse natie",
+    "after": "smorgens sondt d heer Smart",
+    "minor": false
+   },
+   {
+    "first": "d",
+    "second": "de",
+    "before": "te komen 21 smorgens sondt",
+    "after": "heer Smart een brieff aan",
+    "minor": false
+   },
+   {
+    "first": "vergadring",
+    "second": "vergadering",
+    "before": "na de prins en sijn",
+    "after": "die met ge welt wilden",
+    "minor": false
+   },
+   {
+    "first": "",
+    "second": "t",
+    "before": "gaan dog voorn tolk bragt",
+    "after": "so ver dat sij Resolveerde",
+    "minor": false
+   },
+   {
+    "first": "te schrij",
+    "second": "teschrij",
+    "before": "eerst over aan haar vorst",
+    "after": "ven en sijn order aff",
+    "minor": true
+   },
+   {
+    "first": "Zijn",
+    "second": "Sijn",
+    "before": "van daan off weer bij",
+    "after": "koning wilde komen sonder die",
+    "minor": false
+   },
+   {
+    "first": "komen",
+    "second": "kome",
+    "before": "weer bij Zijn koning wilde",
+    "after": "sonder die priesters daar hij",
+    "minor": false
+   },
+   {
+    "first": "te hebben",
+    "second": "tehebben",
+    "before": "om geson den was bemagtig",
+    "after": "vroeg ik d heer smart",
+    "minor": true
+   },
+   {
+    "first": "d",
+    "second": "de",
+    "before": "bemagtig te hebben vroeg ik",
+    "after": "heer smart om raad in",
+    "minor": false
+   },
+   {
+    "first": "weesen te bekomen",
+    "second": "weese tebekomen",
+    "before": "en off wel priesters soude",
+    "after": "terwijl dien heer hier 10",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 35,
+  "words": 197,
+  "words2": 192,
+  "differing_words": 16,
+  "substantive_words": 4,
+  "diffs": [
+   {
+    "first": "te bekomen",
+    "second": "tebekomen",
+    "before": "werden om meergem hoogen priesters",
+    "after": "soo daar een aansienelijk present",
+    "minor": true
+   },
+   {
+    "first": "prijkel",
+    "second": "perijkel",
+    "before": "dog dat t nog groot",
+    "after": "soude loopen terwijl de koning",
+    "minor": false
+   },
+   {
+    "first": "te seggen",
+    "second": "teseggen",
+    "before": "koning niets over dat volk",
+    "after": "heeft ook soo souw er",
+    "minor": true
+   },
+   {
+    "first": "tweeduijsent",
+    "second": "twee duijsent",
+    "before": "eerst wel een present van",
+    "after": "ropijen moeten weesen om aan",
+    "minor": true
+   },
+   {
+    "first": "konin te geeven",
+    "second": "koning tegeven",
+    "before": "moeten weesen om aan den",
+    "after": "ten einde die te spreeken",
+    "minor": false
+   },
+   {
+    "first": "te spreeken te ko",
+    "second": "tespreeken teko",
+    "before": "te geeven ten einde die",
+    "after": "men en dan wist men",
+    "minor": true
+   },
+   {
+    "first": "te voeren",
+    "second": "tevoeren",
+    "before": "hooge priesters uijt t landt",
+    "after": "en soo t gewij gert",
+    "minor": true
+   }
+  ]
+ },
+ {
+  "leaf": 36,
+  "words": 188,
+  "words2": 187,
+  "differing_words": 13,
+  "substantive_words": 11,
+  "diffs": [
+   {
+    "first": "tee",
+    "second": "te",
+    "before": "heeft t selfde ook soo",
+    "after": "gen den ambassadeur gesegt dog",
+    "minor": false
+   },
+   {
+    "first": "gesegt",
+    "second": "geseyt",
+    "before": "soo tee gen den ambassadeur",
+    "after": "dog hij antwoor de niets",
+    "minor": false
+   },
+   {
+    "first": "bregentijn",
+    "second": "bregentyn",
+    "before": "na bengalen een 2 masten",
+    "after": "sond met denselven een brieff",
+    "minor": false
+   },
+   {
+    "first": "Sichterman",
+    "second": "Sicterman",
+    "before": "aan d Edelen heer Directeur",
+    "after": "om t droevigs ongeluk hen",
+    "minor": false
+   },
+   {
+    "first": "droevigs",
+    "second": "droevige",
+    "before": "heer Directeur Sichterman om t",
+    "after": "ongeluk hen van d E",
+    "minor": false
+   },
+   {
+    "first": "hen",
+    "second": "ken",
+    "before": "Sichterman om t droevigs ongeluk",
+    "after": "van d E Comps bodem",
+    "minor": false
+   },
+   {
+    "first": "Comps",
+    "second": "Comp",
+    "before": "ongeluk hen van d E",
+    "after": "bodem bekendt temaken als med",
+    "minor": false
+   },
+   {
+    "first": "Europees",
+    "second": "Europeese",
+    "before": "en terwijl hij van d",
+    "after": "meesters geen medicamenten wilde hebben",
+    "minor": false
+   },
+   {
+    "first": "te geeven",
+    "second": "tegeeven",
+    "before": "tedra gen en goed medicamenten",
+    "after": "sturff den 2e sendeling en",
+    "minor": true
+   },
+   {
+    "first": "digs",
+    "second": "dige",
+    "before": "sendeling verbranden en t no",
+    "after": "linnen en speserijen daar toe",
+    "minor": false
+   },
+   {
+    "first": "speserijen",
+    "second": "speceryen",
+    "before": "t no digs linnen en",
+    "after": "daar toe besor gen quam",
+    "minor": false
+   },
+   {
+    "first": "d",
+    "second": "de",
+    "before": "toe besor gen quam hier",
+    "after": "tijding dat den Priester van",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 37,
+  "words": 204,
+  "words2": 200,
+  "differing_words": 19,
+  "substantive_words": 17,
+  "diffs": [
+   {
+    "first": "dienaa",
+    "second": "dienaar",
+    "before": "vermoord soude weesen en sijn",
+    "after": "die met hem was gegaan",
+    "minor": false
+   },
+   {
+    "first": "wier",
+    "second": "wierd",
+    "before": "soo dat aan sijn herstelling",
+    "after": "getwijffelt den eersten sendeling was",
+    "minor": false
+   },
+   {
+    "first": "daag",
+    "second": "daage",
+    "before": "eersten sendeling was mij nu",
+    "after": "lijks sterk aan om eenig",
+    "minor": false
+   },
+   {
+    "first": "Comps",
+    "second": "Comp",
+    "before": "voor rekening van d E",
+    "after": "op teneemen ten einden een",
+    "minor": false
+   },
+   {
+    "first": "dan",
+    "second": "da",
+    "before": "uijt gesonden was te erlangen",
+    "after": "wel om aan dien vorst",
+    "minor": false
+   },
+   {
+    "first": "te vraagen",
+    "second": "tevraagen",
+    "before": "wel om aan dien vorst",
+    "after": "off hij aldien int aanstaande",
+    "minor": true
+   },
+   {
+    "first": "ee",
+    "second": "een",
+    "before": "maar terwijl ik op soo",
+    "after": "loss voet geen geldt voor",
+    "minor": false
+   },
+   {
+    "first": "Comps",
+    "second": "Comp",
+    "before": "voor rekening va de E",
+    "after": "durfde vernegotieeren te mee alsoo",
+    "minor": false
+   },
+   {
+    "first": "te mee",
+    "second": "temeer",
+    "before": "de E Comps durfde vernegotieeren",
+    "after": "alsoo d heer Smart die",
+    "minor": false
+   },
+   {
+    "first": "Comps",
+    "second": "Comp",
+    "before": "hij geloofden dat d E",
+    "after": "sul geldt maar om niet",
+    "minor": false
+   },
+   {
+    "first": "verpasteneren te meer",
+    "second": "vergasteneren temeer",
+    "before": "en sonder eenig vrugt soude",
+    "after": "alsoo desen teegenwoordigen koning maar",
+    "minor": false
+   },
+   {
+    "first": "d een a",
+    "second": "t aan",
+    "before": "en dat er mogelijk op",
+    "after": "der Jaar weer een ander",
+    "minor": false
+   },
+   {
+    "first": "ko",
+    "second": "kon",
+    "before": "Jaar weer een ander koning",
+    "after": "Regeren",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 38,
+  "words": 195,
+  "words2": 194,
+  "differing_words": 18,
+  "substantive_words": 14,
+  "diffs": [
+   {
+    "first": "Comps",
+    "second": "Comp",
+    "before": "voor rekening van d E",
+    "after": "op te nemen tot ons",
+    "minor": false
+   },
+   {
+    "first": "te nemen",
+    "second": "teneemen",
+    "before": "van d E Comps op",
+    "after": "tot ons onderhoud en om",
+    "minor": false
+   },
+   {
+    "first": "med",
+    "second": "mede",
+    "before": "tot verschoning te kopen als",
+    "after": "tot andre onkosten die noodsaakelijk",
+    "minor": false
+   },
+   {
+    "first": "andre",
+    "second": "andere",
+    "before": "te kopen als med tot",
+    "after": "onkosten die noodsaakelijk moesten doen",
+    "minor": false
+   },
+   {
+    "first": "weijnig",
+    "second": "wijnig",
+    "before": "doen hij scheen wel een",
+    "after": "hier mede vernoegt dog den",
+    "minor": false
+   },
+   {
+    "first": "dren",
+    "second": "deren",
+    "before": "hij dit en den an",
+    "after": "weer wat anders soo dat",
+    "minor": false
+   },
+   {
+    "first": "eenigs",
+    "second": "eenige",
+    "before": "wat anders soo dat noijt",
+    "after": "vaste resollutie van hem konde",
+    "minor": false
+   },
+   {
+    "first": "resollutie",
+    "second": "resolutie",
+    "before": "soo dat noijt eenigs vaste",
+    "after": "van hem konde krijgen waar",
+    "minor": false
+   },
+   {
+    "first": "geeren",
+    "second": "gerne",
+    "before": "en verlegentheijd had alsoo seer",
+    "after": "t beste en proffijtelijkste voor",
+    "minor": false
+   },
+   {
+    "first": "proffijtelijkste",
+    "second": "profijtelijkste",
+    "before": "seer geeren t beste en",
+    "after": "voor d E Comps wilde",
+    "minor": false
+   },
+   {
+    "first": "Comps",
+    "second": "Comp",
+    "before": "en proffijtelijkste voor d E",
+    "after": "wilde betragten kregen hier weder",
+    "minor": false
+   },
+   {
+    "first": "betragten",
+    "second": "betragtigen",
+    "before": "voor d E Comps wilde",
+    "after": "kregen hier weder d tijding",
+    "minor": false
+   },
+   {
+    "first": "ambassr",
+    "second": "ambass r",
+    "before": "wel weeder geneesen souden den",
+    "after": "blijft nog daagelijks bij sijn",
+    "minor": true
+   },
+   {
+    "first": "nueelijk",
+    "second": "nueelyk",
+    "before": "praatjes dog stel hem Conti",
+    "after": "soo veel moogelijk te vreden",
+    "minor": false
+   },
+   {
+    "first": "te vreden",
+    "second": "tevreden",
+    "before": "Conti nueelijk soo veel moogelijk",
+    "after": "quam hier d tijding van",
+    "minor": true
+   }
+  ]
+ },
+ {
+  "leaf": 39,
+  "words": 207,
+  "words2": 205,
+  "differing_words": 10,
+  "substantive_words": 6,
+  "diffs": [
+   {
+    "first": "aanhiell",
+    "second": "aanhielt",
+    "before": "dat den koning haar daar",
+    "after": "en niet wilde lar rigeeren",
+    "minor": false
+   },
+   {
+    "first": "te komen",
+    "second": "tekomen",
+    "before": "lar rigeeren om naa Siriam",
+    "after": "den Prins en raad alhier",
+    "minor": true
+   },
+   {
+    "first": "med",
+    "second": "mede",
+    "before": "indien wij daar quamen ons",
+    "after": "soude aanhou den en sonder",
+    "minor": false
+   },
+   {
+    "first": "we",
+    "second": "wee",
+    "before": "en sonder presenten niet ligt",
+    "after": "der larigeeren en hier blijvende",
+    "minor": false
+   },
+   {
+    "first": "e",
+    "second": "er",
+    "before": "larigeeren en hier blijvende was",
+    "after": "altijd middel om op t",
+    "minor": false
+   },
+   {
+    "first": "kond",
+    "second": "konde",
+    "before": "vlugten en op Pegu sijnde",
+    "after": "daar niet van daan koomen",
+    "minor": false
+   },
+   {
+    "first": "gewellt",
+    "second": "geweldt",
+    "before": "weder herstel en wilde met",
+    "after": "naar Pegu gaan om te",
+    "minor": false
+   },
+   {
+    "first": "te blijven",
+    "second": "teblijven",
+    "before": "gen resolveerde hij om hier",
+    "after": "maar",
+    "minor": true
+   }
+  ]
+ },
+ {
+  "leaf": 40,
+  "words": 210,
+  "words2": 207,
+  "differing_words": 25,
+  "substantive_words": 11,
+  "diffs": [
+   {
+    "first": "weij",
+    "second": "wij",
+    "before": "andre weer anders soo dat",
+    "after": "nig staat op sijn seggen",
+    "minor": false
+   },
+   {
+    "first": "te maken",
+    "second": "temaken",
+    "before": "nig staat op sijn seggen",
+    "after": "waar alle hier scheepen off",
+    "minor": true
+   },
+   {
+    "first": "alle",
+    "second": "aldie",
+    "before": "sijn seggen te maken waar",
+    "after": "hier scheepen off Craijloepen hadde",
+    "minor": false
+   },
+   {
+    "first": "tegemoett",
+    "second": "tegemoedt",
+    "before": "ter wijl daagelijks den oorlog",
+    "after": "gesien wierdt om soo spoedig",
+    "minor": false
+   },
+   {
+    "first": "te konnen",
+    "second": "tekonnen",
+    "before": "off op t eerste gerugt",
+    "after": "vlugten soo dat jder in",
+    "minor": true
+   },
+   {
+    "first": "ambassr",
+    "second": "ambass r",
+    "before": "mij vermo gen was den",
+    "after": "sogt hier tehouden om bij",
+    "minor": true
+   },
+   {
+    "first": "te vlugten",
+    "second": "tevlugten",
+    "before": "scheepen en hier van daan",
+    "after": "hem mede te konnen neemen",
+    "minor": true
+   },
+   {
+    "first": "te konnen",
+    "second": "tekonnen",
+    "before": "daan te vlugten hem mede",
+    "after": "neemen sondt d heer smart",
+    "minor": true
+   },
+   {
+    "first": "Pegus",
+    "second": "peguse",
+    "before": "mij versoek / naa den",
+    "after": "koning om aan die vorst",
+    "minor": false
+   },
+   {
+    "first": "te larrigeeren",
+    "second": "telarrigeeren",
+    "before": "Priester met sijn dienaar geliefde",
+    "after": "en op siriam bij haar",
+    "minor": true
+   },
+   {
+    "first": "ambassr",
+    "second": "ambass r",
+    "before": "en op siriam bij haar",
+    "after": "senden alle dese dagen niets",
+    "minor": true
+   },
+   {
+    "first": "Europees",
+    "second": "Europeese",
+    "before": "gestroijt dat d Pegunees alle",
+    "after": "en andre nation wilde vermoorden",
+    "minor": false
+   },
+   {
+    "first": "nation",
+    "second": "natien",
+    "before": "Pegunees alle Europees en andre",
+    "after": "wilde vermoorden t welk jder",
+    "minor": false
+   },
+   {
+    "first": "nieuws swaaregeden",
+    "second": "nieuwe swaregeden",
+    "before": "weesen en men hoorde dagelijks",
+    "after": "en quaad tijdinge terwijl den",
+    "minor": false
+   },
+   {
+    "first": "quaad",
+    "second": "quade",
+    "before": "hoorde dagelijks nieuws swaaregeden en",
+    "after": "tijdinge terwijl den nieuwe Pe",
+    "minor": false
+   },
+   {
+    "first": "den",
+    "second": "de",
+    "before": "swaaregeden en quaad tijdinge terwijl",
+    "after": "nieuwe Pe gus koning sig",
+    "minor": false
+   },
+   {
+    "first": "gus",
+    "second": "guse",
+    "before": "tijdinge terwijl den nieuwe Pe",
+    "after": "koning sig verbeelden en had",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 41,
+  "words": 201,
+  "words2": 198,
+  "differing_words": 16,
+  "substantive_words": 8,
+  "diffs": [
+   {
+    "first": "te spreeken",
+    "second": "tespreeken",
+    "before": "saaken mondeling met dien vo",
+    "after": "terwijl hij door quaade mens",
+    "minor": true
+   },
+   {
+    "first": "aanlei",
+    "second": "aanleij",
+    "before": "onderrigt waar dat dien heer",
+    "after": "ding soude hebben gegeven aan",
+    "minor": false
+   },
+   {
+    "first": "gewelt",
+    "second": "geweldt",
+    "before": "natien om dit landt met",
+    "after": "te vermeesteren sijnde dit dan",
+    "minor": false
+   },
+   {
+    "first": "ee",
+    "second": "een",
+    "before": "vermeesteren sijnde dit dan weer",
+    "after": "swaarigheijd op nieuws daar quam",
+    "minor": false
+   },
+   {
+    "first": "ambassr",
+    "second": "ambass r",
+    "before": "ook dien selfde dato een",
+    "after": "van Pegu op Siriam met",
+    "minor": true
+   },
+   {
+    "first": "sma",
+    "second": "smar",
+    "before": "bij hem om meergem heer",
+    "after": "na Pegu te geleijden dan",
+    "minor": false
+   },
+   {
+    "first": "te geleijden",
+    "second": "tegeleijden",
+    "before": "meergem heer sma na Pegu",
+    "after": "dan wel t sij med",
+    "minor": true
+   },
+   {
+    "first": "te brengen",
+    "second": "tebrengen",
+    "before": "off teegen sijn sin aldaar",
+    "after": "vertrok van hier naar bengaa",
+    "minor": true
+   },
+   {
+    "first": "waa",
+    "second": "wa",
+    "before": "dat met t selfde schip",
+    "after": "vertrokken 5 van mij bij",
+    "minor": false
+   },
+   {
+    "first": "5",
+    "second": "4",
+    "before": "t selfde schip waa vertrokken",
+    "after": "van mij bij hebbende volk",
+    "minor": false
+   },
+   {
+    "first": "matro",
+    "second": "matroo",
+    "before": "brusse Jan swaardweger van Colbergen",
+    "after": "Jacob van Putten „ uitregt",
+    "minor": false
+   },
+   {
+    "first": "„",
+    "second": "",
+    "before": "Colbergen matro Jacob van Putten",
+    "after": "uitregt do Benjamin",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 42,
+  "words": 185,
+  "words2": 176,
+  "differing_words": 25,
+  "substantive_words": 11,
+  "diffs": [
+   {
+    "first": "„",
+    "second": "",
+    "before": "van dansiek mattroos Abel biescamp",
+    "after": "Leijden do dog off haar",
+    "minor": false
+   },
+   {
+    "first": "nation te blijven",
+    "second": "natien teblijven",
+    "before": "intentie waar om bij die",
+    "after": "off weeder bij d E",
+    "minor": false
+   },
+   {
+    "first": "Comps te gaan",
+    "second": "Comp tegaan",
+    "before": "off weeder bij d E",
+    "after": "waar ons onbewust den ambassr",
+    "minor": false
+   },
+   {
+    "first": "ambassr",
+    "second": "ambass r",
+    "before": "gaan waar ons onbewust den",
+    "after": "was nu weder verandert van",
+    "minor": true
+   },
+   {
+    "first": "te geven",
+    "second": "tegeven",
+    "before": "men om aan den koning",
+    "after": "Edog praaten hem dat weder",
+    "minor": true
+   },
+   {
+    "first": "te seggen",
+    "second": "teseggen",
+    "before": "weder uijt t hooft met",
+    "after": "dat soo lang soude wagten",
+    "minor": true
+   },
+   {
+    "first": "eerst daags",
+    "second": "eerstdaags",
+    "before": "heer smart / die nu",
+    "after": "na die plaats stint te",
+    "minor": true
+   },
+   {
+    "first": "stint te vertrekken",
+    "second": "stont tevertrekken",
+    "before": "eerst daags na die plaats",
+    "after": "/ terug quam in alle",
+    "minor": false
+   },
+   {
+    "first": "meerderde",
+    "second": "meerde",
+    "before": "gerugte van den oorlog ver",
+    "after": "daagelijks en daar quamen van",
+    "minor": false
+   },
+   {
+    "first": "te gaan",
+    "second": "tegaan",
+    "before": "Pegu om bij den koning",
+    "after": "versogt hem dan om bij",
+    "minor": true
+   },
+   {
+    "first": "soo veel te weeg",
+    "second": "sooveel teweeg",
+    "before": "dan om bij dien vorst",
+    "after": "te brengen soo t moogelijk",
+    "minor": true
+   }
+  ]
+ },
+ {
+  "leaf": 43,
+  "words": 200,
+  "words2": 194,
+  "differing_words": 21,
+  "substantive_words": 13,
+  "diffs": [
+   {
+    "first": "daar",
+    "second": "haar",
+    "before": "agten",
+    "after": "een klijn presentje voor geeven",
+    "minor": false
+   },
+   {
+    "first": "sei",
+    "second": "seij",
+    "before": "soude terwijl dien heer mij",
+    "after": "d te gelooven dat sonder",
+    "minor": false
+   },
+   {
+    "first": "te gelooven",
+    "second": "tegelooven",
+    "before": "dien heer mij sei d",
+    "after": "dat sonder dien daar gee",
+    "minor": true
+   },
+   {
+    "first": "hoope",
+    "second": "hoop",
+    "before": "dat sonder dien daar gee",
+    "after": "was om haar los te",
+    "minor": false
+   },
+   {
+    "first": "te krijgen versog",
+    "second": "tekrijgen so",
+    "before": "hoope was om haar los",
+    "after": "hem ook om eens te",
+    "minor": false
+   },
+   {
+    "first": "eens te onderzoeken",
+    "second": "eerste ondersoeken",
+    "before": "krijgen versog hem ook om",
+    "after": "soo occ sie hadde off",
+    "minor": false
+   },
+   {
+    "first": "te voeren",
+    "second": "tevoeren",
+    "before": "vorst om naa seijlon over",
+    "after": "t welk die heer beloofde",
+    "minor": true
+   },
+   {
+    "first": "te sullen",
+    "second": "tesullen",
+    "before": "t welk die heer beloofde",
+    "after": "doen ten respec van onse",
+    "minor": true
+   },
+   {
+    "first": "respec",
+    "second": "respect",
+    "before": "beloofde te sullen doen ten",
+    "after": "van onse E Comps weder",
+    "minor": false
+   },
+   {
+    "first": "Comps",
+    "second": "Comp",
+    "before": "ten respec van onse E",
+    "after": "weder niets ons aangaande vo",
+    "minor": false
+   },
+   {
+    "first": "vo",
+    "second": "voo",
+    "before": "Comps weder niets ons aangaande",
+    "after": "gevallen seijde mij den sendeling",
+    "minor": false
+   },
+   {
+    "first": "he",
+    "second": "hem",
+    "before": "Priester van dien koning welke",
+    "after": "op Pegu had ontbooden en",
+    "minor": false
+   },
+   {
+    "first": "te helpen",
+    "second": "tehelpen",
+    "before": "eenige Priesters voor sijn koning",
+    "after": "dog dat hij eenige geschenken",
+    "minor": true
+   }
+  ]
+ },
+ {
+  "leaf": 44,
+  "words": 183,
+  "words2": 181,
+  "differing_words": 7,
+  "substantive_words": 0,
+  "diffs": [
+   {
+    "first": "aan te doen",
+    "second": "aantedoen",
+    "before": "en dien vorst den oorlog",
+    "after": "bequamen een brieff van d",
+    "minor": true
+   },
+   {
+    "first": "ambassr",
+    "second": "ambass r",
+    "before": "laten haa len met den",
+    "after": "en terwijl hij bevreest waar",
+    "minor": true
+   },
+   {
+    "first": "al watt",
+    "second": "alwatt",
+    "before": "ten einden te vertolken dat",
+    "after": "doenlijk was en raadsaam oordeelde",
+    "minor": true
+   }
+  ]
+ },
+ {
+  "leaf": 45,
+  "words": 187,
+  "words2": 184,
+  "differing_words": 32,
+  "substantive_words": 24,
+  "diffs": [
+   {
+    "first": "oordeeld sond aanwenden",
+    "second": "oordeelde soude aan wenden",
+    "before": "",
+    "after": "om onste b vrijen van",
+    "minor": false
+   },
+   {
+    "first": "onste",
+    "second": "ons te",
+    "before": "oordeeld sond aanwenden om",
+    "after": "b vrijen van daar te",
+    "minor": true
+   },
+   {
+    "first": "te moeten",
+    "second": "temoeten",
+    "before": "onste b vrijen van daar",
+    "after": "koomen almoest er ook soo",
+    "minor": true
+   },
+   {
+    "first": "kon",
+    "second": "konde",
+    "before": "t niet anders we sen",
+    "after": "een klijn presentie voorgege werden",
+    "minor": false
+   },
+   {
+    "first": "Woensdag 20 Donderdag 21",
+    "second": "",
+    "before": "verkrijgen sulks deste beeter waar",
+    "after": "quam d heer sma hier",
+    "minor": false
+   },
+   {
+    "first": "seijd",
+    "second": "seijde",
+    "before": "sma hier weeder terug en",
+    "after": "dat den ambass naar Pegu",
+    "minor": false
+   },
+   {
+    "first": "wild largeeren",
+    "second": "wilde larrigeeren",
+    "before": "sijn volk a ders niet",
+    "after": "maar wat ons belangd dat",
+    "minor": false
+   },
+   {
+    "first": "belangd",
+    "second": "belangde",
+    "before": "wild largeeren maar wat ons",
+    "after": "dat dien vorst daa niet",
+    "minor": false
+   },
+   {
+    "first": "kond",
+    "second": "konde",
+    "before": "dat wij wel van hier",
+    "after": "gaan en dat t ook",
+    "minor": false
+   },
+   {
+    "first": "sond",
+    "second": "soude",
+    "before": "en dat t ook wel",
+    "after": "konnen gebeuren dat die priesters",
+    "minor": false
+   },
+   {
+    "first": "uijtgesonden",
+    "second": "uijt gesonden",
+    "before": "dat die priesters daar om",
+    "after": "waar sams erlange dog dat",
+    "minor": true
+   },
+   {
+    "first": "sams erlange",
+    "second": "soude erlangen",
+    "before": "priesters daar om uijtgesonden waar",
+    "after": "dog dat sulks niet voor",
+    "minor": false
+   },
+   {
+    "first": "kond verseekeren",
+    "second": "konde versekeren",
+    "before": "dat sulks niet voor vast",
+    "after": "vermits den koning daa sijn",
+    "minor": false
+   },
+   {
+    "first": "g",
+    "second": "ge",
+    "before": "woord niet hadt toe willen",
+    "after": "ven voor al eer den",
+    "minor": false
+   },
+   {
+    "first": "al eer",
+    "second": "aleer",
+    "before": "toe willen g ven voor",
+    "after": "den ambass r self mondeling",
+    "minor": true
+   },
+   {
+    "first": "meede",
+    "second": "mede",
+    "before": "hadt maar moest eenige presente",
+    "after": "neem soo aan den koning",
+    "minor": false
+   },
+   {
+    "first": "seijd",
+    "second": "seijde",
+    "before": "den koning als hofsgrooten en",
+    "after": "dat aan 4 gouvneurs di",
+    "minor": false
+   },
+   {
+    "first": "gouvneurs",
+    "second": "gouverneurs",
+    "before": "en seijd dat aan 4",
+    "after": "di daar waaren jder een",
+    "minor": false
+   },
+   {
+    "first": "geshe",
+    "second": "gesche",
+    "before": "daar waaren jder een klijn",
+    "after": "moest doen en aan den",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 46,
+  "words": 188,
+  "words2": 174,
+  "differing_words": 27,
+  "substantive_words": 17,
+  "diffs": [
+   {
+    "first": "sonde",
+    "second": "soude",
+    "before": "eenige mindre hofs bedienden en",
+    "after": "ook hem een brieff aan",
+    "minor": false
+   },
+   {
+    "first": "meede",
+    "second": "mede",
+    "before": "den eerste priester des konings",
+    "after": "geeven die had belooft den",
+    "minor": false
+   },
+   {
+    "first": "te helpen",
+    "second": "tehelpen",
+    "before": "r soo veel doenlijk was",
+    "after": "ter wijl dan wel saagen",
+    "minor": true
+   },
+   {
+    "first": "te krijgen",
+    "second": "tekrijgen",
+    "before": "ambass r hier van daan",
+    "after": "sonder t doen van eenige",
+    "minor": true
+   },
+   {
+    "first": "te neemen",
+    "second": "teneemen",
+    "before": "van d E Comp op",
+    "after": "waarom dan d heer smart",
+    "minor": true
+   },
+   {
+    "first": "meede",
+    "second": "mede",
+    "before": "heer smart versog ten als",
+    "after": "om die goederen op t",
+    "minor": false
+   },
+   {
+    "first": "te laaten",
+    "second": "telaaten",
+    "before": "die goederen op t Civielste",
+    "after": "inkoopen die noodig agten dat",
+    "minor": true
+   },
+   {
+    "first": "meede",
+    "second": "mede",
+    "before": "agten dat den ambass r",
+    "after": "moest neemen dog alles soo",
+    "minor": false
+   },
+   {
+    "first": "te doen",
+    "second": "tedoen",
+    "before": "waar welke hij ook beloofde",
+    "after": "en wild ook een mallebaar",
+    "minor": true
+   },
+   {
+    "first": "wild",
+    "second": "wilde",
+    "before": "ook beloofde te doen en",
+    "after": "ook een mallebaar meede sende",
+    "minor": false
+   },
+   {
+    "first": "meede",
+    "second": "mede",
+    "before": "en wild ook een mallebaar",
+    "after": "sende die gemeenelijk voor hem",
+    "minor": false
+   },
+   {
+    "first": "te onderrigten Vrijdag 22 23 24 25 26 en 27",
+    "second": "teonderrigten",
+    "before": "den ambass r in alles",
+    "after": "alle dese daage ons aangaande",
+    "minor": false
+   },
+   {
+    "first": "de",
+    "second": "d",
+    "before": "dan 2 Englisch scheepen sijn",
+    "after": "t eenen datt van d",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 47,
+  "words": 163,
+  "words2": 162,
+  "differing_words": 26,
+  "substantive_words": 20,
+  "diffs": [
+   {
+    "first": "meede",
+    "second": "mede",
+    "before": "als",
+    "after": "nog een moors schip dat",
+    "minor": false
+   },
+   {
+    "first": "nie",
+    "second": "ni",
+    "before": "nieuw gemaakt wierdt en nog",
+    "after": "klaar was neffens 2 een",
+    "minor": false
+   },
+   {
+    "first": "Chaijloepen",
+    "second": "Craijloepen",
+    "before": "was neffens 2 een masten",
+    "after": "als een van een portu",
+    "minor": false
+   },
+   {
+    "first": "Donderdag 28",
+    "second": "",
+    "before": "en een van een Chinees",
+    "after": "vertrok den ambass r naar",
+    "minor": false
+   },
+   {
+    "first": "meede",
+    "second": "mede",
+    "before": "smart gaff hem een brief",
+    "after": "soo aan den koning als",
+    "minor": false
+   },
+   {
+    "first": "eijnde t",
+    "second": "einde te",
+    "before": "priester van dien vorst ten",
+    "after": "versoeken soo spoedig en veel",
+    "minor": false
+   },
+   {
+    "first": "te bieden",
+    "second": "tebieden",
+    "before": "r d behulp saamen handt",
+    "after": "den voorn mallebaar ging ook",
+    "minor": true
+   },
+   {
+    "first": "meede",
+    "second": "mede",
+    "before": "den voorn mallebaar ging ook",
+    "after": "sondt den matroos Jan van",
+    "minor": false
+   },
+   {
+    "first": "de",
+    "second": "d",
+    "before": "matroos Jan van Loenen mee",
+    "after": "om de Chingulees taal te",
+    "minor": false
+   },
+   {
+    "first": "de Chingulees",
+    "second": "d Cinguleese",
+    "before": "van Loenen mee de om",
+    "after": "taal te vertolk terwijl anders",
+    "minor": false
+   },
+   {
+    "first": "vertolk",
+    "second": "vertolke",
+    "before": "om de Chingulees taal te",
+    "after": "terwijl anders nimandt hier was",
+    "minor": false
+   },
+   {
+    "first": "nimandt",
+    "second": "niemandt",
+    "before": "taal te vertolk terwijl anders",
+    "after": "hier was die deselve verstaan",
+    "minor": false
+   },
+   {
+    "first": "meede de",
+    "second": "mede d",
+    "before": "kon en nam met sig",
+    "after": "volgende goedern als 3 ps",
+    "minor": false
+   },
+   {
+    "first": "goedern",
+    "second": "goederen",
+    "before": "met sig meede de volgende",
+    "after": "als 3 ps Chitsen met",
+    "minor": false
+   },
+   {
+    "first": "ps",
+    "second": "p s",
+    "before": "de volgende goedern als 3",
+    "after": "Chitsen met groote geschilderde Peguuw",
+    "minor": true
+   },
+   {
+    "first": "Peguuw",
+    "second": "feguur",
+    "before": "ps Chitsen met groote geschilderde",
+    "after": "3 bengaals gestreepte met bloemen",
+    "minor": false
+   },
+   {
+    "first": "bengaals",
+    "second": "bengaalse",
+    "before": "met groote geschilderde Peguuw 3",
+    "after": "gestreepte met bloemen seijde stoffen",
+    "minor": false
+   },
+   {
+    "first": "Chinees",
+    "second": "Chineese",
+    "before": "bloem 12 betiles 1 rol",
+    "after": "seijde stoff met goude bloe",
+    "minor": false
+   },
+   {
+    "first": "ps",
+    "second": "p s",
+    "before": "randen 3 bottels brandewijn 1",
+    "after": "verkeijke",
+    "minor": true
+   }
+  ]
+ },
+ {
+  "leaf": 48,
+  "words": 173,
+  "words2": 176,
+  "differing_words": 24,
+  "substantive_words": 22,
+  "diffs": [
+   {
+    "first": "",
+    "second": "„",
+    "before": "1 ps verkeijker 1",
+    "after": "vat kruijt weegende 150 ponden",
+    "minor": false
+   },
+   {
+    "first": "",
+    "second": "„",
+    "before": "kruijt weegende 150 ponden 1",
+    "after": "klijn botteltje sandel olij 1",
+    "minor": false
+   },
+   {
+    "first": "botteltje",
+    "second": "bottelje",
+    "before": "weegende 150 ponden 1 klijn",
+    "after": "sandel olij 1 spiegel bedraagen",
+    "minor": false
+   },
+   {
+    "first": "",
+    "second": "„",
+    "before": "klijn botteltje sandel olij 1",
+    "after": "spiegel bedraagen tesaamen 536 ticals",
+    "minor": false
+   },
+   {
+    "first": "de",
+    "second": "d",
+    "before": "ticals off 178 2/3 pag",
+    "after": "3 ticals gereekent tegen een",
+    "minor": false
+   },
+   {
+    "first": "Vrijdag",
+    "second": "",
+    "before": "ticals gereekent tegen een pagood",
+    "after": "29 30 en 31 December",
+    "minor": false
+   },
+   {
+    "first": "maandag",
+    "second": "",
+    "before": "29 30 en 31 December",
+    "after": "Primo Januarij 1742 Dinsdag 2",
+    "minor": false
+   },
+   {
+    "first": "r Dinsdag",
+    "second": "",
+    "before": "geen tijding van den ambass",
+    "after": "9 vertrok van hier een",
+    "minor": false
+   },
+   {
+    "first": "mij",
+    "second": "mijn",
+    "before": "schip waaren weggegaan 7 van",
+    "after": "bij hebbende volck als namentlijk",
+    "minor": false
+   },
+   {
+    "first": "volck",
+    "second": "volk",
+    "before": "7 van mij bij hebbende",
+    "after": "als namentlijk Roeloff govertse van",
+    "minor": false
+   },
+   {
+    "first": "",
+    "second": "„",
+    "before": "bergen quartierm Jan van Campen",
+    "after": "Waspiek matroos Jan steen deventer",
+    "minor": false
+   },
+   {
+    "first": "",
+    "second": "„",
+    "before": "Campen Waspiek matroos Jan steen",
+    "after": "deventer do dirck Cornelisz nieuwerkerk",
+    "minor": false
+   },
+   {
+    "first": "",
+    "second": "„",
+    "before": "steen deventer do dirck Cornelisz",
+    "after": "nieuwerkerk do hermanus Weijbeeck amsterdam",
+    "minor": false
+   },
+   {
+    "first": "",
+    "second": "„",
+    "before": "Cornelisz nieuwerkerk do hermanus Weijbeeck",
+    "after": "amsterdam do Jan schravelaar Delft",
+    "minor": false
+   },
+   {
+    "first": "",
+    "second": "„",
+    "before": "Weijbeeck amsterdam do Jan schravelaar",
+    "after": "Delft do Johannes visscher schoonouwen",
+    "minor": false
+   },
+   {
+    "first": "",
+    "second": "„",
+    "before": "schravelaar Delft do Johannes visscher",
+    "after": "schoonouwen do edog off deselve",
+    "minor": false
+   },
+   {
+    "first": "edog",
+    "second": "dog",
+    "before": "do Johannes visscher schoonouwen do",
+    "after": "off deselve van intentie waaren",
+    "minor": false
+   },
+   {
+    "first": "intentie",
+    "second": "intentje",
+    "before": "do edog off deselve van",
+    "after": "waaren om weder bij onse",
+    "minor": false
+   },
+   {
+    "first": "te gaan",
+    "second": "tegaan",
+    "before": "weder bij onse E Comp",
+    "after": "off bij die natie te",
+    "minor": true
+   },
+   {
+    "first": "natie te blijven",
+    "second": "natje teblijven",
+    "before": "te gaan off bij die",
+    "after": "waar ons onbekendt soo dat",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 49,
+  "words": 189,
+  "words2": 186,
+  "differing_words": 24,
+  "substantive_words": 10,
+  "diffs": [
+   {
+    "first": "Woensdag",
+    "second": "",
+    "before": "ambass r naar Pegu waar",
+    "after": "10 quam den mallebaar die",
+    "minor": false
+   },
+   {
+    "first": "te k",
+    "second": "tek",
+    "before": "e dienaar gelarrigeert waare om",
+    "after": "nen gaan waar heen en",
+    "minor": true
+   },
+   {
+    "first": "wild",
+    "second": "wilde",
+    "before": "waar heen en wanneer hij",
+    "after": "den boovengem mallebaar seijd ook",
+    "minor": false
+   },
+   {
+    "first": "seijd",
+    "second": "seijde",
+    "before": "hij wild den boovengem mallebaar",
+    "after": "ook dat den koning hadd",
+    "minor": false
+   },
+   {
+    "first": "hadd",
+    "second": "hadde",
+    "before": "seijd ook dat den koning",
+    "after": "toegestaan aa den ambass r",
+    "minor": false
+   },
+   {
+    "first": "aa",
+    "second": "aan",
+    "before": "dat den koning hadd toegestaan",
+    "after": "den ambass r om soo",
+    "minor": false
+   },
+   {
+    "first": "te voeren",
+    "second": "tevoeren",
+    "before": "grootste soort uijt sijn la",
+    "after": "als voor sijn vorst benoodig",
+    "minor": true
+   },
+   {
+    "first": "benoodig",
+    "second": "benoodigt",
+    "before": "voeren als voor sijn vorst",
+    "after": "waar en ten dien einde",
+    "minor": false
+   },
+   {
+    "first": "klijnen",
+    "second": "kleijnen",
+    "before": "en d naaren en eenige",
+    "after": "Jongens om tot priesters opgevoed",
+    "minor": false
+   },
+   {
+    "first": "opgevoed",
+    "second": "op gevoed",
+    "before": "klijnen Jongens om tot priesters",
+    "after": "en onde weesen te werden",
+    "minor": true
+   },
+   {
+    "first": "onde",
+    "second": "onder",
+    "before": "om tot priesters opgevoed en",
+    "after": "weesen te werden en had",
+    "minor": false
+   },
+   {
+    "first": "te werden",
+    "second": "tewerden",
+    "before": "priesters opgevoed en onde weesen",
+    "after": "en had alhaar na men",
+    "minor": true
+   },
+   {
+    "first": "opschrijven",
+    "second": "op schrijven",
+    "before": "had alhaar na men laaten",
+    "after": "en een ge brieff klaar",
+    "minor": true
+   },
+   {
+    "first": "te konnen",
+    "second": "tekonnen",
+    "before": "ge brieff klaar maaken om",
+    "after": "vertrekken maar die priesters wa",
+    "minor": true
+   },
+   {
+    "first": "",
+    "second": "ds",
+    "before": "bij den koning gekomen en",
+    "after": "om voor deesen teegenwoordigen t",
+    "minor": false
+   },
+   {
+    "first": "teegenwoordigen",
+    "second": "teegenvoordigen",
+    "before": "gekomen en om voor deesen",
+    "after": "t daar van bevrijt te",
+    "minor": false
+   },
+   {
+    "first": "te weesen",
+    "second": "teweesen",
+    "before": "teegenwoordigen t daar van bevrijt",
+    "after": "voorge vende dat sij haar",
+    "minor": true
+   }
+  ]
+ },
+ {
+  "leaf": 50,
+  "words": 194,
+  "words2": 184,
+  "differing_words": 28,
+  "substantive_words": 16,
+  "diffs": [
+   {
+    "first": "sonde",
+    "second": "soude",
+    "before": "aanstaande Jaar wanneer den oorlog",
+    "after": "ge eijn digt weesen meede",
+    "minor": false
+   },
+   {
+    "first": "te gaan",
+    "second": "tegaan",
+    "before": "ge eijn digt weesen meede",
+    "after": "soo dan den ambass r",
+    "minor": true
+   },
+   {
+    "first": "te segge",
+    "second": "teseggen",
+    "before": "koning niets over dat volk",
+    "after": "heeft off haar met fortie",
+    "minor": false
+   },
+   {
+    "first": "fortie",
+    "second": "fortsie",
+    "before": "segge heeft off haar met",
+    "after": "kan dwingen om uijt t",
+    "minor": false
+   },
+   {
+    "first": "aan den",
+    "second": "aanden",
+    "before": "wel geneegen waar die priesters",
+    "after": "Candia se vorst te senden",
+    "minor": true
+   },
+   {
+    "first": "te senden",
+    "second": "tesenden",
+    "before": "aan den Candia se vorst",
+    "after": "/ sulks niet in sijn",
+    "minor": true
+   },
+   {
+    "first": "sonde",
+    "second": "soude",
+    "before": "r wilde senden hij sorg",
+    "after": "draagen om so veel priesters",
+    "minor": false
+   },
+   {
+    "first": "te senden",
+    "second": "tesenden",
+    "before": "de eerste en grootste soort",
+    "after": "naar seijlon als den Candiase",
+    "minor": true
+   },
+   {
+    "first": "sonde koomen te eijssen",
+    "second": "soude koome teijsen",
+    "before": "seijlon als den Candiase vorst",
+    "after": "als meede dien vorst te",
+    "minor": false
+   },
+   {
+    "first": "meede",
+    "second": "mede",
+    "before": "sonde koomen te eijssen als",
+    "after": "dien vorst te versoe ken",
+    "minor": false
+   },
+   {
+    "first": "te versoe",
+    "second": "tesoe",
+    "before": "eijssen als meede dien vorst",
+    "after": "ken dat hem voor dese",
+    "minor": false
+   },
+   {
+    "first": "te verexcuseeren",
+    "second": "teverexcuseeren",
+    "before": "hem voor dese reijs geliefde",
+    "after": "soo dat den ambass r",
+    "minor": true
+   },
+   {
+    "first": "ambass r",
+    "second": "ambass=",
+    "before": "te verexcuseeren soo dat den",
+    "after": "nog 2 a 3 daagen",
+    "minor": false
+   },
+   {
+    "first": "vertoeven",
+    "second": "vertoeve",
+    "before": "2 a 3 daagen moest",
+    "after": "om naa den koninglijke brieff",
+    "minor": false
+   },
+   {
+    "first": "te wagten",
+    "second": "tewagten",
+    "before": "om naa den koninglijke brieff",
+    "after": "soo dat nu alles hoop",
+    "minor": true
+   },
+   {
+    "first": "alles",
+    "second": "alle",
+    "before": "te wagten soo dat nu",
+    "after": "hoop om",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 51,
+  "words": 161,
+  "words2": 157,
+  "differing_words": 19,
+  "substantive_words": 17,
+  "diffs": [
+   {
+    "first": "waa Donderdag",
+    "second": "waar",
+    "before": "verkrijgen voor ditt maal uijt",
+    "after": "11 en 12 niets ons",
+    "minor": false
+   },
+   {
+    "first": "Vrijdag",
+    "second": "",
+    "before": "niets ons aangaande voor gevallen",
+    "after": "13 quam den ambass r",
+    "minor": false
+   },
+   {
+    "first": "prie",
+    "second": "pries",
+    "before": "priester en dienaar meede den",
+    "after": "ter was van sijn bekomen",
+    "minor": false
+   },
+   {
+    "first": "quetsu ren",
+    "second": "quetsin gen",
+    "before": "ter was van sijn bekomen",
+    "after": "in Pegu volkomen herstelt maar",
+    "minor": false
+   },
+   {
+    "first": "van den",
+    "second": "vanden",
+    "before": "dan genoodsaakt op t versoek",
+    "after": "ambass r o voor hem",
+    "minor": true
+   },
+   {
+    "first": "o",
+    "second": "om",
+    "before": "versoek van den ambass r",
+    "after": "voor hem eenige medicamente te",
+    "minor": false
+   },
+   {
+    "first": "medicamente te versoeken",
+    "second": "medicamenten teversoeken",
+    "before": "r o voor hem eenige",
+    "after": "aan den Englisch docte alhier",
+    "minor": false
+   },
+   {
+    "first": "docte",
+    "second": "docter",
+    "before": "te versoeken aan den Englisch",
+    "after": "alhier die met den meester",
+    "minor": false
+   },
+   {
+    "first": "sonde kijken",
+    "second": "soude keijken",
+    "before": "de wont en sijn geneesinge",
+    "after": "bevond dan die wont sodanig",
+    "minor": false
+   },
+   {
+    "first": "ingerott",
+    "second": "ingerot",
+    "before": "bevond dan die wont sodanig",
+    "after": "en verdorven dat hem de",
+    "minor": false
+   },
+   {
+    "first": "Peguse",
+    "second": "pegise",
+    "before": "hadde volgende geschenke van den",
+    "after": "koning terug ge kreegen als",
+    "minor": false
+   },
+   {
+    "first": "fluw",
+    "second": "fluwe",
+    "before": "kreegen als een Cabaij van",
+    "after": "met goude passementen na des",
+    "minor": false
+   },
+   {
+    "first": "Chinees",
+    "second": "Chineese",
+    "before": "lands wijse gemaakt Een rol",
+    "after": "gebloemde seijd stoff",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 52,
+  "words": 197,
+  "words2": 190,
+  "differing_words": 18,
+  "substantive_words": 8,
+  "diffs": [
+   {
+    "first": "hadd",
+    "second": "hadde",
+    "before": "die den koning hem eerst",
+    "after": "toegestaan meede te voeren met",
+    "minor": false
+   },
+   {
+    "first": "te voeren",
+    "second": "tevoeren",
+    "before": "hem eerst hadd toegestaan meede",
+    "after": "met haar ge volg en",
+    "minor": true
+   },
+   {
+    "first": "sonde",
+    "second": "soude",
+    "before": "en dienaaren en Jongens wel",
+    "after": "bestaan hebben uijt een stoet",
+    "minor": false
+   },
+   {
+    "first": "Sondag",
+    "second": "",
+    "before": "stoet van 120 per soonen",
+    "after": "14 gingen bij den ambass",
+    "minor": false
+   },
+   {
+    "first": "over te",
+    "second": "overte",
+    "before": "waar met ons naa madras",
+    "after": "navigeeren / om op sijn",
+    "minor": true
+   },
+   {
+    "first": "te koo",
+    "second": "tekoo",
+    "before": "spoedigste bij d E Comp",
+    "after": "men / met t schip",
+    "minor": true
+   },
+   {
+    "first": "van d",
+    "second": "vande",
+    "before": "men / met t schip",
+    "after": "heer smart dat nu seijl",
+    "minor": false
+   },
+   {
+    "first": "te vertrekken",
+    "second": "tevertrekken",
+    "before": "en binnen wijnig daage stint",
+    "after": "hij antwoorde dat wel meede",
+    "minor": true
+   },
+   {
+    "first": "sonde",
+    "second": "soude",
+    "before": "waar dat sulks veel geldt",
+    "after": "koomen te kosten alsoo t",
+    "minor": false
+   },
+   {
+    "first": "te kosten",
+    "second": "tekosten",
+    "before": "sulks veel geldt sonde koomen",
+    "after": "alsoo t een particulier en",
+    "minor": true
+   },
+   {
+    "first": "edog",
+    "second": "dog",
+    "before": "geen Engles E Comp waar",
+    "after": "hij antwoorden soo bij aldien",
+    "minor": false
+   },
+   {
+    "first": "sonde",
+    "second": "soude",
+    "before": "hij als dan niet meede",
+    "after": "vaaren alsoo niet onder al",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 53,
+  "words": 190,
+  "words2": 187,
+  "differing_words": 16,
+  "substantive_words": 12,
+  "diffs": [
+   {
+    "first": "d",
+    "second": "de",
+    "before": "met den op morgen bij",
+    "after": "heer smart sonde gaan en",
+    "minor": false
+   },
+   {
+    "first": "sonde",
+    "second": "soude",
+    "before": "morgen bij d heer smart",
+    "after": "gaan en daar van spreeken",
+    "minor": false
+   },
+   {
+    "first": "te sien",
+    "second": "tesien",
+    "before": "en daar van spreeken om",
+    "after": "off met de prijs konde",
+    "minor": true
+   },
+   {
+    "first": "Maandag",
+    "second": "",
+    "before": "de prijs konde eens werden",
+    "after": "15 gingen te saamen bij",
+    "minor": false
+   },
+   {
+    "first": "d",
+    "second": "de",
+    "before": "15 gingen te saamen bij",
+    "after": "heer smart met den ambass",
+    "minor": false
+   },
+   {
+    "first": "sonde",
+    "second": "soude",
+    "before": "Combuijs aan den ambass r",
+    "after": "gee ven en watt onse",
+    "minor": false
+   },
+   {
+    "first": "sonde",
+    "second": "soude",
+    "before": "aan hem daar voor betaalen",
+    "after": "hij antwoorde dat anders geen",
+    "minor": false
+   },
+   {
+    "first": "eijs",
+    "second": "eijst",
+    "before": "een moest laaten maaken en",
+    "after": "voor t een en ander",
+    "minor": false
+   },
+   {
+    "first": "weijders",
+    "second": "wijders",
+    "before": "va 200 pagooden seijden hem",
+    "after": "da mij dogt sulks watt",
+    "minor": false
+   },
+   {
+    "first": "dogt",
+    "second": "dagt",
+    "before": "seijden hem weijders da mij",
+    "after": "sulks watt veel geldt te",
+    "minor": false
+   },
+   {
+    "first": "te we",
+    "second": "tewe",
+    "before": "dogt sulks watt veel geldt",
+    "after": "sen dog hij antwoorden in",
+    "minor": true
+   },
+   {
+    "first": "wild",
+    "second": "wilde",
+    "before": "Cajuijt alleen aan de mooren",
+    "after": "verhuuren daar altijd dat geldt",
+    "minor": false
+   },
+   {
+    "first": "tuss decks",
+    "second": "tusse deeks",
+    "before": "sijn Cajuijt kon bergen nu",
+    "after": "",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 54,
+  "words": 169,
+  "words2": 170,
+  "differing_words": 34,
+  "substantive_words": 24,
+  "diffs": [
+   {
+    "first": "Dechs",
+    "second": "deeks",
+    "before": "",
+    "after": "moest setten daar anders paar",
+    "minor": false
+   },
+   {
+    "first": "kond",
+    "second": "konde",
+    "before": "daar anders paar den geplaast",
+    "after": "werden en dat hij voor",
+    "minor": false
+   },
+   {
+    "first": "paard",
+    "second": "paardt",
+    "before": "en dat hij voor jder",
+    "after": "van vragt kreeg 15 pagooden",
+    "minor": false
+   },
+   {
+    "first": "vraagd",
+    "second": "vraagde",
+    "before": "van vragt kreeg 15 pagooden",
+    "after": "dan verders aan den ambass",
+    "minor": false
+   },
+   {
+    "first": "antwoord",
+    "second": "antwoorde",
+    "before": "hem daar van dagt dog",
+    "after": "niet anders als dat niet",
+    "minor": false
+   },
+   {
+    "first": "meed wild",
+    "second": "meede wilde",
+    "before": "niet anders als dat niet",
+    "after": "vaaren soo geen apartement kond",
+    "minor": false
+   },
+   {
+    "first": "kond",
+    "second": "konde",
+    "before": "wild vaaren soo geen apartement",
+    "after": "hebben waaren dan wel genoodsaakt",
+    "minor": false
+   },
+   {
+    "first": "waaren",
+    "second": "waar en",
+    "before": "soo geen apartement kond hebben",
+    "after": "dan wel genoodsaakt wild hier",
+    "minor": true
+   },
+   {
+    "first": "wild",
+    "second": "wilde",
+    "before": "hebben waaren dan wel genoodsaakt",
+    "after": "hier van daan koomen en",
+    "minor": false
+   },
+   {
+    "first": "meed",
+    "second": "meede",
+    "before": "koomen en den ambass r",
+    "after": "hebben dat geldt te belooven",
+    "minor": false
+   },
+   {
+    "first": "te belooven",
+    "second": "tebelooven",
+    "before": "r meed hebben dat geldt",
+    "after": "en daar van een wissel",
+    "minor": true
+   },
+   {
+    "first": "te maaken",
+    "second": "temaaken",
+    "before": "en daar van een wissel",
+    "after": "saamen met t voorige opgenomen",
+    "minor": true
+   },
+   {
+    "first": "bedragend",
+    "second": "bedragende",
+    "before": "t voorige opgenomen en geldt",
+    "after": "een somma van 433 pag",
+    "minor": false
+   },
+   {
+    "first": "fanems",
+    "second": "faanems",
+    "before": "433 pag n en 12",
+    "after": "off een derde pagood liet",
+    "minor": false
+   },
+   {
+    "first": "",
+    "second": "16",
+    "before": "fanems off een derde pagood",
+    "after": "liet den ambass r ons",
+    "minor": false
+   },
+   {
+    "first": "aanraaden",
+    "second": "aan raaden",
+    "before": "en was weeder door t",
+    "after": "eenige mallebaaren verandert van gedagten",
+    "minor": true
+   },
+   {
+    "first": "gedagten",
+    "second": "gedagte",
+    "before": "aanraaden eenige mallebaaren verandert van",
+    "after": "soo wispeltuirig en veranderlijk is",
+    "minor": false
+   },
+   {
+    "first": "wispeltuirig",
+    "second": "wisseltuurig",
+    "before": "mallebaaren verandert van gedagten soo",
+    "after": "en veranderlijk is dat mensch",
+    "minor": false
+   },
+   {
+    "first": "meed",
+    "second": "meede",
+    "before": "dat mensch dat ons Continueelijk",
+    "after": "in groote verleegentheijd bragt hij",
+    "minor": false
+   },
+   {
+    "first": "seijd",
+    "second": "seijde",
+    "before": "in groote verleegentheijd bragt hij",
+    "after": "dan dat niet t voorsz",
+    "minor": false
+   },
+   {
+    "first": "niet",
+    "second": "met",
+    "before": "bragt hij seijd dan dat",
+    "after": "t voorsz dat hier nieuw",
+    "minor": false
+   },
+   {
+    "first": "voorsz",
+    "second": "moorse schip",
+    "before": "seijd dan dat niet t",
+    "after": "dat hier nieuw getimmert wierdt",
+    "minor": false
+   },
+   {
+    "first": "nieuw",
+    "second": "nieuws",
+    "before": "niet t voorsz dat hier",
+    "after": "getimmert wierdt meed wild vaaren",
+    "minor": false
+   },
+   {
+    "first": "meed wild",
+    "second": "meede wilde",
+    "before": "dat hier nieuw getimmert wierdt",
+    "after": "vaaren als dat klaar was",
+    "minor": false
+   },
+   {
+    "first": "terwijl",
+    "second": "teewijl",
+    "before": "vaaren als dat klaar was",
+    "after": "den eijgenaar van dien boodem",
+    "minor": false
+   },
+   {
+    "first": "te brengen",
+    "second": "tebrengen",
+    "before": "gepresenteert had om op seijlon",
+    "after": "soo d E Comp maar",
+    "minor": true
+   }
+  ]
+ },
+ {
+  "leaf": 55,
+  "words": 200,
+  "words2": 197,
+  "differing_words": 34,
+  "substantive_words": 28,
+  "diffs": [
+   {
+    "first": "weynig",
+    "second": "weijnig",
+    "before": "maar een",
+    "after": "voor sijn reijs on kosten",
+    "minor": false
+   },
+   {
+    "first": "wild",
+    "second": "wilde",
+    "before": "voor sijn reijs on kosten",
+    "after": "betalen en dat voorn eijge",
+    "minor": false
+   },
+   {
+    "first": "d Command",
+    "second": "de Commande",
+    "before": "dat voorn eijge naar mij",
+    "after": "van Zijn schip wild geeven",
+    "minor": false
+   },
+   {
+    "first": "wild",
+    "second": "wilde",
+    "before": "d Command van Zijn schip",
+    "after": "geeven om t selve naar",
+    "minor": false
+   },
+   {
+    "first": "d",
+    "second": "de",
+    "before": "d E Comp weder naa",
+    "after": "Cust Cormandel of een noords",
+    "minor": false
+   },
+   {
+    "first": "of",
+    "second": "op",
+    "before": "weder naa d Cust Cormandel",
+    "after": "een noords Comtoir liet brengen",
+    "minor": false
+   },
+   {
+    "first": "noords",
+    "second": "moors",
+    "before": "d Cust Cormandel of een",
+    "after": "Comtoir liet brengen seijd hem",
+    "minor": false
+   },
+   {
+    "first": "seijd",
+    "second": "seijde",
+    "before": "een noords Comtoir liet brengen",
+    "after": "hem dan dat niet op",
+    "minor": false
+   },
+   {
+    "first": "dorfde",
+    "second": "durfde",
+    "before": "dan dat niet op mij",
+    "after": "neemen een heel schip afte",
+    "minor": false
+   },
+   {
+    "first": "afte huuren",
+    "second": "aftehuuren",
+    "before": "dorfde neemen een heel schip",
+    "after": "tot t over voeren van",
+    "minor": true
+   },
+   {
+    "first": "d Command",
+    "second": "de Commande",
+    "before": "aanging dat die Eijgenaar mij",
+    "after": "van sij schip wild geeven",
+    "minor": false
+   },
+   {
+    "first": "wild",
+    "second": "wilde",
+    "before": "d Command van sij schip",
+    "after": "geeven hij wel wist dat",
+    "minor": false
+   },
+   {
+    "first": "aand",
+    "second": "aande",
+    "before": "sulks niet doen kon terwijl",
+    "after": "E Comp verbonden waar en",
+    "minor": false
+   },
+   {
+    "first": "kond",
+    "second": "konde",
+    "before": "bij gevolg geen ander heer",
+    "after": "dienen als meed dat t",
+    "minor": false
+   },
+   {
+    "first": "meed",
+    "second": "meede",
+    "before": "ander heer kond dienen als",
+    "after": "dat t selve schip nog",
+    "minor": false
+   },
+   {
+    "first": "kond",
+    "second": "konde",
+    "before": "in geen 3 maanden klaar",
+    "after": "wesen terw d vereijste houdwerken",
+    "minor": false
+   },
+   {
+    "first": "d",
+    "second": "de",
+    "before": "maanden klaar kond wesen terw",
+    "after": "vereijste houdwerken die daar toe",
+    "minor": false
+   },
+   {
+    "first": "stond",
+    "second": "stonde",
+    "before": "waaren en datt te dugten",
+    "after": "dat meergem boodem wel tot",
+    "minor": false
+   },
+   {
+    "first": "d",
+    "second": "de",
+    "before": "dat meergem boodem wel tot",
+    "after": "aanstaa d maison off maandt",
+    "minor": false
+   },
+   {
+    "first": "d",
+    "second": "de",
+    "before": "boodem wel tot d aanstaa",
+    "after": "maison off maandt van decemb",
+    "minor": false
+   },
+   {
+    "first": "soud",
+    "second": "soude",
+    "before": "maison off maandt van decemb",
+    "after": "blijven opleggen en als d",
+    "minor": false
+   },
+   {
+    "first": "d",
+    "second": "de",
+    "before": "soud blijven opleggen en als",
+    "after": "heer smart van hier ging",
+    "minor": false
+   },
+   {
+    "first": "nieman",
+    "second": "niema",
+    "before": "van hier ging wij dan",
+    "after": "meer hier hadden die ons",
+    "minor": false
+   },
+   {
+    "first": "soud",
+    "second": "soude",
+    "before": "die ons eenige bij stant",
+    "after": "doen soo dat hem seijd",
+    "minor": false
+   },
+   {
+    "first": "seijd",
+    "second": "seijde",
+    "before": "soud doen soo dat hem",
+    "after": "wel genoodsaakt te weesen t",
+    "minor": false
+   },
+   {
+    "first": "te weesen",
+    "second": "teweesen",
+    "before": "dat hem seijd wel genoodsaakt",
+    "after": "t sij hij met ging",
+    "minor": true
+   },
+   {
+    "first": "te vertrekken",
+    "second": "tevertrekken",
+    "before": "met ging ofte niet om",
+    "after": "waar hij dan weeder resolveerd",
+    "minor": true
+   },
+   {
+    "first": "resolveerd",
+    "second": "resolveerde",
+    "before": "vertrekken waar hij dan weeder",
+    "after": "met ons meed",
+    "minor": false
+   },
+   {
+    "first": "meed",
+    "second": "mede",
+    "before": "dan weeder resolveerd met ons",
+    "after": "",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 56,
+  "words": 177,
+  "words2": 180,
+  "differing_words": 35,
+  "substantive_words": 33,
+  "diffs": [
+   {
+    "first": "meed",
+    "second": "mede",
+    "before": "",
+    "after": "tegaan alle dese daage ons",
+    "minor": false
+   },
+   {
+    "first": "",
+    "second": "17 18 19 en 20",
+    "before": "meed tegaan",
+    "after": "alle dese daage ons aan",
+    "minor": false
+   },
+   {
+    "first": "d",
+    "second": "de",
+    "before": "voor den ambass r op",
+    "after": "reijs naar madras wierdt d",
+    "minor": false
+   },
+   {
+    "first": "",
+    "second": "21",
+    "before": "op d reijs naar madras",
+    "after": "wierdt d wissel Gemaakt en",
+    "minor": false
+   },
+   {
+    "first": "d",
+    "second": "de",
+    "before": "d reijs naar madras wierdt",
+    "after": "wissel Gemaakt en wij teeken",
+    "minor": false
+   },
+   {
+    "first": "d",
+    "second": "de 22",
+    "before": "wissel Gemaakt en wij teeken",
+    "after": "savonds omtrent d 8 uuren",
+    "minor": false
+   },
+   {
+    "first": "d",
+    "second": "",
+    "before": "wij teeken d savonds omtrent",
+    "after": "8 uuren voeren wij tsaamen",
+    "minor": false
+   },
+   {
+    "first": "tsaamen",
+    "second": "tesaamen",
+    "before": "d 8 uuren voeren wij",
+    "after": "namentlijk d 2 stuurlie den",
+    "minor": false
+   },
+   {
+    "first": "d",
+    "second": "de",
+    "before": "uuren voeren wij tsaamen namentlijk",
+    "after": "2 stuurlie den meester en",
+    "minor": false
+   },
+   {
+    "first": "d",
+    "second": "de",
+    "before": "den meester en ik met",
+    "after": "heer smart Capteijn van t",
+    "minor": false
+   },
+   {
+    "first": "braq boiren bervij",
+    "second": "bray bouwan bevrij",
+    "before": "na boord van t schip",
+    "after": "Leggende beneede in d revier",
+    "minor": false
+   },
+   {
+    "first": "d revier",
+    "second": "de rivier",
+    "before": "boiren bervij Leggende beneede in",
+    "after": "omtrent 6 mijl van d",
+    "minor": false
+   },
+   {
+    "first": "Englische",
+    "second": "Englisch",
+    "before": "omtrent 6 mijl van d",
+    "after": "factoireij dog wel gewaapent met",
+    "minor": false
+   },
+   {
+    "first": "d",
+    "second": "de",
+    "before": "en houwer om bij aldien",
+    "after": "peguneese ons wild aandoen te",
+    "minor": false
+   },
+   {
+    "first": "wild",
+    "second": "wilde",
+    "before": "bij aldien d peguneese ons",
+    "after": "aandoen te kounen tegen gaan",
+    "minor": false
+   },
+   {
+    "first": "te kounen tegen gaan",
+    "second": "tekonnen tegengaan",
+    "before": "d peguneese ons wild aandoen",
+    "after": "en verweeren vermits den peguse",
+    "minor": false
+   },
+   {
+    "first": "peguse",
+    "second": "pegise",
+    "before": "gaan en verweeren vermits den",
+    "after": "koning hadt order gegeven om",
+    "minor": false
+   },
+   {
+    "first": "hadt",
+    "second": "hatt",
+    "before": "verweeren vermits den peguse koning",
+    "after": "order gegeven om den Englise",
+    "minor": false
+   },
+   {
+    "first": "Englise",
+    "second": "Englisch",
+    "before": "hadt order gegeven om den",
+    "after": "resident niet te laaten vertrekken",
+    "minor": false
+   },
+   {
+    "first": "te laaten",
+    "second": "telaaten",
+    "before": "om den Englise resident niet",
+    "after": "vertrekken sonder sijn speciaal Consent",
+    "minor": true
+   },
+   {
+    "first": "half",
+    "second": "halff",
+    "before": "gevolg waar om trent een",
+    "after": "uur voor ons met een",
+    "minor": false
+   },
+   {
+    "first": "kond",
+    "second": "konde",
+    "before": "ras als wij niet roeijen",
+    "after": "en der niets dan swarte",
+    "minor": false
+   },
+   {
+    "first": "d",
+    "second": "de",
+    "before": "waaren wierdt t selve van",
+    "after": "Inwoonders agterhaalt en weeder aan",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 57,
+  "words": 190,
+  "words2": 186,
+  "differing_words": 28,
+  "substantive_words": 22,
+  "diffs": [
+   {
+    "first": "van d",
+    "second": "vande",
+    "before": "wij quamen omtrent 2 uuren",
+    "after": "nagt aan boord van wa",
+    "minor": false
+   },
+   {
+    "first": "d",
+    "second": "de",
+    "before": "booven met een brieff aan",
+    "after": "prins en Regeering op siriam",
+    "minor": false
+   },
+   {
+    "first": "/",
+    "second": "",
+    "before": "die den ambass r aanhielden",
+    "after": "om te versoeken dat sij",
+    "minor": false
+   },
+   {
+    "first": "te versoeken",
+    "second": "teversoeken",
+    "before": "ambass r aanhielden / om",
+    "after": "dat sij den ambass r",
+    "minor": true
+   },
+   {
+    "first": "ambass r wild largeeren",
+    "second": "ambass= wilde larrigeeren",
+    "before": "te versoeken dat sij den",
+    "after": "en aan boord send haar",
+    "minor": false
+   },
+   {
+    "first": "soud",
+    "second": "soude",
+    "before": "send haar voorstellende dat sij",
+    "after": "toesien wat sij deed alsoo",
+    "minor": false
+   },
+   {
+    "first": "deed",
+    "second": "deede",
+    "before": "sij soud toesien wat sij",
+    "after": "alsoo dien ambass r een",
+    "minor": false
+   },
+   {
+    "first": "voor",
+    "second": "vor",
+    "before": "van haar koning aan sijn",
+    "after": "hadt s avonts quam t",
+    "minor": false
+   },
+   {
+    "first": "",
+    "second": "23",
+    "before": "koning aan sijn voor hadt",
+    "after": "s avonts quam t vaartuijg",
+    "minor": false
+   },
+   {
+    "first": "d",
+    "second": "de",
+    "before": "geweest weeder terug en br",
+    "after": "tijding dat sij den gesant",
+    "minor": false
+   },
+   {
+    "first": "wild",
+    "second": "wilde",
+    "before": "den gesant van Candi niet",
+    "after": "laaten vertrekken voor dat sij",
+    "minor": false
+   },
+   {
+    "first": "wild",
+    "second": "wilde",
+    "before": "ge schreven hadde en ook",
+    "after": "hebben da d heer smart",
+    "minor": false
+   },
+   {
+    "first": "d",
+    "second": "de",
+    "before": "en ook wild hebben da",
+    "after": "heer smart weeder op siriam",
+    "minor": false
+   },
+   {
+    "first": "resolveerd",
+    "second": "24 resolveerde",
+    "before": "weder in nieuwe verleegentheijd bragt",
+    "after": "ik om weeder na sir",
+    "minor": false
+   },
+   {
+    "first": "te sien",
+    "second": "tesien",
+    "before": "na sir am tegaan om",
+    "after": "off den amba gelargeer kon",
+    "minor": true
+   },
+   {
+    "first": "gelargeer",
+    "second": "gelarrigeer",
+    "before": "te sien off den amba",
+    "after": "kon krijgen dan wel soo",
+    "minor": false
+   },
+   {
+    "first": "kond",
+    "second": "konde",
+    "before": "dan wel soo sulks niet",
+    "after": "erlangen bij hem aldaar te",
+    "minor": false
+   },
+   {
+    "first": "te blijven",
+    "second": "teblijven",
+    "before": "kond erlangen bij hem aldaar",
+    "after": "terwijl sonder hem niet durfde",
+    "minor": true
+   },
+   {
+    "first": "d",
+    "second": "de",
+    "before": "te vertrekken voer dan op",
+    "after": "midd soo als d vloed",
+    "minor": false
+   },
+   {
+    "first": "d",
+    "second": "de",
+    "before": "op d midd soo als",
+    "after": "vloed begon met den onderstuurman",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 58,
+  "words": 177,
+  "words2": 174,
+  "differing_words": 17,
+  "substantive_words": 15,
+  "diffs": [
+   {
+    "first": "d",
+    "second": "de",
+    "before": "De Jong na boven",
+    "after": "heer smart beloofde mij dat",
+    "minor": false
+   },
+   {
+    "first": "soud",
+    "second": "soude",
+    "before": "dat 2 daagen na mij",
+    "after": "wagten maar soo dan niet",
+    "minor": false
+   },
+   {
+    "first": "soud",
+    "second": "soude",
+    "before": "ook weeder naa booven toe",
+    "after": "sende en onder Zl gaan",
+    "minor": false
+   },
+   {
+    "first": "komend",
+    "second": "komende",
+    "before": "6 uuren boven op siriam",
+    "after": "verstonde dat sij den ambass",
+    "minor": false
+   },
+   {
+    "first": "hadd",
+    "second": "hadde",
+    "before": "van haar koning gekreegen vertoondt",
+    "after": "wij huurde dan ten eerste",
+    "minor": false
+   },
+   {
+    "first": "meed",
+    "second": "meede",
+    "before": "alsoo t vaartuijg daar wij",
+    "after": "aan landt waaren gekomen soo",
+    "minor": false
+   },
+   {
+    "first": "van d",
+    "second": "vande",
+    "before": "gearresteert terwijl t een vaartuijg",
+    "after": "heer smart waar en om",
+    "minor": false
+   },
+   {
+    "first": "te wagten",
+    "second": "tewagten",
+    "before": "geen verdre ongemak ken aff",
+    "after": "voeren nog dien selve avondt",
+    "minor": true
+   },
+   {
+    "first": "bestaand",
+    "second": "bestaande",
+    "before": "en sijn gevolg na boord",
+    "after": "in een priester en dienaar",
+    "minor": false
+   },
+   {
+    "first": "van d",
+    "second": "vande",
+    "before": "in een priester en dienaar",
+    "after": "Chin guleesen 3 mallebaaren die",
+    "minor": false
+   },
+   {
+    "first": "d",
+    "second": "de",
+    "before": "Chin guleesen 3 mallebaaren die",
+    "after": "ambass r voor sijn dienaar",
+    "minor": false
+   },
+   {
+    "first": "meed",
+    "second": "meede",
+    "before": "ambass r voor sijn dienaar",
+    "after": "nam en quaamen omtrent een",
+    "minor": false
+   },
+   {
+    "first": "aan boord",
+    "second": "aanboord 25",
+    "before": "en quaamen omtrent een uuren",
+    "after": "smorgens gingen met voorn schip",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 59,
+  "words": 165,
+  "words2": 165,
+  "differing_words": 16,
+  "substantive_words": 16,
+  "diffs": [
+   {
+    "first": "d",
+    "second": "de",
+    "before": "smorgens kreegen t landt van",
+    "after": "Cust Cormandel in t gesigt",
+    "minor": false
+   },
+   {
+    "first": "d",
+    "second": "de",
+    "before": "besuijden madras patnam vervielen en",
+    "after": "noordelijk wind doorwaijgen alsoo den",
+    "minor": false
+   },
+   {
+    "first": "doorwaijgen",
+    "second": "doorwaijden",
+    "before": "vervielen en d noordelijk wind",
+    "after": "alsoo den Eijge naar bevreest",
+    "minor": false
+   },
+   {
+    "first": "d",
+    "second": "de",
+    "before": "waar dat nog lang so",
+    "after": "moeten sukkelen eer op madras",
+    "minor": false
+   },
+   {
+    "first": "resolveerd",
+    "second": "resolveerde",
+    "before": "eer op madras kond koomen",
+    "after": "hij om met sijn schip",
+    "minor": false
+   },
+   {
+    "first": "portenovoses",
+    "second": "portenooves",
+    "before": "seleng naar land daar t",
+    "after": "opperhooft vonden den d heer",
+    "minor": false
+   },
+   {
+    "first": "vonden",
+    "second": "van",
+    "before": "land daar t portenovoses opperhooft",
+    "after": "den d heer steven vermont",
+    "minor": false
+   },
+   {
+    "first": "vraagd de",
+    "second": "vraagde d",
+    "before": "ambass r een huijs versorgden",
+    "after": "heer smart off t geld",
+    "minor": false
+   },
+   {
+    "first": "bediende",
+    "second": "bedienden",
+    "before": "niet voldaan kond werden wijl",
+    "after": "van onse E Comp hier",
+    "minor": false
+   },
+   {
+    "first": "boovengem opperhooft",
+    "second": "boovengen opperhoofd",
+    "before": "t selve benoodig waar t",
+    "after": "seijd daar eerst order van",
+    "minor": false
+   },
+   {
+    "first": "d regeering",
+    "second": "de reegering",
+    "before": "seijd daar eerst order van",
+    "after": "va nagapatnam moest koomen wa",
+    "minor": false
+   },
+   {
+    "first": "wa",
+    "second": "waa",
+    "before": "regeering va nagapatnam moest koomen",
+    "after": "op dien heer seijd dat",
+    "minor": false
+   },
+   {
+    "first": "uijtersten",
+    "second": "uijterste",
+    "before": "dat op morgen off ten",
+    "after": "overmorgen na m draspatnam moest",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 60,
+  "words": 163,
+  "words2": 163,
+  "differing_words": 7,
+  "substantive_words": 7,
+  "diffs": [
+   {
+    "first": "wild",
+    "second": "wilde",
+    "before": "moest vertrekken en t selve",
+    "after": "hebben vragend off dit tot",
+    "minor": false
+   },
+   {
+    "first": "vragend",
+    "second": "vragende",
+    "before": "en t selve wild hebben",
+    "after": "off dit tot dank waar",
+    "minor": false
+   },
+   {
+    "first": "d",
+    "second": "de",
+    "before": "dit tot dank waar voor",
+    "after": "dienst die hij voor d",
+    "minor": false
+   },
+   {
+    "first": "meergem",
+    "second": "meergen",
+    "before": "nam vertrok versogt ik aan",
+    "after": "opperh voor mij d stuurlieden",
+    "minor": false
+   },
+   {
+    "first": "seijlon",
+    "second": "Ceijlon",
+    "before": "moesten wagten op nagepatnam off",
+    "after": "quamen niets voorgeval len gaaven",
+    "minor": false
+   },
+   {
+    "first": "d",
+    "second": "de",
+    "before": "len gaaven d reecq van",
+    "after": "goederen die door den ambass",
+    "minor": false
+   },
+   {
+    "first": "peguse",
+    "second": "pegusen",
+    "before": "den ambass r aan den",
+    "after": "vorst waaren geschonken soo als",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 61,
+  "words": 177,
+  "words2": 179,
+  "differing_words": 7,
+  "substantive_words": 7,
+  "diffs": [
+   {
+    "first": "optenemen",
+    "second": "op te neemen",
+    "before": "reecq van d E Comp",
+    "after": "en een naam rolletje van",
+    "minor": false
+   },
+   {
+    "first": "mi",
+    "second": "mij",
+    "before": "heer steeven vermondt alsoo die",
+    "after": "d selven afeijsten gaaven dit",
+    "minor": false
+   },
+   {
+    "first": "seggend",
+    "second": "seggende",
+    "before": "wijl mij t selve afeijste",
+    "after": "t naar nagepatnam mo senden",
+    "minor": false
+   },
+   {
+    "first": "no",
+    "second": "noo",
+    "before": "arriveert alhier d Chaijloep t",
+    "after": "lott om den ambass r",
+    "minor": false
+   },
+   {
+    "first": "d",
+    "second": "de",
+    "before": "gaan sonder dat wij me",
+    "after": "gingen en ook bij hem",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 62,
+  "words": 98,
+  "words2": 101,
+  "differing_words": 14,
+  "substantive_words": 10,
+  "diffs": [
+   {
+    "first": "swooren",
+    "second": "swoorven",
+    "before": "soo lang gesukkelt en ge",
+    "after": "hadden s nagts om 11",
+    "minor": false
+   },
+   {
+    "first": "naboord",
+    "second": "na boord",
+    "before": "11 uuren voeren wij gesaamentlijk",
+    "after": "te wee ten den ambass",
+    "minor": true
+   },
+   {
+    "first": "Candiase",
+    "second": "Candiasz",
+    "before": "ten den ambass r een",
+    "after": "Priester en dienaar & drie",
+    "minor": false
+   },
+   {
+    "first": "&",
+    "second": "d",
+    "before": "een Candiase Priester en dienaar",
+    "after": "drie mallebaarse die naaren door",
+    "minor": false
+   },
+   {
+    "first": "mallebaarse",
+    "second": "mallebaarsz",
+    "before": "Priester en dienaar & drie",
+    "after": "die naaren door den ambass",
+    "minor": false
+   },
+   {
+    "first": "m",
+    "second": "in",
+    "before": "uijt Pegu meede genomen bleeven",
+    "after": "hier en wilde niet meede",
+    "minor": false
+   },
+   {
+    "first": "wilde",
+    "second": "wild",
+    "before": "genomen bleeven m hier en",
+    "after": "niet meede naar Seijlon gaan",
+    "minor": false
+   },
+   {
+    "first": "thuijs",
+    "second": "t huijs",
+    "before": "gaan wijl op madraspat nam",
+    "after": "hoorden arriveerde op Jaffenapatnam sijnde",
+    "minor": true
+   },
+   {
+    "first": "vanden boodem",
+    "second": "van den booden",
+    "before": "voorgevallen is sedert t verongelukken",
+    "after": "tot dat ter plaatse voorn",
+    "minor": false
+   },
+   {
+    "first": "plaatse",
+    "second": "plaatsen",
+    "before": "vanden boodem tot dat ter",
+    "after": "voorn gearri veert zijn Jaffenapatnam",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 63,
+  "words": 0,
+  "words2": 0,
+  "differing_words": 0,
+  "substantive_words": 0,
+  "diffs": []
+ },
+ {
+  "leaf": 64,
+  "words": 180,
+  "words2": 181,
+  "differing_words": 6,
+  "substantive_words": 6,
+  "diffs": [
+   {
+    "first": "Copia",
+    "second": "",
+    "before": "",
+    "after": "Notitie van Eenige Goederen door",
+    "minor": false
+   },
+   {
+    "first": "sijde",
+    "second": "seijde",
+    "before": "| 60 3 | bengaalse",
+    "after": "stoffen gestreept met bloemen |",
+    "minor": false
+   },
+   {
+    "first": "klijnen",
+    "second": "kleijnen",
+    "before": "56 5 | do do",
+    "after": "do wat fijner | 60",
+    "minor": false
+   },
+   {
+    "first": "klijn",
+    "second": "kleijn",
+    "before": "spiegel | 50 1 |",
+    "after": "botteltje sandel olij | 40",
+    "minor": false
+   },
+   {
+    "first": "",
+    "second": "|",
+    "before": "sandel olij | 40 Transportere",
+    "after": "ticals 536",
+    "minor": false
+   },
+   {
+    "first": "",
+    "second": "|",
+    "before": "olij | 40 Transportere ticals",
+    "after": "536",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 65,
+  "words": 114,
+  "words2": 118,
+  "differing_words": 5,
+  "substantive_words": 5,
+  "diffs": [
+   {
+    "first": "",
+    "second": "|",
+    "before": "P r Transport",
+    "after": "Ticals 536 aan d huur",
+    "minor": false
+   },
+   {
+    "first": "",
+    "second": "|",
+    "before": "P r Transport Ticals",
+    "after": "536 aan d huur van",
+    "minor": false
+   },
+   {
+    "first": "bovengem",
+    "second": "boovengen",
+    "before": "Cajuijt en vrije Combuijs op",
+    "after": "schip | 600 Somma Ticals",
+    "minor": false
+   },
+   {
+    "first": "",
+    "second": "|",
+    "before": "bovengem schip | 600 Somma",
+    "after": "Ticals 1200 de 3 ticals",
+    "minor": false
+   },
+   {
+    "first": "",
+    "second": "|",
+    "before": "schip | 600 Somma Ticals",
+    "after": "1200 de 3 ticals gereekent",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 66,
+  "words": 165,
+  "words2": 152,
+  "differing_words": 21,
+  "substantive_words": 17,
+  "diffs": [
+   {
+    "first": "Copia",
+    "second": "",
+    "before": "",
+    "after": "Naam Rolletje van de Geborgen",
+    "minor": false
+   },
+   {
+    "first": "|",
+    "second": "",
+    "before": "Judocus mattheijsz | van brussel",
+    "after": "timmerman Jan swaardvegen | Colbergen",
+    "minor": false
+   },
+   {
+    "first": "swaardvegen",
+    "second": "swaardveger",
+    "before": "van brussel | timmerman Jan",
+    "after": "| Colbergen | matroos Zijnde",
+    "minor": false
+   },
+   {
+    "first": "|",
+    "second": "",
+    "before": "timmerman Jan swaardvegen | Colbergen",
+    "after": "matroos Zijnde die tien daagen",
+    "minor": false
+   },
+   {
+    "first": "|",
+    "second": "",
+    "before": "van putten | van uitregt",
+    "after": "do benjamen gerlag | Dansick",
+    "minor": false
+   },
+   {
+    "first": "|",
+    "second": "",
+    "before": "do benjamen gerlag | Dansick",
+    "after": "do abel biesCamp | Leijden",
+    "minor": false
+   },
+   {
+    "first": "biesCamp",
+    "second": "bies Camp",
+    "before": "| Dansick | do abel",
+    "after": "| Leijden | do deese",
+    "minor": true
+   },
+   {
+    "first": "|",
+    "second": "",
+    "before": "do abel biesCamp | Leijden",
+    "after": "do deese boven staande 5",
+    "minor": false
+   },
+   {
+    "first": "deese",
+    "second": "dese",
+    "before": "biesCamp | Leijden | do",
+    "after": "boven staande 5 Persoonen bennen",
+    "minor": false
+   },
+   {
+    "first": "|",
+    "second": "",
+    "before": "Roelof govertsz | van bergen",
+    "after": "quartierm Jan van Campen |",
+    "minor": false
+   },
+   {
+    "first": "waijpick |",
+    "second": "waijsick",
+    "before": "quartierm Jan van Campen |",
+    "after": "matroos Jan Steen | deventer",
+    "minor": false
+   },
+   {
+    "first": "|",
+    "second": "",
+    "before": "matroos Jan Steen | deventer",
+    "after": "do dirck Cornelisz | nieuwerkerk",
+    "minor": false
+   },
+   {
+    "first": "|",
+    "second": "",
+    "before": "do dirck Cornelisz | nieuwerkerk",
+    "after": "do hermanus weijbeeck | amsterdam",
+    "minor": false
+   },
+   {
+    "first": "|",
+    "second": "",
+    "before": "do hermanus weijbeeck | amsterdam",
+    "after": "do Jan schravelaar | delft",
+    "minor": false
+   },
+   {
+    "first": "|",
+    "second": "",
+    "before": "do Jan schravelaar | delft",
+    "after": "do Johannes visschers | schoonouwen",
+    "minor": false
+   },
+   {
+    "first": "|",
+    "second": "",
+    "before": "do Johannes visschers | schoonouwen",
+    "after": "do deese bennen op den",
+    "minor": false
+   },
+   {
+    "first": "deese",
+    "second": "dese",
+    "before": "visschers | schoonouwen | do",
+    "after": "bennen op den 9 Januarij",
+    "minor": false
+   },
+   {
+    "first": "aangekomen de",
+    "second": "aangekomende",
+    "before": "den 9 feb 1742 hier",
+    "after": "volgende Persoonen",
+    "minor": true
+   }
+  ]
+ },
+ {
+  "leaf": 67,
+  "words": 56,
+  "words2": 51,
+  "differing_words": 7,
+  "substantive_words": 7,
+  "diffs": [
+   {
+    "first": "uitregt |",
+    "second": "utregt",
+    "before": "Cornelis van schaik | van",
+    "after": "gesaghebbe Pieter de Jong |",
+    "minor": false
+   },
+   {
+    "first": "| onderstierm",
+    "second": "onderstier",
+    "before": "Pieter de Jong | Rotterd",
+    "after": "marten muller | Luijk |",
+    "minor": false
+   },
+   {
+    "first": "|",
+    "second": "",
+    "before": "onderstierm marten muller | Luijk",
+    "after": "do barent fredrick ronsdorff |",
+    "minor": false
+   },
+   {
+    "first": "|",
+    "second": "",
+    "before": "barent fredrick ronsdorff | ridderhoede",
+    "after": "onderm Jan van Loenen |",
+    "minor": false
+   },
+   {
+    "first": "|",
+    "second": "",
+    "before": "Jan van Loenen | Colombo",
+    "after": "Jonge / onderstondt / teegenpatnam",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 68,
+  "words": 164,
+  "words2": 165,
+  "differing_words": 7,
+  "substantive_words": 7,
+  "diffs": [
+   {
+    "first": "ondergeschreevenen",
+    "second": "ondergeschreeven",
+    "before": "het aan gaat verklaren wij",
+    "after": "dat Capt n John hutton",
+    "minor": false
+   },
+   {
+    "first": "Commanderen",
+    "second": "Commandeeren",
+    "before": "wat schip het Zij te",
+    "after": "en daar meede te varen",
+    "minor": false
+   },
+   {
+    "first": "varen",
+    "second": "vaaren",
+    "before": "Commanderen en daar meede te",
+    "after": "waar men wil het ongeluk",
+    "minor": false
+   },
+   {
+    "first": "opgekomen",
+    "second": "overgekomen",
+    "before": "Zijn beleijd en geZag is",
+    "after": "is buijten Zijn schuld geschied",
+    "minor": false
+   },
+   {
+    "first": "174½",
+    "second": "174 1/2",
+    "before": "onderstond / Sijriam Januarij 10",
+    "after": "/ en / was getekend",
+    "minor": false
+   },
+   {
+    "first": "le",
+    "second": "l",
+    "before": "getekend Jona t Smart mich",
+    "after": "Collings en Jono fernandes",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 69,
+  "words": 39,
+  "words2": 40,
+  "differing_words": 2,
+  "substantive_words": 0,
+  "diffs": [
+   {
+    "first": "LeCamus",
+    "second": "Le Camus",
+    "before": "was Getekend / R s",
+    "after": "accordeert Clercq",
+    "minor": true
+   }
+  ]
+ }
+]

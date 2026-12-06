@@ -1,0 +1,72 @@
+[
+ {
+  "first": "Woensdag",
+  "second": "",
+  "correct": "Woensdag",
+  "verdict": "equivalent",
+  "note": "weekday/day number stands in the margin; held in date_ms"
+ },
+ {
+  "first": "wild",
+  "second": "wilde",
+  "correct": "wilde",
+  "verdict": "equivalent",
+  "note": "final stroke for e/en; written out in tx"
+ },
+ {
+  "first": "seijd",
+  "second": "seijde",
+  "correct": "seijde",
+  "verdict": "equivalent",
+  "note": "final stroke for e/en; written out in tx"
+ },
+ {
+  "first": "hadd",
+  "second": "hadde",
+  "correct": "hadde",
+  "verdict": "equivalent",
+  "note": "final stroke for e/en; written out in tx"
+ },
+ {
+  "first": "aa",
+  "second": "aan",
+  "correct": "aa[n]",
+  "verdict": "equivalent",
+  "note": "line end in the gutter; letters supplied in brackets in tx"
+ },
+ {
+  "first": "benoodig",
+  "second": "benoodigt",
+  "correct": "benoodig[t]",
+  "verdict": "equivalent",
+  "note": "line end in the gutter; letters supplied in brackets in tx"
+ },
+ {
+  "first": "klijnen",
+  "second": "kleijnen",
+  "correct": "klijnen",
+  "verdict": "first",
+  "note": "k (loop and bowl), short l, ij; same form as klijn on leaf 48 and klaar below"
+ },
+ {
+  "first": "onde",
+  "second": "onder",
+  "correct": "onde[r]",
+  "verdict": "equivalent",
+  "note": "line end in the gutter; letters supplied in brackets in tx"
+ },
+ {
+  "first": "",
+  "second": "ds",
+  "correct": "d[cut]",
+  "verdict": "neither",
+  "note": "one letter d and the start of another stroke before the gutter; no s visible"
+ },
+ {
+  "first": "teegenwoordigen",
+  "second": "teegenvoordigen",
+  "correct": "teegenwoordigen",
+  "verdict": "first",
+  "note": "w under a blot"
+ }
+]

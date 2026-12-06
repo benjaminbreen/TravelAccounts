@@ -1,0 +1,82 @@
+[
+ {
+  "first": "ver baastheijd",
+  "second": "ve baasthijd",
+  "correct": "v[er] baasthijd",
+  "verdict": "neither",
+  "note": "only v visible at the line end; b-a-a-s-t-h-ij-d without e"
+ },
+ {
+  "first": "geluij",
+  "second": "gelui",
+  "correct": "gelui[cut]",
+  "verdict": "second",
+  "note": "gelui then gutter"
+ },
+ {
+  "first": "geschreij",
+  "second": "geschrij",
+  "correct": "geschrij",
+  "verdict": "second"
+ },
+ {
+  "first": "Chingaleesen",
+  "second": "Chinguleesen",
+  "correct": "Chinguleesen",
+  "verdict": "second",
+  "note": "u with its stroke after g"
+ },
+ {
+  "first": "o",
+  "second": "ov",
+  "correct": "o[ver]",
+  "verdict": "equivalent",
+  "note": "line end in the gutter; only a difference in letters supplied"
+ },
+ {
+  "first": "blee",
+  "second": "bleef",
+  "correct": "blee[ff]",
+  "verdict": "equivalent",
+  "note": "line end in the gutter; only a difference in letters supplied"
+ },
+ {
+  "first": "ZZO do",
+  "second": "Z Z O edo",
+  "correct": "ZZO: Edo[g]",
+  "verdict": "second",
+  "note": "E written before do"
+ },
+ {
+  "first": "bramZ Coel",
+  "second": "bram Zl Coelt",
+  "correct": "bramZ: Coel[te]",
+  "verdict": "equivalent",
+  "note": "superscript after Z and gutter"
+ },
+ {
+  "first": "terde",
+  "second": "tende",
+  "correct": "terde",
+  "verdict": "first"
+ },
+ {
+  "first": "m",
+  "second": "vm",
+  "correct": "3[?]:m",
+  "verdict": "unreadable",
+  "note": "figure or v run together with the superscript m at the line start"
+ },
+ {
+  "first": "gissi",
+  "second": "giss",
+  "correct": "gissi[ng]",
+  "verdict": "first"
+ },
+ {
+  "first": "water",
+  "second": "waater",
+  "correct": "waater",
+  "verdict": "second"
+ }
+]

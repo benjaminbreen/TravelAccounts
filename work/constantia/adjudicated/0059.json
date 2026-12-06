@@ -1,0 +1,91 @@
+[
+ {
+  "first": "d",
+  "second": "de",
+  "correct": "de",
+  "verdict": "equivalent",
+  "note": "final flourish written out"
+ },
+ {
+  "first": "d",
+  "second": "de",
+  "correct": "de",
+  "verdict": "equivalent",
+  "note": "final flourish written out"
+ },
+ {
+  "first": "doorwaijgen",
+  "second": "doorwaijden",
+  "correct": "doorwaijgen",
+  "verdict": "first",
+  "note": "g with descender"
+ },
+ {
+  "first": "d",
+  "second": "de",
+  "correct": "de",
+  "verdict": "equivalent",
+  "note": "final flourish written out"
+ },
+ {
+  "first": "resolveerd",
+  "second": "resolveerde",
+  "correct": "resolveerde",
+  "verdict": "equivalent",
+  "note": "final flourish written out"
+ },
+ {
+  "first": "portenovoses",
+  "second": "portenooves",
+  "correct": "portenooves",
+  "verdict": "second"
+ },
+ {
+  "first": "vonden",
+  "second": "van",
+  "correct": "van",
+  "verdict": "second",
+  "note": "'van' at the line end, 'den' on the next line; no 'vonden'"
+ },
+ {
+  "first": "vraagd de",
+  "second": "vraagde d",
+  "correct": "vraagde de",
+  "verdict": "first",
+  "note": "vraagd with final flourish, then 'de heer' written out; first reading with the flourish expanded"
+ },
+ {
+  "first": "bediende",
+  "second": "bedienden",
+  "correct": "bedienden",
+  "verdict": "second"
+ },
+ {
+  "first": "boovengem opperhooft",
+  "second": "boovengen opperhoofd",
+  "correct": "boovengen: opperhoofd",
+  "verdict": "second",
+  "note": "n with bar over it; final d"
+ },
+ {
+  "first": "d regeering",
+  "second": "de reegering",
+  "correct": "de reegering",
+  "verdict": "second",
+  "note": "reegering; d' is the flourish form"
+ },
+ {
+  "first": "wa",
+  "second": "waa",
+  "correct": "wa[ar]",
+  "verdict": "equivalent",
+  "note": "line end lost in gutter; letters supplied"
+ },
+ {
+  "first": "uijtersten",
+  "second": "uijterste",
+  "correct": "uijterste",
+  "verdict": "second",
+  "note": "no final n"
+ }
+]

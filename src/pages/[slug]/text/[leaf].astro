@@ -1,6 +1,6 @@
 ---
 import Base from "../../../layouts/Base.astro";
-import { slugs, meta, leaves, entities, fmtDate, pad, typeLabel, imageUrl, thumbUrl, READING, unit } from "../../../lib/texts";
+import { slugs, meta, leaves, entities, fmtDate, pad, typeLabel, imageUrl, pageUrl, thumbUrl, READING, unit } from "../../../lib/texts";
 export function getStaticPaths() {
   return slugs().flatMap((slug) => leaves(slug).map((l) => ({ params: { slug, leaf: String(l.leaf) } })));
 }
@@ -17,7 +17,7 @@ const notes = ids.map((id) => E.get(id)!).filter(Boolean);
 const order = ["person", "people", "ship", "place", "word", "goods"];
 notes.sort((a, b) => order.indexOf(a.type) - order.indexOf(b.type));
 const range = l.first ? (l.last && l.last !== l.first ? `${fmtDate(l.first)} – ${fmtDate(l.last)}` : fmtDate(l.first)) : "";
-const src = m.source.pageUrl.replace("{leaf}", String(n));
+const src = pageUrl(m, n);
 const vocab = (l as any).vocab as { id: string; title: string; href: string; rows: any[] }[] | undefined;
 const hasEn = l.entries.some((e) => e.html_en);
 const U = unit(m);

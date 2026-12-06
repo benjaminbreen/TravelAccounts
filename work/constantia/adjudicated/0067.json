@@ -1,0 +1,37 @@
+[
+ {
+  "first": "uitregt |",
+  "second": "utregt",
+  "correct": "uitregt",
+  "verdict": "first",
+  "note": "three minims before t, stroke over the u"
+ },
+ {
+  "first": "| onderstierm",
+  "second": "onderstier",
+  "correct": "onderstierm[an]",
+  "verdict": "first",
+  "note": "start of m visible at the gutter"
+ },
+ {
+  "first": "|",
+  "second": "",
+  "correct": "",
+  "verdict": "equivalent",
+  "note": "column bar"
+ },
+ {
+  "first": "|",
+  "second": "",
+  "correct": "",
+  "verdict": "equivalent",
+  "note": "column bar"
+ },
+ {
+  "first": "|",
+  "second": "",
+  "correct": "",
+  "verdict": "equivalent",
+  "note": "column bar"
+ }
+]

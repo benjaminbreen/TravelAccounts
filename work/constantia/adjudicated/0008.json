@@ -1,0 +1,20 @@
+[
+ {
+  "first": "gelegentheijd",
+  "second": "gelegenthijd",
+  "correct": "gelegenthijd",
+  "verdict": "second"
+ },
+ {
+  "first": "also",
+  "second": "als",
+  "correct": "also",
+  "verdict": "first"
+ },
+ {
+  "first": "vlodt",
+  "second": "vlot",
+  "correct": "vlodt",
+  "verdict": "first"
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "first": "magt",
+  "second": "mag",
+  "correct": "mag[t]",
+  "verdict": "equivalent",
+  "note": "line end lost in the gutter; letters supplied in brackets"
+ },
+ {
+  "first": "hadde",
+  "second": "hadd",
+  "correct": "hadde",
+  "verdict": "equivalent",
+  "note": "final stroke at the gutter written out"
+ },
+ {
+  "first": "d Loots",
+  "second": "de Loos",
+  "correct": "de Loos",
+  "verdict": "second",
+  "note": "Loos without t; d' written out"
+ },
+ {
+  "first": "d",
+  "second": "de",
+  "correct": "de",
+  "verdict": "equivalent",
+  "note": "final stroke of d' written out as de (edition convention)"
+ },
+ {
+  "first": "d",
+  "second": "de",
+  "correct": "de",
+  "verdict": "equivalent",
+  "note": "final stroke of d' written out as de (edition convention)"
+ },
+ {
+  "first": "rivierje",
+  "second": "riviertje",
+  "correct": "riviertje",
+  "verdict": "second",
+  "note": "t is written"
+ },
+ {
+  "first": "d",
+  "second": "de",
+  "correct": "de",
+  "verdict": "equivalent",
+  "note": "final stroke of d' written out as de (edition convention)"
+ },
+ {
+  "first": "d",
+  "second": "de",
+  "correct": "de",
+  "verdict": "equivalent",
+  "note": "final stroke of d' written out as de (edition convention)"
+ },
+ {
+  "first": "linge",
+  "second": "lings",
+  "correct": "lingen",
+  "verdict": "neither",
+  "note": "ends in the -en abbreviation sign, as in lansen, bragten on this page"
+ },
+ {
+  "first": "d",
+  "second": "de",
+  "correct": "de",
+  "verdict": "equivalent",
+  "note": "final stroke of d' written out as de (edition convention)"
+ }
+]

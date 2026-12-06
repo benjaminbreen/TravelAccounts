@@ -1,0 +1,23 @@
+{
+  "leaf": 65,
+  "kind": "accounts",
+  "running_head": "",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "",
+      "date_iso": null,
+      "place_ms": "",
+      "text": "p:r Transport | Ticals | 536.\naan d' huur van 't vaartuijg voor de reijse\nnaar pegu en terug | 12-\naan Coelijs loon en roeijers | 10-\naan de tolk op pegu | 18-\naan de mondt kost voor den gesant en\nsijn gevolg, op de reijse na madraspat\"\n\"nam met 't schip brax bournberrij | 24-\naan d' huur van de Cajuijt en vrije\nCombuijs op boovengen: schip | 600.\nSomma | Ticals | 1200.\nde 3. ticals gereekent 1 pagood be\"\n\"dragt pagooden 400."
+    },
+    {
+      "continued": false,
+      "date_ms": "actum siriam den 21: Januarij 174[2]",
+      "date_iso": "1742-01-21",
+      "place_ms": "",
+      "text": "onderstont ons bekent\nactum siriam den 21: Januarij 174[2]\n/:was getekend:/ C:s V:n schaik P:r de Jong\nMarten muller en B: F: Ronsdorff\nAccordeert\n[signature with flourishes, illegible] Clercq[?]"
+    }
+  ],
+  "uncertain": "The last digit of the year is lost in the gutter. Day read as 21 (the second digit could be 4). Ship name here 'brax bournberrij' (x doubtful). Signatories read letter by letter: 'P:r de Jong', 'Marten muller', 'B: F: Ronsdorff'. Attesting signature illegible, same hand as on leaf 62. The column adds to 1200 as read.",
+  "summary": "End of the account: boat hire to Pegu, coolies and rowers, the interpreter, provisions and the hire of the cabin on the ship to Madras, total 1200 ticals or 400 pagodas; dated Syriam January 1742 and signed by Van Schaik, De Jong, Muller and Ronsdorff."
+}

@@ -1,0 +1,77 @@
+[
+ {
+  "first": "te koopen terwyl",
+  "second": "tekoopen terwijl",
+  "correct": "te koopen terwyl",
+  "verdict": "first",
+  "note": "y without dots; word division is a convention"
+ },
+ {
+  "first": "briefje",
+  "second": "brieffje",
+  "correct": "briefje",
+  "verdict": "first"
+ },
+ {
+  "first": "hij",
+  "second": "sij",
+  "correct": "sij",
+  "verdict": "second"
+ },
+ {
+  "first": "d",
+  "second": "de",
+  "correct": "de",
+  "verdict": "equivalent",
+  "note": "d with final flourish, written out de"
+ },
+ {
+  "first": "leijdens",
+  "second": "heijdense",
+  "correct": "heijdense",
+  "verdict": "second",
+  "note": "first letter is the h of this hand; final e flourish"
+ },
+ {
+  "first": "Zijnde",
+  "second": "sijnde",
+  "correct": "Zijnde",
+  "verdict": "first",
+  "note": "capital Z form"
+ },
+ {
+  "first": "gelargeert 13",
+  "second": "gelarrigeert",
+  "correct": "gelarrigeert",
+  "verdict": "second",
+  "note": "the 13 that follows opens the next entry and is its day number, which first reader kept in the text"
+ },
+ {
+  "first": "alles veijl",
+  "second": "alle vlijt",
+  "correct": "alle veijt",
+  "verdict": "neither",
+  "note": "alle with final flourish; then v, a small letter (e), ij, t; vlijt may be meant"
+ },
+ {
+  "first": "eens te",
+  "second": "eerste",
+  "correct": "eens te",
+  "verdict": "first",
+  "note": "third letter has two minims (n); written joined"
+ },
+ {
+  "first": "gelargeert te werden",
+  "second": "gelarrigeert tewerden",
+  "correct": "gelarrigeert te werden",
+  "verdict": "second",
+  "note": "word division is a convention"
+ },
+ {
+  "first": "zijn",
+  "second": "sijn",
+  "correct": "Zijn",
+  "verdict": "neither",
+  "note": "capital Z form as in Zijnde above"
+ }
+]

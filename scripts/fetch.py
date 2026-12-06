@@ -1,7 +1,8 @@
 """Fetch the page images of one account and prepare them for reading.
 
 Reads   texts/<slug>/meta.json   "leaves" and "source.image", a URL template with {leaf} (0-based page
-                                 number), {leaf4} (the same, four digits), {page6} (1-based, six digits) and {w} (width in pixels)
+                                 number), {leaf4} (the same, four digits), {page6} (1-based, six digits), {id} (the entry for the leaf in "source.ids", for
+                                 libraries that give each page its own identifier) and {w} (width in pixels)
 Writes  work/<slug>/img/NNNN.jpg         full pages, 1800 px wide (not committed)
         work/<slug>/half/NNNNa.jpg, b    overlapping top and bottom halves for transcription (not committed)
         public/scans/<slug>/NNNN-t.webp  thumbnails, 360 px wide (committed; the site loads full pages
@@ -27,7 +28,7 @@ for n in range(first, last + 1):
     name = f"{n:04d}"
     full = os.path.join(dirs["img"], name + ".jpg")
     if not os.path.exists(full):
-        url = tpl.replace("{page6}", f"{n + 1:06d}").replace("{leaf4}", name).replace("{leaf}", str(n)).replace("{w}", "1800")
+        url = tpl.replace("{id}", (meta["source"].get("ids") or [""] * (n + 1))[n]).replace("{page6}", f"{n + 1:06d}").replace("{leaf4}", name).replace("{leaf}", str(n)).replace("{w}", "1800")
         req = urllib.request.Request(url, headers={"User-Agent": "travel-accounts-edition/0.1"})
         for attempt in range(4):
             try:

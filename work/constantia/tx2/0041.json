@@ -1,0 +1,30 @@
+{
+  "leaf": 41,
+  "kind": "journal",
+  "running_head": "",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "",
+      "date_iso": null,
+      "place_ms": "",
+      "text": "natjen die hier waaren hem wilde verraa[den]\nen meester van dit landt maaken:"
+    },
+    {
+      "continued": false,
+      "date_ms": "Sondag: 26:",
+      "date_iso": "1741-11-26",
+      "place_ms": "",
+      "text": "quam den dienaar van bovengem: heer sm[art]\ndie met den brieff naar den koning had [ge]\"\n\"weest hier weder terug, Edog met d' tijdin[g]\ndat voorn: vorst tot nog toe geen, Consent\nwilde verleenen aan d' Candianen om\nvertrekken, d'heer smart wierdt nu self[s]\nook bij den koning op pegu ontbooden, o[m]\nvan alles saaken mondeling met dien vo[rst]\ntespreeken terwijl hij door quaade mens[en]\nonderrigt waar, dat dien heer aanleij\"\n\"ding soude hebben gegeven aan d' vreem[de]\nnatien om dit landt met geweldt te\nvermeesteren, sijnde dit dan weer een\nswaarigheijd op nieuws, daar quam ook\ndien selfde dato een ambass:r van pegu\nop siriam, met 600 gewapende solda\"\nten, bij hem, om meergem: heer smar[t]\nna pegu tegeleijden, dan wel 't sij med\noff teegen, sijn sin aldaar tebrengen."
+    },
+    {
+      "continued": false,
+      "date_ms": "Maandag. 27:",
+      "date_iso": "1741-11-27",
+      "place_ms": "",
+      "text": "vertrok van hier naar bengaa\"\n\"len een Englisch schip sondt met 't selv[e]\neen brieff mede aan d' Regering aldaar\nverstonde[?] ook dat met 't selfde schip, wa[ren]\nvertrokken 4[?]. van mij bij hebbende volk\nals namentlijk.\nJudocus matthijsz: timmerman van brusse[l]\nJan swaardweger . . van Colbergen matroo[s]\nJacob van Putten . . \" uitregt do\n[catchword] Benjamin"
+    }
+  ],
+  "uncertain": "Right-hand line ends are lost in the gutter; bracketed letters are not visible. 'verstonde' could be 'versonde'. Names: 'Judocus' (J, u, d, o, c, u, s); 'matthijsz:' ends in a flourish read as sz; 'swaardweger' (s, w, a, a, r, d, w, e, g, e, r); 'Colbergen'; 'Putten' (first letter P); 'uitregt'. The number of men who left is read as 4., but the figure could be 5 (five names follow, two of them on the next leaf).",
+  "summary": "26 November 1741: Smart's servant returns from Pegu with the king's refusal to let the Candians leave; Smart himself is summoned and an ambassador arrives at Siriam with 600 armed soldiers to escort him. 27 November: an English ship leaves for Bengal with a letter; several of the writer's men go in her, named Judocus Matthijsz, Jan Swaardweger, Jacob van Putten (and Benjamin, next leaf)."
+}

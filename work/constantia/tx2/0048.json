@@ -1,0 +1,30 @@
+{
+  "leaf": 48,
+  "kind": "journal",
+  "running_head": "1446",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "",
+      "date_iso": null,
+      "place_ms": "",
+      "text": "1 ps: verkeijker\n1 „ vat kruijt weegende 150 ponden,\n1 „ klijn bottelje sandel olij\n1 „ spiegel,\nbedraagen tesaamen 536. ticals off 178 2/3 pag:\nd' 3. ticals gereekent tegen een pagood,"
+    },
+    {
+      "continued": false,
+      "date_ms": "Vrijdag: 29, 30, en 31. December Maandag: Primo Januarij 1742. Dinsdag 2, 3, 4, 5, 6, 7. en 8.",
+      "date_iso": "1741-12-29",
+      "place_ms": "",
+      "text": "29, 30, en 31. December\nPrimo Januarij 1742. Dinsdag 2, 3, 4, 5, 6,\n7. en 8. alle dese daagen niets ons Raa\"\nkende voorgevallen, bequamen ook geen\ntijding van den ambass:"
+    },
+    {
+      "continued": false,
+      "date_ms": "Dinsdag. 9.",
+      "date_iso": "1742-01-09",
+      "place_ms": "",
+      "text": "9. vertrok van hier een Englisch schip,\nna madras, soo dat nu hier geen schip\nmeer bleeff als dat van den resident en\n't meergem: moorse schip en 2, een mas\"\n\"ten Chaijloepen[?], met booven genoemde\nschip waaren weggegaan 7. van mijn bij\nhebbende volk, als namentlijk:\nRoeloff govertse van bergen . quartierm:\nJan van Campen . „ Waspiek matroos\nJan steen . . . . „ deventer, do\ndirck Cornelisz: . . „ nieuwerkerk do\nhermanus weijbeeck „ amsterdam do\nJan schravelaar . . „ Delft do\nJohannes visscher „ schoonouwen do\ndog off deselve van intentje waaren\nom weder, bij onse E: Comp: tegaan\noff bij die natje teblijven, waar ons\nonbekendt soo dat der nu niemand\n[catchword] van"
+    }
+  ],
+  "uncertain": "The three weekday words Vrijdag, Maandag, Dinsdag stand in the margin against a run of dates 29 December to 8 January; taken as one entry. 'Chaijloepen' could be 'Chialoepen'. 'ps:' at the head of the list is an abbreviation with superscript letter, read as ps. 'Waspiek', 'weijbeeck', 'schravelaar', 'schoonouwen' read letter by letter but small.",
+  "summary": "End of a list of goods valued at 536 ticals; nothing happens 29 December to 8 January; on 9 January 1742 an English ship leaves for Madras taking seven named men of the crew."
+}

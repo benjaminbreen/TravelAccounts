@@ -1,0 +1,49 @@
+{
+  "leaf": 59,
+  "kind": "journal",
+  "running_head": "",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "",
+      "date_iso": "1742-01-25",
+      "place_ms": "",
+      "text": "tot dus verre al die ongemakken te\nbooven waaren gekomen",
+      "translation": "[we] had thus far got over all those troubles."
+    },
+    {
+      "continued": false,
+      "date_ms": "Woensdag den 7. feb: 1742.",
+      "date_iso": "1742-02-07",
+      "place_ms": "",
+      "text": "smorgens kreegen 't\nlandt van de Cust Cormandel in 't\ngesigt, en terwijl besuijden madras\npatnam vervielen, en de noordelijk[e]\nwind doorwaijgen, alsoo den Eijge\"\n\"naar bevreest waar, dat nog lang so[u]\"\n\"de moeten sukkelen, eer op madras\nkond koomen resolveerde hij om met\nsijn schip naa 't fort St: davidt te gaa[n]",
+      "translation": "In the morning [we] got the land of the Coast of Cormandel in sight, and since [we] fell to the south of Madraspatnam and the northerly winds kept blowing, [and] as the owner was afraid that [he] would still have to struggle for a long time before [he] could get to Madras, he resolved to go with his ship to Fort St. Davidt."
+    },
+    {
+      "continued": false,
+      "date_ms": "Vrijdag: 9.",
+      "date_iso": "1742-02-09",
+      "place_ms": "",
+      "text": "quamen ter plaatsen voorn: en\nvoeren met een seleng naar land\ndaar 't portenooves opperhooft van\nden d'heer steven vermont die\nden ambass:r een huijs versorgden:",
+      "translation": "[We] came to the aforesaid place and went ashore in a seleng, where [we found?] the chief of Portenovo, Mr Steven Vermont, who provided the ambassador with a house."
+    },
+    {
+      "continued": false,
+      "date_ms": "Saturdag: 10.",
+      "date_iso": "1742-02-10",
+      "place_ms": "",
+      "text": "vraagde de heer smart off 't geld\nnu niet voldaan kond werden\nwijl bedienden van onse E: Comp:\nhier waaren: alsoo 't selve benoodig[t]\nwaar 't boovengen: opperhoofd, seijd\ndaar eerst order van de reegering va[n]\nnagapatnam moest koomen: wa[ar]\nop dien heer seijd dat op morgen\noff ten uijterste overmorgen, na m[a]\"\n\"draspatnam moest vertrekken\nen daar niet naa wagten kon",
+      "translation": "Mr Smart asked whether the money could not now be paid, since servants of our Honourable Company were here, as [he] had need of it. The above-mentioned chief said that an order for it must first come from the government of Nagapatnam; whereupon that gentleman said that tomorrow, or at the latest the day after tomorrow, [he] had to leave for Madraspatnam and could not wait for that."
+    },
+    {
+      "continued": false,
+      "date_ms": "Sondag: 11. en Maandag: 12.",
+      "date_iso": "1742-02-11",
+      "place_ms": "",
+      "text": "was d'heer\nsmart, nog even sterk om 't geldt aan\n[catchword] en",
+      "translation": "Mr Smart was still just as insistent about the money [pressing?]"
+    }
+  ],
+  "uncertain": "Right-hand line ends are lost in the gutter; bracketed letters are supplied. 'van / den d'heer': the page has 'van' at the line end and 'den' on the next line; a verb such as 'vonden' (found) seems to be wanting. 'seleng' (a kind of boat) letter by letter, the first letter could be 's' or 'f'. 'doorwaijgen' as written. The last entry breaks off at the page end ('aan' / catchword 'en').",
+  "summary": "On 7 February 1742 the Coromandel coast is sighted; having fallen south of Madras with northerly winds, the owner takes the ship to Fort St David. On the 9th they land and meet Steven Vermont, the Company's chief of Porto Novo, who finds the ambassador a house. On the 10th-12th Mr Smart presses for payment of the money; Vermont says an order must first come from the government at Nagapatnam."
+}

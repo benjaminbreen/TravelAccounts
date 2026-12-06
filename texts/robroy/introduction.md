@@ -20,6 +20,8 @@ The Association's catalogue names two possible keepers, "Sturgis, James S.; Brya
 
 William Bryant of Springfield, Massachusetts, fits on every point. A Springfield history of 1893 says he was born there on 25 December 1798 and that "In August, 1821, he sailed from Boston for a voyage to the East Indies, and afterwards made several voyages as master"; he left the sea in 1833, kept a grocery in Springfield, was a director of the Chicopee Bank, married Emily Bliss in December 1830 and died on 22 August 1857.[^chapin] The Rob Roy sailed from Boston on 16 August 1821. The one-day difference in the birthday is unexplained.
 
+An outside witness places him on the voyage. Charles Hammatt, the owners' agent at Honolulu, wrote in his journal for 14 December 1824: "Sailed Ship Mentor, Newell, for Canton. Bryant & Hunnewell passengers."[^hammatt]
+
 He was a younger brother of John Bryant (1780–1865), partner with William Sturgis in Bryant & Sturgis, the Boston house that owned the Rob Roy. Both were sons of Captain John Bryant of the Springfield Armory and Hannah Mason.[^mhs] A 2018 auction catalogue calls him the owner's son; that is a mistake.[^sothebys]
 
 Nothing found states his post on board. He was 22 and on his first voyage. He kept the log, took observations, counted furs and delivered trade goods, and on 7 March 1823 he went aboard the Mentor to take an account of her furs. He was not one of the brig's two mates, whom he names. Clerk, or assistant to the captain in the trade, is the likeliest description. He quarrelled with Captain Cross more than once, and at Honolulu on 15 December 1824 he left the brig for good, writing that "for particular reasons" he must omit the principal occurrences of the day.
@@ -70,7 +72,7 @@ At Honolulu the journal records the dinner with Liholiho and the vessels in port
 
 ## The vocabulary
 
-Leaves 68 to 72 hold three word lists: 253 entries in the trade language of the coast, which is largely Haida, 105 in Tlingit under the heading "Tumgarse", and 77 in the language of "Newettee". They are edited, with identifications of the words, in [Wordes of Their Language](https://wordsoftheirlanguage.vercel.app/t/robroy_haida), and are shown here [in the order of the manuscript](/robroy/vocabulary).
+Leaves 68 to 72 hold three word lists: 253 entries in the trade language of the coast, which is largely Haida, 105 in Tlingit, and 77 in the language of "Newettee". They are edited, with identifications of the words, in [Wordes of Their Language](https://wordsoftheirlanguage.vercel.app/t/robroy_haida), and are shown here [in the order of the manuscript](/robroy/vocabulary).
 
 In 1836 the American Antiquarian Society printed a note saying that its publishing committee had consulted "the manuscript journal of Capt. William Bryant, now of Springfield, Massachusetts, kept on that coast during the years 1820-7, embracing vocabularies of several dialects", sent through George Bancroft, and Albert Gallatin used Bryant's words in his comparative tables.[^gallatin] The note says that Bryant "enumerates twenty tribes" in four divisions by language, and names them.
 

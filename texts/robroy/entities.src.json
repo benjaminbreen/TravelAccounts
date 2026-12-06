@@ -1,5 +1,2444 @@
 [
  {
+  "id": "wm-bryant",
+  "type": "person",
+  "name": "William Bryant",
+  "forms": [
+   "Wm Bryant",
+   "D M & W Bryant",
+   "Bryant blood"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The writer of the journal. “Wm Bryant 1821” stands on the title page, with “D M & W Bryant”, perhaps himself and two relatives; he says “the Bryant blood is in me”. Hammatt at Honolulu recorded “Bryant & Hunnewell passengers” when the Mentor sailed for Canton on 14 December 1824. Mary Malloy identified the author as William Bryant.",
+  "sources": [
+   "Hammatt, <i>Ships, Furs, and Sandalwood: A Yankee Trader in Hawai‘i, 1823–1825</i>, ed. Wagner-Wright (1999)",
+   "Berman, ‘Relating Deep Genealogies, Traditional History, and Early Documentary Records in Southeast Alaska’, in <i>Sharing Our Knowledge: The Tlingit and Their Coastal Neighbors</i> (2015)"
+  ],
+  "checked": true
+ },
+ {
+  "id": "bryant-and-sturgis",
+  "type": "person",
+  "name": "Bryant & Sturgis",
+  "forms": [
+   "Bryant & Sturgis",
+   "B & S"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Boston house of John Bryant and William Sturgis, partners from 1811; owners of the Rob Roy, Mentor and Lascar. Written among the title-page jottings; “B & S” in the note on letters brought by the Volunteer in July 1824.",
+  "sources": [
+   "Morison, ‘Boston Traders in Hawaiian Islands, 1789–1823’, <i>Washington Historical Quarterly</i> 12 (1921)"
+  ],
+  "checked": true
+ },
+ {
+  "id": "boardman-pope",
+  "type": "person",
+  "name": "Boardman & Pope",
+  "forms": [
+   "B & P"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Boston house in the Northwest Coast and Hawaiian trade, owners of the Volunteer. The initials stand beside “B & S” in the note on letters received by the Volunteer at Skidegate, July 1824, when the Rob Roy's orders were countermanded; Hammatt at Honolulu also heard of a contract between the two houses.",
+  "sources": [
+   "Morison, ‘Boston Traders in Hawaiian Islands, 1789–1823’, <i>Washington Historical Quarterly</i> 12 (1921)",
+   "Hammatt, <i>Ships, Furs, and Sandalwood: A Yankee Trader in Hawai‘i, 1823–1825</i>, ed. Wagner-Wright (1999)",
+   "Gibson, <i>Otter Skins, Boston Ships, and China Goods</i> (1992)"
+  ],
+  "checked": true
+ },
+ {
+  "id": "capt-sturgis",
+  "type": "person",
+  "name": "William Sturgis",
+  "forms": [
+   "Capt Sturgis"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Neacoot comes on board drunk wearing “Capt Sturgis Hussar suit”. William Sturgis (1782–1863) traded on the coast as mate and master from 1798 and was afterwards senior partner in Bryant & Sturgis, the Rob Roy's owners.",
+  "sources": [
+   "Morison, ‘Boston Traders in Hawaiian Islands, 1789–1823’, <i>Washington Historical Quarterly</i> 12 (1921)"
+  ],
+  "checked": true
+ },
+ {
+  "id": "sturgis-canton",
+  "type": "person",
+  "name": "James Perkins Sturgis",
+  "forms": [
+   "Jas P Sturgis of Canton",
+   "Jas P Sturgis",
+   "Jas Sturgis",
+   "Mr Sturgis"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Merchant at Canton and Macao (1791–1851), head of James P. Sturgis & Co., to whom Bryant & Sturgis consigned their furs and sandalwood. His name is written twice on the title page. The captain and the writer visit his “Elegant house” at Macao, and his letter sends the Mentor up the river. Later United States vice-consul at Macao.",
+  "sources": [
+   "Morison, ‘Boston Traders in Hawaiian Islands, 1789–1823’, <i>Washington Historical Quarterly</i> 12 (1921)",
+   "<i>George Chinnery (1774–1852) and Other Artists of the Chinese Scene</i> (Peabody Museum of Salem, 1967)"
+  ],
+  "checked": true
+ },
+ {
+  "id": "loring",
+  "type": "person",
+  "name": "Benjamin Loring",
+  "forms": [
+   "BENJ. LORING"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Boston stationer, 50 State Street, whose printed label is inside the front cover of the journal. The writer has added in ink “sells miserable paper”.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "baker-sargeant",
+  "type": "person",
+  "name": "Baker & Sargeant",
+  "forms": [
+   "Baker & Sargeant"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Owners of the brig Pearl, of Central Wharf, Boston. The writer thinks they will not fit out another North West vessel if Stephens stays in their employ. Not identified.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "tinker-and-reed",
+  "type": "person",
+  "name": "Tinker & Reed",
+  "forms": [
+   "Tinker & Reed",
+   "Lasskett"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Written among the title-page jottings after a struck-out word read “Lasskett”, which may be a separate name. Not identified.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "nelson",
+  "type": "person",
+  "name": "Nelson",
+  "forms": [
+   "Nelson"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "A name among the title-page jottings. Not identified.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "putnon",
+  "type": "person",
+  "name": "Putnon",
+  "forms": [
+   "Putnon"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "In “Scot Scotts Putnon” among the title-page jottings; perhaps Putnam. Not identified.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "cosen-tom",
+  "type": "person",
+  "name": "Cosen Tom",
+  "forms": [
+   "Tom"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Written beside a sketch of a man's head on the title page; perhaps “Cousin Tom”. Not identified.",
+  "sources": [],
+  "checked": false,
+  "leaves": [
+   [
+    2,
+    2
+   ]
+  ]
+ },
+ {
+  "id": "kate-s",
+  "type": "person",
+  "name": "Kate S",
+  "forms": [
+   "Kate"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Written under a love quatrain; the reading is doubtful. Not identified.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "mrs-b",
+  "type": "person",
+  "name": "Mrs B—",
+  "forms": [
+   "Mrs B—"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "A woman at home. On 28 October 1822 the writer dreams that he is at home and sees her very sick. Perhaps Mrs Bryant, his mother. Not identified.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "conant",
+  "type": "person",
+  "name": "Conant",
+  "forms": [
+   "Conant",
+   "Mr Conant"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "“Wm G Conant” is among the title-page pen trials. Clark reported in December 1822 that Mr Conant was to leave the Islands in the Houqua on account of a legal difficulty. He was agent for Bryant & Sturgis at Honolulu; in 1821 the missionaries sent a letter to the chief Skittegates by him in the Lascar because he knew the Kaigani language.",
+  "sources": [
+   "Hammatt, <i>Ships, Furs, and Sandalwood: A Yankee Trader in Hawai‘i, 1823–1825</i>, ed. Wagner-Wright (1999)",
+   "Green, <i>Journal of a Tour on the North West Coast of America in the Year 1829</i> (1915), https://open.library.ubc.ca/collections/bcbooks/items/1.0222597"
+  ],
+  "checked": true
+ },
+ {
+  "id": "cross",
+  "type": "person",
+  "name": "Daniel Cross",
+  "forms": [
+   "Daniel Cross",
+   "Capt Cross",
+   "Capts C-"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Master of the brig Rob Roy for Bryant & Sturgis, usually “the Capt” or “the old man”. He quarrels with the writer over a keg of powder and falls out with Clark over the division of skins. Cross was of Beverly; he brought the Rob Roy home in 1827 and gave Northwest Coast masks to the East India Marine Society at Salem. Hammatt called him “an old fudge”.",
+  "sources": [
+   "Macnair, Joseph and Grenville, <i>Down from the Shimmering Sky: Masks of the Northwest Coast</i> (1998)",
+   "Hammatt, <i>Ships, Furs, and Sandalwood: A Yankee Trader in Hawai‘i, 1823–1825</i>, ed. Wagner-Wright (1999)",
+   "Gibson, <i>Otter Skins, Boston Ships, and China Goods</i> (1992)"
+  ],
+  "checked": true
+ },
+ {
+  "id": "dier",
+  "type": "person",
+  "name": "Thomas Dier",
+  "forms": [
+   "Thomas Dier",
+   "Dier"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "First officer of the Rob Roy, named on the title page and in a flourish as “Dier Mate”. He is probably the first officer struck by the sailor Rodman at Nass in 1822 and the one knocked overboard by the spencer sheet block in 1824. Not identified.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "lampher",
+  "type": "person",
+  "name": "Lampher",
+  "forms": [
+   "Lampher",
+   "Lamphier"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Second mate of the Rob Roy. He reports the brig adrift at North Island, and at Hudson Hoo pulls down the hair of the chief Cowell and strikes him. Put off duty for refusing to go ashore and then in irons for sauciness, he is released and goes on board the Hamilton in May 1822. Not identified.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "rodman",
+  "type": "person",
+  "name": "Rodman",
+  "forms": [
+   "Rodman"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Sailor of the Rob Roy, put in irons for striking the first officer at Nass, 24 May 1822. Not identified.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "pilsby",
+  "type": "person",
+  "name": "William Pilsby",
+  "forms": [
+   "Mr Wm Pilsby"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "A passenger who left the Rob Roy at Tumgass on 6 December 1822. The reading of the surname is doubtful. Not identified.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "marsh",
+  "type": "person",
+  "name": "Marsh",
+  "forms": [
+   "Marsh"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "“A young man Marsh from Capt Clark”, on board the Rob Roy at Skidegate, where he has a fit on 6 November 1822. He was probably the Sultan's man exchanged to watch the division of skins. Not identified.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "bob",
+  "type": "person",
+  "name": "Bob",
+  "forms": [
+   "(Bob)"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "A Hawaiian in the Rob Roy's crew. He fell overboard from the main top off Skidegate on 25 March 1824, caught the deep sea line towing astern and was picked up by the boat. Not identified.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "hall",
+  "type": "person",
+  "name": "Hall",
+  "forms": [
+   "Hall"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "One of the Rob Roy's crew; with the carpenter a principal in a row among the crew at Henegar, 24 May 1824. Not identified.",
+  "sources": [],
+  "checked": false,
+  "leaves": [
+   [
+    156,
+    156
+   ]
+  ]
+ },
+ {
+  "id": "scribner",
+  "type": "person",
+  "name": "Scribner",
+  "forms": [
+   "Scribner"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "One of the Rob Roy's crew; with the carpenter and Fisher a principal in a row at Henegar, 25 May 1824. The reading is doubtful. Not identified.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "fisher",
+  "type": "person",
+  "name": "Fisher",
+  "forms": [
+   "Fisher"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "A sailor of the Mentor, “a damd scoundrel”, who struck Captain Newell and pulled off his coat to fight him while the ship was tacking near a lee shore in May 1823. A Fisher is also a principal in a row among the Rob Roy's crew at Henegar in May 1824, perhaps the same man. Not identified.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "newell",
+  "type": "person",
+  "name": "George Newell",
+  "forms": [
+   "George Newell",
+   "Capt Newell",
+   "Capt Geo Newell",
+   "Geo Newell"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Master of the ship Mentor of Boston, owned by Bryant & Sturgis, on her voyage of 1822–25. The writer keeps the account of furs in his ship from March to July 1823, when the crew mutiny at Kigarnee, and sails with him from Oahu to Canton in December 1824. Newell took the Mentor to California in the autumn of 1823.",
+  "sources": [
+   "Ogden, <i>The California Sea Otter Trade, 1784–1848</i> (1941)",
+   "<i>Russian California, 1806–1860: A History in Documents</i> (2014)",
+   "Hammatt, <i>Ships, Furs, and Sandalwood: A Yankee Trader in Hawai‘i, 1823–1825</i>, ed. Wagner-Wright (1999)"
+  ],
+  "checked": true
+ },
+ {
+  "id": "boston-sailor",
+  "type": "person",
+  "name": "Boston",
+  "forms": [
+   "name was Boston"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Sailor of the Mentor who took a loaded musket from the arm chest meaning to shoot Captain Newell in the mutiny at Kigarnee, 11 March 1823. Gibson quotes the passage. Not identified.",
+  "sources": [
+   "Gibson, <i>Otter Skins, Boston Ships, and China Goods</i> (1992)"
+  ],
+  "checked": true
+ },
+ {
+  "id": "crawly",
+  "type": "person",
+  "name": "Crawly",
+  "forms": [
+   "Crawly"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "One of the Mentor's crew; he struck the captain once or twice in the mutiny at Kigarnee and swore that no man on board should go in irons. The reading is doubtful. Not identified.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "hunnewell",
+  "type": "person",
+  "name": "James Hunnewell",
+  "forms": [
+   "Hunewell",
+   "Hunnewell"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Merchant of Charlestown, Massachusetts (1794–1869), resident at Honolulu since 1820. He is the writer's fellow passenger in the Mentor from Oahu to Canton, December 1824: he works the observations, tends the sick, is washed away by the surf when landing at Agragan, and is sick at Whampoa. Hammatt recorded “Bryant & Hunnewell passengers” on 14 December.",
+  "sources": [
+   "Morison, ‘Boston Traders in Hawaiian Islands, 1789–1823’, <i>Washington Historical Quarterly</i> 12 (1921)",
+   "Hammatt, <i>Ships, Furs, and Sandalwood: A Yankee Trader in Hawai‘i, 1823–1825</i>, ed. Wagner-Wright (1999)"
+  ],
+  "checked": true
+ },
+ {
+  "id": "harris",
+  "type": "person",
+  "name": "James Harris",
+  "forms": [
+   "Jas. Harris",
+   "Capt Harris",
+   "Harris"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Master of the brig Lascar of Boston. Bryant & Sturgis sent him out in her in 1820 as “Mr Harris”, under Suter's direction. He trades in division with the Rob Roy in 1822, and the Skidegate people say he and Martain killed several of them in 1821. The writer goes home with him from Canton in 1825 and wins hats from him in bets.",
+  "sources": [
+   "Morison, ‘Boston Traders in Hawaiian Islands, 1789–1823’, <i>Washington Historical Quarterly</i> 12 (1921)",
+   "Hammatt, <i>Ships, Furs, and Sandalwood: A Yankee Trader in Hawai‘i, 1823–1825</i>, ed. Wagner-Wright (1999)"
+  ],
+  "checked": true
+ },
+ {
+  "id": "hing",
+  "type": "person",
+  "name": "Hing",
+  "forms": [
+   "Hing's"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "“Mr Hing's” put freight worth $25,000, received from the Lascar, on board the Sultan. The reading is doubtful. Not identified.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "clark",
+  "type": "person",
+  "name": "Clark",
+  "forms": [
+   "Capt Clark",
+   "Capt Clarks",
+   "Clark"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Master of the ship Sultan of Boston, the Rob Roy's partner in the division of skins in 1822 until he ended it on 8 February 1823. He brings the news from Norfolk Sound, the Islands and Canton in December 1822. Hammatt records that Clark sold the brig Frederick and reached Honolulu from Acapulco in the Sultan with Stetson as passenger.",
+  "sources": [
+   "Hammatt, <i>Ships, Furs, and Sandalwood: A Yankee Trader in Hawai‘i, 1823–1825</i>, ed. Wagner-Wright (1999)",
+   "Morison, ‘Boston Traders in Hawaiian Islands, 1789–1823’, <i>Washington Historical Quarterly</i> 12 (1921)"
+  ],
+  "checked": true
+ },
+ {
+  "id": "martain",
+  "type": "person",
+  "name": "William Martain",
+  "forms": [
+   "Capt Martin",
+   "Capn Martain",
+   "Martin",
+   "Martain"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Master of the ship Hamilton of Boston, “the old rat”. At Kigarnee he took on board a slave woman who was about to be killed on a chief's death; the Skidegate people say he and Harris killed several of them in 1821. A pencil draft of instructions annuls an agreement made with him. A William Martain was still master on the coast in 1826–29.",
+  "sources": [
+   "Latourette, <i>The History of Early Relations between the United States and China, 1784–1844</i> (1917), bibliography",
+   "Green, <i>Journal of a Tour on the North West Coast of America in the Year 1829</i> (1915), https://open.library.ubc.ca/collections/bcbooks/items/1.0222597"
+  ],
+  "checked": true
+ },
+ {
+  "id": "grimes",
+  "type": "person",
+  "name": "Eliab Grimes",
+  "forms": [
+   "Capt Grimes",
+   "capt Grimes",
+   "Grimes"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Master of the brig Owhyhee of Boston for Marshall & Wildes. He gives the dinner at Woahoo in January 1822 for the King and Mr Pitt, trades in division on the coast in 1822 and 1823, and has a mutiny on his brig at Henegar. He took over the Owhyhee from William Henry at the Islands. Later a merchant at Honolulu and in California.",
+  "sources": [
+   "Ogden, <i>The California Sea Otter Trade, 1784–1848</i> (1941)",
+   "Morison, ‘Boston Traders in Hawaiian Islands, 1789–1823’, <i>Washington Historical Quarterly</i> 12 (1921)",
+   "Gibson, <i>Otter Skins, Boston Ships, and China Goods</i> (1992)"
+  ],
+  "checked": true
+ },
+ {
+  "id": "henry",
+  "type": "person",
+  "name": "William Henry",
+  "forms": [
+   "Capt Henry"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Took the brig Owhyhee through the Strait of Le Maire in 1821; in the list of vessels left at Woahoo he stands against the Paragon and Grimes against the Owhyhee. William Henry was master of the Owhyhee from Boston to the Islands, where Eliab Grimes took her over.",
+  "sources": [
+   "Ogden, <i>The California Sea Otter Trade, 1784–1848</i> (1941)"
+  ],
+  "checked": true
+ },
+ {
+  "id": "kelly",
+  "type": "person",
+  "name": "John Kelly",
+  "forms": [
+   "Kelly"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Master of the brig Owhyhee after Grimes; the Rob Roy heard at Tumgass in October 1824 that he was on the coast. He sailed from Honolulu on 29 March 1824 for California and the Northwest Coast.",
+  "sources": [
+   "Hammatt, <i>Ships, Furs, and Sandalwood: A Yankee Trader in Hawai‘i, 1823–1825</i>, ed. Wagner-Wright (1999)",
+   "Richards, <i>Honolulu: Centre of Trans-Pacific Trade. Shipping Arrivals and Departures, 1820 to 1840</i> (2000)"
+  ],
+  "checked": true
+ },
+ {
+  "id": "stetson",
+  "type": "person",
+  "name": "Stetson",
+  "forms": [
+   "Capt Stutson",
+   "Capt Stetson",
+   "Stutson",
+   "Stetson"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Master of the brig Frederick of Boston, written Stutson or Stetson. He proposes through Cross to divide furs while in port, nearly founders in November 1823, and refuses at Tumgass to divide land furs as agreed. He was at Honolulu late in 1821 shipping men for himself and Clark. The Frederick was afterwards sold and he reached Honolulu as a passenger in the Sultan.",
+  "sources": [
+   "Morison, ‘Boston Traders in Hawaiian Islands, 1789–1823’, <i>Washington Historical Quarterly</i> 12 (1921)",
+   "Hammatt, <i>Ships, Furs, and Sandalwood: A Yankee Trader in Hawai‘i, 1823–1825</i>, ed. Wagner-Wright (1999)",
+   "Richards, <i>Honolulu: Centre of Trans-Pacific Trade. Shipping Arrivals and Departures, 1820 to 1840</i> (2000)"
+  ],
+  "checked": true
+ },
+ {
+  "id": "meek",
+  "type": "person",
+  "name": "Thomas Meek",
+  "forms": [
+   "Capt Meek"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Master of the brig Arab; Clark saw him at Norfolk Sound in 1822, bound for the Islands with timber. Thomas Meek of Marblehead traded between Canton, Honolulu and Sitka, sold the Arab and her cargo to the Russians in 1823, and settled at Honolulu.",
+  "sources": [
+   "Morison, ‘Boston Traders in Hawaiian Islands, 1789–1823’, <i>Washington Historical Quarterly</i> 12 (1921)",
+   "Hammatt, <i>Ships, Furs, and Sandalwood: A Yankee Trader in Hawai‘i, 1823–1825</i>, ed. Wagner-Wright (1999)",
+   "Richards, <i>Honolulu: Centre of Trans-Pacific Trade. Shipping Arrivals and Departures, 1820 to 1840</i> (2000)"
+  ],
+  "checked": true
+ },
+ {
+  "id": "barker",
+  "type": "person",
+  "name": "Barker",
+  "forms": [
+   "Barker"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Master of the ship Volunteer of Boston. Canoes off Casarn report him on the coast in July 1824, and he reaches Skidegate with letters that countermand the Rob Roy's orders. He arrived at Honolulu on 26 March 1824, 148 days from Boston, and sailed for the coast on 18 April; Hammatt thought him “one of the odd ones”.",
+  "sources": [
+   "Hammatt, <i>Ships, Furs, and Sandalwood: A Yankee Trader in Hawai‘i, 1823–1825</i>, ed. Wagner-Wright (1999)",
+   "Richards, <i>Honolulu: Centre of Trans-Pacific Trade. Shipping Arrivals and Departures, 1820 to 1840</i> (2000)"
+  ],
+  "checked": true
+ },
+ {
+  "id": "bennet",
+  "type": "person",
+  "name": "James Bennett",
+  "forms": [
+   "Bennet"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Master of the Volunteer on an earlier voyage. The Sebastiers Indians once tried to take him in a harbour by felling a tree across the entrance. Richards lists the Volunteer under James Bennett at Honolulu from the Northwest Coast.",
+  "sources": [
+   "Richards, <i>Honolulu: Centre of Trans-Pacific Trade. Shipping Arrivals and Departures, 1820 to 1840</i> (2000)"
+  ],
+  "checked": true
+ },
+ {
+  "id": "hill",
+  "type": "person",
+  "name": "Samuel Hill",
+  "forms": [
+   "Capt Hill"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Master of the Boston brig Otter on the coast in 1809–11. Shakes is said to mean to take a vessel in revenge for his wife's father, killed by Hill “some time sence”. In April 1811 the Chilkat tried to take the Otter in Chilkat Inlet and were driven off.",
+  "sources": [
+   "Wharton, <i>They Don’t Speak Russian in Sitka</i> (1991)"
+  ],
+  "checked": true
+ },
+ {
+  "id": "hale",
+  "type": "person",
+  "name": "Hale",
+  "forms": [
+   "Capt Hale"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Master of the brig Ann, who once ran her into a harbour in Clarence Strait in a south-east gale while looking for a beach to run her ashore. The Ann came out to the coast in 1818. Not identified.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "porter",
+  "type": "person",
+  "name": "Lemuel Porter",
+  "forms": [
+   "Porter"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "On the title page as master of the ship Mentor, and named as master of the Hamilton when her second mate Mr Fox and a boat's crew were killed at Nass. Lemuel Porter commanded the Hamilton on several voyages from 1805 and the Mentor in 1819–22, and was part owner of the Lascar.",
+  "sources": [
+   "<i>Russian California, 1806–1860: A History in Documents</i> (2014)",
+   "Morison, ‘Boston Traders in Hawaiian Islands, 1789–1823’, <i>Washington Historical Quarterly</i> 12 (1921)"
+  ],
+  "checked": true
+ },
+ {
+  "id": "fox",
+  "type": "person",
+  "name": "Fox",
+  "forms": [
+   "Mr Fox"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Second mate of the Hamilton under Porter, killed with the boat's crew on shore at Nass some years before 1822, after the clerk struck an Indian while trading. The man who shot him comes on board the Rob Roy on 20 April 1822. Not identified.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "suter",
+  "type": "person",
+  "name": "John Suter",
+  "forms": [
+   "Capt Suter",
+   "Suter"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "On the title page as master of Cleopatra's Barge; Clark reported in 1822 that he had left Canton. John Suter (1781–1852) of Boston took the Barge out for Bryant & Sturgis in 1820, sold her to Liholiho, and had general direction of the firm's vessels in the Pacific.",
+  "sources": [
+   "Morison, ‘Boston Traders in Hawaiian Islands, 1789–1823’, <i>Washington Historical Quarterly</i> 12 (1921)",
+   "Hammatt, <i>Ships, Furs, and Sandalwood: A Yankee Trader in Hawai‘i, 1823–1825</i>, ed. Wagner-Wright (1999)"
+  ],
+  "checked": true
+ },
+ {
+  "id": "preble",
+  "type": "person",
+  "name": "Charles Preble",
+  "forms": [
+   "Preble"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "On the title page as master of the brig Becket, one of the Bryant & Sturgis vessels sent out with Suter. The firm wrote to Captain Charles Preble in September 1822.",
+  "sources": [
+   "Hammatt, <i>Ships, Furs, and Sandalwood: A Yankee Trader in Hawai‘i, 1823–1825</i>, ed. Wagner-Wright (1999)",
+   "Morison, ‘Boston Traders in Hawaiian Islands, 1789–1823’, <i>Washington Historical Quarterly</i> 12 (1921)"
+  ],
+  "checked": true
+ },
+ {
+  "id": "turner",
+  "type": "person",
+  "name": "Turner",
+  "forms": [
+   "Turner"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "On the title page as master of the ship Tartar, another of the Bryant & Sturgis vessels of 1820; the reading is doubtful. By 1822 the journal gives Bursley as her master. Not identified.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "bursley",
+  "type": "person",
+  "name": "Bursley",
+  "forms": [
+   "Capt Bursley"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Master of the ship Tartar of Boston. Clark reported that she had returned to the Islands, taken a cargo of sandalwood and sailed for Canton. Jones wrote from Oahu that the Tartar came back from Canton in May 1822.",
+  "sources": [
+   "Morison, ‘Boston Traders in Hawaiian Islands, 1789–1823’, <i>Washington Historical Quarterly</i> 12 (1921)"
+  ],
+  "checked": true
+ },
+ {
+  "id": "bancroft",
+  "type": "person",
+  "name": "Bancroft",
+  "forms": [
+   "Bancroft"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "“Lachine Bancroft” ends the title-page list of vessels and masters; the vessel's name is a doubtful reading. Not identified.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "peabody",
+  "type": "person",
+  "name": "Peabody",
+  "forms": [
+   "Peabody"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "A struck-out name at the foot of the title-page list of vessels. Not identified.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "stephens",
+  "type": "person",
+  "name": "Stevens",
+  "forms": [
+   "Mr Stephens",
+   "Capt _Stephens_",
+   "Capt Stephens",
+   "to Stephens"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Took command of the brig Pearl when Chandler gave her up at the Islands; “a notorious Liar” in the writer's opinion. He was trying to sell her at Norfolk Sound in 1822, when the Russians ordered her out. Jones and Hammatt write the name Stevens.",
+  "sources": [
+   "Morison, ‘Boston Traders in Hawaiian Islands, 1789–1823’, <i>Washington Historical Quarterly</i> 12 (1921)",
+   "Hammatt, <i>Ships, Furs, and Sandalwood: A Yankee Trader in Hawai‘i, 1823–1825</i>, ed. Wagner-Wright (1999)"
+  ],
+  "checked": true
+ },
+ {
+  "id": "chandler",
+  "type": "person",
+  "name": "Samuel Chandler",
+  "forms": [
+   "Capt Chandler"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Master of the brig Pearl of Boston and a privateer captain in the war of 1812. He is said to have shot two men for mutiny on the passage out and to have given the brig to Stephens at the Islands. The Russians ordered the Pearl out of Sitka in 1822 and her owners claimed damages. Chandler took her home from Honolulu in March 1823.",
+  "sources": [
+   "<i>Fur Seal Arbitration: Proceedings of the Tribunal of Arbitration</i> (1895)",
+   "Hammatt, <i>Ships, Furs, and Sandalwood: A Yankee Trader in Hawai‘i, 1823–1825</i>, ed. Wagner-Wright (1999)",
+   "<i>Missionary Album</i> (Hawaiian Mission Children's Society, 1969)"
+  ],
+  "checked": true
+ },
+ {
+  "id": "davis",
+  "type": "person",
+  "name": "William Heath Davis",
+  "forms": [
+   "Capt Davis"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The cargo of the brig Quill “has been all spent by Capt Davis” at the Islands, and he is quoted on what is fit “for a Log Book insertion”. Probably William Heath Davis the elder, a Boston shipmaster long in the Northwest and sandalwood trades, living at Honolulu in 1821–22.",
+  "sources": [
+   "Morison, ‘Boston Traders in Hawaiian Islands, 1789–1823’, <i>Washington Historical Quarterly</i> 12 (1921)"
+  ],
+  "checked": true
+ },
+ {
+  "id": "picket",
+  "type": "person",
+  "name": "Pigot",
+  "forms": [
+   "Picket"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Master of the schooner San Martan, lost after sailing from the “New discovered Islands” south of Woahoo. This is Captain Pigot of the St Martin, who went with several Americans to settle Fanning Island in 1821–22.",
+  "sources": [
+   "Morison, ‘Boston Traders in Hawaiian Islands, 1789–1823’, <i>Washington Historical Quarterly</i> 12 (1921)"
+  ],
+  "checked": true
+ },
+ {
+  "id": "hogsworth",
+  "type": "person",
+  "name": "Hogsworth",
+  "forms": [
+   "Mr Hogsworth"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Reported to have died at North Island a few days before 10 June 1822. The reading is doubtful. Not identified.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "rogers",
+  "type": "person",
+  "name": "Rogers",
+  "forms": [
+   "Rogers"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Master of the ship Parthian of Boston, left at Oahu in December 1824 and bound for Canton in ten days; she had arrived from Boston in March. A closing note at Tumgass in October 1824 says “Rogers engaged in the Cosack Cossack affair”, which may be another man.",
+  "sources": [
+   "Hammatt, <i>Ships, Furs, and Sandalwood: A Yankee Trader in Hawai‘i, 1823–1825</i>, ed. Wagner-Wright (1999)",
+   "Richards, <i>Honolulu: Centre of Trans-Pacific Trade. Shipping Arrivals and Departures, 1820 to 1840</i> (2000)"
+  ],
+  "checked": true
+ },
+ {
+  "id": "chadwick",
+  "type": "person",
+  "name": "Chadwick",
+  "forms": [
+   "Capt Chadwick"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Master of the whaling brig Urchin, spoken in the Atlantic on 10 October 1821: fifteen months out with 300 barrels of oil. Not identified.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "coffin-atlantic",
+  "type": "person",
+  "name": "Coffin (Atlantic)",
+  "forms": [
+   "Capt Coffin"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Master of the ship Atlantic of Nantucket, from the coast of Peru with 2,000 barrels of oil, whose boat boarded the Rob Roy off Cape Horn on 9 November 1821. Not identified.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "coffin-thomas",
+  "type": "person",
+  "name": "Coffin (Thomas)",
+  "forms": [
+   "Coffin"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Master of the ship Thomas in the list of vessels that sailed from Oahu in November and December 1824; a second, unnamed vessel in the list is also under a Coffin. The Thomas returned to the Islands leaking.",
+  "sources": [
+   "Richards, <i>Honolulu: Centre of Trans-Pacific Trade. Shipping Arrivals and Departures, 1820 to 1840</i> (2000)",
+   "Hammatt, <i>Ships, Furs, and Sandalwood: A Yankee Trader in Hawai‘i, 1823–1825</i>, ed. Wagner-Wright (1999)"
+  ],
+  "checked": true,
+  "leaves": [
+   [
+    177,
+    177
+   ]
+  ]
+ },
+ {
+  "id": "liholiho",
+  "type": "person",
+  "name": "Liholiho (Kamehameha II)",
+  "forms": [
+   "King of the Sandwich Islands",
+   "the King",
+   "his majesty"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "King of the Hawaiian Islands from 1819, died in London in 1824; the writer hears his name as “Rear Rear” (Rihoriho). He owns the vessels marked with a cross at Woahoo, dines on board the Owhyhee in January 1822 with two wives, gets drunk, and embarks alone in a small schooner for Attoii.",
+  "sources": [
+   "Hammatt, <i>Ships, Furs, and Sandalwood: A Yankee Trader in Hawai‘i, 1823–1825</i>, ed. Wagner-Wright (1999)"
+  ],
+  "checked": true,
+  "leaves": [
+   [
+    45,
+    56
+   ]
+  ]
+ },
+ {
+  "id": "kalanimoku",
+  "type": "person",
+  "name": "Kalanimoku (“Mr Pitt”)",
+  "forms": [
+   "Mr Pitt",
+   "by Pitt"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "“Prime minister to his majesty”, at the dinner on the Owhyhee, where he toasted each of about thirty guests and got drunk. Kalanimoku, chief counsellor to Kamehameha I and Liholiho, was called Billy Pitt by foreigners. He died in 1827.",
+  "sources": [
+   "Morison, ‘Boston Traders in Hawaiian Islands, 1789–1823’, <i>Washington Historical Quarterly</i> 12 (1921)",
+   "Hammatt, <i>Ships, Furs, and Sandalwood: A Yankee Trader in Hawai‘i, 1823–1825</i>, ed. Wagner-Wright (1999)"
+  ],
+  "checked": true
+ },
+ {
+  "id": "sumner",
+  "type": "person",
+  "name": "William Sumner",
+  "forms": [
+   "Capt Sumner"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Master of the brig Thadeus, one of the King's vessels at Woahoo in January 1822; a pencil note gives him one barrel of rum. A shipmaster in the chiefs' service, he later commanded their brig Ainoa on a sealing voyage with Beckley.",
+  "sources": [
+   "Morison, ‘Boston Traders in Hawaiian Islands, 1789–1823’, <i>Washington Historical Quarterly</i> 12 (1921)",
+   "Hammatt, <i>Ships, Furs, and Sandalwood: A Yankee Trader in Hawai‘i, 1823–1825</i>, ed. Wagner-Wright (1999)"
+  ],
+  "checked": true
+ },
+ {
+  "id": "beckley",
+  "type": "person",
+  "name": "George Beckley",
+  "forms": [
+   "Capt Beckley"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Master of the King's brig Inore (Ainoa) at Woahoo in January 1822. George Beckley (1787–1826), a shipmaster, was the first commander of the fort at Honolulu.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/George_Charles_Beckley",
+   "Hammatt, <i>Ships, Furs, and Sandalwood: A Yankee Trader in Hawai‘i, 1823–1825</i>, ed. Wagner-Wright (1999)"
+  ],
+  "checked": true
+ },
+ {
+  "id": "adams",
+  "type": "person",
+  "name": "Alexander Adams",
+  "forms": [
+   "Capt Adams"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Master of Cleopatra's Barge, the King's yacht, in the list of vessels at Woahoo in January 1822. Alexander Adams (1780–1871), a Scot, commanded vessels for Kamehameha I and Liholiho and was afterwards pilot of Honolulu harbour.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Alexander_Adams_(sailor)",
+   "https://en.wikipedia.org/wiki/Cleopatra%27s_Barge"
+  ],
+  "checked": true
+ },
+ {
+  "id": "capt-bill",
+  "type": "person",
+  "name": "Capt Bill",
+  "forms": [
+   "Capt Bill"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Master of one of the King's brigs at Woahoo in January 1822. The brig's name is read Tamahowrafana; Jones wrote it Tamahourellanne. Not identified.",
+  "sources": [
+   "Morison, ‘Boston Traders in Hawaiian Islands, 1789–1823’, <i>Washington Historical Quarterly</i> 12 (1921)"
+  ],
+  "checked": false
+ },
+ {
+  "id": "major-warren",
+  "type": "person",
+  "name": "Major Warren",
+  "forms": [
+   "Majr Warren"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "A pencil note gives “Majr Warren 2 Bbls Rum”, above entries for “The Jew” and for Captain Sumner at Woahoo. Probably the Major Warren who kept a public house at Honolulu in the 1820s. Not identified.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "ebbetts",
+  "type": "person",
+  "name": "John Ebbets",
+  "forms": [
+   "Ebbetts"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Master of the ship Enterprise of New York, left at Oahu in December 1824. Ebbets, an old Northwest Coast master, had brought her out from New York and cruised from Honolulu during 1824.",
+  "sources": [
+   "Hammatt, <i>Ships, Furs, and Sandalwood: A Yankee Trader in Hawai‘i, 1823–1825</i>, ed. Wagner-Wright (1999)",
+   "Morison, ‘Boston Traders in Hawaiian Islands, 1789–1823’, <i>Washington Historical Quarterly</i> 12 (1921)"
+  ],
+  "checked": true
+ },
+ {
+  "id": "best",
+  "type": "person",
+  "name": "Best",
+  "forms": [
+   "Bess"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Master of the London whaler Countess of Morley, left at Oahu in December 1824 and marked “crazy”. The transcription reads the vessel as Countress and Morley, and the master as Bess. Richards records that her captain went mad.",
+  "sources": [
+   "Richards, <i>Honolulu: Centre of Trans-Pacific Trade. Shipping Arrivals and Departures, 1820 to 1840</i> (2000)"
+  ],
+  "checked": true
+ },
+ {
+  "id": "kemmish",
+  "type": "person",
+  "name": "Kemmish",
+  "forms": [
+   "Kemmish"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Master of the English vessel Eliza Ann, condemned at Oahu late in 1824. Richards has the Eliza Ann, Kemist, arriving from Tahiti in September and afterwards lying in port as a hulk.",
+  "sources": [
+   "Richards, <i>Honolulu: Centre of Trans-Pacific Trade. Shipping Arrivals and Departures, 1820 to 1840</i> (2000)"
+  ],
+  "checked": true
+ },
+ {
+  "id": "richards",
+  "type": "person",
+  "name": "Richards",
+  "forms": [
+   "Richards"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Master of an unnamed English vessel away from Oahu “on a cruise” in December 1824. Not identified.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "younker",
+  "type": "person",
+  "name": "Younker",
+  "forms": [
+   "Younker"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Master of an unnamed French vessel repairing at Oahu in December 1824. The reading is doubtful. Not identified.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "joy",
+  "type": "person",
+  "name": "Joy",
+  "forms": [
+   "Joy"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Master of the ship Boston, one of the whalers that sailed from Oahu in November and December 1824. Not identified.",
+  "sources": [],
+  "checked": false,
+  "leaves": [
+   [
+    177,
+    177
+   ]
+  ]
+ },
+ {
+  "id": "arthur",
+  "type": "person",
+  "name": "Arthur",
+  "forms": [
+   "Arthur"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Master of the Nantucket whaler Swift, which sailed from Oahu in November or December 1824.",
+  "sources": [
+   "Richards, <i>Honolulu: Centre of Trans-Pacific Trade. Shipping Arrivals and Departures, 1820 to 1840</i> (2000)"
+  ],
+  "checked": true
+ },
+ {
+  "id": "gardner",
+  "type": "person",
+  "name": "George W. Gardner",
+  "forms": [
+   "Maria Gardner"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Master of the Nantucket whaler Maria, which sailed from Oahu in November or December 1824.",
+  "sources": [
+   "Richards, <i>Honolulu: Centre of Trans-Pacific Trade. Shipping Arrivals and Departures, 1820 to 1840</i> (2000)"
+  ],
+  "checked": true
+ },
+ {
+  "id": "reed",
+  "type": "person",
+  "name": "Reed",
+  "forms": [
+   "Mary Reed"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Master of the London whaler Mary, which sailed from Oahu in November or December 1824. She had come in with her crew down with scurvy.",
+  "sources": [
+   "Richards, <i>Honolulu: Centre of Trans-Pacific Trade. Shipping Arrivals and Departures, 1820 to 1840</i> (2000)"
+  ],
+  "checked": true
+ },
+ {
+  "id": "ford",
+  "type": "person",
+  "name": "Ford",
+  "forms": [
+   "Ford"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Master of the London whaler Favorite, which sailed from Oahu in November or December 1824.",
+  "sources": [
+   "Richards, <i>Honolulu: Centre of Trans-Pacific Trade. Shipping Arrivals and Departures, 1820 to 1840</i> (2000)"
+  ],
+  "checked": true,
+  "leaves": [
+   [
+    177,
+    177
+   ]
+  ]
+ },
+ {
+  "id": "compadore-jack",
+  "type": "person",
+  "name": "Compadore Jack",
+  "forms": [
+   "Compadore Jack"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The comprador who comes off to the Mentor near Macao in January 1825. His boat takes the captain and the writer ashore and back, and he brings Mr Sturgis's letter to Lintin. Not identified.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "eedes",
+  "type": "person",
+  "name": "Robert Eedes",
+  "forms": [
+   "Eeds"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Master of the brig Nile, an opium ship long at Lintin, on board which the writer dines in January 1825. The reading of the surname is doubtful. Not identified.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "gore",
+  "type": "person",
+  "name": "Gore",
+  "forms": [
+   "Capt Gore"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Master of the country ship Samarang, an opium ship long at Lintin, on board which the writer has supper in January 1825. Bulley records opium carried in the Samarang.",
+  "sources": [
+   "Bulley, <i>The Bombay Country Ships, 1790–1833</i> (2000)"
+  ],
+  "checked": true
+ },
+ {
+  "id": "horsburgh",
+  "type": "person",
+  "name": "James Horsburgh",
+  "forms": [
+   "Horsburgh",
+   "Mr Horsburgs"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Hydrographer to the East India Company (1762–1836). The writer copies the monsoon seasons from his <i>India Directory</i> and finds his chart of Banca Strait incorrect in its soundings.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "bowditch",
+  "type": "person",
+  "name": "Nathaniel Bowditch",
+  "forms": [
+   "Bowditch"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Cited for the position of Grays Island. Nathaniel Bowditch (1773–1838) of Salem was the author of the <i>New American Practical Navigator</i>.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "thomson",
+  "type": "person",
+  "name": "James Thomson",
+  "forms": [
+   "Thomson"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Author of the verses beginning “Father of light & life”, which the writer copies and marks “Thomson, Winter”. They are from <i>The Seasons</i> by James Thomson (1700–48).",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "moore",
+  "type": "person",
+  "name": "Thomas Moore",
+  "forms": [
+   "T. Moore",
+   "(moor)"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The Irish poet (1779–1852). The writer copies “Friend of my soul this goblet sip” and a couplet on a wandering bark, and signs them with his name.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "franklin",
+  "type": "person",
+  "name": "Benjamin Franklin",
+  "forms": [
+   "Doct Franklin"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Addressed after a quotation about making two ears of corn grow where one grew before; the writer answers that whoever gave the Cumshewar Indians potatoes did his country no service. The sentence is Swift's, from <i>Gulliver's Travels</i>.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "jeremiah",
+  "type": "person",
+  "name": "Jeremiah",
+  "forms": [
+   "Jeremiah"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The prophet. On 4 July 1824 the writer has no wine and says “our songs are turned to the lamentations off Jeremiah”.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "elian",
+  "type": "person",
+  "name": "Elian",
+  "forms": [
+   "Elian"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Written after a copied maxim on advice, 1 January 1823, as its author. The reading is doubtful. Not identified.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "rob-roy-mcgregor",
+  "type": "person",
+  "name": "Rob Roy MacGregor",
+  "forms": [
+   "Rob Roy McGregor",
+   "R McGregor",
+   "Rob McGregor"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The Highland outlaw (1671–1734) and hero of Scott's novel of 1817, for whom the brig was named. The writer uses the name as a flourish and mock signature.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "cook",
+  "type": "person",
+  "name": "James Cook",
+  "forms": [
+   "Capt Cook"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The Sandwich Islands are supposed to have been known to the Spaniards before their discovery by Captain Cook. At Tattas Key in March 1824 a canoe says “Cook has been here”; that reading is doubtful and would be a trader, not identified.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "vancouver",
+  "type": "person",
+  "name": "George Vancouver",
+  "forms": [
+   "Vancouver"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The navigator, whose charts of 1793–94 the writer checks against the coast. The Kigarnee say Vancouver sold them a musket for twenty skins which burst the first time it was fired.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "douglass",
+  "type": "person",
+  "name": "Douglass",
+  "forms": [
+   "Douglass"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Chief at Kigarnee. He comes off in a canoe manned with slaves, and on 19 February 1823 “got drunk & fell over board”. In 1829 Green was shown at Kaigani the carved memorial of Douglass, a chief dead “in a drunken frolick”. The name goes back to Captain William Douglas, who exchanged names with a Haida chief in 1788. Douglass Island elsewhere is Forrester Island.",
+  "sources": [
+   "Green, <i>Journal of a Tour on the North West Coast of America in the Year 1829</i> (1915), https://open.library.ubc.ca/collections/bcbooks/items/1.0222597",
+   "‘Eda’nsa’, <i>Dictionary of Canadian Biography</i>, https://www.biographi.ca/en/bio/eda_nsa_12E.html"
+  ],
+  "checked": true,
+  "leaves": [
+   [
+    2,
+    2
+   ],
+   [
+    65,
+    66
+   ],
+   [
+    121,
+    121
+   ]
+  ]
+ },
+ {
+  "id": "lemmon",
+  "type": "person",
+  "name": "Lemmon or Lemor",
+  "forms": [
+   "Lemmon",
+   "Lemor"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Kigarnee chief who comes off with Douglass in February 1822 and is sick with drink at supper. “Lemor the principal chief of Kigarnee”, who died at Casarn in February 1824, is probably the same man. Both readings are doubtful. Not identified.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "cowell",
+  "type": "person",
+  "name": "Cowell",
+  "forms": [
+   "Cowell",
+   "Cowill",
+   "Cogwett",
+   "Coywett"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Kigarnee chief taken as interpreter and pilot in 1822. At Hudson Hoo the second mate pulls down his hair and strikes him, and he swears to kill him. In 1823 he and his wife are passengers in the Mentor. Perhaps the Kaigani chief Kowe, who taught Green the language in 1829 and bore the name of a famous chief “long since dead”.",
+  "sources": [
+   "Green, <i>Journal of a Tour on the North West Coast of America in the Year 1829</i> (1915), https://open.library.ubc.ca/collections/bcbooks/items/1.0222597"
+  ],
+  "checked": false
+ },
+ {
+  "id": "edenshaw",
+  "type": "person",
+  "name": "Edenshaw",
+  "forms": [
+   "U, den, so",
+   "Idenso"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "“Idenso the Nth Isld Chief”, on board at North Island in March 1822 and at Chucknehoo in February 1824. He held the Haida name Edenshaw, of the Sta Stas lineage of Kiusta; Green met “Eadinshu”, chief of the Masset people at North Island, in 1829. This is the predecessor of Albert Edward Edenshaw, who succeeded about 1841.",
+  "sources": [
+   "‘Eda’nsa’, <i>Dictionary of Canadian Biography</i>, https://www.biographi.ca/en/bio/eda_nsa_12E.html",
+   "Green, <i>Journal of a Tour on the North West Coast of America in the Year 1829</i> (1915), https://open.library.ubc.ca/collections/bcbooks/items/1.0222597"
+  ],
+  "checked": true
+ },
+ {
+  "id": "chin-josh",
+  "type": "person",
+  "name": "Chin Josh",
+  "forms": [
+   "Chin Josh"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Chief on board at North Island with Edenshaw when the anchor broke, 19 March 1822. The reading is doubtful. Not identified.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "skidagalee",
+  "type": "person",
+  "name": "Skid,a,ga,lee",
+  "forms": [
+   "Skid,a,ga,lee"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Chief in a large canoe of about twenty-five people from North Island, met off Kigarnee point on 15 April 1822. Cowell goes ashore with them. Not identified.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "skitagates",
+  "type": "person",
+  "name": "Skidegate",
+  "forms": [
+   "Skitagates"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "“A famos Chief” who comes off in a large canoe off Kigarnee point in April 1822 and sells eight skins. The name is that of the town chief of Skidegate. The Honolulu missionaries wrote in 1821 to “Capt. Skittegates”, whom they called a chief of the Kigane tribe, and Grimes reported in 1822 that he wished to visit the Islands.",
+  "sources": [
+   "Green, <i>Journal of a Tour on the North West Coast of America in the Year 1829</i> (1915), https://open.library.ubc.ca/collections/bcbooks/items/1.0222597"
+  ],
+  "checked": true
+ },
+ {
+  "id": "easter-connor",
+  "type": "person",
+  "name": "Easter Connor",
+  "forms": [
+   "Eeaster Connor",
+   "Easter Connor"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Chief at Skidegate in 1822, “the Largest Indian on the coast” and the fattest and greatest beggar the writer has seen. Perhaps the Haida name later written Nestecanna (niisda kana), borne by the Skidegate chief who warned the schooner Susan Sturgis in 1852.",
+  "sources": [
+   "Wright, <i>Northern Haida Master Carvers</i> (2001), index s.v. Nestecanna",
+   "Gough, <i>Gunboat Frontier</i> (1984)"
+  ],
+  "checked": false
+ },
+ {
+  "id": "old-cheeks",
+  "type": "person",
+  "name": "Old Cheeks",
+  "forms": [
+   "old Chuks",
+   "Old Cheeks"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "A Skidegate man. Two prime skins are bought of him in October 1822, and he is on board for a week in November buying food, having lost what he bought in the gale. The vowels of the name are uncertain. Not identified.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "wenetts",
+  "type": "person",
+  "name": "Wenetts",
+  "forms": [
+   "Wenetts",
+   "Nevutts"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "A Skidegate man taken on board in February 1824 with six prime skins for the passage to Shebashers, and paid off on the return in March. Both readings are doubtful. Not identified.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "mr-sharger",
+  "type": "person",
+  "name": "Mr Sharger",
+  "forms": [
+   "Mr Sharger"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "An Indian passenger with four skins who “calls himself Mr Sharger”, taken on at Tumgass in July 1822. At Skidegate he keeps the crew awake with his practice and says the shargers are their prophets and doctors. Sharger was the traders' word for a shaman, so the name is his calling.",
+  "sources": [
+   "Green, <i>Journal of a Tour on the North West Coast of America in the Year 1829</i> (1915), https://open.library.ubc.ca/collections/bcbooks/items/1.0222597"
+  ],
+  "checked": true
+ },
+ {
+  "id": "mr-carpenter",
+  "type": "person",
+  "name": "Mr Carpenter",
+  "forms": [
+   "Carpenter"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "A native taken on board at Tumgass in October 1822 for a cruise with five skins, one of them to pay his board; “he says his name is Mr Carpenter”. Not identified.",
+  "sources": [],
+  "checked": false,
+  "leaves": [
+   [
+    106,
+    106
+   ]
+  ]
+ },
+ {
+  "id": "neacoot",
+  "type": "person",
+  "name": "Neacoot",
+  "forms": [
+   "Neacoot",
+   "Necoot",
+   "Neacoots",
+   "Nacoots"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Head chief at Cocklanes and Tumgass, “a grate drunkard but the cleverest indian on the coast”. He sails in the brig, holds a house warming in January 1823 to which the Casarn and Stickene people come, and his brothers' shooting starts a fight late in 1823. Berman places him among the leaders of the Taant'a Kwáan after Kaa Tlein (“Cocklane”) and Kuwdinaa; Green's “Le Koote” of 1829.",
+  "sources": [
+   "Berman, ‘Relating Deep Genealogies, Traditional History, and Early Documentary Records in Southeast Alaska’, in <i>Sharing Our Knowledge: The Tlingit and Their Coastal Neighbors</i> (2015)",
+   "Gibson, <i>Otter Skins, Boston Ships, and China Goods</i> (1992), p. 167",
+   "Green, <i>Journal of a Tour on the North West Coast of America in the Year 1829</i> (1915), https://open.library.ubc.ca/collections/bcbooks/items/1.0222597"
+  ],
+  "checked": true
+ },
+ {
+  "id": "neachoot",
+  "type": "person",
+  "name": "Neachoot",
+  "forms": [
+   "Neachoot"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Named with Cockax as one of the Nass chiefs who came in to Sebastiers with Nass canoes in July 1822. Perhaps a different man from Neacoot of Tumgass. Not identified.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "jones",
+  "type": "person",
+  "name": "Jones",
+  "forms": [
+   "Jones",
+   "Jones.s"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Chief at Cocklanes and Tumgass, “a small chief of this tribe”, who dines on board in March 1822. His house on the point at Tumgass is nearly floated off in the gale of September 1822. In 1829 Green met “Le Koote and Jones, the two principal chiefs” of the Tongass at Clement City.",
+  "sources": [
+   "Green, <i>Journal of a Tour on the North West Coast of America in the Year 1829</i> (1915), https://open.library.ubc.ca/collections/bcbooks/items/1.0222597"
+  ],
+  "checked": true
+ },
+ {
+  "id": "clewer",
+  "type": "person",
+  "name": "Clewer",
+  "forms": [
+   "Clewer"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "A man of the Cocklane tribe who joins the brig at Clemel Ceede in May 1822, “the man that saved Capt Martins boats crew and the best Indian on the Coast”. The reading is doubtful. Not identified.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "shakes",
+  "type": "person",
+  "name": "Shakes (Shéiksh)",
+  "forms": [
+   "Shakes"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Chief of the Stickene tribe, “the greatest Chief of the N.W. Coast” and “a pretty crafty fellow”. He is on board at Cocklanes and Clemell Citty in 1822, buys the brig's whale boat at Stickene for prime skins, and is said to mean to take a vessel in revenge for his wife's father. Shéiksh is the hereditary name of the head of the Naanyaa.aayí of Wrangell.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Chief_Shakes",
+   "Gibson, <i>Otter Skins, Boston Ships, and China Goods</i> (1992)"
+  ],
+  "checked": true
+ },
+ {
+  "id": "dick-henegar",
+  "type": "person",
+  "name": "Dick",
+  "forms": [
+   "(Dick"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Master of the slave who fired on the Owhyhee's boat at Henegar in June 1823; he arrived the same day “and soon put things to rights”. The name may be Dick, Lack or Zack. Not identified.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "john-coo-you",
+  "type": "person",
+  "name": "John",
+  "forms": [
+   "named John",
+   "PS John"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "An Indian on board the Mentor when she left Coo You in May 1823. The writer calls him a clever fellow and the only Indian he ever saw shed tears: he cried at the sight of the Coo You village. Not identified.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "mirso",
+  "type": "person",
+  "name": "Mirso",
+  "forms": [
+   "Mirso"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "When threatening Lampher, Cowell asks Captain Harris “if he forgot Mirso!”, apparently a person killed or an earlier affair. The reading is doubtful. Not identified.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "sebassa",
+  "type": "person",
+  "name": "Sebassa (Ts'ibasaa)",
+  "forms": [
+   "the Chief Sebastiers",
+   "the chief Sebastiers",
+   "Sebastiers the Chief",
+   "Shebashers he came off",
+   "Shebastiers came off",
+   "Sebasttiens",
+   "Sebastians"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Chief of the harbour in the Canal de Principe, on board drunk with Cockax in June 1822 and suspected of a plan against the vessel; the same word serves for the place. Ts'ibasaa is the name of the head chief of the Gitxaała (Kitkatla) Tsimshian. Hudson's Bay Company traders called Sebassa the most powerful chief on the coast; Green heard in 1829 that “Shebasha” had ten wives.",
+  "sources": [
+   "Mitchell, ‘Sebassa’s Men’, in <i>The World Is as Sharp as a Knife: An Anthology in Honour of Wilson Duff</i> (1981)",
+   "Green, <i>Journal of a Tour on the North West Coast of America in the Year 1829</i> (1915), https://open.library.ubc.ca/collections/bcbooks/items/1.0222597"
+  ],
+  "checked": true
+ },
+ {
+  "id": "cockax",
+  "type": "person",
+  "name": "Cockax",
+  "forms": [
+   "Coxax",
+   "Cockax"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "“The Nass chief”. He comes in to Clemel Ceede with a large canoe in May 1822, is on board drunk with Sebastiers in June, arrives at Sebastiers with the Nass canoes in July, and comes off near Bonilla Island in August 1823. Not identified.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "wash",
+  "type": "person",
+  "name": "Wash",
+  "forms": [
+   "Wash"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "A Nass Indian who sells seven black skins at Sebastiers in June 1822 and says he heard four guns from Pearl Harbour. The reading is doubtful. Not identified.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "hell-islames",
+  "type": "person",
+  "name": "Hell Islames",
+  "forms": [
+   "Hell Islames"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "An Indian at Sebastiers who sleeps on board on 22 June 1822 when the others leave. The reading is very doubtful. Not identified.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "kigarnee-people",
+  "type": "people",
+  "name": "Kigarnee tribe",
+  "forms": [
+   "Kigarnee tribe",
+   "Kigarnee canoes",
+   "Kigarnee Canoes",
+   "Kigarnee fellows"
+  ],
+  "modern": "Kaigani Haida",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The Kaigani Haida of Dall and southern Prince of Wales islands, Alaska. The writer counts them the most friendly people on the coast but thieves, and describes the women's lip ornament, box burial on poles, a flood tradition and the killing of slaves at a chief's death. In 1823–24 the village is deserted and the tribe at Casarn. The bare word Kigarnee is the place.",
+  "sources": [
+   "Green, <i>Journal of a Tour on the North West Coast of America in the Year 1829</i> (1915), https://open.library.ubc.ca/collections/bcbooks/items/1.0222597"
+  ],
+  "checked": true
+ },
+ {
+  "id": "tongass-people",
+  "type": "people",
+  "name": "Cocklane or Tumgass tribe",
+  "forms": [
+   "Cocklain Indians",
+   "Cocklane tribe",
+   "Tumgass man"
+  ],
+  "modern": "Tongass Tlingit (Taant'a Kwáan)",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The Tongass Tlingit (Taant'a Kwáan), whom traders named for their chief Kaa Tlein, “Cocklane”. The writer finds them like the Kigarnee but of a different language and better disposition, good hunters, few but connected with other tribes; they move to Clemel Ceede about 1 March. Cocklanes alone is the harbour.",
+  "sources": [
+   "Berman, ‘Relating Deep Genealogies, Traditional History, and Early Documentary Records in Southeast Alaska’, in <i>Sharing Our Knowledge: The Tlingit and Their Coastal Neighbors</i> (2015)"
+  ],
+  "checked": true
+ },
+ {
+  "id": "nass-people",
+  "type": "people",
+  "name": "Nass tribe",
+  "forms": [
+   "Nass tribe",
+   "Nass Indians",
+   "Nass indian",
+   "Nass hunters",
+   "Nass fellows",
+   "Nass chiefs",
+   "Nass chief",
+   "Nass Canoes"
+  ],
+  "modern": "Nisga'a and Coast Tsimshian",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "“The most powerfull on the Coast and bad disposed”, great hunters with a language almost impossible to learn. The traders' Nass Indians were the Tsimshian-speaking peoples who gathered at the mouth of the Nass: the Nisga'a and the Coast Tsimshian, whose winter villages the writer places near Pearl Harbour. Nass alone is the place.",
+  "sources": [
+   "Green, <i>Journal of a Tour on the North West Coast of America in the Year 1829</i> (1915), https://open.library.ubc.ca/collections/bcbooks/items/1.0222597"
+  ],
+  "checked": true
+ },
+ {
+  "id": "sebassa-people",
+  "type": "people",
+  "name": "Sebastin",
+  "forms": [
+   "Sebastin"
+  ],
+  "modern": "Gitxaała (Kitkatla)",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The people of the chief Sebassa, “continually changing their residence”, who come from their winter village to Neys Harbour about 1 March. They are the Gitxaała (Kitkatla) Tsimshian; Green in 1829 noted that the Shebasha tribe spoke the Nass language.",
+  "sources": [
+   "Mitchell, ‘Sebassa’s Men’, in <i>The World Is as Sharp as a Knife: An Anthology in Honour of Wilson Duff</i> (1981)",
+   "Green, <i>Journal of a Tour on the North West Coast of America in the Year 1829</i> (1915), https://open.library.ubc.ca/collections/bcbooks/items/1.0222597"
+  ],
+  "checked": true
+ },
+ {
+  "id": "stickene-people",
+  "type": "people",
+  "name": "Stickene tribe",
+  "forms": [
+   "Stickene tribe",
+   "Stickene Tribe",
+   "Stickene tribes",
+   "Stickene Chiefs",
+   "Stickene Indians",
+   "Stickene fellow",
+   "Stickene hunters"
+  ],
+  "modern": "Stikine Tlingit (Shtax'héen Kwáan)",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The Stikine Tlingit (Shtax'héen Kwáan) of the Wrangell district, whose chief is Shakes. They trade at Cocklanes and Tumgass as well as at home, come to Neacoot's house warming, and in 1823 are harder to deal with because of the high prices given to the south.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "henegar-people",
+  "type": "people",
+  "name": "Henegar tribe",
+  "forms": [
+   "Henegar Canoe"
+  ],
+  "modern": "Henya Tlingit (Heinyaa Kwáan)",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The Henya Tlingit (Heinyaa Kwáan) of the north-west coast of Prince of Wales Island. In June 1823 a slave of theirs fires on the Owhyhee's boat; in November 1823 they are away at Clem Ack and are sent for. Henegar alone is the place.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "coo-you-people",
+  "type": "people",
+  "name": "Coo You tribe",
+  "forms": [
+   "Coo You tribe",
+   "Coo you village"
+  ],
+  "modern": "Kuiu Tlingit (Kuyú Kwáan)",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The Kuiu Tlingit (Kuyú Kwáan) of Kuiu Island. Their canoes come to Henegar without skins in November 1823, and with the Stickene and Cake people they sell about 310 skins at Coo You in April and May 1824.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "cake-people",
+  "type": "people",
+  "name": "Cake Indians",
+  "forms": [
+   "Cake Indians"
+  ],
+  "modern": "Kake Tlingit (Ḵéex̱ʼ Kwáan)",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The Kake Tlingit (Ḵéex̱ʼ Kwáan). With the Stickene hunters and the Coo You tribe they sell skins at Coo You in May 1824. At Cake in 1823 the Indians meant to have the Mentor get ashore.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "hudson-hoo-people",
+  "type": "people",
+  "name": "Hoodson Hoo tribe",
+  "forms": [
+   "Hoodson Hoo",
+   "Hoodson hoo"
+  ],
+  "modern": "Hutsnuwu Tlingit (Xutsnoowú Kwáan), Angoon",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The Hutsnuwu Tlingit (Xutsnoowú Kwáan) of Admiralty Island. In 1823 they have been down to Henegar and fought a battle with three or four killed; in April 1824 three or four of their canoes come there with nothing.",
+  "sources": [],
+  "checked": false,
+  "leaves": [
+   [
+    136,
+    136
+   ],
+   [
+    155,
+    155
+   ]
+  ]
+ },
+ {
+  "id": "chilkat-people",
+  "type": "people",
+  "name": "ChilKatt",
+  "forms": [
+   "ChilKatt"
+  ],
+  "modern": "Chilkat Tlingit (Jilḵáat Kwáan)",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "“A good many ChilKatt” are among the people at the Stikine village in June 1824; the reading is doubtful. The Chilkat Tlingit (Jilḵáat Kwáan) of Lynn Canal.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "ellicanoo-people",
+  "type": "people",
+  "name": "Clacanoo tribe",
+  "forms": [
+   "Clacanoo"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "“Expect the Clacanoo tribe down who we have sent for”, at Coo You, 8 May 1824. The people of the place written Ellicanoo or Clecanoo, in lower Chatham Strait. Not identified.",
+  "sources": [],
+  "checked": false,
+  "leaves": [
+   [
+    155,
+    155
+   ]
+  ]
+ },
+ {
+  "id": "chucknahoo-people",
+  "type": "people",
+  "name": "Chucknehoos or Chasena Indians",
+  "forms": [
+   "Chucknehoos",
+   "Chasena Indians"
+  ],
+  "modern": "Haida of Chasina",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Alongside at Tumgass in 1822 and “of the same stamp of the Kigarnee tribe”: the Kaigani Haida of Chasina, on the east side of Prince of Wales Island.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "casarn-people",
+  "type": "people",
+  "name": "Casarne Tribe",
+  "forms": [
+   "Casarne Tribe"
+  ],
+  "modern": "Haida of Kasaan",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "A number arrive at Tumgass for Neacoot's house warming in January 1823. The Kaigani Haida of Kasaan, Prince of Wales Island.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "cumshewa-people",
+  "type": "people",
+  "name": "Cumshewar Indians",
+  "forms": [
+   "Cumshewar Indians"
+  ],
+  "modern": "Haida of Cumshewa",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The Haida of Cumshewa, Moresby Island. The writer holds that whoever gave them potatoes to plant did his country no service.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "skidegate-people",
+  "type": "people",
+  "name": "Skidegates Indians",
+  "forms": [
+   "Skidegates Indians"
+  ],
+  "modern": "Haida of Skidegate",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The Haida of Skidegate. A man held on board overnight in 1822 says the Cowett Indians are at war with them. The writer finds them the hardest people on the coast to trade with.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "masset-people",
+  "type": "people",
+  "name": "Masset people",
+  "forms": [
+   "Masset Canoe"
+  ],
+  "modern": "Haida of Masset",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "A Masset canoe comes alongside at Skidegate with one skin, 13 September 1823. The Haida of Masset, Graham Island.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "cowett-people",
+  "type": "people",
+  "name": "Cowett Indians",
+  "forms": [
+   "Cowett"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "A man held on board overnight at Skidegate in September 1822 says “they (the Cowett indians)” are at war with the Skidegate people. The reading is doubtful. Not identified.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "newettee-people",
+  "type": "people",
+  "name": "Newittee",
+  "forms": [
+   "Newittee"
+  ],
+  "modern": "Tlatlasikwala (Nahwitti)",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The people of Nahwitti at the north end of Vancouver Island, the Tlatlasikwala Kwakwaka'wakw. The writer calls them the greatest thieves on the coast; they stole running rigging from the Mentor. The tribe is said to have been mostly killed off, and those from up the sound speak another language.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "kanackers",
+  "type": "people",
+  "name": "Kanackers",
+  "forms": [
+   "Kanackers",
+   "Kanacker",
+   "Kanackee",
+   "Islanders"
+  ],
+  "modern": "Hawaiians",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Hawaiians (kanaka). One is in the boat capsized at Henegar and another, Bob, falls overboard off Skidegate. On Agragan in January 1825 the Mentor finds Hawaiian men and women left by a whaler, who had been carried to Guam by the Spaniards and held in slavery.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "spaniards",
+  "type": "people",
+  "name": "Spaniards",
+  "forms": [
+   "Spaniards",
+   "Spanish"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Supposed to have known the Sandwich Islands before Cook, since the islanders' war caps and cloaks resemble Spanish dress. They took the Hawaiian settlers off Agragan to Guam. A Spanish brig lies off Anger in March 1825.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "english",
+  "type": "people",
+  "name": "English",
+  "forms": [
+   "Englishmans",
+   "Englishmen",
+   "Englishman",
+   "English",
+   "english"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "An English ship off the coast of Chile hauls her wind within musket shot, “an Englishmans trick”. English vessels are at Macao and Oahu, and three Englishmen, deserters from whale ships, live on Agragan in January 1825.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "americans",
+  "type": "people",
+  "name": "Americans",
+  "forms": [
+   "Americans",
+   "an American"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The potato-giver at Cumshewa did his country no service “if he was an American”; the superstitious among the Americans fear the Devil as the Kigarnee fear rats and mice.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "patriots",
+  "type": "people",
+  "name": "the Patriots",
+  "forms": [
+   "the Patriots"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The South American independence forces, reported by the Atlantic of Nantucket in November 1821 to have taken Lima and blockaded Callao.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "french",
+  "type": "people",
+  "name": "French",
+  "forms": [
+   "French",
+   "french"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "A French vessel is repairing at Oahu in December 1824, and a brig met off Rio de Janeiro in June 1825 hoists French colours.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "portuguese",
+  "type": "people",
+  "name": "Portuguese",
+  "forms": [
+   "Portegues",
+   "portuguess"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The Portuguese factory at Macao; a Portuguese gentleman, never named, takes passage in the Lascar from Canton and learns English slowly.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "dutch",
+  "type": "people",
+  "name": "Dutch",
+  "forms": [
+   "Dutch",
+   "dutch"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "A Dutch ship from Batavia lies at Lintin in January 1825, and Dutch brigs are met in Banca Strait and Sunda Strait in March.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "chinese",
+  "type": "people",
+  "name": "Chinese",
+  "forms": [
+   "Chinese"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "In the Canton news of 1822 a Chinese woman is drowned, the Chinese demand and strangle the seaman held to blame, and an English frigate fires on them. A junk is spoken in March 1825.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "mandarines",
+  "type": "people",
+  "name": "Mandarines",
+  "forms": [
+   "Mandarines"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Officials at Macao who take a dollar each on landing and two more before the boat leaves.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "malays",
+  "type": "people",
+  "name": "Malays",
+  "forms": [
+   "Malyes"
+  ],
+  "modern": "Malays",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "A number come off with fruit when the Lascar anchors off Anger in Java, 27 March 1825.",
+  "sources": [],
+  "checked": false
+ },
+ {
   "id": "boston",
   "type": "place",
   "name": "Boston",
@@ -4254,7 +6693,7 @@
   "checked": true
  },
  {
-  "id": "franklin",
+  "id": "franklin-ship",
   "type": "ship",
   "name": "Franklin (United States ship of the line)",
   "forms": [
@@ -4546,9 +6985,7 @@
   "id": "maria",
   "type": "ship",
   "name": "Maria (ship)",
-  "forms": [
-   "Maria Gardner"
-  ],
+  "forms": [],
   "modern": "",
   "lat": null,
   "lon": null,
@@ -4563,9 +7000,7 @@
   "id": "mary",
   "type": "ship",
   "name": "Mary (ship)",
-  "forms": [
-   "Mary Reed"
-  ],
+  "forms": [],
   "modern": "",
   "lat": null,
   "lon": null,

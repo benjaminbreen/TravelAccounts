@@ -199,5 +199,7 @@
    "lon": -99.13
   }
  ],
- "accuracy": "99.8 per cent on 61 pages read twice"
+ "accuracy": "99.8 per cent on 61 pages read twice",
+ "color": "#75396e",
+ "colorDark": "#cf9ac6"
 }

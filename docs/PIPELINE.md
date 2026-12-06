@@ -48,3 +48,7 @@ Agents, about eight leaves each, follow `pipeline/TRANSCRIBE.md` and write `work
 - `collated`: checked against the manuscript or its images by a person.
 
 The site shows this on the home page, the account page and each leaf. A leaf with a file in `adjudicated/` is shown as read twice.
+
+## Colour
+
+Each account has its own accent colour: `color` (light theme) and `colorDark` (dark theme) in `meta.json`. It colours the account's line on the home map and the links and marks on its own pages. Choose a hue well apart from those in use (blue, cinnabar, ochre and plum so far) and dark enough to read as text on the page background. An account without one uses the site's default.

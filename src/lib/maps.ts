@@ -101,7 +101,7 @@ export function drawMap(slug: string, route: Route, spec: MapSpec): string {
 
 // The home page map: every account's track as one line, and a dot for each place given in meta.places
 // (for accounts that have no dated positions). Lines and dots link to the account.
-export function drawOverview(accounts: { slug: string; short: string; route: Route; places?: { name: string; lat: number; lon: number }[] }[], W = 1200, H = 610, rotate = 115): string {
+export function drawOverview(accounts: { slug: string; short: string; color?: string; colorDark?: string; route: Route; places?: { name: string; lat: number; lon: number }[] }[], W = 1200, H = 610, rotate = 115): string {
   const proj = geoEqualEarth().rotate([rotate, 0]).fitExtent([[6, 6], [W - 6, H - 6]], { type: "Sphere" } as any);
   const p = geoPath(proj);
   const out: string[] = [`<svg class="map map-world" viewBox="0 0 ${W} ${H}" role="img" aria-label="Map of the journeys in all accounts">`];
@@ -123,7 +123,7 @@ export function drawOverview(accounts: { slug: string; short: string; route: Rou
       const d = p({ type: "LineString", coordinates: a.places!.map((x) => [x.lon, x.lat]) } as any);
       if (d) parts.unshift(`<path class="m-track m-dash" d="${d}"/>`);
     }
-    if (parts.length) out.push(`<a href="/${a.slug}" class="m-acct" data-slug="${a.slug}"><title>${esc(a.short)}</title>${parts.join("")}</a>`);
+    if (parts.length) out.push(`<a href="/${a.slug}" class="m-acct${a.color ? " acct-c" : ""}"${a.color ? ` style="--c-l:${a.color};--c-d:${a.colorDark || a.color}"` : ""} data-slug="${a.slug}"><title>${esc(a.short)}</title>${parts.join("")}</a>`);
   }
   out.push(`</svg>`);
   return out.join("");

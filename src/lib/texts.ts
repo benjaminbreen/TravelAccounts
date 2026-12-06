@@ -24,7 +24,7 @@ export interface Meta {
   slug: string; title: string; short: string; keeper: string; dates: string; years: [number, number];
   repository: string; shelfmark: string; language: string; summary: string; cover: number;
   source: { name: string; url: string; pageUrl: string; image?: string; rights: string }; leaves: number; sections: Section[];
-  facts: [string, string][]; kind?: string; regions?: string[]; reading?: "once" | "sampled" | "twice" | "collated"; accuracy?: string; translated?: boolean;
+  facts: [string, string][]; kind?: string; regions?: string[]; reading?: "once" | "sampled" | "twice" | "collated"; accuracy?: string; translated?: boolean; color?: string; colorDark?: string;
 }
 export interface Route {
   track: { d: string; lat: number; lon: number; leaf: number; entry: string; vessel: string }[];
@@ -124,3 +124,6 @@ export const fmtDate = (iso: string | null) => {
 };
 export const pad = (n: number) => String(n).padStart(4, "0");
 export const typeLabel: Record<string, string> = { person: "People", people: "Peoples", ship: "Vessels", place: "Places", word: "Words", goods: "Trade goods" };
+
+/** class and style that give an element the account's own accent colour */
+export const acctStyle = (m: { color?: string; colorDark?: string } | null | undefined) => (m?.color ? `--c-l:${m.color};--c-d:${m.colorDark || m.color}` : undefined);

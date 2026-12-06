@@ -179,5 +179,7 @@
   "Atlantic"
  ],
  "reading": "sampled",
- "accuracy": "98.2 per cent on 34 leaves read twice"
+ "accuracy": "98.2 per cent on 34 leaves read twice",
+ "color": "#1f5c80",
+ "colorDark": "#74b3d6"
 }

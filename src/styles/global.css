@@ -115,3 +115,10 @@ p { margin: 0; }
   .nav { gap: 16px; }
   .wordmark { font-size: 18px; }
 }
+
+/* Each account has its own accent colour (meta.json "color" and "colorDark"), set as --c-l and --c-d on the element. */
+.acct-c { --accent: var(--c-l); --accent-soft: color-mix(in srgb, var(--c-l) 14%, var(--bg)); --mark: color-mix(in srgb, var(--c-l) 14%, transparent); }
+:root[data-theme="dark"] .acct-c { --accent: var(--c-d); --accent-soft: color-mix(in srgb, var(--c-d) 18%, var(--bg)); --mark: color-mix(in srgb, var(--c-d) 20%, transparent); }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .acct-c { --accent: var(--c-d); --accent-soft: color-mix(in srgb, var(--c-d) 18%, var(--bg)); --mark: color-mix(in srgb, var(--c-d) 20%, transparent); }
+}

@@ -1,7 +1,7 @@
 ---
 import "../styles/global.css";
 import { SITE_NAME, SITE_TAGLINE } from "../config";
-import { meta, vocabulary, hasMap } from "../lib/texts";
+import { meta, vocabulary, hasMap, acctStyle } from "../lib/texts";
 
 interface Props { title?: string; description?: string; nav?: string; slug?: string; sub?: string; image?: string }
 const { title, description = SITE_TAGLINE, nav = "", slug, sub = "", image } = Astro.props;
@@ -38,7 +38,7 @@ const [w1, ...w2] = SITE_NAME.split(" ");
   </script>
   <slot name="head" />
 </head>
-<body>
+<body class={m?.color ? "acct-c" : undefined} style={acctStyle(m)}>
   <a class="sr-only" href="#main">Skip to content</a>
   <header class="site-header">
     <div class="wrap">

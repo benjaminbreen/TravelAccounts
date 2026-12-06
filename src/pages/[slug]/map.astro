@@ -34,11 +34,11 @@ const est = R.track.filter((t: any) => t.est).length;
       </div>
       {mp.kind === "detail" && itin.length > 0 && mp.itinerary !== false && (
         <div class="itin">
-          <h3 class="label">{mp.itineraryTitle || "Movements on the coast"}, {fmtDate(itin[0].d)} – {fmtDate(itin[itin.length - 1].d)}</h3>
+          <h3 class="label">{mp.itineraryTitle || "Movements on the coast"}, {mp.itineraryDates || `${fmtDate(itin[0].d)} – ${fmtDate(itin[itin.length - 1].d)}`}</h3>
           <ol>
             {itin.map((x) => (
               <li data-stop={x.stop}><a href={`/${slug}/text/${x.leaf}`}>
-                <time class="mono">{fmtDate(x.d)}</time>
+                <time class="mono">{(x as any).when || fmtDate(x.d)}</time>
                 <span class="nm">{stopName[x.stop]?.name || (x as any).name || x.stop}</span>
                 <span class="tx">{x.text}</span>
               </a></li>
@@ -102,7 +102,7 @@ const est = R.track.filter((t: any) => t.est).length;
   .mapsec h2 { font-size: 1.9rem; }
   .mapsec header p { font: 1.06rem/1.5 var(--f-serif); color: var(--ink-2); max-width: 68ch; }
   .mapbox { border: 1px solid var(--rule); background: var(--surface); border-radius: var(--radius); overflow: hidden; }
-  .mapbox.detail { max-width: 860px; }
+  .mapbox.detail { max-width: 860px; align-self: start; }
   .legend { list-style: none; display: flex; flex-wrap: wrap; gap: 6px 22px; margin: 0; padding: 10px 14px; border-top: 1px solid var(--rule); font-size: 12.5px; color: var(--ink-2); }
   .sw { display: inline-block; width: 22px; height: 0; border-top: 2px solid; margin-right: 8px; vertical-align: middle; }
   .sw.stop { width: 9px; height: 9px; border: 0; border-radius: 50%; background: var(--ink); }

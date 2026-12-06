@@ -1,0 +1,16 @@
+[
+ {
+  "first": "easye",
+  "second": "easy",
+  "correct": "easye",
+  "verdict": "first",
+  "note": "a small raised e follows the y; a short stroke on it may be its own bar or a cancel"
+ },
+ {
+  "first": "/",
+  "second": "",
+  "correct": "/",
+  "verdict": "equivalent",
+  "note": "a long slanting stroke after 'Augt.', recorded by one reader only"
+ }
+]

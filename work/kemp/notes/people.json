@@ -1,0 +1,651 @@
+[
+ {
+  "id": "kemp",
+  "type": "person",
+  "name": "Richard Kemp",
+  "forms": [
+   "Richard Kemp",
+   "Mr Kemp",
+   "R. K."
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Writer of the letter, an Englishman living at Seville. He saw iron furnaces near Horsham as a child, studied in the Low Countries, and had spent almost two thirds of his life abroad. He was in Mexico from 1664 for almost two years. A Richard Kemp is entered as a convictor at St Gregory's College, Seville, in 1666–7, in Murphy's register, seen only as a search extract.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "oldenburg",
+  "type": "person",
+  "name": "Henry Oldenburg",
+  "forms": [
+   "Mr Henry Olden="
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Secretary of the Royal Society and editor of the <i>Philosophical Transactions</i>, to whom the letter is addressed. His letter asking for a correspondence reached Kemp on 15 August 1668, new style. He printed an abridged extract of Kemp's paper in <i>Philosophical Transactions</i> no. 41.",
+  "sources": [
+   "<i>Philosophical Transactions</i> no. 41 (16 November 1668), pp. 817–824",
+   "https://www.wikidata.org/wiki/Q700422"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q700422"
+ },
+ {
+  "id": "sandwich",
+  "type": "person",
+  "name": "Edward Montagu, 1st Earl of Sandwich",
+  "forms": [
+   "Earle of sandwich"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Admiral, ambassador to Spain from 1666 to 1668. He concluded the commercial treaty of 1667 with Spain and mediated the peace between Spain and Portugal signed at Lisbon in 1668, then went home by Tangier. Kemp says he passed through homewards some days before 15 August 1668 and had astonished Spain with his abilities.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Edward_Montagu,_1st_Earl_of_Sandwich",
+   "https://www.wikidata.org/wiki/Q335182"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q335182"
+ },
+ {
+  "id": "charles-ii",
+  "type": "person",
+  "name": "Charles II of England",
+  "forms": [
+   "his Maiesty"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "King of England. Kemp says Spaniards look more cheerfully on Englishmen since the king kept their tottering monarchy from ruin. This is perhaps the English mediation of the peace between Spain and Portugal, concluded in 1668; Kemp does not say.",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q122553"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q122553"
+ },
+ {
+  "id": "boyle",
+  "type": "person",
+  "name": "Robert Boyle",
+  "forms": [
+   "Boyle",
+   "Learned man"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Natural philosopher. Kemp reports hearing that a learned man in England had refuted the chymists' three principles; a reader has written “Boyle” beside the line. A second note in the same reader's hand, beside Kemp's remarks on volatility and fixity, refers to Boyle “of fluidity and firmness”. Kemp does not name him.",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q43393"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q43393"
+ },
+ {
+  "id": "descartes",
+  "type": "person",
+  "name": "René Descartes",
+  "forms": [
+   "Renatus Deschartes",
+   "Deschartes",
+   "Descartes"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "French philosopher. Kemp found in him many principles he already leaned to, but thinks his hypothesis an old one new vamped and his system too conjectural for a true searcher of nature. Kemp holds, against Descartes's opinion but not his principles, that cold is the absence of motion.",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q9191"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q9191"
+ },
+ {
+  "id": "democritus",
+  "type": "person",
+  "name": "Democritus",
+  "forms": [
+   "Democritus"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Greek atomist philosopher. Kemp names him first among the ancients who held the hypothesis that Descartes claimed as new. He is not among those named in the passage of Plato's Theaetetus that Kemp cites.",
+  "sources": [
+   "Plato, <i>Theaetetus</i> 152e, https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0172%3Atext%3DTheaet.%3Asection%3D152e",
+   "https://www.wikidata.org/wiki/Q41980"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q41980"
+ },
+ {
+  "id": "protagoras",
+  "type": "person",
+  "name": "Protagoras",
+  "forms": [
+   "Protagoras"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Greek sophist. Plato's Theaetetus ranks him with Heraclitus and Empedocles among those who hold that all things arise from flux and motion. Kemp cites the dialogue for the antiquity of Descartes's hypothesis.",
+  "sources": [
+   "Plato, <i>Theaetetus</i> 152e, https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0172%3Atext%3DTheaet.%3Asection%3D152e",
+   "https://www.wikidata.org/wiki/Q169243"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q169243"
+ },
+ {
+  "id": "heraclitus",
+  "type": "person",
+  "name": "Heraclitus",
+  "forms": [
+   "Heraclitus"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Greek philosopher, named with Protagoras and Empedocles in Plato's Theaetetus as holding that all things arise from flux and motion. Kemp lists him among the ancient defenders of the hypothesis Descartes revived.",
+  "sources": [
+   "Plato, <i>Theaetetus</i> 152e, https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0172%3Atext%3DTheaet.%3Asection%3D152e",
+   "https://www.wikidata.org/wiki/Q41155"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q41155"
+ },
+ {
+  "id": "empedocles",
+  "type": "person",
+  "name": "Empedocles",
+  "forms": [
+   "Empedo"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Greek philosopher, named with Protagoras and Heraclitus in Plato's Theaetetus. Kemp lists him among the ancient defenders of the hypothesis Descartes revived. The name is divided at the line end.",
+  "sources": [
+   "Plato, <i>Theaetetus</i> 152e, https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0172%3Atext%3DTheaet.%3Asection%3D152e",
+   "https://www.wikidata.org/wiki/Q83375"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q83375"
+ },
+ {
+  "id": "epicharmus",
+  "type": "person",
+  "name": "Epicharmus",
+  "forms": [
+   "Epicharmus"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Greek comic poet. Plato's Theaetetus names him, with Homer, among the poets who agree with the doctrine of flux. Kemp lists him among the ancient defenders of the hypothesis Descartes revived.",
+  "sources": [
+   "Plato, <i>Theaetetus</i> 152e, https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0172%3Atext%3DTheaet.%3Asection%3D152e"
+  ],
+  "checked": true
+ },
+ {
+  "id": "plato",
+  "type": "person",
+  "name": "Plato",
+  "forms": [
+   "Platos"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Greek philosopher. Kemp cites his Theaetetus, “or booke de Scientia”, for the ancient philosophers who held what Descartes gave out as a new hypothesis.",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q859"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q859"
+ },
+ {
+  "id": "ficino",
+  "type": "person",
+  "name": "Marsilio Ficino",
+  "forms": [
+   "Marsilius Ficinus"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Florentine philosopher and translator of Plato into Latin. Kemp cites his epitome of the Theaetetus beside the dialogue itself.",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q192374"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q192374"
+ },
+ {
+  "id": "theseus",
+  "type": "person",
+  "name": "Theseus",
+  "forms": [
+   "Theseus"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Hero of Greek legend who found his way out of the Cretan labyrinth by a thread. Kemp says no naturalist gave him a principle to serve as Theseus's thread through the inner composition of natural bodies.",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q1320718"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q1320718"
+ },
+ {
+  "id": "bernard-of-treves",
+  "type": "person",
+  "name": "Bernard of Treves (Bernardus Trevisanus)",
+  "forms": [
+   "Bernard",
+   "Treuers"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Alchemical author of the later Middle Ages, in the printed tradition a count of the March of Treviso; the name is tangled with an alchemist Bernard of Trier. Kemp calls him Count of “Treuers”, an incomparable master, and quotes the second part of his book on alchemy on the four elements.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bernard_Trevisan",
+   "https://www.wikidata.org/wiki/Q456436"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q456436"
+ },
+ {
+  "id": "lull",
+  "type": "person",
+  "name": "Ramon Llull (pseudo-Lull)",
+  "forms": [
+   "Lully"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Majorcan philosopher, to whom a body of alchemical writing was falsely ascribed, the Testamentum first among it. Kemp calls him the chief father of the science and quotes chapters 53 and 24 of the Testament.",
+  "sources": [
+   "Science History Institute, “Testamentum Theorica”, https://digital.sciencehistory.org/works/gbdqo3i (seen as a search extract)",
+   "https://www.wikidata.org/wiki/Q193660"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q193660"
+ },
+ {
+  "id": "vogel-ewald",
+  "type": "person",
+  "name": "Ewald Vogel (Ewaldus Vogelius)",
+  "forms": [
+   "Ewaldus Vogelius"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Author of a book on the conditions of the philosophers' stone printed at Cologne in 1595, catalogued by the Bibliothèque nationale as <i>Ewaldi Vogel de Lapidis physici conditione</i>. Kemp calls him an industrious man in the art and quotes his second chapter, page 71. Which edition has the passage on that page was not established.",
+  "sources": [
+   "Bibliothèque nationale de France, catalogue général, https://catalogue.bnf.fr/ark:/12148/cb393147603"
+  ],
+  "checked": true
+ },
+ {
+  "id": "sendivogius",
+  "type": "person",
+  "name": "Michael Sendivogius",
+  "forms": [
+   "Michael sendiuogius"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Polish alchemist (1566–1636). His <i>De lapide philosophorum tractatus duodecim</i> (1604) is also known as <i>Novum lumen chymicum</i>. Kemp says that on the generation of metals he differs little in substance from this book.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Michael_Sendivogius",
+   "https://www.wikidata.org/wiki/Q552684"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q552684"
+ },
+ {
+  "id": "agricola",
+  "type": "person",
+  "name": "Georgius Agricola",
+  "forms": [
+   "George Agricola"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "German physician and writer on mining (1494–1555). Kemp says his works give only obscure hints of extracting metals by quicksilver, and that the method was never practised in the mines of Europe in ancient times.",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q76579"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q76579"
+ },
+ {
+  "id": "virgil",
+  "type": "person",
+  "name": "Virgil",
+  "forms": [
+   "Virgil"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Roman poet. Kemp quotes the golden bough of the sixth book of the Aeneid for the silver that grew again in the glass, and the “auri sacra fames” of the third book when left in the dark in the cave.",
+  "sources": [
+   "Virgil, <i>Aeneid</i> 6.143–144 and 3.56–57, https://www.thelatinlibrary.com/vergil/aen6.shtml",
+   "https://www.wikidata.org/wiki/Q1398"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q1398"
+ },
+ {
+  "id": "mancera",
+  "type": "person",
+  "name": "Antonio Sebastián de Toledo, Marqués de Mancera",
+  "forms": [
+   "Vice=Roy of Mexico",
+   "Vice Roy",
+   "Vice King",
+   "Vice-King"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Second Marqués de Mancera (1622–1715), viceroy of New Spain, who took office at Mexico on 15 October 1664. Kemp does not name him. He sailed in the same ship, was a friend to learning and to strangers, talked mathematics with Kemp before the captain and pilot, and promised to protect him although he was an Englishman.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Antonio_Sebasti%C3%A1n_%C3%81lvarez_de_Toledo,_2nd_Marquess_of_Mancera",
+   "Valencia Suárez, <i>Visitantes furtivos en Mérida, 1765</i> (2019), cited from the research notes, not opened again",
+   "https://www.wikidata.org/wiki/Q2333959"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q2333959"
+ },
+ {
+  "id": "carreto-leonor",
+  "type": "person",
+  "name": "Leonor Carreto, Marquesa de Mancera",
+  "forms": [
+   "German Lady",
+   "his Lady"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Wife of the viceroy, born at Vienna, daughter of the Marquis of Grana, imperial ambassador at Madrid; married in 1655. Kemp calls her a German lady and presented Latin verses in her praise on her birthday, kept at sea. She died at Tepeaca on the way home. Kemp does not name her.",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Leonor_Carreto"
+  ],
+  "checked": true
+ },
+ {
+  "id": "captain-capitana-azogues",
+  "type": "person",
+  "name": "The captain of the Capitana",
+  "forms": [
+   "Captaine",
+   "captaine",
+   "Captaines"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Took Kemp for a Fleming, was enraged when he proved an Englishman, and meant to send him back prisoner or leave him at Puerto Rico. Kemp does not name him. The general of the azogues of 1664 was Francisco Martínez de Granada, owner of one of the two galleons; the captain is perhaps the same man.",
+  "sources": [
+   "Todoavante, “Flota de Azogues 1664”, https://todoavante.es/index.php?title=Flota_de_Azogues_1664"
+  ],
+  "checked": false
+ },
+ {
+  "id": "italian-gentleman",
+  "type": "person",
+  "name": "Italian gentleman",
+  "forms": [
+   "Italian"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "A passenger in the viceroy's retinue, “a pretty scholler”, the only one who understood Kemp's Latin verses; he became Kemp's friend. Not identified.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "alcala-duke",
+  "type": "person",
+  "name": "The old Duke of Alcalá",
+  "forms": [
+   "Duke of Alcala"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Probably Fernando Afán de Ribera, third Duke of Alcalá (1583–1637), viceroy of Naples from 1629 to 1631. Kemp names him only as the father of his noble friend and the master of a chaplain who had the secret of transmutation.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Fernando_Af%C3%A1n_de_Ribera,_duke_of_Alcal%C3%A1_de_los_Gazules",
+   "https://es.wikipedia.org/wiki/Fernando_Af%C3%A1n_de_Ribera_y_T%C3%A9llez-Gir%C3%B3n"
+  ],
+  "checked": true
+ },
+ {
+  "id": "alcala-son",
+  "type": "person",
+  "name": "The son of the Duke of Alcalá",
+  "forms": [
+   "this Gentleman",
+   "noble man"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "A nobleman in Spain who lent Kemp choice alchemical authors. He had practised the art for many years at no more than two hundred ducats a year and gave his remedies to the poor. Perhaps the duke's natural son Fernando Enríquez de Ribera, knight of Santiago; the other, Payo, was then a bishop in America. Not identified with certainty.",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Fernando_Af%C3%A1n_de_Ribera_y_T%C3%A9llez-Gir%C3%B3n"
+  ],
+  "checked": false
+ },
+ {
+  "id": "alcala-chaplain",
+  "type": "person",
+  "name": "The Duke of Alcalá's chaplain",
+  "forms": [
+   "chapplaine",
+   "Chapplaine"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "One of two men known to Kemp's noble friend who had the true way of transmutation. He died many years before by drinking aqua fortis in mistake for spirits of wine. Kemp saw manuscripts he left. Not identified.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "montezuma",
+  "type": "person",
+  "name": "Montezuma (Moctezuma II)",
+  "forms": [
+   "çuma"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Ruler of Tenochtitlan at the Spanish conquest. Report had it that he drew a good part of his treasure from the cave north-west of Mexico. Kemp writes “Monteçuma”, divided at the line end, and calls him the grand Cazique.",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q141791"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q141791"
+ },
+ {
+  "id": "friend-of-kemp-and-oldenburg",
+  "type": "person",
+  "name": "“Your frend and Mine”",
+  "forms": [
+   "your frend",
+   "my frend already"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "A friend of both men who had revealed Kemp to Oldenburg as a student of chymistry and who saw in Spain the mineral Kemp brought from the cave. Perhaps Simon Delboe, through whom Oldenburg's letter and Kemp's covering letter passed. Kemp does not name him.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "english",
+  "type": "people",
+  "name": "Englishmen",
+  "forms": [
+   "Englishmen",
+   "Englishman",
+   "Englismen",
+   "English"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Unwelcome in Spanish galleons bound for the Indies in 1664. On board Kemp was suspected as a secret factor of the English nation or a spy; later the company said Englishmen were “Demonios” who knew all things. A miner in Mexico told him the people there were too covetous to be curious as Englishmen are.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "spaniards",
+  "type": "people",
+  "name": "Spaniards",
+  "forms": [
+   "spaniards",
+   "spaniard",
+   "spanish"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Kemp says they guard the Indies from strangers like an enchanted treasure, are little curious themselves, and would not believe that curiosity alone had brought him. Many of them had been deluded by the gold colour of the mineral in the cave.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "flemings",
+  "type": "people",
+  "name": "Flemings",
+  "forms": [
+   "Flemmen",
+   "flemmens"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Subjects of the Spanish Netherlands. The captain took Kemp for a Fleming and not the Biscayan he gave himself out to be. Flemings known to a miner in Mexico had made much money in Europe by the amethyst-like stones of Tasco.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "biscayans",
+  "type": "people",
+  "name": "Biscayans",
+  "forms": [
+   "Viscaner"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "People of Biscay in northern Spain; “Viscaner” is Kemp's English for Spanish vizcaíno. He went aboard under the character of one. The printed extract has “Biscaner”.",
+  "sources": [
+   "<i>Philosophical Transactions</i> no. 41 (1668), p. 817, quoted in the research notes"
+  ],
+  "checked": false
+ },
+ {
+  "id": "indians",
+  "type": "people",
+  "name": "Indians",
+  "forms": [
+   "Indians",
+   "Indian"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The native people of New Spain. An Indian guided Kemp to the cave and would not go in, then ran off at the echoes. Kemp calls the Indians otherwise valiant, and says an old superstition makes them afraid to show minerals to Europeans. The ancient Indians were said to have known how to use the cave's mineral.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "aristotelians",
+  "type": "people",
+  "name": "Aristotelians",
+  "forms": [
+   "Aristotelians",
+   "schoole Philosophy",
+   "peripatetick schoole",
+   "schooles"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The school philosophy Kemp studied in the Low Countries, with more applause from others than satisfaction to himself. He rejects its four elements, its matter and form, and its real qualities.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "paracelsians",
+  "type": "people",
+  "name": "Paracelsians",
+  "forms": [
+   "celsian tribe"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Followers of Paracelsus. Kemp calls the doctrine of elementary sulphur and mercury a novelty forged in the smoky ovens of the Paracelsian tribe, and applauds those who refute it. The word is divided at the line end; the name Paracelsus is struck out just before.",
+  "sources": [],
+  "checked": false
+ }
+]

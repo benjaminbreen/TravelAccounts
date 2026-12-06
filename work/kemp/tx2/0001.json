@@ -1,0 +1,23 @@
+{
+  "leaf": 1,
+  "kind": "journal",
+  "running_head": "",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "",
+      "date_iso": null,
+      "place_ms": "",
+      "text": "A preambular Letter, inserted heere by way\nof a preface, written to M[aste]r Henry Olden=\nBurg. Secretary to y[e] Royall Society, in w[hi]ch\nhe is aduised of y[e]. following discourse"
+    },
+    {
+      "continued": false,
+      "date_ms": "",
+      "date_iso": null,
+      "place_ms": "",
+      "text": "Sir\nI receaued your courteous Lines on y[e] 15th. of\nAgust. a time in w[hi]ch I began to be troubled w[i]th\naguish distempers, a disposition, (as you well\nknow) w[hi]ch. rendreth y[e] animal spirits, sluggish\nfor mental exercise, and verry vnfit to\ncomplye with so hard a task as you haue imposed\non me    S[i]r I hope you will conster this\npreamble not as a feigned apology but as a\niust excuse, and true cause of my slownes in\ncomplying w[i]th y[e] obligation of a reciprocall\ncorrespondence. And to giue you a conuincing\ntestimony of my promptitude heerin in order to\nobseruance of your commands, I haue already\nscribled some seauen or eight sheets, at y[e]\nbest interuals my infirmity hath afforded,\n[catchword] to"
+    }
+  ],
+  "uncertain": "'conster' has a letter altered or written over near its end (perhaps 'constrer' corrected). 'Agust.' is so spelled. 'distempers': the middle letters are overwritten in darker ink. The date 'y[e] 15th. of Agust.' is in the running text and gives no year, so it is not put in date_ms. Show-through from the verso is heavy but does not hide the text.",
+  "summary": "Heading: a preambular letter to Henry Oldenburg, secretary of the Royal Society, serving as preface. Kemp says he received Oldenburg's letter on 15 August while ill with an ague, excuses his slowness, and says he has already written seven or eight sheets."
+}

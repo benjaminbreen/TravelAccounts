@@ -1,0 +1,16 @@
+[
+ {
+  "first": "Sir",
+  "second": "S r",
+  "correct": "Sir",
+  "verdict": "first",
+  "note": "Written S with superscript ir; brought down to the line it is Sir. The second reader's S r is the same letters with the i dropped."
+ },
+ {
+  "first": "constrer",
+  "second": "conster",
+  "correct": "conster",
+  "verdict": "second",
+  "note": "c-o-n-s-t, then a heavy blot over one letter, then e-r. The blotted letter is taken as cancelled; if it stood it would be an r (constrer)."
+ }
+]

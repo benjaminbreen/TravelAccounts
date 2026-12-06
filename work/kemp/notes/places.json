@@ -1,0 +1,394 @@
+[
+ {
+  "id": "seville",
+  "type": "place",
+  "name": "Seuill",
+  "forms": [
+   "Sevill",
+   "Seuill",
+   "seuill",
+   "Seuil"
+  ],
+  "modern": "Seville, Spain",
+  "lat": 37.39,
+  "lon": -5.99,
+  "approx": false,
+  "note": "Kemp's home when he wrote. People who knew him in Seville exposed him as an Englishman a day out to sea. The prefatory letter is dated here on 28 August 1668 and the paper on 29 August.",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q8717"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q8717"
+ },
+ {
+  "id": "spain",
+  "type": "place",
+  "name": "Spaine",
+  "forms": [
+   "spaine"
+  ],
+  "modern": "Spain",
+  "lat": 40.0,
+  "lon": -4.0,
+  "approx": true,
+  "note": "Kemp sailed from Spain in 1664 and brought back to it some of the mineral from the cave. He says the Earl of Sandwich astonished Spain with his abilities.",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q29"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q29"
+ },
+ {
+  "id": "england",
+  "type": "place",
+  "name": "England",
+  "forms": [
+   "England"
+  ],
+  "modern": "England",
+  "lat": 52.5,
+  "lon": -1.5,
+  "approx": true,
+  "note": "Kemp's own country, to which he says he is less a stranger than to its language as now refined. A learned man in England had refuted the chymists' principles.",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q21"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q21"
+ },
+ {
+  "id": "sussex",
+  "type": "place",
+  "name": "Sussex",
+  "forms": [
+   "sussex"
+  ],
+  "modern": "Sussex, England",
+  "lat": 50.95,
+  "lon": -0.2,
+  "approx": true,
+  "note": "County of Kemp's childhood, where he saw furnaces for casting iron. The Weald of Sussex was then the chief seat of the English iron industry.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Wealden_iron_industry",
+   "https://www.wikidata.org/wiki/Q23346"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q23346"
+ },
+ {
+  "id": "horsham",
+  "type": "place",
+  "name": "Horsam",
+  "forms": [
+   "Horsam"
+  ],
+  "modern": "Horsham, West Sussex, England",
+  "lat": 51.06,
+  "lon": -0.33,
+  "approx": false,
+  "note": "Horsham, a market town in the Sussex Weald. As a child Kemp saw furnaces for casting iron not far from it, like the hornos Castellanos of Mexico but far larger. Blast furnaces stood in St Leonard's Forest east of the town from the 1580s; the works there are said to have stopped about 1650.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/St_Leonard%27s_Forest",
+   "https://www.wikidata.org/wiki/Q177544"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q177544"
+ },
+ {
+  "id": "low-countries",
+  "type": "place",
+  "name": "Low countries",
+  "forms": [
+   "Low countries"
+  ],
+  "modern": "Low Countries",
+  "lat": 51.0,
+  "lon": 4.5,
+  "approx": true,
+  "note": "Where Kemp studied school philosophy. He does not name the town or college.",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q476033"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q476033"
+ },
+ {
+  "id": "liege",
+  "type": "place",
+  "name": "Country of Liege",
+  "forms": [
+   "Liege"
+  ],
+  "modern": "Liège, Belgium",
+  "lat": 50.64,
+  "lon": 5.57,
+  "approx": true,
+  "note": "The prince-bishopric of Liège, “nigh Germany”, where Kemp saw furnaces for casting iron charged with coal and ore in alternate layers.",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q158835"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q158835"
+ },
+ {
+  "id": "germany",
+  "type": "place",
+  "name": "Germany",
+  "forms": [
+   "Germany"
+  ],
+  "modern": "Germany",
+  "lat": 51.0,
+  "lon": 10.0,
+  "approx": true,
+  "note": "Named only to place the country of Liège.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "naples",
+  "type": "place",
+  "name": "Naples",
+  "forms": [
+   "Naples"
+  ],
+  "modern": "Naples, Italy",
+  "lat": 40.85,
+  "lon": 14.27,
+  "approx": false,
+  "note": "The kingdom of Naples, governed for the King of Spain by a viceroy. The old Duke of Alcalá held the office from 1629 to 1631.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Fernando_Af%C3%A1n_de_Ribera,_duke_of_Alcal%C3%A1_de_los_Gazules",
+   "https://www.wikidata.org/wiki/Q173065"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q173065"
+ },
+ {
+  "id": "italy",
+  "type": "place",
+  "name": "Italy",
+  "forms": [
+   "Italy"
+  ],
+  "modern": "Italy",
+  "lat": 42.5,
+  "lon": 12.5,
+  "approx": true,
+  "note": "Where the Duke of Alcalá's son had seen true effects of the art of transmutation.",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q38"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q38"
+ },
+ {
+  "id": "europe",
+  "type": "place",
+  "name": "Europe",
+  "forms": [
+   "Europe",
+   "Europaean",
+   "Europaeans"
+  ],
+  "modern": "Europe",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Kemp says the Castilian furnaces came to Mexico from Europe, that extraction by quicksilver was never practised in European mines in ancient times, and that the Indians fear to show minerals to Europeans and white men.",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q46"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q46"
+ },
+ {
+  "id": "indies",
+  "type": "place",
+  "name": "The Indies",
+  "forms": [
+   "West Indies",
+   "Indies",
+   "new world"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Spanish America. Kemp resolved to see “that grand Magazin of mineral treasures” with his own eyes. He says the Spaniards keep it from strangers like an enchanted treasure, and that without quicksilver the Indies would not be worth half what they are.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "atlantic",
+  "type": "place",
+  "name": "The passage at sea",
+  "forms": [
+   "boysterous seas"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The Atlantic crossing of 1664 in the Capitana of the Azogues. Kemp gives no courses or dates. He was found to be an Englishman after a day's sailing and was threatened with being left at Puerto Rico.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "puerto-rico",
+  "type": "place",
+  "name": "Puerto rico",
+  "forms": [
+   "Puerto rico"
+  ],
+  "modern": "Puerto Rico",
+  "lat": 18.2,
+  "lon": -66.4,
+  "approx": true,
+  "note": "Island where the captain meant to leave Kemp in safe keeping, as had been done to many in like cases. He was not put ashore, and the text does not say that the ship called there.",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q1183"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q1183"
+ },
+ {
+  "id": "veracruz",
+  "type": "place",
+  "name": "Vera Cruz",
+  "forms": [
+   "Vera Cruz"
+  ],
+  "modern": "Veracruz, Mexico",
+  "lat": 19.19,
+  "lon": -96.14,
+  "approx": false,
+  "note": "Port of New Spain on the Gulf of Mexico, where Kemp landed. The azogues of 1664 entered Veracruz on 30 July.",
+  "sources": [
+   "Todoavante, “Flota de Azogues 1664”, https://todoavante.es/index.php?title=Flota_de_Azogues_1664",
+   "https://www.wikidata.org/wiki/Q173270"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q173270"
+ },
+ {
+  "id": "xalapa",
+  "type": "place",
+  "name": "Jalapa",
+  "forms": [
+   "Jalapa"
+  ],
+  "modern": "Xalapa, Veracruz, Mexico",
+  "lat": 19.54,
+  "lon": -96.92,
+  "approx": false,
+  "note": "Town on the road from Vera Cruz to Mexico, which Kemp passed without stopping. He calls it renowned for a drug of its name, the purgative root jalap.",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q221051"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q221051"
+ },
+ {
+  "id": "fiery-mountains",
+  "type": "place",
+  "name": "Fyery mountaines",
+  "forms": [
+   "fyery"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Volcanoes seen on the road from Vera Cruz to Mexico. Kemp names none and passes them over. The road runs near the Pico de Orizaba and Popocatépetl. Not identified.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "mexico",
+  "type": "place",
+  "name": "Mexico",
+  "forms": [
+   "Mexico"
+  ],
+  "modern": "Mexico City, Mexico",
+  "lat": 19.43,
+  "lon": -99.13,
+  "approx": false,
+  "note": "The city, “seated in a spaciouse Lake” ringed with mountains, and the kingdom of New Spain, which Kemp calls by the same name. He stayed almost two years, from 1664 to 1666, studying minerals and refining.",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q1489"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q1489"
+ },
+ {
+  "id": "lake-texcoco",
+  "type": "place",
+  "name": "The Lake",
+  "forms": [
+   "Lake"
+  ],
+  "modern": "Lake Texcoco, Mexico",
+  "lat": 19.47,
+  "lon": -99.0,
+  "approx": true,
+  "note": "The lakes of the Valley of Mexico, of which Lake Texcoco was the largest. Kemp gives the circuit as 50 leagues by report and places the cave beyond the lake to the north-west of the city.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "kemp-cave",
+  "type": "place",
+  "name": "The cave north-west of Mexico",
+  "forms": [
+   "caue",
+   "foresayd Hill"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "A cave some leagues north-west of Mexico, beyond the lake, high on a hillside, its mouth blocked with stones; said to be haunted and to have supplied Montezuma's treasure. Kemp rode there with an Indian guide, and gathered the same glittering mineral on a hill some leagues further. Not identified.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "taxco",
+  "type": "place",
+  "name": "Tasco",
+  "forms": [
+   "Tasco"
+  ],
+  "modern": "Taxco de Alarcón, Guerrero, Mexico",
+  "lat": 18.56,
+  "lon": -99.61,
+  "approx": false,
+  "note": "Silver-mining town south-west of Mexico. A miner showed Kemp stones gathered in great abundance in its mines, which he took for amethysts; they were of no esteem there. The printed extract has “Taso”. Kemp does not say he went there.",
+  "sources": [
+   "<i>Philosophical Transactions</i> no. 41 (1668), quoted in the research notes",
+   "https://www.wikidata.org/wiki/Q990095"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q990095"
+ },
+ {
+  "id": "peru",
+  "type": "place",
+  "name": "Peru",
+  "forms": [
+   "Peru"
+  ],
+  "modern": "Peru",
+  "lat": -12.0,
+  "lon": -75.0,
+  "approx": true,
+  "note": "Kemp tried on the cave mineral a way of boiling the mixture over the fire “found out in Peru for such difficult cases”, and says extraction by quicksilver is thought to have been first found out there. Amalgamation was in fact worked out at Pachuca in New Spain in 1554 and reached Peru in 1571.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Patio_process",
+   "https://www.wikidata.org/wiki/Q419"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q419"
+ }
+]

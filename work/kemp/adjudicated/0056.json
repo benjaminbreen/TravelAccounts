@@ -1,0 +1,9 @@
+[
+ {
+  "first": "pretiou",
+  "second": "pretious",
+  "correct": "pretiou[s]",
+  "verdict": "equivalent",
+  "note": "the word runs into the gutter; 'pretio' and part of u are visible and both readers supply the rest"
+ }
+]

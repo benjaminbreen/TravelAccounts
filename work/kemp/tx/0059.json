@@ -1,0 +1,25 @@
+{
+  "leaf": 59,
+  "kind": "journal",
+  "running_head": "",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "",
+      "date_iso": null,
+      "place_ms": "",
+      "margin": "=",
+      "text": "is so easye that it is called, _Ludus puerorum\net opus Mulierum._ If I could transfuse into\nyour inmost thoughts, y[e] reasons of my satisfac=\ntion in this science, with those secret experi\nments w[hi]ch demonstrat~~eth~~ its truth, you would\nbe of my opinion, and in Loue with this admirable\nart; there are some obseruables and experiments\nw[hi]ch haue too nigh a connection with y[e] secret\nof secretes, to be saffely trusted to y[e] pen in\ncleere termes. but as for parabolicall and\nænigmaticall descriptions I hold it handsomer\nfor me to be wholy silent, then to presume to\nvse already such canting Language, of w[hi]ch I\nshall neuer be any greate frend. Yet if I\nfind, that these rude reflections, of mine find a\nfauourable acceptance at your hands, I shall\nbe encouraged to giue you a farr greater light\nof certaine experiments of mine w[hi]ch I hould for\nsecrets. Time obliges me to begg your pardon\nnot for ceasing to continue on in my discourse,\nbut rather for hauing continued so Long. I shall\nneuer cease to continue and remaine."
+    },
+    {
+      "continued": false,
+      "date_ms": "Seuil 29 Aug[us]t. an 1668.",
+      "date_iso": "1668-08-29",
+      "place_ms": "Seuil",
+      "margin": "",
+      "text": "Your Faithful frend and\nseruant Richard Kemp. [flourish]\nSeuil 29 Aug[us]t. /\nan 1668."
+    }
+  ],
+  "uncertain": "The day of the month is '2' followed by a digit that is blotted or overwritten: read 29, but 28 or 20 is possible. The date stands at the lower left, level with the signature, in a slightly different ductus and darker ink from the text; it may be by the writer or added. 'Seuil' is written with a suspension stroke after the l; a looped mark precedes it. 'easye': the final letter is small and raised. 'demonstrat' has its ending 'eth' struck. A double stroke stands in the left margin beside 'fauourable acceptance'. Brown stains run diagonally across the page; all text under them is legible. Adjudication: the second figure of the day has the round head and long leftward tail of a 9; the head is filled with black ink and shows two lighter spots, as if written over another figure (perhaps 8). The '2' is in lighter brown; 'Seuil', the blotted figure, 'Augt.' and 'an 1668.' are darker. The letter forms (large S, looped g, 'an') agree with the text hand. On 'easye' the small raised e carries a short cross-stroke that may be its own bar or a cancel.",
+  "summary": "The rest of the work is so easy it is called 'Ludus puerorum et opus Mulierum'. Kemp says some experiments are too near the secret of secrets to write plainly, and he will not use enigmatic language; if these reflections are well received he will give more light on experiments he holds as secrets. He signs as faithful friend and servant, dated Seville, 29 August 1668."
+}

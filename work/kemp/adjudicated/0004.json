@@ -1,0 +1,30 @@
+[
+ {
+  "first": "theyre",
+  "second": "theire",
+  "correct": "theire",
+  "verdict": "second",
+  "note": "t-h-e, a short stroke with no descender and no dot, r-e. The writer's y always descends, so the stroke is an undotted i."
+ },
+ {
+  "first": "negotia",
+  "second": "negoti",
+  "correct": "negotia",
+  "verdict": "first",
+  "note": "The line has negotians; the caret stands under the join of a and n, with tio above."
+ },
+ {
+  "first": "ns",
+  "second": "ans",
+  "correct": "ns",
+  "verdict": "first",
+  "note": "As the previous record: negotia^tio^ns."
+ },
+ {
+  "first": "",
+  "second": "Your serv",
+  "correct": "Your. seru[an]t",
+  "verdict": "equivalent",
+  "note": "Both readers have the signature; they differ in whether it stands before or after the bracketed date line. The letter after r is u (two minims), as the first reading has it."
+ }
+]

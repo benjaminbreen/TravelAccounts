@@ -1,0 +1,30 @@
+[
+ {
+  "first": "calling out with a Loud voice to y",
+  "second": "",
+  "correct": "calling out with a Loud voice to y",
+  "verdict": "equivalent",
+  "note": "Only how the manuscript's bracket mark was recorded ([bracket mark] / a bare bracket); the words are the same in both readings."
+ },
+ {
+  "first": "wittnes",
+  "second": "witnes",
+  "correct": "wittnes",
+  "verdict": "first",
+  "note": "Two t's."
+ },
+ {
+  "first": "",
+  "second": "]",
+  "correct": "[bracket mark]",
+  "verdict": "equivalent",
+  "note": "Only how the manuscript's bracket mark was recorded ([bracket mark] / a bare bracket); the words are the same in both readings."
+ },
+ {
+  "first": "Europaeans",
+  "second": "Europæans",
+  "correct": "Europaeans",
+  "verdict": "equivalent",
+  "note": "a and e written joined; ligature or separate letters is a convention."
+ }
+]

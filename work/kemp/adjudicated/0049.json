@@ -1,0 +1,9 @@
+[
+ {
+  "first": "The ore then being ground ed calcined ... hauing discouered y",
+  "second": "",
+  "correct": "The ore then being ground^ed^ calcined ... hauing discouered ~~then~~ y[e]",
+  "verdict": "equivalent",
+  "note": "both readers have the same text; the difference comes from how the opening bracket before 'The ore' was recorded. tx now has [bracket mark]"
+ }
+]

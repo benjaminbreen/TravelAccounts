@@ -1,0 +1,23 @@
+[
+ {
+  "first": "theire",
+  "second": "there",
+  "correct": "theire[?]",
+  "verdict": "unreadable",
+  "note": "A blot covers one letter's width between 'the' and 're'; it may be an i, or an i blotted out."
+ },
+ {
+  "first": "on",
+  "second": "in",
+  "correct": "on",
+  "verdict": "first",
+  "note": "Round first letter with no dot; compare 'in yeare' in the line above."
+ },
+ {
+  "first": "Y",
+  "second": "Ye",
+  "correct": "Y[e]",
+  "verdict": "equivalent",
+  "note": "Expansion only: written Ye on the line with a large Y."
+ }
+]

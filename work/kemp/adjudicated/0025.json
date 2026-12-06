@@ -1,0 +1,30 @@
+[
+ {
+  "first": "Y",
+  "second": "Ye",
+  "correct": "Y[e]",
+  "verdict": "equivalent",
+  "note": "Expansion only: written Ye on the line with a large Y; tx keeps Y[e]."
+ },
+ {
+  "first": "Y",
+  "second": "Ye",
+  "correct": "Y[e]",
+  "verdict": "equivalent",
+  "note": "Expansion only: written Ye on the line with a large Y; tx keeps Y[e]."
+ },
+ {
+  "first": "so",
+  "second": "",
+  "correct": "so",
+  "verdict": "first",
+  "note": "'yt' is written above the space between 'So' and 'when', with no caret: so ^y[a]t^ when."
+ },
+ {
+  "first": "",
+  "second": "so",
+  "correct": "",
+  "verdict": "first",
+  "note": "Same place: 'so' comes before the inserted 'yt'."
+ }
+]

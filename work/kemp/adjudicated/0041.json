@@ -1,0 +1,9 @@
+[
+ {
+  "first": "Ye",
+  "second": "Y",
+  "correct": "Y[e]",
+  "verdict": "equivalent",
+  "note": "expansion convention only; the e is written on the line after the Y"
+ }
+]

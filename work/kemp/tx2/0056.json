@@ -1,0 +1,25 @@
+{
+  "leaf": 56,
+  "kind": "journal",
+  "running_head": "",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "",
+      "date_iso": null,
+      "place_ms": "",
+      "margin": "",
+      "text": "I think I shall not venture to burden you with\nany such volumes any more, pray pardon my\nconfidence and esteeme me as I ame and\nallwaise shall be\nYour euer affectionat ~~seruant~~ freind\nand seruant Richard Kemp. [flourish]"
+    },
+    {
+      "continued": false,
+      "date_ms": "",
+      "date_iso": null,
+      "place_ms": "",
+      "margin": "//",
+      "text": "y[e] Postscript\nSir.\nI haue, a small respite of time giuen ^me^ to\nadd a word or two more, part of w[hi]ch I haue\nalready spent in reuiewing in hast some\nparts of these discourses, w[i]th no small confu=\nsion to see so indigested a chaos, but not\nto spend any parcel of time (w[hi]ch is now so pretious[?]\nin needlesse excuses and Apologies, I shall\nonly reflect of my passing in silence y[e]\nTheory of y[e] generation of Mettals w[hi]ch\n~~was~~ to Learne, was one of y[e] cheifest Motiues of\n[catchword] my"
+    }
+  ],
+  "uncertain": "Two entries: the close of the letter with the signature block, then the postscript under its own heading 'y[e] Postscript', all in the same hand. The struck word in the subscription reads 'seruant', replaced by 'freind' squeezed in at the edge. A looped flourish follows the signature. 'pretious' is cut by the gutter (only 'pretio' is visible) and the closing bracket is not visible. 'I haue' at the start of the postscript is written as a large joined initial. A double-stroke mark (//) stands in the left margin beside 'Theory of y[e] generation'. The struck word at the start of the last line reads 'was'.",
+  "summary": "Kemp closes and signs the letter as Oldenburg's friend and servant. A postscript begins: given a short respite, he has reviewed the letter in haste and notes that he passed over the theory of the generation of metals, which was one of his chief motives."
+}

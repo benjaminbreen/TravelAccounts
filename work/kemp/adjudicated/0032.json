@@ -1,0 +1,16 @@
+[
+ {
+  "first": "e",
+  "second": "a",
+  "correct": "e",
+  "verdict": "first",
+  "note": "The letter inserted above the caret is e (the loop form of the superscript e in 'ye'); the letter beneath it on the line is blotted."
+ },
+ {
+  "first": "continual",
+  "second": "continuall",
+  "correct": "continual",
+  "verdict": "first",
+  "note": "One l, followed by a small mark; the long stroke crossing here is the descender of 'of' in the line above."
+ }
+]

@@ -1,0 +1,16 @@
+[
+ {
+  "first": "honered",
+  "second": "honored",
+  "correct": "honered",
+  "verdict": "first",
+  "note": "h-o-n-e-r-e-d; the letter after n has the same form as the e after r."
+ },
+ {
+  "first": "lye",
+  "second": "bye",
+  "correct": "lye",
+  "verdict": "first",
+  "note": "A tall looped l running straight into y, without the closed bowl of the b in 'by' two lines above."
+ }
+]

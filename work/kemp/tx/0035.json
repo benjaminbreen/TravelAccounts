@@ -1,0 +1,21 @@
+{
+  "leaf": 35,
+  "kind": "journal",
+  "running_head": "",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "",
+      "date_iso": null,
+      "place_ms": "",
+      "margin": "",
+      "text": "this was sayd to be~~e~~ guilded all ouer w[i]th a\ncertaine Leafe gould, w[hi]ch had deluded many\nspaniards with its promising coulour, they\nneuer being able to reduce it into a body, nether\nby Quicksiluer nor fusion; yet y[e] fame rann~~s~~[?]\nthat y[e] auncient Indians knew ~~[illegible]~~how to make\nvse of it, and that y[e] grand Cazique Monte\nçuma had borrowed from thence a considera\nble portion of his treasure, [bracket mark] it had also\ny[e] bad fame of being haunted with Malignant\nspirits, as there are many others in those\ncountries, this was not enough to refraine\nmy desire of seeing it, being impelled there=\nvnto more by a iust curiosity then any\ngreat hopes I harbored in my thoughts of it.\n[bracket mark] I rid thither one Morning taking w[i]th me only\nan Indian for my Guyd w[i]th a tinderbox and\na candle, and some other instruments fit for\nsuch a designe. I found it situated something\nhigh in a Verry conuenient place for generation\nof Mettals, but y[e] mouth so barricaded with\nstones, that both I and my Indian had enough\nto doe to cleare a sufficient passage for my\n[catchword] entrance",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "Line 1: 'be' has a second letter struck or blotted after it. Line 5: 'rann' ends in a blotted letter, perhaps a struck s. Line 6: a letter is struck before 'how', and a small 'e' or mark stands under the 'o'. Line 7: 'Cazique' has the third letter written above a caret, over an altered letter. Lines 7-8: the name is divided 'Monte' / 'çuma'; the first letter of the second part is a c with a tail (cedilla) or possibly a G. An angular bracket mark stands after 'treasure,' and another before 'I rid thither'; they look like later marks setting off a passage. Adjudication: the z of 'Cazique' is on the line over an earlier letter, with a caret beneath; the second part of the name begins with ç (c with a tail).",
+  "summary": "The cave was said to be gilded all over with a leaf gold that the Spaniards could not reduce by quicksilver or fusion, to have supplied part of Montezuma's treasure, and to be haunted. Kemp rides there one morning with an Indian guide, a tinderbox and a candle, and finds the mouth blocked with stones."
+}

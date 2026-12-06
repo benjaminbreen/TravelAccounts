@@ -1,0 +1,21 @@
+{
+  "leaf": 44,
+  "kind": "journal",
+  "running_head": "",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "",
+      "date_iso": null,
+      "place_ms": "",
+      "margin": "",
+      "text": "of opinion that gould in its selfe is a meere dead\nsubstance whether ~~it~~ ~~drawne~~ it be drawne\n~~whether it be~~ in to a ~~liquor~~ ^water^, or into an oyle\naccording to y[e] vulgar practises of chimists:\nnether can I beleeue that it hath ^in it selfe^ any\nactiuity at all vnlesse it be vppon human\nbodies. but ^for^ that secret vegetation of\ny[e] Philosophers by w[hi]ch it ripneth in to a\na substance more then perfect, it must\nnecessaryly receaue that vertue extrinsecaly\nfrom that wonderful menstruum minerale\n~~&~~ or vegetabile so called from its effects.\nof this I am perswaded I can giue some\nsmall account, but by reason I haue\nnot meanes and aduantages at present\nto proceed on with what I haue found,\nI shall forbeare till a better occasion to\nspeake more of it, iudging ^it^ not ~~conue~~[?]\n~~nient~~[?] ^handsome^ to bragg too much before my time.\n  But to returne to y[e] Minerall art\npractised in y[e] Country of Mexico, They\nvse also in some cases y[e] way of melting by\n[catchword] fier",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "Line 3: the struck words at the start are read 'whether it be' through heavy deletion; the struck word under 'water' is read 'liquor'. Lines 8-9: 'a' is written at the end of one line and again at the start of the next. Line 12: the line opens with a struck '&' or similar sign before 'or'. Lines 18-19: the struck word divided across the line end is read 'conue / nient' but is heavily cancelled. The word 'fier' at the foot stands in the catchword position, but the next page opens 'w[hi]ch is cheifly', so it runs on as text and is not repeated there. 'But to returne' begins a new indented paragraph; no heading.",
+  "summary": "Kemp holds that gold in itself is a dead substance, whether drawn into a water or an oil, and must receive its 'secret vegetation' from the mineral or vegetable menstruum; he defers saying more. He returns to the mineral art practised in Mexico, where melting by fire is also used in some cases."
+}

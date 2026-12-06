@@ -1,0 +1,9 @@
+[
+ {
+  "first": "imagina",
+  "second": "imagina=",
+  "correct": "imagina",
+  "verdict": "first",
+  "note": "No hyphen or = at the line end; only the trailing stroke of the a."
+ }
+]

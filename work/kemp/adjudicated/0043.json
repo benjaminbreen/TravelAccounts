@@ -1,0 +1,30 @@
+[
+ {
+  "first": "Europaean",
+  "second": "Europæan",
+  "correct": "Europaean",
+  "verdict": "first",
+  "note": "a and e are separate letters, the e small and raised; not a ligature"
+ },
+ {
+  "first": "analo",
+  "second": "analo=",
+  "correct": "analo-",
+  "verdict": "first",
+  "note": "a single stroke at the line end"
+ },
+ {
+  "first": "",
+  "second": "so sweetly",
+  "correct": "so sweetly",
+  "verdict": "second",
+  "note": "the insertion begins with long s and o, then 'sweetly'"
+ },
+ {
+  "first": "sweetly",
+  "second": "",
+  "correct": "",
+  "verdict": "second",
+  "note": "'sweetly' stands before the doubtful 'it', not after; the insertion reads 'so sweetly it[?] entreth'"
+ }
+]

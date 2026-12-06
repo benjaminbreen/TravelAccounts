@@ -24,6 +24,8 @@ No edition or translation was found.
 
 **The wreck of the Constantia, 1741–1742.** The commander's relation and journal of the loss of a Dutch East India Company yacht off Martaban with envoys of the King of Kandy aboard, and of the survivors' months at Martaban, Syriam and Pegu. Nationaal Archief, The Hague, VOC 1.04.02, inv. 2559, fol. 1422–1457.
 
+**Richard Kemp's voyage to Mexico, 1664–1668.** A letter from an Englishman at Seville to Henry Oldenburg of the Royal Society: his studies in chymistry, his passage to New Spain in the flagship of the quicksilver fleet of 1664 passing as a Biscayan, a cave near the city of Mexico, and the refining of silver with quicksilver. Royal Society, London, MS/366/4/4. Oldenburg printed a reworded abridgement in the *Philosophical Transactions* in 1668; the full text is given here.
+
 - 70 pages, about 12,300 words of Dutch, with an English translation
 - an introduction, 157 notes, and maps of the journey and of the Gulf of Martaban
 
@@ -37,6 +39,8 @@ Rob Roy journal (sampled): every leaf was read once. Thirty-four leaves (11,744 
 
 Bishop of Nanking's journey (read twice): every page was read twice and the 504 differences of substance were settled against the image. The first reading was wrong in 399 of 13,049 words, an accuracy of 96.9 per cent. Differences of accent and word division alone were not adjudicated except in names. Tone marks on Chinese names are the least certain readings.
 Wreck of the Constantia (read twice): every page was read twice and 605 differences were settled against the image, 279 of them differences of convention. The first reading was wrong in 272 of 12,271 words, an accuracy of 97.8 per cent. Line ends cut off by the binding on left-hand pages are supplied in square brackets. The village names between the landing place and Martaban are the least certain readings.
+
+Kemp's voyage to Mexico (read twice): every page was read twice; 72 differences of substance were settled against the image, 24 of them differences of convention. The first reading was wrong in 21 of 10,770 words, an accuracy of 99.8 per cent. Most remaining doubts are in words Kemp struck out. A small note in another hand on the last page could not be read.
 
 A fourth text was read and set aside. The Évora manuscript headed as a relation given by Estêvão Lopes of the Pacheco embassy to Peking (Cod. CXVI/2-11, n.º 45) proved to be a partial copy of a letter printed at Lisbon in 1754. The working files are in `work/lopes/`.
 

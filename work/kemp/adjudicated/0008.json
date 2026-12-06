@@ -1,0 +1,16 @@
+[
+ {
+  "first": "hold",
+  "second": "hould",
+  "correct": "hold",
+  "verdict": "first",
+  "note": "h-o, one short stroke with a tick above it, d. There are not the two minims of a u; the short stroke is taken as l."
+ },
+ {
+  "first": "y",
+  "second": "ye",
+  "correct": "y[e]",
+  "verdict": "equivalent",
+  "note": "The e is written on the line here; expansion convention."
+ }
+]

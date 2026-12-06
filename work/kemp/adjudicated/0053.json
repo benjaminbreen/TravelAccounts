@@ -1,0 +1,9 @@
+[
+ {
+  "first": "When by y",
+  "second": "",
+  "correct": "When by y[e]",
+  "verdict": "equivalent",
+  "note": "both readers have the same words; the difference comes from how the opening bracket before 'When by' was recorded. tx now has [bracket mark]"
+ }
+]

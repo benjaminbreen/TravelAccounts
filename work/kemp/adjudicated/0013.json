@@ -1,0 +1,9 @@
+[
+ {
+  "first": "conspicouus",
+  "second": "conspicouas",
+  "correct": "conspicouus[?]",
+  "verdict": "unreadable",
+  "note": "c-o-n-s-p-i-c-o-u, then a letter that may be u or an open a, then s. The image does not decide between -uus and -uas."
+ }
+]

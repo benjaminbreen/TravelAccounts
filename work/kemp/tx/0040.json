@@ -1,0 +1,21 @@
+{
+  "leaf": 40,
+  "kind": "journal",
+  "running_head": "",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "",
+      "date_iso": null,
+      "place_ms": "",
+      "margin": "[short stroke in the left margin beside 'vnctuousnes']\n[small star-like mark in the right margin beside 'a greater hazzard. Knowing this I']",
+      "text": "sand in a strong reuerberating fier, but heere\nwas little roome for obseruation obseruation by\nreason of its adust drienes, not able to\nafford any Visible fumes fit for such a discouery.\nWherfore I contriued another way, w[hi]ch was to\nboyle it in Water, w[hi]ch being powred of, ^then^ to\nobserue y[e] alcali this water left after its\neuaporation. by which meanes I discouered\nthat it abounded rather in sulphureous\nvnctuousnes ~~rather~~ then saline acrimony.\nor els I think my eyes in y[e] caue had runn\na greater hazzard. Knowing this I\napplyed first y[e] Quicksiluer mingled with\ny[e] ordinary Magistrals as they call them\nvsed in that country to ^2^ breake and ^1^ curb\ny[e] force of those sulphureous impediments.\nof these Magistrals I shall speake in another\noccasion. but finding these to take no effect,\nI encouraged y[e] Quicksiluer with y[e] caput mortuum\nof ~~[illegible]~~ Vitriol and salpeeter, w[hi]ch is kept as a\nsecret amongst y[e] cheifest mine men, but with\nas little signes of y[e] Quicksiluer's operation as\nbefore. I boyled ^then^ my mixture ouer y[e] fier\n[catchword] a way",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "Line 2: 'obseruation' is written twice, the second time darker; neither is clearly struck. Line 15: the figures 2 and 1 are written above 'breake' and 'curb', apparently to reverse their order. Line 20: a short word is struck after 'of' (three or four letters, not read). A small mark stands in the gutter beside line 12. The words 'a way' at the foot stand in the catchword position, but the next page opens 'found out in Peru', so they run on as text and are not repeated there. Adjudication: 'Magistrals' reads M-a-g-i-s-t-r-a-l-s both times, the g open-topped with a looped descender.",
+  "summary": "The dry sand gives no visible fumes in a reverberating fire, so Kemp boils it in water and examines the alkali left on evaporation, finding it sulphureous and unctuous rather than saline. He tries quicksilver with the ordinary magistrals, then with the caput mortuum of vitriol and saltpetre, without effect."
+}

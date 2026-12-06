@@ -1,0 +1,17 @@
+{
+  "leaf": 12,
+  "kind": "journal",
+  "running_head": "",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "",
+      "date_iso": null,
+      "place_ms": "",
+      "margin": "Boyle",
+      "text": "that a Learned man in England hath egregiously\ndemonstrated ~~it~~ against y[e]. chymists; yet in\nmy poore opinion as I tould them, there was\nneuer any true Chimist~~s~~ that hath euer\ndefended those Principles for simple elements\nnay ^y[a]t^ they made ^it theire^ only worke to inculcate to\ntheire readers that ^theire^ elements are not\nsimple but compounded substances. and y[e]\nreason is cleare, for those imaginary\nincompleat elements, are instruments too\nremote and too simple, for art to frame\ntheirwith any mineral substance, and much\nLesse y[e] Philosophical elixir, which true\nChimists aymed to teach in theire theories\nto Posterity, neuer pretending to erect an\nvniuersal hypothesis in order to speculatiue\nPhilosophy. This is admirably discussed by\nthat incomparable Master of this Art\n~~Count~~ Bernard ^Count^ of Treuers in y[e]. 2d part\nof his booke of Alchimia, _elementa quatuor_\n(saith he) _æque sunt ad Informationem_\n_Asini vel Bouis apta, ac ad metalla,_\n_primo namq[ue] fieri debent per Naturam_"
+    }
+  ],
+  "uncertain": "The marginal 'Boyle' beside line 1 is in a different, smaller cursive hand from the text (a reader's note identifying the 'Learned man in England'). Line 2: a short struck word after 'demonstrated', probably 'it'. Line 4: 'Chimist' has a final letter struck or blotted. Line 6: 'y[a]t' and 'it theire' are inserted above the line, and a small struck mark (perhaps 'it') stands above 'they'. 'ac' in the Latin is overwritten. 'Treuers' is so spelled. The Latin quotation runs on to the next page; no catchword visible.",
+  "summary": "Kemp reports hearing that a learned man in England (marked Boyle in the margin) has refuted the chymists' three principles, and replies that no true chymist held them to be simple elements. He cites Count Bernard of Treves, part 2 of his book of Alchimia, on the four elements."
+}

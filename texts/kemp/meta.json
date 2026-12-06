@@ -1,0 +1,203 @@
+{
+ "slug": "kemp",
+ "short": "Richard Kemp's voyage to Mexico",
+ "title": "A letter to Henry Oldenburg on chymistry, a voyage from Spain to Mexico and the minerals of that kingdom",
+ "keeper": "Richard Kemp",
+ "dates": "1664 – 29 August 1668",
+ "years": [
+  1664,
+  1668
+ ],
+ "repository": "Royal Society, London",
+ "shelfmark": "MS/366/4/4",
+ "language": "English",
+ "kind": "Letter",
+ "regions": [
+  "Mexico",
+  "Spain",
+  "Atlantic"
+ ],
+ "translated": false,
+ "reading": "twice",
+ "summary": "An Englishman living at Seville answers the secretary of the Royal Society, who had asked him for observations of Mexico. He tells how he studied chymistry in Spain, got aboard the flagship of the quicksilver fleet in 1664 passing as a Biscayan, was found out as English a day from port, and won over the new viceroy with Latin verses. He stayed almost two years in the city of Mexico, went into a cave said to be lined with leaf gold, and describes step by step how silver was refined with quicksilver.",
+ "cover": 1,
+ "leaves": 61,
+ "leafLabel": "Image",
+ "source": {
+  "name": "Royal Society, Science in the Making",
+  "url": "https://makingscience.royalsociety.org/items/ms_366_4_4",
+  "pageUrl": "https://makingscience.royalsociety.org/items/ms_366_4_4",
+  "image": "{id}/full/{w},/0/default.jpg",
+  "ids": [
+   "https://rs-images.cogapp.cloud/iiif/3/MS%2FMS_366_4%2FMS_366_4_4%2Ftif%2FMS_366_4_4_0001.ptif",
+   "https://rs-images.cogapp.cloud/iiif/3/MS%2FMS_366_4%2FMS_366_4_4%2Ftif%2FMS_366_4_4_0002.ptif",
+   "https://rs-images.cogapp.cloud/iiif/3/MS%2FMS_366_4%2FMS_366_4_4%2Ftif%2FMS_366_4_4_0003.ptif",
+   "https://rs-images.cogapp.cloud/iiif/3/MS%2FMS_366_4%2FMS_366_4_4%2Ftif%2FMS_366_4_4_0004.ptif",
+   "https://rs-images.cogapp.cloud/iiif/3/MS%2FMS_366_4%2FMS_366_4_4%2Ftif%2FMS_366_4_4_0005.ptif",
+   "https://rs-images.cogapp.cloud/iiif/3/MS%2FMS_366_4%2FMS_366_4_4%2Ftif%2FMS_366_4_4_0006.ptif",
+   "https://rs-images.cogapp.cloud/iiif/3/MS%2FMS_366_4%2FMS_366_4_4%2Ftif%2FMS_366_4_4_0007.ptif",
+   "https://rs-images.cogapp.cloud/iiif/3/MS%2FMS_366_4%2FMS_366_4_4%2Ftif%2FMS_366_4_4_0008.ptif",
+   "https://rs-images.cogapp.cloud/iiif/3/MS%2FMS_366_4%2FMS_366_4_4%2Ftif%2FMS_366_4_4_0009.ptif",
+   "https://rs-images.cogapp.cloud/iiif/3/MS%2FMS_366_4%2FMS_366_4_4%2Ftif%2FMS_366_4_4_0010.ptif",
+   "https://rs-images.cogapp.cloud/iiif/3/MS%2FMS_366_4%2FMS_366_4_4%2Ftif%2FMS_366_4_4_0011.ptif",
+   "https://rs-images.cogapp.cloud/iiif/3/MS%2FMS_366_4%2FMS_366_4_4%2Ftif%2FMS_366_4_4_0012.ptif",
+   "https://rs-images.cogapp.cloud/iiif/3/MS%2FMS_366_4%2FMS_366_4_4%2Ftif%2FMS_366_4_4_0013.ptif",
+   "https://rs-images.cogapp.cloud/iiif/3/MS%2FMS_366_4%2FMS_366_4_4%2Ftif%2FMS_366_4_4_0014.ptif",
+   "https://rs-images.cogapp.cloud/iiif/3/MS%2FMS_366_4%2FMS_366_4_4%2Ftif%2FMS_366_4_4_0015.ptif",
+   "https://rs-images.cogapp.cloud/iiif/3/MS%2FMS_366_4%2FMS_366_4_4%2Ftif%2FMS_366_4_4_0016.ptif",
+   "https://rs-images.cogapp.cloud/iiif/3/MS%2FMS_366_4%2FMS_366_4_4%2Ftif%2FMS_366_4_4_0017.ptif",
+   "https://rs-images.cogapp.cloud/iiif/3/MS%2FMS_366_4%2FMS_366_4_4%2Ftif%2FMS_366_4_4_0018.ptif",
+   "https://rs-images.cogapp.cloud/iiif/3/MS%2FMS_366_4%2FMS_366_4_4%2Ftif%2FMS_366_4_4_0019.ptif",
+   "https://rs-images.cogapp.cloud/iiif/3/MS%2FMS_366_4%2FMS_366_4_4%2Ftif%2FMS_366_4_4_0020.ptif",
+   "https://rs-images.cogapp.cloud/iiif/3/MS%2FMS_366_4%2FMS_366_4_4%2Ftif%2FMS_366_4_4_0021.ptif",
+   "https://rs-images.cogapp.cloud/iiif/3/MS%2FMS_366_4%2FMS_366_4_4%2Ftif%2FMS_366_4_4_0022.ptif",
+   "https://rs-images.cogapp.cloud/iiif/3/MS%2FMS_366_4%2FMS_366_4_4%2Ftif%2FMS_366_4_4_0023.ptif",
+   "https://rs-images.cogapp.cloud/iiif/3/MS%2FMS_366_4%2FMS_366_4_4%2Ftif%2FMS_366_4_4_0024.ptif",
+   "https://rs-images.cogapp.cloud/iiif/3/MS%2FMS_366_4%2FMS_366_4_4%2Ftif%2FMS_366_4_4_0025.ptif",
+   "https://rs-images.cogapp.cloud/iiif/3/MS%2FMS_366_4%2FMS_366_4_4%2Ftif%2FMS_366_4_4_0026.ptif",
+   "https://rs-images.cogapp.cloud/iiif/3/MS%2FMS_366_4%2FMS_366_4_4%2Ftif%2FMS_366_4_4_0027.ptif",
+   "https://rs-images.cogapp.cloud/iiif/3/MS%2FMS_366_4%2FMS_366_4_4%2Ftif%2FMS_366_4_4_0028.ptif",
+   "https://rs-images.cogapp.cloud/iiif/3/MS%2FMS_366_4%2FMS_366_4_4%2Ftif%2FMS_366_4_4_0029.ptif",
+   "https://rs-images.cogapp.cloud/iiif/3/MS%2FMS_366_4%2FMS_366_4_4%2Ftif%2FMS_366_4_4_0030.ptif",
+   "https://rs-images.cogapp.cloud/iiif/3/MS%2FMS_366_4%2FMS_366_4_4%2Ftif%2FMS_366_4_4_0031.ptif",
+   "https://rs-images.cogapp.cloud/iiif/3/MS%2FMS_366_4%2FMS_366_4_4%2Ftif%2FMS_366_4_4_0032.ptif",
+   "https://rs-images.cogapp.cloud/iiif/3/MS%2FMS_366_4%2FMS_366_4_4%2Ftif%2FMS_366_4_4_0033.ptif",
+   "https://rs-images.cogapp.cloud/iiif/3/MS%2FMS_366_4%2FMS_366_4_4%2Ftif%2FMS_366_4_4_0034.ptif",
+   "https://rs-images.cogapp.cloud/iiif/3/MS%2FMS_366_4%2FMS_366_4_4%2Ftif%2FMS_366_4_4_0035.ptif",
+   "https://rs-images.cogapp.cloud/iiif/3/MS%2FMS_366_4%2FMS_366_4_4%2Ftif%2FMS_366_4_4_0036.ptif",
+   "https://rs-images.cogapp.cloud/iiif/3/MS%2FMS_366_4%2FMS_366_4_4%2Ftif%2FMS_366_4_4_0037.ptif",
+   "https://rs-images.cogapp.cloud/iiif/3/MS%2FMS_366_4%2FMS_366_4_4%2Ftif%2FMS_366_4_4_0038.ptif",
+   "https://rs-images.cogapp.cloud/iiif/3/MS%2FMS_366_4%2FMS_366_4_4%2Ftif%2FMS_366_4_4_0039.ptif",
+   "https://rs-images.cogapp.cloud/iiif/3/MS%2FMS_366_4%2FMS_366_4_4%2Ftif%2FMS_366_4_4_0040.ptif",
+   "https://rs-images.cogapp.cloud/iiif/3/MS%2FMS_366_4%2FMS_366_4_4%2Ftif%2FMS_366_4_4_0041.ptif",
+   "https://rs-images.cogapp.cloud/iiif/3/MS%2FMS_366_4%2FMS_366_4_4%2Ftif%2FMS_366_4_4_0042.ptif",
+   "https://rs-images.cogapp.cloud/iiif/3/MS%2FMS_366_4%2FMS_366_4_4%2Ftif%2FMS_366_4_4_0043.ptif",
+   "https://rs-images.cogapp.cloud/iiif/3/MS%2FMS_366_4%2FMS_366_4_4%2Ftif%2FMS_366_4_4_0044.ptif",
+   "https://rs-images.cogapp.cloud/iiif/3/MS%2FMS_366_4%2FMS_366_4_4%2Ftif%2FMS_366_4_4_0045.ptif",
+   "https://rs-images.cogapp.cloud/iiif/3/MS%2FMS_366_4%2FMS_366_4_4%2Ftif%2FMS_366_4_4_0046.ptif",
+   "https://rs-images.cogapp.cloud/iiif/3/MS%2FMS_366_4%2FMS_366_4_4%2Ftif%2FMS_366_4_4_0047.ptif",
+   "https://rs-images.cogapp.cloud/iiif/3/MS%2FMS_366_4%2FMS_366_4_4%2Ftif%2FMS_366_4_4_0048.ptif",
+   "https://rs-images.cogapp.cloud/iiif/3/MS%2FMS_366_4%2FMS_366_4_4%2Ftif%2FMS_366_4_4_0049.ptif",
+   "https://rs-images.cogapp.cloud/iiif/3/MS%2FMS_366_4%2FMS_366_4_4%2Ftif%2FMS_366_4_4_0050.ptif",
+   "https://rs-images.cogapp.cloud/iiif/3/MS%2FMS_366_4%2FMS_366_4_4%2Ftif%2FMS_366_4_4_0051.ptif",
+   "https://rs-images.cogapp.cloud/iiif/3/MS%2FMS_366_4%2FMS_366_4_4%2Ftif%2FMS_366_4_4_0052.ptif",
+   "https://rs-images.cogapp.cloud/iiif/3/MS%2FMS_366_4%2FMS_366_4_4%2Ftif%2FMS_366_4_4_0053.ptif",
+   "https://rs-images.cogapp.cloud/iiif/3/MS%2FMS_366_4%2FMS_366_4_4%2Ftif%2FMS_366_4_4_0054.ptif",
+   "https://rs-images.cogapp.cloud/iiif/3/MS%2FMS_366_4%2FMS_366_4_4%2Ftif%2FMS_366_4_4_0055.ptif",
+   "https://rs-images.cogapp.cloud/iiif/3/MS%2FMS_366_4%2FMS_366_4_4%2Ftif%2FMS_366_4_4_0056.ptif",
+   "https://rs-images.cogapp.cloud/iiif/3/MS%2FMS_366_4%2FMS_366_4_4%2Ftif%2FMS_366_4_4_0057.ptif",
+   "https://rs-images.cogapp.cloud/iiif/3/MS%2FMS_366_4%2FMS_366_4_4%2Ftif%2FMS_366_4_4_0058.ptif",
+   "https://rs-images.cogapp.cloud/iiif/3/MS%2FMS_366_4%2FMS_366_4_4%2Ftif%2FMS_366_4_4_0059.ptif",
+   "https://rs-images.cogapp.cloud/iiif/3/MS%2FMS_366_4%2FMS_366_4_4%2Ftif%2FMS_366_4_4_0060.ptif",
+   "https://rs-images.cogapp.cloud/iiif/3/MS%2FMS_366_4%2FMS_366_4_4%2Ftif%2FMS_366_4_4_0061.ptif"
+  ],
+  "rights": "The Royal Society; images CC BY 4.0"
+ },
+ "facts": [
+  [
+   "Manuscript",
+   "Royal Society, London, MS/366/4/4, in a volume of papers received by the Society and not entered in its classified series. 61 page images. Kemp's own draft, with many corrections."
+  ],
+  [
+   "Images",
+   "<a href=\"https://makingscience.royalsociety.org/items/ms_366_4_4\">Royal Society, Science in the Making, MS/366/4/4</a>"
+  ],
+  [
+   "Written by",
+   "Richard Kemp, an Englishman at Seville, to Henry Oldenburg, secretary of the Royal Society"
+  ],
+  [
+   "Read",
+   "At the Royal Society on 26 November 1668"
+  ],
+  [
+   "Earlier editions",
+   "None of the full text found. Oldenburg printed a reworded abridgement of about 3,000 words in the <i>Philosophical Transactions</i>, no. 41 (1668), pp. 817–824."
+  ],
+  [
+   "Transcription",
+   "About 10,800 words of English."
+  ]
+ ],
+ "sections": [
+  {
+   "id": "preamble",
+   "title": "Endorsements and preambular letter",
+   "from": 0,
+   "to": 4,
+   "dates": "28 Aug 1668",
+   "blurb": "The Society's notes of receipt and reading, and a short letter set before the discourse: written in haste and in sickness to catch a frigate; a defence of chymistry; the Earl of Sandwich passing homewards."
+  },
+  {
+   "id": "first",
+   "title": "The first part: philosophy",
+   "from": 5,
+   "to": 14,
+   "dates": "",
+   "blurb": "Kemp's schooling in the Low Countries, Descartes and the ancient atomists, his own ideas of heat, gravity and the elements, and the turn to experiment, with passages from Bernard of Treves and Lull."
+  },
+  {
+   "id": "second",
+   "title": "The second part: studies in chymistry",
+   "from": 15,
+   "to": 26,
+   "dates": "",
+   "blurb": "Salt, sulphur and mercury; the silver branch grown in a glass; a Spanish nobleman, son of the old Duke of Alcalá, and his laboratory; the resolve to see the mines of the New World."
+  },
+  {
+   "id": "voyage",
+   "title": "The third part: the voyage",
+   "from": 27,
+   "to": 33,
+   "dates": "1664",
+   "blurb": "Aboard the flagship of the quicksilver fleet as a Biscayan, discovered as an Englishman, threatened with Puerto Rico, and saved by Latin verses for the viceroy's wife. Vera Cruz, Jalapa and the city of Mexico."
+  },
+  {
+   "id": "cave",
+   "title": "Minerals of Mexico and the cave",
+   "from": 34,
+   "to": 44,
+   "dates": "1664 – 1666",
+   "blurb": "Stones from the mines of Tasco; a ride with an Indian guide to a cave north-west of the city said to be gilded with leaf gold; trials of the mineral by fire, quicksilver and aqua fortis."
+  },
+  {
+   "id": "refining",
+   "title": "The refining of silver",
+   "from": 45,
+   "to": 55,
+   "dates": "",
+   "blurb": "Smelting in Castilian furnaces; the quicksilver method from the calcining and grinding of the ore to the magistrals, the washing, the pellas, the piñas and the king's fifth."
+  },
+  {
+   "id": "postscript",
+   "title": "Signature and postscript",
+   "from": 56,
+   "to": 60,
+   "dates": "29 Aug 1668",
+   "blurb": "The generation of metals, Sendivogius, the smells of the mine and of the laboratory, and a promise of experiments held as secrets."
+  }
+ ],
+ "places": [
+  {
+   "name": "Seville, Spain",
+   "lat": 37.39,
+   "lon": -5.99
+  },
+  {
+   "name": "Veracruz, Mexico",
+   "lat": 19.2,
+   "lon": -96.13
+  },
+  {
+   "name": "Xalapa, Mexico",
+   "lat": 19.54,
+   "lon": -96.91
+  },
+  {
+   "name": "Mexico City",
+   "lat": 19.43,
+   "lon": -99.13
+  }
+ ],
+ "accuracy": "99.8 per cent on 61 pages read twice"
+}

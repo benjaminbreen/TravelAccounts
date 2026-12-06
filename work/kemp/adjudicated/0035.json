@@ -1,0 +1,30 @@
+[
+ {
+  "first": "Ca z ique",
+  "second": "Cazique",
+  "correct": "Cazique",
+  "verdict": "second",
+  "note": "The z is on the line, written over another letter, with a caret beneath it; it is not an interlinear insertion. C-a-z-i-q-u-e."
+ },
+ {
+  "first": "çuma",
+  "second": "zuma",
+  "correct": "çuma",
+  "verdict": "first",
+  "note": "The first letter is a large c with a tail below the line (ç). It is not the writer's z (Azogues, Cazique) nor his G (Guyd, which has a bar and no descender)."
+ },
+ {
+  "first": "",
+  "second": "]",
+  "correct": "[bracket mark]",
+  "verdict": "equivalent",
+  "note": "Only how the manuscript's bracket mark was recorded ([bracket mark] / a bare bracket); the words are the same in both readings."
+ },
+ {
+  "first": "I rid thither one Morning taking w",
+  "second": "",
+  "correct": "I rid thither one Morning taking w",
+  "verdict": "equivalent",
+  "note": "Only how the manuscript's bracket mark was recorded ([bracket mark] / a bare bracket); the words are the same in both readings."
+ }
+]

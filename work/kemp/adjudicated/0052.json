@@ -1,0 +1,23 @@
+[
+ {
+  "first": "an",
+  "second": "and",
+  "correct": "an~~d~~",
+  "verdict": "first",
+  "note": "'and' written and the d blotted out, leaving 'an'"
+ },
+ {
+  "first": "",
+  "second": "to",
+  "correct": "~~in~~to",
+  "verdict": "second",
+  "note": "the cancellation covers 'in'; 'to' stands"
+ },
+ {
+  "first": "thence",
+  "second": "hence",
+  "correct": "thence",
+  "verdict": "first",
+  "note": "the t touches the end of the struck word before it"
+ }
+]

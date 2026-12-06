@@ -1,0 +1,23 @@
+{
+  "leaf": 4,
+  "kind": "journal",
+  "running_head": "",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "",
+      "date_iso": null,
+      "place_ms": "",
+      "text": "but that w[hi]ch is more to be admired there wanteth\nnot now and then Learned men of y[e] same opinion.\nto this I answere they are men who haue neuer\nstudied nor diued in these matters, nor examined\nthem with that impartiality w[hi]ch. ingenious men\nought to haue, before they conclude any thing\nor giue theire ~~opinion~~ ^sentence^,: and so they let themselues be\ncarried away w[i]th. y[e] streame of y[e] vulgar opinion.\nother Learned men there are, of so Lofty a conceyt\nof theire owne abilities that they are ashamed\nto confesse that possible w[hi]ch. they are ignorant of.\nLastly theire are some who hauing once held\na fals opinion, shall neuer be brought from it though\nneuer so conuinced, for feare of ~~signes~~ shewing signes\nof inconstancy, in contradicting that w[hi]ch. they once\naproued, being forgetful or ignorant of that moral\naxiome _Sapientis est mutare ~~[illegible]~~ consilium._\nThere offereth nothing els (this being not a place of news)\nonly that ~~t~~ His Excel[le].ncy y[e] Earle of Sandwich passed this\nway homewards some dayes. before I receaued yours; He\nis a ~~man~~ ^Person^ of such eminent parts both as to Theoricall, and\npolitick affaires, that he hath astonished spaine with\nhis abilities, and left behind him an eternall fame of his\ngood conduct and prosperouse negoti^tio^ans in all his vnder\ntakings, to y[e] honnor and renowne of y[e] English nation.\nFor y[e] rest I referr you to y[e] following letter whose defects I hope\none day abundantly to supply and satisfye you in points\nof greater importance. then is beleeued now a dayes."
+    },
+    {
+      "continued": false,
+      "date_ms": "Seuill 28 August. An 68.",
+      "date_iso": "1668-08-28",
+      "place_ms": "Seuill",
+      "text": "Your. serv[an]t R. K. [flourish]\n[Seuill 28 August. An 68.]"
+    }
+  ],
+  "uncertain": "From 'There offereth nothing els' the writing is smaller and closer, set off from the Latin axiom by its underline. The struck word before 'consilium' is heavily cancelled and not read. The struck word after 'feare of' is read 'signes' through the deletion. 'negoti^tio^ans': 'tio' is written above with a caret near the end of 'negotians'; exactly where it is meant to go is unclear. 'conceyt' runs into the gutter and its ending is doubtful. 'eternall' is retouched. The date line at the lower left, '[Seuill 28 August. An 68.]', is enclosed in square brackets drawn on the page; it is in a smaller script and may be by another hand than the letter. The signature is the initials R. K. followed by a flourish.",
+  "summary": "Kemp answers the objection that some learned men also doubt chemistry, then adds that the Earl of Sandwich passed through on his way home a few days earlier, praising his conduct in Spain. The preface is signed R. K. and dated Seville, 28 August 1668."
+}

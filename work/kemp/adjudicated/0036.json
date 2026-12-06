@@ -1,0 +1,30 @@
+[
+ {
+  "first": "",
+  "second": "]",
+  "correct": "[bracket mark]",
+  "verdict": "equivalent",
+  "note": "Only how the manuscript's bracket mark was recorded ([bracket mark] / a bare bracket); the words are the same in both readings."
+ },
+ {
+  "first": "Y",
+  "second": "",
+  "correct": "Y",
+  "verdict": "equivalent",
+  "note": "Only how the manuscript's bracket mark was recorded ([bracket mark] / a bare bracket); the words are the same in both readings."
+ },
+ {
+  "first": "",
+  "second": "]",
+  "correct": "[bracket mark]",
+  "verdict": "equivalent",
+  "note": "Only how the manuscript's bracket mark was recorded ([bracket mark] / a bare bracket); the words are the same in both readings."
+ },
+ {
+  "first": "finding my selfe so in darknes and w",
+  "second": "",
+  "correct": "finding my selfe so in darknes and w",
+  "verdict": "equivalent",
+  "note": "Only how the manuscript's bracket mark was recorded ([bracket mark] / a bare bracket); the words are the same in both readings. The mark after 'eyes also.' is a double stroke."
+ }
+]

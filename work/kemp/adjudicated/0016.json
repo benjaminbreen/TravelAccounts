@@ -1,0 +1,23 @@
+[
+ {
+  "first": "flegmatical",
+  "second": "flegmaticall",
+  "correct": "flegmatical",
+  "verdict": "first",
+  "note": "After c-a there is a single tall l."
+ },
+ {
+  "first": "wenders",
+  "second": "wonders",
+  "correct": "wenders",
+  "verdict": "first",
+  "note": "w-e-n-d-e-r-s; the second letter is an e."
+ },
+ {
+  "first": "",
+  "second": "a",
+  "correct": "^a^",
+  "verdict": "second",
+  "note": "A small a stands between the lines above the space between 'in' and 'naturall', without a caret. It is not under 'wenders'. Taken as an insertion: in ^a^ naturall digestion."
+ }
+]

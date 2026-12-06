@@ -1,0 +1,9 @@
+[
+ {
+  "first": "prohibited",
+  "second": "pr",
+  "correct": "prohibited[?]",
+  "verdict": "unreadable",
+  "note": "only 'pr' and the final bowl-and-stem are clear at this resolution"
+ }
+]

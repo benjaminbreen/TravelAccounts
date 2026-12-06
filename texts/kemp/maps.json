@@ -1,0 +1,64 @@
+{
+ "lede": "Kemp names few places: Seville, where he lived and wrote; Vera Cruz, where he landed; Jalapa on the road; and the city of Mexico, where he stayed almost two years. Every point opens the page it comes from.",
+ "method": "Each place is put at the modern town. The cave north-west of the city of Mexico is not identified and is not drawn. The dashed line joins the places in order; it does not trace the course sailed or the road.",
+ "colors": {},
+ "maps": [
+  {
+   "id": "journey",
+   "kind": "detail",
+   "title": "Seville to Mexico, 1664",
+   "width": 1000,
+   "height": 900,
+   "bbox": [
+    -104.0,
+    -14.0,
+    0.0,
+    62.0
+   ],
+   "connect": true,
+   "caption": "Out in the flagship of the quicksilver fleet of 1664 to Vera Cruz, and by Jalapa to the city of Mexico. The line joins the places and is not the course.",
+   "labels": {},
+   "seaLabels": [
+    {
+     "text": "ATLANTIC OCEAN",
+     "lat": 30.0,
+     "lon": -45.0,
+     "size": 12
+    },
+    {
+     "text": "Gulf of Mexico",
+     "lat": 24.5,
+     "lon": -90.5,
+     "size": 11
+    }
+   ],
+   "itineraryTitle": "The journey",
+   "itineraryDates": "1664 – 1668"
+  },
+  {
+   "id": "mexico",
+   "kind": "detail",
+   "title": "Vera Cruz to Mexico",
+   "width": 900,
+   "height": 570,
+   "bbox": [
+    -101.0,
+    17.2,
+    -95.0,
+    21.0
+   ],
+   "connect": true,
+   "caption": "The landing place, Jalapa on the road, and the city of Mexico.",
+   "labels": {},
+   "seaLabels": [
+    {
+     "text": "Gulf of Mexico",
+     "lat": 20.3,
+     "lon": -95.8,
+     "size": 11
+    }
+   ],
+   "itinerary": false
+  }
+ ]
+}

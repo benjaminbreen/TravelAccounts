@@ -1,0 +1,1103 @@
+[
+ {
+  "leaf": 0,
+  "words": 19,
+  "words2": 19,
+  "differing_words": 0,
+  "substantive_words": 0,
+  "diffs": []
+ },
+ {
+  "leaf": 1,
+  "words": 159,
+  "words2": 160,
+  "differing_words": 3,
+  "substantive_words": 3,
+  "diffs": [
+   {
+    "first": "Sir",
+    "second": "S r",
+    "before": "you haue imposed on me",
+    "after": "I hope you will constrer",
+    "minor": false
+   },
+   {
+    "first": "constrer",
+    "second": "conster",
+    "before": "Sir I hope you will",
+    "after": "this preamble not as a",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 2,
+  "words": 173,
+  "words2": 173,
+  "differing_words": 1,
+  "substantive_words": 1,
+  "diffs": [
+   {
+    "first": "voyag",
+    "second": "voyage",
+    "before": "a frigatt now ready for",
+    "after": "for euen Lesser volumes by",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 3,
+  "words": 177,
+  "words2": 176,
+  "differing_words": 4,
+  "substantive_words": 2,
+  "diffs": [
+   {
+    "first": "honered",
+    "second": "honored",
+    "before": "in ould times as much",
+    "after": "and cultiuated by great Philosophers",
+    "minor": false
+   },
+   {
+    "first": "a dayes",
+    "second": "adayes",
+    "before": "Kings and Princes as now",
+    "after": "it is disgraced by triuial",
+    "minor": true
+   },
+   {
+    "first": "lye",
+    "second": "bye",
+    "before": "of this treasure should commonly",
+    "after": "hidden for theire life time",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 4,
+  "words": 270,
+  "words2": 272,
+  "differing_words": 5,
+  "substantive_words": 5,
+  "diffs": [
+   {
+    "first": "theyre",
+    "second": "theire",
+    "before": "so Lofty a conceyt of",
+    "after": "owne abilities that they are",
+    "minor": false
+   },
+   {
+    "first": "negotia",
+    "second": "negoti",
+    "before": "his good conduct and prosperouse",
+    "after": "tio ns in all his",
+    "minor": false
+   },
+   {
+    "first": "ns",
+    "second": "ans",
+    "before": "conduct and prosperouse negotia tio",
+    "after": "in all his vnder takings",
+    "minor": false
+   },
+   {
+    "first": "",
+    "second": "Your serv",
+    "before": "is beleeued now a Dayes",
+    "after": "t R K",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 5,
+  "words": 197,
+  "words2": 197,
+  "differing_words": 0,
+  "substantive_words": 0,
+  "diffs": []
+ },
+ {
+  "leaf": 6,
+  "words": 185,
+  "words2": 184,
+  "differing_words": 5,
+  "substantive_words": 5,
+  "diffs": [
+   {
+    "first": "on",
+    "second": "one",
+    "before": "informed of some secure grounds",
+    "after": "w ch without suspicion of",
+    "minor": false
+   },
+   {
+    "first": "there vnto",
+    "second": "theirevnto",
+    "before": "attaine some general axiomes tending",
+    "after": "w ch might be ether",
+    "minor": false
+   },
+   {
+    "first": "thinke",
+    "second": "think",
+    "before": "new hypothe sis though I",
+    "after": "he hath rather new vamped",
+    "minor": false
+   },
+   {
+    "first": "stifly",
+    "second": "stiffly",
+    "before": "only by Democritus but also",
+    "after": "defended by Protagoras Heraclitus Empedo",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 7,
+  "words": 192,
+  "words2": 192,
+  "differing_words": 1,
+  "substantive_words": 1,
+  "diffs": [
+   {
+    "first": "corpuicles",
+    "second": "corpuscles",
+    "before": "formes and shapes of y",
+    "after": "of y mouing or moued",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 8,
+  "words": 198,
+  "words2": 198,
+  "differing_words": 2,
+  "substantive_words": 2,
+  "diffs": [
+   {
+    "first": "hold",
+    "second": "hould",
+    "before": "of Light w ch I",
+    "after": "to bee y darkest obiect",
+    "minor": false
+   },
+   {
+    "first": "y",
+    "second": "ye",
+    "before": "ch I hold to bee",
+    "after": "darkest obiect of all y",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 9,
+  "words": 203,
+  "words2": 202,
+  "differing_words": 3,
+  "substantive_words": 1,
+  "diffs": [
+   {
+    "first": "a dayes",
+    "second": "adayes",
+    "before": "not haue now",
+    "after": "to be realy and formaly",
+    "minor": true
+   },
+   {
+    "first": "y",
+    "second": "ye",
+    "before": "secrets lye so remote from",
+    "after": "sphere of our senses w",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 10,
+  "words": 178,
+  "words2": 178,
+  "differing_words": 1,
+  "substantive_words": 1,
+  "diffs": [
+   {
+    "first": "y",
+    "second": "ye",
+    "before": "also although I grant that",
+    "after": "vnderstanding by meanes of y",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 11,
+  "words": 176,
+  "words2": 176,
+  "differing_words": 1,
+  "substantive_words": 1,
+  "diffs": [
+   {
+    "first": "imagina",
+    "second": "imagina=",
+    "before": "it is impossible for y",
+    "after": "tiue and intellectuall part alone",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 12,
+  "words": 158,
+  "words2": 158,
+  "differing_words": 0,
+  "substantive_words": 0,
+  "diffs": []
+ },
+ {
+  "leaf": 13,
+  "words": 169,
+  "words2": 169,
+  "differing_words": 5,
+  "substantive_words": 1,
+  "diffs": [
+   {
+    "first": "conspicouus",
+    "second": "conspicouas",
+    "before": "exam= ples w ch are",
+    "after": "to be read in y",
+    "minor": false
+   },
+   {
+    "first": "simple",
+    "second": "sim ple",
+    "before": "calleth his ele= ments sometimes",
+    "after": "yet that is vnder= stood",
+    "minor": true
+   },
+   {
+    "first": "ab illis",
+    "second": "abillis",
+    "before": "materijs elementalibus compositis quam trahere",
+    "after": "materijs opus est tibi in",
+    "minor": true
+   }
+  ]
+ },
+ {
+  "leaf": 14,
+  "words": 183,
+  "words2": 183,
+  "differing_words": 0,
+  "substantive_words": 0,
+  "diffs": []
+ },
+ {
+  "leaf": 15,
+  "words": 178,
+  "words2": 178,
+  "differing_words": 1,
+  "substantive_words": 1,
+  "diffs": [
+   {
+    "first": "for",
+    "second": "of",
+    "before": "speculatiue Philosophy and so Leauing",
+    "after": "",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 16,
+  "words": 163,
+  "words2": 164,
+  "differing_words": 3,
+  "substantive_words": 3,
+  "diffs": [
+   {
+    "first": "flegmatical",
+    "second": "flegmaticall",
+    "before": "from its superfluity terrestreal and",
+    "after": "w ch mortify its actiue",
+    "minor": false
+   },
+   {
+    "first": "wenders",
+    "second": "wonders",
+    "before": "three Principles but many others",
+    "after": "in naturall digestion all buzzing",
+    "minor": false
+   },
+   {
+    "first": "",
+    "second": "a",
+    "before": "but many others wenders in",
+    "after": "naturall digestion all buzzing in",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 17,
+  "words": 182,
+  "words2": 182,
+  "differing_words": 0,
+  "substantive_words": 0,
+  "diffs": []
+ },
+ {
+  "leaf": 18,
+  "words": 155,
+  "words2": 155,
+  "differing_words": 0,
+  "substantive_words": 0,
+  "diffs": []
+ },
+ {
+  "leaf": 19,
+  "words": 165,
+  "words2": 165,
+  "differing_words": 1,
+  "substantive_words": 1,
+  "diffs": [
+   {
+    "first": "medcin",
+    "second": "medicin",
+    "before": "for y stone or chimical",
+    "after": "being proiected Verbi gratia on",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 20,
+  "words": 171,
+  "words2": 171,
+  "differing_words": 0,
+  "substantive_words": 0,
+  "diffs": []
+ },
+ {
+  "leaf": 21,
+  "words": 178,
+  "words2": 180,
+  "differing_words": 3,
+  "substantive_words": 1,
+  "diffs": [
+   {
+    "first": "6to",
+    "second": "6 to",
+    "before": "y goulden tree of Virgil",
+    "after": "Æneidos primo auulso non deficit",
+    "minor": true
+   },
+   {
+    "first": "",
+    "second": "=",
+    "before": "tree of Virgil 6to Æneidos",
+    "after": "primo auulso non deficit alter",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 22,
+  "words": 159,
+  "words2": 159,
+  "differing_words": 0,
+  "substantive_words": 0,
+  "diffs": []
+ },
+ {
+  "leaf": 23,
+  "words": 175,
+  "words2": 175,
+  "differing_words": 1,
+  "substantive_words": 1,
+  "diffs": [
+   {
+    "first": "ambitiouse",
+    "second": "ambitious",
+    "before": "discouer them to be more",
+    "after": "of being admired then imitated",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 24,
+  "words": 187,
+  "words2": 187,
+  "differing_words": 0,
+  "substantive_words": 0,
+  "diffs": []
+ },
+ {
+  "leaf": 25,
+  "words": 194,
+  "words2": 195,
+  "differing_words": 6,
+  "substantive_words": 4,
+  "diffs": [
+   {
+    "first": "Y",
+    "second": "Ye",
+    "before": "one was his fathers chapplaine",
+    "after": "causes w ch hindred this",
+    "minor": false
+   },
+   {
+    "first": "Y",
+    "second": "Ye",
+    "before": "to rehearse in this place",
+    "after": "sayd Chapplaine is many yeares",
+    "minor": false
+   },
+   {
+    "first": "so",
+    "second": "",
+    "before": "fortis for spirits of wine",
+    "after": "y t when he imagined",
+    "minor": false
+   },
+   {
+    "first": "",
+    "second": "so",
+    "before": "of wine so y t",
+    "after": "when he imagined himselfe to",
+    "minor": false
+   },
+   {
+    "first": "himselfe",
+    "second": "him selfe",
+    "before": "y t when he imagined",
+    "after": "to be drinking aqua Vitæ",
+    "minor": true
+   }
+  ]
+ },
+ {
+  "leaf": 26,
+  "words": 198,
+  "words2": 197,
+  "differing_words": 1,
+  "substantive_words": 1,
+  "diffs": [
+   {
+    "first": "y",
+    "second": "",
+    "before": "too Literal a way of",
+    "after": "vnderstanding y auncient authors as",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 27,
+  "words": 177,
+  "words2": 177,
+  "differing_words": 1,
+  "substantive_words": 1,
+  "diffs": [
+   {
+    "first": "Mazarin",
+    "second": "Magazin",
+    "before": "with my eyes that grand",
+    "after": "of mineral treasures and natures",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 28,
+  "words": 182,
+  "words2": 182,
+  "differing_words": 1,
+  "substantive_words": 1,
+  "diffs": [
+   {
+    "first": "thwart",
+    "second": "thuart",
+    "before": "difficulties w ch begann to",
+    "after": "my intentions It was a",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 29,
+  "words": 192,
+  "words2": 193,
+  "differing_words": 5,
+  "substantive_words": 3,
+  "diffs": [
+   {
+    "first": "theire",
+    "second": "there",
+    "before": "y Azogues in yeare 64",
+    "after": "being embarqued on y same",
+    "minor": false
+   },
+   {
+    "first": "on",
+    "second": "in",
+    "before": "yeare 64 theire being embarqued",
+    "after": "y same shipp a a",
+    "minor": false
+   },
+   {
+    "first": "Y",
+    "second": "Ye",
+    "before": "who knew me in seuill",
+    "after": "Captaines indignation was such against",
+    "minor": false
+   },
+   {
+    "first": "themselues",
+    "second": "them selues",
+    "before": "those who had en= gaged",
+    "after": "so deeply for my embarcation",
+    "minor": true
+   }
+  ]
+ },
+ {
+  "leaf": 30,
+  "words": 208,
+  "words2": 208,
+  "differing_words": 0,
+  "substantive_words": 0,
+  "diffs": []
+ },
+ {
+  "leaf": 31,
+  "words": 190,
+  "words2": 189,
+  "differing_words": 3,
+  "substantive_words": 1,
+  "diffs": [
+   {
+    "first": "in to",
+    "second": "into",
+    "before": "so to insinuate my selfe",
+    "after": "theire Masters fauoure he was",
+    "minor": true
+   },
+   {
+    "first": "wonderful",
+    "second": "wonderfull",
+    "before": "pretty scholler who became a",
+    "after": "frend of mine by this",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 32,
+  "words": 199,
+  "words2": 199,
+  "differing_words": 2,
+  "substantive_words": 2,
+  "diffs": [
+   {
+    "first": "e",
+    "second": "a",
+    "before": "knew all things and w",
+    "after": "re Ignorant of nothing Since",
+    "minor": false
+   },
+   {
+    "first": "continual",
+    "second": "continuall",
+    "before": "then I begann to haue",
+    "after": "accademies amongst them on y",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 33,
+  "words": 176,
+  "words2": 176,
+  "differing_words": 0,
+  "substantive_words": 0,
+  "diffs": []
+ },
+ {
+  "leaf": 34,
+  "words": 185,
+  "words2": 185,
+  "differing_words": 0,
+  "substantive_words": 0,
+  "diffs": []
+ },
+ {
+  "leaf": 35,
+  "words": 196,
+  "words2": 188,
+  "differing_words": 12,
+  "substantive_words": 9,
+  "diffs": [
+   {
+    "first": "Ca z ique",
+    "second": "Cazique",
+    "before": "it and that y grand",
+    "after": "Monte çuma had borrowed from",
+    "minor": true
+   },
+   {
+    "first": "çuma",
+    "second": "zuma",
+    "before": "grand Ca z ique Monte",
+    "after": "had borrowed from thence a",
+    "minor": false
+   },
+   {
+    "first": "",
+    "second": "]",
+    "before": "ble portion of his treasure",
+    "after": "it had also y bad",
+    "minor": false
+   },
+   {
+    "first": "I rid thither one Morning taking w",
+    "second": "",
+    "before": "in my thoughts of it",
+    "after": "th me only an Indian",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 36,
+  "words": 185,
+  "words2": 178,
+  "differing_words": 11,
+  "substantive_words": 11,
+  "diffs": [
+   {
+    "first": "",
+    "second": "]",
+    "before": "not make ye Indian follow",
+    "after": "who might haue ben seruiceable",
+    "minor": false
+   },
+   {
+    "first": "Y",
+    "second": "",
+    "before": "or disturb my innocent enterprise",
+    "after": "light of y candle soone",
+    "minor": false
+   },
+   {
+    "first": "",
+    "second": "]",
+    "before": "of y sayd Mineral Leaues",
+    "after": "at w ch I greedily",
+    "minor": false
+   },
+   {
+    "first": "finding my selfe so in darknes and w",
+    "second": "",
+    "before": "but almost my eyes also",
+    "after": "ch I wondred not perceauing",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 37,
+  "words": 182,
+  "words2": 175,
+  "differing_words": 11,
+  "substantive_words": 11,
+  "diffs": [
+   {
+    "first": "calling out with a Loud voice to y",
+    "second": "",
+    "before": "cogis auri sacra fames? and",
+    "after": "Indian for y way there",
+    "minor": false
+   },
+   {
+    "first": "wittnes",
+    "second": "witnes",
+    "before": "guid and as a secure",
+    "after": "of y integrity safety of",
+    "minor": false
+   },
+   {
+    "first": "",
+    "second": "]",
+    "before": "same Mineral some Leagues off",
+    "after": "Why y Indians otherwise valiant",
+    "minor": false
+   },
+   {
+    "first": "Europaeans",
+    "second": "Europæans",
+    "before": "fearefull to discouer Minerals to",
+    "after": "and white men is",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 38,
+  "words": 167,
+  "words2": 158,
+  "differing_words": 10,
+  "substantive_words": 8,
+  "diffs": [
+   {
+    "first": "I returned againe into y",
+    "second": "",
+    "before": "circumstances to be rehearsed heere",
+    "after": "caue with my candle lighted",
+    "minor": false
+   },
+   {
+    "first": "to geather",
+    "second": "togeather",
+    "before": "my candle lighted and heaped",
+    "after": "a quantity of y Mineral",
+    "minor": true
+   },
+   {
+    "first": "scraped from y",
+    "second": "",
+    "before": "to y foresayd Hill and",
+    "after": "superficies of y earth a",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 39,
+  "words": 201,
+  "words2": 202,
+  "differing_words": 1,
+  "substantive_words": 1,
+  "diffs": [
+   {
+    "first": "",
+    "second": "]",
+    "before": "rals are wont to doe",
+    "after": "I begann to considre what",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 40,
+  "words": 184,
+  "words2": 184,
+  "differing_words": 0,
+  "substantive_words": 0,
+  "diffs": []
+ },
+ {
+  "leaf": 41,
+  "words": 195,
+  "words2": 195,
+  "differing_words": 1,
+  "substantive_words": 1,
+  "diffs": [
+   {
+    "first": "Ye",
+    "second": "Y",
+    "before": "tincture more curiouse then seruiceable",
+    "after": "sayd Mineralist would not loose",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 42,
+  "words": 168,
+  "words2": 168,
+  "differing_words": 0,
+  "substantive_words": 0,
+  "diffs": []
+ },
+ {
+  "leaf": 43,
+  "words": 193,
+  "words2": 194,
+  "differing_words": 5,
+  "substantive_words": 5,
+  "diffs": [
+   {
+    "first": "Europaean",
+    "second": "Europæan",
+    "before": "",
+    "after": "mines in auncient times and",
+    "minor": false
+   },
+   {
+    "first": "analo",
+    "second": "analo=",
+    "before": "name of Magnesia by an",
+    "after": "gy taken from y Loadstone",
+    "minor": false
+   },
+   {
+    "first": "",
+    "second": "so sweetly",
+    "before": "with gould in whose poares",
+    "after": "it sweetly entreth without corrosion",
+    "minor": false
+   },
+   {
+    "first": "sweetly",
+    "second": "",
+    "before": "gould in whose poares it",
+    "after": "entreth without corrosion or enmity",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 44,
+  "words": 169,
+  "words2": 169,
+  "differing_words": 0,
+  "substantive_words": 0,
+  "diffs": []
+ },
+ {
+  "leaf": 45,
+  "words": 187,
+  "words2": 187,
+  "differing_words": 1,
+  "substantive_words": 1,
+  "diffs": [
+   {
+    "first": "auxillary",
+    "second": "auxiliary",
+    "before": "withstanding y help of whatsoeuer",
+    "after": "ingredients as baths of Lead",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 46,
+  "words": 179,
+  "words2": 179,
+  "differing_words": 1,
+  "substantive_words": 1,
+  "diffs": [
+   {
+    "first": "wafting",
+    "second": "wasting",
+    "before": "for feare of fusion or",
+    "after": "away into y ayre part",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 47,
+  "words": 192,
+  "words2": 192,
+  "differing_words": 0,
+  "substantive_words": 0,
+  "diffs": []
+ },
+ {
+  "leaf": 48,
+  "words": 174,
+  "words2": 175,
+  "differing_words": 3,
+  "substantive_words": 1,
+  "diffs": [
+   {
+    "first": "contrarywise",
+    "second": "contrary wise",
+    "before": "and abound in Iron then",
+    "after": "they prescribe sulphur and antimony",
+    "minor": true
+   },
+   {
+    "first": "Phænomenas",
+    "second": "Phenomenas",
+    "before": "but there are so many",
+    "after": "as I may call them",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 49,
+  "words": 196,
+  "words2": 111,
+  "differing_words": 85,
+  "substantive_words": 85,
+  "diffs": [
+   {
+    "first": "The ore then being ground ed calcined and curiously sifted they deuide it in seuerall heapes and then by lesser essayes or tryals they first find out how much siluer is contained in euery heape it is verry ordinary to find only six ounces in a Quintal of 100 pound sometimes twelue but if it yeeld 18 it is esteemed a verry rich veine yet sometimes theire are greate masses found all of pure siluer and this is called a Virgin mettal hauing discouered y",
+    "second": "",
+    "before": "vs returne to my Narratiue",
+    "after": "quanti ty of siluer contained",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 50,
+  "words": 156,
+  "words2": 156,
+  "differing_words": 0,
+  "substantive_words": 0,
+  "diffs": []
+ },
+ {
+  "leaf": 51,
+  "words": 177,
+  "words2": 177,
+  "differing_words": 0,
+  "substantive_words": 0,
+  "diffs": []
+ },
+ {
+  "leaf": 52,
+  "words": 174,
+  "words2": 175,
+  "differing_words": 3,
+  "substantive_words": 3,
+  "diffs": [
+   {
+    "first": "an",
+    "second": "and",
+    "before": "with ingredients fit for conciliating",
+    "after": "easy fusion and curbing y",
+    "minor": false
+   },
+   {
+    "first": "",
+    "second": "to",
+    "before": "point for although rarefaction conduceth",
+    "after": "y causing of volatility yet",
+    "minor": false
+   },
+   {
+    "first": "thence",
+    "second": "hence",
+    "before": "volatility yet it followes not",
+    "after": "that all dense bodies which",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 53,
+  "words": 180,
+  "words2": 177,
+  "differing_words": 3,
+  "substantive_words": 3,
+  "diffs": [
+   {
+    "first": "When by y",
+    "second": "",
+    "before": "vs returne to y Narratiue",
+    "after": "coulor of y Quicksiluer coa=",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 54,
+  "words": 163,
+  "words2": 163,
+  "differing_words": 0,
+  "substantive_words": 0,
+  "diffs": []
+ },
+ {
+  "leaf": 55,
+  "words": 178,
+  "words2": 178,
+  "differing_words": 0,
+  "substantive_words": 0,
+  "diffs": []
+ },
+ {
+  "leaf": 56,
+  "words": 132,
+  "words2": 132,
+  "differing_words": 1,
+  "substantive_words": 1,
+  "diffs": [
+   {
+    "first": "pretiou",
+    "second": "pretious",
+    "before": "w ch is now so",
+    "after": "in needlesse excuses and Apologies",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 57,
+  "words": 198,
+  "words2": 198,
+  "differing_words": 0,
+  "substantive_words": 0,
+  "diffs": []
+ },
+ {
+  "leaf": 58,
+  "words": 191,
+  "words2": 191,
+  "differing_words": 0,
+  "substantive_words": 0,
+  "diffs": []
+ },
+ {
+  "leaf": 59,
+  "words": 200,
+  "words2": 199,
+  "differing_words": 2,
+  "substantive_words": 2,
+  "diffs": [
+   {
+    "first": "easye",
+    "second": "easy",
+    "before": "is so",
+    "after": "that it is called Ludus",
+    "minor": false
+   },
+   {
+    "first": "/",
+    "second": "",
+    "before": "Kemp Seuil 29 Aug t",
+    "after": "an 1668",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 60,
+  "words": 2,
+  "words2": 2,
+  "differing_words": 1,
+  "substantive_words": 1,
+  "diffs": [
+   {
+    "first": "prohibited",
+    "second": "pr",
+    "before": "",
+    "after": "Books",
+    "minor": false
+   }
+  ]
+ }
+]

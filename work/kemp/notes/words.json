@@ -1,0 +1,1371 @@
+[
+ {
+  "id": "capitana-azogues",
+  "type": "ship",
+  "name": "Capitana of the Azogues",
+  "forms": [
+   "Capitana"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Flagship of the quicksilver ships of 1664, in which Kemp and the new viceroy sailed. Two galleons left Cádiz on 5 May 1664 under Francisco Martínez de Granada: his own Nuestra Señora de la O, of 548 tons, and El Buen Jesús, of 400. Which was the capitana is not stated; the general's own ship is likely.",
+  "sources": [
+   "Todoavante, “Flota de Azogues 1664”, https://todoavante.es/index.php?title=Flota_de_Azogues_1664"
+  ],
+  "checked": true
+ },
+ {
+  "id": "frigate",
+  "type": "ship",
+  "name": "The frigate",
+  "forms": [
+   "frigatt",
+   "Frigat"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The vessel about to sail that was to carry the paper, whose departure hurried Kemp's writing. Not named. The endorsement shows the paper was received on 28 September 1668.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "galeons",
+  "type": "ship",
+  "name": "Spanish galleons",
+  "forms": [
+   "galeons"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The ships of the Indies trade, in which Englishmen were unwelcome guests.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "azogues",
+  "type": "word",
+  "name": "Azogues",
+  "forms": [
+   "Azogues"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Spanish azogue, quicksilver. The azogues were the king's ships that carried quicksilver from Spain to Vera Cruz for the silver refiners of New Spain. Those of 1664 carried 1,854 quintals.",
+  "sources": [
+   "Halse, <i>A Dictionary of Spanish and Spanish-American Mining, Metallurgical and Allied Terms</i> (1908), s.v. azogue",
+   "Todoavante, “Flota de Azogues 1664”, https://todoavante.es/index.php?title=Flota_de_Azogues_1664"
+  ],
+  "checked": true
+ },
+ {
+  "id": "quicksilver",
+  "type": "goods",
+  "name": "Quicksilver",
+  "forms": [
+   "Quicksiluer",
+   "quicksiluer",
+   "Quicksiluer's",
+   "Mercury"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Mercury, the agent of the refining Kemp describes: sprinkled on the ground ore at several times, it gathers the silver into an amalgam and is afterwards pressed and driven off by fire and recovered. Kemp also made silver grow in a glass with it, and extracted it from lead.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "philosophical-mercury",
+  "type": "word",
+  "name": "Philosophical mercury",
+  "forms": [
+   "Philosophicall ☿"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The alchemists' secret mercury, written with the planetary sign ☿. Kemp distinguishes it from crude quicksilver and says it has a more magnetic inclination to gold and silver, entering the pores of gold without corrosion.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "magnesia",
+  "type": "word",
+  "name": "Magnesia",
+  "forms": [
+   "Magnesia",
+   "Loadstone"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "An occult name of the alchemists. Kemp says some gave it to quicksilver for its love of gold and silver, by analogy with the loadstone, and that it belongs more properly to the philosophical mercury.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "magistrals",
+  "type": "word",
+  "name": "Magistrals",
+  "forms": [
+   "Magistrals"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Spanish magistral: in Mexican amalgamation, roasted and powdered copper pyrites mixed into the ore to help the quicksilver act. Kemp says the magistrals are compounded in several ways, always on a basis of calcined copper mingled with salt, and cure quicksilver that is “tocado”.",
+  "sources": [
+   "Halse, <i>A Dictionary of Spanish and Spanish-American Mining, Metallurgical and Allied Terms</i> (1908), s.v. magistral"
+  ],
+  "checked": true
+ },
+ {
+  "id": "tocado",
+  "type": "word",
+  "name": "Tocado",
+  "forms": [
+   "tocado"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Spanish, “touched”. Kemp's refiners said it of quicksilver that lay in long, wan, leaden worms and not in small clear globules, a sign that the ore held lead and pewter. Halse records the word in the nineteenth century for a heap with too much copper sulphate, a different fault.",
+  "sources": [
+   "Halse, <i>A Dictionary of Spanish and Spanish-American Mining, Metallurgical and Allied Terms</i> (1908), s.v. tocado"
+  ],
+  "checked": true
+ },
+ {
+  "id": "molinete",
+  "type": "word",
+  "name": "Molinete",
+  "forms": [
+   "Molinete"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Spanish, a small mill or windlass; here the paddle that stirs the amalgam in the first washing vessel. Halse gives “beater of the dolly-tub” as one sense. The printed extract has “Mollinet”.",
+  "sources": [
+   "Halse, <i>A Dictionary of Spanish and Spanish-American Mining, Metallurgical and Allied Terms</i> (1908), s.v. molinete"
+  ],
+  "checked": true
+ },
+ {
+  "id": "lavatory",
+  "type": "word",
+  "name": "Lavatory work",
+  "forms": [
+   "Lauatory"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The washing of the amalgam, Spanish lavadero: three vessels set one below another, the earthy dust carried off by running water while the silver and quicksilver sink.",
+  "sources": [
+   "Halse, <i>A Dictionary of Spanish and Spanish-American Mining, Metallurgical and Allied Terms</i> (1908), s.v. lavadero"
+  ],
+  "checked": true
+ },
+ {
+  "id": "pellas",
+  "type": "word",
+  "name": "Pellas",
+  "forms": [
+   "pellas"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Spanish pella: the lumps of silver amalgam that sink to the bottom of the washing tubs. They are squeezed in strong linen and beaten to press out the free quicksilver.",
+  "sources": [
+   "Halse, <i>A Dictionary of Spanish and Spanish-American Mining, Metallurgical and Allied Terms</i> (1908), s.v. pella"
+  ],
+  "checked": true
+ },
+ {
+  "id": "pineas-de-plata",
+  "type": "word",
+  "name": "Piñas de plata",
+  "forms": [
+   "pineas",
+   "de plata"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Spanish piña, pine cone or pineapple: the cones of pressed amalgam, and the spongy cones of silver left when the quicksilver has been driven off. Kemp says they are moulded in this shape to stand round the ridges of the earthen vessel in which they are fired.",
+  "sources": [
+   "Halse, <i>A Dictionary of Spanish and Spanish-American Mining, Metallurgical and Allied Terms</i> (1908), s.v. piña"
+  ],
+  "checked": true
+ },
+ {
+  "id": "pineapple",
+  "type": "goods",
+  "name": "Indian pineapples",
+  "forms": [
+   "Indian Pine="
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The fruit, to whose shape Kemp likens the moulded silver amalgam.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "blind-alembick",
+  "type": "word",
+  "name": "Blind alembick",
+  "forms": [
+   "blind alembick"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "A still-head without a beak. Kemp describes a great earthen vessel of this form; a fire is made round its top and the quicksilver falls from the cones to the bottom and is recovered. In later Mexican practice the hood was a metal bell, the capellina.",
+  "sources": [
+   "Halse, <i>A Dictionary of Spanish and Spanish-American Mining, Metallurgical and Allied Terms</i> (1908), s.v. capellina"
+  ],
+  "checked": true
+ },
+ {
+  "id": "liga",
+  "type": "word",
+  "name": "Liga",
+  "forms": [
+   "Liga",
+   "Ligature"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Spanish, the alloy added to gold or silver. Kemp says the refined silver is melted down with the liga the King of Spain allows, by which the king gives back in copper the fifth he takes in silver.",
+  "sources": [
+   "Halse, <i>A Dictionary of Spanish and Spanish-American Mining, Metallurgical and Allied Terms</i> (1908), s.v. liga"
+  ],
+  "checked": true
+ },
+ {
+  "id": "kings-fifth",
+  "type": "word",
+  "name": "The King's fifth",
+  "forms": [
+   "fift part",
+   "y King"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The quinto, the crown's duty on silver raised in the Indies, originally a fifth; Halse says it was reduced in Mexico to a tenth. Kemp still speaks of a fifth part.",
+  "sources": [
+   "Halse, <i>A Dictionary of Spanish and Spanish-American Mining, Metallurgical and Allied Terms</i> (1908), s.v. quinto"
+  ],
+  "checked": true
+ },
+ {
+  "id": "hornos-castellanos",
+  "type": "word",
+  "name": "Hornos Castellanos",
+  "forms": [
+   "hornos Castellanos"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Spanish, “Castilian furnaces”: small shaft furnaces used in Mexico for smelting, fed with fuel and ore in alternate layers. Kemp supposes the name shows they came from Europe and likens them to the larger iron furnaces of Liège and Sussex. Halse describes one about 48 inches high and 10 inches square.",
+  "sources": [
+   "Halse, <i>A Dictionary of Spanish and Spanish-American Mining, Metallurgical and Allied Terms</i> (1908), s.v. castellano"
+  ],
+  "checked": true
+ },
+ {
+  "id": "reverberating-furnace",
+  "type": "word",
+  "name": "Reverberating furnaces",
+  "forms": [
+   "reuerberating"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Furnaces in which the flame is thrown down on the charge from a low roof. Kemp names them for smelting silver ores and for the gentle roasting of ore before it is ground.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "quilates",
+  "type": "word",
+  "name": "Quilates",
+  "forms": [
+   "lates"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Spanish quilate, carat, the twenty-fourth part by which the fineness of gold is reckoned. On the touchstone the cave mineral equalled the most refined gold. The word is divided “qui=lates” at the line end.",
+  "sources": [
+   "Halse, <i>A Dictionary of Spanish and Spanish-American Mining, Metallurgical and Allied Terms</i> (1908), s.v. quilate"
+  ],
+  "checked": true
+ },
+ {
+  "id": "touchstone",
+  "type": "word",
+  "name": "Touchstone",
+  "forms": [
+   "touchstone"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "A dark stone on which gold is rubbed to judge its fineness by the colour of the streak.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "quintal",
+  "type": "word",
+  "name": "Quintal",
+  "forms": [
+   "Quintal"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Spanish hundredweight of 100 Spanish pounds, about 46 kilograms. Kemp says six ounces of silver to the quintal of ore is very ordinary, twelve sometimes found, and eighteen a very rich vein.",
+  "sources": [
+   "Halse, <i>A Dictionary of Spanish and Spanish-American Mining, Metallurgical and Allied Terms</i> (1908), s.v. quintal"
+  ],
+  "checked": true
+ },
+ {
+  "id": "virgin-metal",
+  "type": "word",
+  "name": "Virgin mettal",
+  "forms": [
+   "Virgin"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Native silver, found sometimes in great masses all of pure metal.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "essays",
+  "type": "word",
+  "name": "Essayes",
+  "forms": [
+   "essayes"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Assays: small trials of each heap of ground ore to find how much silver it holds, by which the quantity of quicksilver is proportioned.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "matrix",
+  "type": "word",
+  "name": "Matrix",
+  "forms": [
+   "Matrix",
+   "Matrice"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The stone or sand in which a mineral is bred. Kemp tested the sand of the cave as “the Matrix of the minerall” to find the disease of “the Infant”.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "minemen",
+  "type": "word",
+  "name": "Minemen and mineralists",
+  "forms": [
+   "Minemen",
+   "mine men",
+   "Mineralist",
+   "mettal men"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The miners and refiners of New Spain whom Kemp questioned. The most skilful could not name the minerals he showed them. One, versed all his life in parting gold and silver, took the dissolved cave mineral for true gold.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "caput-mortuum",
+  "type": "word",
+  "name": "Caput mortuum",
+  "forms": [
+   "caput mortuum"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Latin, “dead head”: the residue left in the retort after distillation. That of vitriol and saltpetre, left from making aqua fortis, was kept as a secret among the chief miners for helping quicksilver; it did nothing for the cave mineral.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "aqua-fortis",
+  "type": "word",
+  "name": "Aqua fortis",
+  "forms": [
+   "aqua fortis",
+   "aqua Mortis"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Nitric acid, which Kemp says is drawn from two parts of vitriol and one of saltpetre; he also calls it separating water. With quicksilver and a little silver it made the silver tree. The duke's chaplain drank a glass of it for spirits of wine: “aqua Mortis”.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "aqua-vitae",
+  "type": "word",
+  "name": "Aqua vitae",
+  "forms": [
+   "aqua Vitæ",
+   "spirits of wine"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Distilled spirit of wine, for which the chaplain mistook a glass of aqua fortis.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "menstruum",
+  "type": "word",
+  "name": "Menstruum",
+  "forms": [
+   "menstruum minerale"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The alchemists' solvent. Kemp holds that gold is dead in itself and takes its “secret vegetation” from the mineral or vegetable menstruum, so called from its effects.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "elixir",
+  "type": "word",
+  "name": "The stone, elixir or medicine",
+  "forms": [
+   "Philosophical elixir",
+   "elixir",
+   "Philophicall medicine",
+   "chimical medcin",
+   "y stone",
+   "secret of secrets"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The philosophers' stone. Kemp calls himself an aspirer to this “secret of secrets”. He holds that when projected on melted lead it joins only with the parts akin to gold, parts them from the dross and gives them tincture, and does not change the whole metal.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "tria-prima",
+  "type": "word",
+  "name": "Salt, sulphur and mercury",
+  "forms": [
+   "salt, sulphur, and mercury",
+   "sal, sulphur, and mercury",
+   "elementary sulphur"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The three principles of the chymists, also called body, soul and spirit. Kemp found them in the analysis of any substance but denies that true chymists ever took them for simple elements.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "chymistry",
+  "type": "word",
+  "name": "Chymistry",
+  "forms": [
+   "Chymistry",
+   "Chymists",
+   "chymists",
+   "Chimists",
+   "Chimist",
+   "chimists",
+   "Alchimists",
+   "Hermetick art",
+   "hermetical",
+   "Alchimia"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Alchemy and chemistry, not yet distinguished. Kemp calls himself a candidate of the art, “not in the vulgar way”, and separates true chymists, who seek the elixir, from modern ones who multiply operations.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "subterranean-planets",
+  "type": "word",
+  "name": "Subterranean planets",
+  "forms": [
+   "subterraneall"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The seven metals, each called by the chymists after a planet. Kemp says the names rest on a likeness of qualities and not on any influence of the planets on the metals.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "silver-tree",
+  "type": "word",
+  "name": "The silver tree",
+  "forms": [
+   "siluer spriggs",
+   "siluer braunches",
+   "Mineral vegetation"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "An experiment a friend showed Kemp: silver dissolved in aqua fortis with quicksilver, kept over a coal fire, put out branches of silver that grew again when clipped and fed with quicksilver. He took it for crude mercury turned into silver. The printed extract keeps the passage.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "leaf-gold",
+  "type": "goods",
+  "name": "The mineral of the cave",
+  "forms": [
+   "Leafe gould",
+   "Mineral Leaues",
+   "goulden dust",
+   "Leaues"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Glittering gold-coloured leaves no broader than a fingernail, which break into spangles and gild the hands. They would not melt, take quicksilver, or yield metal to any trial, though they matched fine gold on the touchstone. Kemp brought some to Spain. From the description it is perhaps a mica; that is the editor's inference.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "amethysts",
+  "type": "goods",
+  "name": "Amethysts",
+  "forms": [
+   "amethists"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Stones gathered in abundance in the mines of Tasco, which a miner took for amethysts. Flemings had sold them profitably in Europe; in Mexico they were of no esteem.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "jalap",
+  "type": "goods",
+  "name": "Jalap",
+  "forms": [
+   "Drugg"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The purgative root named from Jalapa, for which Kemp says the town is renowned.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "gold",
+  "type": "goods",
+  "name": "Gold",
+  "forms": [
+   "gould"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Kemp says the people of New Spain esteem no minerals but those of gold and silver. Gold ore left too long with quicksilver loses most of its gold in fume. He holds that gold is a dead substance in itself.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "silver",
+  "type": "goods",
+  "name": "Silver",
+  "forms": [
+   "siluer"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The chief metal of New Spain. Kemp describes its ores as bred in rocky stones full of bituminous and corrosive mixtures, so that smelting loses half; hence the use of quicksilver.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "copper",
+  "type": "goods",
+  "name": "Copper",
+  "forms": [
+   "copper"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Calcined copper mixed with salt is the base of the magistrals. Copper is also the alloy melted with the refined silver. Kemp saw iron filings turned into fine copper by a vitriolic medicine.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "lead",
+  "type": "goods",
+  "name": "Lead and pewter",
+  "forms": [
+   "Lead",
+   "peuter"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Lead and pewter in the ore overcharge the quicksilver. Baths of lead with artificial salts are used in smelting to make the ore run. Kemp learned to draw quicksilver from lead.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "iron",
+  "type": "goods",
+  "name": "Iron",
+  "forms": [
+   "Iron",
+   "iron"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Rust and dross of iron are mixed with sulphurous and antimonial ores in roasting. Kemp saw iron cast in Liège and Sussex.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "sulphur",
+  "type": "goods",
+  "name": "Sulphur",
+  "forms": [
+   "sulphur",
+   "sulph"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "With antimony, the remedy prescribed in roasting for ores that abound in iron. A mineralist cemented the cave mineral with powdered sulphur for three days to no purpose. The word also stands for the chymists' principle of that name.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "antimony",
+  "type": "goods",
+  "name": "Antimony",
+  "forms": [
+   "antimony"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Powdered with sulphur as a remedy in roasting for ores rich in iron.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "vitriol",
+  "type": "goods",
+  "name": "Vitriol",
+  "forms": [
+   "Vitriol"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "A metallic sulphate. Two parts with one of saltpetre give aqua fortis.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "saltpetre",
+  "type": "goods",
+  "name": "Saltpetre",
+  "forms": [
+   "salpeeter"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Nitre, distilled with vitriol to make aqua fortis.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "salt",
+  "type": "goods",
+  "name": "Salt",
+  "forms": [
+   "comestible salt",
+   "salt"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Common salt, mingled with calcined copper in the magistrals. Kemp added it to aqua fortis to dissolve the cave mineral.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "vinegar",
+  "type": "goods",
+  "name": "Distilled vinegar",
+  "forms": [
+   "distilled Vineger"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "With its own salt of tartar Kemp drew from the residue of the cave mineral a tincture “more curiouse then seruiceable”.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "cazique",
+  "type": "word",
+  "name": "Cazique",
+  "forms": [
+   "Cazique"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Spanish cacique, from a word of the island Arawaks: a native chief or lord. Kemp applies it to Montezuma.",
+  "sources": [
+   "Halse, <i>A Dictionary of Spanish and Spanish-American Mining, Metallurgical and Allied Terms</i> (1908), s.v. cacique"
+  ],
+  "checked": true
+ },
+ {
+  "id": "demonios",
+  "type": "word",
+  "name": "Demonios",
+  "forms": [
+   "Demonios"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Spanish, “devils”. After Kemp's performance in mathematics and navigation the ship's company said that Englishmen were demonios who knew all things.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "cauallero",
+  "type": "word",
+  "name": "Cauallero",
+  "forms": [
+   "Cauallero"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Spanish caballero, gentleman or knight. Kemp uses it of his noble friend, the son of the old Duke of Alcalá.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "dukkats",
+  "type": "word",
+  "name": "Dukkats",
+  "forms": [
+   "Dukkats"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Ducats, Spanish ducados, a money of account. The duke's son never spent above two hundred a year on his chymistry.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "leagues",
+  "type": "word",
+  "name": "Leagues",
+  "forms": [
+   "Leagues"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The Spanish league, somewhat over five kilometres. The lake of Mexico was said to be 50 leagues about; the cave lay some leagues from the city, and the second hill some leagues further.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "factor",
+  "type": "word",
+  "name": "Factor",
+  "forms": [
+   "factor"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "A merchant's agent. Some on board suspected Kemp of carrying goods under a Spanish friend's name to settle in Mexico as a secret factor of the English nation.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "accademies",
+  "type": "word",
+  "name": "Accademies",
+  "forms": [
+   "accademies"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Regular discussions that Kemp held on board: with the viceroy's household and chief passengers on humanity and school philosophy, and with the pilots and mariners on navigation.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "shining-animals",
+  "type": "word",
+  "name": "Animals shining by night",
+  "forms": [
+   "animals shining by night"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Seen on the road from Vera Cruz to Mexico and passed over. Probably fireflies.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "royal-society",
+  "type": "word",
+  "name": "Royal Society",
+  "forms": [
+   "Royall Society"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The Royal Society of London, of which Oldenburg was secretary. Parts of Kemp's paper were read to it on 26 November 1668.",
+  "sources": [
+   "Birch, <i>History of the Royal Society</i>, vol. 2 (1756), p. 329, cited from the research notes, not opened again"
+  ],
+  "checked": false
+ },
+ {
+  "id": "letter-book",
+  "type": "word",
+  "name": "Letter Book Supplement",
+  "forms": [
+   "L B. Suppl."
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The endorsement “Entd. L B. Suppl.” records that the paper, or the covering letter with it, was entered in the supplement to the Royal Society's letter books. The expansion is the editor's.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "stilo-novo",
+  "type": "word",
+  "name": "Stilo novo",
+  "forms": [
+   "st nouo"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "New Style, the Gregorian calendar used in Spain, ten days ahead of the English calendar in 1668. Kemp's 15 August is 5 August in England.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "sapientis-est",
+  "type": "word",
+  "name": "Sapientis est mutare consilium",
+  "forms": [
+   "Sapientis est mutare"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Latin maxim: it is the part of a wise man to change his mind. A common proverb; Kemp calls it a moral axiom. No single source was found.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "a-priori",
+  "type": "word",
+  "name": "Prima principia, a priori, a posteriori",
+  "forms": [
+   "prima principia",
+   "a priori",
+   "or a posteriori"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "School terms: first principles, and proof from causes or from effects. Kemp wanted axioms that were either the one or demonstrated by the other.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "theaetetus",
+  "type": "word",
+  "name": "Theaetetus",
+  "forms": [
+   "Theatetus",
+   "de Scientia"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Dialogue of Plato on knowledge. At 152e Protagoras, Heraclitus and Empedocles, with the poets Epicharmus and Homer, are ranked together as holding that all things come from flux and motion. Kemp cites it with Ficino's epitome.",
+  "sources": [
+   "Plato, <i>Theaetetus</i> 152e, https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0172%3Atext%3DTheaet.%3Asection%3D152e"
+  ],
+  "checked": true
+ },
+ {
+  "id": "qualities",
+  "type": "word",
+  "name": "The qualities of the schools",
+  "forms": [
+   "rarum densum Leue",
+   "colores sapores odores soni",
+   "quas vocant tangibiles"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Latin school terms: rare, dense, light, heavy; colours, tastes, smells, sounds and the qualities called tangible. Kemp says he reached the true notion of all of them from the motion and shape of corpuscles.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "corpuscles",
+  "type": "word",
+  "name": "Corpuicles",
+  "forms": [
+   "corpuicles"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Corpuscles, the small parts of bodies. Kemp derives the differences of motion, and from them heat, cold and the other qualities, from their forms and shapes. The spelling is the manuscript's.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "ortus-et-interitus",
+  "type": "word",
+  "name": "Ortus and Interitus",
+  "forms": [
+   "ortus and Interitus"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Aristotle's books <i>De generatione et corruptione</i>, in Latin also <i>De ortu et interitu</i>, where the schools treated the elements and mixed bodies.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "ens-per-accidens",
+  "type": "word",
+  "name": "Ens per accidens, ens per se",
+  "forms": [
+   "ens per accidens",
+   "ens per se"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "School terms: a thing that is one only by accident, an aggregate, and a thing that is one in itself. Kemp says the many operations of modern chymists yield the first, and nature helped by art the second.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "plusquam-perfectum",
+  "type": "word",
+  "name": "Plusquam perfectum",
+  "forms": [
+   "plusquam perfectum"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Latin, “more than perfect”: said of the philosophical medicine, which has tincture to spare for imperfect metals.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "bernard-quotation",
+  "type": "word",
+  "name": "Elementa quatuor … (Bernard of Treves)",
+  "forms": [
+   "elementa quatuor",
+   "Metallorum prima materia",
+   "Asini vel Bouis apta, ac ad metalla,"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Latin: the four elements are as fit to form an ass or an ox as to form metals, for nature must first make them into sulphur and quicksilver before they can be the first matter of metals. Kemp cites part 2 of Bernard's book. John Webster quotes the same sentence in <i>Metallographia</i> (1671). Not checked in an edition of Bernard.",
+  "sources": [
+   "Webster, <i>Metallographia</i> (1671), seen as a search extract only"
+  ],
+  "checked": false
+ },
+ {
+  "id": "lull-testament",
+  "type": "word",
+  "name": "The Testament (pseudo-Lull)",
+  "forms": [
+   "testament",
+   "Testament",
+   "et ista forma",
+   "quando voles habere mineralia elementa",
+   "Lapide nostro creando, prima sunt multum"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The <i>Testamentum</i>, the earliest of the alchemical works ascribed to Lull. Kemp quotes chapter 53 on a virtue infused in compounded elemental matters, and chapter 24: for the stone take neither the first elements, which are too simple, nor the last, which are too gross. The quotations were not checked in an edition.",
+  "sources": [
+   "Science History Institute, “Testamentum Theorica”, https://digital.sciencehistory.org/works/gbdqo3i (seen as a search extract)"
+  ],
+  "checked": false
+ },
+ {
+  "id": "vogel-quotation",
+  "type": "word",
+  "name": "Elementa Chemistarum … (Vogel)",
+  "forms": [
+   "dicuntur Composita, quia non quærunt simplicia"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Latin: the elements of the chymists are called compound, because they do not seek simple ones, from which nothing would be generated. Kemp cites Vogel's second chapter, page 71. Not checked in the book.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "vas-unum",
+  "type": "word",
+  "name": "Vas unum, materia una",
+  "forms": [
+   "Vas vnum",
+   "operatio Vna"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Latin alchemical maxim: one vessel, one matter, one furnace, one operation; Kemp adds “that is, after the first preparation”. A commonplace of the Latin alchemical books; no single source was found.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "golden-bough",
+  "type": "word",
+  "name": "Primo avulso non deficit alter",
+  "forms": [
+   "primo auulso non deficit alter",
+   "Aureus, et simili frondescit Virga Metallo.",
+   "Æneidos"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Virgil, <i>Aeneid</i> 6.143–144, of the golden bough: when one is torn away another does not fail, golden too, and the branch puts out leaves of the same metal. Kemp applies it to the silver that grew again in the glass.",
+  "sources": [
+   "https://www.thelatinlibrary.com/vergil/aen6.shtml"
+  ],
+  "checked": true
+ },
+ {
+  "id": "auri-sacra-fames",
+  "type": "word",
+  "name": "Auri sacra fames",
+  "forms": [
+   "quid non mortalia",
+   "pectora cogis, auri sacra fames?"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Virgil, <i>Aeneid</i> 3.56–57: to what do you not drive mortal hearts, accursed hunger for gold. Kemp says it to himself in the dark of the cave.",
+  "sources": [
+   "https://www.thelatinlibrary.com/vergil/aen3.shtml"
+  ],
+  "checked": true
+ },
+ {
+  "id": "all-is-not-gold",
+  "type": "word",
+  "name": "All is not gold that glisters",
+  "forms": [
+   "gould that glisters"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The English proverb, which the mineral of the cave brought to Kemp's mind.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "minora-mineralia",
+  "type": "word",
+  "name": "Media et minora mineralia",
+  "forms": [
+   "Minora Mineralia"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Latin, “middle and lesser minerals”: the mixed minerals that are not metals, in which Kemp says New Spain abounds as much as in metals.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "stratum-super-stratum",
+  "type": "word",
+  "name": "Stratum super stratum",
+  "forms": [
+   "stratum super stratum",
+   "super stratum"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Latin, “layer upon layer”: the chymists' term for charging a vessel in alternate layers. Kemp uses it of sulphur and the cave mineral in cementation, and of coal and ore in the Castilian furnaces.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "cementation",
+  "type": "word",
+  "name": "Cimented",
+  "forms": [
+   "cimented"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Cementation: heating a metal or mineral packed in layers with a powder that acts on it without melting it.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "per-minima",
+  "type": "word",
+  "name": "Per minima",
+  "forms": [
+   "p minima"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Latin, “through the smallest parts”: the intimate mixture of volatile and fixed parts, which Kemp says nature has not finished in the ore and art completes.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "alcali",
+  "type": "word",
+  "name": "Alcali",
+  "forms": [
+   "alcali"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The salt left when water is boiled away. Kemp boiled the sand of the cave in water and judged from the residue that it abounded in sulphurous unctuousness and not saline acrimony.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "summa-volatilis",
+  "type": "word",
+  "name": "Summa volatilis superat summam fixi",
+  "forms": [
+   "summa volatilis Mercurij",
+   "perat summam fixi"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Latin maxim of the chymists: the sum of the volatile exceeds the sum of the fixed. Kemp gives it as their reason why gold passes off in fume when left too long with quicksilver. The phrase stands in a scholium printed in Manget's <i>Bibliotheca chemica curiosa</i> (1702); its first source was not traced.",
+  "sources": [
+   "Manget, <i>Bibliotheca chemica curiosa</i> (1702), seen as a search extract only"
+  ],
+  "checked": false
+ },
+ {
+  "id": "duodecim-tractatibus",
+  "type": "word",
+  "name": "De duodecim tractatibus",
+  "forms": [
+   "de duodecim tractatibus"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Sendivogius's <i>De lapide philosophorum tractatus duodecim</i>, first printed in 1604, also known as <i>Novum lumen chymicum</i>.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Michael_Sendivogius"
+  ],
+  "checked": true
+ },
+ {
+  "id": "odor-cadaverum",
+  "type": "word",
+  "name": "Odor cadaverum, nigredo corvi",
+  "forms": [
+   "odor cadauerum",
+   "sepulchrorum",
+   "nigredo"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Latin: the smell of corpses and stench of graves, and the raven's blackness, the alchemists' signs of putrefaction in the work. Kemp likens to it the rank smell of some rich mines, and says he met both in a work of his own that an accident cut short.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "ludus-puerorum",
+  "type": "word",
+  "name": "Ludus puerorum et opus mulierum",
+  "forms": [
+   "Ludus puerorum",
+   "et opus Mulierum."
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Latin, “child's play and women's work”: the alchemists' saying for the ease of the work once the matter is rightly prepared. <i>Ludus puerorum</i> is also the title of a Latin alchemical tract.",
+  "sources": [
+   "Ferguson, <i>Bibliotheca chemica</i> (1906), seen as a search extract only"
+  ],
+  "checked": false
+ }
+]

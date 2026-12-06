@@ -1,0 +1,30 @@
+[
+ {
+  "first": "on",
+  "second": "one",
+  "correct": "one",
+  "verdict": "second",
+  "note": "o-n-e, the e with a short tail."
+ },
+ {
+  "first": "there vnto",
+  "second": "theirevnto",
+  "correct": "theirevnto",
+  "verdict": "second",
+  "note": "One word; a minim stands between the-e and r."
+ },
+ {
+  "first": "thinke",
+  "second": "think",
+  "correct": "think",
+  "verdict": "second",
+  "note": "t-h-i-n and a low k ending in a dot terminal, the same form as the K of the signature on leaf 4; no e."
+ },
+ {
+  "first": "stifly",
+  "second": "stiffly",
+  "correct": "stiffly",
+  "verdict": "second",
+  "note": "s-t-i, two long descenders (ff), l-y."
+ }
+]

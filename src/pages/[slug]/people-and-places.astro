@@ -1,6 +1,6 @@
 ---
 import Base from "../../layouts/Base.astro";
-import { slugs, meta, entities, typeLabel } from "../../lib/texts";
+import { slugs, meta, entities, typeLabel, noun, unit } from "../../lib/texts";
 export function getStaticPaths() { return slugs().map((slug) => ({ params: { slug } })); }
 const { slug } = Astro.params;
 const m = meta(slug!);
@@ -12,7 +12,7 @@ const leavesOf = (e: any) => [...new Set(e.mentions.map((x: any) => x.leaf))] as
 <Base title={`People and places · ${m.short}`} slug={slug} sub="index">
   <header class="wrap page-head">
     <span class="label">{m.short}</span><h1>People and places</h1>
-    <p class="lede">Everyone and everything the journal names: people, peoples, vessels, places, native words quoted in the prose, and trade goods. Each entry gives the spellings used in the manuscript, a short note, and the leaves where it occurs.</p>
+    <p class="lede">Everyone and everything the {noun(m)} names: people, peoples, vessels, places, native words quoted in the prose, and trade goods. Each entry gives the spellings used in the manuscript, a short note, and the {unit(m).toLowerCase() === "leaf" ? "leaves" : unit(m).toLowerCase() + "s"} where it occurs.</p>
     <p class="jumpnav">{groups.map((g) => <a href={`#g-${g.t}`}>{typeLabel[g.t]} <span class="mono">{g.items.length}</span></a>)}<input id="filter" type="search" placeholder="Filter by name or spelling" aria-label="Filter the index" /></p>
   </header>
   <div class="wrap">

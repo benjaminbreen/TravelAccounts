@@ -1,6 +1,6 @@
 ---
 import Base from "../../layouts/Base.astro";
-import { slugs, meta, leaves, entities, route, pad, imageUrl, thumbUrl, READING, hasMap } from "../../lib/texts";
+import { slugs, meta, leaves, entities, route, pad, imageUrl, thumbUrl, READING, hasMap, unit, units } from "../../lib/texts";
 export function getStaticPaths() { return slugs().map((slug) => ({ params: { slug } })); }
 const { slug } = Astro.params;
 const m = meta(slug!);
@@ -16,7 +16,8 @@ const count = (t: string) => E.filter((e) => e.type === t).length;
       <h1>{m.title}</h1>
       <p class="lede">{m.summary}</p>
       <p class="acts">
-        <a class="btn solid" href={`/${slug}/text`}>Read the text</a>
+        <a class="btn solid" href={`/${slug}/read`}>Read the text</a>
+        <a class="btn" href={`/${slug}/text`}>Page by page</a>
         <a class="btn" href={`/${slug}/introduction`}>Introduction</a>
         {hasMap(slug!) && <a class="btn" href={`/${slug}/map`}>Maps</a>}
       </p>
@@ -28,7 +29,7 @@ const count = (t: string) => E.filter((e) => e.type === t).length;
       {m.facts.map(([k, v]) => (<><dt class="label">{k}</dt><dd set:html={v} /></>))}
       {m.reading && <><dt class="label">Status of the text</dt><dd>{READING[m.reading].long}{m.accuracy ? ` Measured accuracy of the first reading: ${m.accuracy}.` : ""}</dd></>}
       <dt class="label">In this edition</dt>
-      <dd>{[`${L.length} leaves transcribed`, m.translated && "English translation", R.track.length > 0 && `${R.track.length} dated positions`, count("person") > 0 && `${count("person")} people`, count("place") > 0 && `${count("place")} places`, count("ship") > 0 && `${count("ship")} vessels`].filter(Boolean).join(" · ")}</dd>
+      <dd>{[`${L.length} ${units(m)} transcribed`, m.translated && "English translation", R.track.length > 0 && `${R.track.length} dated positions`, count("person") > 0 && `${count("person")} people`, count("place") > 0 && `${count("place")} places`, count("ship") > 0 && `${count("ship")} vessels`].filter(Boolean).join(" · ")}</dd>
     </dl>
     <div class="sections">
       <span class="label">Contents</span>
@@ -36,7 +37,7 @@ const count = (t: string) => E.filter((e) => e.type === t).length;
         {m.sections.map((s) => (
           <li><a href={`/${slug}/text/${s.from}`}>
             <span class="t">{s.title}</span>
-            <span class="d">{s.dates} · leaves {s.from}–{s.to}</span>
+            <span class="d">{s.dates}{s.dates ? " · " : ""}{unit(m).toLowerCase() === "leaf" ? "leaves" : unit(m).toLowerCase() + "s"} {s.from}–{s.to}</span>
             <span class="b">{s.blurb}</span>
           </a></li>
         ))}

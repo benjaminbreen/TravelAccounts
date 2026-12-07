@@ -67,6 +67,7 @@ The site is built with Astro to static files and is set up for Vercel (`vercel.j
     texts/<slug>/            data the site reads, one folder per account
       meta.json              title, keeper, repository, kind, regions, reading status,
                              sections (leaf ranges), image source
+                             optional: countLabel ("pages"), textKind, noun, lines ("run")
       introduction.md        the introduction; [^n] footnotes
       leaves.json            built: every leaf, entries as HTML with linked names
       entities.json          built: the notes, with the leaves where each name occurs

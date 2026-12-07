@@ -201,5 +201,7 @@
  ],
  "accuracy": "99.8 per cent on 61 pages read twice",
  "color": "#75396e",
- "colorDark": "#cf9ac6"
+ "colorDark": "#cf9ac6",
+ "textKind": "",
+ "noun": "letter"
 }

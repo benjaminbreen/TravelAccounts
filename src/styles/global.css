@@ -112,8 +112,13 @@ p { margin: 0; }
 .fine { max-width: 72ch; font-size: 12.5px; line-height: 1.6; color: var(--ink-3); }
 
 @media (max-width: 640px) {
-  .nav { gap: 16px; }
+  .site-header .wrap { gap: 12px; }
+  .nav { gap: 14px; font-size: 13px; }
   .wordmark { font-size: 18px; }
+}
+@media (max-width: 460px) {
+  .nav a:first-child { display: none; } /* the wordmark already leads to the accounts */
+  .wordmark { font-size: 17px; }
 }
 
 /* Each account has its own accent colour (meta.json "color" and "colorDark"), set as --c-l and --c-d on the element. */

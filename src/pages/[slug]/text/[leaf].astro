@@ -1,6 +1,6 @@
 ---
 import Base from "../../../layouts/Base.astro";
-import { slugs, meta, leaves, entities, fmtDate, pad, typeLabel, imageUrl, pageUrl, thumbUrl, READING, unit } from "../../../lib/texts";
+import { slugs, meta, leaves, entities, fmtDate, pad, typeLabel, imageUrl, pageUrl, thumbUrl, READING, unit, units } from "../../../lib/texts";
 export function getStaticPaths() {
   return slugs().flatMap((slug) => leaves(slug).map((l) => ({ params: { slug, leaf: String(l.leaf) } })));
 }
@@ -21,6 +21,7 @@ const src = pageUrl(m, n);
 const vocab = (l as any).vocab as { id: string; title: string; href: string; rows: any[] }[] | undefined;
 const hasEn = l.entries.some((e) => e.html_en);
 const U = unit(m);
+const pg = units(m) === "pages" ? "page" : "leaf";
 const title = `${U} ${n}${range ? ` · ${range}` : ""} · ${m.short}`;
 ---
 <Base title={title} description={l.summary} slug={slug} sub="text" image={thumbUrl(m, n)}>
@@ -33,7 +34,7 @@ const title = `${U} ${n}${range ? ` · ${range}` : ""} · ${m.short}`;
         {range && <span class="dt">{range}</span>}
         {l.place && <span class="pl">{l.place}</span>}
       </div>
-      <form class="jump" id="jump"><label class="sr-only" for="jl">Go to leaf</label><input id="jl" class="mono" type="number" min="0" max={m.leaves - 1} placeholder="leaf" /></form>
+      <form class="jump" id="jump"><label class="sr-only" for="jl">Go to leaf</label><input id="jl" class="mono" type="number" min="0" max={m.leaves - 1} placeholder={U.toLowerCase()} /></form>
       <a class="pn" href={n < m.leaves - 1 ? `/${slug}/text/${n + 1}` : undefined} rel="next" aria-label="Next leaf" id="next">→</a>
     </div>
   </div>
@@ -54,6 +55,7 @@ const title = `${U} ${n}${range ? ` · ${range}` : ""} · ${m.short}`;
           {hasEn && <span class="views" role="group" aria-label="Show">
             <button type="button" class="tool" data-v="orig">{m.language}</button><button type="button" class="tool" data-v="en">English</button><button type="button" class="tool" data-v="both" aria-pressed="true">Both</button>
           </span>}
+          {sec && l.entries.length > 0 && <a class="tool" href={`/${slug}/read/${sec.id}#p${n}`}>Reading text</a>}
           {l.entries.length > 0 && <button type="button" class="tool" id="lines" aria-pressed="false">Run lines together</button>}
         </div>
       </header>
@@ -76,7 +78,7 @@ const title = `${U} ${n}${range ? ` · ${range}` : ""} · ${m.short}`;
             <dl class="cols">
               {e.courses && <><dt>Courses</dt><dd set:html={e.courses.join(" · ")} /></>}
               {e.winds && <><dt>Winds</dt><dd set:html={e.winds.join(" · ")} /></>}
-              {e.margin && <><dt>Margin</dt><dd set:html={e.margin} /></>}
+              {e.margin && <><dt>Margin</dt><dd class="mg" set:html={e.margin.replace(/<span class="ed">\[later hand\]<\/span>\s*/g, '<span class="hand">later hand</span> ')} /></>}
             </dl>
           )}
         </section>
@@ -94,7 +96,7 @@ const title = `${U} ${n}${range ? ` · ${range}` : ""} · ${m.short}`;
       )}
       {notes.length > 0 && (
         <section class="notes">
-          <h2 class="label">Notes to this leaf</h2>
+          <h2 class="label">Notes to this {pg}</h2>
           {notes.map((e) => (
             <div class="nt" id={`n-${e.id}`}>
               <span class={`ty t-${e.type}`}>{typeLabel[e.type].replace(/s$/, "").replace("People", "Person")}</span>
@@ -106,14 +108,14 @@ const title = `${U} ${n}${range ? ` · ${range}` : ""} · ${m.short}`;
       {l.uncertain && (
         <details class="unc"><summary class="label">Textual notes</summary><p>{l.uncertain}</p></details>
       )}
-      {l.kind !== "blank" && <p class="rd" data-pagefind-ignore>{l.readings === 2 ? "This leaf was read twice and the differences settled against the image." : m.reading === "collated" ? READING.collated.long : "This leaf was read once from the image."}</p>}
+      {l.kind !== "blank" && <p class="rd" data-pagefind-ignore>{l.readings === 2 ? `This ${pg} was read twice and the differences settled against the image.` : m.reading === "collated" ? READING.collated.long : `This ${pg} was read once from the image.`}</p>}
       <nav class="foot-pn" data-pagefind-ignore>
         {n > 0 ? <a href={`/${slug}/text/${n - 1}`}>← {U} {n - 1}</a> : <span />}
         {n < m.leaves - 1 ? <a href={`/${slug}/text/${n + 1}`}>{U} {n + 1} →</a> : <span />}
       </nav>
     </article>
   </div>
-  <script is:inline define:vars={{ slug, max: m.leaves - 1 }}>
+  <script is:inline define:vars={{ slug, max: m.leaves - 1, runDefault: (m as any).lines === "run" }}>
     const go = (id) => { const a = document.getElementById(id); if (a && a.href) location.href = a.href; };
     addEventListener("keydown", (e) => {
       if (e.target.matches("input, textarea") || e.metaKey || e.ctrlKey || e.altKey) return;
@@ -133,12 +135,14 @@ const title = `${U} ${n}${range ? ` · ${range}` : ""} · ${m.short}`;
     document.getElementById("scan").addEventListener("click", (e) => setZoom(!frame.classList.contains("zoomed"), e));
     const tx = document.querySelector(".tx"), lb = document.getElementById("lines");
     const apply = (run) => { tx.dataset.lines = run ? "run" : "ms"; if (lb) { lb.setAttribute("aria-pressed", run); lb.textContent = run ? "Show lines as written" : "Run lines together"; } };
-    try { apply(localStorage.getItem("lines") === "run"); } catch (e) {}
+    // an account can ask for its lines to be run together unless the reader has chosen otherwise for it
+    const lkey = runDefault ? "lines:" + slug : "lines";
+    try { const s = localStorage.getItem(lkey); apply(s ? s === "run" : runDefault); } catch (e) { apply(runDefault); }
     const vb = document.querySelectorAll(".views button");
     const view = (v) => { tx.dataset.view = v; document.querySelector(".facing").dataset.view = v; vb.forEach((b) => b.setAttribute("aria-pressed", b.dataset.v === v)); };
     if (vb.length) { try { view(localStorage.getItem("view") || "both"); } catch (e) { view("both"); }
       vb.forEach((b) => b.addEventListener("click", () => { view(b.dataset.v); try { localStorage.setItem("view", b.dataset.v); } catch (e) {} })); }
-    lb?.addEventListener("click", () => { const run = tx.dataset.lines !== "run"; apply(run); try { localStorage.setItem("lines", run ? "run" : "ms"); } catch (e) {} });
+    lb?.addEventListener("click", () => { const run = tx.dataset.lines !== "run"; apply(run); try { localStorage.setItem(lkey, run ? "run" : "ms"); } catch (e) {} });
     document.querySelectorAll("a.ent").forEach((a) => a.addEventListener("click", (e) => {
       const t = document.getElementById("n-" + a.dataset.ent); if (!t) return;
       e.preventDefault(); document.querySelectorAll(".nt.on").forEach((x) => x.classList.remove("on"));
@@ -196,6 +200,9 @@ const title = `${U} ${n}${range ? ` · ${range}` : ""} · ${m.short}`;
   .tx :global(a.ent:hover) { background: var(--mark); color: inherit; }
   .cols { display: grid; grid-template-columns: auto 1fr; gap: 2px 12px; margin: 10px 0 0; font: 12px/1.5 var(--f-mono); color: var(--ink-3); }
   .cols dt { letter-spacing: 0.08em; text-transform: uppercase; font: 500 10.5px/1.9 var(--f-ui); } .cols dd { margin: 0; }
+  .cols .mg { font: 400 1rem/1.5 var(--f-serif); color: var(--ink-2); }
+  .cols .mg :global(.ln) { display: block; }
+  .cols .mg :global(.hand) { font: 500 9.5px/1 var(--f-ui); letter-spacing: 0.1em; text-transform: uppercase; color: var(--ink-3); border: 1px solid var(--rule); border-radius: 999px; padding: 2px 6px; margin-right: 4px; vertical-align: 0.15em; }
   .blank { padding-block: 40px; color: var(--ink-3); font: italic 1.1rem var(--f-serif); }
   .notes { margin-top: 28px; padding-top: 14px; border-top: 1px solid var(--ink); }
   .nt { display: grid; grid-template-columns: 62px 1fr; gap: 12px; padding: 9px 6px; border-bottom: 1px solid var(--rule-2); scroll-margin-top: 140px; transition: background 0.3s; }

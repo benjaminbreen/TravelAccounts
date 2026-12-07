@@ -55,8 +55,11 @@ export const imageUrl = (m: Meta, leaf: number, w = 1400) =>
   m.source.image
     ? m.source.image.replace("{id}", (m.source as any).ids?.[leaf] ?? "").replace("{page6}", String(leaf + 1).padStart(6, "0")).replace("{leaf4}", String(leaf).padStart(4, "0")).replace("{leaf}", String(leaf)).replace("{w}", String(w))
     : `/scans/${m.slug}/${String(leaf).padStart(4, "0")}.webp`;
-export const pageUrl = (m: Meta, leaf: number) =>
-  m.source.pageUrl.replace("{scan4}", String(leaf + ((m.source as any).offset || 0)).padStart(4, "0")).replace("{leaf}", String(leaf));
+export const pageUrl = (m: Meta, leaf: number) => {
+  // {idbase} and {idpage} split an image id such as bsb00107197_00092 into the volume and the page within it
+  const id = String((m.source as any).ids?.[leaf] ?? ""); const cut = id.lastIndexOf("_");
+  return m.source.pageUrl.replace("{idbase}", id.slice(0, cut)).replace("{idpage}", String(Number(id.slice(cut + 1)) || 1)).replace("{scan4}", String(leaf + ((m.source as any).offset || 0)).padStart(4, "0")).replace("{leaf}", String(leaf));
+};
 export const thumbUrl = (m: Meta, leaf: number) => `/scans/${m.slug}/${String(leaf).padStart(4, "0")}-t.webp`;
 
 export const READING: Record<string, { short: string; long: string }> = {
@@ -67,6 +70,12 @@ export const READING: Record<string, { short: string; long: string }> = {
 };
 export const hasMap = (slug: string) => { const r = route(slug); return r.track.length > 0 || r.stops.length > 0; };
 export const unit = (m: Meta) => ((m as any).leafLabel || "Leaf") as string;
+/** plural word for counting what the manuscript is divided into: "leaves" unless meta.countLabel says "pages" */
+export const units = (m: Meta) => ((m as any).countLabel || "leaves") as string;
+/** what a page of running text is called in the list of pages: "journal" unless meta.textKind says otherwise */
+export const kindLabel = (m: Meta, kind: string) => (kind === "journal" ? ((m as any).textKind ?? "journal") : kind) as string;
+/** the plain noun for the account in running prose: "journal" unless meta.noun says otherwise */
+export const noun = (m: Meta) => ((m as any).noun || "journal") as string;
 export const century = (y: number) => `${Math.floor(y / 100) + 1}th century`;
 
 // The general index: one record for each person, vessel, place, people, word or kind of goods across all accounts.

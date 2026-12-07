@@ -1,6 +1,6 @@
 ---
 import Base from "../layouts/Base.astro";
-import { allMeta, route, thumbUrl, READING, century, acctStyle } from "../lib/texts";
+import { units, allMeta, route, thumbUrl, READING, century, acctStyle } from "../lib/texts";
 import { drawOverview } from "../lib/maps";
 import { SITE_NAME } from "../config";
 const accounts = allMeta();
@@ -23,7 +23,7 @@ const svg = drawOverview(accounts.map((m) => ({ slug: m.slug, short: m.short, co
     <div>
       <span class="label">Editions of manuscript travel accounts</span>
       <h1>{SITE_NAME}</h1>
-      <p class="lede">Journals, logs and relations of journeys from the sixteenth to the nineteenth century that have never been printed. Each is transcribed in full from the manuscript, translated where it is not in English, shown beside its page images, annotated and mapped.</p>
+      <p class="lede">Journals, logs and relations of journeys from the sixteenth to the nineteenth century that have not been printed in full. Each is transcribed in full from the manuscript, translated where it is not in English, shown beside its page images, annotated and mapped.</p>
     </div>
   </section>
   <section class="wrap ov">
@@ -49,7 +49,7 @@ const svg = drawOverview(accounts.map((m) => ({ slug: m.slug, short: m.short, co
           <h2>{m.title}</h2>
           <p class="meta">{m.keeper} · {m.dates} · {m.repository}, {m.shelfmark}</p>
           <p class="sum">{m.summary}</p>
-          <p class="facts">{[m.kind, m.language + (m.translated ? ", with English translation" : ""), `${m.leaves} leaves`, m.reading && READING[m.reading].short].filter(Boolean).join(" · ")}</p>
+          <p class="facts">{[m.kind, m.language + (m.translated ? ", with English translation" : ""), `${m.leaves} ${units(m)}`, m.reading && READING[m.reading].short].filter(Boolean).join(" · ")}</p>
         </div>
         <img src={thumbUrl(m, m.cover)} alt="" width="180" loading="lazy" />
       </a>

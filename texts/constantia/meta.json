@@ -247,5 +247,7 @@
   }
  ],
  "color": "#96670a",
- "colorDark": "#dfb35c"
+ "colorDark": "#dfb35c",
+ "countLabel": "pages",
+ "noun": "text"
 }

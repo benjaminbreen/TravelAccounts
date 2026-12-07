@@ -11,7 +11,7 @@
  "repository": "Bayerische Staatsbibliothek, Munich",
  "shelfmark": "Cod.gall. 727 and 728",
  "language": "French",
- "kind": "Letters",
+ "kind": "Letter",
  "regions": [
   "Aegean",
   "Ottoman Empire",
@@ -26,7 +26,7 @@
  "source": {
   "name": "Bayerische Staatsbibliothek, Münchener DigitalisierungsZentrum",
   "url": "https://www.digitale-sammlungen.de/en/view/bsb00107196",
-  "pageUrl": "https://www.digitale-sammlungen.de/en/view/bsb00107196",
+  "pageUrl": "https://www.digitale-sammlungen.de/en/view/{idbase}?page={idpage}",
   "image": "https://api.digitale-sammlungen.de/iiif/image/v2/{id}/full/{w},/0/default.jpg",
   "ids": [
    "bsb00107196_00001",
@@ -773,5 +773,9 @@
    "lat": 41.01,
    "lon": 28.98
   }
- ]
+ ],
+ "countLabel": "pages",
+ "textKind": "",
+ "noun": "text",
+ "lines": "run"
 }

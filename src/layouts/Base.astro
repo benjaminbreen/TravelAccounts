@@ -44,7 +44,8 @@ const [w1, ...w2] = SITE_NAME.split(" ");
   <header class="site-header">
     <div class="wrap">
       <a class="wordmark" href="/"><em>{w1}</em> {w2.join(" ")}</a>
-      <nav class="nav" aria-label="Site">
+      <button class="menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav class="nav" id="site-nav" aria-label="Site">
         <a href="/" aria-current={nav === "accounts" ? "page" : undefined}>Accounts</a>
         <a href="/index-of-names" aria-current={nav === "index" ? "page" : undefined}>Index</a>
         <a href="/search" aria-current={nav === "search" ? "page" : undefined}>Search</a>
@@ -59,10 +60,11 @@ const [w1, ...w2] = SITE_NAME.split(" ");
     <nav class="subnav" aria-label={m.short}>
       <div class="wrap">
         <a class="acct" href={`/${slug}`}>{m.short}</a>
-        {subs.slice(1).map(([k, href, label]) => <a href={href} aria-current={sub === k ? "page" : undefined}>{label}</a>)}
+        <div class="sublinks">{subs.slice(1).map(([k, href, label]) => <a href={href} aria-current={sub === k ? "page" : undefined}>{label}</a>)}</div>
       </div>
     </nav>
   )}
+  <script is:inline>(() => { const a = document.querySelector('.sublinks a[aria-current="page"]'); if (a) { const l = a.parentElement, x = a.offsetLeft - l.offsetLeft; if (x + a.offsetWidth > l.clientWidth - 28) l.scrollLeft = x - 20; } })();</script>
   <main id="main"><slot /></main>
   <footer class="site-footer">
     <div class="wrap foot">
@@ -80,6 +82,27 @@ const [w1, ...w2] = SITE_NAME.split(" ");
     </div>
   </footer>
   <script is:inline>
+    // phone menu
+    const mb = document.getElementById("menu-btn"), hd = document.querySelector(".site-header");
+    mb.addEventListener("click", () => { const o = hd.classList.toggle("menu-open"); mb.setAttribute("aria-expanded", o); });
+    document.addEventListener("click", (e) => { if (!hd.contains(e.target)) { hd.classList.remove("menu-open"); mb.setAttribute("aria-expanded", "false"); } });
+    // on pages with a reading bar, the header slides away while scrolling down on a phone and comes back on scrolling up
+    if (document.querySelector(".bar")) {
+      let y0 = scrollY, t = false;
+      addEventListener("scroll", () => { if (t) return; t = true; requestAnimationFrame(() => { t = false;
+        const y = scrollY, d = y - y0; if (Math.abs(d) < 8) return;
+        document.body.classList.toggle("bars-hide", d > 0 && y > 240 && !document.body.classList.contains("panel-open") && !hd.classList.contains("menu-open")); y0 = y; }); }, { passive: true });
+    }
+    // words searched for, carried from a search result as ?highlight=, are marked in the text
+    (() => {
+      const q = new URLSearchParams(location.search).get("highlight"); if (!q) return;
+      const words = q.split(/\s+/).filter((w) => w.length > 1).map((w) => w.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")); if (!words.length) return;
+      const re = new RegExp(`(${words.join("|")})`, "gi"), root = document.getElementById("main"); const hits = [];
+      const tw = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, { acceptNode: (n) => n.parentElement.closest("script, style, .bar, nav") || n.parentElement.offsetParent === null ? 2 : (re.lastIndex = 0, re.test(n.data) ? 1 : 2) });
+      const nodes = []; while (tw.nextNode()) nodes.push(tw.currentNode);
+      for (const n of nodes) { const f = document.createDocumentFragment(); n.data.split(re).forEach((part, i) => { if (i % 2) { const m = document.createElement("mark"); m.className = "hl"; m.textContent = part; f.appendChild(m); hits.push(m); } else if (part) f.appendChild(document.createTextNode(part)); }); n.replaceWith(f); }
+      if (hits[0]) setTimeout(() => { const y = hits[0].getBoundingClientRect().top + scrollY - innerHeight / 3; scrollTo({ top: y }); }, 60);
+    })();
     document.getElementById("theme-toggle")?.addEventListener("click", () => {
       const r = document.documentElement;
       const dark = r.dataset.theme ? r.dataset.theme === "dark" : matchMedia("(prefers-color-scheme: dark)").matches;

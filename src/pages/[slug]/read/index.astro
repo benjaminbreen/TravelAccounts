@@ -1,6 +1,6 @@
 ---
 import Base from "../../../layouts/Base.astro";
-import { slugs, meta, unit } from "../../../lib/texts";
+import { slugs, meta, unit, leaves, fmtDate } from "../../../lib/texts";
 import { reading, readSections } from "../../../lib/reading";
 export function getStaticPaths() { return slugs().map((slug) => ({ params: { slug } })); }
 const { slug } = Astro.params;
@@ -10,13 +10,25 @@ const total = S.reduce((a, x) => a + x.words, 0);
 const mins = (w: number) => Math.max(1, Math.round(w / 230));
 const time = (w: number) => { const n = mins(w); return n < 60 ? `${n} min` : `${Math.floor(n / 60)} h ${n % 60 ? `${n % 60} min` : ""}`.trim(); };
 const U = unit(m).toLowerCase();
+// dated pages that fall in a reading section, for the jump to a date: [first date, leaf, section]
+const yr = (d: string) => Number(d.slice(0, 4));
+const dated = leaves(slug!).filter((l) => l.first && l.entries.length && (!m.years || (yr(l.first) >= m.years[0] && yr(l.first) <= m.years[m.years.length - 1]))).flatMap((l) => { const s = S.find(({ s }) => l.leaf >= s.from && l.leaf <= s.to); return s ? [[l.first!, l.leaf, s.s.id]] : []; }).sort((a, b) => String(a[0]).localeCompare(String(b[0])));
+const d0 = dated[0]?.[0] as string | undefined, d1 = dated[dated.length - 1]?.[0] as string | undefined;
 ---
 <Base title={`Read · ${m.short}`} description={m.summary} slug={slug} sub="read">
   <header class="wrap page-head">
     <span class="label">{m.short}</span><h1>Reading text</h1>
     <p class="lede">{m.translated ? `The English translation as continuous prose, with the ${m.language} a click away.` : "The transcription as continuous prose, with the lines of the manuscript run together."} A number in the margin marks where each {U} of the manuscript begins; it opens the notes to that {U} and the {U} itself.</p>
     <p class="meta"><span>{S.length} {S.length === 1 ? "part" : "parts"}</span><span>{total.toLocaleString("en")} words</span><span>about {time(total)}</span></p>
-    <p class="acts"><a class="btn solid" href={`/${slug}/read/${S[0].s.id}`} id="start">Begin reading</a><a class="btn" id="resume" hidden></a></p>
+    <p class="acts"><a class="btn solid" id="resume" hidden></a><a class="btn solid" href={`/${slug}/read/${S[0].s.id}`} id="start">Begin reading</a></p>
+    {dated.length > 4 && (
+      <form class="when" id="when">
+        <label for="wd">Go to a date</label>
+        <input id="wd" type="date" min={d0} max={d1} value={d0} />
+        <button type="submit" class="btn">Go</button>
+        <span class="faint">{fmtDate(d0!)} to {fmtDate(d1!)}</span>
+      </form>
+    )}
   </header>
   <div class="wrap">
     <ol class="toc">
@@ -30,17 +42,27 @@ const U = unit(m).toLowerCase();
     </ol>
     <p class="alt">To read each {U} beside its image, with the lines as written, use <a href={`/${slug}/text`}>the page-by-page text</a>.</p>
   </div>
-  <script is:inline define:vars={{ slug, titles: Object.fromEntries(S.map(({ s }) => [s.id, s.title])), U }}>
+  <script is:inline define:vars={{ slug, titles: Object.fromEntries(S.map(({ s }) => [s.id, s.title])), U, dated }}>
     try {
       const r = JSON.parse(localStorage.getItem("read:" + slug) || "null");
       if (r && titles[r.sec]) { const a = document.getElementById("resume");
-        a.href = `/${slug}/read/${r.sec}#p${r.page}`; a.textContent = `Continue: ${titles[r.sec]}, ${U} ${r.page}`; a.hidden = false; }
+        a.href = `/${slug}/read/${r.sec}#p${r.page}`; a.textContent = `Continue: ${titles[r.sec]}, ${U} ${r.page}`; a.hidden = false;
+        // with a place saved, continuing is the main action and starting over the lesser one
+        const st = document.getElementById("start"); st.classList.remove("solid"); st.textContent = "Start from the beginning"; }
     } catch (e) {}
+    const wf = document.getElementById("when");
+    if (wf) wf.addEventListener("submit", (e) => { e.preventDefault(); const v = document.getElementById("wd").value; if (!v) return;
+      let hit = dated[0]; for (const x of dated) { if (x[0] <= v) hit = x; else break; }
+      location.href = `/${slug}/read/${hit[2]}#p${hit[1]}`; });
   </script>
 </Base>
 <style>
   .meta { display: flex; flex-wrap: wrap; gap: 6px 22px; margin-top: 18px; font-size: 13px; color: var(--ink-3); }
   .acts { margin-top: 22px; display: flex; flex-wrap: wrap; gap: 10px; }
+  .when { margin-top: 18px; display: flex; flex-wrap: wrap; gap: 8px 10px; align-items: center; font-size: 13.5px; color: var(--ink-2); }
+  .when .btn { background: transparent; color: var(--ink); }
+  .when input { padding: 7px 10px; border: 1px solid var(--rule); border-radius: var(--radius); background: var(--surface); color: var(--ink); font: 14px var(--f-ui); }
+  .when .faint { flex-basis: 100%; font-size: 12.5px; }
   .toc { list-style: none; margin: 36px 0 0; padding: 0; border-top: 1px solid var(--ink); counter-reset: s; max-width: 820px; }
   .toc li a { display: grid; gap: 4px; padding: 18px 0 18px 48px; border-bottom: 1px solid var(--rule); position: relative; }
   .toc li a::before { counter-increment: s; content: counter(s, decimal-leading-zero); position: absolute; left: 0; top: 24px; font: 12px var(--f-mono); color: var(--ink-3); }

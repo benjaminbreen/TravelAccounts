@@ -70,7 +70,8 @@ p { margin: 0; }
 
 /* account sub-navigation */
 .subnav { border-bottom: 1px solid var(--rule); background: var(--bg); }
-.subnav .wrap { display: flex; align-items: baseline; gap: 22px; min-height: 44px; overflow-x: auto; white-space: nowrap; font-size: 13.5px; color: var(--ink-2); }
+.subnav .wrap { display: flex; align-items: baseline; gap: 22px; min-height: 44px; white-space: nowrap; font-size: 13.5px; color: var(--ink-2); }
+.sublinks { display: flex; gap: 22px; align-items: baseline; }
 .subnav .acct { font-family: var(--f-serif); font-style: italic; font-size: 16px; color: var(--ink); margin-right: 8px; }
 .subnav a[aria-current="page"] { color: var(--accent); }
 
@@ -113,12 +114,34 @@ p { margin: 0; }
 
 @media (max-width: 640px) {
   .site-header .wrap { gap: 12px; }
+  .subnav .wrap { flex-direction: column; align-items: stretch; gap: 0; padding-top: 8px; }
+  .subnav .acct { margin: 0; white-space: normal; }
+  .sublinks { gap: 0 20px; overflow-x: auto; scrollbar-width: none; -webkit-overflow-scrolling: touch; margin-inline: calc(-1 * var(--gutter)); padding-inline: var(--gutter);
+    mask-image: linear-gradient(to right, #000 calc(100% - 28px), transparent); }
+  .sublinks::-webkit-scrollbar { display: none; }
+  .sublinks a { padding-block: 11px; }
+  .prose { font-size: 1.08rem; }
+  .page-head .lede { font-size: 1.1rem; }
   .nav { gap: 14px; font-size: 13px; }
   .wordmark { font-size: 18px; }
 }
+.menu-btn { display: none; }
 @media (max-width: 460px) {
-  .nav a:first-child { display: none; } /* the wordmark already leads to the accounts */
   .wordmark { font-size: 17px; }
+  .menu-btn { display: inline-block; margin-left: auto; border: 1px solid var(--rule); border-radius: 999px; background: transparent; padding: 5px 13px; font: 500 13px var(--f-ui); color: var(--ink-2); }
+  .site-header .wrap { position: relative; }
+  .nav { display: none; position: absolute; top: 100%; right: var(--gutter); flex-direction: column; gap: 0; min-width: 180px; margin: 0; padding: 6px 0; background: var(--surface); border: 1px solid var(--rule); border-radius: 10px; box-shadow: var(--shadow); font-size: 15px; }
+  .nav a { padding: 10px 18px; }
+  .nav a[aria-current="page"] { box-shadow: none; color: var(--accent); }
+  .site-header.menu-open .nav { display: flex; }
+}
+mark.hl { background: var(--mark); color: inherit; box-shadow: 0 0 0 2px var(--mark); border-radius: 2px; }
+
+/* while scrolling down on a phone the site header slides away and the reading bar takes its place */
+.site-header, .bar { transition: transform 0.25s ease; }
+@media (max-width: 900px) {
+  body.bars-hide .site-header { transform: translateY(-100%); }
+  body.bars-hide .bar { transform: translateY(-58px); }
 }
 
 /* Each account has its own accent colour (meta.json "color" and "colorDark"), set as --c-l and --c-d on the element. */

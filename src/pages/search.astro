@@ -10,7 +10,7 @@ import Base from "../layouts/Base.astro";
   <div class="wrap box"><div id="search"></div><p id="nosearch" hidden>Search is built with the site and is not available in the development preview.</p></div>
   <script is:inline>
     const s = document.createElement("script"); s.src = "/pagefind/pagefind-ui.js";
-    s.onload = () => { new PagefindUI({ element: "#search", showSubResults: false, showImages: false, pageSize: 20, autofocus: true });
+    s.onload = () => { new PagefindUI({ element: "#search", showSubResults: false, showImages: false, pageSize: 20, autofocus: true, highlightParam: "highlight" });
       const q = new URLSearchParams(location.search).get("q"); if (q) { const i = document.querySelector("#search input"); if (i) { i.value = q; i.dispatchEvent(new Event("input")); } } };
     s.onerror = () => { document.getElementById("nosearch").hidden = false; };
     document.head.appendChild(s);

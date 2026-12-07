@@ -1,0 +1,23 @@
+[
+ {
+  "first": "i",
+  "second": "ι",
+  "correct": "i",
+  "verdict": "first",
+  "note": "a dotted i"
+ },
+ {
+  "first": "Kephallinia",
+  "second": "Kephallinïa",
+  "correct": "Kephallinïa",
+  "verdict": "second",
+  "note": "two dots stand side by side over the last i"
+ },
+ {
+  "first": "a Cepha",
+  "second": "à Cepha=",
+  "correct": "a Cepha=",
+  "verdict": "neither",
+  "note": "the word is divided with a double stroke; the mark over a is one of a row of ink specks"
+ }
+]

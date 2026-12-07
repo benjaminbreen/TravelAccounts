@@ -1,0 +1,18 @@
+{
+  "leaf": 218,
+  "kind": "journal",
+  "running_head": "3",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "le dix septieme du mois de Mars",
+      "date_iso": "1680-03-17",
+      "place_ms": "",
+      "margin": "17. mars",
+      "text": "guerre. Mais il n'en auoit alors que\nvingt quatre auec vingt hommes seu-\nlement d'equipage, qui estoient trop peu\npour vne si grande machine. Il venoit\nde Venise, et aiant continüé sa route\niusqu'au Cap Carabouroun a l'entrée\ndu Golfe de Smyrne, vn temps contraire\net forcé l'auoit obligé de relascher et\nvenir aborder a l'Isle de Zia, et de là\na Milo apres s'estre mis vne autrefois\na la voile, comme exprés pour me tirer\nde ce lieu ou ie n'auois rien a faire.\nJe m'embarquai le mesme iour\nqui estoit le dix septieme du mois de Mars\nMais nous ne pusmes faire voile que\nle vingt vnieme au matin aiant\nperdu le iour d'auparauant, que le\nvent estoit fauorable, parce que trois\nmatelots auoient deserté pour se mettre\nen course sur la tartane qui m'auoit\napporté de la Canée, et que trois autres",
+      "translation": "war. But it then had only twenty-four [guns], with only twenty men of crew, which were too few for so great a machine. It was coming from Venise [Venice], and having continued its course as far as Cape Carabouroun [Karaburun] at the entrance of the Gulf of Smyrna, contrary and violent weather had obliged it to put back and come to land at the island of Zia [Kea], and from there to Milo [Milos], after having once again set sail, as though expressly to take me away from that place where I had nothing to do.\n\nI embarked the same day, which was the seventeenth of the month of March. But we could not set sail until the twenty-first in the morning, having lost the day before, when the wind was favourable, because three sailors had deserted to go privateering on the tartane that had brought me from la Canée [Chania], and three others"
+    }
+  ],
+  "uncertain": "A long diagonal line from the top right margin down to the left through lines 1 to 11, and a wavy vertical line through the middle of the text, apparently mark the opening passage (to 'rien a faire.') for deletion; a horizontal line is drawn under 'rien a faire.' across into the margin. 'Mais' at the start of 'Mais nous ne pusmes' is enclosed in a box. The marginal '17. mars' is in a smaller hand, probably a later reader's. 'continüé' read with a diaeresis; 'Carabouroun' read letter by letter, written with a gap ('Cara bouroun').",
+  "summary": "The English ship, armed for war but carrying only 24 guns and 20 crew, had come from Venice and been driven back from Cape Karaburun to Kea and Milos. Galland embarked on 17 March but they could not sail until the morning of the 21st because three sailors deserted to go privateering on the tartane that had brought him from Chania."
+}

@@ -1,0 +1,44 @@
+[
+  {
+    "first": "Methonê",
+    "second": "Methoné",
+    "correct": "Methonē",
+    "verdict": "neither",
+    "note": "The mark over the e is a horizontal bar (macron), marking the long vowel."
+  },
+  {
+    "first": "nuit",
+    "second": "nuict",
+    "correct": "nuict",
+    "verdict": "second",
+    "note": "A c stands between the i and the t."
+  },
+  {
+    "first": "et que ie n aurois",
+    "second": "",
+    "correct": "",
+    "verdict": "second",
+    "note": "The marginal insertion opens with a caret matching the one after 'abordé,' in the next line, so it does not belong here."
+  },
+  {
+    "first": "ce ie",
+    "second": "et que je n aurois",
+    "correct": "et que je n'aurois ^~~craindrois que~~ ce [?]^ ~~a aucun~~, ie [?]",
+    "verdict": "neither",
+    "note": "The insertion belongs after 'abordé,' and its pronoun is 'je' with a descender. 'ce' and 'ie' are both on the page; whether either is struck cannot be decided."
+  },
+  {
+    "first": "Je",
+    "second": "Ie",
+    "correct": "Ie",
+    "verdict": "second",
+    "note": "The capital stands on the line."
+  },
+  {
+    "first": "pour m en asseurer",
+    "second": "",
+    "correct": "pour m'en asseurer",
+    "verdict": "first",
+    "note": "The words are faint and smudged but no strike line is visible."
+  }
+]

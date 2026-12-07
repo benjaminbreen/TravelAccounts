@@ -1,0 +1,3501 @@
+[
+ {
+  "type": "person",
+  "key": "galland",
+  "forms": [
+   "Antoine Galland",
+   "ANTOINE GALLAND",
+   "Galland"
+  ],
+  "leaves": [
+   1,
+   3,
+   86
+  ],
+  "what": "Author of the letters. Later-hand notes give his life: born at Rollo in Picardy 1646, died 1715, professor of Arabic, member of the Académie des Inscriptions (1, 3). Signs the first letter (86)."
+ },
+ {
+  "type": "person",
+  "key": "la-chambre",
+  "forms": [
+   "L'Abbé de la"
+  ],
+  "leaves": [
+   3
+  ],
+  "what": "The abbé de La Chambre, to whom the first letter is addressed (3)."
+ },
+ {
+  "type": "person",
+  "key": "guilleragues",
+  "forms": [
+   "Guilleragues",
+   "guilleragues",
+   "l'Ambassadeur",
+   "L'Ambassadeur",
+   "l'ambassadeur"
+  ],
+  "leaves": [
+   3,
+   6,
+   7,
+   11,
+   15,
+   16,
+   17,
+   18,
+   20,
+   21,
+   22,
+   36,
+   37,
+   38,
+   42,
+   43,
+   48,
+   55,
+   59
+  ],
+  "what": "French ambassador to Constantinople. Embarks at Toulon on the Hardi, 11 September (6); saluted at Cagliari (8-9, 11); received and entertained for eight days by the Grand Master at Malta (3, 15-21, 36-37); not complimented by the Venetian general at Cephalonia (42-43); gives consular commissions for Sainte Maure and Salonica (55, 59); sails on from Milo (59)."
+ },
+ {
+  "type": "person",
+  "key": "madame-de-guilleragues",
+  "forms": [
+   "l'Ambassadrice",
+   "L'Ambassadrice",
+   "l'ambassadrice",
+   "L'ambassadrice"
+  ],
+  "leaves": [
+   6,
+   15,
+   16,
+   17,
+   18,
+   20
+  ],
+  "what": "Wife of the ambassador. Embarks with him at Toulon (6); visited at Malta by the Grand Master, he speaking Italian and she French (16-18)."
+ },
+ {
+  "type": "person",
+  "key": "mademoiselle-de-guilleragues",
+  "forms": [
+   "mademoiselle de Guilleragues",
+   "Madamoiselle de Guilleragues"
+  ],
+  "leaves": [
+   6,
+   17,
+   20
+  ],
+  "what": "Daughter of the ambassador; embarks at Toulon (6); visited by the Grand Master at Malta (17, 20)."
+ },
+ {
+  "type": "person",
+  "key": "delatour",
+  "forms": [
+   "Delatour"
+  ],
+  "leaves": [
+   1
+  ],
+  "what": "Louis François Delatour, secrétaire du Roy, named in a later ownership note as owner of the manuscript (1)."
+ },
+ {
+  "type": "person",
+  "key": "colbert",
+  "forms": [
+   "Colbert"
+  ],
+  "leaves": [
+   1
+  ],
+  "what": "Later-hand note: 'le grand Colbert' sent Galland to the East (1)."
+ },
+ {
+  "type": "person",
+  "key": "boze",
+  "forms": [
+   "de Boze"
+  ],
+  "leaves": [
+   1
+  ],
+  "what": "Later-hand note cites Galland's éloge in the collection of M. de Boze, and the Nouveau Dictionnaire historique of Caen (1)."
+ },
+ {
+  "type": "person",
+  "key": "nau",
+  "forms": [
+   "Pere Nau"
+  ],
+  "leaves": [
+   6,
+   48
+  ],
+  "what": "Jesuit, superior of the Aleppo mission, returning there on the flute. Author of a printed relation of Galilee and a full Relation of the voyage to the Holy Land made with Galland and Nointel (6). Visits the French major at Argostoli with Galland (48)."
+ },
+ {
+  "type": "person",
+  "key": "besnier",
+  "forms": [
+   "Benier",
+   "Besnier",
+   "Beinier"
+  ],
+  "leaves": [
+   6,
+   34,
+   48
+  ],
+  "what": "Jesuit on the flute, learned in the history of languages; a later note says he published a 'projet sur les Langues' (6). Could not find a Virgil in the Jesuit house at Malta (34). Visits the major at Argostoli (48). Spelled Benier, Besnier and (struck) Beinier; one man."
+ },
+ {
+  "type": "person",
+  "key": "nointel",
+  "forms": [
+   "De pointel",
+   "de Nointel",
+   "De Nointel"
+  ],
+  "leaves": [
+   6,
+   48,
+   68
+  ],
+  "what": "Former ambassador, with whom Galland and Father Nau travelled to the Holy Land (6, 48); a captain of his suite to Jerusalem was enslaved at Milo (68). The form 'De pointel' on leaf 6 is doubtful and is taken to be Nointel."
+ },
+ {
+  "type": "person",
+  "key": "la-porte",
+  "forms": [
+   "de La Porte",
+   "de la porte",
+   "De la Porte",
+   "de la Porte"
+  ],
+  "leaves": [
+   6,
+   8,
+   9,
+   15,
+   37,
+   58,
+   60,
+   63
+  ],
+  "what": "Marquis de La Porte, commander of the king's ship le Hardi (6). Demands the salute at Cagliari and forbids landing (8-9); salutes at Malta (15); leaves Malta 6 October (37); returns the salute at Cerigo (58); takes a Milo pilot for the Archipelago (60, 63)."
+ },
+ {
+  "type": "person",
+  "key": "vignancour",
+  "forms": [
+   "Vignancour"
+  ],
+  "leaves": [
+   7,
+   21,
+   36
+  ],
+  "what": "Knight of Malta who takes passage from Toulon to Malta (7); entertains Guilleragues (21); expected to stand for Grand Master, though a later note says a French knight caused his rejection (36)."
+ },
+ {
+  "type": "person",
+  "key": "faur",
+  "forms": [
+   "Marquis de Faur"
+  ],
+  "leaves": [
+   9
+  ],
+  "what": "One of two French officers detained at Cagliari in reprisal, for not re-embarking quickly enough when the French fugitive was carried off (9)."
+ },
+ {
+  "type": "person",
+  "key": "seppeville",
+  "forms": [
+   "euille qui les Commandoit"
+  ],
+  "leaves": [
+   11
+  ],
+  "what": "Commander of four king's ships come from Tripoli, asked by Guilleragues to thank the President of Cagliari (11). The name is written 'Setteuille' corrected to 'Seppeuille' over a line break, so only its ending can be given as a form."
+ },
+ {
+  "type": "person",
+  "key": "cotoner",
+  "forms": [
+   "Cotonero",
+   "Grand Maistre",
+   "grand Maistre",
+   "grand maitre",
+   "son Eminence"
+  ],
+  "leaves": [
+   3,
+   15,
+   16,
+   17,
+   18,
+   20,
+   21,
+   35,
+   36
+  ],
+  "what": "Grand Master of Malta (Nicolas Cotoner). Receives Guilleragues in bed because of gout, visits the ambassadress carried in a chair, lodges and feeds the embassy for eight days (3, 15-20). Knights complain of his long reign and say his arms, the cotton plant, are on buildings he did not pay for (35-36)."
+ },
+ {
+  "type": "person",
+  "key": "caraffa",
+  "forms": [
+   "Caraffa"
+  ],
+  "leaves": [
+   36
+  ],
+  "what": "Later-hand note: the commander Caraffa was elected Grand Master in place of Vignancour (36)."
+ },
+ {
+  "type": "person",
+  "key": "mattia-preti",
+  "forms": [
+   "Caualier Matthias",
+   "Matthias"
+  ],
+  "leaves": [
+   15,
+   22,
+   23,
+   32
+  ],
+  "what": "Painter at Malta (Mattia Preti), still living and very old. Painted the vault of St John's in three years (15, 32), the Philosophy consoling Boethius in the Grand Prior's cabinet (22-23), pictures in the Jesuit church, the Family of Darius and an Apelles (33). Galland faults his 'Costumé'."
+ },
+ {
+  "type": "person",
+  "key": "gattola",
+  "forms": [
+   "D. Carlo",
+   "Gattola"
+  ],
+  "leaves": [
+   21
+  ],
+  "what": "D. Carlo Gattola, Neapolitan knight at Malta with rooms full of curiosities; gives Guilleragues a painting of the school of Raphael (21)."
+ },
+ {
+  "type": "person",
+  "key": "michelangelo",
+  "forms": [
+   "Michel Ange"
+  ],
+  "leaves": [
+   21
+  ],
+  "what": "An ivory crucifix said to be his work, in Gattola's cabinet (21)."
+ },
+ {
+  "type": "person",
+  "key": "raphael",
+  "forms": [
+   "Raphaël"
+  ],
+  "leaves": [
+   21
+  ],
+  "what": "A painting of his school given to Guilleragues by Gattola (21)."
+ },
+ {
+  "type": "person",
+  "key": "humieres",
+  "forms": [
+   "Humieres"
+  ],
+  "leaves": [
+   21
+  ],
+  "what": "M. d'Humieres, knight at Malta who entertains Guilleragues (21)."
+ },
+ {
+  "type": "person",
+  "key": "spon",
+  "forms": [
+   "Spon",
+   "r. spon",
+   "spon fut",
+   "r spon"
+  ],
+  "leaves": [
+   22,
+   23,
+   25,
+   27,
+   29,
+   60,
+   63
+  ],
+  "what": "Jacob Spon of Lyon. His friend Chaillou shows Galland collections at Malta (22-23, 25). Galland sent him his French translation of Scilla to print; later notes say Spon died in 1685 or 1686 and the translation was lost when he left Lyon (27, 29). His Voyage is cited for Antoine Chastaignier (60, 63)."
+ },
+ {
+  "type": "person",
+  "key": "chaillou",
+  "forms": [
+   "Chaillou"
+  ],
+  "leaves": [
+   22,
+   23,
+   26,
+   28
+  ],
+  "what": "Friend of Spon at Malta, collector of imperial and Sicilian coins; takes Galland to the Grand Prior's pictures, a Maltese physician's cabinet and to Buonamico (22-23, 26, 28)."
+ },
+ {
+  "type": "person",
+  "key": "buonamico",
+  "forms": [
+   "Buonamico",
+   "Bonamy",
+   "Bonami"
+  ],
+  "leaves": [
+   26,
+   27,
+   28,
+   30
+  ],
+  "what": "Maltese physician of the hospital, called M. Bonamy by the French; travelled in France, Holland and Germany. His writing prompted Scilla's book, to whose view he has come round (26-28). In the last plague he appealed to the Paris faculty; is writing a dissertation on the medals of St Helena; introduces Galland to the Inquisitor (27, 30)."
+ },
+ {
+  "type": "person",
+  "key": "scilla",
+  "forms": [
+   "Scilla",
+   "scilla"
+  ],
+  "leaves": [
+   26,
+   27,
+   28,
+   29
+  ],
+  "what": "Agostino Scilla, painter of Messina. Author of a work in Italian, printed at Naples in 1670, proving that the 'tongues of serpents' of Malta and other petrified bodies were formed in the sea (26, 28). Gave Galland a copy at Messina eighteen months earlier; Galland translated it into French (27, 29)."
+ },
+ {
+  "type": "person",
+  "key": "cantelmi",
+  "forms": [
+   "Cantelmi",
+   "L'inqui=siteur"
+  ],
+  "leaves": [
+   30,
+   31
+  ],
+  "what": "Monsignor Cantelmi of Naples, Inquisitor at Malta for six months, with a cabinet of medals; knows Greek; expects the nunciature to the Swiss Catholic cantons. A later note says he became cardinal and archbishop of Naples (30-31)."
+ },
+ {
+  "type": "person",
+  "key": "boethius",
+  "forms": [
+   "Boece"
+  ],
+  "leaves": [
+   22
+  ],
+  "what": "Subject of Mattia Preti's painting of Philosophy consoling Boethius, in the Grand Prior's cabinet at Malta (22)."
+ },
+ {
+  "type": "person",
+  "key": "alexander",
+  "forms": [
+   "Alexandre"
+  ],
+  "leaves": [
+   33
+  ],
+  "what": "Subject of paintings by Mattia Preti: the Family of Darius before Alexander, shown too old, and Apelles painting Alexander's mistress (33)."
+ },
+ {
+  "type": "person",
+  "key": "darius",
+  "forms": [
+   "Darius"
+  ],
+  "leaves": [
+   33
+  ],
+  "what": "His mother, wife and daughter are dressed in modern fashion in Preti's painting (33)."
+ },
+ {
+  "type": "person",
+  "key": "hephaestion",
+  "forms": [
+   "Ephestion"
+  ],
+  "leaves": [
+   33
+  ],
+  "what": "Left out of Preti's Family of Darius (33)."
+ },
+ {
+  "type": "person",
+  "key": "apelles",
+  "forms": [
+   "Apelle"
+  ],
+  "leaves": [
+   33
+  ],
+  "what": "Shown in Spanish dress in a painting by Preti (33)."
+ },
+ {
+  "type": "person",
+  "key": "virgil",
+  "forms": [
+   "Virgile"
+  ],
+  "leaves": [
+   34
+  ],
+  "what": "Father Besnier could not find a Virgil in the Jesuit house at Malta (34)."
+ },
+ {
+  "type": "person",
+  "key": "pliny",
+  "forms": [
+   "Pline"
+  ],
+  "leaves": [
+   12,
+   44,
+   70,
+   74
+  ],
+  "what": "Pliny the Naturalist, Natural History. Cited for Ægimori (12), the circuit of Cephalonia, 91 miles (44), Milo as the roundest island (70), and the sulphur of Melos, 'Sed Nobilissimum ... in Melo insulâ', margin 'L. 35. ch. 15.' (74)."
+ },
+ {
+  "type": "person",
+  "key": "strabo",
+  "forms": [
+   "Strabon"
+  ],
+  "leaves": [
+   43,
+   44,
+   45,
+   46
+  ],
+  "what": "Cited on the name of Cephalonia in Homer's time (43), its circuit of three hundred stades (44), its four cities (45) and the site of the city of the Cranians on the gulf (46). Galland disagrees with him on the name."
+ },
+ {
+  "type": "person",
+  "key": "homer",
+  "forms": [
+   "Homere"
+  ],
+  "leaves": [
+   44
+  ],
+  "what": "Galland holds that Cephalonia already had that name in Homer's time, the word being left out of his poems for the metre (44)."
+ },
+ {
+  "type": "person",
+  "key": "ulysses",
+  "forms": [
+   "Vlisse"
+  ],
+  "leaves": [
+   43
+  ],
+  "what": "Thiaki is the ancient Ithaca, his country (43)."
+ },
+ {
+  "type": "person",
+  "key": "la-guilletiere",
+  "forms": [
+   "De la Guilletiere",
+   "De la guilletiere"
+  ],
+  "leaves": [
+   44,
+   57
+  ],
+  "what": "Author of Athenes Ancienne et Moderne. Named as a type of carping critic (44); has already written of Modon, Coron and Cape Matapan (57)."
+ },
+ {
+  "type": "person",
+  "key": "c-antonius",
+  "forms": [
+   "C. Antonius"
+  ],
+  "leaves": [
+   45
+  ],
+  "what": "Cicero's colleague in the consulship, who began to build a town in Cephalonia during his exile, after Strabo (45)."
+ },
+ {
+  "type": "person",
+  "key": "cicero",
+  "forms": [
+   "Ciceron"
+  ],
+  "leaves": [
+   45
+  ],
+  "what": "Named as colleague of C. Antonius (45)."
+ },
+ {
+  "type": "person",
+  "key": "cornaro",
+  "forms": [
+   "Cornaro"
+  ],
+  "leaves": [
+   42,
+   43,
+   48
+  ],
+  "what": "General of the galleys of Venice, at Cephalonia with four galleys; sends no civility to Guilleragues and leaves by night for Corfu (42-43, 48)."
+ },
+ {
+  "type": "person",
+  "key": "major-of-cephalonia",
+  "forms": [
+   "de la Fleur",
+   "de la fleur"
+  ],
+  "leaves": [
+   42,
+   47,
+   48,
+   54
+  ],
+  "what": "French major (Gouernator delle armi) of Cephalonia, from Pierrelatte, long in Venetian service; lost a leg at the Dardanelles. Entertains Galland, Nau and Besnier and gives him Corinth-grape wine (42, 47-48, 54). The name 'de la Fleur' is struck out both times it was written."
+ },
+ {
+  "type": "person",
+  "key": "marcello-morasini",
+  "forms": [
+   "Marcello Morasini"
+  ],
+  "leaves": [
+   47
+  ],
+  "what": "Venetian general under whom the Grand Seigneur's galleys were defeated at the Dardanelles (47). Written as one name; possibly a conflation of Marcello and Morosini."
+ },
+ {
+  "type": "person",
+  "key": "metaxas-the-younger",
+  "forms": [
+   "Jeune Metaxas",
+   "jeune Metaxas",
+   "Metaxa agissoit",
+   "metaxas"
+  ],
+  "leaves": [
+   48,
+   49,
+   50
+  ],
+  "what": "Son of the chief of the Metaxas, now a refugee at Toulon. Insulted by the Vaivode of Clarence, he armed a brigantine at Corfu, ambushed him near Clarence, mutilated and beheaded him; the Venetians sent him away for some years (48-50)."
+ },
+ {
+  "type": "person",
+  "key": "vaivode-of-clarence",
+  "forms": [
+   "Vaiuode du Lieu"
+  ],
+  "leaves": [
+   49,
+   50
+  ],
+  "what": "Turkish governor of Clarence, who received the young Metaxas and affronted him; killed by him at sea on his return from Zante (49-50)."
+ },
+ {
+  "type": "person",
+  "key": "arvieux",
+  "forms": [
+   "Daruieux"
+  ],
+  "leaves": [
+   58,
+   59
+  ],
+  "what": "The chevalier d'Arvieux, going as consul to Aleppo on a merchant ship; takes leave at Cerigo for Alexandretta (58-59)."
+ },
+ {
+  "type": "person",
+  "key": "piquet",
+  "forms": [
+   "Piquet"
+  ],
+  "leaves": [
+   58
+  ],
+  "what": "Bishop of Cesarople, formerly the abbé Piquet and consul at Aleppo, going on mission to Bagdad (58-59)."
+ },
+ {
+  "type": "person",
+  "key": "bonnet",
+  "forms": [
+   "Iean Bonnet"
+  ],
+  "leaves": [
+   59
+  ],
+  "what": "Jean Bonnet of Cassis, given the consulate of Salonica by Guilleragues; Galland lands at Milo to travel with him to Candia and Salonica (59). The surname is marked doubtful."
+ },
+ {
+  "type": "person",
+  "key": "chastaignier-francois",
+  "forms": [
+   "chastaigner",
+   "francois chastaignier",
+   "castaignier"
+  ],
+  "leaves": [
+   60,
+   63
+  ],
+  "what": "French consul at Athens. Landed at Patras from Marseille, was taken by bandits of Thermia at Kaki Scala, held for a ransom of a thousand écus and murdered when the Grand Seigneur's galleys arrived (60, 63)."
+ },
+ {
+  "type": "person",
+  "key": "chastaignier-antoine",
+  "forms": [
+   "Chastaignier"
+  ],
+  "leaves": [
+   60,
+   63
+  ],
+  "what": "Brother of the consul François, mentioned by Spon in his Voyage (60, 63)."
+ },
+ {
+  "type": "person",
+  "key": "crevilier",
+  "forms": [
+   "Creuilier",
+   "crevilier"
+  ],
+  "leaves": [
+   61,
+   62,
+   63,
+   64,
+   65,
+   66
+  ],
+  "what": "Captain, of La Ciotat, the most famous of the Christian corsairs in the Levant. His ship of 36 guns and 260 men was blown up at Stampalia in September by a sailor he had struck; he died with two brothers (61, 63). Stories of his strength and rages (61-66); took over two millions from the Turks; flew the flags of Spain and Villefranche (66-67)."
+ },
+ {
+  "type": "person",
+  "key": "beaufort",
+  "forms": [
+   "de Beaufort"
+  ],
+  "leaves": [
+   61,
+   64
+  ],
+  "what": "Crevilier jumped from a ship's stern gallery into a boat before him during the war of Candia (61, 64)."
+ },
+ {
+  "type": "person",
+  "key": "massamam-beg",
+  "forms": [
+   "Massamam",
+   "Beg de Rhodes"
+  ],
+  "leaves": [
+   68,
+   69
+  ],
+  "what": "Beg of Rhodes, the Serdar commanding the Grand Seigneur's galleys that came to Milo; took 8,000 écus of carache and a present of 1,000 (68-69). The name is a doubtful reading."
+ },
+ {
+  "type": "person",
+  "key": "barozzi",
+  "forms": [
+   "Barozzi"
+  ],
+  "leaves": [
+   69
+  ],
+  "what": "Greek of Candia who betrayed Venice and caused the loss of Candia; with the Serdar at Milo, blamed for the harshness of his orders (69)."
+ },
+ {
+  "type": "person",
+  "key": "stephanus-byzantinus",
+  "forms": [
+   "Estienne de Byzance",
+   "Stephanus"
+  ],
+  "leaves": [
+   69
+  ],
+  "what": "Cited for the first settlement of Milo by Phoenicians from Byblus, who called it Byblis (69)."
+ },
+ {
+  "type": "person",
+  "key": "capisi",
+  "forms": [
+   "Capisi"
+  ],
+  "leaves": [
+   83
+  ],
+  "what": "Led a rising at Milo two or three years before, styled himself Protector, wore a gold chain and put the Primates in irons; taken by the galleys and hanged at Constantinople (83)."
+ },
+ {
+  "type": "person",
+  "key": "grand-seigneur",
+  "forms": [
+   "grand Seigneur",
+   "Grand Seigneur",
+   "Gr[and]. Seigneur",
+   "grand seigneur",
+   "Sa Hautesse"
+  ],
+  "leaves": [
+   46,
+   47,
+   50,
+   60,
+   63,
+   68,
+   83
+  ],
+  "what": "The Ottoman sultan. Peace with Venice forbids fortifying Cephalonia and Zante (46); his galleys defeated at the Dardanelles (47); his galleys at Thermia and Milo (60, 63, 68, 83)."
+ },
+ {
+  "type": "ship",
+  "key": "hardi",
+  "forms": [
+   "le Hardi"
+  ],
+  "leaves": [
+   6,
+   8,
+   15,
+   37,
+   39,
+   41,
+   58,
+   59
+  ],
+  "what": "King's ship of forty to fifty guns, commanded by the Marquis de La Porte, carrying Guilleragues from Toulon (6). Escorts the convoy; loses its main yard in the storm of 12 October (39); anchors at Cephalonia (41); reaches Milo 23 October (59). Elsewhere called only 'le vaisseau du Roy'."
+ },
+ {
+  "type": "place",
+  "key": "milos",
+  "forms": [
+   "Milo",
+   "milo",
+   "Melos",
+   "Μῆλος",
+   "Melo insulâ"
+  ],
+  "leaves": [
+   3,
+   59,
+   60,
+   63,
+   68,
+   69,
+   70,
+   72,
+   73,
+   74,
+   75,
+   79,
+   82,
+   84,
+   85
+  ],
+  "what": "Island where the first letter is dated, 1 November 1679 (3). The king's ship arrives 23 October and Galland lands (59-60, 63). Name and supposed derivation from mills (69-70); size, village, castle, monasteries, plants (70); salt works, hot baths and springs (71-72); sulphur, millstone quarry, vitriol, washing earth (73-75); clergy, houses, dress and customs (75-82); Primates and the rising of Capisi (82-83)."
+ },
+ {
+  "type": "place",
+  "key": "malta",
+  "forms": [
+   "Malte",
+   "Malthe",
+   "malte"
+  ],
+  "leaves": [
+   3,
+   7,
+   13,
+   14,
+   15,
+   20,
+   22,
+   25,
+   26,
+   27,
+   28,
+   30,
+   31,
+   32,
+   34,
+   35,
+   36,
+   67,
+   78
+  ],
+  "what": "Reached 27 September (7); the port and reception (14-21); cabinets, physicians, the Inquisitor (22-31); churches and paintings (32-34); Greek once spoken there, coins, state of the Order (34-36); the convoy leaves 6 October (37)."
+ },
+ {
+  "type": "place",
+  "key": "toulon",
+  "forms": [
+   "Toulon"
+  ],
+  "leaves": [
+   6,
+   8,
+   9,
+   48
+  ],
+  "what": "Guilleragues embarks here 11 September (6). Home of the fugitive taken at Cagliari (8-9) and refuge of the young Metaxas (48)."
+ },
+ {
+  "type": "place",
+  "key": "aleppo",
+  "forms": [
+   "Alep"
+  ],
+  "leaves": [
+   6,
+   58
+  ],
+  "what": "Father Nau is superior of the mission (6); d'Arvieux goes as consul, Piquet was consul before (58)."
+ },
+ {
+  "type": "place",
+  "key": "holy-land",
+  "forms": [
+   "terre sainte",
+   "galilee",
+   "Jerusalem"
+  ],
+  "leaves": [
+   6,
+   48,
+   68
+  ],
+  "what": "Father Nau's printed relations of Galilee and of the journey to the Holy Land made with Galland and Nointel (6, 48, 68)."
+ },
+ {
+  "type": "place",
+  "key": "cassis",
+  "forms": [
+   "Cassis"
+  ],
+  "leaves": [
+   7,
+   59
+  ],
+  "what": "A bark of Cassis reaches Malta in four or five days (7); home of Jean Bonnet (59)."
+ },
+ {
+  "type": "place",
+  "key": "la-seyne",
+  "forms": [
+   "la Seine"
+  ],
+  "leaves": [
+   7
+  ],
+  "what": "'Vn vaisseau de la Seine' reaches Malta in a few days (7); presumably La Seyne near Toulon."
+ },
+ {
+  "type": "place",
+  "key": "cagliari",
+  "forms": [
+   "Cagliari"
+  ],
+  "leaves": [
+   8,
+   9,
+   10,
+   11
+  ],
+  "what": "Capital of Sardinia, where the convoy puts in six days out; dispute over the salute; old and new town, galley port, bad air, water carted in, four languages (8-11)."
+ },
+ {
+  "type": "place",
+  "key": "sardinia",
+  "forms": [
+   "Sardaigne"
+  ],
+  "leaves": [
+   8,
+   11
+  ],
+  "what": "Island; its towns, woods, game and horses (8, 11)."
+ },
+ {
+  "type": "place",
+  "key": "cap-carbonnaire",
+  "forms": [
+   "Cap Carbonnaire"
+  ],
+  "leaves": [
+   10
+  ],
+  "what": "East cape of the gulf of Cagliari (10)."
+ },
+ {
+  "type": "place",
+  "key": "cap-de-poule",
+  "forms": [
+   "Poule"
+  ],
+  "leaves": [
+   10
+  ],
+  "what": "'Cap de Poule', west cape of the gulf of Cagliari (10)."
+ },
+ {
+  "type": "place",
+  "key": "tripoli",
+  "forms": [
+   "Tripoli"
+  ],
+  "leaves": [
+   11
+  ],
+  "what": "Tripoli of Barbary, where four king's ships found eleven vessels that dared not come out (11)."
+ },
+ {
+  "type": "place",
+  "key": "barbary",
+  "forms": [
+   "Barbarie"
+  ],
+  "leaves": [
+   11,
+   67
+  ],
+  "what": "Tripoli of Barbary (11); ships of Barbary take corsairs (67)."
+ },
+ {
+  "type": "place",
+  "key": "imbres",
+  "forms": [
+   "les Imbres",
+   "Ægimori"
+  ],
+  "leaves": [
+   12
+  ],
+  "what": "Small desert island with rocks at the mouth of the gulf of Tunis, sighted on Sunday the 24th; Galland takes it for Pliny's Ægimori (12)."
+ },
+ {
+  "type": "place",
+  "key": "gulf-of-tunis",
+  "forms": [
+   "Golfe de Carthage",
+   "Tunis"
+  ],
+  "leaves": [
+   12
+  ],
+  "what": "Gulf of Carthage, now of Tunis (12)."
+ },
+ {
+  "type": "place",
+  "key": "cap-bon",
+  "forms": [
+   "Cap Bon",
+   "Promontorium Mercurij",
+   "Cap de Mercure"
+  ],
+  "leaves": [
+   12
+  ],
+  "what": "Cape facing Sicily, the ancients' Promontorium Mercurij (12)."
+ },
+ {
+  "type": "place",
+  "key": "sicily",
+  "forms": [
+   "Sicile"
+  ],
+  "leaves": [
+   12,
+   13,
+   14,
+   25,
+   34
+  ],
+  "what": "Faced by Cap Bon (12); Pantelleria depends on it and its wine goes to Malta (13); plants from it (25); most Jesuits at Malta are Sicilian (34)."
+ },
+ {
+  "type": "place",
+  "key": "africa",
+  "forms": [
+   "Afrique"
+  ],
+  "leaves": [
+   12
+  ],
+  "what": "Cap Bon is its most advanced point in the Mediterranean (12)."
+ },
+ {
+  "type": "place",
+  "key": "pantelleria",
+  "forms": [
+   "Pantalarie",
+   "Cossyra",
+   "COSSura",
+   "Cosra",
+   "Cossura",
+   "COSSVRA",
+   "Patoüillerie"
+  ],
+  "leaves": [
+   12,
+   13,
+   14
+  ],
+  "what": "Island passed close on the 25th: high barren mountain, fort, wood and wine sent to Malta, held for the king of Spain by a knight of Malta. Anciently Cossura, still Cosra to the Maltese; Provençal sailors call it 'La Patoüillerie' for its storms (12-14)."
+ },
+ {
+  "type": "place",
+  "key": "gozo",
+  "forms": [
+   "Goze",
+   "Gaulos"
+  ],
+  "leaves": [
+   14
+  ],
+  "what": "Small island next to Malta, which supplies its fruit and vegetables; the ancients' Gaulos (14)."
+ },
+ {
+  "type": "place",
+  "key": "comino",
+  "forms": [
+   "Isle de Cumin"
+  ],
+  "leaves": [
+   14
+  ],
+  "what": "Small island between Gozo and Malta, named for the cumin it grows (14)."
+ },
+ {
+  "type": "place",
+  "key": "valletta",
+  "forms": [
+   "la Valette"
+  ],
+  "leaves": [
+   15
+  ],
+  "what": "The new town of Malta, before which the king's ship anchors (15)."
+ },
+ {
+  "type": "place",
+  "key": "barraque-neuve",
+  "forms": [
+   "Barraque neuue"
+  ],
+  "leaves": [
+   15
+  ],
+  "what": "Battery at Valletta that answers the salute (15)."
+ },
+ {
+  "type": "place",
+  "key": "st-johns-valletta",
+  "forms": [
+   "Saint Jean"
+  ],
+  "leaves": [
+   15,
+   22,
+   32,
+   33
+  ],
+  "what": "Church of St John at Malta, painted by Mattia Preti; its Grand Prior has a cabinet of pictures (15, 22, 32-33)."
+ },
+ {
+  "type": "place",
+  "key": "jesuit-church-malta",
+  "forms": [
+   "Eglise des Jesuites"
+  ],
+  "leaves": [
+   33,
+   34
+  ],
+  "what": "Church and house of the Jesuits at Malta, with paintings by Preti; thirteen Jesuits, mostly Sicilian (33-34)."
+ },
+ {
+  "type": "place",
+  "key": "grotto-of-st-paul",
+  "forms": [
+   "grotte de Saint Paul"
+  ],
+  "leaves": [
+   23
+  ],
+  "what": "Source of petrified marine bodies in a Maltese physician's cabinet (23)."
+ },
+ {
+  "type": "place",
+  "key": "birgu",
+  "forms": [
+   "Bourg"
+  ],
+  "leaves": [
+   27,
+   31
+  ],
+  "what": "'Le Bourg' at Malta, still deserted after the plague (27); the Inquisitor lives there (31)."
+ },
+ {
+  "type": "place",
+  "key": "messina",
+  "forms": [
+   "Messine",
+   "messine"
+  ],
+  "leaves": [
+   26,
+   27,
+   28,
+   29
+  ],
+  "what": "Home of Scilla, whom Galland met there eighteen months before; its troubles delayed his book reaching France (26-29)."
+ },
+ {
+  "type": "place",
+  "key": "naples",
+  "forms": [
+   "Naples",
+   "naples"
+  ],
+  "leaves": [
+   26,
+   28,
+   31
+  ],
+  "what": "Scilla's book printed there in 1670 (26, 28); home of Gattola (Napolitain, 21) and Cantelmi (31)."
+ },
+ {
+  "type": "place",
+  "key": "marseille",
+  "forms": [
+   "Marseille",
+   "marseille"
+  ],
+  "leaves": [
+   27,
+   29,
+   60,
+   63,
+   86
+  ],
+  "what": "Galland revised his translation there before sailing (27, 29); Chastaignier came from there (60, 63); he waits for a vessel bound there (86)."
+ },
+ {
+  "type": "place",
+  "key": "lyon",
+  "forms": [
+   "Lion",
+   "Lyon"
+  ],
+  "leaves": [
+   27,
+   29
+  ],
+  "what": "Spon was forced to leave it at the revocation of the Edict of Nantes (27, 29)."
+ },
+ {
+  "type": "place",
+  "key": "paris",
+  "forms": [
+   "Paris"
+  ],
+  "leaves": [
+   3,
+   27
+  ],
+  "what": "Its curious and philosophers (27); its faculty of medicine judges the Malta plague dispute (27)."
+ },
+ {
+  "type": "place",
+  "key": "rome",
+  "forms": [
+   "Rome"
+  ],
+  "leaves": [
+   31
+  ],
+  "what": "The knights carried their complaint against their bishop there (31)."
+ },
+ {
+  "type": "place",
+  "key": "italy",
+  "forms": [
+   "Italie"
+  ],
+  "leaves": [
+   6,
+   25
+  ],
+  "what": "Father Nau passed through (6); dried plants from it (25)."
+ },
+ {
+  "type": "place",
+  "key": "zante",
+  "forms": [
+   "Zante"
+  ],
+  "leaves": [
+   38,
+   41,
+   43,
+   46,
+   47,
+   49,
+   51,
+   52,
+   55,
+   56
+  ],
+  "what": "Island toward which the convoy steers (38); a bark of the convoy is wrecked on it (41); Venetian (43, 46); vengeful islanders (51); town and fortress sighted 19 October with English ships (56); its French consul (55)."
+ },
+ {
+  "type": "place",
+  "key": "archipelago",
+  "forms": [
+   "Archipel",
+   "archipel"
+  ],
+  "leaves": [
+   38,
+   42,
+   59,
+   60,
+   62,
+   63,
+   70,
+   71,
+   74,
+   77
+  ],
+  "what": "The Aegean, the convoy's destination from Malta (38, 42); crossed with a Milo pilot (59-60, 63); customs of its islands (62, 70-71, 74, 77)."
+ },
+ {
+  "type": "place",
+  "key": "corfu",
+  "forms": [
+   "Corfou"
+  ],
+  "leaves": [
+   41,
+   43,
+   47,
+   49
+  ],
+  "what": "A tartane puts in there (41); the Venetian general goes there (43); under the Greek metropolitan of Cephalonia (47); Metaxas arms a brigantine there (49)."
+ },
+ {
+  "type": "place",
+  "key": "cephalonia",
+  "forms": [
+   "Cephalonie",
+   "cephalonie",
+   "Kephallinia",
+   "Kephallinïa"
+  ],
+  "leaves": [
+   41,
+   43,
+   44,
+   45,
+   46,
+   48,
+   49,
+   50,
+   51,
+   52,
+   56,
+   60,
+   63
+  ],
+  "what": "Venetian island where the king's ship and eight vessels anchor for six days after the storm (41-43). Name, size, ancient and modern towns (43-45); earthquakes, convents, garrison (46-47); factions and vengeance (48-51); soil, crops, the Corinth-grape trade and revenue (51-55); left 19 October (56)."
+ },
+ {
+  "type": "place",
+  "key": "argostoli",
+  "forms": [
+   "Argostoli"
+  ],
+  "leaves": [
+   42,
+   45,
+   46,
+   54
+  ],
+  "what": "Village at the head of the port of Cephalonia with a fortress three miles off; recently built, low houses because of earthquakes, that of 1660 lasting forty days; two convents; seat of the major (42, 45-47, 54)."
+ },
+ {
+  "type": "place",
+  "key": "ithaca",
+  "forms": [
+   "Thiaki",
+   "Ithaque"
+  ],
+  "leaves": [
+   43
+  ],
+  "what": "Venetian island, the ancient Ithaca (43)."
+ },
+ {
+  "type": "place",
+  "key": "same",
+  "forms": [
+   "Samos",
+   "Samé",
+   "Samo,"
+  ],
+  "leaves": [
+   44,
+   45
+  ],
+  "what": "Ancient name of Cephalonia and of one of its cities, ruined by the Romans; the modern Samo has ruins (44-45)."
+ },
+ {
+  "type": "place",
+  "key": "acarnania",
+  "forms": [
+   "Acarnanie"
+  ],
+  "leaves": [
+   44,
+   52
+  ],
+  "what": "Ancient region opposite Cephalonia (44, 52)."
+ },
+ {
+  "type": "place",
+  "key": "cape-leucate",
+  "forms": [
+   "Leucate",
+   "Ducata"
+  ],
+  "leaves": [
+   44,
+   52
+  ],
+  "what": "Cape near Cephalonia, called Ducata on a modern map 'without foundation' (44, 52)."
+ },
+ {
+  "type": "place",
+  "key": "pronesus",
+  "forms": [
+   "Pronesus"
+  ],
+  "leaves": [
+   45
+  ],
+  "what": "Ancient city of Cephalonia (45)."
+ },
+ {
+  "type": "place",
+  "key": "cranii",
+  "forms": [
+   "Cranij",
+   "Cranea",
+   "Craniens"
+  ],
+  "leaves": [
+   45,
+   46
+  ],
+  "what": "Ancient city of Cephalonia; its ruins at a place called Cranea near Argostoli (45-46)."
+ },
+ {
+  "type": "place",
+  "key": "palenses",
+  "forms": [
+   "Palenses"
+  ],
+  "leaves": [
+   45
+  ],
+  "what": "Fourth ancient city of Cephalonia, perhaps the one C. Antonius began (45)."
+ },
+ {
+  "type": "place",
+  "key": "nasso",
+  "forms": [
+   "Nasso"
+  ],
+  "leaves": [
+   45
+  ],
+  "what": "Second fortress of Cephalonia with a second Proveditor (45). Doubtful reading; presumably Asso."
+ },
+ {
+  "type": "place",
+  "key": "lixouri",
+  "forms": [
+   "Lixouri"
+  ],
+  "leaves": [
+   45,
+   46,
+   48
+  ],
+  "what": "Town on the gulf of Cephalonia, west side, where Galland landed; a fountain there divides the Thibaldi from the Seta (45-46, 48)."
+ },
+ {
+  "type": "place",
+  "key": "morea",
+  "forms": [
+   "Morée",
+   "Moreé"
+  ],
+  "leaves": [
+   42,
+   52,
+   56,
+   57
+  ],
+  "what": "Coasted on the west and south (42); grain comes from it (52); twelve miles from Zante (56); Cape Matapan its southern point (57)."
+ },
+ {
+  "type": "place",
+  "key": "venice",
+  "forms": [
+   "Venise",
+   "Venize"
+  ],
+  "leaves": [
+   42,
+   53,
+   69
+  ],
+  "what": "The Republic: its general of galleys (42); duty on currants lower for those who carried goods to Venice (53); betrayed by Barozzi (69)."
+ },
+ {
+  "type": "place",
+  "key": "dardanelles",
+  "forms": [
+   "Dardanelles"
+  ],
+  "leaves": [
+   47
+  ],
+  "what": "Scene of the defeat of the Grand Seigneur's galleys where the major lost a leg (47)."
+ },
+ {
+  "type": "place",
+  "key": "pierrelatte",
+  "forms": [
+   "Pierre latte"
+  ],
+  "leaves": [
+   47
+  ],
+  "what": "Home of the French major of Cephalonia (47)."
+ },
+ {
+  "type": "place",
+  "key": "clarence",
+  "forms": [
+   "Clarence"
+  ],
+  "leaves": [
+   49
+  ],
+  "what": "Town on the mainland where Metaxas took refuge with the Vaivode (49)."
+ },
+ {
+  "type": "place",
+  "key": "sainte-maure",
+  "forms": [
+   "Sainte Maure"
+  ],
+  "leaves": [
+   52,
+   55
+  ],
+  "what": "Source of grain for Cephalonia (52); its consulate given to the consul of Zante (55)."
+ },
+ {
+  "type": "place",
+  "key": "romanie",
+  "forms": [
+   "Romanie"
+  ],
+  "leaves": [
+   52
+  ],
+  "what": "As the Cephalonians use it: the mainland from Cape Leucate to the gulf of Lepanto, ancient Acarnania and Ætolia (52)."
+ },
+ {
+  "type": "place",
+  "key": "gulf-of-lepanto",
+  "forms": [
+   "Lepante"
+  ],
+  "leaves": [
+   52,
+   60,
+   63
+  ],
+  "what": "Limit of 'Romanie' (52); Patras lies in it (60, 63)."
+ },
+ {
+  "type": "place",
+  "key": "aetolia",
+  "forms": [
+   "Ætolie"
+  ],
+  "leaves": [
+   52
+  ],
+  "what": "Ancient region (52)."
+ },
+ {
+  "type": "place",
+  "key": "corinth",
+  "forms": [
+   "entre Corinthe",
+   "entre corinthe"
+  ],
+  "leaves": [
+   60,
+   63
+  ],
+  "what": "Kaki Scala lies between Corinth and Megara (60, 63)."
+ },
+ {
+  "type": "place",
+  "key": "megara",
+  "forms": [
+   "Megare",
+   "megare"
+  ],
+  "leaves": [
+   60,
+   63
+  ],
+  "what": "See Kaki Scala (60, 63)."
+ },
+ {
+  "type": "place",
+  "key": "araxus",
+  "forms": [
+   "Araxus",
+   "Castel Torneze"
+  ],
+  "leaves": [
+   56
+  ],
+  "what": "Cape of the Morea opposite Zante, anciently Araxus, with the castle called Castel Torneze; once the limit of Elis and Messene (56)."
+ },
+ {
+  "type": "place",
+  "key": "elis",
+  "forms": [
+   "Elide"
+  ],
+  "leaves": [
+   56
+  ],
+  "what": "Ancient country bounded by Cape Araxus (56)."
+ },
+ {
+  "type": "place",
+  "key": "messene",
+  "forms": [
+   "Messene"
+  ],
+  "leaves": [
+   56
+  ],
+  "what": "Ancient country bounded by Cape Araxus (56)."
+ },
+ {
+  "type": "place",
+  "key": "alexandria",
+  "forms": [
+   "Alexandrie"
+  ],
+  "leaves": [
+   57
+  ],
+  "what": "Destination of a ship and two Greek saïques (57)."
+ },
+ {
+  "type": "place",
+  "key": "sapienza",
+  "forms": [
+   "Strophades",
+   "Isles de Sapience"
+  ],
+  "leaves": [
+   57
+  ],
+  "what": "Two islands before Modon, passed 20 October; Galland equates the Strophades with the Isles of Sapience (57)."
+ },
+ {
+  "type": "place",
+  "key": "modon",
+  "forms": [
+   "Modon",
+   "Methonē"
+  ],
+  "leaves": [
+   57
+  ],
+  "what": "Town seen from the sea, the ancient Methone (57)."
+ },
+ {
+  "type": "place",
+  "key": "coron",
+  "forms": [
+   "Coron,",
+   "Corone"
+  ],
+  "leaves": [
+   57
+  ],
+  "what": "Town seen from the sea, anciently Corone (57)."
+ },
+ {
+  "type": "place",
+  "key": "gulf-of-calamata",
+  "forms": [
+   "Golfe de Calamata"
+  ],
+  "leaves": [
+   57
+  ],
+  "what": "Sighted (57)."
+ },
+ {
+  "type": "place",
+  "key": "cape-matapan",
+  "forms": [
+   "Cap Matapan",
+   "Tenare"
+  ],
+  "leaves": [
+   57
+  ],
+  "what": "Doubled at nightfall; the ancients' Tenarus, southernmost point of the Morea (57)."
+ },
+ {
+  "type": "place",
+  "key": "cerigo",
+  "forms": [
+   "Cerigo"
+  ],
+  "leaves": [
+   58
+  ],
+  "what": "Island reached 21 October; its Proveditor salutes the king's ship (58)."
+ },
+ {
+  "type": "place",
+  "key": "alexandretta",
+  "forms": [
+   "Alexandrete"
+  ],
+  "leaves": [
+   59
+  ],
+  "what": "Port for which d'Arvieux and another ship part company (59)."
+ },
+ {
+  "type": "place",
+  "key": "bagdad",
+  "forms": [
+   "Bagdad"
+  ],
+  "leaves": [
+   59
+  ],
+  "what": "Piquet's mission (59)."
+ },
+ {
+  "type": "place",
+  "key": "cesarople",
+  "forms": [
+   "Cesarople"
+  ],
+  "leaves": [
+   58
+  ],
+  "what": "Titular see of Piquet (58)."
+ },
+ {
+  "type": "place",
+  "key": "candia",
+  "forms": [
+   "Candie",
+   "candie"
+  ],
+  "leaves": [
+   59,
+   61,
+   64,
+   69,
+   72,
+   76
+  ],
+  "what": "Galland means to go there from Milo (59); the war of Candia (61, 64, 76); home of Barozzi and of the physician of Milo; town lost by Barozzi's treason (69, 72)."
+ },
+ {
+  "type": "place",
+  "key": "salonica",
+  "forms": [
+   "Thessalonique",
+   "Salonique"
+  ],
+  "leaves": [
+   59
+  ],
+  "what": "Bonnet's consulate, where Galland means to go (59)."
+ },
+ {
+  "type": "place",
+  "key": "athens",
+  "forms": [
+   "Athenes",
+   "athenes"
+  ],
+  "leaves": [
+   57,
+   60,
+   63
+  ],
+  "what": "Consulate of François Chastaignier (60, 63); La Guilletière's book (57)."
+ },
+ {
+  "type": "place",
+  "key": "patras",
+  "forms": [
+   "Patras",
+   "patras"
+  ],
+  "leaves": [
+   60,
+   63
+  ],
+  "what": "Where Chastaignier landed (60, 63)."
+ },
+ {
+  "type": "place",
+  "key": "thermia",
+  "forms": [
+   "Thermia",
+   "Termia"
+  ],
+  "leaves": [
+   60,
+   63
+  ],
+  "what": "Island of the bandits who seized and killed Chastaignier (60, 63)."
+ },
+ {
+  "type": "place",
+  "key": "kaki-scala",
+  "forms": [
+   "Kaki Scala",
+   "Kaki scala"
+  ],
+  "leaves": [
+   60,
+   63
+  ],
+  "what": "Dangerous pass on the gulf of Egina between Corinth and Megara, 'as the name shows in vulgar Greek'; Chastaignier was taken there (60, 63)."
+ },
+ {
+  "type": "place",
+  "key": "gulf-of-egina",
+  "forms": [
+   "Egina"
+  ],
+  "leaves": [
+   60,
+   63
+  ],
+  "what": "See Kaki Scala (60, 63)."
+ },
+ {
+  "type": "place",
+  "key": "stampalia",
+  "forms": [
+   "Stampalie",
+   "stampalie",
+   "Astypalæa"
+  ],
+  "leaves": [
+   61,
+   63
+  ],
+  "what": "Island, anciently Astypalæa, where Crevilier's ship blew up (61, 63)."
+ },
+ {
+  "type": "place",
+  "key": "santorini",
+  "forms": [
+   "Santorin",
+   "santorin"
+  ],
+  "leaves": [
+   62,
+   64
+  ],
+  "what": "Island where one of Crevilier's lieutenants caused disorder (62, 64)."
+ },
+ {
+  "type": "place",
+  "key": "la-ciotat",
+  "forms": [
+   "Ciouta",
+   "Ciota"
+  ],
+  "leaves": [
+   66
+  ],
+  "what": "Crevilier's home (66). 'Ciota' struck and 'Ciouta' written above."
+ },
+ {
+  "type": "place",
+  "key": "villefranche",
+  "forms": [
+   "Villefranche"
+  ],
+  "leaves": [
+   67
+  ],
+  "what": "Crevilier took its flag during the war with Spain (67)."
+ },
+ {
+  "type": "place",
+  "key": "monaco",
+  "forms": [
+   "Mourgues"
+  ],
+  "leaves": [
+   67
+  ],
+  "what": "Struck passage: Crevilier meant to take the flag of 'Mourgues' (67). Doubtful reading."
+ },
+ {
+  "type": "place",
+  "key": "rhodes",
+  "forms": [
+   "Rhodes"
+  ],
+  "leaves": [
+   69
+  ],
+  "what": "The Serdar was its Beg (69)."
+ },
+ {
+  "type": "place",
+  "key": "byblus",
+  "forms": [
+   "Byblus",
+   "Byblis"
+  ],
+  "leaves": [
+   69
+  ],
+  "what": "Phoenician city whose colonists first named Milo Byblis, after Stephanus (69)."
+ },
+ {
+  "type": "place",
+  "key": "padua",
+  "forms": [
+   "Padoüe"
+  ],
+  "leaves": [
+   72
+  ],
+  "what": "Where the physician of Milo took his doctorate (72)."
+ },
+ {
+  "type": "place",
+  "key": "kimolos",
+  "forms": [
+   "Argentiere",
+   "Kimolo"
+  ],
+  "leaves": [
+   81,
+   84,
+   85
+  ],
+  "what": "Island north of Milo, anciently and still in Greek Kimolo; home of the young Greek of the case of conscience (81, 84-85)."
+ },
+ {
+  "type": "place",
+  "key": "antimilos",
+  "forms": [
+   "Antimilo",
+   "Erimomilo"
+  ],
+  "leaves": [
+   84
+  ],
+  "what": "High desert rock before the port of Milo, commonly Antimilo, locally Erimomilo, 'Milo la deserte'; owned by a principal man of Milo for its wild goats and ladanum (84)."
+ },
+ {
+  "type": "place",
+  "key": "polyaigos",
+  "forms": [
+   "Isle bruslée",
+   "Hyppolineo"
+  ],
+  "leaves": [
+   85
+  ],
+  "what": "Rock opposite the Argentiere, 'l'Isle bruslée', in Greek Hyppolineo (doubtful reading); with Argentiere and Milo forms a port with three entrances used by the corsairs (85)."
+ },
+ {
+  "type": "place",
+  "key": "livorno",
+  "forms": [
+   "Ligourne"
+  ],
+  "leaves": [
+   86
+  ],
+  "what": "Struck passage: the polacre is bound only there (86)."
+ },
+ {
+  "type": "place",
+  "key": "constantinople",
+  "forms": [
+   "Constantinople",
+   "constantinople"
+  ],
+  "leaves": [
+   9,
+   58,
+   60,
+   63,
+   83
+  ],
+  "what": "Destination of the ambassador (9, 58, 60); Capisi hanged there (83)."
+ },
+ {
+  "type": "place",
+  "key": "spain",
+  "forms": [
+   "Espagne"
+  ],
+  "leaves": [
+   8,
+   10,
+   13,
+   54,
+   67
+  ],
+  "what": "The king of Spain holds Sardinia and Pantelleria (8, 10, 13); Spanish wine (54); Crevilier's flag and the war with Spain (67)."
+ },
+ {
+  "type": "place",
+  "key": "france",
+  "forms": [
+   "France",
+   "france"
+  ],
+  "leaves": [
+   6,
+   20,
+   26,
+   28,
+   34,
+   58,
+   59
+  ],
+  "what": "Passim: Father Nau's journey (6), Buonamico's travels (26), the Auberges de France (20), consulate (59)."
+ },
+ {
+  "type": "place",
+  "key": "holland",
+  "forms": [
+   "Hollande"
+  ],
+  "leaves": [
+   26,
+   28
+  ],
+  "what": "Buonamico travelled there (26, 28)."
+ },
+ {
+  "type": "place",
+  "key": "germany",
+  "forms": [
+   "Allemagne"
+  ],
+  "leaves": [
+   26,
+   28
+  ],
+  "what": "Buonamico travelled there (26, 28)."
+ },
+ {
+  "type": "place",
+  "key": "swiss-cantons",
+  "forms": [
+   "Cantons Catholiques des Suisses"
+  ],
+  "leaves": [
+   31
+  ],
+  "what": "Nunciature Cantelmi hopes for (31)."
+ },
+ {
+  "type": "place",
+  "key": "mediterranean",
+  "forms": [
+   "Mediterranée",
+   "Mediterranee"
+  ],
+  "leaves": [
+   4,
+   5,
+   12
+  ],
+  "what": "Galland will use the wind names of the Mediterranean (4-5); Cap Bon (12)."
+ },
+ {
+  "type": "place",
+  "key": "levant",
+  "forms": [
+   "LE LEVANT",
+   "mers du Leuant",
+   "mers du Levant",
+   "Compagnie du"
+  ],
+  "leaves": [
+   3,
+   6,
+   61,
+   63
+  ],
+  "what": "Title of the work (3); goods for the Compagnie du Levant on the flute (6); corsairs in the seas of the Levant (61, 63)."
+ },
+ {
+  "type": "place",
+  "key": "picardy",
+  "forms": [
+   "Picardie",
+   "Rollo"
+  ],
+  "leaves": [
+   1
+  ],
+  "what": "Later-hand note: Galland born at Rollo in Picardy (1)."
+ },
+ {
+  "type": "place",
+  "key": "canaries",
+  "forms": [
+   "Canarie"
+  ],
+  "leaves": [
+   54
+  ],
+  "what": "Canary wine, compared to Corinth-grape wine (54)."
+ },
+ {
+  "type": "people",
+  "key": "maltese",
+  "forms": [
+   "Maltois"
+  ],
+  "leaves": [
+   13,
+   14,
+   23,
+   26,
+   28,
+   35
+  ],
+  "what": "Call Pantelleria Cosra (13); gather cumin seed (14); a Maltese physician's cabinet (23); speak a language close to Arabic (35)."
+ },
+ {
+  "type": "people",
+  "key": "saracens",
+  "forms": [
+   "Sarazins"
+  ],
+  "leaves": [
+   14
+  ],
+  "what": "Struck passage on the African language kept since the islands were held by them (14)."
+ },
+ {
+  "type": "people",
+  "key": "moors",
+  "forms": [
+   "langue des Mores"
+  ],
+  "leaves": [
+   35
+  ],
+  "what": "Struck: the language of the people of Malta, replaced by 'a language much like Arabic' (35)."
+ },
+ {
+  "type": "people",
+  "key": "turks",
+  "forms": [
+   "Turcs",
+   "Turc "
+  ],
+  "leaves": [
+   16,
+   18,
+   49,
+   66,
+   67,
+   70,
+   82,
+   83
+  ],
+  "what": "Turkish slaves serve drinks at Malta (16, 18); the Vaivode of Clarence (49); prizes taken from them by Crevilier (66-67); mistaken name for Milo (70); cadis kept out of Milo (82-83)."
+ },
+ {
+  "type": "people",
+  "key": "greeks",
+  "forms": [
+   "Grecs"
+  ],
+  "leaves": [
+   30,
+   43,
+   52,
+   56,
+   57,
+   66,
+   67,
+   82,
+   85,
+   86
+  ],
+  "what": "Name for Cephalonia (43); Greek rite there (47); saïques of Greeks (57); do not regret Crevilier (66); wronged by corsairs (67); Kimolo (85); the Latin church at Milo keeps the old calendar with them (86). Their 'ignorance' in the case of conscience (82)."
+ },
+ {
+  "type": "people",
+  "key": "latins",
+  "forms": [
+   "Latins"
+  ],
+  "leaves": [
+   47,
+   76
+  ],
+  "what": "The few of the Latin rite at Cephalonia (47) and Milo (76)."
+ },
+ {
+  "type": "people",
+  "key": "venetians",
+  "forms": [
+   "Venitiens"
+  ],
+  "leaves": [
+   42,
+   43,
+   47,
+   49,
+   50
+  ],
+  "what": "Hold Cephalonia, Zante and Thiaki (43); their officers and titles (42, 47); send Metaxas away (49-50)."
+ },
+ {
+  "type": "people",
+  "key": "english",
+  "forms": [
+   "Anglois"
+  ],
+  "leaves": [
+   52,
+   53,
+   55,
+   56
+  ],
+  "what": "Buy the Corinth grapes of Cephalonia, paying 15 écus duty the thousandweight; have a consul there; their ships at Zante (52-53, 55-56)."
+ },
+ {
+  "type": "people",
+  "key": "esclavons",
+  "forms": [
+   "Esclauons"
+  ],
+  "leaves": [
+   47,
+   54
+  ],
+  "what": "Companies of them garrison Cephalonia (47, 54)."
+ },
+ {
+  "type": "people",
+  "key": "maniotes",
+  "forms": [
+   "Maniotes"
+  ],
+  "leaves": [
+   57
+  ],
+  "what": "Their coast, high barren rock as far as Cape Matapan (57)."
+ },
+ {
+  "type": "people",
+  "key": "phoenicians",
+  "forms": [
+   "Pheniciens"
+  ],
+  "leaves": [
+   69
+  ],
+  "what": "First settlers of Milo, from Byblus (69)."
+ },
+ {
+  "type": "people",
+  "key": "romans",
+  "forms": [
+   "Romains"
+  ],
+  "leaves": [
+   44,
+   45,
+   52
+  ],
+  "what": "Ruined Samé (44-45)."
+ },
+ {
+  "type": "people",
+  "key": "spaniards",
+  "forms": [
+   "Espagnols"
+  ],
+  "leaves": [
+   20
+  ],
+  "what": "Knights of that nation attend Guilleragues at Malta (20)."
+ },
+ {
+  "type": "people",
+  "key": "italians",
+  "forms": [
+   "Italiens"
+  ],
+  "leaves": [
+   21
+  ],
+  "what": "Knights of that nation at Malta (21)."
+ },
+ {
+  "type": "people",
+  "key": "sards",
+  "forms": [
+   "Sarde",
+   "Sardes"
+  ],
+  "leaves": [
+   11
+  ],
+  "what": "The Sard language, nearer Latin than Italian; Sard horses (11)."
+ },
+ {
+  "type": "people",
+  "key": "thibaldi",
+  "forms": [
+   "Thibaldi"
+  ],
+  "leaves": [
+   48
+  ],
+  "what": "One of three factions of Cephalonia (48)."
+ },
+ {
+  "type": "people",
+  "key": "seta",
+  "forms": [
+   "ceux de la Seta"
+  ],
+  "leaves": [
+   48
+  ],
+  "what": "One of three factions of Cephalonia (48)."
+ },
+ {
+  "type": "people",
+  "key": "metaxas",
+  "forms": [
+   "Metaxas"
+  ],
+  "leaves": [
+   48,
+   49
+  ],
+  "what": "The most powerful of the three factions of Cephalonia, once besieged the fortress with artillery; the family of the young Metaxas (48-49)."
+ },
+ {
+  "type": "people",
+  "key": "kephallenes",
+  "forms": [
+   "Kephallenes",
+   "Kephallines"
+  ],
+  "leaves": [
+   44
+  ],
+  "what": "Ancient name of the people of Cephalonia, after Strabo (44)."
+ },
+ {
+  "type": "people",
+  "key": "jesuits",
+  "forms": [
+   "Jesuites",
+   "Jesuite"
+  ],
+  "leaves": [
+   6,
+   33,
+   34,
+   48
+  ],
+  "what": "Two fathers and a brother on the flute (6); their church and house at Malta (33-34)."
+ },
+ {
+  "type": "people",
+  "key": "capuchins",
+  "forms": [
+   "Capucins"
+  ],
+  "leaves": [
+   59,
+   76
+  ],
+  "what": "Compliment the ambassador at Milo (59); their small convent there, built by the Christian privateers during the war of Candia (76)."
+ },
+ {
+  "type": "people",
+  "key": "dominicans",
+  "forms": [
+   "Dominicains",
+   "Dominicain",
+   "Jacobins",
+   "Jacobin"
+  ],
+  "leaves": [
+   47
+  ],
+  "what": "Convent at Argostoli, where the bishop, of that order, resides; 'Jacobin' corrected to 'Dominicain' (47)."
+ },
+ {
+  "type": "people",
+  "key": "cordeliers",
+  "forms": [
+   "Cordeliers",
+   "cordeliers",
+   "Recollets"
+  ],
+  "leaves": [
+   47
+  ],
+  "what": "Convent at Argostoli; 'Recollets' corrected to 'Cordeliers' (47)."
+ },
+ {
+  "type": "people",
+  "key": "knights-of-malta",
+  "forms": [
+   "Cheualiers",
+   "Cheualier de Malte",
+   "cheualiers",
+   "chevaliers"
+  ],
+  "leaves": [
+   7,
+   13,
+   16,
+   17,
+   18,
+   20,
+   26,
+   28,
+   31,
+   32,
+   34
+  ],
+  "what": "The Order: knights travelling to Malta (7); one commands Pantelleria (13); attend Guilleragues (16-18, 20); their quarrel with their bishop and the Inquisition (31-32); complaints against the Grand Master (35-36)."
+ },
+ {
+  "type": "people",
+  "key": "corsairs",
+  "forms": [
+   "Corsaires",
+   "corsaires",
+   "Armateurs",
+   "Arma-"
+  ],
+  "leaves": [
+   61,
+   63,
+   67,
+   68,
+   76,
+   79,
+   82,
+   85
+  ],
+  "what": "Christian corsairs of the Levant, led by Crevilier, now reduced to six or seven from twenty-two ships five years before; the Pope recalled those under the Malta flag (61, 63, 67). Frenchmen at Milo trade with them (68); they built the Capuchin convent (76); use the port of Milo and Argentiere (79, 82, 85)."
+ },
+ {
+  "type": "word",
+  "key": "tramontane",
+  "forms": [
+   "Tramontane"
+  ],
+  "leaves": [
+   5,
+   12,
+   37,
+   38,
+   42,
+   43,
+   56,
+   84
+  ],
+  "what": "Mediterranean name for the north wind (5). 'Perdu la Tramontane', lost their bearings (12). Wind and bearing (37, 38, 42, 43, 56, 84)."
+ },
+ {
+  "type": "word",
+  "key": "mijour",
+  "forms": [
+   "Mijour"
+  ],
+  "leaves": [
+   5
+  ],
+  "what": "'Mijour ou Midy', Mediterranean name for the south wind (5)."
+ },
+ {
+  "type": "word",
+  "key": "ponent",
+  "forms": [
+   "Ponent"
+  ],
+  "leaves": [
+   5,
+   10
+  ],
+  "what": "Mediterranean name for the west (5, 10)."
+ },
+ {
+  "type": "word",
+  "key": "levant-wind",
+  "forms": [
+   "Leuant",
+   "Grec leuant"
+  ],
+  "leaves": [
+   5,
+   7,
+   10,
+   38,
+   43,
+   58
+  ],
+  "what": "Mediterranean name for the east and east wind (5, 7, 10, 38, 43, 58)."
+ },
+ {
+  "type": "word",
+  "key": "grec",
+  "forms": [
+   "Grec"
+  ],
+  "leaves": [
+   5,
+   38,
+   58
+  ],
+  "what": "Mediterranean name for the north-east wind (5); 'Grec leuant', 'Grec Tramontane' (38, 58)."
+ },
+ {
+  "type": "word",
+  "key": "siroc",
+  "forms": [
+   "Siroc"
+  ],
+  "leaves": [
+   5,
+   39
+  ],
+  "what": "Mediterranean name for the south-east wind (5, 39)."
+ },
+ {
+  "type": "word",
+  "key": "lebeche",
+  "forms": [
+   "Lebeche"
+  ],
+  "leaves": [
+   5,
+   37
+  ],
+  "what": "Mediterranean name for the south-west wind (5, 37)."
+ },
+ {
+  "type": "word",
+  "key": "mistral",
+  "forms": [
+   "Mistral"
+  ],
+  "leaves": [
+   5,
+   46
+  ],
+  "what": "Mediterranean name for the north-west wind (5, 46)."
+ },
+ {
+  "type": "word",
+  "key": "patouillerie",
+  "forms": [
+   "Patoüillerie"
+  ],
+  "leaves": [
+   14
+  ],
+  "what": "Provençal sailors' name for Pantelleria, for the trouble they meet there (14)."
+ },
+ {
+  "type": "word",
+  "key": "incognito",
+  "forms": [
+   "incognitò"
+  ],
+  "leaves": [
+   20
+  ],
+  "what": "Italian: Guilleragues sees the Grand Master twice 'incognitò' (20)."
+ },
+ {
+  "type": "word",
+  "key": "conservador",
+  "forms": [
+   "Conseruador"
+  ],
+  "leaves": [
+   20
+  ],
+  "what": "Officer at Malta who with the captain of the port takes the order from the ambassador each evening (20)."
+ },
+ {
+  "type": "word",
+  "key": "auberges",
+  "forms": [
+   "Auberges"
+  ],
+  "leaves": [
+   20
+  ],
+  "what": "The 'Auberges de France', houses of the French knights at Malta (20)."
+ },
+ {
+  "type": "word",
+  "key": "costume",
+  "forms": [
+   "Costumé"
+  ],
+  "leaves": [
+   33
+  ],
+  "what": "'Ce qu'on appelle, le Costumé': historical fitness in painting, where Preti fails (33)."
+ },
+ {
+  "type": "word",
+  "key": "monsignor",
+  "forms": [
+   "Monsignor"
+  ],
+  "leaves": [
+   31
+  ],
+  "what": "Italian title of Cantelmi (31)."
+ },
+ {
+  "type": "word",
+  "key": "scirons",
+  "forms": [
+   "Siphons",
+   "Scirons"
+  ],
+  "leaves": [
+   38,
+   39
+  ],
+  "what": "Waterspouts, 'Siphons que les matelots appellent Scirons'; sailors fire guns or have St John's Gospel read and cut the air with two knives (38-39)."
+ },
+ {
+  "type": "word",
+  "key": "governator-delle-armi",
+  "forms": [
+   "Gouernator delle armi"
+  ],
+  "leaves": [
+   42,
+   47
+  ],
+  "what": "Venetian title of the major of the troops of Cephalonia (42, 47)."
+ },
+ {
+  "type": "word",
+  "key": "proveditor",
+  "forms": [
+   "Prouediteur",
+   "Prouediteurs"
+  ],
+  "leaves": [
+   45,
+   51,
+   54,
+   58
+  ],
+  "what": "Venetian governor: two in Cephalonia with two councillors, two years in office (45, 51, 54); at Cerigo (58)."
+ },
+ {
+  "type": "word",
+  "key": "contumace",
+  "forms": [
+   "contumace"
+  ],
+  "leaves": [
+   47
+  ],
+  "what": "To be 'en contumace' is to be without a post, to make room for other officers (47)."
+ },
+ {
+  "type": "word",
+  "key": "vaivode",
+  "forms": [
+   "Vaiuode",
+   "Vaivode"
+  ],
+  "leaves": [
+   49,
+   50
+  ],
+  "what": "Turkish governor of Clarence (49-50)."
+ },
+ {
+  "type": "word",
+  "key": "kephali",
+  "forms": [
+   "Kephali"
+  ],
+  "leaves": [
+   56
+  ],
+  "what": "Struck: Greek name for the mullet (Muges) of Cephalonia (56)."
+ },
+ {
+  "type": "word",
+  "key": "lauraki",
+  "forms": [
+   "Lauraki"
+  ],
+  "leaves": [
+   56
+  ],
+  "what": "Struck: Greek name for the sea bass (loups) of Cephalonia (56)."
+ },
+ {
+  "type": "word",
+  "key": "saique",
+  "forms": [
+   "Saïques"
+  ],
+  "leaves": [
+   57,
+   58
+  ],
+  "what": "Greek vessels bound for Alexandria (57-58)."
+ },
+ {
+  "type": "word",
+  "key": "polacre",
+  "forms": [
+   "Polacre"
+  ],
+  "leaves": [
+   56,
+   85
+  ],
+  "what": "Vessel of the convoy that fetched the shipwrecked sailors from Zante and stops at Milo (56, 85)."
+ },
+ {
+  "type": "word",
+  "key": "tartane",
+  "forms": [
+   "Tartane"
+  ],
+  "leaves": [
+   41
+  ],
+  "what": "Vessel of the convoy that put in at Corfu (41)."
+ },
+ {
+  "type": "word",
+  "key": "eschelle",
+  "forms": [
+   "Eschelle"
+  ],
+  "leaves": [
+   59
+  ],
+  "what": "Levant port of trade: Alexandretta (59)."
+ },
+ {
+  "type": "word",
+  "key": "gorfo",
+  "forms": [
+   "Gorfo",
+   "Golfo"
+  ],
+  "leaves": [
+   59
+  ],
+  "what": "Islanders' name for the port of Milo, 'd'vn nom corrompu de Golfo' (59)."
+ },
+ {
+  "type": "word",
+  "key": "serdar",
+  "forms": [
+   "Serdar",
+   "serdar"
+  ],
+  "leaves": [
+   60,
+   63,
+   68,
+   69
+  ],
+  "what": "'Serdar ou Lieutenant du Capitan Pacha', commander of the Grand Seigneur's galleys (60, 63, 68-69)."
+ },
+ {
+  "type": "word",
+  "key": "capitan-pacha",
+  "forms": [
+   "capitan pacha",
+   "Capitan"
+  ],
+  "leaves": [
+   60,
+   63
+  ],
+  "what": "Ottoman admiral, whose lieutenant is the Serdar (60, 63)."
+ },
+ {
+  "type": "word",
+  "key": "beg",
+  "forms": [
+   "Beg"
+  ],
+  "leaves": [
+   69
+  ],
+  "what": "Turkish title: Beg of Rhodes (69)."
+ },
+ {
+  "type": "word",
+  "key": "carache",
+  "forms": [
+   "Carache"
+  ],
+  "leaves": [
+   68,
+   83
+  ],
+  "what": "Tribute paid by the islanders of Milo to the Turks, 8,000 écus (68, 83)."
+ },
+ {
+  "type": "word",
+  "key": "deghirmenlik-adasi",
+  "forms": [
+   "Deghirmenlik",
+   "Adasi"
+  ],
+  "leaves": [
+   70
+  ],
+  "what": "Turkish name of Milo, 'Isle des Moulins'; Galland calls it a mistake (70)."
+ },
+ {
+  "type": "word",
+  "key": "mylos",
+  "forms": [
+   "Μύλος",
+   "ypsilon",
+   "ita"
+  ],
+  "leaves": [
+   70
+  ],
+  "what": "Greek Μύλος with ypsilon, a mill, confused with Μῆλος with ita (69-70); also the pronunciation of η as i (44)."
+ },
+ {
+  "type": "word",
+  "key": "caloiers",
+  "forms": [
+   "Caloiers"
+  ],
+  "leaves": [
+   70
+  ],
+  "what": "Greek monks; a monastery of nearly eighty on Milo (70)."
+ },
+ {
+  "type": "word",
+  "key": "cazal",
+  "forms": [
+   "Cazal"
+  ],
+  "leaves": [
+   72,
+   76
+  ],
+  "what": "Struck twice and replaced by 'village': the village of Milo (72, 76)."
+ },
+ {
+  "type": "word",
+  "key": "papas",
+  "forms": [
+   "Papas"
+  ],
+  "leaves": [
+   80,
+   81,
+   82
+  ],
+  "what": "Greek priest; marries once only, before ordination (80-82)."
+ },
+ {
+  "type": "word",
+  "key": "kera-papadia",
+  "forms": [
+   "Kera Papadia",
+   "Papadia_"
+  ],
+  "leaves": [
+   81
+  ],
+  "what": "Title of a papas's wife, 'Madame La Papadia' (81)."
+ },
+ {
+  "type": "word",
+  "key": "cadis",
+  "forms": [
+   "Cadis"
+  ],
+  "leaves": [
+   82
+  ],
+  "what": "Turkish judges, kept from settling at Milo (82)."
+ },
+ {
+  "type": "word",
+  "key": "epitropes",
+  "forms": [
+   "Epitropes",
+   "Primats"
+  ],
+  "leaves": [
+   82,
+   83
+  ],
+  "what": "'Epitropes, ou Primats', the headmen who govern Milo and levy the carache (82-83)."
+ },
+ {
+  "type": "word",
+  "key": "greek-coin-legends",
+  "forms": [
+   "ΓΑΥΛΙΤΩΝ",
+   "ΜΕΛΙΤΑΙΩΝ"
+  ],
+  "leaves": [
+   14,
+   35
+  ],
+  "what": "Greek legends on ancient coins of Gozo (14) and Malta (35), given as proof that Greek was spoken there."
+ },
+ {
+  "type": "goods",
+  "key": "sard-horses",
+  "forms": [
+   "Cheuaux Sardes"
+  ],
+  "leaves": [
+   11
+  ],
+  "what": "Much esteemed (11)."
+ },
+ {
+  "type": "goods",
+  "key": "wood",
+  "forms": [
+   "du bois, dont on porte"
+  ],
+  "leaves": [
+   13
+  ],
+  "what": "Wood carried from Pantelleria to Malta, which has none (13)."
+ },
+ {
+  "type": "goods",
+  "key": "wine",
+  "forms": [
+   "le vin qui",
+   "vin rouge",
+   "muscat",
+   "vin d'Espagne",
+   "prouision de vin"
+  ],
+  "leaves": [
+   13,
+   52,
+   54,
+   70
+  ],
+  "what": "Wine of Pantelleria and Sicily sent to Malta (13); red wine and excellent muscat of Cephalonia (52); wine of Corinth grapes better than Spanish or Canary (54); vines of Milo (70)."
+ },
+ {
+  "type": "goods",
+  "key": "medal-cossura",
+  "forms": [
+   "medailles où le mot COSSVRA"
+  ],
+  "leaves": [
+   13
+  ],
+  "what": "Ancient coins of Pantelleria with COSSVRA in a laurel wreath on the reverse (13)."
+ },
+ {
+  "type": "goods",
+  "key": "medal-gaulos",
+  "forms": [
+   "medaille anti="
+  ],
+  "leaves": [
+   14
+  ],
+  "what": "Ancient coin struck at Gozo with the word ΓΑΥΛΙΤΩΝ (14)."
+ },
+ {
+  "type": "goods",
+  "key": "cumin",
+  "forms": [
+   "Cumin"
+  ],
+  "leaves": [
+   14
+  ],
+  "what": "Plant grown in quantity on the Isle de Cumin; the Maltese trade in its seed (14)."
+ },
+ {
+  "type": "goods",
+  "key": "iced-liqueurs",
+  "forms": [
+   "liqueurs glacées",
+   "Liqueurs glacées"
+  ],
+  "leaves": [
+   16,
+   18
+  ],
+  "what": "Served at all hours by Turkish slaves at Malta (16, 18)."
+ },
+ {
+  "type": "goods",
+  "key": "coffee-tea-chocolate",
+  "forms": [
+   "caffé",
+   "café",
+   "chocolat"
+  ],
+  "leaves": [
+   16,
+   18
+  ],
+  "what": "Offered in the morning by the slaves at Malta (16 margin, 18)."
+ },
+ {
+  "type": "goods",
+  "key": "paintings",
+  "forms": [
+   "Tableaux",
+   "tableaux"
+  ],
+  "leaves": [
+   15,
+   21,
+   22,
+   32,
+   33
+  ],
+  "what": "Pictures at Malta: in the ambassador's palace (15), Gattola's rooms (21), the Grand Prior's cabinet (22), St John's and the Jesuit church (32-33)."
+ },
+ {
+  "type": "goods",
+  "key": "ivory-crucifix",
+  "forms": [
+   "Crucifix d'yuoire"
+  ],
+  "leaves": [
+   21
+  ],
+  "what": "Said to be the work of Michelangelo, in Gattola's cabinet (21)."
+ },
+ {
+  "type": "goods",
+  "key": "imperial-medals",
+  "forms": [
+   "Medailles Imperiales"
+  ],
+  "leaves": [
+   22
+  ],
+  "what": "Chaillou's collection of imperial and some Sicilian coins, bought from peasants and goldsmiths at Malta (22)."
+ },
+ {
+  "type": "goods",
+  "key": "petrifications",
+  "forms": [
+   "petrifications",
+   "petrification",
+   "Corps petrifiés",
+   "corps petrifiés"
+  ],
+  "leaves": [
+   23,
+   24,
+   25,
+   26,
+   28
+  ],
+  "what": "Petrified marine bodies from the grotto of St Paul and elsewhere in Malta, in a physician's cabinet; held by him to be sports of nature, by Galland and Scilla to be marine (23-28)."
+ },
+ {
+  "type": "goods",
+  "key": "whale-vertebrae",
+  "forms": [
+   "vertebres de balaines"
+  ],
+  "leaves": [
+   24
+  ],
+  "what": "Two very large petrified vertebrae (24)."
+ },
+ {
+  "type": "goods",
+  "key": "echinus",
+  "forms": [
+   "Echinus",
+   "Vrsins",
+   "Chastaignes de Mer"
+  ],
+  "leaves": [
+   24
+  ],
+  "what": "Petrified sea urchins, 'Echinus, ou Vrsins qu'on appelle aussi Chastaignes de Mer' (24)."
+ },
+ {
+  "type": "goods",
+  "key": "serpent-stone",
+  "forms": [
+   "Serpent petrifié",
+   "pretendu Serpent"
+  ],
+  "leaves": [
+   24,
+   25
+  ],
+  "what": "Stone shown as a petrified serpent; head and tail made by hand (24-25)."
+ },
+ {
+  "type": "goods",
+  "key": "glossopetrae",
+  "forms": [
+   "langues de Serpens de Malte",
+   "de Malte et les autres corps petrifiés"
+  ],
+  "leaves": [
+   26,
+   28
+  ],
+  "what": "The 'tongues of serpents' of Malta, subject of Scilla's book (26, 28)."
+ },
+ {
+  "type": "goods",
+  "key": "stuffed-birds",
+  "forms": [
+   "Onocrotale",
+   "Phenicoptere",
+   "Heron",
+   "Spatule",
+   "Canards Sauuages"
+  ],
+  "leaves": [
+   25
+  ],
+  "what": "Dried skins of river birds in the Maltese physician's cabinet: pelican, flamingo, heron, spoonbill, wild ducks (25)."
+ },
+ {
+  "type": "goods",
+  "key": "basil",
+  "forms": [
+   "Basilic"
+  ],
+  "leaves": [
+   25
+  ],
+  "what": "Malta has nearly fifteen kinds, one with very large, milder leaves (25)."
+ },
+ {
+  "type": "goods",
+  "key": "dried-plants",
+  "forms": [
+   "plantes desseichées"
+  ],
+  "leaves": [
+   25
+  ],
+  "what": "Herbarium from Italy, Sicily and Malta (25)."
+ },
+ {
+  "type": "goods",
+  "key": "medals-of-st-helena",
+  "forms": [
+   "Medailles de Sainte Helene",
+   "Medailles"
+  ],
+  "leaves": [
+   30
+  ],
+  "what": "Believed to cure epilepsy; Buonamico argues they are coins of the last Greek emperors, not of Constantine's mother (30)."
+ },
+ {
+  "type": "goods",
+  "key": "medallion-of-faustina",
+  "forms": [
+   "Faustine la Mere"
+  ],
+  "leaves": [
+   30
+  ],
+  "what": "Latin medallion in the Inquisitor's cabinet: a woman seated on a galley's prow with three or four figures facing (30)."
+ },
+ {
+  "type": "goods",
+  "key": "medals-of-malta",
+  "forms": [
+   "Medailles"
+  ],
+  "leaves": [
+   35
+  ],
+  "what": "Ancient coins with ΜΕΛΙΤΑΙΩΝ, a veiled woman's head, and on the reverse a four-winged figure or a tripod (35)."
+ },
+ {
+  "type": "goods",
+  "key": "cotton",
+  "forms": [
+   "Coton",
+   "cotonier",
+   "coton"
+  ],
+  "leaves": [
+   36,
+   52,
+   78
+  ],
+  "what": "The cotton plant of the Grand Master's arms (36); cotton grown in Cephalonia (52); cotton stockings at Milo (78)."
+ },
+ {
+  "type": "goods",
+  "key": "myrtle",
+  "forms": [
+   "Myrte"
+  ],
+  "leaves": [
+   51
+  ],
+  "what": "Grows from the rock in Cephalonia (51)."
+ },
+ {
+  "type": "goods",
+  "key": "lentisk",
+  "forms": [
+   "Lentisque",
+   "lentisque"
+  ],
+  "leaves": [
+   51,
+   55,
+   70
+  ],
+  "what": "In Cephalonia (51); its seed fattens turkeys and kids (55); on Milo (70)."
+ },
+ {
+  "type": "goods",
+  "key": "cyclamen",
+  "forms": [
+   "le Cyclami",
+   "le cyclam"
+  ],
+  "leaves": [
+   51,
+   70
+  ],
+  "what": "In Cephalonia (51) and on Milo (70). Written 'Cyclamine' corrected to 'Cyclamen'."
+ },
+ {
+  "type": "goods",
+  "key": "grain",
+  "forms": [
+   "bled"
+  ],
+  "leaves": [
+   52
+  ],
+  "what": "Hardly any grows in Cephalonia; brought from the mainland (52)."
+ },
+ {
+  "type": "goods",
+  "key": "oil",
+  "forms": [
+   "l'huile"
+  ],
+  "leaves": [
+   52
+  ],
+  "what": "Produced in Cephalonia (52)."
+ },
+ {
+  "type": "goods",
+  "key": "currants",
+  "forms": [
+   "raisin de Corinthe",
+   "raisin de"
+  ],
+  "leaves": [
+   52,
+   53,
+   54,
+   55
+  ],
+  "what": "Chief trade of Cephalonia, with the English: duty 15 écus the thousandweight, bought at 20, sold in England at 100 or 120; this year 2,200,000 lb, the record 15 million; how it is dried; wine made of it forbidden (52-55)."
+ },
+ {
+  "type": "goods",
+  "key": "oranges-pomegranates",
+  "forms": [
+   "oranges",
+   "Grenades",
+   "Orangers"
+  ],
+  "leaves": [
+   55,
+   70
+  ],
+  "what": "Very large in Cephalonia (55); orange trees on Milo (70)."
+ },
+ {
+  "type": "goods",
+  "key": "turkeys",
+  "forms": [
+   "Dindons"
+  ],
+  "leaves": [
+   55
+  ],
+  "what": "Tender in Cephalonia, fed on olives and lentisk seed (55)."
+ },
+ {
+  "type": "goods",
+  "key": "kids",
+  "forms": [
+   "cheureaux"
+  ],
+  "leaves": [
+   55
+  ],
+  "what": "Excellent in Cephalonia (55)."
+ },
+ {
+  "type": "goods",
+  "key": "fish",
+  "forms": [
+   "Muges",
+   "loups"
+  ],
+  "leaves": [
+   56
+  ],
+  "what": "Mullet and sea bass from the reserved fishery at the end of the port of Cephalonia, as long as the arm (56)."
+ },
+ {
+  "type": "goods",
+  "key": "milo-plants",
+  "forms": [
+   "Oliuiers",
+   "Palmiers",
+   "laurier rose",
+   "Caprier",
+   "l'Halimus",
+   "Thym",
+   "Tragacanthe",
+   "l'Asphodele"
+  ],
+  "leaves": [
+   70
+  ],
+  "what": "Trees and shrubs of Milo: olive, palm, oleander, caper, halimus, thyme, tragacanth, asphodel (70)."
+ },
+ {
+  "type": "goods",
+  "key": "kali",
+  "forms": [
+   "le kali",
+   "kali",
+   "la soude",
+   "Crambons"
+  ],
+  "leaves": [
+   71
+  ],
+  "what": "Salt herbs grazed by cattle on the plain of Milo: kali, prickly kali; 'la soude' and 'Crambons' struck (71)."
+ },
+ {
+  "type": "goods",
+  "key": "salt",
+  "forms": [
+   "Saline",
+   "sel"
+  ],
+  "leaves": [
+   71
+  ],
+  "what": "Salt works near the port of Milo supply very white salt to much of the Archipelago (71)."
+ },
+ {
+  "type": "goods",
+  "key": "hot-springs",
+  "forms": [
+   "bain d'eau tiede",
+   "eau sallée et vitriolée",
+   "eau vitriolée",
+   "estuue seiche"
+  ],
+  "leaves": [
+   71,
+   72,
+   75
+  ],
+  "what": "Milo: warm salt bath in a cave, scalding vitriolic spring by the sea used against paralysis, another under the castle, a dry sweating cave (71-72); warm sulphurous water drunk for difficulty of urine (75)."
+ },
+ {
+  "type": "goods",
+  "key": "sulphur",
+  "forms": [
+   "souffre",
+   "soufre",
+   "soufres"
+  ],
+  "leaves": [
+   72,
+   73,
+   74
+  ],
+  "what": "Sulphur mines of Milo (72-73); the vent near the village held to keep off plague (73); veins of pure greenish transparent sulphur in the millstone quarry, Pliny's best (74)."
+ },
+ {
+  "type": "goods",
+  "key": "millstones",
+  "forms": [
+   "meules de moulins",
+   "meules de"
+  ],
+  "leaves": [
+   69,
+   73,
+   74
+  ],
+  "what": "Milo supplies them to the other islands; quarried hot, made of several pieces bound with iron (69, 73-74)."
+ },
+ {
+  "type": "goods",
+  "key": "pumice",
+  "forms": [
+   "pierres de Ponce"
+  ],
+  "leaves": [
+   74
+  ],
+  "what": "Compared to the stone of the Milo quarry (74)."
+ },
+ {
+  "type": "goods",
+  "key": "vitriol",
+  "forms": [
+   "le vitriol"
+  ],
+  "leaves": [
+   75
+  ],
+  "what": "Found in a cave on Milo, mixed with other matter (75)."
+ },
+ {
+  "type": "goods",
+  "key": "washing-earth",
+  "forms": [
+   "pierre onctueuse"
+  ],
+  "leaves": [
+   75
+  ],
+  "what": "Greasy earth or stone of Milo used by women instead of soap; yellowish wet, whitish dry, removes oil stains (75)."
+ },
+ {
+  "type": "goods",
+  "key": "ladanum",
+  "forms": [
+   "danum",
+   "Cistus Ledon"
+  ],
+  "leaves": [
+   84
+  ],
+  "what": "'Laudanum' yielded by the Cistus Ledon on Antimilo (84). The word is divided 'Lau=danum' at the line end."
+ },
+ {
+  "type": "goods",
+  "key": "wild-goats",
+  "forms": [
+   "cheures sauua"
+  ],
+  "leaves": [
+   84
+  ],
+  "what": "Small wild goats of Antimilo with the coat of a deer, easily tamed (84)."
+ }
+]

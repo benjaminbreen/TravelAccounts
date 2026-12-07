@@ -1,0 +1,22 @@
+[
+ {
+  "first": "qu il",
+  "second": "",
+  "correct": "~~qu'il~~",
+  "verdict": "second",
+  "note": "the stroke through 'seroit de besoin' begins in 'qu'il'"
+ },
+ {
+  "first": "l",
+  "second": "",
+  "correct": "l",
+  "verdict": "first",
+  "note": "the l stands before the box and is not struck"
+ },
+ {
+  "first": "iours",
+  "second": "jours",
+  "correct": "jours",
+  "verdict": "second"
+ }
+]

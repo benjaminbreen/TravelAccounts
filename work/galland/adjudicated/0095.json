@@ -1,0 +1,58 @@
+[
+  {
+    "first": "la seconde dignité apres l Oeconome qui est comme le Vicaire de l Euesque",
+    "second": "",
+    "correct": "",
+    "verdict": "second",
+    "note": "the first three lines are struck line by line as well as crossed"
+  },
+  {
+    "first": "prendroient",
+    "second": "prenoient",
+    "correct": "prendroient[?]",
+    "verdict": "unreadable",
+    "note": "altered word, prendroient or prenoient; noit struck above"
+  },
+  {
+    "first": "L oeconome prendant",
+    "second": "Loeconome pendant",
+    "correct": "Loeconome prendant",
+    "verdict": "neither",
+    "note": "no apostrophe; prendant as the first reads it"
+  },
+  {
+    "first": "Σάκελλον",
+    "second": "Σακελλον",
+    "correct": "Σάκελλον",
+    "verdict": "first",
+    "note": "accent over the alpha"
+  },
+  {
+    "first": "",
+    "second": "et",
+    "correct": "et",
+    "verdict": "second",
+    "note": "the long line begins after et and does not strike it"
+  },
+  {
+    "first": "auec Prè",
+    "second": "avec Pré",
+    "correct": "avec Prè",
+    "verdict": "neither",
+    "note": "avec with v in the later hand; grave accent on Prè"
+  },
+  {
+    "first": "di",
+    "second": "dis",
+    "correct": "di",
+    "verdict": "first",
+    "note": "the strike begins at the s"
+  },
+  {
+    "first": "Prete",
+    "second": "Pretè",
+    "correct": "Pretè",
+    "verdict": "second",
+    "note": "accent on the final e"
+  }
+]

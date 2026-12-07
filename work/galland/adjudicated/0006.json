@@ -1,0 +1,98 @@
+[
+ {
+  "first": "auec",
+  "second": "avec",
+  "correct": "avec",
+  "verdict": "second",
+  "note": "pointed v in the interlinear hand"
+ },
+ {
+  "first": "de ce lieu",
+  "second": "",
+  "correct": "~~de ce lieu[?]~~",
+  "verdict": "neither",
+  "note": "a small interlinear phrase, struck through; read de ce lieu with doubt"
+ },
+ {
+  "first": "canon",
+  "second": "canons",
+  "correct": "canons",
+  "verdict": "second",
+  "note": "ends in a looped s"
+ },
+ {
+  "first": "estoit",
+  "second": "estoient",
+  "correct": "estoi[en]t",
+  "verdict": "neither",
+  "note": "estoit with an abbreviation stroke above the ending"
+ },
+ {
+  "first": "sçait",
+  "second": "scay",
+  "correct": "scay",
+  "verdict": "second",
+  "note": "no cedilla and no final t visible"
+ },
+ {
+  "first": "auoit",
+  "second": "avoit",
+  "correct": "avoit",
+  "verdict": "second"
+ },
+ {
+  "first": "vn",
+  "second": "un",
+  "correct": "un",
+  "verdict": "second",
+  "note": "rounded first letter; doubtful"
+ },
+ {
+  "first": "×",
+  "second": "x x",
+  "correct": "×",
+  "verdict": "equivalent",
+  "note": "the keying sign; the second reader repeated it at the head of the note"
+ },
+ {
+  "first": "des deux",
+  "second": "",
+  "correct": "~~[illegible] deux Peres~~",
+  "verdict": "second",
+  "note": "the words after frere. are all struck; the last two read deux Peres"
+ },
+ {
+  "first": "galilée",
+  "second": "galilee",
+  "correct": "galilee",
+  "verdict": "second",
+  "note": "no accent visible"
+ },
+ {
+  "first": "",
+  "second": "autre",
+  "correct": "~~autre~~",
+  "verdict": "first",
+  "note": "autre is struck with the words that follow"
+ },
+ {
+  "first": "voyage",
+  "second": "voiage",
+  "correct": "voiage",
+  "verdict": "second"
+ },
+ {
+  "first": "Pointel",
+  "second": "nointel",
+  "correct": "pointel[?]",
+  "verdict": "first",
+  "note": "first letter has a descender and reads p; written De pointel"
+ },
+ {
+  "first": "",
+  "second": "+ L autre Jesuite etoit le P Benier qui nous a donné un projet sur les Langues et dont on doit attendre quelque chose de fort curieux",
+  "correct": "",
+  "verdict": "equivalent",
+  "note": "the later-hand note at the foot; first reader put it in margin, second in the text"
+ }
+]

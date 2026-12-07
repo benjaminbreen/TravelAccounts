@@ -1,0 +1,36 @@
+[
+ {
+  "first": "acordées",
+  "second": "acordé",
+  "correct": "acordé~~es~~",
+  "verdict": "neither",
+  "note": "two letters after 'acordé' are blotted out before 'et'"
+ },
+ {
+  "first": "pour",
+  "second": "pour=",
+  "correct": "pour=",
+  "verdict": "second",
+  "note": "two short strokes at the line end"
+ },
+ {
+  "first": "accorder",
+  "second": "acorder",
+  "correct": "accorder",
+  "verdict": "first"
+ },
+ {
+  "first": "",
+  "second": "les",
+  "correct": "~~les~~",
+  "verdict": "first",
+  "note": "heavily inked with a horizontal stroke through the word; could also be a retouched 'les', which the sense needs"
+ },
+ {
+  "first": "auparaz",
+  "second": "aupara=",
+  "correct": "aupara=",
+  "verdict": "second",
+  "note": "the z-shaped mark is the division sign ="
+ }
+]

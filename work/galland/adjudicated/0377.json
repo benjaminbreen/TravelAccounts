@@ -1,0 +1,16 @@
+[
+  {
+    "first": "Il",
+    "second": "Jl",
+    "correct": "Jl",
+    "verdict": "second",
+    "note": "Capital with a hooked descender below the line."
+  },
+  {
+    "first": "iour",
+    "second": "jour",
+    "correct": "jour",
+    "verdict": "second",
+    "note": "j with a descender."
+  }
+]

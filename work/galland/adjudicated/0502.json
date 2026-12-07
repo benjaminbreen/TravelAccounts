@@ -1,0 +1,22 @@
+[
+  {
+    "first": "Vn d eux portoit",
+    "second": "Il y en auoit",
+    "correct": "Vn ~~portoit deuant eux~~ ^d'eux portoit a la teste^",
+    "verdict": "first",
+    "note": "The insertion begins with D and an apostrophe; 'Vn' is not struck, its capital is written over."
+  },
+  {
+    "first": "la",
+    "second": "l",
+    "correct": "l'",
+    "verdict": "second"
+  },
+  {
+    "first": "Ianissaires",
+    "second": "Janissaires",
+    "correct": "Ianissaires",
+    "verdict": "first",
+    "note": "The capital stands on the line and does not descend."
+  }
+]

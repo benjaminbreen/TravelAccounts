@@ -1,0 +1,55 @@
+[
+ {
+  "first": "permettoit",
+  "second": "permettant",
+  "correct": "permettant",
+  "verdict": "second"
+ },
+ {
+  "first": "auoit",
+  "second": "avoit",
+  "correct": "avoit",
+  "verdict": "second",
+  "note": "later hand"
+ },
+ {
+  "first": "",
+  "second": "ce temps la",
+  "correct": "ce temps la",
+  "verdict": "second",
+  "note": "not struck; the stroke is the cross-bar of the t"
+ },
+ {
+  "first": "et ne s",
+  "second": "",
+  "correct": "et ne s",
+  "verdict": "first",
+  "note": "et ne s' stands clear of the strokes"
+ },
+ {
+  "first": "auoit",
+  "second": "avoit",
+  "correct": "avoit",
+  "verdict": "second"
+ },
+ {
+  "first": "Mad",
+  "second": "Madam",
+  "correct": "",
+  "verdict": "equivalent",
+  "note": "where the strike on Madame de begins; emoiselle written over the end"
+ },
+ {
+  "first": "trouuoit",
+  "second": "trouvoit",
+  "correct": "trouvoit",
+  "verdict": "second"
+ },
+ {
+  "first": "qui",
+  "second": "",
+  "correct": "",
+  "verdict": "second",
+  "note": "qui is struck with the line before it"
+ }
+]

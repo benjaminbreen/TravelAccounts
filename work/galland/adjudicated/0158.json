@@ -1,0 +1,16 @@
+[
+ {
+  "first": "route",
+  "second": "",
+  "correct": "^~~route~~^ ^Route^",
+  "verdict": "second",
+  "note": "the small 'route' above struck 'chemin' has a stroke through it and 'Route' is rewritten beside it"
+ },
+ {
+  "first": "où",
+  "second": "et ou",
+  "correct": "et ~~[illegible]~~ ^ou nous jettames^",
+  "verdict": "second",
+  "note": "'et' has dots about it but no stroke through it; 'ou' has no accent"
+ }
+]

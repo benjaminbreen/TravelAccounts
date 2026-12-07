@@ -1,0 +1,16 @@
+[
+ {
+  "first": "Reli=",
+  "second": "Reli",
+  "correct": "Reli=",
+  "verdict": "first",
+  "note": "Double stroke at the line end."
+ },
+ {
+  "first": "en=",
+  "second": "en",
+  "correct": "en=",
+  "verdict": "first",
+  "note": "Double stroke at the line end."
+ }
+]

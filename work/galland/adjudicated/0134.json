@@ -1,0 +1,57 @@
+[
+ {
+  "first": "quelqu vne",
+  "second": "quelque",
+  "correct": "quelqu~~'vne~~ ~~des~~",
+  "verdict": "neither",
+  "note": "both \"vne\" and \"des\" are scribbled out after \"quelqu\"; no plural s visible"
+ },
+ {
+  "first": "ouurage",
+  "second": "ouvrage",
+  "correct": "ouvrage",
+  "verdict": "second",
+  "note": "later hand"
+ },
+ {
+  "first": "",
+  "second": "Et",
+  "correct": "est",
+  "verdict": "neither",
+  "note": "the word above the struck line end is \"est\" (e + st ligature), not struck"
+ },
+ {
+  "first": "nouuelles preuues",
+  "second": "nouvelles preuves",
+  "correct": "nouvelles preuves",
+  "verdict": "second",
+  "note": "later hand"
+ },
+ {
+  "first": "change",
+  "second": "change=",
+  "correct": "change=",
+  "verdict": "second"
+ },
+ {
+  "first": "d abbord à",
+  "second": "",
+  "correct": "d'abbord[?] à",
+  "verdict": "first",
+  "note": "the word above \"abbregé\" reads d'abbord with some doubt; a small \"a\" follows a caret-like mark"
+ },
+ {
+  "first": "escriture",
+  "second": "ecriture",
+  "correct": "ecriture",
+  "verdict": "second",
+  "note": "no long s"
+ },
+ {
+  "first": "ces Ouurages",
+  "second": "cet Ouvrage",
+  "correct": "cet Ouvrage",
+  "verdict": "second",
+  "note": "third letter crossed like the t of \"cet ouvrage est\" above; singular"
+ }
+]

@@ -1,0 +1,57 @@
+[
+  {
+    "first": "Jupiter",
+    "second": "Iupiter",
+    "correct": "Iupiter",
+    "verdict": "second",
+    "note": "The capital stands on the line, the same form as in 'Iouis'."
+  },
+  {
+    "first": "suiuant",
+    "second": "suivant",
+    "correct": "suivant",
+    "verdict": "second",
+    "note": "Later hand; v."
+  },
+  {
+    "first": "",
+    "second": "besoin",
+    "correct": "besoin",
+    "verdict": "second",
+    "note": "'besoin' is not struck."
+  },
+  {
+    "first": "Cephalonie",
+    "second": "Cephalonie=",
+    "correct": "Cephalonie=",
+    "verdict": "second",
+    "note": "A '=' follows the word in the interlinear insertion."
+  },
+  {
+    "first": "si",
+    "second": "",
+    "correct": "~~si~~",
+    "verdict": "second",
+    "note": "A cross-stroke runs through 'si'."
+  },
+  {
+    "first": "J",
+    "second": "I",
+    "correct": "I",
+    "verdict": "second",
+    "note": "Same capital form as 'Iupiter', not descending."
+  },
+  {
+    "first": "ce l",
+    "second": "",
+    "correct": "~~ce qui~~ ^espace qui^",
+    "verdict": "second",
+    "note": "The strike runs through 'ce' as well as 'qui'; the unstruck insertion begins 'espace', no 'l''."
+  },
+  {
+    "first": "de l excellent",
+    "second": "dexcellent",
+    "correct": "dexcellent",
+    "verdict": "second"
+  }
+]

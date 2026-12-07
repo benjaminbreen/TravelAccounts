@@ -1,0 +1,16 @@
+[
+ {
+  "first": "milles",
+  "second": "mille",
+  "correct": "mille~~s~~",
+  "verdict": "neither",
+  "note": "final s cancelled by a vertical stroke"
+ },
+ {
+  "first": "milles",
+  "second": "mille",
+  "correct": "mille~~s~~",
+  "verdict": "neither",
+  "note": "final s cancelled by a crossing stroke"
+ }
+]

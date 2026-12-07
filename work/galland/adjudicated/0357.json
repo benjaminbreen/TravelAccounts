@@ -1,0 +1,30 @@
+[
+  {
+    "first": "Lapedes",
+    "second": "Alapedes",
+    "correct": "Alapedes",
+    "verdict": "second",
+    "note": "Two tall strokes before apedes; the first is a capital of unusual form."
+  },
+  {
+    "first": "lima",
+    "second": "limac",
+    "correct": "limaç~~es~~^ons^",
+    "verdict": "neither",
+    "note": "The c stands, with a cedilla written under it; only es is struck."
+  },
+  {
+    "first": "lima",
+    "second": "limac",
+    "correct": "limaç~~es~~^ons^",
+    "verdict": "neither",
+    "note": "The c stands, with a cedilla written under it; only es is struck."
+  },
+  {
+    "first": "Isle",
+    "second": "Jsle",
+    "correct": "Isle",
+    "verdict": "equivalent",
+    "note": "Convention only: this hand has one capital form for I and J; the first reading's I is kept."
+  }
+]

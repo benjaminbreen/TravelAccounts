@@ -1,0 +1,16 @@
+[
+ {
+  "first": "les",
+  "second": "des",
+  "correct": "des[?]",
+  "verdict": "second",
+  "note": "first letter has a bowl to the left of its stem; heavily inked, perhaps altered"
+ },
+ {
+  "first": "Iustiniani",
+  "second": "Justiniani",
+  "correct": "Iustiniani",
+  "verdict": "equivalent",
+  "note": "capital I/J: this hand has one form for both (the same letter opens 'Italien' and 'Il'); a convention, not a misreading"
+ }
+]

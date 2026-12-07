@@ -1,0 +1,28 @@
+[
+ {
+  "first": "reuient",
+  "second": "revient",
+  "correct": "revient",
+  "verdict": "second",
+  "note": "later hand, pointed v"
+ },
+ {
+  "first": "Candia",
+  "second": "Candie",
+  "correct": "Candie",
+  "verdict": "second",
+  "note": "final letter is an e followed by the stop"
+ },
+ {
+  "first": "une",
+  "second": "vne",
+  "correct": "vne",
+  "verdict": "second"
+ },
+ {
+  "first": "une",
+  "second": "vne",
+  "correct": "vne",
+  "verdict": "second"
+ }
+]

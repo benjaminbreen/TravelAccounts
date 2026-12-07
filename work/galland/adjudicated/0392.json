@@ -1,0 +1,16 @@
+[
+  {
+    "first": "Aspongla",
+    "second": "Aspougla",
+    "correct": "Aspougla[?]",
+    "verdict": "second",
+    "note": "The letter after o is open at the top like the u of delus beside it; n cannot be wholly excluded."
+  },
+  {
+    "first": "Ampeliotti",
+    "second": "Ampeliotis",
+    "correct": "Ampeliotti",
+    "verdict": "first",
+    "note": "Two crossed stems, then a dotted i and a comma; no s."
+  }
+]

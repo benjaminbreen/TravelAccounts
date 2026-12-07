@@ -1,0 +1,15 @@
+[
+  {
+    "first": "S",
+    "second": "sa",
+    "correct": "sa",
+    "verdict": "second",
+    "note": "Written out 'sa H.'"
+  },
+  {
+    "first": "fust",
+    "second": "fut",
+    "correct": "fut",
+    "verdict": "second"
+  }
+]

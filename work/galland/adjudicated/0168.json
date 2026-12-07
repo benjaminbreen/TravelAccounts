@@ -1,0 +1,49 @@
+[
+  {
+    "first": "fromages cuits",
+    "second": "fromage cuit",
+    "correct": "fromage~~s~~ cuit~~s~~",
+    "verdict": "second",
+    "note": "Both final s are crossed out with a small x."
+  },
+  {
+    "first": "estoit ent",
+    "second": "estoi t",
+    "correct": "estoi~~^en^~~t",
+    "verdict": "second",
+    "note": "A tiny 'en' above the line, crossed out like the two s; final state 'estoit'."
+  },
+  {
+    "first": "qu",
+    "second": "que l",
+    "correct": "qu'on",
+    "verdict": "first"
+  },
+  {
+    "first": "auidité",
+    "second": "avidité",
+    "correct": "L'avidité",
+    "verdict": "second",
+    "note": "Insertion in the smaller hand, clear v."
+  },
+  {
+    "first": "estoient",
+    "second": "etoient",
+    "correct": "etoient",
+    "verdict": "second",
+    "note": "No s in the insertion."
+  },
+  {
+    "first": "huict",
+    "second": "huit",
+    "correct": "huict",
+    "verdict": "first"
+  },
+  {
+    "first": "concussions",
+    "second": "concusions",
+    "correct": "concusions",
+    "verdict": "second",
+    "note": "One long s only."
+  }
+]

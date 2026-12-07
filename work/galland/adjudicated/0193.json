@@ -1,0 +1,37 @@
+[
+ {
+  "first": "asseurer",
+  "second": "assurer",
+  "correct": "assurer",
+  "verdict": "second",
+  "note": "long ss followed by urer; no e"
+ },
+ {
+  "first": "",
+  "second": "comme",
+  "correct": "comme",
+  "verdict": "second",
+  "note": "the insertion stands above les, before Histoires"
+ },
+ {
+  "first": "comme",
+  "second": "",
+  "correct": "",
+  "verdict": "second",
+  "note": "same insertion; see previous record"
+ },
+ {
+  "first": "temoin",
+  "second": "tesmoin",
+  "correct": "tesmoin",
+  "verdict": "second",
+  "note": "s present"
+ },
+ {
+  "first": "accidens",
+  "second": "accidents",
+  "correct": "accidens",
+  "verdict": "first",
+  "note": "no t ascender before the final s"
+ }
+]

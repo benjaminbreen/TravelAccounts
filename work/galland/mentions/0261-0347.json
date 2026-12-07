@@ -1,0 +1,2548 @@
+[
+ {
+  "type": "person",
+  "key": "la-chambre",
+  "forms": [
+   "vostre celebre Academie"
+  ],
+  "leaves": [
+   301
+  ],
+  "what": "The addressee, not named in these leaves. Galland asks him, as one who helps settle the rulings of the Académie, whether 'Chiot' and like words may be used in French (300-301)."
+ },
+ {
+  "type": "person",
+  "key": "rendi",
+  "forms": [
+   "Rendi"
+  ],
+  "leaves": [
+   261,
+   264,
+   266
+  ],
+  "what": "French vice-consul at Chio, chosen and named by the consul at Smyrne; takes Galland to Neamoni with a friend who knows the abbot (261); with him in the church (264); believed there were more manuscripts in the tower (266). The name is marked doubtful at 261."
+ },
+ {
+  "type": "person",
+  "key": "pere-basile-capucin",
+  "forms": [
+   "Pere Basile",
+   "Pere Superieur",
+   "P[ere]. Superieure"
+  ],
+  "leaves": [
+   261,
+   285
+  ],
+  "what": "Superior of the French Capuchins at Chio, from Noyon; lodges Galland in the convent (261); preaches twice in vulgar Greek at the processions for rain (285); his sermons are unpolished but moving (285-286)."
+ },
+ {
+  "type": "person",
+  "key": "nointel",
+  "forms": [
+   "Nointel"
+  ],
+  "leaves": [
+   262,
+   277,
+   286,
+   327
+  ],
+  "what": "French ambassador before Guilleragues. Had a copy made of the golden bulls of Neamoni on his way to Hierusalem, Galland with him (262); let into the castle of Chio in 1675 to shelter him from soldiers of the Tripoli corsairs (277); heard Father Lumaca preach at Naxie (286); obtained the attestations of the Greek patriarchs, metropolitans and monasteries on the Eucharist (327)."
+ },
+ {
+  "type": "person",
+  "key": "empress-irene",
+  "forms": [
+   "Irene"
+  ],
+  "leaves": [
+   262
+  ],
+  "what": "Empress, to whom the foundation of Neamoni is attributed; called mother of Constantin (262)."
+ },
+ {
+  "type": "person",
+  "key": "constantine-vi",
+  "forms": [
+   "Constantin"
+  ],
+  "leaves": [
+   262
+  ],
+  "what": "Emperor, son of Irene; Galland calls him 'fils de Léon Copronyme' (262)."
+ },
+ {
+  "type": "person",
+  "key": "leo-copronymus",
+  "forms": [
+   "Léon Copronyme"
+  ],
+  "leaves": [
+   262
+  ],
+  "what": "Named as father of the Constantin whose mother was Irene (262). Copronymus was the surname of Constantine V, father of Leo IV; the phrase runs the two together."
+ },
+ {
+  "type": "person",
+  "key": "john-chrysostom",
+  "forms": [
+   "saint Chrysostome"
+  ],
+  "leaves": [
+   265
+  ],
+  "what": "Homilies among the Greek manuscripts in the church of Neamoni (265)."
+ },
+ {
+  "type": "person",
+  "key": "basil-of-caesarea",
+  "forms": [
+   "S[ain]t. Basile"
+  ],
+  "leaves": [
+   265,
+   266
+  ],
+  "what": "Homilies among the manuscripts at Neamoni (265, where the name is divided 'saint / Basile'); his canonical letters in the volume of councils in the abbot's room (266)."
+ },
+ {
+  "type": "person",
+  "key": "ephrem",
+  "forms": [
+   "sainct Ephrem",
+   "saint Ephrem"
+  ],
+  "leaves": [
+   265,
+   272
+  ],
+  "what": "Homilies at Neamoni (265); a volume of his works without beginning or end shown at the monastery of saint Minas (272)."
+ },
+ {
+  "type": "person",
+  "key": "gregory-of-nyssa",
+  "forms": [
+   "goire de Nysse"
+  ],
+  "leaves": [
+   265
+  ],
+  "what": "Homilies at Neamoni (265). The name is divided 'S. Gre- / goire de Nysse'."
+ },
+ {
+  "type": "person",
+  "key": "andrew-of-crete",
+  "forms": [
+   "André de Crete"
+  ],
+  "leaves": [
+   265
+  ],
+  "what": "Homilies at Neamoni (265)."
+ },
+ {
+  "type": "person",
+  "key": "germanus-of-constantinople",
+  "forms": [
+   "S[ain]t. Germain"
+  ],
+  "leaves": [
+   265
+  ],
+  "what": "Patriarch of Constantinople; homilies at Neamoni (265)."
+ },
+ {
+  "type": "person",
+  "key": "john-the-faster",
+  "forms": [
+   "saint Jean le Jeusneur"
+  ],
+  "leaves": [
+   265
+  ],
+  "what": "Patriarch of Constantinople; homilies at Neamoni (265)."
+ },
+ {
+  "type": "person",
+  "key": "peter-of-alexandria",
+  "forms": [
+   "Pierre"
+  ],
+  "leaves": [
+   266
+  ],
+  "what": "Patriarch of Alexandria; canonical letters in the volume of councils at Neamoni (266)."
+ },
+ {
+  "type": "person",
+  "key": "dionysius-of-alexandria",
+  "forms": [
+   "Denis"
+  ],
+  "leaves": [
+   266
+  ],
+  "what": "Patriarch of Alexandria; canonical letters in the volume of councils at Neamoni (266)."
+ },
+ {
+  "type": "person",
+  "key": "theophilus-of-alexandria",
+  "forms": [
+   "Theophile"
+  ],
+  "leaves": [
+   266
+  ],
+  "what": "Patriarch of Alexandria; canonical letters in the volume of councils at Neamoni (266)."
+ },
+ {
+  "type": "person",
+  "key": "justinian",
+  "forms": [
+   "Justinien"
+  ],
+  "leaves": [
+   266
+  ],
+  "what": "Emperor; his Novels in the volume of councils at Neamoni (266)."
+ },
+ {
+  "type": "person",
+  "key": "heraclius",
+  "forms": [
+   "raclius"
+  ],
+  "leaves": [
+   266
+  ],
+  "what": "Emperor; his Novels in the volume of councils at Neamoni (266). The name is divided 'He- / raclius'."
+ },
+ {
+  "type": "person",
+  "key": "epiphanius",
+  "forms": [
+   "saint Epiphane"
+  ],
+  "leaves": [
+   266
+  ],
+  "what": "His treatise on heresies stands at the end of the volume of councils at Neamoni (266)."
+ },
+ {
+  "type": "person",
+  "key": "john-climacus",
+  "forms": [
+   "saint Jean Clima"
+  ],
+  "leaves": [
+   266
+  ],
+  "what": "A well-written manuscript of him at Neamoni (266). The name is divided 'Clima- / que'."
+ },
+ {
+  "type": "person",
+  "key": "pope",
+  "forms": [
+   "Pape",
+   "Sa Sainteté"
+  ],
+  "leaves": [
+   280,
+   290,
+   331
+  ],
+  "what": "The Latins of Chio recognise his authority and he names their bishop (280, 290); 'Grecs latinisés' properly means Greeks who go to Rome to recognise him (331)."
+ },
+ {
+  "type": "person",
+  "key": "lumaca",
+  "forms": [
+   "Pere Lumaca"
+  ],
+  "leaves": [
+   285,
+   286
+  ],
+  "what": "Jesuit of Chio; preaches in vulgar Greek at the processions for rain (285); Galland had heard him preach in Italian at Naxie before Nointel; learned, obliging, good company (286). The name is marked doubtful both times."
+ },
+ {
+  "type": "person",
+  "key": "isidore-of-chios",
+  "forms": [
+   "S[ain]t. Isidore"
+  ],
+  "leaves": [
+   287
+  ],
+  "what": "Patron of the town of Chio, where the place of his martyrdom is shown; rain fell on his feast, eight days after the processions (287)."
+ },
+ {
+  "type": "person",
+  "key": "numerian",
+  "forms": [
+   "Numérien"
+  ],
+  "leaves": [
+   287
+  ],
+  "what": "Emperor under whom saint Isidore was martyred, according to the Roman Martyrology (287)."
+ },
+ {
+  "type": "person",
+  "key": "martyrologe-romain",
+  "forms": [
+   "Martyrologe Romain"
+  ],
+  "leaves": [
+   287
+  ],
+  "what": "Book cited for the date of saint Isidore's martyrdom (287)."
+ },
+ {
+  "type": "person",
+  "key": "ballarini",
+  "forms": [
+   "Ballarini"
+  ],
+  "leaves": [
+   288,
+   289
+  ],
+  "what": "Venetian ambassador at the Porte during the siege of Candie; had the order revoked that put the Latin bishop of Chio under the Greek metropolitan (289; the affair begins at 288)."
+ },
+ {
+  "type": "person",
+  "key": "vincenzo-giustiniani",
+  "forms": [
+   "Vincenzo Jus",
+   "Vincenzo"
+  ],
+  "leaves": [
+   297,
+   298,
+   301
+  ],
+  "what": "Author of a manuscript history of Chio in Italian, seen by Galland; lived over a hundred years before and was employed in France under Charles 9e (297-298). Galland thinks the Histoire de Chio printed in France in quarto was made from it; it blames the Justiniani for withholding the tribute (298). Cited on the corruption of Chio into Scio (301). Written 'Vincenzo Jus= / tiniani' (297) and 'Vincenzo[?] Iustiniani' (301)."
+ },
+ {
+  "type": "person",
+  "key": "charles-ix",
+  "forms": [
+   "Charles 9e"
+  ],
+  "leaves": [
+   298
+  ],
+  "what": "King of France in whose time Vincenzo Justiniani had employment in France (298)."
+ },
+ {
+  "type": "person",
+  "key": "piali-pasha",
+  "forms": [
+   "Piali Bacha"
+  ],
+  "leaves": [
+   299
+  ],
+  "what": "Commander of the galley fleet; surprised and took the town of Chio in 1566 (299)."
+ },
+ {
+  "type": "person",
+  "key": "suleiman-i",
+  "forms": [
+   "Sultan Soliman",
+   "grand Soliman"
+  ],
+  "leaves": [
+   299,
+   320
+  ],
+  "what": "Sultan under whom Chio was taken in 1566 (299); father of Sultan Selim (320)."
+ },
+ {
+  "type": "person",
+  "key": "selim-ii",
+  "forms": [
+   "Sultan Selim"
+  ],
+  "leaves": [
+   320
+  ],
+  "what": "Sultan, son of Soliman and predecessor of Murad (320)."
+ },
+ {
+  "type": "person",
+  "key": "murad-iii",
+  "forms": [
+   "Murad"
+  ],
+  "leaves": [
+   320
+  ],
+  "what": "Sultan, successor of Selim; the universal history in vulgar Greek that Galland bought runs to his time (320)."
+ },
+ {
+  "type": "person",
+  "key": "homer",
+  "forms": [
+   "Homere"
+  ],
+  "leaves": [
+   307,
+   319
+  ],
+  "what": "Said by authors to have worked on his poems at Volisso (307). Galland buys at Chio a folio Iliad on paper finished in 1486, with an interlinear gloss in ancient Greek in red; regrets not finding a matching Odyssey (319)."
+ },
+ {
+  "type": "person",
+  "key": "isis",
+  "forms": [
+   "Isis"
+  ],
+  "leaves": [
+   312
+  ],
+  "what": "Deity named with Serapis and Harpocrates in a Greek inscription on a small column in the Capuchins' garden at Chio, a vow for a whole family (312)."
+ },
+ {
+  "type": "person",
+  "key": "serapis",
+  "forms": [
+   "Sera"
+  ],
+  "leaves": [
+   312
+  ],
+  "what": "Deity named in the same inscription (312). The name is divided 'Sera / pis'."
+ },
+ {
+  "type": "person",
+  "key": "harpocrates",
+  "forms": [
+   "Harpocrates"
+  ],
+  "leaves": [
+   312
+  ],
+  "what": "Deity named in the same inscription (312)."
+ },
+ {
+  "type": "person",
+  "key": "lucius-verus",
+  "forms": [
+   "Lucius Verus"
+  ],
+  "leaves": [
+   312
+  ],
+  "what": "Emperor, colleague of Marc Aurele; honoured in an inscription in the wall of a private house at Chio (312)."
+ },
+ {
+  "type": "person",
+  "key": "marcus-aurelius",
+  "forms": [
+   "Marc Aurele"
+  ],
+  "leaves": [
+   312
+  ],
+  "what": "Emperor with whom Lucius Verus shared the empire (312)."
+ },
+ {
+  "type": "person",
+  "key": "pompeius-latrius",
+  "forms": [
+   "Pompeius",
+   "Latrius"
+  ],
+  "leaves": [
+   312
+  ],
+  "what": "Had the inscription to Lucius Verus set up for the people of Chio; styled 'protos strategos' (312). The name is divided over two lines."
+ },
+ {
+  "type": "person",
+  "key": "herod-the-great",
+  "forms": [
+   "Grand Herode"
+  ],
+  "leaves": [
+   313
+  ],
+  "what": "Paid for the repair of the harbour of Chio when he passed, Galland thinks on his return from Rome (313)."
+ },
+ {
+  "type": "person",
+  "key": "john-of-damascus",
+  "forms": [
+   "Damascene"
+  ],
+  "leaves": [
+   320,
+   321
+  ],
+  "what": "Hymns of his are commented in the third manuscript bought at Chio (320-321). The name is divided 'Saint Jean / Damascene' across the two leaves."
+ },
+ {
+  "type": "person",
+  "key": "cosmas-the-melodist",
+  "forms": [
+   "Cosmas"
+  ],
+  "leaves": [
+   321,
+   325
+  ],
+  "what": "Monk; hymns of his commented in the same manuscript (321); a hymn of his for Maundy Thursday and its commentary affirm transubstantiation (325)."
+ },
+ {
+  "type": "person",
+  "key": "theophanes",
+  "forms": [
+   "Theophanes"
+  ],
+  "leaves": [
+   321
+  ],
+  "what": "Hymns of his commented in the same manuscript (321)."
+ },
+ {
+  "type": "person",
+  "key": "john-the-monk",
+  "forms": [
+   "moine nommé Jean"
+  ],
+  "leaves": [
+   324
+  ],
+  "what": "Author of a hymn in praise of the Holy Spirit in the same manuscript, holding the Greek doctrine of the procession (324)."
+ },
+ {
+  "type": "person",
+  "key": "arnauld",
+  "forms": [
+   "Arnaud"
+  ],
+  "leaves": [
+   321
+  ],
+  "what": "His dispute with the minister Claude over transubstantiation; the profession of faith in Galland's manuscript bears on it (321)."
+ },
+ {
+  "type": "person",
+  "key": "claude",
+  "forms": [
+   "Claude"
+  ],
+  "leaves": [
+   321
+  ],
+  "what": "Protestant minister, opponent of Arnaud; had attributed to the Greek Church a denial of transubstantiation (321)."
+ },
+ {
+  "type": "person",
+  "key": "colbert",
+  "forms": [
+   "Colbert"
+  ],
+  "leaves": [
+   325
+  ],
+  "what": "The manuscript with the profession of faith is intended for his library (325)."
+ },
+ {
+  "type": "person",
+  "key": "cyril-lucaris",
+  "forms": [
+   "Cyrille Lucar"
+  ],
+  "leaves": [
+   331,
+   332
+  ],
+  "what": "Patriarch in whose time some Greeks were taken in by the articles of Calvin's profession of faith, which a Dutch minister tried to have the Greek Church approve (331-332)."
+ },
+ {
+  "type": "person",
+  "key": "calvin",
+  "forms": [
+   "Caluin"
+  ],
+  "leaves": [
+   331
+  ],
+  "what": "His profession of faith, pressed on the Greek Church in the time of Cyrille Lucar (331)."
+ },
+ {
+  "type": "person",
+  "key": "leon-hagiographer",
+  "forms": [
+   "Leon"
+  ],
+  "leaves": [
+   332
+  ],
+  "what": "Author of Lives of the Saints, much esteemed among the Greeks; Galland buys the first part at Smyrne (332)."
+ },
+ {
+  "type": "person",
+  "key": "grand-seigneur",
+  "forms": [
+   "Grand Seigneur",
+   "Gr[and]. Seigneur",
+   "Grand Seig[neu]r."
+  ],
+  "leaves": [
+   282,
+   288,
+   293,
+   298,
+   316,
+   330,
+   333
+  ],
+  "what": "The sultan, not named. Privileges of the Christians of Chio in his empire (282); at war with Venice over Candie (288); taxes (293); Chio made subject to him (298); Greeks under his rule (330); his galleys in the port of Chio (316); the Dutch resident's secretary counted his subject (333)."
+ },
+ {
+  "type": "person",
+  "key": "grand-vizir",
+  "forms": [
+   "Grand Vizir",
+   "Vizir",
+   "vizir"
+  ],
+  "leaves": [
+   333,
+   334,
+   335,
+   336
+  ],
+  "what": "Not named. Has the secretary of the Dutch resident bastinadoed (333); keeps the English capitulations to strike out an article, and returns them unchanged only for thirty thousand écus (334-336)."
+ },
+ {
+  "type": "person",
+  "key": "secretary-of-dutch-resident",
+  "forms": [
+   "Secretaire du Resident"
+  ],
+  "leaves": [
+   333
+  ],
+  "what": "Not named. Given eighty blows on the soles of the feet by order of the Grand Vizir for speaking too freely when summoned by a Greek; treated as a subject because married at Constantinople (333)."
+ },
+ {
+  "type": "person",
+  "key": "english-ambassador",
+  "forms": [
+   "bassadeur d'Angleterre"
+  ],
+  "leaves": [
+   334,
+   335
+  ],
+  "what": "Not named. Presents the capitulations to the Grand Vizir, who keeps them (334-335). Written 'l'Am / bassadeur'."
+ },
+ {
+  "type": "place",
+  "key": "chios",
+  "forms": [
+   "Chio",
+   "chio",
+   "Scio"
+  ],
+  "leaves": [
+   269,
+   274,
+   276,
+   280,
+   282,
+   292,
+   294,
+   295,
+   296,
+   298,
+   299,
+   301,
+   302,
+   306,
+   309,
+   310,
+   315,
+   317,
+   318,
+   340
+  ],
+  "what": "Island and town. Galland lands on 2 May 1680 and leaves on 16 May (261, 318-319). Monasteries, the Campo, castle and town, population, Latin and Greek churches, processions for rain, government, customs and mastic revenue, dress, products, antiquities, harbour, climate (261-318). 'Scio' is the Genoese spelling, with c as in Italian (301). Passed again as the place he had touched on the way out (340)."
+ },
+ {
+  "type": "place",
+  "key": "nea-moni",
+  "forms": [
+   "Neamoni"
+  ],
+  "leaves": [
+   261,
+   262,
+   263,
+   264,
+   265,
+   266,
+   267,
+   268,
+   269,
+   270,
+   273,
+   274
+  ],
+  "what": "Monastery in the mountains five miles from the town of Chio, visited 6 May: church, manuscripts, the closed tower, two hundred monks, lands, cistern and fountain (261-270). Less easy to buy from than saint Minas (273); seen from there (274)."
+ },
+ {
+  "type": "place",
+  "key": "agios-minas-chios",
+  "forms": [
+   "Minas"
+  ],
+  "leaves": [
+   270,
+   271,
+   272,
+   273,
+   274
+  ],
+  "what": "Monastery of saint Minas on a small hill near the sea, Chio; painted church, common paper manuscripts, about eighty monks, wide view (270-274). The name is divided 'saint / Minas' over 270-271."
+ },
+ {
+  "type": "place",
+  "key": "campo-chios",
+  "forms": [
+   "Campo"
+  ],
+  "leaves": [
+   274,
+   275
+  ],
+  "what": "Plain about five miles long between the monastery of saint Minas and the town of Chio, full of towers with walled gardens (274-275)."
+ },
+ {
+  "type": "place",
+  "key": "smyrna",
+  "forms": [
+   "Smyrne"
+  ],
+  "leaves": [
+   261,
+   295,
+   296,
+   299,
+   319,
+   332,
+   336,
+   345
+  ],
+  "what": "Its consul names the vice-consul at Chio (261); customs of Chio formerly joined to its customs (295); has the trade Chio once had (296); French there (299); Galland returns 17 May and buys manuscripts (319, 332); leaves for Metelin 12 June (336); the young Greek had never left it (345)."
+ },
+ {
+  "type": "place",
+  "key": "smyrna-castles",
+  "forms": [
+   "chasteaux"
+  ],
+  "leaves": [
+   338
+  ],
+  "what": "The castles in the gulf of Smyrne; the boat anchors six miles beyond them the first night (338)."
+ },
+ {
+  "type": "place",
+  "key": "constantinople",
+  "forms": [
+   "Constantinople"
+  ],
+  "leaves": [
+   265,
+   271,
+   288,
+   299,
+   320,
+   326,
+   328,
+   331,
+   333
+  ],
+  "what": "Patriarchs (265, 288, 320, 328); council (265); figs of Chio sent there (271); French there (299); Greeks and Christian envoys there (326-327, 331); news from there of the Grand Vizir's acts (333)."
+ },
+ {
+  "type": "place",
+  "key": "porte",
+  "forms": [
+   "Porte"
+  ],
+  "leaves": [
+   288,
+   298,
+   334
+  ],
+  "what": "The Ottoman court: the Greek metropolitan's suit there and the Venetian ambassador (288); tribute of Chio owed to it (298); English capitulations with it (334)."
+ },
+ {
+  "type": "place",
+  "key": "france",
+  "forms": [
+   "France"
+  ],
+  "leaves": [
+   262,
+   291,
+   294,
+   298
+  ],
+  "what": "Copy of the bulls of Neamoni taken there (262); plan to bring in the silk girdle manufacture (291-292); weight of the oque in French pounds (294); Vincenzo Justiniani employed there, Histoire de Chio printed there (298)."
+ },
+ {
+  "type": "place",
+  "key": "paris",
+  "forms": [
+   "Paris"
+  ],
+  "leaves": [
+   271
+  ],
+  "what": "Rosemary grown around it is lower than that of Chio (271)."
+ },
+ {
+  "type": "place",
+  "key": "toulon",
+  "forms": [
+   "Toulon"
+  ],
+  "leaves": [
+   276
+  ],
+  "what": "The castle of Chio is about as large as the town without the port (276)."
+ },
+ {
+  "type": "place",
+  "key": "noyon",
+  "forms": [
+   "Noyon"
+  ],
+  "leaves": [
+   285
+  ],
+  "what": "Home of Father Basile the Capuchin (285)."
+ },
+ {
+  "type": "place",
+  "key": "jerusalem",
+  "forms": [
+   "Hierusalem"
+  ],
+  "leaves": [
+   262,
+   277,
+   328
+  ],
+  "what": "Nointel's journey there, Galland with him (262, 277); patriarchate (328)."
+ },
+ {
+  "type": "place",
+  "key": "muscovy",
+  "forms": [
+   "Moscouie"
+  ],
+  "leaves": [
+   264,
+   328
+  ],
+  "what": "A silver-gilt censer at Neamoni was made there (264); depends on the patriarch of Constantinople (328)."
+ },
+ {
+  "type": "place",
+  "key": "nicaea",
+  "forms": [
+   "Nicée"
+  ],
+  "leaves": [
+   265
+  ],
+  "what": "Named as the seat of a council whose canons are in a volume in the abbot's room at Neamoni (265)."
+ },
+ {
+  "type": "place",
+  "key": "ancyra",
+  "forms": [
+   "Ancyre"
+  ],
+  "leaves": [
+   265
+  ],
+  "what": "Named as the seat of a council whose canons are in a volume in the abbot's room at Neamoni (265)."
+ },
+ {
+  "type": "place",
+  "key": "neocaesarea",
+  "forms": [
+   "NeoCesarée"
+  ],
+  "leaves": [
+   265
+  ],
+  "what": "Named as the seat of a council whose canons are in a volume in the abbot's room at Neamoni (265)."
+ },
+ {
+  "type": "place",
+  "key": "sardica",
+  "forms": [
+   "Sardis"
+  ],
+  "leaves": [
+   265
+  ],
+  "what": "Named as the seat of a council whose canons are in a volume in the abbot's room at Neamoni (265). Galland writes Sardis for the council usually called of Sardica."
+ },
+ {
+  "type": "place",
+  "key": "gangra",
+  "forms": [
+   "Gangre"
+  ],
+  "leaves": [
+   265
+  ],
+  "what": "Named as the seat of a council whose canons are in a volume in the abbot's room at Neamoni (265)."
+ },
+ {
+  "type": "place",
+  "key": "laodicea",
+  "forms": [
+   "Laodicée"
+  ],
+  "leaves": [
+   265
+  ],
+  "what": "Named as the seat of a council whose canons are in a volume in the abbot's room at Neamoni (265). Written 'Laodicée de / Phrygie'."
+ },
+ {
+  "type": "place",
+  "key": "ephesus",
+  "forms": [
+   "Ephese"
+  ],
+  "leaves": [
+   265
+  ],
+  "what": "Named as the seat of a council whose canons are in a volume in the abbot's room at Neamoni (265)."
+ },
+ {
+  "type": "place",
+  "key": "chalcedon",
+  "forms": [
+   "Chalcedoine"
+  ],
+  "leaves": [
+   265
+  ],
+  "what": "Named as the seat of a council whose canons are in a volume in the abbot's room at Neamoni (265)."
+ },
+ {
+  "type": "place",
+  "key": "antioch",
+  "forms": [
+   "Antioche"
+  ],
+  "leaves": [
+   265,
+   328
+  ],
+  "what": "Council in the Neamoni volume (265); patriarchate (328)."
+ },
+ {
+  "type": "place",
+  "key": "alexandria",
+  "forms": [
+   "Alexandrie"
+  ],
+  "leaves": [
+   266,
+   317,
+   328
+  ],
+  "what": "Patriarchs (266, 328); ships from there bring plague to Chio (317)."
+ },
+ {
+  "type": "place",
+  "key": "samos",
+  "forms": [
+   "Samos"
+  ],
+  "leaves": [
+   274
+  ],
+  "what": "Seen from the monastery of saint Minas (274)."
+ },
+ {
+  "type": "place",
+  "key": "ikaria",
+  "forms": [
+   "Nica="
+  ],
+  "leaves": [
+   274
+  ],
+  "what": "Seen from the monastery of saint Minas (274). Written 'Nica= / =rie'."
+ },
+ {
+  "type": "place",
+  "key": "ionia",
+  "forms": [
+   "Ionie",
+   "Ioniens"
+  ],
+  "leaves": [
+   274,
+   311
+  ],
+  "what": "Mountains of Ionie or Anatolie seen across the channel from Chio (274); the Ioniens counted Chio among their chief towns (311)."
+ },
+ {
+  "type": "place",
+  "key": "anatolia",
+  "forms": [
+   "Anatolie"
+  ],
+  "leaves": [
+   274
+  ],
+  "what": "Alternative name given for the mainland opposite Chio (274)."
+ },
+ {
+  "type": "place",
+  "key": "asia",
+  "forms": [
+   "Asie"
+  ],
+  "leaves": [
+   296,
+   309
+  ],
+  "what": "Goods once came to Chio from parts of it (296); wheat brought from it (309)."
+ },
+ {
+  "type": "place",
+  "key": "tripoli",
+  "forms": [
+   "Tripoli"
+  ],
+  "leaves": [
+   277,
+   316
+  ],
+  "what": "Soldiers of its corsairs raised a tumult against Nointel at Chio in 1675 (277); its ships call at Chio and the soldiers trouble the town (316, divided 'Tri / poli')."
+ },
+ {
+  "type": "place",
+  "key": "algiers",
+  "forms": [
+   "Alger"
+  ],
+  "leaves": [
+   316
+  ],
+  "what": "Its ships call at Chio (316)."
+ },
+ {
+  "type": "place",
+  "key": "tunis",
+  "forms": [
+   "Tunis"
+  ],
+  "leaves": [
+   316
+  ],
+  "what": "Its ships call at Chio (316)."
+ },
+ {
+  "type": "place",
+  "key": "egypt",
+  "forms": [
+   "Egypte"
+  ],
+  "leaves": [
+   293,
+   316
+  ],
+  "what": "Chio merchants trade there (293); saiques and frigates on the Egypt run touch at Chio (316)."
+ },
+ {
+  "type": "place",
+  "key": "venice",
+  "forms": [
+   "Venise",
+   "Venize",
+   "Venitiens"
+  ],
+  "leaves": [
+   288,
+   293,
+   326,
+   330,
+   343
+  ],
+  "what": "Its ambassador at the Porte, the war of Candie (288); Chio merchants trade there (293); Greeks subject to it (326, 330); a case of two Venice bottles (343)."
+ },
+ {
+  "type": "place",
+  "key": "livorno",
+  "forms": [
+   "Ligourne"
+  ],
+  "leaves": [
+   293
+  ],
+  "what": "Chio merchants trade there (293)."
+ },
+ {
+  "type": "place",
+  "key": "genoa",
+  "forms": [
+   "Gennes",
+   "Genois"
+  ],
+  "leaves": [
+   293,
+   301
+  ],
+  "what": "Most rich Latins of Chio come from there (293); their Genoese forebears turned Chio into Scio (301)."
+ },
+ {
+  "type": "place",
+  "key": "candia",
+  "forms": [
+   "Candie"
+  ],
+  "leaves": [
+   288
+  ],
+  "what": "Besieged by the Grand Seigneur at the time of the metropolitan's suit (288)."
+ },
+ {
+  "type": "place",
+  "key": "rome",
+  "forms": [
+   "Rome"
+  ],
+  "leaves": [
+   290,
+   313,
+   331
+  ],
+  "what": "The Holy See (290); Herod's journey there (313); Greeks who go there to recognise the pope (331)."
+ },
+ {
+  "type": "place",
+  "key": "philadelphia",
+  "forms": [
+   "delphie"
+  ],
+  "leaves": [
+   290
+  ],
+  "what": "Titular see of the present Latin bishop of Chio while he was coadjutor (290). Written 'Phila / delphie'."
+ },
+ {
+  "type": "place",
+  "key": "naxos",
+  "forms": [
+   "Naxie"
+  ],
+  "leaves": [
+   286,
+   300
+  ],
+  "what": "Father Lumaca preached there in Italian before Nointel (286); its people called Naxiot (300)."
+ },
+ {
+  "type": "place",
+  "key": "cesme",
+  "forms": [
+   "Tchesmé",
+   "Perama"
+  ],
+  "leaves": [
+   296
+  ],
+  "what": "Village on the mainland opposite Chio, eighteen miles across, through which goods once passed to Chio; formerly Perama, 'passage', now Tchesmé in Turkish, 'fountain' (296)."
+ },
+ {
+  "type": "place",
+  "key": "patmos",
+  "forms": [
+   "tino"
+  ],
+  "leaves": [
+   300
+  ],
+  "what": "Patino; its people called Patimot or Patiniotis (300). Written 'Pa- / tino'."
+ },
+ {
+  "type": "place",
+  "key": "milos",
+  "forms": [
+   "Milo"
+  ],
+  "leaves": [
+   300
+  ],
+  "what": "Its people called Miliot (300)."
+ },
+ {
+  "type": "place",
+  "key": "tinos",
+  "forms": [
+   "Tino"
+  ],
+  "leaves": [
+   300
+  ],
+  "what": "Its people called Tiniot (300)."
+ },
+ {
+  "type": "place",
+  "key": "volissos",
+  "forms": [
+   "Volisso"
+  ],
+  "leaves": [
+   307,
+   308
+  ],
+  "what": "Old town in Chio where Homer is said to have worked; its women wear bow-shaped earrings and a shield-shaped buckle in memory of driving off corsairs (307-308)."
+ },
+ {
+  "type": "place",
+  "key": "mount-saint-elias-chios",
+  "forms": [
+   "Saint Elie"
+  ],
+  "leaves": [
+   309
+  ],
+  "what": "Highest mountain of Chio, in the north, named from a chapel on it (309)."
+ },
+ {
+  "type": "place",
+  "key": "kardamyla",
+  "forms": [
+   "Cardamyla"
+  ],
+  "leaves": [
+   311,
+   312
+  ],
+  "what": "Village in Chio; an hour from it is the remnant of an old building of large stones, thought a pagan temple (311-312)."
+ },
+ {
+  "type": "place",
+  "key": "archipelago",
+  "forms": [
+   "Archipel"
+  ],
+  "leaves": [
+   316,
+   318
+  ],
+  "what": "The Grand Seigneur's galleys going about it call at Chio (316); Chio its finest island (318)."
+ },
+ {
+  "type": "place",
+  "key": "sicily",
+  "forms": [
+   "Sicile"
+  ],
+  "leaves": [
+   326,
+   330
+  ],
+  "what": "Greeks there, subject to Spain (326, 330)."
+ },
+ {
+  "type": "place",
+  "key": "calabria",
+  "forms": [
+   "Calabre"
+  ],
+  "leaves": [
+   326,
+   330
+  ],
+  "what": "Greeks there, subject to Spain (326, 330)."
+ },
+ {
+  "type": "place",
+  "key": "spain",
+  "forms": [
+   "Espagne"
+  ],
+  "leaves": [
+   326
+  ],
+  "what": "Rules the Greeks of Sicile and Calabre (326)."
+ },
+ {
+  "type": "place",
+  "key": "mediterranean",
+  "forms": [
+   "Mer Mediterranée"
+  ],
+  "leaves": [
+   326
+  ],
+  "what": "Greeks of its sea towns counted as latinised (326)."
+ },
+ {
+  "type": "place",
+  "key": "greece",
+  "forms": [
+   "Grece"
+  ],
+  "leaves": [
+   331
+  ],
+  "what": "Students from Greece who go to Rome (331)."
+ },
+ {
+  "type": "place",
+  "key": "holland",
+  "forms": [
+   "Hollande"
+  ],
+  "leaves": [
+   332,
+   333
+  ],
+  "what": "A Dutch minister pressed Calvin's articles on the Greek Church (331-332); the secretary of its resident bastinadoed (333)."
+ },
+ {
+  "type": "place",
+  "key": "england",
+  "forms": [
+   "Angleterre",
+   "Anglois",
+   "Angloise"
+  ],
+  "leaves": [
+   334
+  ],
+  "what": "Its ambassador and the capitulations of the English nation (334)."
+ },
+ {
+  "type": "place",
+  "key": "mytilene",
+  "forms": [
+   "Metelin",
+   "Mételin"
+  ],
+  "leaves": [
+   336,
+   337,
+   342,
+   346
+  ],
+  "what": "Galland sets out for the island on 12 June for a journey of twenty-five days (336); a monk of Metelin takes him to his convent for manuscripts (337); a larger boat bound there (342, 346)."
+ },
+ {
+  "type": "place",
+  "key": "eglen-island",
+  "forms": [
+   "Eglen"
+  ],
+  "leaves": [
+   338,
+   339,
+   340,
+   342
+  ],
+  "what": "Island in the gulf of Smyrne, without water, inhabited only by rabbits; missed the first night (338), reached Thursday morning and left at two (339); opposite the port of Nerdeban (340, 342)."
+ },
+ {
+  "type": "place",
+  "key": "foca",
+  "forms": [
+   "Foggia"
+  ],
+  "leaves": [
+   339,
+   341
+  ],
+  "what": "The boat makes for a point below it (339) and for the small islands before it to water, but is driven back by the north wind (341)."
+ },
+ {
+  "type": "place",
+  "key": "karaburun",
+  "forms": [
+   "Kara bouroun"
+  ],
+  "leaves": [
+   342
+  ],
+  "what": "Cape; the port of Nerdeban lies on its side, opposite the Isle d'Eglen (342)."
+ },
+ {
+  "type": "place",
+  "key": "nerdeban",
+  "forms": [
+   "Nerdeban"
+  ],
+  "leaves": [
+   342,
+   343,
+   344,
+   345,
+   346,
+   347
+  ],
+  "what": "Small port named from a village a mile off behind a hill; the boat takes refuge there and is threatened by a man of Kara bouroun (342-347)."
+ },
+ {
+  "type": "people",
+  "key": "turks",
+  "forms": [
+   "Turcs",
+   "Turc"
+  ],
+  "leaves": [
+   275,
+   276,
+   277,
+   278,
+   279,
+   282,
+   287,
+   291,
+   294,
+   295,
+   311,
+   314,
+   320,
+   334,
+   337,
+   344,
+   345
+  ],
+  "what": "At Chio: live in the castle, a few quarters of the town, about twenty-five thousand (275-279); pray for rain and watch the Christian processions (282, 287); let the harbour silt up, build only from piety (314-316). A Turk farms the customs (295). Two young Turkish oboe players in the boat to Metelin help against the Karabourniote (337, 344-345)."
+ },
+ {
+  "type": "people",
+  "key": "greeks",
+  "forms": [
+   "Grecs",
+   "grecs",
+   "Grec",
+   "grec"
+  ],
+  "leaves": [
+   275,
+   277,
+   278,
+   279,
+   282,
+   288,
+   289,
+   290,
+   292,
+   294,
+   296,
+   300,
+   302,
+   323,
+   324,
+   325,
+   326,
+   328,
+   329,
+   330,
+   331,
+   332,
+   333,
+   336,
+   337,
+   344,
+   345,
+   346
+  ],
+  "what": "At Chio some sixty thousand; churches under a metropolitan; quarrel with the Latin bishop (275-290); six deputies (292); dress (302). Their belief in transubstantiation and the 'latinised Greeks' (323-332). A young Greek of Smyrne travels with Galland (336-346); a renegade Greek rescues them (346)."
+ },
+ {
+  "type": "people",
+  "key": "latins",
+  "forms": [
+   "Latins",
+   "latins",
+   "Latin"
+  ],
+  "leaves": [
+   275,
+   280,
+   282,
+   288,
+   289,
+   292,
+   301,
+   302,
+   306,
+   325,
+   326,
+   327,
+   328,
+   329,
+   330
+  ],
+  "what": "Roman Catholics of Chio, about six thousand, of Genoese origin: five churches, bishop named by the pope, processions (275-290); six deputies (292); keep Italian (301-302); their wives know only Greek (306). Latins in general as against Greeks (325-330)."
+ },
+ {
+  "type": "people",
+  "key": "franks",
+  "forms": [
+   "Francs",
+   "francs"
+  ],
+  "leaves": [
+   277,
+   278
+  ],
+  "what": "Forbidden to enter the castle of Chio (277); with the Greeks they hold most of the town (278)."
+ },
+ {
+  "type": "people",
+  "key": "jews",
+  "forms": [
+   "Juifs"
+  ],
+  "leaves": [
+   276,
+   279
+  ],
+  "what": "Live in the castle of Chio with the Turks (276); about five hundred (279)."
+ },
+ {
+  "type": "people",
+  "key": "giustiniani",
+  "forms": [
+   "Justiniani",
+   "Iustiniani"
+  ],
+  "leaves": [
+   277,
+   295,
+   298,
+   314
+  ],
+  "what": "Family that governed Chio: their palaces in the castle (277); trade in their time (295); withheld the tribute (298, divided 'Justi / niani'); turned aside the drains and torrents from the harbour (314)."
+ },
+ {
+  "type": "people",
+  "key": "french-merchants",
+  "forms": [
+   "Francois",
+   "françois"
+  ],
+  "leaves": [
+   299,
+   301
+  ],
+  "what": "French of Smyrne, Constantinople and the islands say 'Chiot' (299, 301)."
+ },
+ {
+  "type": "people",
+  "key": "capuchins",
+  "forms": [
+   "Capucins"
+  ],
+  "leaves": [
+   261,
+   281,
+   285,
+   310,
+   312
+  ],
+  "what": "French mission at Chio, four fathers and two brothers; Galland lodges with them (261, 281); their superior preaches (285); their garden with the double lemon, Solomon's trees and an inscribed column (310, 312)."
+ },
+ {
+  "type": "people",
+  "key": "dominicans",
+  "forms": [
+   "Dominicains"
+  ],
+  "leaves": [
+   280,
+   281,
+   307
+  ],
+  "what": "Second Latin church of Chio, eight or ten religious, islanders (280-281); the rosary sung in their church (307)."
+ },
+ {
+  "type": "people",
+  "key": "cordeliers",
+  "forms": [
+   "Cordeliers",
+   "Soccolants"
+  ],
+  "leaves": [
+   281
+  ],
+  "what": "Third Latin church of Chio, seven or eight religious (281)."
+ },
+ {
+  "type": "people",
+  "key": "jesuits",
+  "forms": [
+   "Jesuites",
+   "Jésuites",
+   "Jésuite"
+  ],
+  "leaves": [
+   281,
+   283,
+   285
+  ],
+  "what": "Fourth Latin church of Chio, ten islanders, with three or four congregations (281); their scholars in the procession (283); Father Lumaca (285)."
+ },
+ {
+  "type": "people",
+  "key": "karabourniotes",
+  "forms": [
+   "bourniotes",
+   "bourniote"
+  ],
+  "leaves": [
+   343,
+   344,
+   347
+  ],
+  "what": "Men of Kara bouroun in a boat at Nerdeban; their chief drinks the monk's wine and boasts he will carry off the young Greek (343-347). Written 'Kara= / bourniotes' (343), 'Kara / bourniote' (347); at 344 inserted over a struck 'Karauokyri'."
+ },
+ {
+  "type": "people",
+  "key": "protestants",
+  "forms": [
+   "Religion prétendüe réformée"
+  ],
+  "leaves": [
+   323,
+   325,
+   326,
+   327,
+   328
+  ],
+  "what": "'Ceux de la Religion prétendue réformée': their dispute with the Catholics over the Greek belief in the Eucharist and their notion of latinised Greeks (323, 325-328)."
+ },
+ {
+  "type": "goods",
+  "key": "mastic",
+  "forms": [
+   "Mastic"
+  ],
+  "leaves": [
+   274,
+   293,
+   294,
+   295,
+   309
+  ],
+  "what": "Villages that produce it lie west of saint Minas (274). The customs farmer takes the revenue, about twenty thousand écus, from the twenty-two villages by quota, shortfall paid at two écus the oque; found only in Chio (293-294). Dress privilege of the mastic peasants (294-295). Listed among products (309)."
+ },
+ {
+  "type": "goods",
+  "key": "lentisk",
+  "forms": [
+   "Lentisques",
+   "lentisque"
+  ],
+  "leaves": [
+   293,
+   294,
+   339
+  ],
+  "what": "The shrub that bears mastic (293-294); Galland shelters under one on the Isle d'Eglen (339)."
+ },
+ {
+  "type": "goods",
+  "key": "silk",
+  "forms": [
+   "soie"
+  ],
+  "leaves": [
+   291,
+   293,
+   305,
+   309,
+   318
+  ],
+  "what": "Nuns' needlework and girdles (291); tithe of silk about four thousand écus (293); silk stockings (305); product of Chio (309); damask, silk buckrams and long-pile coverlets (318)."
+ },
+ {
+  "type": "goods",
+  "key": "silk-girdles",
+  "forms": [
+   "ceintures",
+   "Ceintures"
+  ],
+  "leaves": [
+   291,
+   292
+  ],
+  "what": "Made by the Greek nuns of Chio by a sleight of hand taught to little girls; Galland had orders to report on it so as to bring the manufacture to France (291-292)."
+ },
+ {
+  "type": "goods",
+  "key": "damask",
+  "forms": [
+   "damas"
+  ],
+  "leaves": [
+   318
+  ],
+  "what": "Made at Chio (318)."
+ },
+ {
+  "type": "goods",
+  "key": "buckram",
+  "forms": [
+   "boucassins"
+  ],
+  "leaves": [
+   318
+  ],
+  "what": "Silk 'boucassins' made at Chio (318)."
+ },
+ {
+  "type": "goods",
+  "key": "velvet",
+  "forms": [
+   "velours"
+  ],
+  "leaves": [
+   303,
+   305
+  ],
+  "what": "Boys' caps (303); women's cloaks and shoes at Chio (305)."
+ },
+ {
+  "type": "goods",
+  "key": "wine",
+  "forms": [
+   "vin"
+  ],
+  "leaves": [
+   269,
+   272,
+   309,
+   343,
+   344,
+   347
+  ],
+  "what": "Grown by the monks of Neamoni (269); given at saint Minas (272); Chio has enough (309); the monk's wine drunk by the Karabourniote (343-344, 347)."
+ },
+ {
+  "type": "goods",
+  "key": "figs",
+  "forms": [
+   "figues",
+   "figuiers"
+  ],
+  "leaves": [
+   269,
+   271
+  ],
+  "what": "Grown by the monks (269); fig trees in great number, the fruit sent to neighbouring countries and Constantinople (271)."
+ },
+ {
+  "type": "goods",
+  "key": "olives",
+  "forms": [
+   "oliues",
+   "oliuiers"
+  ],
+  "leaves": [
+   269,
+   271
+  ],
+  "what": "Grown by the monks of Neamoni (269); olive trees on the way to saint Minas (271)."
+ },
+ {
+  "type": "goods",
+  "key": "pomegranate",
+  "forms": [
+   "Grena"
+  ],
+  "leaves": [
+   271
+  ],
+  "what": "Pomegranate trees on the way to saint Minas (271). Written 'Grena / diers'."
+ },
+ {
+  "type": "goods",
+  "key": "rosemary",
+  "forms": [
+   "Rosmarin"
+  ],
+  "leaves": [
+   271
+  ],
+  "what": "Hedges of it along the roads of Chio, taller than that grown near Paris (271)."
+ },
+ {
+  "type": "goods",
+  "key": "plane-tree",
+  "forms": [
+   "Platanes"
+  ],
+  "leaves": [
+   270
+  ],
+  "what": "Shade the fountain before Neamoni (270)."
+ },
+ {
+  "type": "goods",
+  "key": "grain",
+  "forms": [
+   "bled",
+   "orge",
+   "grains"
+  ],
+  "leaves": [
+   271,
+   275,
+   309
+  ],
+  "what": "Fields sown with grain (271, 275); Chio lacks wheat and brings it from Asia, but grows barley (309)."
+ },
+ {
+  "type": "goods",
+  "key": "cotton",
+  "forms": [
+   "coton"
+  ],
+  "leaves": [
+   309
+  ],
+  "what": "Product of Chio (309)."
+ },
+ {
+  "type": "goods",
+  "key": "onions",
+  "forms": [
+   "oignons"
+  ],
+  "leaves": [
+   293
+  ],
+  "what": "With silk, the only produce of Chio that pays a tithe (293)."
+ },
+ {
+  "type": "goods",
+  "key": "citrus",
+  "forms": [
+   "limoniers",
+   "citroniers",
+   "orangers"
+  ],
+  "leaves": [
+   310
+  ],
+  "what": "Gardens of lemons, citrons and oranges of several kinds; the Capuchins have a lemon tree that bears one lemon inside another (310)."
+ },
+ {
+  "type": "goods",
+  "key": "solomon-tree",
+  "forms": [
+   "arbres de Salomon"
+  ],
+  "leaves": [
+   310,
+   311
+  ],
+  "what": "Three uncommon trees in the Capuchins' garden: leaves like elder but smaller, pale violet scented flowers, fruit in clusters like small jujubes with a hard ribbed stone used for rosary beads; the Turks' 'Thespi agadgi' (310-311)."
+ },
+ {
+  "type": "goods",
+  "key": "elder",
+  "forms": [
+   "Sambucus"
+  ],
+  "leaves": [
+   310
+  ],
+  "what": "The leaves of Solomon's tree are compared to it (310)."
+ },
+ {
+  "type": "goods",
+  "key": "jujube",
+  "forms": [
+   "Iuiubes"
+  ],
+  "leaves": [
+   310
+  ],
+  "what": "The fruit of Solomon's tree is compared to it (310)."
+ },
+ {
+  "type": "goods",
+  "key": "storax",
+  "forms": [
+   "Storax"
+  ],
+  "leaves": [
+   311
+  ],
+  "what": "The stone of Solomon's tree is hard like that of the storax tree's fruit (311)."
+ },
+ {
+  "type": "goods",
+  "key": "marble",
+  "forms": [
+   "marbre",
+   "marbres"
+  ],
+  "leaves": [
+   262,
+   263,
+   268
+  ],
+  "what": "Church of Neamoni paved and faced with coloured marbles; columns of white marble; bases of red and white marble (262-263); marble refectory table (268)."
+ },
+ {
+  "type": "goods",
+  "key": "porphyry",
+  "forms": [
+   "porphyre"
+  ],
+  "leaves": [
+   263
+  ],
+  "what": "Two porphyry columns in the nave of Neamoni (263)."
+ },
+ {
+  "type": "goods",
+  "key": "mosaics",
+  "forms": [
+   "Mosaïque"
+  ],
+  "leaves": [
+   262
+  ],
+  "what": "Dome and vault of the church of Neamoni (262)."
+ },
+ {
+  "type": "goods",
+  "key": "golden-bulls",
+  "forms": [
+   "Bulles d'or"
+  ],
+  "leaves": [
+   262
+  ],
+  "what": "Imperial bulls in the archives of Neamoni proving its date; read by Galland six or seven years before; copied for Nointel (262)."
+ },
+ {
+  "type": "goods",
+  "key": "censer",
+  "forms": [
+   "encensoir"
+  ],
+  "leaves": [
+   264
+  ],
+  "what": "Silver-gilt, box-shaped with three small steeples, made in Muscovy; and a silver cross and Gospel book with crucifixes in relief, at Neamoni (264)."
+ },
+ {
+  "type": "goods",
+  "key": "greek-manuscripts",
+  "forms": [
+   "Manuscrits",
+   "Manuscrit",
+   "manuscrit"
+  ],
+  "leaves": [
+   265,
+   266,
+   267,
+   272,
+   273,
+   319,
+   320,
+   321,
+   322,
+   323,
+   324,
+   325,
+   332,
+   337
+  ],
+  "what": "Fathers of the Church and a volume of councils at Neamoni (265-266); the tower said to hold only two Gospels (267); common paper manuscripts at saint Minas (272-273); three bought at Chio: Iliad of 1486, universal history in vulgar Greek, commentary on hymns with a profession of faith (319-325); councils and Leon's Lives of Saints bought at Smyrne (332); a monk promises many at Metelin (337)."
+ },
+ {
+  "type": "goods",
+  "key": "inscriptions",
+  "forms": [
+   "Inscription"
+  ],
+  "leaves": [
+   312
+  ],
+  "what": "Greek inscription on a small column in the Capuchins' garden, a vow to Isis, Serapis and Harpocrates; another in a house wall in honour of Lucius Verus (312)."
+ },
+ {
+  "type": "goods",
+  "key": "mules",
+  "forms": [
+   "mules"
+  ],
+  "leaves": [
+   270,
+   273,
+   276
+  ],
+  "what": "Ridden to the monasteries; the mules of Chio are good and fast (270, 273, 276)."
+ },
+ {
+  "type": "goods",
+  "key": "sheep-and-goats",
+  "forms": [
+   "moutons",
+   "cheures"
+  ],
+  "leaves": [
+   270
+  ],
+  "what": "Large flocks of the monks of Neamoni (270)."
+ },
+ {
+  "type": "goods",
+  "key": "fish",
+  "forms": [
+   "poisson"
+  ],
+  "leaves": [
+   270
+  ],
+  "what": "Fresh fish and milk dishes at the abbot's table (270)."
+ },
+ {
+  "type": "goods",
+  "key": "rabbits",
+  "forms": [
+   "lapins"
+  ],
+  "leaves": [
+   339
+  ],
+  "what": "The only inhabitants of the Isle d'Eglen (339)."
+ },
+ {
+  "type": "word",
+  "key": "agio-vima",
+  "forms": [
+   "Agio Vima"
+  ],
+  "leaves": [
+   263,
+   264
+  ],
+  "what": "Greek: 'the place where the altar is' (263-264)."
+ },
+ {
+  "type": "word",
+  "key": "pronao",
+  "forms": [
+   "pronao"
+  ],
+  "leaves": [
+   263
+  ],
+  "what": "Greek: 'that is, the nave' (263). Reading marked doubtful."
+ },
+ {
+  "type": "word",
+  "key": "ecclesiarque",
+  "forms": [
+   "Ecclésiarque",
+   "Ecclesiarque"
+  ],
+  "leaves": [
+   264,
+   270
+  ],
+  "what": "Greek: 'so the sacristan is called'; he shows the church and manuscripts of Neamoni and lodges the visitors (264, 270)."
+ },
+ {
+  "type": "word",
+  "key": "caloier",
+  "forms": [
+   "Caloiers",
+   "Caloier"
+  ],
+  "leaves": [
+   267,
+   268,
+   269,
+   273,
+   279,
+   337,
+   344,
+   345,
+   346
+  ],
+  "what": "Greek monk. Lay monks as against priests (269); numbers (273, 279); a Caloier of Metelin travels with Galland (337, 344-346). Also 'Ca= / loiers' (268) and in the margin of 267."
+ },
+ {
+  "type": "word",
+  "key": "caloieres",
+  "forms": [
+   "Caloieres"
+  ],
+  "leaves": [
+   290,
+   291,
+   292
+  ],
+  "what": "'Caloieres ou Religieuses': Greek nuns of Chio, bound by no vow, living by silk work (290-292)."
+ },
+ {
+  "type": "word",
+  "key": "ieromonakhi",
+  "forms": [
+   "Ieromonakhi"
+  ],
+  "leaves": [
+   269
+  ],
+  "what": "Greek: the monks who say Mass, about forty at Neamoni (269)."
+ },
+ {
+  "type": "word",
+  "key": "papas",
+  "forms": [
+   "Papas"
+  ],
+  "leaves": [
+   279
+  ],
+  "what": "Greek priests, not counted in the population (279)."
+ },
+ {
+  "type": "word",
+  "key": "carache",
+  "forms": [
+   "Caraches",
+   "Carache"
+  ],
+  "leaves": [
+   279,
+   292
+  ],
+  "what": "The poll tax: seven thousand and some levied in Chio, paid by heads of families (279); raised by the twelve deputies (292)."
+ },
+ {
+  "type": "word",
+  "key": "kyrie-eleison",
+  "forms": [
+   "Kyrie eleison"
+  ],
+  "leaves": [
+   283
+  ],
+  "what": "Chanted by one child in the procession (283)."
+ },
+ {
+  "type": "word",
+  "key": "kyrie-vrexe",
+  "forms": [
+   "Vrexe"
+  ],
+  "leaves": [
+   283
+  ],
+  "what": "Greek response 'Kyrie Vrexe': 'Lord, send rain' (283). Divided 'Kyrie / Vrexe'."
+ },
+ {
+  "type": "word",
+  "key": "beguines",
+  "forms": [
+   "Béguines"
+  ],
+  "leaves": [
+   281
+  ],
+  "what": "'Béguines ou Religieuses' who wear the habit of an order and live at home (281)."
+ },
+ {
+  "type": "word",
+  "key": "aga",
+  "forms": [
+   "Aga"
+  ],
+  "leaves": [
+   277
+  ],
+  "what": "Turkish: the commander of the castle of Chio (277)."
+ },
+ {
+  "type": "word",
+  "key": "bazar",
+  "forms": [
+   "Bazar"
+  ],
+  "leaves": [
+   278
+  ],
+  "what": "'Bazar ou marché' (278)."
+ },
+ {
+  "type": "word",
+  "key": "cadis",
+  "forms": [
+   "Cadis"
+  ],
+  "leaves": [
+   292
+  ],
+  "what": "Turkish: the judge, on whom the whole government of Chio rests (292)."
+ },
+ {
+  "type": "word",
+  "key": "beg",
+  "forms": [
+   "Beg"
+  ],
+  "leaves": [
+   292
+  ],
+  "what": "Turkish: resides at Chio but commands only the galleys (292)."
+ },
+ {
+  "type": "word",
+  "key": "oque",
+  "forms": [
+   "oque"
+  ],
+  "leaves": [
+   294
+  ],
+  "what": "Weight: two and a half French pounds (294)."
+ },
+ {
+  "type": "word",
+  "key": "bourses",
+  "forms": [
+   "bourses"
+  ],
+  "leaves": [
+   295
+  ],
+  "what": "Purses as a sum of money: sixty make thirty thousand écus (295)."
+ },
+ {
+  "type": "word",
+  "key": "imeroschinos",
+  "forms": [
+   "Imeroschinos"
+  ],
+  "leaves": [
+   294
+  ],
+  "what": "Greek: 'lentisque domestique', the lentisk that bears mastic (294)."
+ },
+ {
+  "type": "word",
+  "key": "agrioschinos",
+  "forms": [
+   "Agrioschinos"
+  ],
+  "leaves": [
+   294
+  ],
+  "what": "Greek: 'lentisque sauvage' (294)."
+ },
+ {
+  "type": "word",
+  "key": "proverb-green-horse",
+  "forms": [
+   "εἶδες χιώτην φρόνιμον",
+   "An ides alogo",
+   "prasino, ides Khioti phronimo"
+  ],
+  "leaves": [
+   296
+  ],
+  "what": "Greek proverb, in Greek letters and in Latin letters: 'If you have seen a green horse you may say you have seen a wise man of Chio' (296)."
+ },
+ {
+  "type": "word",
+  "key": "chiot",
+  "forms": [
+   "Chiot",
+   "Chiotis",
+   "Chiote",
+   "Chien"
+  ],
+  "leaves": [
+   299,
+   300
+  ],
+  "what": "Name for a native of Chio: 'Chien' is rude and ambiguous; the French of the Levant say 'Chiot', after Greek 'Chiotis', feminine 'Chiote' (299-300)."
+ },
+ {
+  "type": "word",
+  "key": "island-demonyms",
+  "forms": [
+   "Naxiot",
+   "Miliot",
+   "Patimot",
+   "Tiniot",
+   "Naxiotis",
+   "Miliotis",
+   "Patiniotis",
+   "Tiniotis",
+   "Naxiote",
+   "Miliote",
+   "Patiniote",
+   "Timite",
+   "Candiot",
+   "Candiote"
+  ],
+  "leaves": [
+   300
+  ],
+  "what": "Names of islanders used by the French merchants after the Greek forms; Galland thinks only Candiot and Candiote are received in French (300). Patimot, Tiniot, Tiniotis, Patiniote and Timite are marked doubtful; Patimot and Timite look like slips for Patiniot and Tiniote."
+ },
+ {
+  "type": "word",
+  "key": "wind-names",
+  "forms": [
+   "Siroc",
+   "Mestre",
+   "Tramontane",
+   "Grec et Leuant"
+  ],
+  "leaves": [
+   274,
+   278,
+   341
+  ],
+  "what": "Italian wind names used for directions: Siroc (south-east), Mestre and Tramontane (north-west and north), Grec et Levant (north-east and east) (274, 278); the Tramontane rises off Foggia (341)."
+ },
+ {
+  "type": "word",
+  "key": "embat",
+  "forms": [
+   "embat"
+  ],
+  "leaves": [
+   338
+  ],
+  "what": "The sea breeze of the gulf of Smyrne, contrary to the boat (338). No gloss."
+ },
+ {
+  "type": "word",
+  "key": "bonnasses",
+  "forms": [
+   "bonnasses"
+  ],
+  "leaves": [
+   337
+  ],
+  "what": "Calms (337)."
+ },
+ {
+  "type": "word",
+  "key": "limonium-intra-limonium",
+  "forms": [
+   "limonium intra limonium"
+  ],
+  "leaves": [
+   310
+  ],
+  "what": "Latin: a lemon within a lemon (310)."
+ },
+ {
+  "type": "word",
+  "key": "thespi-agadgi",
+  "forms": [
+   "pi agadgi"
+  ],
+  "leaves": [
+   311
+  ],
+  "what": "Turkish 'Thespi agadgi': 'arbre de chapelet', the Solomon's tree (311). Divided 'Thes / pi agadgi'."
+ },
+ {
+  "type": "word",
+  "key": "protos-strategos",
+  "forms": [
+   "πρῶτος στρατηγὸς"
+  ],
+  "leaves": [
+   312
+  ],
+  "what": "Greek: 'premier preteur, ou premier juge' (312)."
+ },
+ {
+  "type": "word",
+  "key": "caravanserails",
+  "forms": [
+   "Carauanse="
+  ],
+  "leaves": [
+   315
+  ],
+  "what": "Inns the Turks build for travellers (315). Divided 'Carauanse= / rails'."
+ },
+ {
+  "type": "word",
+  "key": "saique",
+  "forms": [
+   "Saïques",
+   "Saique"
+  ],
+  "leaves": [
+   316,
+   319
+  ],
+  "what": "Levant vessel: saiques on the Egypt run touch at Chio (316); Galland returns to Smyrne on the saique that brought him (319)."
+ },
+ {
+  "type": "word",
+  "key": "fregate",
+  "forms": [
+   "Fregates",
+   "fregate"
+  ],
+  "leaves": [
+   316,
+   346
+  ],
+  "what": "Small vessels on the Egypt run (316); the 'petite fregate' or boat of the larger vessel at Nerdeban (346)."
+ },
+ {
+  "type": "word",
+  "key": "dogmata-orthodoxa",
+  "forms": [
+   "θόδοξα ἅπερ ἐξέθεντο οἱ ἅγιοι ἀπό",
+   "Dogmes Orthodoxes arrestés"
+  ],
+  "leaves": [
+   321,
+   322
+  ],
+  "what": "Greek title of the profession of faith: 'Orthodox dogmas laid down by the holy Apostles, all the holy Fathers and ecumenical Doctors' (321-322)."
+ },
+ {
+  "type": "word",
+  "key": "antitype",
+  "forms": [
+   "Antitype",
+   "οὐκ ἀντίτυπόν",
+   "ἐκεῖνο ἐστὶ τὸ ἅγιον σῶμα καὶ τί"
+  ],
+  "leaves": [
+   322
+  ],
+  "what": "Greek passage on the Eucharist: the holy gift is not the 'antitype or figure' of the body and blood but the very body and blood (322)."
+ },
+ {
+  "type": "word",
+  "key": "procession-of-the-spirit",
+  "forms": [
+   "ἐκ θεοῦ τὴν ὕπαρξιν ἔχον, καὶ διὰ"
+  ],
+  "leaves": [
+   324
+  ],
+  "what": "Greek passage: 'One Holy Spirit having its existence from God, and revealed to men through the Son; image of the Son' (324)."
+ },
+ {
+  "type": "word",
+  "key": "grecs-latinises",
+  "forms": [
+   "Grecs latinisés",
+   "Grecs Latinisés",
+   "Grecs Caluinisés"
+  ],
+  "leaves": [
+   324,
+   325,
+   326,
+   327,
+   328,
+   329,
+   330,
+   331
+  ],
+  "what": "Term of some Protestants for Greeks whose belief is supposed changed by dealings with Latins; Galland denies there are any, and says hidden doubters would better be called 'Grecs Calvinisés' (324-331)."
+ },
+ {
+  "type": "word",
+  "key": "eschelle",
+  "forms": [
+   "eschelle"
+  ],
+  "leaves": [
+   333
+  ],
+  "what": "A Levant trading port: Smyrne (333)."
+ },
+ {
+  "type": "word",
+  "key": "capitulations",
+  "forms": [
+   "Capitulations"
+  ],
+  "leaves": [
+   334,
+   335
+  ],
+  "what": "The treaty privileges of the English nation with the Porte (334-335)."
+ },
+ {
+  "type": "word",
+  "key": "auanies",
+  "forms": [
+   "auanies"
+  ],
+  "leaves": [
+   290
+  ],
+  "what": "Extortions to which a vacant see would be exposed (290)."
+ },
+ {
+  "type": "word",
+  "key": "karavokyri",
+  "forms": [
+   "Karauokyri",
+   "Carauokyri"
+  ],
+  "leaves": [
+   337,
+   338,
+   340,
+   343,
+   345,
+   346
+  ],
+  "what": "Greek: the master of the boat. The old master of Galland's boat (337-346); the master of the larger boat (346). Also 'Carauo / kyri' (338)."
+ },
+ {
+  "type": "word",
+  "key": "canauette",
+  "forms": [
+   "canauette"
+  ],
+  "leaves": [
+   343
+  ],
+  "what": "A small case holding two Venice bottles (343)."
+ }
+]

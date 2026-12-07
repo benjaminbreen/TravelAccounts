@@ -1,0 +1,18 @@
+{
+  "leaf": 339,
+  "kind": "journal",
+  "running_head": "124",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "",
+      "date_iso": null,
+      "place_ms": "",
+      "margin": "",
+      "text": "sans auoir autre toict, que le ~~toict[?]~~ ^Ciel.^\n~~commun de toute la terre~~.\nNous nous remismes à la voile\nle lendemain Jeudy à la pointe du jour\net ^nous^ abordasmes à l'Isle d'Eglen sur les\nhuit heures, et y iettasmes l'ancre,\nparceque le vent contraire ne nous\npermettoit point de continuer nostre\nroute. Nous restasmes là iusques à\ndeux heures aprés midy auec vne\nchaleur du Soleil insupportable, dont\nie ne me deffendis qu'auec bien de la\npeine, en me fourrant sous vn lentisque\nqui formoit vn buisson fort ~~bas~~ ^espais[?]^. Cette\nIsle n'est habitée que par des lapins, les\nhommes ne pouuant ~~point~~ ^pas^ y establir\nd'habitations, parce qu'il n'y a point\nd'eau. Nous estant donc remis a la\nvoile, ~~a l'heure que i'ay dite~~, nostre\ndessein estoit d'aborder à vne pointe, à\nquelques milles au dessous de Foggia",
+      "translation": "with no other roof than the sky.\n\nWe set sail again the next day, Thursday, at daybreak, and landed at the island of Eglen at about eight o'clock and dropped anchor there, because the contrary wind did not allow us to continue our course. We stayed there until two in the afternoon in unbearable heat from the sun, which I protected myself from only with great difficulty, by pushing myself under a mastic tree that formed a very thick bush. This island is inhabited only by rabbits, since men cannot set up dwellings there because there is no water. Having set sail again, then, our plan was to land at a point a few miles below Foggia [Foça, Phocaea]"
+    }
+  ],
+  "uncertain": "Line 1: the struck word after 'que le' looks like 'toict' repeated; above it 'Ciel.' is written as the replacement, and the whole next line 'commun de toute la terre' is struck. Line 14: the insertion above struck 'bas' is read as 'espais' but the ending is unclear. 'nous' is written above 'et abordasmes'. 'huit heures' is written without a hyphen. Paraph at foot not transcribed.",
+  "summary": "Galland and his companions sail on the Thursday morning and anchor at the waterless island of Eglen, inhabited only by rabbits, where he shelters from the sun under a mastic bush until two in the afternoon. They then set sail again intending to land at a point a few miles below Foggia."
+}

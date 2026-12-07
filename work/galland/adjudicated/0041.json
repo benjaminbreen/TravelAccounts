@@ -1,0 +1,21 @@
+[
+ {
+  "first": "apperceumes",
+  "second": "appercumes",
+  "correct": "appercumes",
+  "verdict": "second"
+ },
+ {
+  "first": "sauuées",
+  "second": "sauués",
+  "correct": "sauués",
+  "verdict": "second"
+ },
+ {
+  "first": "",
+  "second": "a",
+  "correct": "a",
+  "verdict": "second",
+  "note": "the a before the boxed 'apperceuoir' is outside the box and not struck, so 'a a decouurir' stands"
+ }
+]

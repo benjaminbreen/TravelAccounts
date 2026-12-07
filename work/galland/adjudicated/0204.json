@@ -1,0 +1,23 @@
+[
+ {
+  "first": "",
+  "second": "bien",
+  "correct": "bien",
+  "verdict": "second",
+  "note": "en effet is written above the line end after bien, with a mark after bien"
+ },
+ {
+  "first": "bien",
+  "second": "",
+  "correct": "",
+  "verdict": "second",
+  "note": "same insertion"
+ },
+ {
+  "first": "ou",
+  "second": "et",
+  "correct": "et",
+  "verdict": "second",
+  "note": "second letter has a crossbar"
+ }
+]

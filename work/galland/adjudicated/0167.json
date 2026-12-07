@@ -1,0 +1,51 @@
+[
+ {
+  "first": "puissance",
+  "second": "puisance",
+  "correct": "puisance",
+  "verdict": "second",
+  "note": "later hand; one long s only"
+ },
+ {
+  "first": "athéniens",
+  "second": "atheniens",
+  "correct": "atheniens",
+  "verdict": "second",
+  "note": "later hand; no accent written"
+ },
+ {
+  "first": "Desse",
+  "second": "Deesse",
+  "correct": "Desse",
+  "verdict": "first",
+  "note": "D, one e, two long s, e"
+ },
+ {
+  "first": "iuge",
+  "second": "juge",
+  "correct": "juge",
+  "verdict": "second",
+  "note": "later hand; the first letter descends below the line"
+ },
+ {
+  "first": "enuirons",
+  "second": "environs",
+  "correct": "environs",
+  "verdict": "second",
+  "note": "later hand, pointed v"
+ },
+ {
+  "first": "la",
+  "second": "l",
+  "correct": "l'~~a~~",
+  "verdict": "second",
+  "note": "the a after l' at the line end is struck with the 'ancienne' that follows"
+ },
+ {
+  "first": "trouue",
+  "second": "trouve a",
+  "correct": "~~Il y~~ ^on y trouve^ a",
+  "verdict": "second",
+  "note": "later hand writes 'trouve' with v; the 'a' of 'Il y a' is not struck"
+ }
+]

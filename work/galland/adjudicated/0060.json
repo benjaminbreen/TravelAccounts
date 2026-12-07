@@ -1,0 +1,182 @@
+[
+  {
+    "first": "ce",
+    "second": "a",
+    "correct": "a",
+    "verdict": "second",
+    "note": "A single round letter."
+  },
+  {
+    "first": "SA",
+    "second": "",
+    "correct": "SA [?]",
+    "verdict": "first",
+    "note": "Two letters like 'SA' stand above 'l'Archipel'; their purpose is unclear."
+  },
+  {
+    "first": "prison",
+    "second": "prit vn",
+    "correct": "prit vn",
+    "verdict": "second"
+  },
+  {
+    "first": "",
+    "second": "a",
+    "correct": "a",
+    "verdict": "second",
+    "note": "An 'a' follows 'iusques' before the line-end stroke."
+  },
+  {
+    "first": "",
+    "second": "l",
+    "correct": "l'",
+    "verdict": "second",
+    "note": "'ou l'' ends the line, running on to 'on me confirma'."
+  },
+  {
+    "first": "voicy",
+    "second": "Voici",
+    "correct": "Voici",
+    "verdict": "second",
+    "note": "No descender; ends in i."
+  },
+  {
+    "first": "L vne",
+    "second": "",
+    "correct": "~~L'vne que~~",
+    "verdict": "second",
+    "note": "'L'vne' is blotted and struck together with 'que'."
+  },
+  {
+    "first": "",
+    "second": "francois et",
+    "correct": "françois",
+    "verdict": "equivalent",
+    "note": "Placement of the interlinear 'françois' and 'et': the same words, set by one reader in the line and by the other above it."
+  },
+  {
+    "first": "françois",
+    "second": "",
+    "correct": "françois",
+    "verdict": "equivalent",
+    "note": "Same placement difference."
+  },
+  {
+    "first": "et",
+    "second": "",
+    "correct": "et",
+    "verdict": "equivalent",
+    "note": "Same placement difference; the original 'et' on the line is blotted out and 'et' rewritten above."
+  },
+  {
+    "first": "",
+    "second": "De la",
+    "correct": "De la",
+    "verdict": "second",
+    "note": "After 'Marseille.' stands 'De la', cramped."
+  },
+  {
+    "first": "",
+    "second": "ve",
+    "correct": "^en^ venant",
+    "verdict": "equivalent",
+    "note": "Placement of the interlinear 'en' above 'venant'."
+  },
+  {
+    "first": "venant",
+    "second": "nant",
+    "correct": "venant",
+    "verdict": "equivalent",
+    "note": "Same placement difference."
+  },
+  {
+    "first": "il",
+    "second": "",
+    "correct": "",
+    "verdict": "second",
+    "note": "The interlinear line begins 'fut surpris'; no 'il' before it or at the end of the line above."
+  },
+  {
+    "first": "caiq en cette",
+    "second": "",
+    "correct": "[illegible] leur [?]",
+    "verdict": "unreadable",
+    "note": "Two short words between 'dans leur' and 'Isle'; neither 'caiq en cette' nor any other reading can be confirmed. The second looks like 'leur'."
+  },
+  {
+    "first": "luy",
+    "second": "lui",
+    "correct": "lui",
+    "verdict": "second",
+    "note": "Dotted i, no descender."
+  },
+  {
+    "first": "Chastaignier",
+    "second": "chastaigner",
+    "correct": "chastaigner",
+    "verdict": "second",
+    "note": "Small c; 'er' follows 'gn' directly."
+  },
+  {
+    "first": "ce temps la",
+    "second": "cet interval",
+    "correct": "cet interval",
+    "verdict": "second",
+    "note": "'cet inter val' followed by a comma."
+  },
+  {
+    "first": "ne",
+    "second": "re",
+    "correct": "ne [?]",
+    "verdict": "first",
+    "note": "The first letter is ambiguous between n and r; 'ne' kept with the query."
+  },
+  {
+    "first": "s attendoient",
+    "second": "n osant",
+    "correct": "s'attendoient [?]",
+    "verdict": "first",
+    "note": "Opens with 's'attend'; the ending is compressed."
+  },
+  {
+    "first": "a ce contretemps",
+    "second": "tems",
+    "correct": "a ce contretems",
+    "verdict": "neither",
+    "note": "'pas a ce contre tems', without p."
+  },
+  {
+    "first": "arrestez",
+    "second": "arrestés",
+    "correct": "arrestez",
+    "verdict": "first",
+    "note": "No accent; the final letter has a tail below the line."
+  },
+  {
+    "first": "chastiez",
+    "second": "chastiés",
+    "correct": "chastiez [?]",
+    "verdict": "unreadable",
+    "note": "No accent visible; the final letter could be z or s."
+  },
+  {
+    "first": "Chastaignier",
+    "second": "chastaigner",
+    "correct": "chastaigner",
+    "verdict": "second",
+    "note": "As above."
+  },
+  {
+    "first": "s en allerent",
+    "second": "se sauuerent",
+    "correct": "se sauuerent",
+    "verdict": "second"
+  },
+  {
+    "first": "",
+    "second": "fut",
+    "correct": "fut",
+    "verdict": "second",
+    "note": "'fut' is crossed only by the end of the diagonal cancelling line, not struck on its own."
+  }
+]

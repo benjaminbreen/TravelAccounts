@@ -1,0 +1,16 @@
+[
+  {
+    "first": "arriuée",
+    "second": "arrivee",
+    "correct": "arrivee",
+    "verdict": "second",
+    "note": "Small insertion in lighter ink; pointed v and no accent visible."
+  },
+  {
+    "first": "",
+    "second": "encor",
+    "correct": "encor",
+    "verdict": "second",
+    "note": "Written above the start of the line, over 'fois plus'."
+  }
+]

@@ -1,0 +1,30 @@
+[
+  {
+    "first": "ie",
+    "second": "je",
+    "correct": "je",
+    "verdict": "second",
+    "note": "j with a descender."
+  },
+  {
+    "first": "apper=",
+    "second": "apper",
+    "correct": "apper",
+    "verdict": "second",
+    "note": "The stroke after apper is faint, long and detached from the word: a filler."
+  },
+  {
+    "first": "de=",
+    "second": "de",
+    "correct": "de-",
+    "verdict": "neither",
+    "note": "A single stroke joined to the e, not a double one."
+  },
+  {
+    "first": "Aians",
+    "second": "Aiant",
+    "correct": "Aiant",
+    "verdict": "second",
+    "note": "Final nt with a long stroke."
+  }
+]

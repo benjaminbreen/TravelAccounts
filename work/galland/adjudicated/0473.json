@@ -1,0 +1,22 @@
+[
+  {
+    "first": "Juif",
+    "second": "iuif",
+    "correct": "iuif",
+    "verdict": "second",
+    "note": "small dotted i"
+  },
+  {
+    "first": "",
+    "second": "i ai",
+    "correct": "i'ai[?]",
+    "verdict": "second",
+    "note": "the insertion above struck 'que' is longer than 'dont'; the letters after it read as i'ai with doubt; the stroke through 'que' may reach the i' on the line"
+  },
+  {
+    "first": "embouchure",
+    "second": "emboucheure",
+    "correct": "embouchure",
+    "verdict": "first"
+  }
+]

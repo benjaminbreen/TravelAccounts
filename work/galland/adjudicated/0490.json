@@ -1,0 +1,30 @@
+[
+  {
+    "first": "Akmed",
+    "second": "Ahmed",
+    "correct": "Akmed",
+    "verdict": "first",
+    "note": "The second letter has the looped arm of k."
+  },
+  {
+    "first": "Cuprulï",
+    "second": "Cuprulî",
+    "correct": "Cuprulï",
+    "verdict": "first",
+    "note": "Minor difference in a name. The mark over the last letter looks like two points."
+  },
+  {
+    "first": "cette",
+    "second": "ceste",
+    "correct": "ceste",
+    "verdict": "second",
+    "note": "Long s and t."
+  },
+  {
+    "first": "dertion",
+    "second": "",
+    "correct": "~~du sien~~[?]",
+    "verdict": "second",
+    "note": "The word under the insertion 'de son argent' is struck through and reads 'du sien'."
+  }
+]

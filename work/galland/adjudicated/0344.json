@@ -1,0 +1,16 @@
+[
+  {
+    "first": "desmeslé",
+    "second": "demeslé",
+    "correct": "desmeslé[?]",
+    "verdict": "unreadable",
+    "note": "Small interlinear word crossed by the ascenders of the struck line; the letters between d and m cannot be settled."
+  },
+  {
+    "first": "Karabourniote",
+    "second": "Kara bourniote",
+    "correct": "Kara~~uokyri~~bourniote",
+    "verdict": "equivalent",
+    "note": "Division caused by the second reading including the struck uokyri of the marginal insertion; the struck letters are now given in the text."
+  }
+]

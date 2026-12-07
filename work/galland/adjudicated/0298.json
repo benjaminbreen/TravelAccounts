@@ -1,0 +1,23 @@
+[
+ {
+  "first": "Je",
+  "second": "Ie",
+  "correct": "Je",
+  "verdict": "equivalent",
+  "note": "capital I/J: this hand has one form for both (the same letter opens 'Italien' and 'Il'); a convention, not a misreading"
+ },
+ {
+  "first": "fust",
+  "second": "fut",
+  "correct": "fust",
+  "verdict": "first",
+  "note": "tall st after u, faint"
+ },
+ {
+  "first": "Justi",
+  "second": "Iusti",
+  "correct": "Justi",
+  "verdict": "equivalent",
+  "note": "capital I/J: this hand has one form for both (the same letter opens 'Italien' and 'Il'); a convention, not a misreading"
+ }
+]

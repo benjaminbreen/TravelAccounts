@@ -1,0 +1,22 @@
+[
+ {
+  "first": "Tenedos",
+  "second": "Ténedos",
+  "correct": "Ténedos",
+  "verdict": "second",
+  "note": "accent on the first e"
+ },
+ {
+  "first": "veu=",
+  "second": "veu",
+  "correct": "veu",
+  "verdict": "second",
+  "note": "line-end stroke is a long filler dash, not a hyphen"
+ },
+ {
+  "first": "nuit",
+  "second": "nuict",
+  "correct": "nuict",
+  "verdict": "second"
+ }
+]

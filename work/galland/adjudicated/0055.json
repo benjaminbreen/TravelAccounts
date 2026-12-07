@@ -1,0 +1,16 @@
+[
+  {
+    "first": "bin",
+    "second": "bon",
+    "correct": "bin",
+    "verdict": "first",
+    "note": "No closed o: b, a single minim with no loop, then n. A slip for 'bon'."
+  },
+  {
+    "first": "Janvier",
+    "second": "Ianuier",
+    "correct": "Ianuier",
+    "verdict": "second",
+    "note": "The capital stands on the line; the fourth letter is a u (two minims), not a pointed v."
+  }
+]

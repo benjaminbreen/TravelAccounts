@@ -1,0 +1,62 @@
+[
+ {
+  "first": "faueur",
+  "second": "faveur",
+  "correct": "faveur",
+  "verdict": "second",
+  "note": "Interlinear revision, written with v."
+ },
+ {
+  "first": "",
+  "second": "d",
+  "correct": "d",
+  "verdict": "second",
+  "note": "The stroke begins after d'."
+ },
+ {
+  "first": "nescessaire",
+  "second": "necessaire",
+  "correct": "nescessaire",
+  "verdict": "first"
+ },
+ {
+  "first": "toits",
+  "second": "toicts",
+  "correct": "toicts",
+  "verdict": "second"
+ },
+ {
+  "first": "solives",
+  "second": "soliues",
+  "correct": "soliues",
+  "verdict": "second"
+ },
+ {
+  "first": "",
+  "second": "irregulieres",
+  "correct": "irregulieres",
+  "verdict": "second",
+  "note": "Only 'et' is heavily struck; a thin line runs on over the first letters of 'irregulieres', the rest of the word is clear. Doubtful."
+ },
+ {
+  "first": "",
+  "second": "et",
+  "correct": "",
+  "verdict": "first",
+  "note": "The caret for 'tres' stands before 'et'."
+ },
+ {
+  "first": "et",
+  "second": "",
+  "correct": "et",
+  "verdict": "first",
+  "note": "'et' follows the caret and 'tres'."
+ },
+ {
+  "first": "les",
+  "second": "",
+  "correct": "les",
+  "verdict": "first",
+  "note": "The stroke stops at the word before; 'les' is clear."
+ }
+]

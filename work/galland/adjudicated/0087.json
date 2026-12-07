@@ -1,0 +1,58 @@
+[
+  {
+    "first": "vais",
+    "second": "continüe rai",
+    "correct": "vais donc",
+    "verdict": "first",
+    "note": "interlinear word begins with v; main word is continüer"
+  },
+  {
+    "first": "continüer",
+    "second": "",
+    "correct": "continüer",
+    "verdict": "first",
+    "note": "final r present"
+  },
+  {
+    "first": "pas de engagent pas pas z",
+    "second": "",
+    "correct": "",
+    "verdict": "second",
+    "note": "placement only: the marginal passage belongs at the z sign after \"ere lettre\"; moved there"
+  },
+  {
+    "first": "sont d attrait",
+    "second": "engagent",
+    "correct": "~~sert d'attrait~~[?] engagent",
+    "verdict": "second",
+    "note": "stroke crosses d'attrait; first word is sert"
+  },
+  {
+    "first": "",
+    "second": "sans doute",
+    "correct": "sans doute",
+    "verdict": "second",
+    "note": "caret after né"
+  },
+  {
+    "first": "sans doute",
+    "second": "",
+    "correct": "",
+    "verdict": "second",
+    "note": "same insertion, see previous"
+  },
+  {
+    "first": "pour les",
+    "second": "",
+    "correct": "~~pour~~ les",
+    "verdict": "neither",
+    "note": "pour is struck, les is not"
+  },
+  {
+    "first": "",
+    "second": "pas de engagent pas pas",
+    "correct": "",
+    "verdict": "second",
+    "note": "placement, as the fourth record"
+  }
+]

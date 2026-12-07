@@ -1,0 +1,48 @@
+[
+ {
+  "first": "",
+  "second": "r",
+  "correct": "M[onsieu]r",
+  "verdict": "second",
+  "note": "small superscript letter after M"
+ },
+ {
+  "first": "vn ouurage",
+  "second": "un ouvrage",
+  "correct": "un ouvrage",
+  "verdict": "second"
+ },
+ {
+  "first": "prouuer",
+  "second": "prouver",
+  "correct": "prouver",
+  "verdict": "second"
+ },
+ {
+  "first": "trouuent",
+  "second": "trouvent",
+  "correct": "trouvent",
+  "verdict": "second"
+ },
+ {
+  "first": "ou",
+  "second": "",
+  "correct": "ou[?]",
+  "verdict": "unreadable",
+  "note": "a small mark with a long stroke after formez; ou or a struck et"
+ },
+ {
+  "first": "les",
+  "second": "la",
+  "correct": "la",
+  "verdict": "second",
+  "note": "dans la, then two struck words, then Entrailles"
+ },
+ {
+  "first": "& peintres o",
+  "second": "",
+  "correct": "& peintres o",
+  "verdict": "first",
+  "note": "& above est, the o of occasion and a word at the right margin stand clear of the strokes; peintres doubtful"
+ }
+]

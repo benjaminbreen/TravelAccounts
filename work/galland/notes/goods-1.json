@@ -1,0 +1,1468 @@
+[
+ {
+  "id": "sardinian-horses",
+  "type": "goods",
+  "name": "Sardinian horses",
+  "forms": [
+   "Cheuaux Sardes"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Galland says the horses of Sardinia are much esteemed. The island's small native horse was a recognised breed in his day.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "wine",
+  "type": "goods",
+  "name": "Wine",
+  "forms": [
+   "vin muscat",
+   "muscat",
+   "maluoisie",
+   "vin de Mételin",
+   "vin rouge",
+   "vin d'Espagne"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Galland notes the wines of each island: red wine and muscat in Cephalonia, a forbidden wine of currants there that he ranks above Spanish and Canary, muscat in Crete, where malmsey is no longer made, the wine of Mytilene with its ancient reputation, and the muscat of Tenedos.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "coins-of-cossura",
+  "type": "goods",
+  "name": "Coins of Cossura",
+  "forms": [
+   "COSSVRA"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Ancient coins of Pantelleria with COSSVRA on the reverse inside a laurel wreath, which Galland cites for the island's ancient name. Cossura struck bronze coins under Roman rule, first with Punic and from the first century BC with Latin legends.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Pantelleria"
+  ],
+  "checked": true
+ },
+ {
+  "id": "coins-of-gaulos",
+  "type": "goods",
+  "name": "Coins of Gaulos",
+  "forms": [
+   "ΓΑΥΛΙΤΩΝ"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "An ancient coin struck at Gozo with the legend ΓΑΥΛΙΤΩΝ, 'of the Gaulitans', which Galland had seen. Gaulos, the ancient town of Gozo, struck bronze coins with this Greek legend in the last centuries BC.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "coins-of-melite",
+  "type": "goods",
+  "name": "Coins of Melite",
+  "forms": [
+   "ΜΕΛΙΤΑΙΩΝ"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Ancient coins of Malta with the legend ΜΕΛΙΤΑΙΩΝ, which Galland takes as proof that Greek was once spoken there. He describes a veiled woman's head and, on the reverse, either a four-winged figure or a tripod. These are bronze issues of Melite of the last centuries BC.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "cumin",
+  "type": "goods",
+  "name": "Cumin",
+  "forms": [
+   "Cumin"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The plant that gives the island of Comino its name. Galland says it grows there in great quantity and that the Maltese gather the seed for trade. Cumin (<i>Cuminum cyminum</i>); Comino is still named from it.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Comino"
+  ],
+  "checked": true
+ },
+ {
+  "id": "iced-liqueurs",
+  "type": "goods",
+  "name": "Iced liqueurs",
+  "forms": [
+   "liqueurs glacées",
+   "Liqueurs glacées"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Iced drinks served at all hours by the Grand Master's Turkish slaves to the ambassador's party at Malta, in the heat of early October. Malta's ice was snow brought from Sicily.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "coffee-tea-chocolate",
+  "type": "goods",
+  "name": "Coffee, tea and chocolate",
+  "forms": [
+   "café",
+   "caffé",
+   "le Thé",
+   "chocolat"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Offered each morning to all comers in the ambassador's lodging at Malta, Galland also drinks coffee later on the journey. All three were still new luxuries in France in 1679.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "ivory-crucifix",
+  "type": "goods",
+  "name": "Ivory crucifix",
+  "forms": [
+   "Crucifix d'yuoire"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "An ivory crucifix in the cabinet of Don Carlo Gattola at Malta, shown to Galland as the work of Michelangelo. Not identified.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "medals",
+  "type": "goods",
+  "name": "Medals (ancient coins)",
+  "forms": [
+   "Medailles Imperiales",
+   "Medailles",
+   "medailles",
+   "médailles"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Galland looks for ancient coins everywhere. At Malta he sees Chaillou's Roman imperial and Sicilian coins, got from peasants and goldsmiths; at Souda the governor's common Latin ones; at Chania coins of Knossos, Kydonia and other Cretan towns held by two Jews for Venetian buyers; later the imperial coinage of Phocaea and the coins he ships from Smyrna.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "petrifications",
+  "type": "goods",
+  "name": "Petrifications",
+  "forms": [
+   "petrifications",
+   "Corps petrifiés",
+   "corps petrifiés",
+   "vertebres de balaines",
+   "Serpent petrifié"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Fossils in a physician's cabinet at Malta: marine bodies from St Paul's grotto, two great vertebrae that Galland takes for a whale's, and a stone passed off as a petrified serpent, with head and tail carved by hand. The owner held them sports of nature; Galland, with Scilla, holds that they come from the sea.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "sea-urchins",
+  "type": "goods",
+  "name": "Sea urchins",
+  "forms": [
+   "Echinus",
+   "Vrsins",
+   "vrsins",
+   "Chastaignes de Mer"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Petrified sea urchins, 'Echinus, ou Vrsins', also called sea chestnuts, seen at Malta, in the rock and bastions of Souda and, very large and thick, at Kythira. Galland notes that the fossil kind is not found living in those seas, where he saw two kinds fished. They are fossil echinoids of the Tertiary limestones.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "stuffed-birds",
+  "type": "goods",
+  "name": "Stuffed birds",
+  "forms": [
+   "Onocrotale",
+   "Phenicoptere",
+   "Spatule"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Dried skins stuffed with straw in the Maltese physician's cabinet, nearly all water birds: the onocrotalus (pelican), the phoenicopterus (flamingo), the heron, the spoonbill and several wild ducks. Galland uses the Greek names current in the natural histories of his time.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "basil",
+  "type": "goods",
+  "name": "Basil",
+  "forms": [
+   "Basilic"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Galland learns from the Maltese physician that the island has nearly fifteen kinds of basil, one with very large leaves of a milder taste. Basil (<i>Ocimum basilicum</i>) in its garden varieties.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "glossopetrae",
+  "type": "goods",
+  "name": "Serpents' tongues of Malta",
+  "forms": [
+   "langues de Serpens de Malte"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The 'serpents' tongues' found in the rock of Malta, which Agostino Scilla's book of 1670 argued were formed in the sea and not in the earth. They are fossil sharks' teeth, called glossopetrae, linked in Malta with the legend of St Paul and the viper. Scilla's book is <i>La vana speculazione disingannata dal senso</i>.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Glossopetra",
+   "https://en.wikipedia.org/wiki/Agostino_Scilla"
+  ],
+  "checked": true
+ },
+ {
+  "id": "medals-of-st-helena",
+  "type": "goods",
+  "name": "Medals of St Helena",
+  "forms": [
+   "Medailles de Sainte Helene"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Coins believed at Malta to cure epilepsy and to be medals of Helena, mother of Constantine. The physician Buonamico was writing a dissertation to show that they are coins of the last Greek emperors. They are late Byzantine coins, often cup-shaped, worn as amulets across the Mediterranean.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "medallion-of-faustina",
+  "type": "goods",
+  "name": "Medallion of Faustina the Elder",
+  "forms": [
+   "Faustine la Mere",
+   "Medaillon"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "A Latin medallion in the Inquisitor's cabinet at Malta. The reverse showed a woman seated on the prow of a galley with three or four figures facing her. Faustina the Elder, wife of Antoninus Pius, died in 140. The type is not identified.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "cotton",
+  "type": "goods",
+  "name": "Cotton",
+  "forms": [
+   "du Coton",
+   "cotonier",
+   "coton"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Grown in Cephalonia and Chios; the stockings of the women of Milos are of cotton. At Malta the cotton plant is the device of Grand Master Nicolás Cotoner, set on every building raised in his reign, which his critics say cost him nothing.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "myrtle",
+  "type": "goods",
+  "name": "Myrtle",
+  "forms": [
+   "Myrte"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Seen growing out of the bare rock in Cephalonia with lentisk and cyclamen. Common myrtle (<i>Myrtus communis</i>).",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "lentisk",
+  "type": "goods",
+  "name": "Lentisk",
+  "forms": [
+   "Lentisque",
+   "lentisque",
+   "Lentisques"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The commonest shrub of the islands. At Kimolos the seed is eaten by women and children, fed to hens and pigs, and pressed after scalding for an oil used for food, lamps and medicine, sold at twice the price of olive oil; Galland cites Pliny and Dioscorides. On Chios it bears mastic. <i>Pistacia lentiscus</i>.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "cyclamen",
+  "type": "goods",
+  "name": "Cyclamen",
+  "forms": [
+   "Cyclam",
+   "cyclam"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Flowering in the rock clefts of Cephalonia, Milos and Kimolos in autumn, and in leaf at Kythira and Milos in spring; Galland remarks that flowers and leaves follow one another. He first wrote 'Cyclamine'. The autumn species of the Aegean is chiefly <i>Cyclamen graecum</i>.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "grain",
+  "type": "goods",
+  "name": "Wheat and barley",
+  "forms": [
+   "bled",
+   "l'orge",
+   "d'orge"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Galland records where corn grows and where it is wanting: Cephalonia and Chios import wheat, Milos and Kimolos grow wheat and barley, French merchants ship Cretan wheat to Malta and France, and Tenedos and Lesbos are fertile in it. A cargo of barley is coveted by the Provveditore of Kythira. At a Lesbos monastery the nuns thresh with sticks and horses.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "olive-oil",
+  "type": "goods",
+  "name": "Olives and olive oil",
+  "forms": [
+   "huile d'oliue",
+   "Oliuiers",
+   "oliuiers"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The chief trade of Chania, which drew a French consul and merchants after the fall of Candia: a full crop every second year from untended trees. Prices have risen since the growers built stores, and oil no longer pays to ship to France. Kimolos lost its olive trees in the war of Candia.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "currants",
+  "type": "goods",
+  "name": "Currants",
+  "forms": [
+   "raisin de Corinthe",
+   "Raisin de Corinthe"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The chief trade of Cephalonia, mostly with the English. Galland gives the Venetian duty of fifteen écus the thousandweight, the buying and selling prices, the year's crop of 2,200,000 pounds, and the drying in the open. Wine made of them is forbidden to protect the customs. Zante currants, the dried Black Corinth grape.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Zante_currant"
+  ],
+  "checked": true
+ },
+ {
+  "id": "citrus",
+  "type": "goods",
+  "name": "Oranges and lemons",
+  "forms": [
+   "Orangers",
+   "orangers",
+   "oranges",
+   "citronniers",
+   "limoniers",
+   "Limons"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Oranges of extraordinary size in Cephalonia; orange trees on Milos; gardens of orange, citron and lemon trees round Chania. Crete trades oranges and lemons, with chestnuts and walnuts, to the neighbouring islands and the mainland.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "millstones",
+  "type": "goods",
+  "name": "Millstones of Milos",
+  "forms": [
+   "meules de moulins",
+   "meules de",
+   "pierres de moulins"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Milos supplies millstones to nearly all the Archipelago. Galland describes the quarry, so hot that the men work naked, and the stones built of several pieces bound with iron; he attributes the stone to subterranean heat. The Milos millstone is a hard porous volcanic rock, quarried there until modern times.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Milos"
+  ],
+  "checked": true
+ },
+ {
+  "id": "halimus",
+  "type": "goods",
+  "name": "Halimus",
+  "forms": [
+   "l'Halimus"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Among the common shrubs of Milos. The halimus of the herbals is the Mediterranean saltbush or sea orache, <i>Atriplex halimus</i>, a shrub of saline ground.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Atriplex_halimus"
+  ],
+  "checked": true
+ },
+ {
+  "id": "caper",
+  "type": "goods",
+  "name": "Caper",
+  "forms": [
+   "Caprier"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Among the common shrubs of Milos. The caper bush, <i>Capparis spinosa</i>.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "asphodel",
+  "type": "goods",
+  "name": "Asphodel",
+  "forms": [
+   "l'Asphodele"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Among the common plants of Milos. Asphodel (<i>Asphodelus</i>), probably the common <i>Asphodelus ramosus</i> of grazed Aegean hillsides.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "kali",
+  "type": "goods",
+  "name": "Kali",
+  "forms": [
+   "le kali",
+   "kali"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Salt plants on which the cattle graze in the plain between the town of Milos and the shore: kali and prickly kali. Galland first added 'la soude' and 'Crambons' and struck them. Kali is the old name of the saltworts (<i>Salsola</i>), burnt for soda; prickly kali is <i>Salsola kali</i>.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "salt",
+  "type": "goods",
+  "name": "Salt",
+  "forms": [
+   "Saline",
+   "Salines"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The salt pan near the port of Milos supplies very white salt to much of the Archipelago. Galland later sees salt pans on Lesbos.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "hot-springs-of-milos",
+  "type": "goods",
+  "name": "Hot springs of Milos",
+  "forms": [
+   "bain d'eau tiede",
+   "eau vitriolée",
+   "estuue seiche"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Galland describes a warm salt bath in a cave near the port, a scalding salt and vitriolic spring at the sea's edge used against paralysis, another spring under the castle, a dry sweating cave used in May, and warm sulphurous water drunk for difficulty of urine. Milos is volcanic and still has hot springs on the shore of its harbour.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Milos"
+  ],
+  "checked": true
+ },
+ {
+  "id": "sulphur",
+  "type": "goods",
+  "name": "Sulphur",
+  "forms": [
+   "de souffre",
+   "souffre en poudre",
+   "Souffre",
+   "soufres",
+   "soufre"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Sulphur lies under the hot ground of Milos. A vent near the village is held to keep off plague. In the millstone quarry Galland sees veins of pure greenish, nearly transparent sulphur and recognises Pliny's 'nobilissimum in Melo insula' (<i>Natural History</i> 35.174). On his return he finds flowers of sulphur at smoking holes near Agia Kyriaki.",
+  "sources": [
+   "Pliny, <i>Naturalis historia</i> 35.174, https://penelope.uchicago.edu/Thayer/L/Roman/Texts/Pliny_the_Elder/35*.html",
+   "https://en.wikipedia.org/wiki/Milos"
+  ],
+  "checked": true
+ },
+ {
+  "id": "pumice",
+  "type": "goods",
+  "name": "Pumice",
+  "forms": [
+   "pierres de Ponce",
+   "Pierres de Ponce"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Galland compares the pores of the Milos millstone to those of pumice, and notes a small hill at the entrance of the gulf made almost wholly of pumice, which he takes as a sign of past upheavals. Milos is a volcanic island.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "vitriol",
+  "type": "goods",
+  "name": "Vitriol",
+  "forms": [
+   "le vitriol"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Found in a cave on Milos, mixed with other matter. Vitriol is the old name for the metal sulphates, here iron sulphate or the alum for which ancient Melos was known.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "washing-earth",
+  "type": "goods",
+  "name": "Washing earth of Milos and Kimolos",
+  "forms": [
+   "pierre onctueuse",
+   "terre grasse",
+   "semblable a celle de Milo"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "A greasy earth or soft stone, yellowish wet and whitish dry, that the women of Milos and Kimolos use instead of soap, even in sea water, and to clean the hair; it takes out oil stains. This fuller's earth is what the ancients called Cimolian earth, which Pliny says was used to clean cloth.",
+  "sources": [
+   "Pliny, <i>Naturalis historia</i> 35.195–198, https://penelope.uchicago.edu/Thayer/L/Roman/Texts/Pliny_the_Elder/35*.html",
+   "https://en.wikipedia.org/wiki/Cimolian_earth"
+  ],
+  "checked": true
+ },
+ {
+  "id": "ladanum",
+  "type": "goods",
+  "name": "Ladanum",
+  "forms": [
+   "Cistus Ledon",
+   "danum"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The 'laudanum' yielded by the Cistus Ledon on Antimilos, for which, with the wild goats, a leading man of Milos holds the island. Ladanum (labdanum) is the fragrant resin of the rockrose, in the eastern Mediterranean <i>Cistus creticus</i>.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Labdanum"
+  ],
+  "checked": true
+ },
+ {
+  "id": "wild-goats",
+  "type": "goods",
+  "name": "Wild goats",
+  "forms": [
+   "cheures sauuages",
+   "cheures sauua"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The small wild goats of Antimilos, coated like deer, nimble and easily tamed once caught. They are the island's own wild goat, <i>Capra aegagrus pictus</i>. Galland later sees a band of seven wild goats above Cape Baba, hunted in vain by three Turks.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Antimilos"
+  ],
+  "checked": true
+ },
+ {
+  "id": "oleander",
+  "type": "goods",
+  "name": "Oleander",
+  "forms": [
+   "laurier rose",
+   "lauriers",
+   "Lauriers",
+   "Laurier rose"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The 'laurier rose' borders the paths of Milos and, on Lesbos, flowers through summer and autumn round the monastery and arches over the mill stream with the agnus castus. Oleander, <i>Nerium oleander</i>.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "saffron",
+  "type": "goods",
+  "name": "Saffron",
+  "forms": [
+   "Saffran"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Flowers that carpet the hills of Milos and Kimolos at the end of autumn. They are wild autumn crocuses, probably <i>Crocus cartwrightianus</i> or <i>Crocus laevigatus</i>, and not the cultivated saffron.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "slaves",
+  "type": "goods",
+  "name": "Slaves",
+  "forms": [
+   "Esclaues",
+   "esclaues"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Turkish slaves serve at the Grand Master's table at Malta. Galland reports the fear of enslavement by Tripoli ships, eight slaves escaped from Chios and handed back by the Venetians, fourteen Turks embarked at Milos for the King's galleys, and slaves sold by privateers to French merchants at Milos.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "silver-ore",
+  "type": "goods",
+  "name": "Silver ore of Kimolos",
+  "forms": [
+   "mine d'argent",
+   "Mine d'Argent"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The silver mine on the south-east shore that is said to have given Kimolos its name of Argentiera. Local priests say a Genoese worked it with his galleys. Galland finds a vein of heavy black ore and takes pieces, and judges that the work stopped for cost and want of wood.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "cimolian-earth",
+  "type": "goods",
+  "name": "Cimolian earth",
+  "forms": [
+   "terre Cimolienne",
+   "Terra Cimolia"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Pliny's Terra Cimolia, of which the yellow vitriolic earth of Kimolos reminds Galland; he cannot call it the same because the use differs. Pliny's Cimolian earth was a fuller's clay used in medicine and for cleaning cloth, which answers to the washing earth Galland describes next.",
+  "sources": [
+   "Pliny, <i>Naturalis historia</i> 35.195–198, https://penelope.uchicago.edu/Thayer/L/Roman/Texts/Pliny_the_Elder/35*.html",
+   "https://en.wikipedia.org/wiki/Cimolian_earth"
+  ],
+  "checked": true
+ },
+ {
+  "id": "caraboa",
+  "type": "goods",
+  "name": "Caraboa",
+  "forms": [
+   "Caraboa",
+   "caraboa",
+   "terre iaune"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "A yellow earth of Kimolos, vitriolic to the taste, used to blacken leather; rubbed on with sea water it takes a sticky red clay off Galland's hands. He gives the name as Turkish for 'black colour': kara boya, black dye. It is an earth rich in iron sulphate, which blackens tanned leather.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "red-earth",
+  "type": "goods",
+  "name": "Red earth",
+  "forms": [
+   "terre Rouge",
+   "terre rouge",
+   "bole d'Armenie"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "A vein of sticky red earth at Kimolos, and a red earth at the hot ground of Milos that Galland thinks the same as Armenian bole. Armenian bole is a red, iron-rich clay used in medicine and by gilders.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "marcasite",
+  "type": "goods",
+  "name": "Marcasites",
+  "forms": [
+   "Marcassites",
+   "Pyritæ"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Fine marcasites that Galland gathers in the sea at Kimolos. He identifies them with the ancients' Pyritae, so called because they strike fire like flint. Iron pyrites.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "vases-of-kimolos",
+  "type": "goods",
+  "name": "Painted vases of Kimolos",
+  "forms": [
+   "petits vases de"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Small clay vases painted black and red, with two handles and painted festoons, which Galland buys at Kimolos. They came from the west side of the island, where there are remains of buildings and rock-cut tombs. The ancient town and its cemeteries lay at Ellinika on the south-west coast.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "kechri",
+  "type": "goods",
+  "name": "Kechri",
+  "forms": [
+   "bled de Turquie",
+   "kechri"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "'Bled de Turquie', which the people of Kimolos call kechri. Kechri (κεχρί) is the Greek word for millet. 'Blé de Turquie' is ordinarily maize in French, so Galland perhaps means millet, or maize under the Greek name of millet.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "sesame",
+  "type": "goods",
+  "name": "Sesame",
+  "forms": [
+   "Sesame"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Grown at Kimolos and on the islets off Lesbos, where Galland sees it harvested; he first sees the plant growing in a monastery garden on Lesbos. The Greeks strew the seed on bread and cakes. <i>Sesamum indicum</i>.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "figs",
+  "type": "goods",
+  "name": "Figs",
+  "forms": [
+   "figues",
+   "figuiers"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "A few fig trees at Kimolos; figs among the food of ancient Cythera in Heraclides; many trees near the monasteries of Chios, whose fruit is sent to neighbouring countries and to Constantinople.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "wax",
+  "type": "goods",
+  "name": "Wax",
+  "forms": [
+   "de la cire",
+   "Cire"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Bought by the French merchants at Chania with silk and cheese. Pliny mixes wax with lentisk oil for bruises.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "narcissus",
+  "type": "goods",
+  "name": "Narcissus",
+  "forms": [
+   "Narcisse"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "A small single narcissus flowering in autumn on the hills of Kimolos. Probably the autumn narcissus, <i>Narcissus serotinus</i> in the old sense.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "cheese",
+  "type": "goods",
+  "name": "Cheese",
+  "forms": [
+   "fromages",
+   "fromage",
+   "Misitrais",
+   "Misitra"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Fresh cheeses of Kimolos; the goat cheese of Crete in rounds of ten to twenty pounds, the best from Sfakia; the sheep and goat cheese of Lesbos. Galland compares the 'cooked cheese' of ancient Cythera with the Misitra of the islands: mizithra, a soft whey cheese of sheep's or goat's milk.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mizithra"
+  ],
+  "checked": true
+ },
+ {
+  "id": "alectryolophos",
+  "type": "goods",
+  "name": "Alectryolophos",
+  "forms": [
+   "Alectryolophos",
+   "Crista galli"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "A plant Galland notes at Kimolos under its herbal names. Alectorolophos or Crista galli, 'cock's comb', is in the herbals the yellow rattle (<i>Rhinanthus</i>), a meadow plant; what he saw on Kimolos is not identified.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Rhinanthus_minor"
+  ],
+  "checked": true
+ },
+ {
+  "id": "tragacanth",
+  "type": "goods",
+  "name": "Tragacanth",
+  "forms": [
+   "Tragacanthe",
+   "Tragacantha",
+   "Aliphonos"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "A spiny shrub common on Milos; at Kimolos a kind that the priest Georgi names Aliphonos, and two kinds at Kythira. Tragacantha in the herbals is the spiny milk-vetch (<i>Astragalus</i>); Galland may also mean other thorny cushion shrubs of the islands. The name Aliphonos was not found elsewhere.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "quince",
+  "type": "goods",
+  "name": "Quinces",
+  "forms": [
+   "mala Cydonia",
+   "les coins"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Quince trees still grow in the gardens of Chania, the ancient Kydonia, from which the fruit took its Latin name, mala Cydonia. The quince is <i>Cydonia oblonga</i>.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "silk",
+  "type": "goods",
+  "name": "Silk",
+  "forms": [
+   "de la soie",
+   "Soie"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Bought by French merchants at Chania; a product of Chios, where the monastery's tithe of silk is worth about four thousand écus and damasks and silk stockings are made. A flute leaves Smyrna with three hundred bales.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "dittany",
+  "type": "goods",
+  "name": "Dittany",
+  "forms": [
+   "dictame"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The famous dittany of Crete, sent to many parts of Christendom. Galland did not see it, since it grows far off in the mountains, clinging to the rocks. <i>Origanum dictamnus</i>, found wild only on the cliffs and gorges of Crete.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Origanum_dictamnus"
+  ],
+  "checked": true
+ },
+ {
+  "id": "epithymum",
+  "type": "goods",
+  "name": "Epithymum",
+  "forms": [
+   "Epithymum",
+   "Epithymbra",
+   "Epithy",
+   "Surthym",
+   "Sarriette"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "A drug traded from Crete, which Galland has also seen near the Sainte-Baume in Provence. He explains it as a thyme with filaments on its leaves, 'on-thyme', and Epithymbra as the same on savory. The filaments are the parasitic dodder, <i>Cuscuta epithymum</i>, which grows on thyme and was used as a purgative.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Cuscuta_epithymum"
+  ],
+  "checked": true
+ },
+ {
+  "id": "thyme",
+  "type": "goods",
+  "name": "Thyme",
+  "forms": [
+   "Thymos",
+   "Thym"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The commonest plant of the Akrotiri peninsula of Chania, where the peasants call it Thymos and burn it dry to heat ovens. Galland credits it for the honey of the district. Also on Milos and Kythira. The Aegean thyme is <i>Thymbra capitata</i>.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "greek-manuscripts",
+  "type": "goods",
+  "name": "Greek manuscripts",
+  "forms": [
+   "Manuscrits",
+   "Manuscrit",
+   "manuscrit"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "At Chania, where the Venetians had long since stripped the monasteries, he buys the commentary of Acacius of St Sabas on the Great Canon of Andrew of Crete. At Chios he sees those of Nea Moni and buys three, among them an Iliad dated 1486; at Smyrna a volume of councils and lives of saints.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "fossil-shells",
+  "type": "goods",
+  "name": "Fossil shells",
+  "forms": [
+   "coquilles marines",
+   "coquillages petrifiés",
+   "coquilles d'huistres",
+   "Coquilles"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Petrified sea shells in the rock of the Akrotiri of Chania up to the summit, in the bastions of Souda, high on Milos, and at Kythira, where there are oysters and scallops of great size. Galland holds them bred in the sea. The living oyster with one red spiny valve fished at Kythira is probably the thorny oyster, <i>Spondylus gaederopus</i>.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Spondylus_gaederopus"
+  ],
+  "checked": true
+ },
+ {
+  "id": "petrified-crab",
+  "type": "goods",
+  "name": "Petrified crab",
+  "forms": [
+   "Cancre"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "A stone in the exact form of a crab, less part of a claw, given to Galland by the French consul at Chania and said to come from Crete. He judges it an internal cast: earth that filled the empty shell and hardened.",
+  "sources": [],
+  "checked": false,
+  "leaves": [
+   [
+    150,
+    151
+   ]
+  ]
+ },
+ {
+  "id": "galatsides",
+  "type": "goods",
+  "name": "Galatsides",
+  "forms": [
+   "laiterons",
+   "coste conighiere"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "A kind of sow-thistle that Galland gathers for salad on the coast near Souda, with burnet. The Greeks call it Galatsides for its milk, the Provençaux 'coste conighiere' because rabbits eat it. It is <i>Reichardia picroides</i>, still eaten raw in Crete as galatsida.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Reichardia_picroides"
+  ],
+  "checked": true
+ },
+ {
+  "id": "chicory",
+  "type": "goods",
+  "name": "Chicory",
+  "forms": [
+   "chicorée"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Wild chicory, fine and white, gathered for salad near Souda and in Lent on Milos, and a spiny chicory that grows only near the sea, also at Kythira. The spiny one is <i>Cichorium spinosum</i>, the stamnagathi of Crete.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "ascolymbros",
+  "type": "goods",
+  "name": "Ascolymbros",
+  "forms": [
+   "Ascolymbros",
+   "Glycirrhizam"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "A thistle that the Greeks of Crete and Milos gather and eat boiled, with oil and vinegar. Galland cites Belon, who says the sweet root is eaten raw. It is the golden thistle, <i>Scolymus hispanicus</i>, still called askolymbros in Crete.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "carob",
+  "type": "goods",
+  "name": "Carob",
+  "forms": [
+   "Caroubiers"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Bushes on the Akrotiri peninsula of Chania. The carob tree, <i>Ceratonia siliqua</i>.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "anagyris",
+  "type": "goods",
+  "name": "Anagyris foetida",
+  "forms": [
+   "Anagyris"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Bushes on the Akrotiri of Chania, and seen in flower on a later walk. <i>Anagyris foetida</i>, the stinking bean trefoil, a shrub that flowers in winter.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Anagyris_foetida"
+  ],
+  "checked": true
+ },
+ {
+  "id": "squill",
+  "type": "goods",
+  "name": "Squill",
+  "forms": [
+   "Squille",
+   "Σκελετουρα"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Everywhere on the Akrotiri of Chania and at Kythira. The peasants call it Skeletoura and use the corrosive root on the sores of asses. The sea squill, <i>Drimia maritima</i> in the broad sense, still called askeletoura in Crete.",
+  "sources": [
+   "https://www.cretanbeaches.com/en/flora/sea-squill",
+   "https://en.wikipedia.org/wiki/Drimia_maritima"
+  ],
+  "checked": true
+ },
+ {
+  "id": "ferula",
+  "type": "goods",
+  "name": "Ferula",
+  "forms": [
+   "ferule",
+   "ἀρθήκια"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The giant fennel, just sprouting on the Akrotiri of Chania. The Greeks call it arthikia, from the ancient narthex. The captain of the tartane tells Galland that fire is made by rubbing two dry stalks, peeled where they meet. <i>Ferula communis</i>, the narthex in which Prometheus carried fire.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ferula_communis"
+  ],
+  "checked": true
+ },
+ {
+  "id": "honey",
+  "type": "goods",
+  "name": "Honey",
+  "forms": [
+   "miel"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The thyme honey of the village of the Cisterns and of all the Akrotiri of Chania is the best in Crete. Galland tastes it in the comb and ranks it with the honey of Narbonne. Honey was also among the produce of ancient Cythera.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "purple",
+  "type": "goods",
+  "name": "Purple",
+  "forms": [
+   "pourpre"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The purple dye drawn from shells fished on the shores of Kythira, from which Stephanus of Byzantium derives the island's old names Porphyrussa and Porphyris. The dye came from murex shells.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "temple-of-aphrodite-kythira",
+  "type": "place",
+  "name": "Temple of Venus the Heavenly",
+  "forms": [
+   "temple de Venus"
+  ],
+  "modern": "Sanctuary of Aphrodite Urania, Palaiokastro, Kythira",
+  "lat": 36.2267,
+  "lon": 23.0814,
+  "approx": true,
+  "note": "The ancient temple in the town of Cythera, where the goddess was shown armed. Galland follows Pausanias, who calls the sanctuary of Aphrodite Urania the oldest of the goddess among the Greeks, with an armed wooden image. It stood at the ancient town above Skandeia, at Palaiokastro near Avlemonas.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Temple_of_Aphrodite,_Kythira"
+  ],
+  "checked": true
+ },
+ {
+  "id": "sage",
+  "type": "goods",
+  "name": "Great sage",
+  "forms": [
+   "grande sauge"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Among the plants of the shore of Kythira in winter. Probably the Greek sage, <i>Salvia fruticosa</i>.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "mandrake",
+  "type": "goods",
+  "name": "Mandrake",
+  "forms": [
+   "Mandragore"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "In flower at Kythira in winter. The mandrake, <i>Mandragora officinarum</i>, which flowers in winter in Greece.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "aspalathus",
+  "type": "goods",
+  "name": "Aspalathus",
+  "forms": [
+   "Aspalathus"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "A thorny shrub at Kythira. The aspalathus of the herbals is commonly taken for the spiny broom <i>Calicotome villosa</i>, still called aspalathos in Greece.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "hyacinth",
+  "type": "goods",
+  "name": "Hyacinth",
+  "forms": [
+   "hyacinthe"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "'A kind of hyacinth' in flower at Kythira in winter. Not identified.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "spiny-broom",
+  "type": "goods",
+  "name": "Spiny broom",
+  "forms": [
+   "Genest épineux"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "'A kind of thorny broom' at Kythira. Perhaps <i>Genista acanthoclada</i> or <i>Calicotome villosa</i>; not identified.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "rock-tombs-of-kythira",
+  "type": "place",
+  "name": "Rock-cut tombs of Kythira",
+  "forms": [
+   "caueaux"
+  ],
+  "modern": "near Avlemonas, Kythira",
+  "lat": 36.23,
+  "lon": 23.07,
+  "approx": true,
+  "note": "Low, wide vaults cut with the chisel in a sea cliff near the ruined castle and the cove of St Nicolas, with troughs that Galland takes for coffins; some are overturned by earthquakes. St Nicolas is Avlemonas. These are probably the chamber tombs of the ancient settlement at Kastri and Palaiopoli.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "black-glazed-vases",
+  "type": "goods",
+  "name": "Black-glazed vases",
+  "forms": [
+   "vases vernissés de noir"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Sherds of vases 'glazed black in the ancient manner' that Galland picks up among the ruins of the castle on a headland of Kythira, and takes as proof of its age. Greek black-glaze pottery; the site is probably Kastri, the ancient Skandeia.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "turkey-carpets",
+  "type": "goods",
+  "name": "Turkey carpets",
+  "forms": [
+   "tapis de Turquie"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Fine Turkey carpets on which the body is laid on the bier at a Greek funeral that Galland describes.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "anemone",
+  "type": "goods",
+  "name": "Anemone",
+  "forms": [
+   "anémone",
+   "mones de differentes"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Anemones of many colours strew the paths of Milos in March. Galland counts up to eleven petals and a flowering season from December to March, against Mattioli's six petals and month of May. The crown anemone, <i>Anemone coronaria</i>.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "camomile",
+  "type": "goods",
+  "name": "Camomile",
+  "forms": [
+   "Camomille"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "In the fields of Milos in March. Camomile, <i>Matricaria chamomilla</i> or a related mayweed.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "daisy",
+  "type": "goods",
+  "name": "Daisy",
+  "forms": [
+   "Marguerite",
+   "Bellis"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The daisy 'which herbalists call Bellis', in the fields of Milos in March. <i>Bellis</i>, probably the annual daisy <i>Bellis annua</i>.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "groundsel",
+  "type": "goods",
+  "name": "Groundsel",
+  "forms": [
+   "Seneçon"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "In the fields of Milos in March. Groundsel, <i>Senecio vulgaris</i>.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "rocket",
+  "type": "goods",
+  "name": "Rocket",
+  "forms": [
+   "Roquette"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "In the fields of Milos; the wild kind is gathered by the peasants in the Greek Lent and sold, under no name but χόρτον, 'herb'. Wild rocket, <i>Eruca vesicaria</i> or <i>Diplotaxis</i>.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "clary",
+  "type": "goods",
+  "name": "Clary",
+  "forms": [
+   "Oruale",
+   "Horminum"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "'Orvale, or Horminum', in the fields of Milos in March. The horminum of the herbals is the annual clary, <i>Salvia viridis</i>.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "caryophyllus",
+  "type": "goods",
+  "name": "Caryophyllus",
+  "forms": [
+   "Caryophyllus"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The red flowers of 'a small kind of Caryophyllus' on Milos in March. Caryophyllus is the herbalists' name for the pinks; a small wild pink or catchfly. Not identified.",
+  "sources": [],
+  "checked": false
+ }
+]

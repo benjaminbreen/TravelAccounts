@@ -1,0 +1,23 @@
+[
+ {
+  "first": "soi",
+  "second": "soi=",
+  "correct": "soi=",
+  "verdict": "second",
+  "note": "double stroke"
+ },
+ {
+  "first": "tien",
+  "second": "tient",
+  "correct": "tien[?]",
+  "verdict": "unreadable",
+  "note": "faint; no t can be seen before peuplée but one cannot be excluded"
+ },
+ {
+  "first": "=",
+  "second": "",
+  "correct": "",
+  "verdict": "second",
+  "note": "stroke after n'en is a line-end filler; no word is divided"
+ }
+]

@@ -1,0 +1,41 @@
+[
+ {
+  "first": "qui",
+  "second": "",
+  "correct": "~~qui~~",
+  "verdict": "second",
+  "note": "the inserted qui is struck"
+ },
+ {
+  "first": "",
+  "second": "nostre",
+  "correct": "nostre",
+  "verdict": "second",
+  "note": "not struck"
+ },
+ {
+  "first": "vne en experiense",
+  "second": "vn peu ennuieuse",
+  "correct": "un peu ennuieuse.",
+  "verdict": "neither",
+  "note": "second reading right except the first word, which has a rounded u"
+ },
+ {
+  "first": "vne",
+  "second": "une",
+  "correct": "vne",
+  "verdict": "first"
+ },
+ {
+  "first": "nauigation",
+  "second": "navigation",
+  "correct": "navigation",
+  "verdict": "second"
+ },
+ {
+  "first": "d auoir esté",
+  "second": "de nous estre",
+  "correct": "de nous estre",
+  "verdict": "second"
+ }
+]

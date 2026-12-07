@@ -1,0 +1,16 @@
+[
+  {
+    "first": "Sans guere",
+    "second": "dont i ai esté peu",
+    "correct": "dont i'ay esté peu[?]",
+    "verdict": "neither",
+    "note": "'Sans estre beaucoup' is struck as a whole; the words above begin 'dont' and end 'peu'; the verb looks like i'ay with a y"
+  },
+  {
+    "first": "",
+    "second": "de la plus part des villes",
+    "correct": "de la plus part[?] des villes[?]",
+    "verdict": "second",
+    "note": "'de la plus part' above the line running into the right margin, 'des villes' in the left margin before 'ordinaires'"
+  }
+]

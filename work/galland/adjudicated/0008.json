@@ -1,0 +1,43 @@
+[
+ {
+  "first": "vn",
+  "second": "un",
+  "correct": "d'vn",
+  "verdict": "first"
+ },
+ {
+  "first": "###",
+  "second": "# # ce françois etoit un jeune hom e de Toulon accusé d avoir assassiné un officier et qui pour eviter les poursuittes s etoit refugié en Sardaigne",
+  "correct": "",
+  "verdict": "equivalent",
+  "note": "the keying sign and the later-hand marginal note; first reader put the note in margin, second in the text"
+ },
+ {
+  "first": "",
+  "second": "et",
+  "correct": "^~~Et~~^",
+  "verdict": "neither",
+  "note": "a small Et above the line before on, struck through"
+ },
+ {
+  "first": "",
+  "second": "fit voir",
+  "correct": "fit voir",
+  "verdict": "second",
+  "note": "the caret for the insertion stands after fit voir"
+ },
+ {
+  "first": "fit voir",
+  "second": "",
+  "correct": "",
+  "verdict": "second",
+  "note": "as above"
+ },
+ {
+  "first": "fust",
+  "second": "fut",
+  "correct": "fu..",
+  "verdict": "unreadable",
+  "note": "fu followed by one or two letters blotted and struck; st or t cannot be told"
+ }
+]

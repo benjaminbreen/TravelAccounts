@@ -1,0 +1,16 @@
+[
+ {
+  "first": "plus",
+  "second": "plusieurs",
+  "correct": "plusieurs",
+  "verdict": "second",
+  "note": "the ending \"ieurs\" is heavily inked over (retouched or blotted), letters and i-dot still visible; no separate struck word"
+ },
+ {
+  "first": "Reis",
+  "second": "Reïs",
+  "correct": "Reis",
+  "verdict": "first",
+  "note": "single mark over i"
+ }
+]

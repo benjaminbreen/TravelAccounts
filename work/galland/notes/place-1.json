@@ -1,0 +1,1559 @@
+[
+ {
+  "id": "rollot",
+  "type": "place",
+  "name": "Rollo",
+  "forms": [
+   "Rollo",
+   "Picardie"
+  ],
+  "modern": "Rollot, Somme, France",
+  "lat": 49.5897,
+  "lon": 2.6544,
+  "approx": false,
+  "note": "A later hand notes on the first leaf of each volume that Galland was born in 1646 at Rollo in Picardy. Rollot, a village near Montdidier in the Somme.",
+  "sources": [
+   "Wikipedia, \"Rollot\", https://en.wikipedia.org/wiki/Rollot"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q711896"
+ },
+ {
+  "id": "milos",
+  "type": "place",
+  "name": "Milo",
+  "forms": [
+   "Milo",
+   "milo",
+   "Melos",
+   "Μῆλος",
+   "Melo insulâ"
+  ],
+  "modern": "Milos, Cyclades, Greece",
+  "lat": 36.6875,
+  "lon": 24.4325,
+  "approx": false,
+  "note": "Island where Galland lands on 23 October 1679 and from which the first two letters are dated. He describes its village and castle, salt works, hot springs, sulphur, millstone quarries, clergy, dress and customs, the carnival, an earthquake and the corsairs' market, and leaves it for good on 21 March 1680. Milos in the Cyclades.",
+  "sources": [
+   "Wikipedia, \"Milos\", https://en.wikipedia.org/wiki/Milos"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q203979"
+ },
+ {
+  "id": "malta",
+  "type": "place",
+  "name": "Malte",
+  "forms": [
+   "Malte",
+   "malte"
+  ],
+  "modern": "Malta",
+  "lat": 35.9,
+  "lon": 14.5167,
+  "approx": false,
+  "note": "Reached on 27 September 1679 and left on 6 October. Galland describes the reception of the ambassador by the Grand Master, the cabinets of curiosities, the physicians' dispute over fossils, the Inquisitor, the churches painted by Mattia Preti, the ancient coins and the state of the Order of St John.",
+  "sources": [
+   "Wikipedia, \"Malta\", https://en.wikipedia.org/wiki/Malta"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q233"
+ },
+ {
+  "id": "paris",
+  "type": "place",
+  "name": "Paris",
+  "forms": [
+   "Paris",
+   "paris",
+   "Sorbonne",
+   "Place Roiale",
+   "Abbaye de sainte Geneuiefue"
+  ],
+  "modern": "Paris, France",
+  "lat": 48.8567,
+  "lon": 2.3522,
+  "approx": false,
+  "note": "Galland's point of comparison for squares, cabinets, measures, cheeses, oysters and balls. He names the Sorbonne, the Place Royale (now Place des Vosges), the cabinet of the abbey of Sainte-Geneviève and the faculty of medicine, which was consulted on the plague at Malta.",
+  "sources": [
+   "Wikipedia, \"Paris\", https://en.wikipedia.org/wiki/Paris"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q90"
+ },
+ {
+  "id": "levant",
+  "type": "place",
+  "name": "Levant",
+  "forms": [
+   "LE LEVANT",
+   "mers du Leuant",
+   "mers du Levant",
+   "Compagnie du"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The eastern Mediterranean lands under Ottoman rule, which give the work its title. Galland speaks of the corsairs of its seas and of goods shipped for the Compagnie du Levant, the French trading company founded in 1670. As a wind name Levant is the east wind.",
+  "sources": [
+   "Wikipedia, \"Levant\", https://en.wikipedia.org/wiki/Levant"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q81483"
+ },
+ {
+  "id": "mediterranean-sea",
+  "type": "place",
+  "name": "Mediterranée",
+  "forms": [
+   "Mer Mediterranée",
+   "mer Mediterranée",
+   "Mediterranée",
+   "Mediterranee"
+  ],
+  "modern": "Mediterranean Sea",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Galland uses the Mediterranean sailors' names for the winds. At Constantinople he reports an experiment by Père Besnier and an Italian gentleman which concluded that its waters run up towards the Black Sea below the surface current, and withholds assent until it is repeated at the Dardanelles.",
+  "sources": [
+   "Wikipedia, \"Mediterranean Sea\", https://en.wikipedia.org/wiki/Mediterranean_Sea"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q4918"
+ },
+ {
+  "id": "toulon",
+  "type": "place",
+  "name": "Toulon",
+  "forms": [
+   "Toulon"
+  ],
+  "modern": "Toulon, Var, France",
+  "lat": 43.1258,
+  "lon": 5.9306,
+  "approx": false,
+  "note": "Port where Guilleragues embarked on the king's ship on 11 September 1679. Galland gives it as the home of a fugitive taken at Cagliari and of the renegade Hassan Aga, and compares the size of the castle of Chios to it.",
+  "sources": [
+   "Wikipedia, \"Toulon\", https://en.wikipedia.org/wiki/Toulon"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q44160"
+ },
+ {
+  "id": "aleppo",
+  "type": "place",
+  "name": "Alep",
+  "forms": [
+   "Alep"
+  ],
+  "modern": "Aleppo, Syria",
+  "lat": 36.2,
+  "lon": 37.16,
+  "approx": false,
+  "note": "Seat of the Jesuit mission of which Father Nau was superior and of the French consulate to which the chevalier d'Arvieux was travelling in 1679; François Picquet had been consul there before him.",
+  "sources": [
+   "Wikipedia, \"Aleppo\", https://en.wikipedia.org/wiki/Aleppo"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q41183"
+ },
+ {
+  "id": "holy-land",
+  "type": "place",
+  "name": "Terre sainte",
+  "forms": [
+   "terre sainte",
+   "galilee",
+   "Jerusalem"
+  ],
+  "modern": "",
+  "lat": 31.78,
+  "lon": 35.23,
+  "approx": true,
+  "note": "Galland refers to Father Michel Nau's printed relations of Galilee and of the journey to the Holy Land, which Nau made in 1674 in the company of the ambassador Nointel and of Galland himself.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "italy",
+  "type": "place",
+  "name": "Italie",
+  "forms": [
+   "Italie"
+  ],
+  "modern": "Italy",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Named in passing: Father Nau had travelled through it, dried plants in a Maltese cabinet came from it, and the nephew of Cardinal Chigi returned there from Constantinople. Galland also cites Italian usage and Italian words throughout.",
+  "sources": [],
+  "checked": false,
+  "ref": "wikidata:Q38"
+ },
+ {
+  "id": "france",
+  "type": "place",
+  "name": "France",
+  "forms": [
+   "France",
+   "france"
+  ],
+  "modern": "France",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Named throughout for its ships, consuls, coin and trade. Oil and wheat are sent to it from Crete, slaves are carried to it, and Galland considers bringing the manufacture of the silk girdles of Chios into it.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "cassis",
+  "type": "place",
+  "name": "Cassis",
+  "forms": [
+   "Cassis"
+  ],
+  "modern": "Cassis, Bouches-du-Rhône, France",
+  "lat": 43.2167,
+  "lon": 5.5389,
+  "approx": false,
+  "note": "Small Provençal port east of Marseille. A bark from it reached Malta in four or five days while Galland was there, and it was the home of Jean Bonnet, the new French consul for Thessaloniki.",
+  "sources": [
+   "Wikipedia, \"Cassis\", https://en.wikipedia.org/wiki/Cassis"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q243002"
+ },
+ {
+  "id": "la-seyne-sur-mer",
+  "type": "place",
+  "name": "la Seine",
+  "forms": [
+   "la Seine"
+  ],
+  "modern": "La Seyne-sur-Mer, Var, France",
+  "lat": 43.1,
+  "lon": 5.883,
+  "approx": false,
+  "note": "A ship \"de la Seine\" reached Malta in a few days during Galland's stay. La Seyne, the port on the roadstead of Toulon.",
+  "sources": [
+   "Wikipedia, \"La Seyne-sur-Mer\", https://en.wikipedia.org/wiki/La_Seyne-sur-Mer"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q208866"
+ },
+ {
+  "id": "cagliari",
+  "type": "place",
+  "name": "Cagliari",
+  "forms": [
+   "Cagliari"
+  ],
+  "modern": "Cagliari, Sardinia, Italy",
+  "lat": 39.2278,
+  "lon": 9.1111,
+  "approx": false,
+  "note": "Capital of Sardinia, where the convoy put in six days out from Toulon and a dispute arose over the salute. Galland saw from the roadstead an old upper town and a new lower one, a closed port for two galleys, and notes the unhealthy air, the water brought in carts and the four languages in use.",
+  "sources": [
+   "Wikipedia, \"Cagliari\", https://en.wikipedia.org/wiki/Cagliari"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q1897"
+ },
+ {
+  "id": "sardinia",
+  "type": "place",
+  "name": "Sardaigne",
+  "forms": [
+   "Sardaigne"
+  ],
+  "modern": "Sardinia, Italy",
+  "lat": 40,
+  "lon": 9,
+  "approx": false,
+  "note": "Island held by the king of Spain, of which Cagliari is the capital. Galland notes its towns and villages, woods, ploughland, game and esteemed horses.",
+  "sources": [
+   "Wikipedia, \"Sardinia\", https://en.wikipedia.org/wiki/Sardinia"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q1462"
+ },
+ {
+  "id": "spain",
+  "type": "place",
+  "name": "Espagne",
+  "forms": [
+   "Espagne"
+  ],
+  "modern": "Spain",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The king of Spain holds Sardinia, Pantelleria, Sicily and Calabria, and keeps two galleys at Cagliari. Galland also names Spanish wine and the war between France and Spain in which the corsair Crevilliers flew his flag.",
+  "sources": [],
+  "checked": false,
+  "ref": "wikidata:Q29"
+ },
+ {
+  "id": "constantinople",
+  "type": "place",
+  "name": "Constantinople",
+  "forms": [
+   "Constantinople",
+   "constantinople",
+   "Constinople",
+   "tinople"
+  ],
+  "modern": "Istanbul, Turkey",
+  "lat": 41.0125,
+  "lon": 28.98,
+  "approx": false,
+  "note": "Destination of the ambassador Guilleragues and of Galland, who arrived in October 1680 and dated the third letter there on 1 November. He describes the arrival by the Seraglio point, the lamps on the minarets in Ramadan, the Bairam and the sultan's departure, and reports news of its fires, patriarchs and envoys.",
+  "sources": [
+   "Wikipedia, \"Constantinople\", https://en.wikipedia.org/wiki/Constantinople"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q16869"
+ },
+ {
+  "id": "capo-carbonara",
+  "type": "place",
+  "name": "Cap Carbonnaire",
+  "forms": [
+   "Cap Carbonnaire"
+  ],
+  "modern": "Capo Carbonara, Sardinia, Italy",
+  "lat": 39.105,
+  "lon": 9.5147,
+  "approx": false,
+  "note": "Cape on the east side of the gulf at the head of which Cagliari stands. Capo Carbonara, the south-eastern point of Sardinia.",
+  "sources": [
+   "Wikipedia, \"Cape Carbonara\", https://en.wikipedia.org/wiki/Cape_Carbonara"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q921014"
+ },
+ {
+  "id": "capo-di-pula",
+  "type": "place",
+  "name": "Cap de Poule",
+  "forms": [
+   "Poule"
+  ],
+  "modern": "Capo di Pula, Sardinia, Italy",
+  "lat": 38.985,
+  "lon": 9.018,
+  "approx": true,
+  "note": "Cape on the west side of the gulf of Cagliari. Capo di Pula, the headland of ancient Nora near the town of Pula.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "tripoli",
+  "type": "place",
+  "name": "Tripoli",
+  "forms": [
+   "Tripoli"
+  ],
+  "modern": "Tripoli, Libya",
+  "lat": 32.8875,
+  "lon": 13.1875,
+  "approx": false,
+  "note": "Tripoli of Barbary. Four of the king's ships had just blockaded eleven vessels in its port in September 1679. France was not at peace with it, and its corsairs, who used Chios and Phocaea and raised a tumult against Nointel at Chios in 1675, delayed Galland's departure for Smyrna in 1680.",
+  "sources": [
+   "Wikipedia, \"Tripoli, Libya\", https://en.wikipedia.org/wiki/Tripoli%2C_Libya"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q3579"
+ },
+ {
+  "id": "barbary",
+  "type": "place",
+  "name": "Barbarie",
+  "forms": [
+   "Barbarie"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The North African coast of the regencies of Algiers, Tunis and Tripoli. Galland writes of Tripoli of Barbary and of the ships of Barbary that take Christian corsairs.",
+  "sources": [
+   "Wikipedia, \"Barbary Coast\", https://en.wikipedia.org/wiki/Barbary_Coast"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q501768"
+ },
+ {
+  "id": "zembra",
+  "type": "place",
+  "name": "les Imbres",
+  "forms": [
+   "les Imbres",
+   "Ægimori"
+  ],
+  "modern": "Zembra and Zembretta, Tunisia",
+  "lat": 37.1361,
+  "lon": 10.8089,
+  "approx": false,
+  "note": "Small desert island with rocks at the mouth of the gulf of Tunis, sighted on 24 September 1679. Galland takes it for the Ægimori of Pliny. Zembra and its islet Zembretta off Cap Bon, the ancient Aegimurus.",
+  "sources": [
+   "Wikipedia, \"Zembra\", https://en.wikipedia.org/wiki/Zembra"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q189292"
+ },
+ {
+  "id": "gulf-of-tunis",
+  "type": "place",
+  "name": "Golfe de Carthage",
+  "forms": [
+   "Golfe de Carthage",
+   "Tunis"
+  ],
+  "modern": "Gulf of Tunis, Tunisia",
+  "lat": 37,
+  "lon": 10.5,
+  "approx": true,
+  "note": "The gulf of Carthage, \"or, as people say today, of Tunis\", at whose entrance the Imbres lie.",
+  "sources": [
+   "Wikipedia, \"Gulf of Tunis\", https://en.wikipedia.org/wiki/Gulf_of_Tunis"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q1143820",
+  "leaves": [
+   [
+    12,
+    12
+   ]
+  ]
+ },
+ {
+  "id": "cap-bon",
+  "type": "place",
+  "name": "Cap Bon",
+  "forms": [
+   "Cap Bon",
+   "Promontorium Mercurij",
+   "Cap de Mercure"
+  ],
+  "modern": "Cap Bon (Ras Addar), Tunisia",
+  "lat": 37.08,
+  "lon": 11.04,
+  "approx": true,
+  "note": "Cape rounded on 24 September 1679, facing Sicily, which Galland calls the farthest point of Africa into the Mediterranean and identifies with the Promontorium Mercurii of the ancients. Cap Bon, the north-eastern point of Tunisia.",
+  "sources": [
+   "Wikipedia, \"Cape Bon\", https://en.wikipedia.org/wiki/Cape_Bon"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q849879"
+ },
+ {
+  "id": "sicily",
+  "type": "place",
+  "name": "Sicile",
+  "forms": [
+   "Sicile"
+  ],
+  "modern": "Sicily, Italy",
+  "lat": 37.5,
+  "lon": 14,
+  "approx": false,
+  "note": "Faced by Cap Bon. Pantelleria depends on it, its wine goes to Malta, and most of the Jesuits at Malta are Sicilians. Galland counts its Greeks, subjects of Spain, among those who are latinised.",
+  "sources": [
+   "Wikipedia, \"Sicily\", https://en.wikipedia.org/wiki/Sicily"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q1460"
+ },
+ {
+  "id": "africa",
+  "type": "place",
+  "name": "Afrique",
+  "forms": [
+   "Afrique"
+  ],
+  "modern": "Africa",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Named once: Cap Bon is its most advanced point in the Mediterranean.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "pantelleria",
+  "type": "place",
+  "name": "Pantalarie",
+  "forms": [
+   "Pantalarie",
+   "Cossyra",
+   "COSSura",
+   "Cosra",
+   "Cossura",
+   "COSSVRA",
+   "Patoüillerie"
+  ],
+  "modern": "Pantelleria, Italy",
+  "lat": 36.7875,
+  "lon": 11.9925,
+  "approx": false,
+  "note": "Island passed close on 25 September 1679: a high barren mountain with a fort, sending wood and wine to Malta and held for the king of Spain. Galland gives its ancient name Cossura from coins, the Maltese name Cosra, and the Provençal sailors' nickname La Patoüillerie for its storms. Pantelleria, the ancient Cossyra.",
+  "sources": [
+   "Wikipedia, \"Pantelleria\", https://en.wikipedia.org/wiki/Pantelleria"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q481758"
+ },
+ {
+  "id": "gozo",
+  "type": "place",
+  "name": "Goze",
+  "forms": [
+   "Goze",
+   "Gaulos"
+  ],
+  "modern": "Gozo, Malta",
+  "lat": 36.05,
+  "lon": 14.25,
+  "approx": false,
+  "note": "Small island next to Malta, which draws most of its fruit and vegetables from it. Galland gives its ancient name Gaulos and has seen a coin inscribed ΓΑΥΛΙΤΩΝ.",
+  "sources": [
+   "Wikipedia, \"Gozo\", https://en.wikipedia.org/wiki/Gozo"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q170488"
+ },
+ {
+  "id": "comino",
+  "type": "place",
+  "name": "Isle de Cumin",
+  "forms": [
+   "Isle de Cumin"
+  ],
+  "modern": "Comino, Malta",
+  "lat": 36.0114,
+  "lon": 14.3367,
+  "approx": false,
+  "note": "Island less than a league round between Gozo and Malta, named for the cumin it grows, whose seed the Maltese trade.",
+  "sources": [
+   "Wikipedia, \"Comino\", https://en.wikipedia.org/wiki/Comino"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q191098"
+ },
+ {
+  "id": "valletta",
+  "type": "place",
+  "name": "la Valette",
+  "forms": [
+   "la Valette"
+  ],
+  "modern": "Valletta, Malta",
+  "lat": 35.8983,
+  "lon": 14.5125,
+  "approx": false,
+  "note": "The new town of Malta, before which the king's ship anchored and where Guilleragues was lodged in a palace newly built for a nephew of the Grand Master.",
+  "sources": [
+   "Wikipedia, \"Valletta\", https://en.wikipedia.org/wiki/Valletta"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q23800"
+ },
+ {
+  "id": "barraque-neuve",
+  "type": "place",
+  "name": "Barraque neuue",
+  "forms": [
+   "Barraque neuue"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Battery at Valletta opposite which the king's ship anchored and which returned its salute with fifteen guns and twelve mortars. Perhaps one of the two Barrakka terraces on the harbour bastions of Valletta. Not identified.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "st-johns-co-cathedral",
+  "type": "place",
+  "name": "Saint Jean",
+  "forms": [
+   "Saint Jean"
+  ],
+  "modern": "St John's Co-Cathedral, Valletta, Malta",
+  "lat": 35.8978,
+  "lon": 14.5128,
+  "approx": false,
+  "note": "Conventual church of the Order at Valletta, painted by Mattia Preti, the \"Cavalier Matthias\". Its Grand Prior kept a cabinet of pictures.",
+  "sources": [
+   "Wikipedia, \"St John's Co-Cathedral\", https://en.wikipedia.org/wiki/St_John%27s_Co-Cathedral"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q613619",
+  "leaves": [
+   [
+    15,
+    33
+   ]
+  ]
+ },
+ {
+  "id": "st-pauls-grotto",
+  "type": "place",
+  "name": "grotte de Saint Paul",
+  "forms": [
+   "grotte de Saint Paul"
+  ],
+  "modern": "St Paul's Grotto, Rabat, Malta",
+  "lat": 35.882,
+  "lon": 14.399,
+  "approx": true,
+  "note": "Source of the petrified marine bodies in a Maltese physician's cabinet. The grotto at Rabat where St Paul is said to have stayed, whose white earth and fossils were carried all over Europe.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "messina",
+  "type": "place",
+  "name": "Messine",
+  "forms": [
+   "Messine",
+   "messine"
+  ],
+  "modern": "Messina, Sicily, Italy",
+  "lat": 38.1936,
+  "lon": 15.5542,
+  "approx": false,
+  "note": "Home of the painter Agostino Scilla, whom Galland had met there eighteen months earlier. The revolt of Messina against Spain (1674–78) delayed the arrival of Scilla's book on fossils in France.",
+  "sources": [
+   "Wikipedia, \"Messina\", https://en.wikipedia.org/wiki/Messina"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q13666"
+ },
+ {
+  "id": "naples",
+  "type": "place",
+  "name": "Naples",
+  "forms": [
+   "Naples"
+  ],
+  "modern": "Naples, Italy",
+  "lat": 40.8358,
+  "lon": 14.2486,
+  "approx": false,
+  "note": "Scilla's book on petrified marine bodies was printed there in 1670. Galland also names two Neapolitans at Malta.",
+  "sources": [
+   "Wikipedia, \"Naples\", https://en.wikipedia.org/wiki/Naples"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q2634"
+ },
+ {
+  "id": "holland",
+  "type": "place",
+  "name": "Hollande",
+  "forms": [
+   "Hollande"
+  ],
+  "modern": "Netherlands",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The Dutch Republic. The Maltese physician Buonamico had travelled there; Galland names its consul at Smyrna and its resident at Constantinople, whose secretary was bastinadoed, and a Dutch minister who pressed Calvinist articles on the Greek Church.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "germany",
+  "type": "place",
+  "name": "Allemagne",
+  "forms": [
+   "Allemagne"
+  ],
+  "modern": "Germany",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Buonamico had travelled there. Galland remarks that Mattioli, the commentator on Dioscorides, had gone no further than parts of it.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "birgu",
+  "type": "place",
+  "name": "le Bourg",
+  "forms": [
+   "Bourg"
+  ],
+  "modern": "Birgu (Vittoriosa), Malta",
+  "lat": 35.8881,
+  "lon": 14.5225,
+  "approx": false,
+  "note": "The old town of the Order across the harbour from Valletta, still deserted after the plague of 1675–76. The Inquisitor lived there so that his tribunal should not offend that of the Order.",
+  "sources": [
+   "Wikipedia, \"Birgu\", https://en.wikipedia.org/wiki/Birgu"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q752346",
+  "leaves": [
+   [
+    27,
+    27
+   ],
+   [
+    31,
+    31
+   ]
+  ]
+ },
+ {
+  "id": "marseille",
+  "type": "place",
+  "name": "Marseille",
+  "forms": [
+   "Marseille",
+   "marseille"
+  ],
+  "modern": "Marseille, France",
+  "lat": 43.2964,
+  "lon": 5.37,
+  "approx": false,
+  "note": "Galland revised a translation there before sailing. It is the home port of the merchantmen and barks he meets, of the French merchants at Galata with whom he lodges, and the destination of a statue of Apollo. He recalls that it was a colony of Phocaea.",
+  "sources": [
+   "Wikipedia, \"Marseille\", https://en.wikipedia.org/wiki/Marseille"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q23482"
+ },
+ {
+  "id": "lyon",
+  "type": "place",
+  "name": "Lyon",
+  "forms": [
+   "Lyon"
+  ],
+  "modern": "Lyon, France",
+  "lat": 45.7675,
+  "lon": 4.835,
+  "approx": false,
+  "note": "Home of Jacob Spon. A later addition says that Spon was forced to leave it at the revocation of the Edict of Nantes (1685).",
+  "sources": [
+   "Wikipedia, \"Lyon\", https://en.wikipedia.org/wiki/Lyon"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q456"
+ },
+ {
+  "id": "rome",
+  "type": "place",
+  "name": "Rome",
+  "forms": [
+   "Rome"
+  ],
+  "modern": "Rome, Italy",
+  "lat": 41.8933,
+  "lon": 12.4828,
+  "approx": false,
+  "note": "The Holy See, to which the knights of Malta carried a complaint against their bishop and to which some Greeks go to recognise the pope. Galland also mentions Herod's journey there.",
+  "sources": [
+   "Wikipedia, \"Rome\", https://en.wikipedia.org/wiki/Rome"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q220"
+ },
+ {
+  "id": "swiss-catholic-cantons",
+  "type": "place",
+  "name": "Cantons Catholiques des Suisses",
+  "forms": [
+   "Cantons Catholiques des Suisses"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Nunciature to which Giacomo Cantelmi, Inquisitor at Malta, hoped to pass. The papal nuncio to the Catholic cantons resided at Lucerne. Cantelmi was in fact sent there in 1685.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "jesuit-church-valletta",
+  "type": "place",
+  "name": "Eglise des Jesuites",
+  "forms": [
+   "Eglise des Jesuites"
+  ],
+  "modern": "Church of the Jesuits, Valletta, Malta",
+  "lat": 35.8995,
+  "lon": 14.5155,
+  "approx": true,
+  "note": "Church of the Jesuit college at Valletta, where Galland saw paintings by Mattia Preti, among them the freeing of St Peter from prison. The house had thirteen Jesuits, most of them Sicilians.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "zakynthos",
+  "type": "place",
+  "name": "Zante",
+  "forms": [
+   "Zante"
+  ],
+  "modern": "Zakynthos, Greece",
+  "lat": 37.8,
+  "lon": 20.75,
+  "approx": false,
+  "note": "Venetian island towards which the convoy steered from Malta. A bark of the convoy was wrecked on it; the town and fortress were sighted on 19 October 1679 with English ships at anchor. A French consul resided there, and Galland notes some study of letters among its Greeks.",
+  "sources": [
+   "Wikipedia, \"Zakynthos\", https://en.wikipedia.org/wiki/Zakynthos"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q144880"
+ },
+ {
+  "id": "aegean-sea",
+  "type": "place",
+  "name": "Archipel",
+  "forms": [
+   "Archipel",
+   "archipel"
+  ],
+  "modern": "Aegean Sea",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The Aegean and its islands, entered past Cerigo with a pilot from Milo. Galland describes customs common to the islands, thinks most of them owe their origin to earthquakes, and calls Chios the finest and Lesbos one of the largest.",
+  "sources": [
+   "Wikipedia, \"Aegean Sea\", https://en.wikipedia.org/wiki/Aegean_Sea"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q34575"
+ },
+ {
+  "id": "corfu",
+  "type": "place",
+  "name": "Corfou",
+  "forms": [
+   "Corfou"
+  ],
+  "modern": "Corfu, Greece",
+  "lat": 39.6,
+  "lon": 19.87,
+  "approx": false,
+  "note": "Venetian island where a tartane of the convoy put in after the storm and to which the general of the galleys was bound. It was the home of the monk Ioannikios Kartanos, and Metaxas armed a brigantine there.",
+  "sources": [
+   "Wikipedia, \"Corfu\", https://en.wikipedia.org/wiki/Corfu"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q121378"
+ },
+ {
+  "id": "cephalonia",
+  "type": "place",
+  "name": "Cephalonie",
+  "forms": [
+   "Cephalonie",
+   "cephalonie",
+   "Kephallinia",
+   "Kephallinïa"
+  ],
+  "modern": "Kefalonia, Greece",
+  "lat": 38.265,
+  "lon": 20.5525,
+  "approx": false,
+  "note": "Venetian island where the king's ship and eight others lay six days after a storm, leaving on 19 October 1679. Galland discusses its name in Homer, its size, its four ancient towns and its modern ones, earthquakes, garrison, family feuds, and the currant trade with the English.",
+  "sources": [
+   "Wikipedia, \"Cephalonia\", https://en.wikipedia.org/wiki/Cephalonia"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q178488"
+ },
+ {
+  "id": "argostoli",
+  "type": "place",
+  "name": "Argostoli",
+  "forms": [
+   "Argostoli"
+  ],
+  "modern": "Argostoli, Kefalonia, Greece",
+  "lat": 38.1733,
+  "lon": 20.4908,
+  "approx": false,
+  "note": "Village on the port of Cephalonia where Galland landed, lately built, with low houses because of earthquakes; that of 1660 lasted forty days. The major lived there, and the fortress with the Proveditor was three miles off. The fortress is the castle of Agios Georgios, capital of the island until 1757.",
+  "sources": [
+   "Wikipedia, \"Argostoli\", https://en.wikipedia.org/wiki/Argostoli"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q643695"
+ },
+ {
+  "id": "morea",
+  "type": "place",
+  "name": "Morée",
+  "forms": [
+   "Morée",
+   "Moreé"
+  ],
+  "modern": "Peloponnese, Greece",
+  "lat": 37.6,
+  "lon": 22.2,
+  "approx": false,
+  "note": "The Peloponnese, then Ottoman, whose west and south coasts the convoy followed from Zante to Cape Matapan. Cephalonia drew grain from it.",
+  "sources": [
+   "Wikipedia, \"Morea\", https://en.wikipedia.org/wiki/Morea"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q1196055"
+ },
+ {
+  "id": "venice",
+  "type": "place",
+  "name": "Venise",
+  "forms": [
+   "Venise",
+   "Venize"
+  ],
+  "modern": "Venice, Italy",
+  "lat": 45.4375,
+  "lon": 12.3358,
+  "approx": false,
+  "note": "The city and the Republic, ruler of the Ionian islands, Cerigo, Tinos and the forts of Souda. Galland names its Bailo at Constantinople, its warships at Smyrna, books printed there, the Greek bishop of Philadelphia resident there, and the war of Candia.",
+  "sources": [
+   "Wikipedia, \"Venice\", https://en.wikipedia.org/wiki/Venice"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q641"
+ },
+ {
+  "id": "ithaca",
+  "type": "place",
+  "name": "Thiaki",
+  "forms": [
+   "Thiaki",
+   "Ithaque"
+  ],
+  "modern": "Ithaca, Greece",
+  "lat": 38.3667,
+  "lon": 20.7167,
+  "approx": false,
+  "note": "Venetian island beside Cephalonia, which Galland identifies with the ancient Ithaca.",
+  "sources": [
+   "Wikipedia, \"Ithaca (island)\", https://en.wikipedia.org/wiki/Ithaca_%28island%29"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q187471"
+ },
+ {
+  "id": "sami",
+  "type": "place",
+  "name": "Samé",
+  "forms": [
+   "Samé",
+   "Samo,",
+   "Samos"
+  ],
+  "modern": "Sami, Kefalonia, Greece",
+  "lat": 38.25,
+  "lon": 20.65,
+  "approx": false,
+  "note": "Ancient city of Cephalonia, also called Samos, a name Homer gives to the island itself; the Romans ruined it. Galland was told that the modern Samo has ruins of great antiquity. Sami on the east coast, below the walls of ancient Same.",
+  "sources": [
+   "Wikipedia, \"Sami, Cephalonia\", https://en.wikipedia.org/wiki/Sami%2C_Cephalonia"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q1021651",
+  "leaves": [
+   [
+    44,
+    45
+   ]
+  ]
+ },
+ {
+  "id": "acarnania",
+  "type": "place",
+  "name": "Acarnanie",
+  "forms": [
+   "Acarnanie"
+  ],
+  "modern": "",
+  "lat": 38.75,
+  "lon": 21.0833,
+  "approx": true,
+  "note": "Ancient region of the mainland opposite Cephalonia, which with Aetolia made up what the islanders called Romanie.",
+  "sources": [
+   "Wikipedia, \"Acarnania\", https://en.wikipedia.org/wiki/Acarnania"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q416070"
+ },
+ {
+  "id": "cape-doukato",
+  "type": "place",
+  "name": "Cap de Leucate",
+  "forms": [
+   "Leucate",
+   "Ducata"
+  ],
+  "modern": "Cape Doukato (Lefkatas), Lefkada, Greece",
+  "lat": 38.565,
+  "lon": 20.543,
+  "approx": true,
+  "note": "Cape near Cephalonia, the northern limit of the islanders' Romanie. Galland objects to a modern map that names it Ducata. The southern cape of Lefkada, the ancient Leucatas, is in fact still called Doukato.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "pronnoi",
+  "type": "place",
+  "name": "Pronesus",
+  "forms": [
+   "Pronesus"
+  ],
+  "modern": "Pronnoi, Kefalonia, Greece",
+  "lat": 38.146,
+  "lon": 20.7767,
+  "approx": true,
+  "note": "One of the four ancient towns of Cephalonia named after Strabo. Pronnoi or Pronesos, on the south-east coast near Poros.",
+  "sources": [
+   "Wikipedia, \"Pronnoi\", https://en.wikipedia.org/wiki/Pronnoi"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q7249936"
+ },
+ {
+  "id": "krane",
+  "type": "place",
+  "name": "Cranij",
+  "forms": [
+   "Cranij",
+   "Cranea",
+   "Craniens"
+  ],
+  "modern": "Krane, near Argostoli, Kefalonia, Greece",
+  "lat": 38.173,
+  "lon": 20.4876,
+  "approx": true,
+  "note": "Ancient town of Cephalonia. Galland places it at a spot called Cranea, with ancient ruins, not far from Argostoli, since Strabo puts it on the gulf. The walls of ancient Krane stand at the head of the Koutavos lagoon east of Argostoli.",
+  "sources": [
+   "Wikipedia, \"Cranii\", https://en.wikipedia.org/wiki/Cranii"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q1786468"
+ },
+ {
+  "id": "pale",
+  "type": "place",
+  "name": "Palenses",
+  "forms": [
+   "Palenses"
+  ],
+  "modern": "Pale, near Lixouri, Kefalonia, Greece",
+  "lat": 38.2226,
+  "lon": 20.4375,
+  "approx": true,
+  "note": "The people of Pale, the fourth ancient town of Cephalonia, which Strabo does not name in his list. Galland wonders whether it is the town that Gaius Antonius, Cicero's colleague, began to build in exile. Pale stood just north of Lixouri.",
+  "sources": [
+   "Wikipedia, \"Pale (Greece)\", https://en.wikipedia.org/wiki/Pale_%28Greece%29"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q2047660"
+ },
+ {
+  "id": "assos",
+  "type": "place",
+  "name": "Nasso",
+  "forms": [
+   "Nasso"
+  ],
+  "modern": "Assos, Kefalonia, Greece",
+  "lat": 38.3833,
+  "lon": 20.55,
+  "approx": false,
+  "note": "Second fortress of Cephalonia, with a second Proveditor from whom appeal lay to the first. The reading is doubtful. It is the Venetian fortress of Assos on the north-west coast, built in the 1590s and the seat of a provveditore.",
+  "sources": [
+   "Wikipedia, \"Asos\", https://en.wikipedia.org/wiki/Asos"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q744642"
+ },
+ {
+  "id": "lixouri",
+  "type": "place",
+  "name": "Lixouri",
+  "forms": [
+   "Lixouri"
+  ],
+  "modern": "Lixouri, Kefalonia, Greece",
+  "lat": 38.2,
+  "lon": 20.43,
+  "approx": false,
+  "note": "Town on the west side of the gulf of Cephalonia, where Galland went ashore. A fountain there marked the boundary between the quarters of two feuding families.",
+  "sources": [
+   "Wikipedia, \"Lixouri\", https://en.wikipedia.org/wiki/Lixouri"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q648399"
+ },
+ {
+  "id": "dardanelles",
+  "type": "place",
+  "name": "Dardanelles",
+  "forms": [
+   "Dardanelles"
+  ],
+  "modern": "Dardanelles, Turkey",
+  "lat": 40.2,
+  "lon": 26.4,
+  "approx": true,
+  "note": "The French major of Cephalonia lost a leg there at the total defeat of the sultan's galleys \"under General Marcello Morasini\", probably the Venetian victory of 26 June 1656, in which Lorenzo Marcello commanded and was killed. Galland later wishes Besnier's experiment on the currents repeated there.",
+  "sources": [
+   "Wikipedia, \"Dardanelles\", https://en.wikipedia.org/wiki/Dardanelles"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q6514"
+ },
+ {
+  "id": "pierrelatte",
+  "type": "place",
+  "name": "Pierre latte",
+  "forms": [
+   "Pierre latte"
+  ],
+  "modern": "Pierrelatte, Drôme, France",
+  "lat": 44.3783,
+  "lon": 4.6964,
+  "approx": false,
+  "note": "Home of the French major, or Governator delle armi, of Cephalonia, long in Venetian service.",
+  "sources": [
+   "Wikipedia, \"Pierrelatte\", https://en.wikipedia.org/wiki/Pierrelatte"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q324027"
+ },
+ {
+  "id": "glarentza",
+  "type": "place",
+  "name": "Clarence",
+  "forms": [
+   "Clarence"
+  ],
+  "modern": "Glarentza (Kyllini), Elis, Greece",
+  "lat": 37.94,
+  "lon": 21.1371,
+  "approx": true,
+  "note": "Town on the mainland trading with Cephalonia, where the young Metaxas took refuge with the Turkish voivode. Glarentza, the medieval port of the Morea at the present Kyllini.",
+  "sources": [
+   "Wikipedia, \"Glarentza\", https://en.wikipedia.org/wiki/Glarentza"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q3676713"
+ },
+ {
+  "id": "lefkada",
+  "type": "place",
+  "name": "Sainte Maure",
+  "forms": [
+   "Sainte Maure"
+  ],
+  "modern": "Lefkada, Greece",
+  "lat": 38.7167,
+  "lon": 20.65,
+  "approx": false,
+  "note": "Island and town, then Ottoman, from which Cephalonia drew grain. Its French consulate was given to the consul of Zante. Santa Maura was the Venetian and French name of Lefkada.",
+  "sources": [
+   "Wikipedia, \"Lefkada\", https://en.wikipedia.org/wiki/Lefkada"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q190138"
+ },
+ {
+  "id": "romanie",
+  "type": "place",
+  "name": "Romanie",
+  "forms": [
+   "Romanie"
+  ],
+  "modern": "",
+  "lat": 38.6,
+  "lon": 21.3,
+  "approx": true,
+  "note": "As the Cephalonians used the name: the mainland from Cape Leucate to the Gulf of Lepanto, the ancient Acarnania and Aetolia, producing cotton, oil, wine and currants. Romania was the common Venetian name for the Greek mainland.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "gulf-of-corinth",
+  "type": "place",
+  "name": "Golfe de Lepante",
+  "forms": [
+   "Lepante"
+  ],
+  "modern": "Gulf of Corinth, Greece",
+  "lat": 38.2,
+  "lon": 22.5,
+  "approx": true,
+  "note": "Limit of the Cephalonians' Romanie. François Chastaignier landed at Patras, which Galland places in it. The gulf took its name from Lepanto (Nafpaktos).",
+  "sources": [
+   "Wikipedia, \"Gulf of Corinth\", https://en.wikipedia.org/wiki/Gulf_of_Corinth"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q209682"
+ },
+ {
+  "id": "aetolia",
+  "type": "place",
+  "name": "Ætolie",
+  "forms": [
+   "Ætolie"
+  ],
+  "modern": "",
+  "lat": 38.5,
+  "lon": 21.7,
+  "approx": true,
+  "note": "Ancient region of the mainland east of Acarnania, part of the Cephalonians' Romanie.",
+  "sources": [
+   "Wikipedia, \"Aetolia\", https://en.wikipedia.org/wiki/Aetolia"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q26857"
+ },
+ {
+  "id": "canary-islands",
+  "type": "place",
+  "name": "Canarie",
+  "forms": [
+   "Canarie"
+  ],
+  "modern": "Canary Islands, Spain",
+  "lat": 28,
+  "lon": -16,
+  "approx": false,
+  "note": "Named for its wine: neither Spanish nor Canary wine, Galland says, surpasses the wine made at Cephalonia from currants.",
+  "sources": [
+   "Wikipedia, \"Canary Islands\", https://en.wikipedia.org/wiki/Canary_Islands"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q5813"
+ },
+ {
+  "id": "cape-chelonatas",
+  "type": "place",
+  "name": "Araxus",
+  "forms": [
+   "Araxus",
+   "Castel Torneze"
+  ],
+  "modern": "Cape Kyllini (Chelonatas) and Chlemoutsi castle, Elis, Greece",
+  "lat": 37.8901,
+  "lon": 21.141,
+  "approx": false,
+  "note": "Cape of the Morea twelve miles from Zante, with a castle of little consequence on a hill called Castel Torneze. Galland calls it the ancient Araxus. The castle is Chlemoutsi (Castel Tornese); the cape below it is the ancient Chelonatas. Cape Araxos lies further north, at the mouth of the Gulf of Patras.",
+  "sources": [
+   "Wikipedia, \"Chlemoutsi\", https://en.wikipedia.org/wiki/Chlemoutsi",
+   "Wikipedia, \"Cape Araxos\", https://en.wikipedia.org/wiki/Cape_Araxos"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q913308"
+ },
+ {
+  "id": "elis",
+  "type": "place",
+  "name": "Elide",
+  "forms": [
+   "Elide"
+  ],
+  "modern": "Elis, Greece",
+  "lat": 37.6667,
+  "lon": 21.5,
+  "approx": true,
+  "note": "Ancient country of the north-western Peloponnese. Galland makes the cape opposite Zante its boundary with Messene; in Strabo Cape Araxos divides Elis from Achaea.",
+  "sources": [
+   "Wikipedia, \"Elis\", https://en.wikipedia.org/wiki/Elis"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q1063649"
+ },
+ {
+  "id": "messenia",
+  "type": "place",
+  "name": "Messene",
+  "forms": [
+   "Messene"
+  ],
+  "modern": "Messenia, Greece",
+  "lat": 37.0344,
+  "lon": 22.1097,
+  "approx": true,
+  "note": "Ancient country of the south-western Peloponnese, which Galland bounds at the cape opposite Zante. Methoni and Koroni, which he passed next day, lie in it.",
+  "sources": [
+   "Wikipedia, \"Messenia\", https://en.wikipedia.org/wiki/Messenia"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q11723843"
+ },
+ {
+  "id": "alexandria",
+  "type": "place",
+  "name": "Alexandrie",
+  "forms": [
+   "Alexandrie"
+  ],
+  "modern": "Alexandria, Egypt",
+  "lat": 31.1975,
+  "lon": 29.8925,
+  "approx": false,
+  "note": "Destination of a ship and two Greek saïques sailing with the convoy, and of Pierre Belon from Constantinople. Galland names its patriarchs and its Roman garrison, and says ships from it bring plague to Chios.",
+  "sources": [
+   "Wikipedia, \"Alexandria\", https://en.wikipedia.org/wiki/Alexandria"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q87"
+ },
+ {
+  "id": "sapientza",
+  "type": "place",
+  "name": "Isles de Sapience",
+  "forms": [
+   "Isles de Sapience",
+   "Strophades"
+  ],
+  "modern": "Sapientza and Schiza, Messenia, Greece",
+  "lat": 36.7717,
+  "lon": 21.705,
+  "approx": false,
+  "note": "Two islands before Modon, passed on 20 October 1679. Galland equates them with the ancient Strophades. They are the Oinousses of the ancients; the Strophades are a separate pair of islets about 44 km south of Zakynthos.",
+  "sources": [
+   "Wikipedia, \"Sapientza\", https://en.wikipedia.org/wiki/Sapientza",
+   "Wikipedia, \"Strofades\", https://en.wikipedia.org/wiki/Strofades"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q187039"
+ },
+ {
+  "id": "methoni",
+  "type": "place",
+  "name": "Modon",
+  "forms": [
+   "Modon",
+   "Methonē"
+  ],
+  "modern": "Methoni, Messenia, Greece",
+  "lat": 36.8217,
+  "lon": 21.7069,
+  "approx": false,
+  "note": "Town seen from the sea on 20 October 1679, the ancient Methone. Then an Ottoman fortress.",
+  "sources": [
+   "Wikipedia, \"Methoni, Messenia\", https://en.wikipedia.org/wiki/Methoni%2C_Messenia"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q998805"
+ },
+ {
+  "id": "koroni",
+  "type": "place",
+  "name": "Coron",
+  "forms": [
+   "Coron,",
+   "Corone"
+  ],
+  "modern": "Koroni, Messenia, Greece",
+  "lat": 36.7949,
+  "lon": 21.9629,
+  "approx": false,
+  "note": "Town seen from the sea after Modon, anciently Corone.",
+  "sources": [
+   "Wikipedia, \"Koroni\", https://en.wikipedia.org/wiki/Koroni"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q954866"
+ },
+ {
+  "id": "messenian-gulf",
+  "type": "place",
+  "name": "Golfe de Calamata",
+  "forms": [
+   "Golfe de Calamata"
+  ],
+  "modern": "Messenian Gulf, Greece",
+  "lat": 36.75,
+  "lon": 22.1667,
+  "approx": false,
+  "note": "Gulf sighted between Coron and the coast of the Maniots, whose high barren mountains Galland saw as far as Cape Matapan.",
+  "sources": [
+   "Wikipedia, \"Messenian Gulf\", https://en.wikipedia.org/wiki/Messenian_Gulf"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q1474634"
+ },
+ {
+  "id": "cape-matapan",
+  "type": "place",
+  "name": "Cap Matapan",
+  "forms": [
+   "Cap Matapan",
+   "Tenare"
+  ],
+  "modern": "Cape Matapan (Tainaron), Greece",
+  "lat": 36.3889,
+  "lon": 22.4825,
+  "approx": false,
+  "note": "Doubled at nightfall on 20 October 1679. The Taenarum of the ancients, the southernmost point of the Morea.",
+  "sources": [
+   "Wikipedia, \"Cape Matapan\", https://en.wikipedia.org/wiki/Cape_Matapan"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q849911"
+ },
+ {
+  "id": "athens",
+  "type": "place",
+  "name": "Athenes",
+  "forms": [
+   "Athenes",
+   "athenes"
+  ],
+  "modern": "Athens, Greece",
+  "lat": 37.9842,
+  "lon": 23.7281,
+  "approx": false,
+  "note": "Seat of the French consul François Chastaignier and subject of Guillet de la Guilletière's <i>Athènes ancienne et nouvelle</i> (1675), which Galland treats with irony. He had seen marble seats there and repeats that it has no Jews because they cannot outwit the inhabitants.",
+  "sources": [
+   "Wikipedia, \"Athens\", https://en.wikipedia.org/wiki/Athens"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q1524"
+ },
+ {
+  "id": "kythira",
+  "type": "place",
+  "name": "Cerigo",
+  "forms": [
+   "Cerigo"
+  ],
+  "modern": "Kythira, Greece",
+  "lat": 36.2575,
+  "lon": 22.9975,
+  "approx": false,
+  "note": "Venetian island at the entrance of the Archipelago. The convoy reached its fortress on 21 October 1679 and the Proveditor saluted the king's ship; Galland describes the island at length on his return from Crete in 1680.",
+  "sources": [
+   "Wikipedia, \"Kythira\", https://en.wikipedia.org/wiki/Kythira"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q207239"
+ },
+ {
+  "id": "caesaropolis",
+  "type": "place",
+  "name": "Cesarople",
+  "forms": [
+   "Cesarople"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Titular see of François Picquet (1626–1685), formerly French consul at Aleppo, who was travelling with d'Arvieux on his way to a mission at Baghdad. Picquet was made bishop of Caesaropolis in partibus and vicar apostolic of Babylon in 1675.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "iskenderun",
+  "type": "place",
+  "name": "Alexandrete",
+  "forms": [
+   "Alexandrete"
+  ],
+  "modern": "İskenderun, Turkey",
+  "lat": 36.5817,
+  "lon": 36.165,
+  "approx": false,
+  "note": "Port of Aleppo, for which the ship carrying d'Arvieux and Picquet parted from the convoy at Cerigo.",
+  "sources": [
+   "Wikipedia, \"İskenderun\", https://en.wikipedia.org/wiki/%C4%B0skenderun"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q174341"
+ },
+ {
+  "id": "baghdad",
+  "type": "place",
+  "name": "Bagdad",
+  "forms": [
+   "Bagdad"
+  ],
+  "modern": "Baghdad, Iraq",
+  "lat": 33.3153,
+  "lon": 44.3661,
+  "approx": false,
+  "note": "Goal of the mission of François Picquet, bishop of Caesaropolis.",
+  "sources": [
+   "Wikipedia, \"Baghdad\", https://en.wikipedia.org/wiki/Baghdad"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q1530"
+ },
+ {
+  "id": "crete",
+  "type": "place",
+  "name": "Candie",
+  "forms": [
+   "Candie",
+   "candie"
+  ],
+  "modern": "Crete, Greece",
+  "lat": 35.21,
+  "lon": 24.91,
+  "approx": false,
+  "note": "Galland uses Candie for the island as well as for its capital. He left the convoy at Milo to go there with the consul Bonnet. The Cretan Greeks he meets, a physician, a preaching monk and a learned priest, are better schooled than others. The war of Candia (1645–69) ended with the Ottoman conquest.",
+  "sources": [
+   "Wikipedia, \"Crete\", https://en.wikipedia.org/wiki/Crete"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q34374"
+ },
+ {
+  "id": "heraklion",
+  "type": "place",
+  "name": "Candie (town)",
+  "forms": [
+   "ville de Candie",
+   "Pacha de Candie",
+   "pacha de Candie",
+   "prise de Candie"
+  ],
+  "modern": "Heraklion, Crete, Greece",
+  "lat": 35.3403,
+  "lon": 25.1344,
+  "approx": false,
+  "note": "The town of Candia, lost by the Venetians in 1669, according to the people of Milo through the treason of a Cretan named Barozzi. Rain and snow kept Galland from visiting it in January 1680. Chania was subject to its pasha.",
+  "sources": [
+   "Wikipedia, \"Heraklion\", https://en.wikipedia.org/wiki/Heraklion"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q160544"
+ },
+ {
+  "id": "thessaloniki",
+  "type": "place",
+  "name": "Thessalonique",
+  "forms": [
+   "Thessalonique",
+   "Salonique"
+  ],
+  "modern": "Thessaloniki, Greece",
+  "lat": 40.6403,
+  "lon": 22.9356,
+  "approx": false,
+  "note": "Thessalonica, \"or Salonique as it is now called\", where Jean Bonnet of Cassis was to open the French consulate and where Galland meant to go with him from Crete. The journey was not made.",
+  "sources": [
+   "Wikipedia, \"Thessaloniki\", https://en.wikipedia.org/wiki/Thessaloniki"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q17151"
+ }
+]

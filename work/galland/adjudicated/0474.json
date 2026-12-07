@@ -1,0 +1,37 @@
+[
+  {
+    "first": "cuire",
+    "second": "cüir",
+    "correct": "cüir",
+    "verdict": "second",
+    "note": "two dots over the u, no final e"
+  },
+  {
+    "first": "oeufs",
+    "second": "œufs",
+    "correct": "œufs",
+    "verdict": "equivalent",
+    "note": "œ ligature written out as oe by the first reader; convention only"
+  },
+  {
+    "first": "oeufs",
+    "second": "œufs",
+    "correct": "œufs",
+    "verdict": "equivalent",
+    "note": "œ ligature written out as oe by the first reader; convention only"
+  },
+  {
+    "first": "cette",
+    "second": "ceste",
+    "correct": "ceste",
+    "verdict": "second",
+    "note": "long s before the t"
+  },
+  {
+    "first": "bu s mes",
+    "second": "y busmes",
+    "correct": "^y^ busmes",
+    "verdict": "second",
+    "note": "'busmes' is written out on the line; the small letter above, between 'Nous' and 'busmes', is a y"
+  }
+]

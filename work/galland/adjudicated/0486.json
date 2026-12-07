@@ -1,0 +1,16 @@
+[
+  {
+    "first": "lequel",
+    "second": "qui",
+    "correct": "lequel[?]",
+    "verdict": "first",
+    "note": "After the struck word the page has l, a blotted letter, then 'qu' and two unclear letters with a tail; not 'qui'. Doubt kept."
+  },
+  {
+    "first": "†",
+    "second": "",
+    "correct": "†",
+    "verdict": "equivalent",
+    "note": "Both record the cross-shaped reference sign after 'plaintes'; one as a sign, one as an editorial description."
+  }
+]

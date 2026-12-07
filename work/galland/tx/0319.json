@@ -1,0 +1,22 @@
+{
+  "leaf": 319,
+  "kind": "journal",
+  "running_head": "104",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "16. may [?]",
+      "date_iso": "1680-05-16",
+      "place_ms": "",
+      "margin": "16. may [?]\nMss. grecs.",
+      "text": "du mois de May sur le mesme ~~bateau~~ ^Saique^\nqui m'auoit amené pour retourner\na Smyrne ou nous arriuasmes le\nlendemain sans qu'il nous soit rien\narriué de particulier. Je n'emportai\nauec moy que trois Manuscrits Grecs\nseulement que i'eus d'vn particulier.\nL'vn contenoit l'Iliade d'Homere in\nfolio, acheuée seulement d'estre ecritte\nen 1486. ^ce^ qui n'est pas l'endroit par ou\ni'en fis ~~estime~~ ^cas^, outre qu'elle n'estoit\necrite que sur du papier, mais par\nla glose interlinaire en bon Grec ancien\n~~qu'elle auoi~~^qui estoi^t sur chaque ~~characteres~~ ^vers^\n~~ecrite~~ ^marquée^ en characteres rouges. Ma\ndecouuerte auroit esté meilleure si\ni'auois rencontré en mesme temps\nL'Odyssée qui eust esté semblable. Car\nc'est vn ouurage qui peut estre d'vne\ngrande vtilité a ceux qui veulent\ns'appliquer a l'estude de ce Prince",
+      "translation": "of the month of May, on the same Saique [saïque] that had brought me, to return to Smyrna, where we arrived the next day without anything in particular happening to us. I took with me only three Greek manuscripts, which I had from a private person. One contained Homer's Iliad in folio, finished being written only in 1486. That is not the reason I valued it, besides the fact that it was written only on paper, but for the interlinear gloss in good ancient Greek, which was over each verse, marked in red characters. My discovery would have been better if I had found at the same time the Odyssey, which would have been similar. For it is a work that can be of great use to those who wish to apply themselves to the study of this Prince",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "First marginal note read as '16. may' (first digit and word unclear; it may be in a later hand). The year 1680 for the date is inferred from the volume, not written. Line 1: 'bateau' struck and 'Saique' written above. Line 10: 'ce' written above before 'qui', which is retouched in darker ink, not struck. Line 11: insertion above struck 'estime' read as 'cas'. Line 14: 'qu'elle auoit' corrected to 'qui estoit' by writing over/above; struck 'characteres' (spelled roughly 'charactes') replaced by 'vers'. 'ecritte' (line 9) and 'interlinaire' as written.",
+  "summary": "Galland returns from the island by the same ship to Smyrna in May, arriving the next day. He describes three Greek manuscripts he acquired, the first a paper Iliad written in 1486 with an interlinear gloss in red, and regrets not also finding the Odyssey."
+}

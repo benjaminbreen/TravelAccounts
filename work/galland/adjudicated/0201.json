@@ -1,0 +1,37 @@
+[
+ {
+  "first": "Medaille",
+  "second": "Medailles",
+  "correct": "Medaille",
+  "verdict": "first",
+  "note": "no s before Grecques"
+ },
+ {
+  "first": "acord",
+  "second": "accord",
+  "correct": "acord",
+  "verdict": "first",
+  "note": "one c"
+ },
+ {
+  "first": "i",
+  "second": "j",
+  "correct": "j",
+  "verdict": "second",
+  "note": "initial with descender"
+ },
+ {
+  "first": "e",
+  "second": "vn",
+  "correct": "~~vn~~ ^e^",
+  "verdict": "first",
+  "note": "vn is struck and e written above"
+ },
+ {
+  "first": "assez",
+  "second": "assés",
+  "correct": "assés",
+  "verdict": "second",
+  "note": "acute over e, final s"
+ }
+]

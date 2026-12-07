@@ -1,0 +1,28 @@
+[
+ {
+  "first": "tienne",
+  "second": "tinsse",
+  "correct": "tinsse",
+  "verdict": "second"
+ },
+ {
+  "first": "etoit",
+  "second": "estoit",
+  "correct": "estoit",
+  "verdict": "second"
+ },
+ {
+  "first": "Basilicon",
+  "second": "Basilic",
+  "correct": "Basilic~~on~~",
+  "verdict": "second",
+  "note": "the last two letters are struck"
+ },
+ {
+  "first": "a cause qu",
+  "second": "",
+  "correct": "",
+  "verdict": "second",
+  "note": "a cause and qu' are both struck"
+ }
+]

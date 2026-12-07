@@ -1,0 +1,16 @@
+[
+ {
+  "first": "auient",
+  "second": "auoient",
+  "correct": "auoient",
+  "verdict": "second",
+  "note": "o present between u and i"
+ },
+ {
+  "first": "",
+  "second": "et",
+  "correct": "et",
+  "verdict": "second",
+  "note": "et is not struck; the stroke is its own bar running into the line filler; sur stands above it"
+ }
+]

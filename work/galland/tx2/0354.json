@@ -1,0 +1,16 @@
+{
+  "leaf": 354,
+  "kind": "journal",
+  "running_head": "139",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "le lendemain seizieme de Juin",
+      "date_iso": "1680-06-16",
+      "place_ms": "",
+      "margin": "16. Juin",
+      "text": "et l'autre au Midy que l'on ferme de\nbonne heure, comme il se pratique\ndans les places fortes : On ne peut\npourtant ~~pas~~ raisonnablement la\nmettre dans ce nombre quoy qu'il\ny ait quelques pièces de Canon du\nCosté de la Mer. Elle a vn Aga en qua=\nlité de forteresse et vn Cadi pour\nrendre la Justice. Les dehors sont\nremplis de Jardins qui s'estendent\nplus en longueur sur le bord de la\nMer, qu'en largeur, estant bordés à\npeu de distance par des montagnes ^qui sont^\nfort steriles et fort seiches. Je n'y vis\naucuns monumens antiques excepté\nquelques Colonnes rompües et renuersées\net vne teste de marbre au haut d'vne\ntour.\nNous quittasmes le riuage de\nFoggia le lendemain seizieme de Juin\net prismes nostre route vers la partie\norientale de Metelin : Nous demeurasmes"
+    }
+  ],
+  "uncertain": "Line 6: 'Canon' is blotted in the middle. Line 13: 'qui sont' is added small at the line end, in the right margin. '16. Juin' is written small in the right margin beside 'seizieme de Juin'; the month is cramped. The year 1680 in date_iso is not on the page; it is taken from the date of the letter given in the brief. 'Metelin' has marks above the e's that may be accents or stray dots; given without. 'rompües' with diaeresis as written."
+}

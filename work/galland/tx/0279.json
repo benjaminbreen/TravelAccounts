@@ -1,0 +1,17 @@
+{
+  "leaf": 279,
+  "kind": "journal",
+  "running_head": "64",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "",
+      "date_iso": null,
+      "place_ms": "",
+      "text": "miers ne sont qu'enuiron six mille\names plus ou moins. Mais les Grecs\nsont en bien plus grand nombre\npuis que l'on en compte iusqu'a soi=\nxante mille ~~ame~~ dans toute l'Isle\nque l'on tien[?] peuplée de cent mille et\nplus, par ce Compte que l'on fait.\nEstant vne chose connüe qu'on\nne leue que sept mille Caraches, et\nquelques vns de plus, en supputant\ndix personnes sous chasque Carache,\nCar il n'ya que les chefs de famille\nqui le payent cela fait pres de soi-\nxante dix mille ames. De plus, on\nfait estat que les Turcs font vn nom\nbre de vingt cinq mille ~~ames~~. Les\nJuifs sont moins nombreux on n'en\ncompte que cinq cent tant grands\nque petits. Les Caloiers et les Papas\nne sont point compris dans ce denom\nbrement, quoy qu'il n'y en ait pas",
+      "translation": "[...]miers number only about six thousand souls, more or less. But the Greeks are in much greater number, since as many as sixty thousand are counted in the whole island, which is reckoned to be peopled by a hundred thousand and more, by the following reckoning. It being a known thing that only seven thousand Caraches [haraç, the poll-tax] and a few more are levied, and reckoning ten persons under each Carache, for only the heads of family pay it, that makes nearly seventy thousand souls. Moreover, the Turks are reckoned to number twenty-five thousand. The Jews are less numerous; only five hundred are counted, great and small. The Caloiers [Greek monks] and the Papas [Greek priests] are not included in this count, although there are not"
+    }
+  ],
+  "uncertain": "The page is written in a rapid cursive rather than the upright italic described in the brief; the ink is faint on several lines (3, 5, 6, 8, 17, 18). Line 5: 'ame' has a stroke through its lower part, read as struck (compare the clearly struck 'ames' in line 16). Line 6: 'tien' could be 'tient'; the final letter is not clear. Line 7: the comma after 'plus' appears added. Line 8: 'connüe' has a diaeresis or double stroke over the u. The opening word fragment 'miers' continues a word from the previous page. Adjudicated: the stroke after 'n'en' (line 17) is a line-end filler and is left out.",
+  "summary": "Population figures for an island: about six thousand of one group, some sixty thousand Greeks reckoned from seven thousand poll-tax payments at ten persons each, twenty-five thousand Turks and five hundred Jews; monks and priests are not counted."
+}

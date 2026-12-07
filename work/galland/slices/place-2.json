@@ -1,0 +1,1503 @@
+[
+ {
+  "type": "place",
+  "key": "corinth",
+  "forms": [
+   "entre Corinthe",
+   "entre corinthe",
+   "Corinthe"
+  ],
+  "leaves": [
+   60,
+   63,
+   206
+  ],
+  "what": [
+   "Kaki Scala lies between Corinth and Megara (60, 63).",
+   "(206) In 'Raisin de Corinthe'."
+  ]
+ },
+ {
+  "type": "place",
+  "key": "megara",
+  "forms": [
+   "Megare",
+   "megare"
+  ],
+  "leaves": [
+   60,
+   63
+  ],
+  "what": [
+   "See Kaki Scala (60, 63)."
+  ]
+ },
+ {
+  "type": "place",
+  "key": "patras",
+  "forms": [
+   "Patras",
+   "patras"
+  ],
+  "leaves": [
+   60,
+   63
+  ],
+  "what": [
+   "Where Chastaignier landed (60, 63)."
+  ]
+ },
+ {
+  "type": "place",
+  "key": "thermia",
+  "forms": [
+   "Thermia",
+   "Termia"
+  ],
+  "leaves": [
+   60,
+   63
+  ],
+  "what": [
+   "Island of the bandits who seized and killed Chastaignier (60, 63)."
+  ]
+ },
+ {
+  "type": "place",
+  "key": "kaki-scala",
+  "forms": [
+   "Kaki Scala",
+   "Kaki scala"
+  ],
+  "leaves": [
+   60,
+   63
+  ],
+  "what": [
+   "Dangerous pass on the gulf of Egina between Corinth and Megara, 'as the name shows in vulgar Greek'; Chastaignier was taken there (60, 63)."
+  ]
+ },
+ {
+  "type": "place",
+  "key": "gulf-of-egina",
+  "forms": [
+   "Egina"
+  ],
+  "leaves": [
+   60,
+   63
+  ],
+  "what": [
+   "See Kaki Scala (60, 63)."
+  ]
+ },
+ {
+  "type": "place",
+  "key": "stampalia",
+  "forms": [
+   "Stampalie",
+   "stampalie",
+   "Astypalæa"
+  ],
+  "leaves": [
+   61,
+   63
+  ],
+  "what": [
+   "Island, anciently Astypalæa, where Crevilier's ship blew up (61, 63)."
+  ]
+ },
+ {
+  "type": "place",
+  "key": "santorini",
+  "forms": [
+   "Santorin",
+   "santorin"
+  ],
+  "leaves": [
+   62,
+   64
+  ],
+  "what": [
+   "Island where one of Crevilier's lieutenants caused disorder (62, 64)."
+  ]
+ },
+ {
+  "type": "place",
+  "key": "la-ciotat",
+  "forms": [
+   "Ciouta",
+   "Ciota",
+   "de la Ci"
+  ],
+  "leaves": [
+   66,
+   155
+  ],
+  "what": [
+   "Crevilier's home (66). 'Ciota' struck and 'Ciouta' written above.",
+   "Wine of la Ciotat (written Ciota corrected to Ciouta), surpassed by a muscat of Candie (155)."
+  ]
+ },
+ {
+  "type": "place",
+  "key": "villefranche",
+  "forms": [
+   "Villefranche"
+  ],
+  "leaves": [
+   67
+  ],
+  "what": [
+   "Crevilier took its flag during the war with Spain (67)."
+  ]
+ },
+ {
+  "type": "place",
+  "key": "monaco",
+  "forms": [
+   "Mourgues"
+  ],
+  "leaves": [
+   67
+  ],
+  "what": [
+   "Struck passage: Crevilier meant to take the flag of 'Mourgues' (67). Doubtful reading."
+  ]
+ },
+ {
+  "type": "place",
+  "key": "rhodes",
+  "forms": [
+   "Rhodes",
+   "Rhode"
+  ],
+  "leaves": [
+   69,
+   202,
+   428
+  ],
+  "what": [
+   "The Serdar was its Beg (69).",
+   "Its ancient coins show the head of the Sun or Apollo, like the cameo (202).",
+   "Rhodes, for which the Tripoli ships left (428)."
+  ]
+ },
+ {
+  "type": "place",
+  "key": "byblus",
+  "forms": [
+   "Byblus",
+   "Byblis"
+  ],
+  "leaves": [
+   69
+  ],
+  "what": [
+   "Phoenician city whose colonists first named Milo Byblis, after Stephanus (69)."
+  ]
+ },
+ {
+  "type": "place",
+  "key": "padua",
+  "forms": [
+   "Padoüe"
+  ],
+  "leaves": [
+   72
+  ],
+  "what": [
+   "Where the physician of Milo took his doctorate (72)."
+  ]
+ },
+ {
+  "type": "place",
+  "key": "kimolos",
+  "forms": [
+   "Argentiere",
+   "Kimolo",
+   "argentiere"
+  ],
+  "leaves": [
+   81,
+   84,
+   85,
+   90,
+   91,
+   92,
+   93,
+   94,
+   96,
+   98,
+   104,
+   105,
+   106,
+   185,
+   186,
+   202
+  ],
+  "what": [
+   "Island north of Milo, anciently and still in Greek Kimolo; home of the young Greek of the case of conscience (81, 84-85).",
+   "L'Argentiere, called Kimolo or Kimolos by the Greeks. Galland is held there three days by the wind; alarm over four sail (92-93); origin of the name from a silver mine (93-98); eighteen miles round with one walled village of over 250 families, houses, churches, crops, lentisk oil, plants and cheeses (98-106).",
+   "L'Argentiere; the king's ship anchors between it and Milo, and Galland is landed on its side (185-186); a privateer lies at the same anchorage (202)."
+  ]
+ },
+ {
+  "type": "place",
+  "key": "antimilos",
+  "forms": [
+   "Antimilo",
+   "Erimomilo"
+  ],
+  "leaves": [
+   84
+  ],
+  "what": [
+   "High desert rock before the port of Milo, commonly Antimilo, locally Erimomilo, 'Milo la deserte'; owned by a principal man of Milo for its wild goats and ladanum (84)."
+  ]
+ },
+ {
+  "type": "place",
+  "key": "polyaigos",
+  "forms": [
+   "Isle bruslée",
+   "Hyppolineo"
+  ],
+  "leaves": [
+   85
+  ],
+  "what": [
+   "Rock opposite the Argentiere, 'l'Isle bruslée', in Greek Hyppolineo (doubtful reading); with Argentiere and Milo forms a port with three entrances used by the corsairs (85)."
+  ]
+ },
+ {
+  "type": "place",
+  "key": "livorno",
+  "forms": [
+   "Ligourne"
+  ],
+  "leaves": [
+   86,
+   90,
+   293
+  ],
+  "what": [
+   "Struck passage: the polacre is bound only there (86).",
+   "Destination of the polacre in the struck first text (90).",
+   "Chio merchants trade there (293)."
+  ]
+ },
+ {
+  "type": "place",
+  "key": "apollonia-milos",
+  "forms": [
+   "Apollonia"
+  ],
+  "leaves": [
+   90,
+   107
+  ],
+  "what": [
+   "Place six miles from the village of Milo, named from a chapel, the only building there, where the boat takes Galland off (90, written 'Apollo-nia' across a line end) and again on 14 November (107)."
+  ]
+ },
+ {
+  "type": "place",
+  "key": "isle-bruslee",
+  "forms": [
+   "Isle bruslée"
+  ],
+  "leaves": [
+   90,
+   91
+  ],
+  "what": [
+   "The 'burnt island' off Milo, in a creek of which the polacre and the privateer lie (90 struck, 91)."
+  ]
+ },
+ {
+  "type": "place",
+  "key": "crete",
+  "forms": [
+   "Candie",
+   "Crete",
+   "candie"
+  ],
+  "leaves": [
+   90,
+   91,
+   103,
+   107,
+   108,
+   109,
+   110,
+   111,
+   112,
+   113,
+   117,
+   126,
+   127,
+   129,
+   130,
+   133,
+   134,
+   142,
+   144,
+   145,
+   151,
+   153,
+   154,
+   155,
+   164,
+   169,
+   444,
+   459
+  ],
+  "what": [
+   "The island (also the kingdom of Crete): Galland means to cross to it (90-91); the war of Candie (103, 109, 111, 144); Venetian rocks along its coast (110, 120-121); said to hold no more than ten thousand Turks (120); two climates, crops and trade (124-130); wine and honey (153-155). The same word is used for the town; see candia.",
+   "Candia: its eastern cape (444); the war of Candia, during which the Venetians took Tenedos and the Turks retook it (459)."
+  ]
+ },
+ {
+  "type": "place",
+  "key": "thessaloniki",
+  "forms": [
+   "Thessalonique"
+  ],
+  "leaves": [
+   90,
+   91,
+   106,
+   110,
+   112,
+   113
+  ],
+  "what": [
+   "Seat of the new French consulate; Galland was to go there with the consul (90, 91, 113)."
+  ]
+ },
+ {
+  "type": "place",
+  "key": "chania",
+  "forms": [
+   "Canée",
+   "canée",
+   "cannée",
+   "Canéa",
+   "Cydonia",
+   "τάχάνια"
+  ],
+  "leaves": [
+   91,
+   110,
+   111,
+   113,
+   114,
+   117,
+   118,
+   119,
+   120,
+   122,
+   124,
+   125,
+   126,
+   127,
+   131,
+   133,
+   137,
+   141,
+   142,
+   145,
+   150
+  ],
+  "what": [
+   "La Canée, on the site of ancient Cydonia, earlier Apollonia; Greek τάχάνια, Venetian Canéa (113-114). Galland arrives 17 November 1679 and leaves 12 January 1680 (111, 113, 137). Walls, port, houses, mosques, officers, garrison, plain, trade, a Turkish wedding, medals and manuscripts (114-137)."
+  ]
+ },
+ {
+  "type": "place",
+  "key": "syria",
+  "forms": [
+   "Syrie"
+  ],
+  "leaves": [
+   92,
+   198
+  ],
+  "what": [
+   "Wheat loaded on the coast of Syria, in the struck text (92).",
+   "Among the countries whose plants Dioscorides describes (198)."
+  ]
+ },
+ {
+  "type": "place",
+  "key": "provence",
+  "forms": [
+   "Prouence"
+  ],
+  "leaves": [
+   93,
+   106,
+   129,
+   130,
+   357
+  ],
+  "what": [
+   "Two barques of Provence at Milo (93); cheeses called Brousses there (106); Epithymum seen on a mountain near the Sainte Baume (129-130).",
+   "Provence, where land snails are prized (357)."
+  ]
+ },
+ {
+  "type": "place",
+  "key": "ottoman-porte",
+  "forms": [
+   "La Porte",
+   "a la Porte aupres"
+  ],
+  "leaves": [
+   103,
+   120
+  ],
+  "what": [
+   "The Porte: church built without its leave (103); the true Janissaire Aga resides there (120)."
+  ]
+ },
+ {
+  "type": "place",
+  "key": "souda",
+  "forms": [
+   "Sude",
+   "Sudde"
+  ],
+  "leaves": [
+   108,
+   110,
+   111,
+   112,
+   120,
+   122,
+   125,
+   137,
+   140,
+   142,
+   143,
+   144,
+   149,
+   154,
+   172
+  ],
+  "what": [
+   "La Sude, a rock in a gulf of Candie with a Venetian fortress and garrison of four to five hundred (108-110); five miles to the head of the gulf (110-111). The tartane is held there more than three weeks in January 1680 (137-143); fossil shells in its rock and bastions (149)."
+  ]
+ },
+ {
+  "type": "place",
+  "key": "spinalonga",
+  "forms": [
+   "Spina longa"
+  ],
+  "leaves": [
+   110,
+   120
+  ],
+  "what": [
+   "Venetian fortress on a rock off Candie (110, 120)."
+  ]
+ },
+ {
+  "type": "place",
+  "key": "gramvousa",
+  "forms": [
+   "Garbuges"
+  ],
+  "leaves": [
+   110,
+   120,
+   121
+  ],
+  "what": [
+   "Les Garbuges, Venetian fortress on rocks off Candie (110, 120); a Turkish merchantman chased by a Christian privateer was wrecked in its port and Venice is still paying for it (121). Reading doubtful at 110."
+  ]
+ },
+ {
+  "type": "place",
+  "key": "kythira",
+  "forms": [
+   "Cerigo",
+   "Cythera",
+   "Cythere",
+   "Porphyris",
+   "russa",
+   "Kirigos",
+   "κήριγος"
+  ],
+  "leaves": [
+   110,
+   156,
+   162,
+   163,
+   164,
+   165,
+   167
+  ],
+  "what": [
+   "Cerigo, Venetian island at the entrance of the Archipelago (110). The tartane shelters at the Cale de St Nicolas in February 1680 (156-162). Ancient names Porphyrussa, Porphyris, Cythera; Greek κήριγος (163); sixty miles round (164); history, temple of Venus, port Scandea (167-168); seven to eight thousand inhabitants ill-used by Venetian officers (168-170); plants, fossils, rock-cut tombs (170-174)."
+  ]
+ },
+ {
+  "type": "place",
+  "key": "tinos",
+  "forms": [
+   "Tino",
+   "de Tino"
+  ],
+  "leaves": [
+   110,
+   122,
+   202,
+   219,
+   300
+  ],
+  "what": [
+   "Venetian island in the middle of the Archipelago (110); eight escaped slaves landed there (122).",
+   "The only island not subject to the Grand Seigneur (202); the ship passes at night between Tino and Mycono (219).",
+   "Its people called Tiniot (300)."
+  ]
+ },
+ {
+  "type": "place",
+  "key": "turkey",
+  "forms": [
+   "places fortes de Turquie",
+   "Empire Ottoman",
+   "Empire des Turcs"
+  ],
+  "leaves": [
+   111,
+   119,
+   168
+  ],
+  "what": [
+   "Gates of all strongholds in Turkey shut during Friday prayer (111); Ottoman Empire (119); people of Cerigo flee into the Turkish empire (168)."
+  ]
+ },
+ {
+  "type": "place",
+  "key": "jerusalem",
+  "forms": [
+   "Hierusalem"
+  ],
+  "leaves": [
+   112,
+   134,
+   262,
+   277,
+   328,
+   397,
+   398,
+   399
+  ],
+  "what": [
+   "Galland's earlier voyage to Jerusalem (112); patriarchate ascribed to André de Crete (134).",
+   "Nointel's journey there, Galland with him (262, 277); patriarchate (328).",
+   "Jerusalem; the dispute over the holy fire of Holy Saturday (397-399). Galland had been there with Nointel (399)."
+  ]
+ },
+ {
+  "type": "place",
+  "key": "knossos",
+  "forms": [
+   "Gnossus"
+  ],
+  "leaves": [
+   114,
+   133
+  ],
+  "what": [
+   "Ancient city of Crete (114); its medals seen (133)."
+  ]
+ },
+ {
+  "type": "place",
+  "key": "gortyn",
+  "forms": [
+   "Gortyn"
+  ],
+  "leaves": [
+   114
+  ],
+  "what": [
+   "Ancient city of Crete (114)."
+  ]
+ },
+ {
+  "type": "place",
+  "key": "verou",
+  "forms": [
+   "Verou",
+   "Varous"
+  ],
+  "leaves": [
+   117
+  ],
+  "what": [
+   "Small village a musket shot west of la Canée where the Greek shopkeepers sleep; the French call it le Verou, from Varous (117)."
+  ]
+ },
+ {
+  "type": "place",
+  "key": "cairo",
+  "forms": [
+   "Caire"
+  ],
+  "leaves": [
+   120
+  ],
+  "what": [
+   "The Janissaire Aga of the militia of Cairo (120)."
+  ]
+ },
+ {
+  "type": "place",
+  "key": "chios",
+  "forms": [
+   "Chio",
+   "chio",
+   "Scio"
+  ],
+  "leaves": [
+   122,
+   210,
+   220,
+   221,
+   226,
+   228,
+   249,
+   250,
+   255,
+   257,
+   260,
+   269,
+   274,
+   276,
+   280,
+   282,
+   292,
+   294,
+   295,
+   296,
+   298,
+   299,
+   301,
+   302,
+   306,
+   309,
+   310,
+   315,
+   317,
+   318,
+   340,
+   358,
+   381,
+   384,
+   403,
+   423,
+   424,
+   427,
+   428,
+   444
+  ],
+  "what": [
+   "Eight slaves escaped from a galley in the port of Chio (122).",
+   "Southern point and channel (220); before the town a galley and a corsair come out to the English ship (221-228); Galland goes there by caique for Neamoni (249-256); wine cheap there (260); contents entries (210, 214).",
+   "Island and town. Galland lands on 2 May 1680 and leaves on 16 May (261, 318-319). Monasteries, the Campo, castle and town, population, Latin and Greek churches, processions for rain, government, customs and mastic revenue, dress, products, antiquities, harbour, climate (261-318). 'Scio' is the Genoese spelling, with c as in Italian (301). Passed again as the place he had touched on the way out (340).",
+   "Chio. Home of the false Caloier (358, 403); the Capitan Pascha took the superior there to borrow 500 écus (381, 384); Tripoli and Algiers corsair ships lie there (423, 424, 427, 428).",
+   "Country houses in the olive grounds of Metelin are fewer than at Chio (444)."
+  ]
+ },
+ {
+  "type": "place",
+  "key": "kissamos",
+  "forms": [
+   "Kissamo"
+  ],
+  "leaves": [
+   125
+  ],
+  "what": [
+   "The plain of la Canée stretches west towards it (125)."
+  ]
+ },
+ {
+  "type": "place",
+  "key": "sfakia",
+  "forms": [
+   "Sphachie"
+  ],
+  "leaves": [
+   129
+  ],
+  "what": [
+   "La Sphachie, on the south coast, source of the best cheese (129)."
+  ]
+ },
+ {
+  "type": "place",
+  "key": "sainte-baume",
+  "forms": [
+   "Baume"
+  ],
+  "leaves": [
+   130
+  ],
+  "what": [
+   "Mountain in Provence near which Galland had seen Epithymum (129-130)."
+  ]
+ },
+ {
+  "type": "place",
+  "key": "mar-saba",
+  "forms": [
+   "Saint Sabba"
+  ],
+  "leaves": [
+   134
+  ],
+  "what": [
+   "Monastery in Palestine of which Acacius was abbot (134)."
+  ]
+ },
+ {
+  "type": "place",
+  "key": "palestine",
+  "forms": [
+   "Palestine"
+  ],
+  "leaves": [
+   134
+  ],
+  "what": [
+   "134, with Saint Sabba."
+  ]
+ },
+ {
+  "type": "place",
+  "key": "cape-meleque",
+  "forms": [
+   "Meleque",
+   "Melecas"
+  ],
+  "leaves": [
+   137,
+   138,
+   140,
+   142,
+   144,
+   153
+  ],
+  "what": [
+   "Cap Meleque, called Melecas by the islanders, with Spada the most advanced cape of the island (137-138). Galland walks its coast from la Sude: Turkish battery, round basin, fossils, plants, thyme honey (140-153)."
+  ]
+ },
+ {
+  "type": "place",
+  "key": "cape-spada",
+  "forms": [
+   "Spada"
+  ],
+  "leaves": [
+   138
+  ],
+  "what": [
+   "Cape opposite Cap Meleque to the west (138)."
+  ]
+ },
+ {
+  "type": "place",
+  "key": "marotti",
+  "forms": [
+   "Marotti"
+  ],
+  "leaves": [
+   140,
+   142,
+   145
+  ],
+  "what": [
+   "Anchorage a mile from the fortress of la Sude, named from a rock; usual anchorage of the Grand Seigneur's galleys (140, 142, 145). Reading marked doubtful (or Marossi)."
+  ]
+ },
+ {
+  "type": "place",
+  "key": "cisternes",
+  "forms": [
+   "Cisternais",
+   "Cister=nais",
+   "Cisternes"
+  ],
+  "leaves": [
+   144,
+   153,
+   154
+  ],
+  "what": [
+   "Village on the height of Cap Meleque, named from its rock-cut cisterns (the name called a corruption of the Italian); about thirty families, a monastery ruined by the Venetians, good honey and wine (144, 153-154)."
+  ]
+ },
+ {
+  "type": "place",
+  "key": "narbonne",
+  "forms": [
+   "Narbonne"
+  ],
+  "leaves": [
+   153
+  ],
+  "what": [
+   "Its honey, compared with that of the Cisternes (153)."
+  ]
+ },
+ {
+  "type": "place",
+  "key": "saint-laurent",
+  "forms": [
+   "Saint Laurent"
+  ],
+  "leaves": [
+   155
+  ],
+  "what": [
+   "Wine of Saint Laurent, compared with the muscat of Candie (155)."
+  ]
+ },
+ {
+  "type": "place",
+  "key": "cale-de-saint-nicolas",
+  "forms": [
+   "S[ain]t. Nicolas"
+  ],
+  "leaves": [
+   156,
+   158,
+   160,
+   161,
+   170,
+   172
+  ],
+  "what": [
+   "Cale and chapel of St Nicolas on the east of Cerigo, where the tartane anchors twice (156, 158, 160-161); the coast described (170, 172)."
+  ]
+ },
+ {
+  "type": "place",
+  "key": "cape-malea",
+  "forms": [
+   "Cap Saint Ange",
+   "cap S[ain]t. Ange"
+  ],
+  "leaves": [
+   156,
+   158
+  ],
+  "what": [
+   "Cap Saint Ange, forming with Cerigo the channel into the Archipelago (156, 158)."
+  ]
+ },
+ {
+  "type": "place",
+  "key": "zakynthos",
+  "forms": [
+   "Zante"
+  ],
+  "leaves": [
+   157
+  ],
+  "what": [
+   "A storm suffered near Zante on the outward voyage, used for comparison (157)."
+  ]
+ },
+ {
+  "type": "place",
+  "key": "england",
+  "forms": [
+   "Angleterre",
+   "anglois",
+   "Anglois",
+   "Angloise"
+  ],
+  "leaves": [
+   162,
+   228,
+   334,
+   485
+  ],
+  "what": [
+   "A ship entering the Archipelago is taken for English (162).",
+   "(228) In 'Roy d'Angleterre'.",
+   "Its ambassador and the capitulations of the English nation (334).",
+   "Finch awaits an answer from England (485)."
+  ]
+ },
+ {
+  "type": "place",
+  "key": "phoenicia",
+  "forms": [
+   "Phenicie"
+  ],
+  "leaves": [
+   163
+  ],
+  "what": [
+   "Home of Cytherus (163)."
+  ]
+ },
+ {
+  "type": "place",
+  "key": "platanistus",
+  "forms": [
+   "Platanistus",
+   "tanistus",
+   "Platanistuntem"
+  ],
+  "leaves": [
+   164,
+   165
+  ],
+  "what": [
+   "Northern cape of Cerigo in Pausanias, forty stades from Onougnathos; Guillet took it for an island (164-165)."
+  ]
+ },
+ {
+  "type": "place",
+  "key": "onougnathos",
+  "forms": [
+   "Onougnathos",
+   "machoire d'Asne",
+   "Asini"
+  ],
+  "leaves": [
+   164,
+   165
+  ],
+  "what": [
+   "Nearest cape of the Peloponnese to Cerigo, 'ass's jaw', about five miles off (164-165)."
+  ]
+ },
+ {
+  "type": "place",
+  "key": "antikythera",
+  "forms": [
+   "Cerigote"
+  ],
+  "leaves": [
+   164
+  ],
+  "what": [
+   "La Cerigote, forming with Cerigo and Candie the great channel used by large ships (164)."
+  ]
+ },
+ {
+  "type": "place",
+  "key": "peloponnese",
+  "forms": [
+   "Peloponnese"
+  ],
+  "leaves": [
+   164
+  ],
+  "what": [
+   "Its nearest cape to Cerigo (164)."
+  ]
+ },
+ {
+  "type": "place",
+  "key": "boeae",
+  "forms": [
+   "Boeas",
+   "Boée"
+  ],
+  "leaves": [
+   165
+  ],
+  "what": [
+   "Town opposite Cythera in the passage of Pausanias (165)."
+  ]
+ },
+ {
+  "type": "place",
+  "key": "scandea",
+  "forms": [
+   "Scandea"
+  ],
+  "leaves": [
+   168
+  ],
+  "what": [
+   "Ancient port of the town of Cythera (168)."
+  ]
+ },
+ {
+  "type": "place",
+  "key": "chapelle-saint-nicolas",
+  "forms": [
+   "Nicolas"
+  ],
+  "leaves": [
+   175,
+   176
+  ],
+  "what": [
+   "Chapel of St Nicolas at the anchorage where bad weather held Galland seven or eight days before reaching Milo; a Papas says mass there for a quarter écu (175-176). The island is named on an earlier leaf."
+  ]
+ },
+ {
+  "type": "place",
+  "key": "canea",
+  "forms": [
+   "Canée"
+  ],
+  "leaves": [
+   177,
+   187,
+   218,
+   229
+  ],
+  "what": [
+   "Canea in Crete, where Galland embarked on the tartane for Milo (177, 218, 229); slaves given back there (187)."
+  ]
+ },
+ {
+  "type": "place",
+  "key": "thessalonica",
+  "forms": [
+   "Thessalonique"
+  ],
+  "leaves": [
+   177
+  ],
+  "what": [
+   "Relatives of the late consul of Thessalonica lodge Galland at Milo (177)."
+  ]
+ },
+ {
+  "type": "place",
+  "key": "smyrna",
+  "forms": [
+   "Smyrne"
+  ],
+  "leaves": [
+   187,
+   194,
+   204,
+   210,
+   214,
+   217,
+   218,
+   223,
+   227,
+   229,
+   238,
+   244,
+   245,
+   246,
+   247,
+   249,
+   250,
+   251,
+   252,
+   254,
+   261,
+   295,
+   296,
+   299,
+   319,
+   332,
+   336,
+   345,
+   349,
+   363,
+   372,
+   378,
+   383,
+   401,
+   403,
+   414,
+   415,
+   426,
+   427,
+   428,
+   429,
+   430,
+   432,
+   455,
+   459,
+   473,
+   474
+  ],
+  "what": [
+   "Silk taken on there (187); Galland seeks a passage (194, 204, 217), arrives 26 March 1680 (229); statues, inscriptions and an ancient painting (231-237); earthquakes (238); church dug up (239); manuscripts, plants, plague, the Dutch consul's cabinet (240-248); leaves for Chio 29 April (250).",
+   "Its consul names the vice-consul at Chio (261); customs of Chio formerly joined to its customs (295); has the trade Chio once had (296); French there (299); Galland returns 17 May and buys manuscripts (319, 332); leaves for Metelin 12 June (336); the young Greek had never left it (345).",
+   "Smyrna. Galland's base for the journey to Metelin; he returns on 7 July (427), waits there while Tripoli and Algiers corsairs are about, has a quartan fever, ships his manuscripts and medals and leaves for Constantinople (427-430).",
+   "Port of departure: another chember had left it four days earlier (455); Galland bought the coin of Tenedos there (459); still has bread and wine from Smyrna at Camarais (473-474)."
+  ]
+ },
+ {
+  "type": "place",
+  "key": "bosphorus",
+  "forms": [
+   "Canal de la Mer Noire",
+   "Canal de la Mer noire",
+   "Bosphore",
+   "Bos="
+  ],
+  "leaves": [
+   189,
+   212,
+   453,
+   511,
+   512,
+   515,
+   516,
+   517
+  ],
+  "what": [
+   "Channel of the Black Sea, where Turks entertain the French officers (189); Father Bénier's observations on it (212).",
+   "The Bosphorus: Gyllius's treatise on the Thracian Bosphorus (453, 512); the observations of the two currents and the salt bottom water (511-517, called 'le Canal de la Mer Noire' on 511)."
+  ]
+ },
+ {
+  "type": "place",
+  "key": "phanar",
+  "forms": [
+   "Phanari",
+   "Fanal"
+  ],
+  "leaves": [
+   189
+  ],
+  "what": [
+   "Greek quarter of Constantinople where fire consumed more than 800 houses (189)."
+  ]
+ },
+ {
+  "type": "place",
+  "key": "sainte-cyriaque",
+  "forms": [
+   "Sainte Cyriaque",
+   "Santa Kiriaki"
+  ],
+  "leaves": [
+   194,
+   195
+  ],
+  "what": [
+   "Chapel on the south side of Milo, called Agia or Santa Kiriaki, which gives its name to the anchorage below; the hot ground is near it (194-195)."
+  ]
+ },
+ {
+  "type": "place",
+  "key": "anazarbus",
+  "forms": [
+   "Anazarbe"
+  ],
+  "leaves": [
+   198
+  ],
+  "what": [
+   "City of Cilicia, home of Dioscorides (198)."
+  ]
+ },
+ {
+  "type": "place",
+  "key": "cilicia",
+  "forms": [
+   "Cilicie"
+  ],
+  "leaves": [
+   198
+  ],
+  "what": [
+   "(198) Country of Anazarbus."
+  ]
+ },
+ {
+  "type": "place",
+  "key": "egypt",
+  "forms": [
+   "Egypte"
+  ],
+  "leaves": [
+   198,
+   200,
+   201,
+   293,
+   316
+  ],
+  "what": [
+   "Plants of (198); coins of Philip and Numerian struck there (200-201).",
+   "Chio merchants trade there (293); saiques and frigates on the Egypt run touch at Chio (316)."
+  ]
+ },
+ {
+  "type": "place",
+  "key": "lycia",
+  "forms": [
+   "Lycie"
+  ],
+  "leaves": [
+   198
+  ],
+  "what": [
+   "Among the countries whose plants Dioscorides describes (198)."
+  ]
+ },
+ {
+  "type": "place",
+  "key": "pamphylia",
+  "forms": [
+   "Pamphilie"
+  ],
+  "leaves": [
+   198
+  ],
+  "what": [
+   "Among the countries whose plants Dioscorides describes (198)."
+  ]
+ },
+ {
+  "type": "place",
+  "key": "cappadocia",
+  "forms": [
+   "Cappadoce"
+  ],
+  "leaves": [
+   198
+  ],
+  "what": [
+   "Among the countries whose plants Dioscorides describes (198)."
+  ]
+ },
+ {
+  "type": "place",
+  "key": "greece",
+  "forms": [
+   "Grece"
+  ],
+  "leaves": [
+   198,
+   257,
+   331,
+   409,
+   416
+  ],
+  "what": [
+   "Plants of (198); places Galland has frequented there (257).",
+   "Students from Greece who go to Rome (331).",
+   "Greece: the Seven Sages (409); the mission of Greece for which four Capuchins are bound (416)."
+  ]
+ },
+ {
+  "type": "place",
+  "key": "antiparos",
+  "forms": [
+   "Antiparos"
+  ],
+  "leaves": [
+   201
+  ],
+  "what": [
+   "A Papas of the island gave the privateer captain an agate cameo (201)."
+  ]
+ },
+ {
+  "type": "place",
+  "key": "caen",
+  "forms": [
+   "Caen"
+  ],
+  "leaves": [
+   209
+  ],
+  "what": [
+   "Place of the 1786 edition of the Dictionnaire historique (209)."
+  ]
+ },
+ {
+  "type": "place",
+  "key": "phocaea",
+  "forms": [
+   "Foggia",
+   "Fogliari",
+   "Phocæa",
+   "Φωκαῖς",
+   "φωκᾶια"
+  ],
+  "leaves": [
+   211,
+   214,
+   251,
+   339,
+   341,
+   348,
+   349,
+   350,
+   351,
+   354,
+   422,
+   423,
+   424,
+   426,
+   427,
+   428,
+   431
+  ],
+  "what": [
+   "Foggia; the caique lands six or seven miles below it (251). Contents: Foggia or Fogliari, the ancient Phocaea (211, 214).",
+   "The boat makes for a point below it (339) and for the small islands before it to water, but is driven back by the north wind (341).",
+   "Foggia [Foça], on the gulf of Smyrna, so called by Turks and Franks, Fogliari by some, Φωκαῖς by the Greeks; Galland argues it stands on the site of ancient Phocæa, though a place outside the gulf is shown as 'old Foggia' (349-350). History (350-352); description of the town, its two harbours, walls, Aga and Cadi, and the Tripoli corsairs married there (352-354). He calls again on the way back and hides from the corsairs (422-427) and on the voyage to Constantinople (431-432)."
+  ]
+ },
+ {
+  "type": "place",
+  "key": "mytilene",
+  "forms": [
+   "Mételin",
+   "Metelin",
+   "metelin",
+   "Lesbos",
+   "Mitylini",
+   "Mitylene"
+  ],
+  "leaves": [
+   211,
+   214,
+   336,
+   337,
+   342,
+   346,
+   354,
+   359,
+   381,
+   405,
+   407,
+   408,
+   409,
+   432,
+   433,
+   434,
+   437,
+   439,
+   440,
+   441,
+   442,
+   445,
+   448,
+   450,
+   452,
+   459
+  ],
+  "what": [
+   "Named only in the later contents lists (211, 214).",
+   "Galland sets out for the island on 12 June for a journey of twenty-five days (336); a monk of Metelin takes him to his convent for manuscripts (337); a larger boat bound there (342, 346).",
+   "Metelin, both the island (ancient Lesbos) and its capital, Mitylini to the Greeks. Galland coasts the island (354-361), stays at the monastery and at Parakila, and describes its size, ancient towns, mountains, produce, game and people (405-412). He lands at the port of Metelin on the way to Constantinople and sees the metropolitan church (432-434).",
+   "Metelin, used both for the town and for the island of Lesbos. The metropolitan church and the seat of Potamon (435-437); the old town recognisable in the new, with Strabo's two harbours, the former islet now a peninsula with a castle, the inhabitants, gardens and olive grounds (440-444); sails 11th (445); the metropolitan has the church of Tenedos under him (459)."
+  ]
+ },
+ {
+  "type": "place",
+  "key": "cyprus",
+  "forms": [
+   "Chypre",
+   "Chypres"
+  ],
+  "leaves": [
+   211,
+   421,
+   486
+  ],
+  "what": [
+   "Contents: transparent pebbles like the diamonds of Cyprus (211).",
+   "Cyprus, source of the pebbles made into 'Cyprus diamonds' (421).",
+   "A French merchant of Cyprus against whom there are complaints is ordered to Constantinople by a command obtained from the Vizir (486)."
+  ]
+ },
+ {
+  "type": "place",
+  "key": "mount-ida",
+  "forms": [
+   "mont Ida"
+  ],
+  "leaves": [
+   211,
+   449
+  ],
+  "what": [
+   "Contents list (211).",
+   "Mountain at the limit of the country of Troy, its foot in the gulf of Adramyttium; famous from Homer, not for its height (449)."
+  ]
+ },
+ {
+  "type": "place",
+  "key": "molyno",
+  "forms": [
+   "Molyno"
+  ],
+  "leaves": [
+   211
+  ],
+  "what": [
+   "Village on a mountain, contents list (211)."
+  ]
+ },
+ {
+  "type": "place",
+  "key": "tenedos",
+  "forms": [
+   "Tenedos",
+   "Ténedos",
+   "adasi",
+   "Leucophrys",
+   "Lycophrys"
+  ],
+  "leaves": [
+   211,
+   214,
+   450,
+   456,
+   457,
+   458,
+   460,
+   461,
+   462
+  ],
+  "what": [
+   "Contents: its excellent muscat wine and an ancient medal (211); list of pages (214, reading doubtful).",
+   "Island, called by the Turks Bo[z]ché adasi (the first word is corrected and divided at the line end), anciently Leucophrys (461; written 'Lycophrys' on 462). Approached on the 15th; the chember shelters under the fort (456-457). Small, fertile in muscat wine and wheat, one village of Turks and Greeks, fort and fortlet, taken by the Venetians in the Candia war and retaken by treachery; Greek church under the metropolitan of Metelin (458-459). Its coin and the story of the axe (459-462)."
+  ]
+ },
+ {
+  "type": "place",
+  "key": "gallipoli",
+  "forms": [
+   "Gallipoli"
+  ],
+  "leaves": [
+   211,
+   214,
+   453,
+   454,
+   465,
+   466,
+   467,
+   469,
+   470,
+   472,
+   474,
+   480
+  ],
+  "what": [
+   "Contents lists (211, 214).",
+   "Reached about the 17th; kept there by rain and north wind. Large, unwalled, much deserted: abandoned quarters, neglected arsenal with sheds for 15-20 galleys, basin, bagnio, bezestein, old square castle, great cemeteries; first town the Turks took in Europe; built of a shelly stone quarried at the point; open-air mosque and beacon (465-472). Rodosto is more peopled (480)."
+  ]
+ }
+]

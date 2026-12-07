@@ -1,0 +1,16 @@
+{
+  "leaf": 432,
+  "kind": "journal",
+  "running_head": "217",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "le Dimanche 8. du mois",
+      "date_iso": "1680-09-08",
+      "place_ms": "",
+      "margin": "8. oct.",
+      "text": "quelque insolence, n'ayant point la hardi=\nesse de s'en saisir.\nNous quittasmes le Dimanche 8. du mois\nvn lieu si peu fauorable aux Francs, et qui\nn'a rien de considerable pour arrester la\nCuriosité d'vn voiageur. Nous auions le vent\nen pouppe mais à peine fusmes nous hors du\nport que la Tramontane qui estoit contraire\nnous en priua. Neantmoins comme elle\nn'estoit pas forte, et que le temps estoit ~~net~~^pur^[?],\nnous ne laissasmes pas de Continüer nostre\nroute en luy présentant la voile autant\nrangée qu'il se pouuoit. L'Embat, vent ordi\nnaire du Golfe de Smyrne pendant l'esté luy\nsucceda; Et nous portoit ~~du~~^au^ Cap de S[ain]te. Marie\nd'ou il n'y a que dix huict milles iusques a\nla ville de Metelin. Mais aiant retrouué la\nTramontane auant que d'y pouuoir arriuer,\nnous tinsmes le bord vers le Golfe de Tremiti[?],\net n'ayant pu attaquer auant la nuict\nle Cap qu'on appelloit autrefois Cana,"
+    }
+  ],
+  "uncertain": "Margin note '8. oct.' against line 3, hand not determined; the text says only 'le Dimanche 8. du mois'. The margin note looks like 'oct.' but the reading is doubtful (three small letters). date_iso is given as 8 September of the assumed year 1680: that day was a Sunday, p. 219 puts the arrival at Metelin 'dans le mesme mois de Septembre', and 8 October 1680 was not a Sunday. It does not agree with 'mardi 13e. Septembre' and '13. 7bre.' as read on p. 215; the dates need checking against each other. Line 10: struck word read as 'net'; the word above it is three or four letters, 'pur' or 'pres', doubtful. Line 15: struck 'du' (or 'de'), 'au' above. Line 19: the gulf's name is T-r-e- then minims with a stroke or dot above and '-ti' or '-li': 'Tremiti', 'Trenniti' or 'Tremili'. 'Cana' in the last line: C-a-n-a, followed by a comma and a filler stroke. Line 3 begins a new paragraph, indented."
+}

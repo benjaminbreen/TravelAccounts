@@ -1,0 +1,44 @@
+[
+ {
+  "first": "plu",
+  "second": "plu=",
+  "correct": "plu=",
+  "verdict": "second",
+  "note": "double stroke = divides the word at the line end"
+ },
+ {
+  "first": "sau",
+  "second": "sau=",
+  "correct": "sau=",
+  "verdict": "second",
+  "note": "double stroke = divides the word at the line end"
+ },
+ {
+  "first": "χορτὸν",
+  "second": "χόρτον",
+  "correct": "χορτὸν",
+  "verdict": "first",
+  "note": "the accent stands over the last syllable; the letters themselves stay doubtful"
+ },
+ {
+  "first": "",
+  "second": "=",
+  "correct": "=",
+  "verdict": "second",
+  "note": "double stroke after d' at the line end"
+ },
+ {
+  "first": "",
+  "second": "λ",
+  "correct": "λ[?]",
+  "verdict": "second",
+  "note": "a tall letter with a descender and a cross-stroke stands before αγο; read λ with doubt"
+ },
+ {
+  "first": "",
+  "second": "des lieux",
+  "correct": "des lieux",
+  "verdict": "second",
+  "note": "the strike ends at dans; des lieux stands, followed by a line filler"
+ }
+]

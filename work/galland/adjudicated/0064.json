@@ -1,0 +1,29 @@
+[
+ {
+  "first": "Le malheureux",
+  "second": "Ce malhureux",
+  "correct": "Le[?] malhureux",
+  "verdict": "neither",
+  "note": "First word overwritten, more like 'Le'; the second word has no e after the h."
+ },
+ {
+  "first": "agilite surprenante",
+  "second": "agilité surprenantes",
+  "correct": "agilite surprenante",
+  "verdict": "first",
+  "note": "No accent; a dot follows the final e."
+ },
+ {
+  "first": "faisoient",
+  "second": "fesoient",
+  "correct": "fesoient",
+  "verdict": "second"
+ },
+ {
+  "first": "cartouche et",
+  "second": "cartouches",
+  "correct": "cartouche~~s~~; ~~et~~ ^il^",
+  "verdict": "neither",
+  "note": "The final s is blotted out as the first reading has it; 'et' is struck and 'il' written above it, as the second reading has it."
+ }
+]

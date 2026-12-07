@@ -1,0 +1,18 @@
+{
+  "leaf": 309,
+  "kind": "journal",
+  "running_head": "94",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "",
+      "date_iso": null,
+      "place_ms": "",
+      "margin": "",
+      "text": "On donne a l'Isle de chio cent\nsoixante milles de tour qui font plus\nde cinquante lieües, et soixante mille\nde longueur qui en font vingt. Pour\nla largeur il n'est pas aisé de la bien\ndeterminer a cause des montagnes\nqui la trauersent en longueur du\nSeptentrion au midy. La plus haute\nest vers le Septentrion et s'appelle le\nmont ^de^ Saint Elie a cause d'vne cha=\nppelle qui en porte le nom qu'on y a\nbastie ~~au plus haut~~ ^sur la hauteur^.\nComme il ne croit pas assés\nde bled dans l'Isle pour nourrir tous\nles habitans, on en ~~fait venir~~ ^tire^ la pro\nuision suffisante d'Asie, Mais elle\nporte assés de vin sans qu'il soit besoin\nd'en faire venir de dehors. Elle pro\nduit aussi de l'orge, des legumes, des\nherbages, du coton, de la soie, du\nMastic, dont i'ay desia parlé.",
+      "translation": "The island of Chio [Chios] is reckoned to be one hundred and sixty miles round, which makes more than fifty leagues, and sixty miles long, which makes twenty. As for its breadth, it is not easy to determine it well, because of the mountains that run through it lengthwise from north to south. The highest is towards the north and is called Mount Saint Elie [Elias], after a chapel bearing that name which has been built on the summit.\n\nAs not enough wheat grows on the island to feed all the inhabitants, the necessary supply is drawn from Asia. But it bears enough wine that there is no need to bring any in from outside. It also produces barley, pulses, greens, cotton, silk, and mastic, of which I have already spoken."
+    }
+  ],
+  "uncertain": "Line 2: 'milles' has an overwritten final letter (an x or s written over). 'chio' appears to begin with a lower-case c. Line 15: 'fait venir' struck and an insertion read as 'tire' written above 'venir'; the stroke seems not to reach the final 'ir' of 'venir', so the intended reading may be 'tir' + 'ir' left standing; read as replacing 'fait venir' with 'tire'. 'd'Asie, Mais' has a comma followed by a dot before 'Mais'. 'sur la hauteur' inserted above the struck 'au plus haut'. Text ends mid-page; rest of page blank below the paraph.",
+  "summary": "Galland gives the circumference and length of Chios, describes its north-south mountain chain with Mount Saint Elias and its chapel, and lists the island's produce: wheat imported from Asia, and wine, barley, pulses, cotton, silk and mastic grown locally."
+}

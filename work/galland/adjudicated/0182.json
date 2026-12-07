@@ -1,0 +1,44 @@
+[
+ {
+  "first": "escoutoient",
+  "second": "ecoutoient",
+  "correct": "ecouttoient",
+  "verdict": "neither",
+  "note": "no s; double t"
+ },
+ {
+  "first": "ϖορναι",
+  "second": "πόρναι",
+  "correct": "πόρναι",
+  "verdict": "second",
+  "note": "pi written in the ϖ form; acute over the rho"
+ },
+ {
+  "first": "ϖορνος",
+  "second": "πόρνος",
+  "correct": "πόρνος",
+  "verdict": "second",
+  "note": "pi written in the ϖ form; acute present"
+ },
+ {
+  "first": "ϖορνια",
+  "second": "πορνεία",
+  "correct": "πορνία[?]",
+  "verdict": "neither",
+  "note": "no epsilon; acute over iota; the fourth letter looks like κ or ν"
+ },
+ {
+  "first": "ieusne",
+  "second": "jeusne",
+  "correct": "jeusne",
+  "verdict": "second",
+  "note": "initial with long descender"
+ },
+ {
+  "first": "συγχωρέον",
+  "second": "συγχωρέση",
+  "correct": "συγχωρέση",
+  "verdict": "second",
+  "note": "last two letters are σ with a top stroke and η"
+ }
+]

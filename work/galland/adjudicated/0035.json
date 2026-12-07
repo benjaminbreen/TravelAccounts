@@ -1,0 +1,63 @@
+[
+ {
+  "first": "une langue beaucoup approchante de l arabe",
+  "second": "",
+  "correct": "",
+  "verdict": "equivalent",
+  "note": "same interlinear insertion, written between lines 4 and 5 with no sign; the readers place it differently. First letter (u or v) indistinct"
+ },
+ {
+  "first": "",
+  "second": "vne langue beaucoup approchante de l arabe",
+  "correct": "",
+  "verdict": "equivalent",
+  "note": "see previous"
+ },
+ {
+  "first": "neanmoins",
+  "second": "neantmoins",
+  "correct": "neantmoins",
+  "verdict": "second"
+ },
+ {
+  "first": "au",
+  "second": "",
+  "correct": "",
+  "verdict": "second",
+  "note": "the stroke at the head of the line runs up to reuers; pour le is the later hand's addition at the end of the line above"
+ },
+ {
+  "first": "Estat",
+  "second": "Etat",
+  "correct": "Etat",
+  "verdict": "second"
+ },
+ {
+  "first": "",
+  "second": "neanmoins",
+  "correct": "neanmoins",
+  "verdict": "second",
+  "note": "the word after bien is blotted in the middle but not struck through"
+ },
+ {
+  "first": "d",
+  "second": "",
+  "correct": "d",
+  "verdict": "first",
+  "note": "the stroke begins at aspirans"
+ },
+ {
+  "first": "temps",
+  "second": "tems",
+  "correct": "temps[?]",
+  "verdict": "unreadable",
+  "note": "second word smeared; temps or tems"
+ },
+ {
+  "first": "dedommagent",
+  "second": "dedom=magent",
+  "correct": "dedom=magent",
+  "verdict": "second",
+  "note": "divided dedom= / magent in the margin"
+ }
+]

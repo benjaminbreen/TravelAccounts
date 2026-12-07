@@ -944,15 +944,15 @@
   "images": "https://www.digitale-sammlungen.de/en/view/bsb00107197?page=1 ; https://www.digitale-sammlungen.de/en/view/bsb00107196?page=1",
   "image_source": "other",
   "ia_id": null,
-  "leaves": 250,
-  "leaves_exact": false,
+  "leaves": 521,
+  "leaves_exact": true,
   "edition_check": "WebSearch for 'Galland Voyage fait dans le Levant 1679 1680 Munich Cod. gall. 727 728 édition Bauden'. Found Frédéric Bauden's edition of a different text, Le voyage à Smyrne: un manuscrit d'Antoine Galland (1678) (Chandeigne, 2000), and Schefer's edition of the Constantinople journal of 1672-1673. A Liège (ORBi) study by Bauden traces the history of the manuscript of the 1679-1680 account and says it has had no full study. No edition of the 1679-1680 voyage found; I could not rule out one in preparation or published recently.",
-  "printed": "none-found",
+  "printed": "extracts",
   "why": "Galland's account of his third journey to the Levant, in his own revised copy; a major author and apparently still unedited.",
   "legibility": "good",
   "opened": true,
   "image_url_pattern": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00107197_{NNNNN}/full/1800,/0/default.jpg (NNNNN = image number, 5 digits from 00001; tested, HTTP 200) ; second volume: same with bsb00107196",
-  "notes": "Long: catalogue gives 198 pages (vol. 1, 312 images) and 302 pages (vol. 2, 209 images); the image counts do not match the page counts in an obvious way, so check foliation. Looked at image 20 of vol. 1 only. Check Bauden's bibliography before starting."
+  "notes": "Long: catalogue gives 198 pages (vol. 1, 312 images) and 302 pages (vol. 2, 209 images); the image counts do not match the page counts in an obvious way, so check foliation. Looked at image 20 of vol. 1 only. Check Bauden's bibliography before starting. Edited in full on the site as texts/galland (December 2026). Extracts on Smyrna are printed in Bauden, Le voyage à Smyrne (2000), not seen."
  },
  {
   "id": "perbant-holy-land-1614",

@@ -1,0 +1,1078 @@
+[
+ {
+  "id": "galland-antoine",
+  "type": "person",
+  "name": "Antoine Galland",
+  "forms": [
+   "Antoine Galland",
+   "ANTOINE GALLAND",
+   "Antoine Galand",
+   "Galland"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Writer of the letters, which he signs. Later notes on the manuscript give his life: born at Rollot in Picardy in 1646, sent to the East by Colbert, professor of Arabic at the Collège Royal, member of the Académie des Inscriptions, died 1715. Translator of the <i>Mille et une nuits</i>.",
+  "sources": [
+   "Bauden, “Nouveaux éclaircissements sur la vie et l'œuvre d'Antoine Galland”, <i>Journal Asiatique</i> 289.1 (2001)"
+  ],
+  "checked": true
+ },
+ {
+  "id": "delatour-louis-francois",
+  "type": "person",
+  "name": "Louis-François Delatour",
+  "forms": [
+   "Delatour"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Named in an ownership note at the front as owner of the manuscript, “Secrétaire du Roy”. Louis-François Delatour (1727–1807), Paris printer and collector.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "colbert-jean-baptiste",
+  "type": "person",
+  "name": "Jean-Baptiste Colbert",
+  "forms": [
+   "Colbert"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Minister of Louis XIV (1619–1683). A later note says he sent Galland to the East. Galland intends a Greek manuscript with a profession of faith for his library; a struck passage says he sent Magy to settle Nointel's debts.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "boze-claude-gros-de",
+  "type": "person",
+  "name": "Claude Gros de Boze",
+  "forms": [
+   "de Boze"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "A later note refers the reader to Galland's éloge in his collection. Claude Gros de Boze (1680–1753), perpetual secretary of the Académie des Inscriptions et Belles-Lettres from 1706 to 1742.",
+  "sources": [
+   "Wikipedia, “Claude Gros de Boze”, https://fr.wikipedia.org/wiki/Claude_Gros_de_Boze"
+  ],
+  "checked": true
+ },
+ {
+  "id": "la-chambre",
+  "type": "person",
+  "name": "Pierre Cureau de La Chambre",
+  "forms": [
+   "L'Abbé de la chambre",
+   "L'Abbé de la",
+   "vostre celebre Academie"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The abbé to whom all the letters are addressed. Galland writes on his orders, addresses him as “Monsieur”, and asks him as an academician whether “Chiot” may be used in French. Pierre Cureau de La Chambre (1640–1693), curé of Saint-Barthélemy in Paris, of the Académie française from 1670, son of the physician Marin Cureau de La Chambre.",
+  "sources": [
+   "Wikipedia, “Pierre Cureau de La Chambre”, https://fr.wikipedia.org/wiki/Pierre_Cureau_de_La_Chambre"
+  ],
+  "checked": true
+ },
+ {
+  "id": "cureau-de-la-chambre-marin",
+  "type": "person",
+  "name": "Marin Cureau de La Chambre",
+  "forms": [
+   "Pere vn des plus fameux Medecins"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Galland reminds his correspondent that his father was one of the most famous physicians of the age, before explaining what epithymum is. Marin Cureau de La Chambre (died 1669), physician to the king and member of the Académie française, to whose seat his son succeeded.",
+  "sources": [
+   "Wikipedia, “Pierre Cureau de La Chambre”, https://fr.wikipedia.org/wiki/Pierre_Cureau_de_La_Chambre"
+  ],
+  "checked": true
+ },
+ {
+  "id": "guilleragues",
+  "type": "person",
+  "name": "Gabriel-Joseph de Lavergne, comte de Guilleragues",
+  "forms": [
+   "M[onsieu]r. de Guilleragues",
+   "M[onsieu]r. De Guilleragues",
+   "Guilleragues",
+   "guilleragues",
+   "guillerague",
+   "M[onsieu]r. l'Ambassadeur",
+   "M[onsieu]r. L'Ambassadeur",
+   "l'amb[assadeu]r. de France",
+   "Mons[ieu]r. L'Ambassadeur",
+   "M[onsieu]r l'ambassadeur",
+   "M[onsieu]r l'Ambassadeur",
+   "M[onsieu]r. l'ambassadeur"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "French ambassador to the Porte, with whose embassy Galland sails from Toulon in September 1679. The Grand Master entertains him eight days at Malta. At Constantinople the Vizier refuses him audience on the sofa; Galland describes his presents and household. Guilleragues (1628–1685) held the embassy from 1679 to his death and won the sofa only in 1684.",
+  "sources": [
+   "Wikipedia, “Gabriel de Guilleragues”, https://fr.wikipedia.org/wiki/Gabriel_de_Guilleragues"
+  ],
+  "checked": true
+ },
+ {
+  "id": "guilleragues-madame",
+  "type": "person",
+  "name": "Madame de Guilleragues",
+  "forms": [
+   "l'Ambassadrice",
+   "L'Ambassadrice",
+   "l'ambassadrice",
+   "L'ambassadrice"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Wife of the ambassador. She embarks with him at Toulon. At Malta the Grand Master visits her, carried in a chair, he speaking Italian and she French. She was born Anne-Marie de Pontac.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "guilleragues-marie-anne",
+  "type": "person",
+  "name": "Marie-Anne de Guilleragues",
+  "forms": [
+   "mademoiselle de Guilleragues",
+   "Madamoiselle de Guilleragues"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Daughter of the ambassador. She embarks at Toulon with her parents and is visited by the Grand Master at Malta. Marie-Anne de Lavergne de Guilleragues, later marquise d'O, to whom Galland dedicated the <i>Mille et une nuits</i>.",
+  "sources": [
+   "Wikipedia, “Gabriel de Guilleragues”, https://fr.wikipedia.org/wiki/Gabriel_de_Guilleragues"
+  ],
+  "checked": true
+ },
+ {
+  "id": "cotoner-nicolas",
+  "type": "person",
+  "name": "Nicolas Cotoner",
+  "forms": [
+   "Cotonero",
+   "Grand Maistre",
+   "grand Maistre",
+   "grand maitre",
+   "son Eminence"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Grand Master of Malta. He receives Guilleragues in bed because of gout and lodges the embassy for eight days. Knights complain of his long reign and say the cotton plant of his arms stands on buildings he did not pay for. Nicolas Cotoner of Mallorca (1608–1680), Grand Master from 1663; he died on 29 April 1680.",
+  "sources": [
+   "Wikipedia, “Nicolas Cotoner”, https://en.wikipedia.org/wiki/Nicolas_Cotoner"
+  ],
+  "checked": true,
+  "leaves": [
+   [
+    3,
+    3
+   ],
+   [
+    15,
+    18
+   ],
+   [
+    20,
+    21
+   ],
+   [
+    35,
+    36
+   ]
+  ]
+ },
+ {
+  "id": "nau-michel",
+  "type": "person",
+  "name": "Michel Nau",
+  "forms": [
+   "Pere Nau"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Jesuit, superior of the Aleppo mission, returning there on the flute. He has printed a relation of the journey to the Holy Land that he made with Galland and Nointel. With Galland he visits the French major at Argostoli. Michel Nau (1633–1683), superior at Aleppo 1675–1680; his <i>Voyage nouveau de la Terre-Sainte</i> appeared in 1679.",
+  "sources": [
+   "Wikipedia, “Michel Nau”, https://fr.wikipedia.org/wiki/Michel_Nau"
+  ],
+  "checked": true
+ },
+ {
+  "id": "besnier",
+  "type": "person",
+  "name": "Pierre Besnier",
+  "forms": [
+   "Pere Benier",
+   "P[ere]. Benier",
+   "P. Benier",
+   "Besnier",
+   "Benier"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Jesuit on the flute, learned in the history of languages. Galland parts from him at Milo and finds him again at Constantinople, where with a nephew of Cardinal Chigi he measured the under-current of the Bosphorus, weighed water from the bottom and carried a tube of quicksilver up the Bithynian Olympus. Pierre Besnier (1648–1705), author of <i>La réunion des langues</i> (1674); he died at Constantinople.",
+  "sources": [
+   "Wikipedia, “Pierre Besnier”, https://fr.wikipedia.org/wiki/Pierre_Besnier"
+  ],
+  "checked": true
+ },
+ {
+  "id": "nointel",
+  "type": "person",
+  "name": "Charles Olier, marquis de Nointel",
+  "forms": [
+   "M[onsieu]r. de Nointel",
+   "de Nointel",
+   "De Nointel",
+   "Nointel",
+   "De pointel"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Ambassador before Guilleragues. Galland travelled in his suite to Chio, Naxos and Jerusalem, and recalls the attestations on the Eucharist he obtained from the Greek clergy. He greets him at the anchorage of Milo on his way home in the king's ship. Charles Olier de Nointel (1635–1685), ambassador from 1670, recalled over his debts.",
+  "sources": [
+   "Wikipedia, “Charles Olier de Nointel”, https://fr.wikipedia.org/wiki/Charles_Olier_de_Nointel"
+  ],
+  "checked": true
+ },
+ {
+  "id": "la-porte",
+  "type": "person",
+  "name": "Marquis de La Porte",
+  "forms": [
+   "Marquis de la Porte",
+   "Marquis de La Porte",
+   "de La Porte",
+   "de la porte",
+   "De la Porte",
+   "de la Porte"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Commander of the king's ship le Hardi, which carries Guilleragues to Constantinople and Nointel home. He demands the salute at Cagliari, takes a Milo pilot for the Archipelago, and declares at Constantinople that he will perish before giving up a slave who takes refuge on board; he carries about fifty to France. Not identified further.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "wignacourt-adrien-de",
+  "type": "person",
+  "name": "Vignancour",
+  "forms": [
+   "Vignancour"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Knight who takes passage from Toulon to Malta and entertains Guilleragues there. He is expected to stand for Grand Master at the next election. Probably Adrien de Wignacourt (1618–1697), who was elected only in 1690, after Gregorio Carafa, Cotoner's successor in 1680.",
+  "sources": [
+   "Wikipedia, “Adrien de Wignacourt”, https://en.wikipedia.org/wiki/Adrien_de_Wignacourt"
+  ],
+  "checked": true
+ },
+ {
+  "id": "faur-marquis-de",
+  "type": "person",
+  "name": "Marquis de Faur",
+  "forms": [
+   "Marquis de Faur"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "One of two French officers detained at Cagliari in reprisal, because he was slow to re-embark when a French fugitive was carried off. They were well treated and allowed three écus a day. Not identified.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "seppeville",
+  "type": "person",
+  "name": "Seppeville",
+  "forms": [
+   "euille qui les Commandoit"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Commander of four king's ships returning from the Barbary coast, where eleven vessels in the port of Tripoli had not dared come out against them. Guilleragues asks him to send thanks to the President of Cagliari. The name is written Setteuille and corrected to Seppeuille. Not identified.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "pliny-the-elder",
+  "type": "person",
+  "name": "Pliny the Elder",
+  "forms": [
+   "Pline"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Author of the <i>Natural History</i>, which Galland carried with him. He cites it for the circuit of Cephalonia, the sulphur of Melos, Cimolian earth, lentisk oil, the old names, towns and mountains of Lesbos, and the extent of the Hellespont, where he prefers Pliny to Strabo. Gaius Plinius Secundus (died AD 79).",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "strabo",
+  "type": "person",
+  "name": "Strabo",
+  "forms": [
+   "Strabon"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Author of the <i>Geography</i>, which Galland carried with him and cites throughout: on Cephalonia and its cities, Phocaea, the circuit of Lesbos (which he thinks corrupt in the copies), the harbours and famous men of Mytilene, Cape Lectum, Tenedos and the limits of the Hellespont, where he thinks him wrong. Greek geographer of Amaseia (died about AD 24).",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "preti-mattia",
+  "type": "person",
+  "name": "Mattia Preti",
+  "forms": [
+   "Caualier Matthias",
+   "Matthias"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Painter at Malta, still living. Galland admires his vault of St John's and his Philosophy consoling Boethius in the Grand Prior's cabinet, but faults his “Costumé” in a Family of Darius and an Apelles. Mattia Preti of Taverna in Calabria (1613–1699), knight of the Order, who painted the vault from 1661 to 1666.",
+  "sources": [
+   "Wikipedia, “Mattia Preti”, https://en.wikipedia.org/wiki/Mattia_Preti"
+  ],
+  "checked": true
+ },
+ {
+  "id": "gattola-carlo",
+  "type": "person",
+  "name": "Carlo Gattola",
+  "forms": [
+   "Gattola"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Neapolitan knight at Malta whose rooms are full of jewels, pictures and miniatures, among them an ivory crucifix said to be by Michelangelo. He gives Guilleragues a painting of the school of Raphael. Not identified.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "michelangelo",
+  "type": "person",
+  "name": "Michelangelo",
+  "forms": [
+   "Michel Ange"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "An ivory crucifix in Carlo Gattola's cabinet at Malta is said to be his work. Michelangelo Buonarroti (1475–1564).",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "raphael",
+  "type": "person",
+  "name": "Raphael",
+  "forms": [
+   "Raphaël"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Gattola gives Guilleragues a painting of his school. Raffaello Sanzio of Urbino (1483–1520).",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "humieres",
+  "type": "person",
+  "name": "Humières",
+  "forms": [
+   "Humieres"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Knight at Malta who entertains Guilleragues, with the Grand Hospitaller and Vignancour. Not identified.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "spon-jacob",
+  "type": "person",
+  "name": "Jacob Spon",
+  "forms": [
+   "M[onsieu]r. Spon",
+   "Spon"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Physician and antiquary of Lyon. His friend Chaillou shows Galland collections at Malta. Galland sent him his French translation of Scilla to print, cites his Voyage, recalls his quarrel with Guillet over Syra, and sends him the Smyrna inscriptions. Jacob Spon (1647–1685), author of the <i>Voyage d'Italie, de Dalmatie, de Grèce et du Levant</i> (Lyon, 1678); he died at Vevey.",
+  "sources": [
+   "Wikipedia, “Jacob Spon”, https://fr.wikipedia.org/wiki/Jacob_Spon"
+  ],
+  "checked": true
+ },
+ {
+  "id": "chaillou",
+  "type": "person",
+  "name": "Chaillou",
+  "forms": [
+   "Chaillou"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Friend of Spon at Malta, who collects imperial and Sicilian coins. He takes Galland to the Grand Prior's pictures and a Maltese physician's cabinet of petrifications, and introduces him to Buonamico. Not identified.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "boethius",
+  "type": "person",
+  "name": "Boethius",
+  "forms": [
+   "Boece"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Subject of Mattia Preti's painting of Philosophy consoling Boethius, which Galland sees in the Grand Prior's cabinet at Malta. Roman author of the <i>Consolation of Philosophy</i> (died about 524).",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "buonamico-giovanni-francesco",
+  "type": "person",
+  "name": "Giovanni Francesco Buonamico",
+  "forms": [
+   "Buonamico",
+   "Bonamy",
+   "Bonami"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Maltese physician of the hospital, called Bonamy by the French, who has travelled in France, Holland and Germany. His letter prompted Scilla's book, to whose view he has come round. He is writing on the medals of St Helena and introduces Galland to the Inquisitor. Giovanni Francesco Buonamico (1639–1680).",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "scilla-agostino",
+  "type": "person",
+  "name": "Agostino Scilla",
+  "forms": [
+   "Scilla",
+   "scilla"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Painter of Messina, author of an Italian work printed at Naples in 1670 proving that the “serpents' tongues” of Malta and other petrified bodies were formed in the sea. He gave Galland a copy at Messina, and Galland translated it into French. The book is <i>La vana speculazione disingannata dal senso</i>; Scilla lived 1629–1700.",
+  "sources": [
+   "Wikipedia, “Agostino Scilla”, https://en.wikipedia.org/wiki/Agostino_Scilla"
+  ],
+  "checked": true
+ },
+ {
+  "id": "cantelmo-giacomo",
+  "type": "person",
+  "name": "Giacomo Cantelmo",
+  "forms": [
+   "Cantelmi"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Inquisitor at Malta for six months, a Neapolitan who knows Greek and has formed a cabinet of medals; he expects the nunciature to the Swiss. Giacomo Cantelmo (1645–1702), named Inquisitor of Malta in June 1678, nuncio in Switzerland 1685–1687, cardinal in 1690 and archbishop of Naples from 1691.",
+  "sources": [
+   "Wikipedia, “Giacomo Cantelmo”, https://en.wikipedia.org/wiki/Giacomo_Cantelmo"
+  ],
+  "checked": true
+ },
+ {
+  "id": "alexander-the-great",
+  "type": "person",
+  "name": "Alexander the Great",
+  "forms": [
+   "Alexandre"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Preti's Family of Darius shows him too old, and another picture has Apelles painting his mistress. Alexander III of Macedon (356–323 BC).",
+  "sources": [],
+  "checked": false,
+  "leaves": [
+   [
+    33,
+    33
+   ]
+  ]
+ },
+ {
+  "id": "darius-iii",
+  "type": "person",
+  "name": "Darius III",
+  "forms": [
+   "Darius"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "His mother, wife and daughter wear modern dress in Preti's painting of the Family of Darius before Alexander. Darius III, king of Persia (died 330 BC).",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "hephaestion",
+  "type": "person",
+  "name": "Hephaestion",
+  "forms": [
+   "Ephestion"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Galland notes that he is left out of Preti's Family of Darius. Companion of Alexander the Great (died 324 BC).",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "apelles",
+  "type": "person",
+  "name": "Apelles",
+  "forms": [
+   "Apelle"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Shown in Spanish dress in a painting by Preti, painting Alexander's mistress. Greek painter of the fourth century BC.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "virgil",
+  "type": "person",
+  "name": "Virgil",
+  "forms": [
+   "Virgile",
+   "Est in conspectu Tenedos notissima fama"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Father Besnier could not find a Virgil in the Jesuit house at Malta. Galland quotes the line on Tenedos in sight of Troy without naming him: <i>Aeneid</i> 2.21. Publius Vergilius Maro (70–19 BC).",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "cornaro",
+  "type": "person",
+  "name": "Cornaro",
+  "forms": [
+   "Cornaro"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "General of the galleys of Venice, at Cephalonia with four galleys. He sends no civility to Guilleragues, refuses the French major leave to greet him, and sails by night for Corfu. A member of the Venetian Cornaro (Corner) family. Not identified.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "la-fleur",
+  "type": "person",
+  "name": "De la Fleur",
+  "forms": [
+   "de la Fleur"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "French major of Cephalonia (“Gouernator delle armi”), of Pierrelatte, long in Venetian service, who lost a leg at the Dardanelles. He entertains Galland, Nau and Besnier at Argostoli. Galland wrote his name and struck it out. Not identified.",
+  "sources": [],
+  "checked": false,
+  "leaves": [
+   [
+    42,
+    42
+   ]
+  ]
+ },
+ {
+  "id": "ulysses",
+  "type": "person",
+  "name": "Ulysses",
+  "forms": [
+   "Vlisse"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Thiaki is the ancient Ithaca, his country. Odysseus, hero of Homer's <i>Odyssey</i>.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "homer",
+  "type": "person",
+  "name": "Homer",
+  "forms": [
+   "Homere"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Galland holds that Cephalonia had its name in his time, and cites him for Troy and Paesus. Authors say he worked at Volisso in Chios. At Chio Galland buys a folio paper Iliad finished in 1486 with an interlinear gloss in red.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "guillet-georges",
+  "type": "person",
+  "name": "Georges Guillet de Saint-George",
+  "forms": [
+   "De la Guilletiere",
+   "De la guilletiere"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Author of <i>Athènes ancienne et nouvelle</i>, published under the name of La Guilletière. Galland names him as a carping critic and notes that he has already written of Modon, Coron and Cape Matapan. Elsewhere he is “M. Guillet”, Spon's adversary. Georges Guillet de Saint-George (1624–1705).",
+  "sources": [
+   "Wikipedia, “Georges Guillet de Saint-George”, https://fr.wikipedia.org/wiki/Georges_Guillet_de_Saint-George"
+  ],
+  "checked": true
+ },
+ {
+  "id": "antonius-hybrida",
+  "type": "person",
+  "name": "Gaius Antonius Hybrida",
+  "forms": [
+   "C. Antonius"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Cicero's colleague in the consulship, who began to build a town in Cephalonia during his exile, being master of the whole island. Galland takes this from Strabo (10.2.13). Gaius Antonius Hybrida, consul in 63 BC.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "cicero",
+  "type": "person",
+  "name": "Cicero",
+  "forms": [
+   "Ciceron"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Named as colleague of C. Antonius in the consulship. Marcus Tullius Cicero (106–43 BC), consul in 63 BC.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "mehmed-iv",
+  "type": "person",
+  "name": "Grand Seigneur",
+  "forms": [
+   "Gr[and]. Seigneur",
+   "Gr[and] Seigneur",
+   "Grand Seig[neu]r.",
+   "G[rand]. S[eigneur].",
+   "G[rand] S[eigneur]",
+   "G[rand]. Seigneur",
+   "grand Seigneur",
+   "Grand Seigneur",
+   "grand seigneur",
+   "Sa Hautesse",
+   "sa Hautesse"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The Ottoman sultan, never named. Galland speaks of his galleys, the tribute of the islands and the privileges of Chio, and at Constantinople describes his procession to the mosque and departure for Adrianople. The reigning sultan was Mehmed IV (reigned 1648–1687). Where Galland speaks of the conquest of Chio or the start of the war of Candia an earlier sultan is meant.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "marcello-lorenzo",
+  "type": "person",
+  "name": "Marcello Morasini",
+  "forms": [
+   "Marcello Morasini"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Venetian general under whom, Galland says, the Grand Seigneur's galleys were wholly defeated at the Dardanelles, where the French major of Cephalonia lost a leg. The battle is that of 26–27 June 1656, won under the captain general Lorenzo Marcello, who was killed in it. “Morasini” seems to add the name Morosini by confusion.",
+  "sources": [
+   "Wikipedia, “Battle of the Dardanelles (1656)”, https://en.wikipedia.org/wiki/Battle_of_the_Dardanelles_(1656)"
+  ],
+  "checked": true
+ },
+ {
+  "id": "metaxas",
+  "type": "person",
+  "name": "Metaxas",
+  "forms": [
+   "Jeune Metaxas",
+   "jeune Metaxas",
+   "Metaxas",
+   "metaxas",
+   "Metaxa"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Most powerful of the three factions of Cephalonia, with the Thibaldi and those of the Seta. The chief's son, affronted by the Turkish vaivode of Clarence, armed a brigantine at Corfu, ambushed him at sea, mutilated and beheaded him; the Venetians sent him away and he is a refugee at Toulon. The Metaxas are a noble family of Cephalonia. The son is not identified.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "arvieux-laurent",
+  "type": "person",
+  "name": "Laurent d'Arvieux",
+  "forms": [
+   "Daruieux"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The chevalier d'Arvieux, going as consul to Aleppo on a merchant ship in company with the embassy. He takes leave at Cerigo for Alexandretta. Laurent d'Arvieux of Marseille (1635–1702), traveller and consul; he reached Aleppo on 19 November 1679.",
+  "sources": [
+   "Wikipedia, “Laurent d'Arvieux”, https://fr.wikipedia.org/wiki/Laurent_d%27Arvieux",
+   "Wikipedia, “François Picquet (évêque)”, https://fr.wikipedia.org/wiki/Fran%C3%A7ois_Picquet_(%C3%A9v%C3%AAque)"
+  ],
+  "checked": true
+ },
+ {
+  "id": "picquet-francois",
+  "type": "person",
+  "name": "François Picquet",
+  "forms": [
+   "Piquet"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Bishop of Cesarople, formerly the abbé Piquet and consul at Aleppo, going on mission to Baghdad in the same ship as d'Arvieux. François Picquet of Lyon (1626–1685), consul at Aleppo 1652–1660, titular bishop of Caesaropolis in 1675 and vicar apostolic of Babylon; he died at Hamadan.",
+  "sources": [
+   "Wikipedia, “François Picquet (évêque)”, https://fr.wikipedia.org/wiki/Fran%C3%A7ois_Picquet_(%C3%A9v%C3%AAque)"
+  ],
+  "checked": true
+ },
+ {
+  "id": "bonnet-jean",
+  "type": "person",
+  "name": "Jean Bonnet",
+  "forms": [
+   "Iean Bonnet",
+   "Bonnets",
+   "fils du Consul de Thessalonique",
+   "Consul de Thessalonique"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Of Cassis, formerly consul of Candia, given the consulate of Salonica by Guilleragues. Galland leaves the embassy at Milo to travel with him to the Argentiere, la Sude and la Canée, where he falls ill and dies, which ends the journey. His son had held the consulate at la Canée. The Dizdar there had served “Messieurs Bonnets”. Not identified further.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "chastaignier-francois",
+  "type": "person",
+  "name": "François Chastaignier",
+  "forms": [
+   "francois chastaignier",
+   "Chastaignier",
+   "chastaigner",
+   "castaignier"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "French consul at Athens. Landing at Patras from Marseille, he was taken at Kaki Scala by bandits of Thermia, held for a ransom of a thousand écus and murdered when the Grand Seigneur's galleys arrived. Galland calls him brother of the Antoine Chastaignier mentioned in Spon's Voyage. Not identified further.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "creveliers-hugues",
+  "type": "person",
+  "name": "Hugues Creveliers",
+  "forms": [
+   "Creuilier",
+   "crevilier"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Captain of La Ciotat, most famous of the Christian corsairs in the Levant. His ship of 36 guns was blown up at Stampalia in September by a sailor he had struck. Galland tells of his strength and rages and his prizes from the Turks. Hugues Creveliers died off Astypalaia in the night of 24–25 September 1679.",
+  "sources": [
+   "Koutzakiotis, “Με αφορμή τον θάνατο του Creveliers στην Αστυπάλαια”, in Vlachopoulos, ed., <i>Βαθύ Αστυπάλαιας</i> (2023), vol. 1, pp. 218–233 (abstract), https://helios.eie.gr/helios/handle/10442/18865"
+  ],
+  "checked": true
+ },
+ {
+  "id": "beaufort-francois-de-vendome",
+  "type": "person",
+  "name": "Duc de Beaufort",
+  "forms": [
+   "de Beaufort"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "During the war of Candia Creveliers jumped before him from the stern gallery of a ship straight into a boat. François de Vendôme, duc de Beaufort (1616–1669), who commanded the French fleet sent to relieve Candia in 1669 and died there.",
+  "sources": [
+   "Wikipedia, “Siege of Candia”, https://en.wikipedia.org/wiki/Siege_of_Candia"
+  ],
+  "checked": true
+ },
+ {
+  "id": "massamam-beg",
+  "type": "person",
+  "name": "Massamam Beg",
+  "forms": [
+   "Massamam",
+   "Beg de Rhodes"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Beg of Rhodes, the Serdar commanding the Grand Seigneur's galleys that came to Milo. He took 8,000 écus of carach and a present of 1,000. The reading of the name is doubtful. Not identified.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "barozzi-andrea",
+  "type": "person",
+  "name": "Andrea Barozzi",
+  "forms": [
+   "Barozzi"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "A Greek of Candia who betrayed Venice and caused the loss of the city. He was with the Serdar at Milo, and the islanders blame him for the harsh terms of the orders. Andrea Barozzi, Venetian military engineer and colonel, went over to the Ottomans in 1667 and showed them the weak points of Candia.",
+  "sources": [
+   "Wikipedia, “Siege of Candia”, https://en.wikipedia.org/wiki/Siege_of_Candia"
+  ],
+  "checked": true
+ },
+ {
+  "id": "stephanus-of-byzantium",
+  "type": "person",
+  "name": "Stephanus of Byzantium",
+  "forms": [
+   "Estienne de Byzance",
+   "Stephanus"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Cited for the first settlement of Milo by Phoenicians of Byblus. The abridgement of his work keeps a passage of Aristotle on Tenedos that explains the coin with the double axe. Greek grammarian of the sixth century, author of the <i>Ethnica</i>, which survives in an epitome.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "kapsis-ioannis",
+  "type": "person",
+  "name": "Ioannis Kapsis",
+  "forms": [
+   "Capisi"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "He raised Milo two or three years before, made himself Protector of the island, wore a gold chain and put the Primates in irons, promising to pay the people's carach. The galleys seized him and he was hanged at Constantinople. Ioannis Kapsis, the “king of Milos” of 1677; modern accounts put his hanging in 1680, later than this letter allows.",
+  "sources": [
+   "“Ο πειρατής Ιωάννης Καψής που έγινε βασιλιάς της Μήλου”, Proto Thema, https://www.protothema.gr/stories/article/831621/o-peiratis-ioannis-kapsis-pou-egine-vasilias-tis-milou-1677-1688/"
+  ],
+  "checked": true
+ },
+ {
+  "id": "medici-cosimo-iii",
+  "type": "person",
+  "name": "Grand Duke of Tuscany",
+  "forms": [
+   "Grand Duc"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "A Christian privateer at Milo held his commission. The Grand Duke of Tuscany in 1679–1680 was Cosimo III de' Medici (reigned 1670–1723).",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "pre-georgi",
+  "type": "person",
+  "name": "Prè Georgi",
+  "forms": [
+   "Prè Georgi",
+   "Pré-Georgi"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Latin priest of the Argentiere under the Latin bishop of Milo. He shows Galland the traces of the silver mine, gathers plants with him and names the tragacanth “Aliphonos”. Galland explains Prè as short for Prete. Not identified.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "dioscorides",
+  "type": "person",
+  "name": "Dioscorides",
+  "forms": [
+   "Dioscoride"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Cited with Pliny for the virtues of lentisk oil, in his work on plants. Pedanius Dioscorides of Anazarbus, Greek physician of the first century, author of <i>De materia medica</i>.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "seignelay",
+  "type": "person",
+  "name": "Marquis de Seignelay",
+  "forms": [
+   "Seignelai"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Ships from France bring to Milo the news of his arrival at Marseille, where a galley was put to sea before him in ten hours. Jean-Baptiste Colbert, marquis de Seignelay (1651–1690), son of the minister and secretary of state for the navy.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "scheitan-pacha",
+  "type": "person",
+  "name": "Scheitan Pacha",
+  "forms": [
+   "Scheitan Pacha",
+   "Scheitan"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The “famous Scheitan”, Pacha of Candia, where he is recovering from the expenses of the war: a Portuguese renegade who distinguished himself at the siege of Candia. The Pacha of la Canée, being a vizier, does not depend on him. Scheitan is Turkish şeytan, devil. Perhaps Şeytan İbrahim Pasha, a commander at the siege. Not identified with certainty.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "venier",
+  "type": "person",
+  "name": "General Venier",
+  "forms": [
+   "Venier"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Venetian general at la Sude, who enrolled in the garrison eight slaves escaped from a galley at Chio by way of Tino. On orders obtained through the bailo they were given back to the Beg at la Canée in December 1679. A member of the Venetian Venier family. Not identified.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "acacius-sabaites",
+  "type": "person",
+  "name": "Acacius Sabaites",
+  "forms": [
+   "Acacius"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Abbot and monk of Saint Sabas in Palestine, author of a commentary on the Canon of Andrew of Crete. Galland buys a manuscript of it at la Canée, believes it unprinted, and notes its bearing on the Eucharist. Akakios Sabaites, Byzantine commentator on the Great Canon.",
+  "sources": [],
+  "checked": false
+ }
+]

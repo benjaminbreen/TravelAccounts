@@ -1,0 +1,30 @@
+[
+  {
+    "first": "",
+    "second": "re a droiture",
+    "correct": "re ... a droiture",
+    "verdict": "second",
+    "note": "neither is reached by the strokes"
+  },
+  {
+    "first": "",
+    "second": "ma",
+    "correct": "ma",
+    "verdict": "second",
+    "note": "not struck"
+  },
+  {
+    "first": "ici",
+    "second": "icy",
+    "correct": "ici",
+    "verdict": "first",
+    "note": "no descender on the last letter"
+  },
+  {
+    "first": "arrivera",
+    "second": "arriuera",
+    "correct": "arrivera",
+    "verdict": "first",
+    "note": "pointed v in the later interlinear hand"
+  }
+]

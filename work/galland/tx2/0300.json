@@ -1,0 +1,16 @@
+{
+  "leaf": 300,
+  "kind": "journal",
+  "running_head": "85",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "",
+      "date_iso": null,
+      "place_ms": "",
+      "margin": "",
+      "text": "est tres familier dont ie n'oserois me\nseruir sans vous en demander la per\nmission. c'est le mot de, Chiot, dont\nils prononcent la premiere syllabe\nà la Françoise, et la derniere auec le\nt ferme et comme s'il estoit suiui\nd'vn e. Ils disent de mesme Patiniot[?],\nNaxiot, Miliot, Tiniot, et plusieurs\nautres, pour dire les habitans de Pa\ntino, Naxie, Milo et Tino. Mais ce\nn'est point par vn caprice qu'ils se ser\nuent de ces mots, Ils se fondent sur ce\nqu'ils entendent continuellement les\ngrecs qui prononcent les mots de\nChiotis, Patiniotis, Naxiotis, Miliotis\net Tiniotis. D'ou vient que parlant des\nfemmes de ces Isles, Ils disent, Chiote,\nPatiniote, Naxiote, Miliote et Tiniote.\nIl est vrai que ie crois que les mots\nde Candiot, et Candiote sont vsités dans\nnostre langue, Mais ie ne suis pas assuré"
+    }
+  ],
+  "uncertain": "Line 7: 'Patiniot' has too few minims and looks like 'Patimot'; line 8 'Tiniot' likewise could be 'Timot'; the minims of 'Patiniotis', 'Tiniotis', 'Patiniote' and 'Tiniote' are also hard to count. Long strokes after 'per' (line 2), 'Pa' (line 9), 'ser' (line 11), 'les' and 'de' are taken as line fillers, so no hyphen is given; those after 'per', 'Pa' and 'ser' may be meant as hyphens. Line 17: the initial of 'Chiote' may be a small c. Line 6: the 't' at the start is written like a cross. Last line: a mark over 'ie' that may be a stray accent."
+}

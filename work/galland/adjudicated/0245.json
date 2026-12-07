@@ -1,0 +1,16 @@
+[
+ {
+  "first": "a quelquefois",
+  "second": "",
+  "correct": "",
+  "verdict": "second",
+  "note": "The words above the line stand after veu, not before it, and read quelques vns."
+ },
+ {
+  "first": "",
+  "second": "quelques vns",
+  "correct": "quelques vns",
+  "verdict": "second",
+  "note": "Inserted above the line between veu and de ceux."
+ }
+]

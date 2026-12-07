@@ -1,0 +1,44 @@
+[
+ {
+  "first": "s estoit trouué",
+  "second": "setoit trouvé",
+  "correct": "setoit trouvé",
+  "verdict": "second",
+  "note": "Marginal addition in the hand of the slip leaves, which writes v and no apostrophe."
+ },
+ {
+  "first": "Estat d armer",
+  "second": "Etat darmer",
+  "correct": "Etat darmer",
+  "verdict": "second",
+  "note": "Same later hand."
+ },
+ {
+  "first": "",
+  "second": "guerre",
+  "correct": "que nous eusmes (in the margin beside 'pendant la')",
+  "verdict": "equivalent",
+  "note": "Placement of a marginal insertion with no sign: it stands in the right margin at the end of the line 'pendant la'; the sense puts it after 'guerre' on the next line."
+ },
+ {
+  "first": "guerre",
+  "second": "",
+  "correct": "guerre",
+  "verdict": "equivalent",
+  "note": "Same marginal insertion."
+ },
+ {
+  "first": "complete",
+  "second": "composée",
+  "correct": "complete",
+  "verdict": "first",
+  "note": "An ascender (l) after the p."
+ },
+ {
+  "first": "diere",
+  "second": "iere",
+  "correct": "ban~~d~~^n^iere",
+  "verdict": "second",
+  "note": "The d is blotted out and n written above it."
+ }
+]

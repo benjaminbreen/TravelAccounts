@@ -1,0 +1,18 @@
+{
+  "leaf": 437,
+  "kind": "journal",
+  "running_head": "222",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "",
+      "date_iso": null,
+      "place_ms": "",
+      "margin": "",
+      "text": "Metelin. On peut connoistre par la que le\nprouerbe qui dit que personne n'est Pro\nphete dans sa patrie souffre des exceptions,\npuisque les Mityleniens ont eternisé ^par vn si beau monument^ l'hon\nneur qu'ils ~~ont~~ rendir^ent^ à vn de leurs conci\ntoiens recommandable par sa vertu et\npar sa science ~~par vn si beau monument~~.\nJ'auois veu à Athenes quelques sieges de\nmarbre à peu près semblables, mais ils n'=\napprochoient point de celuy cy dont le dessein\nest particulier et la sculpture de bon goust\nIl n'y a point de faute dans l'Inscription en\nce qu'on lit τῶ au lieu de του, parceque ce\nτω est de la maniere de parler des Æoliens\nqui habitoient l'Isle de Lesbos, comme i'ay\ndesia remarqué aussi bien que la terre\nferme qui est vis a vis.\nMon conducteur me mena ensuite a\nvne Eglise de S[ain]t. Simeon Stylite qui n'estoit\npas plus belle que la Metropolitaine.",
+      "translation": "Metelin [Mytilene]. One can see from this that the proverb which says that no one is a prophet in his own country admits exceptions, since the Mityleniens [Mytileneans] have immortalised by so fine a monument the honour they paid to one of their fellow citizens, distinguished for his virtue and his learning. I had seen at Athenes [Athens] some marble seats more or less similar, but they did not come near this one, whose design is unusual and whose carving is in good taste. There is no mistake in the inscription in reading τῶ instead of τοῦ, because this τω belongs to the manner of speaking of the Aeolians who lived in the island of Lesbos, as I have already remarked, as well as on the mainland opposite.\n\nMy guide then took me to a church of St Simeon Stylite, which was no finer than the Metropolitan church."
+    }
+  ],
+  "uncertain": "Line 4: 'par vn si beau monument' written in the right margin with a caret after 'eternisé'; the same words are struck at the end of line 7, so the phrase was moved. Line 5: 'ont' struck and 'ent' written above the end of 'rendir', giving 'rendirent'. Line 13: 'τ8' with the ου ligature, expanded τ[ου]; 'τῶ' has a circumflex, the second 'τω' has none visible.",
+  "summary": "Galland reflects that the Mytileneans honoured their citizen Potamon with this fine seat, compares it with marble seats he saw at Athens, explains the Aeolic form τῶ in the inscription, and is then taken to a plain church of St Simeon Stylite."
+}

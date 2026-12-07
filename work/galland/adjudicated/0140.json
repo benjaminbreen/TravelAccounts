@@ -1,0 +1,22 @@
+[
+ {
+  "first": "nous em",
+  "second": "",
+  "correct": "nous em",
+  "verdict": "first",
+  "note": "smudged, with a stroke through \"em\" running to the margin; \"pechoit\" follows, so not taken as a deletion; doubtful"
+ },
+ {
+  "first": "sui",
+  "second": "sui=",
+  "correct": "sui=",
+  "verdict": "second"
+ },
+ {
+  "first": "apperceumes",
+  "second": "appercumes",
+  "correct": "appercumes",
+  "verdict": "second",
+  "note": "later hand"
+ }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "first": "Caminiete",
+    "second": "Caminiesc",
+    "correct": "Caminiete[?]",
+    "verdict": "unreadable",
+    "note": "The last three letters cannot be settled: 'ete', 'ese' or 'esc'."
+  },
+  {
+    "first": "vis",
+    "second": "uis",
+    "correct": "uis",
+    "verdict": "second",
+    "note": "The second word begins with a rounded u joined to the a."
+  },
+  {
+    "first": "Soruagi",
+    "second": "Sorvagi",
+    "correct": "Soruagi",
+    "verdict": "first"
+  },
+  {
+    "first": "Ia",
+    "second": "Ja",
+    "correct": "Ja",
+    "verdict": "second",
+    "note": "The capital descends below the line."
+  }
+]

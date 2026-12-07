@@ -1,0 +1,15 @@
+[
+ {
+  "first": "une",
+  "second": "vne",
+  "correct": "l'vne",
+  "verdict": "second"
+ },
+ {
+  "first": "ie suis",
+  "second": "i entre",
+  "correct": "i'entre",
+  "verdict": "second",
+  "note": "the word ends in e, not s"
+ }
+]

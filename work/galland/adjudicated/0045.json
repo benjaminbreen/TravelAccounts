@@ -1,0 +1,15 @@
+[
+ {
+  "first": "duquel",
+  "second": "de quel",
+  "correct": "duquel",
+  "verdict": "first",
+  "note": "written as one word after the insertion cross"
+ },
+ {
+  "first": "vne",
+  "second": "une",
+  "correct": "une",
+  "verdict": "second"
+ }
+]

@@ -1,0 +1,37 @@
+[
+ {
+  "first": "",
+  "second": "et",
+  "correct": "et[?]",
+  "verdict": "second",
+  "note": "small word in the left margin, not struck; et or or"
+ },
+ {
+  "first": "la",
+  "second": "sa",
+  "correct": "la",
+  "verdict": "first",
+  "note": "tall letter without descender; the later hand's long s descends"
+ },
+ {
+  "first": "",
+  "second": "que",
+  "correct": "que",
+  "verdict": "second",
+  "note": "only puis is struck"
+ },
+ {
+  "first": "ir",
+  "second": "ait",
+  "correct": "ait[?]",
+  "verdict": "second",
+  "note": "three letters above the struck oit, the first blotted"
+ },
+ {
+  "first": "cette",
+  "second": "cete",
+  "correct": "cete",
+  "verdict": "second",
+  "note": "one t"
+ }
+]

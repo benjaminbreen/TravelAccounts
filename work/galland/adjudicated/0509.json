@@ -1,0 +1,15 @@
+[
+  {
+    "first": "estant",
+    "second": "etant",
+    "correct": "etant",
+    "verdict": "second",
+    "note": "Insertion above the line: e, one tall t, 'ant'."
+  },
+  {
+    "first": "avés",
+    "second": "aués",
+    "correct": "aués",
+    "verdict": "second"
+  }
+]

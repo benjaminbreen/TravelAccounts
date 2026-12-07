@@ -1,0 +1,9 @@
+[
+ {
+  "first": "pro",
+  "second": "pro=",
+  "correct": "pro-",
+  "verdict": "neither",
+  "note": "a single short stroke joined to the divided word, not ="
+ }
+]

@@ -1,0 +1,20 @@
+{
+  "leaf": 137,
+  "kind": "journal",
+  "running_head": "129",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "le douzieme de Januier",
+      "date_iso": "1680-01-12",
+      "place_ms": "",
+      "margin": "~~12 ianv.~~ ~~1680[?]~~",
+      "text": "à la premiere occasion ~~afin qu'il y serue de bon~~\n~~tesmoignage, aussi bien que l'ignorance~~[?]\n~~les en dire, sont capables de faire~~[?] ^~~[illegible]~~^ ~~vn poison~~\n~~de meilleures choses~~[?].\nEnfin aprés auoir demeuré enuiron\ndeux mois à la Canée, i'en partis ~~comme ie~~\n~~vous ai desia marqué~~ le douzieme de Januier\net ^ie^ m'embarquai pour repasser ~~en cette~~ ^dans l'Isle^ ~~Isle~~[?] de\nMilo, sur vne petite tartane Françoise ~~qui~~ ^chargée de^\n~~apportoit du~~ grain. ~~dont elle estoit chargée~~.\nLe vent ~~aiant~~[?] parut fauorable à la pointe du\njour, ^et^ nous fismes toute ~~sorte de~~ ^la^ diligence ^possible^\npour ~~nous~~ mettre à la voile, ~~iusques là que~~\nles chaloupes de deux barques Françoises ~~nous~~ ^aiderent meme^\n~~aiderent~~ à ~~sortir~~ ^nous tirer hors^ ~~hors~~ du port. ~~Mais nous ne~~ ^mais=^\n^=apeine^ fusmes ~~nous plustost~~ ^nous^ vn peu eloignés de l'entrée,\n~~et comme nous pensions gaigner~~[?] ^~~[illegible]~~^, que nous\ntrouuasmes ~~tout d'abord~~[?] le vent Contraire ^sans pouvoir rentrer^\n^ny^ ~~pour~~ prendre la route ~~que nous meditions~~ ^de Milo^.\n^~~La mer étoit fort grande~~^\n~~mais vne si grande~~[?] ~~[illegible]~~ ^ce^ qui nous\nfit resoudre ~~d'abord~~ de gagner le Golfe de\nLa Sude. ~~Pour ce sujet~~ Nous tirasmes\ndroit au Cap Meleque, que les Insulaires",
+      "translation": "at the first opportunity.\n\nAt last, after staying about two months at La Canée [Chania], I left on the twelfth of January and embarked to cross back to the island of Milo [Milos] on a small French tartane loaded with grain. The wind appeared favourable at daybreak, and we made all possible haste to set sail, and the longboats of two French barques even helped to tow us out of the harbour. But we were scarcely a little way from the entrance when we met a contrary wind, without being able either to return or to take the route for Milo, which made us decide to make for the Gulf of La Sude [Souda]. We headed straight for Cape Meleque, which the islanders",
+      "lat_ms": "",
+      "lon_ms": ""
+    }
+  ],
+  "uncertain": "The first four lines after 'occasion' are heavily struck and only partly legible; the reading given is conjectural, and a small word above 'faire' (perhaps 'composer') is also struck. In the right margin opposite the date: '12 ianv' and a year ('1680'?) both struck through. Later hand: 'ie', 'dans l'Isle', 'chargée de', 'et', 'la', 'possible', 'aiderent meme', 'nous tirer hors', 'mais=' and '=apeine' (in the margins), 'nous', 'sans pouvoir rentrer', 'ny' (left margin), 'de Milo', 'ce', and the struck interlinear line 'La mer étoit fort grande'. Many struck words in lines 11-21 are inked over; 'aiant', 'gaigner', 'tout d'abord', 'mais vne si grande' are uncertain readings.",
+  "summary": "After about two months at La Canée, Galland left on 12 January [1680] on a small French tartane carrying grain, bound back to Milo; towed out of the harbour by the longboats of two French barques, they met a contrary wind and decided to make for the Gulf of Souda, heading for Cape Melegue."
+}

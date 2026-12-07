@@ -1,0 +1,22 @@
+[
+ {
+  "first": "embouchure",
+  "second": "emboucheure",
+  "correct": "emboucheure",
+  "verdict": "second"
+ },
+ {
+  "first": "qui",
+  "second": "",
+  "correct": "",
+  "verdict": "second",
+  "note": "The interlinear 'qui' has a stroke through it."
+ },
+ {
+  "first": "",
+  "second": "que",
+  "correct": "",
+  "verdict": "first",
+  "note": "'que' is smeared out; treated as struck."
+ }
+]

@@ -1,0 +1,23 @@
+[
+ {
+  "first": "r",
+  "second": "",
+  "correct": "M",
+  "verdict": "second",
+  "note": "M alone, no superscript r"
+ },
+ {
+  "first": "des",
+  "second": "les",
+  "correct": "les",
+  "verdict": "second",
+  "note": "initial is the hooked l of l'Orient, without the bowl of this hand's d"
+ },
+ {
+  "first": "8o",
+  "second": "8°",
+  "correct": "8o",
+  "verdict": "equivalent",
+  "note": "superscript o written inline or as a degree sign"
+ }
+]

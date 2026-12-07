@@ -1,0 +1,16 @@
+[
+ {
+  "first": "voeu",
+  "second": "vœu",
+  "correct": "voeu",
+  "verdict": "equivalent",
+  "note": "oe written as a ligature; spelling out is a convention"
+ },
+ {
+  "first": "ieu",
+  "second": "jeu",
+  "correct": "jeu",
+  "verdict": "second",
+  "note": "the letter descends below the line"
+ }
+]

@@ -1,0 +1,57 @@
+[
+ {
+  "first": "",
+  "second": "pour les",
+  "correct": "~~pour les~~",
+  "verdict": "first",
+  "note": "the stroke runs on through both words, thinly over les"
+ },
+ {
+  "first": "voyages",
+  "second": "voiages païs eloignés",
+  "correct": "voiages ~~, qui se font dans les~~ païs eloignés",
+  "verdict": "second",
+  "note": "i with a dot, no y; the stroke stops after les and païs eloignés is not struck"
+ },
+ {
+  "first": "i ay",
+  "second": "",
+  "correct": "retranche^ray^",
+  "verdict": "neither",
+  "note": "no insertion after ie; the raised letters stand over the end of retranche, where one or two letters are blotted out, and read ray"
+ },
+ {
+  "first": "",
+  "second": "rai",
+  "correct": "retranche^ray^",
+  "verdict": "neither",
+  "note": "as above; the last raised letter has a descender, y not i"
+ },
+ {
+  "first": "lorsque",
+  "second": "lorque",
+  "correct": "lorque",
+  "verdict": "second",
+  "note": "no s; the last letter is malformed"
+ },
+ {
+  "first": "Mediterranee",
+  "second": "Mediterranée",
+  "correct": "Mediterranee",
+  "verdict": "first",
+  "note": "no accent visible"
+ },
+ {
+  "first": "voi",
+  "second": "voi=",
+  "correct": "voi=",
+  "verdict": "second"
+ },
+ {
+  "first": "On dit",
+  "second": "Ie endit",
+  "correct": "On dit",
+  "verdict": "first",
+  "note": "Ie has a short stroke through it; the raised word is On dit, its first letter enclosed by a bracket-like stroke"
+ }
+]

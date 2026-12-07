@@ -1,0 +1,23 @@
+[
+ {
+  "first": "espreuue",
+  "second": "épreuue",
+  "correct": "espreuue[?]",
+  "verdict": "unreadable",
+  "note": "After 'l'e' a letter is blotted out before 'preuue', with small strokes above; neither reading can be confirmed."
+ },
+ {
+  "first": "",
+  "second": "+",
+  "correct": "+",
+  "verdict": "equivalent",
+  "note": "A marginal cross at the end of the line; the first reading records it in the notes, the second in the text."
+ },
+ {
+  "first": "",
+  "second": "le",
+  "correct": "",
+  "verdict": "first",
+  "note": "'le' is crossed out with 'dans'."
+ }
+]

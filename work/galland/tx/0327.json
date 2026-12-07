@@ -1,0 +1,22 @@
+{
+  "leaf": 327,
+  "kind": "journal",
+  "running_head": "112",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "",
+      "date_iso": null,
+      "place_ms": "",
+      "margin": "",
+      "text": "le chef de leur Eglise: parce qu'il\ny ~~reside~~ ^a^ des Ambassadeurs, des Residens,\ndes Religieux, et des Marchands de chres\ntienté. Ils s'attachent a ceste opinion\ndepuis qu'on leur a produit toutes les\nattestations que M[onsieu]r. De Nointel a ob\ntenües des Patriarches des Metropolites\net des Monasteres de l'Eglise Grecque\n~~dans lesquelles~~ ^ou^ ils protestent tous qu'ils\ncroient la mesme chose que nous, tou\nchant la presence reelle de Jesus christ\ndans l'Eucharistie, et ~~du~~ ^Le^ changement\ndu pain et du vin au corps et au sang\nde nostre Seigneur. Ils donnent aueu\nglement dans ce sentiment par la fausse\npreoccupation qu'ils ont que l'anci\nenne Eglise Grecque n'auoit point\ncette croiance, bien qu'elle ne soit\npas moins establie dans les ecrits de\nses Peres, que dans les ouurages des\nPeres Latins.",
+      "translation": "the head of their Church, because there are ambassadors, residents, religious and merchants of Christendom there. They have held to this opinion ever since they were shown all the attestations which Monsieur de Nointel has obtained from the Patriarchs, the Metropolitans and the monasteries of the Greek Church, in which they all declare that they believe the same as we do concerning the real presence of Jesus Christ in the Eucharist and the change of the bread and wine into the body and blood of our Lord. They fall blindly into this view through the false prejudice they have that the ancient Greek Church did not hold this belief, although it is no less established in the writings of its Fathers than in the works of the Latin Fathers.",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "Line 2: 'reside' struck and 'a' written above. Line 9: 'dans lesquelles' struck and 'ou' written above. Line 12: 'Le' written above 'du', which has a short stroke through its u. 'De Nointel' appears with a capital D.",
+  "summary": "Galland reports that the Protestants count even the Greeks of Constantinople as Latinised because of the Western presence there, a view they adopted after Nointel obtained attestations from Greek patriarchs, metropolitans and monasteries affirming the real presence and transubstantiation."
+}

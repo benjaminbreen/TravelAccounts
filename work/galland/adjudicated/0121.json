@@ -1,0 +1,53 @@
+[
+ {
+  "first": "maistres",
+  "second": "maitres",
+  "correct": "maitres",
+  "verdict": "second"
+ },
+ {
+  "first": "i auance",
+  "second": "J avance",
+  "correct": "Javance",
+  "verdict": "second",
+  "note": "capital J and v; no apostrophe visible"
+ },
+ {
+  "first": "",
+  "second": "‡",
+  "correct": "",
+  "verdict": "equivalent",
+  "note": "second transcribes the triple-stroke reference sign"
+ },
+ {
+  "first": "vn",
+  "second": "un",
+  "correct": "un",
+  "verdict": "second"
+ },
+ {
+  "first": "poursuiui",
+  "second": "poursuivi",
+  "correct": "poursuivi",
+  "verdict": "second"
+ },
+ {
+  "first": "vn",
+  "second": "un",
+  "correct": "un",
+  "verdict": "second"
+ },
+ {
+  "first": "Garbuges et qui s y brisa",
+  "second": "",
+  "correct": "Garbuges, et qui s'y brisa.",
+  "verdict": "first",
+  "note": "this interlinear line is not struck"
+ },
+ {
+  "first": "vn",
+  "second": "un",
+  "correct": "un",
+  "verdict": "second"
+ }
+]

@@ -1,0 +1,22 @@
+{
+  "leaf": 219,
+  "kind": "journal",
+  "running_head": "4",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "",
+      "date_iso": null,
+      "place_ms": "Syra",
+      "margin": "",
+      "text": "qui estoient des principaux mariniers\nestoient restés aterre où ils se diuertissoient.\nNous nous trouuasmes sur le soir près\nde l'Isle de Syra, l'ancienne Syros qui\na excité vne si grande querelle entre\nM[onsieu]r. Guillet et M[onsieu]r. Spon. De plusieurs\nfois que les bastimens sur lesquels i'estois\nembarqué m'en ont approché, ie n'ay\npu encore y aborder ni descendre en\nterre. Les habitans sont presque tous\nLatins, et ils ont vn Euesque et vn clergé\ncomposé de quelques Prestres auec vne\nmaison de deux ou trois Capucins Fran-\nçois qui y sont en mission.\nAyant passé de nuict entre le detroit\nde Tino et de Mycono, nous ne nous en\ntrouuasmes eloignes le lendemain au iour\nque de douze ou quinze milles, et le\nVent qui ne nous fauorisoit pas entiere\nment ne nous porta tout le iour qu'a\nenuiron ^dix milles^ du Venetico qui est vn écüeil",
+      "translation": "who were among the principal sailors had stayed ashore, where they were amusing themselves. Towards evening we found ourselves near the island of Syra [Syros], the ancient Syros, which has stirred up so great a quarrel between Monsieur Guillet and Monsieur Spon. Of the several times that the vessels on which I was embarked have brought me near it, I have not yet been able to land there or go ashore. The inhabitants are almost all Latins, and they have a bishop and a clergy made up of a few priests, together with a house of two or three French Capuchins who are there on mission.\n\nHaving passed by night through the strait between Tino [Tinos] and Mycono [Mykonos], at daybreak the next day we found ourselves no more than twelve or fifteen miles away from them, and the wind, which did not altogether favour us, carried us all day only to about ten miles from the Venetico, which is a reef",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "\"Syra\" is written in the left margin as a marginal title beside line 4. Later hand: \"dix milles\" written small and faint above \"enuiron\" with a caret below the line. \"nuict\": the c is written like an r. \"eloignes\" has no accent written. \"entre le detroit de Tino et de Mycono\" is as written. \"milles\" followed by a blot or comma.",
+  "summary": "Galland passes Syra (Syros), noting the dispute between Guillet and Spon over it and its Latin bishop, clergy and French Capuchins; the ship then passes by night between Tinos and Mykonos and is carried by a weak wind toward the reef of Venetico."
+}

@@ -1,0 +1,16 @@
+[
+ {
+  "first": "il",
+  "second": "ils pussent",
+  "correct": "ils ~~[illegible]~~ ^pussent",
+  "verdict": "second",
+  "note": "\"qu'ils\" with s; the struck word ends in -ssent"
+ },
+ {
+  "first": "eust rachepté",
+  "second": "y chercher",
+  "correct": "m'y chercher[?].",
+  "verdict": "second",
+  "note": "marginal insertion read \"pussent m'y chercher.\"; last word doubtful"
+ }
+]

@@ -1,0 +1,17 @@
+{
+  "leaf": 287,
+  "kind": "journal",
+  "running_head": "72",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "le iour de S[ain]t. Isidore",
+      "date_iso": null,
+      "place_ms": "",
+      "text": "Comme ces Predications se faisoient\npubliquement et en pleine campagne,\nplusieurs Turcs, tant hommes que\nfemmes, furent tesmoins du fruict\nqu'elles produisoient. Les prieres aiant\nesté acheuées de ceste maniere, ^elles^ furent\nencore continuées dans les Eglises ius\nqu'a ce qu'enfin il plust à Dieu de\nles exaucer huict iours après, le iour\nde S[ain]t. Isidore Patron de la ville, où l'on\nmonstre encore le lieu de son Martyre\nqui arriua sous l'Empereur Numérien\nsuiuant le Martyrologe Romain. En\neffet il pleust ce iour là et les deux ou\ntrois iours qui suiuirent pour arroser\nsuffisamment les terres les plus seiches,\nCar il y en auoit quelques vnes qui n'\nen auoient pas le mesme besoin, ou parce\nqu'elles estoient dans des endroits auan\ntageux, ou parce qu'il y auoit plü et\nqu'il n'auoit pas plü aux autres endroits.",
+      "translation": "As these sermons were given publicly and in the open country, several Turks, men as well as women, witnessed the fruit they produced. The prayers having been completed in this way, they were further continued in the churches until at last it pleased God to grant them eight days later, on the day of Saint Isidore, patron of the town, where the place of his martyrdom is still shown; it took place under the Emperor Numérien [Numerian], according to the Roman Martyrology. Indeed it rained that day and the two or three days that followed, enough to water the driest lands; for there were some that did not have the same need, either because they lay in favourable places or because it had rained there when it had not rained elsewhere."
+    }
+  ],
+  "uncertain": "Line 6: 'ceste' could be 'cette'; 'elles' is written above with a caret after 'maniere,'. Line 8: 'plust' read from a cramped word. Line 13: the mark after 'Romain' is a short stroke, read as a full stop. Line 15: a vertical stroke crosses 'arroser' between 'arr' and 'oser'. The page gives the feast of St Isidore, patron of the town, as the day the rain came, eight days after the processions; no year is written, so date_iso is left empty.",
+  "summary": "Chio: Turks, men and women, watched the open-air sermons; the prayers continued in the churches until rain fell eight days later on the feast of St Isidore, the town's patron martyred under Numerian, and for two or three days after."
+}

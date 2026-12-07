@@ -1,0 +1,48 @@
+[
+ {
+  "first": "les",
+  "second": "ses",
+  "correct": "ses",
+  "verdict": "second",
+  "note": "long s; doubtful"
+ },
+ {
+  "first": "vne",
+  "second": "une",
+  "correct": "une",
+  "verdict": "second"
+ },
+ {
+  "first": "vn",
+  "second": "un",
+  "correct": "un",
+  "verdict": "second"
+ },
+ {
+  "first": "dit",
+  "second": "",
+  "correct": "dit",
+  "verdict": "first",
+  "note": "the stroke through et me stops at dit"
+ },
+ {
+  "first": "le",
+  "second": "",
+  "correct": "",
+  "verdict": "second",
+  "note": "the interlining above luy is blotted out"
+ },
+ {
+  "first": "auoit",
+  "second": "avoit",
+  "correct": "avoit",
+  "verdict": "second"
+ },
+ {
+  "first": "auoit",
+  "second": "avoir",
+  "correct": "avoir",
+  "verdict": "second",
+  "note": "ends in r"
+ }
+]

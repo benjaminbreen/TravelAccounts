@@ -1,0 +1,15 @@
+[
+ {
+  "first": "quatre",
+  "second": "quattre",
+  "correct": "quattre",
+  "verdict": "second"
+ },
+ {
+  "first": "infatiga",
+  "second": "infatiga=",
+  "correct": "infatiga-",
+  "verdict": "first",
+  "note": "a single short stroke divides the word"
+ }
+]

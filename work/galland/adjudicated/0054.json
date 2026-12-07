@@ -1,0 +1,43 @@
+[
+  {
+    "first": "rendu",
+    "second": "rende",
+    "correct": "rende",
+    "verdict": "second",
+    "note": "After the d there is a single e-shaped letter with a flourish; 'rendu' is what the sense expects."
+  },
+  {
+    "first": "suruenoit",
+    "second": "survenoit",
+    "correct": "survenoit",
+    "verdict": "second",
+    "note": "Later hand; v."
+  },
+  {
+    "first": "Do u ane",
+    "second": "Doäne",
+    "correct": "Do^u^äne",
+    "verdict": "first",
+    "note": "A small superscript v/u stands above between o and a, as on the previous page; the a also has a diaeresis."
+  },
+  {
+    "first": "veu",
+    "second": "veus",
+    "correct": "veus",
+    "verdict": "second"
+  },
+  {
+    "first": "em",
+    "second": "em=",
+    "correct": "em=",
+    "verdict": "second",
+    "note": "Word divided with '='."
+  },
+  {
+    "first": "iusqu",
+    "second": "jusqu",
+    "correct": "jusqu",
+    "verdict": "second",
+    "note": "Later hand; the initial descends."
+  }
+]

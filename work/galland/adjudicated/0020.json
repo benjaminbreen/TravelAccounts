@@ -1,0 +1,48 @@
+[
+ {
+  "first": "Tous",
+  "second": "",
+  "correct": "Tous",
+  "verdict": "first",
+  "note": "Tous stands clear of the strokes"
+ },
+ {
+  "first": "de Guilleragues voulut",
+  "second": "voul ut",
+  "correct": "voulut[?]",
+  "verdict": "second",
+  "note": "the interlined de Guilleragues is struck"
+ },
+ {
+  "first": "vint",
+  "second": "vins",
+  "correct": "vins",
+  "verdict": "second",
+  "note": "with ent above"
+ },
+ {
+  "first": "auec",
+  "second": "avec",
+  "correct": "avec",
+  "verdict": "second"
+ },
+ {
+  "first": "pû",
+  "second": "pas pu",
+  "correct": "pas pu",
+  "verdict": "second"
+ },
+ {
+  "first": "auantage",
+  "second": "avantage",
+  "correct": "avantage",
+  "verdict": "second"
+ },
+ {
+  "first": "soit",
+  "second": "",
+  "correct": "",
+  "verdict": "second",
+  "note": "the word after tel qu'il is struck and not readable"
+ }
+]

@@ -1,0 +1,21 @@
+[
+ {
+  "first": "i ay Creuilier il",
+  "second": "",
+  "correct": "~~i'ay~~ ... ^Creuilier^ il",
+  "verdict": "first",
+  "note": "The difference comes from how the struck passage is marked. 'il' at the start of line 8 is outside the strike, which begins at 'donna', and 'Creuilier' is written above it; 'i'ay' lies inside the struck line 7."
+ },
+ {
+  "first": "deputez",
+  "second": "deputés",
+  "correct": "deputés",
+  "verdict": "second"
+ },
+ {
+  "first": "presents",
+  "second": "presens",
+  "correct": "presents",
+  "verdict": "first"
+ }
+]

@@ -1,0 +1,37 @@
+[
+  {
+    "first": "dix septieme vn tres beau chemin sans monter ni des",
+    "second": "dixseptieme",
+    "correct": "dix septieme, ^~~vn tres chemin beau chemin sans monter ni des-~~^",
+    "verdict": "second",
+    "note": "The interlinear line 'vn tres chemin beau chemin sans monter ni des-' has a stroke through the middle of its letters from end to end (as has 'par' at the end of the interlinear line above it), so it is cancelled; the second reader left it out as struck text. 'cendre' below it is left unstruck. 'dix septieme' / 'dixseptieme' is word division only."
+  },
+  {
+    "first": "qui fut si",
+    "second": "",
+    "correct": "~~qui fut~~",
+    "verdict": "second",
+    "note": "'qui fut' in the right-hand insertion is blotted and struck; a small letter (e or si) follows before 'funeste'."
+  },
+  {
+    "first": "",
+    "second": "estoient venu faire descente pres de la Auant que tout le debarquement fust fait vn bon nombre de ces gens s estant destachez et comme il s estoient approchez trop pres de la ville les Turcs firent vne sortie sur eux et en tuerent beaucoup",
+    "correct": "~~... estoient venus faire descente pres d'ici~~ ~~Auant que tout le debarquement fust fait, vn bon nombre de ces gens s'estant~~ ~~destachez et comme il s'estoient approchez trop pres de la ville, les~~ ~~Turcs firent vne sortie sur eux, et en tuerent beaucoup.~~",
+    "verdict": "first",
+    "note": "These interlinear lines have strokes through them and the last is underlined and closed by a bracket that leads to the marginal 'pendant la guerre de Candie', which replaces them; the first reader is right that they are cancelled. Within them the second reader's 'destachez' and 'il s'estoient approchez' are the better readings and are taken into the struck text."
+  },
+  {
+    "first": "ce qu il",
+    "second": "",
+    "correct": "",
+    "verdict": "second",
+    "note": "Placement: the words stand above the struck word at the end of the next line ('heure apres.'), not after 'Porte,'."
+  },
+  {
+    "first": "",
+    "second": "C est qu il",
+    "correct": "C'est qu'il",
+    "verdict": "second",
+    "note": "Written above the struck 'Surquoy' after 'heure apres.'; begins with C, apostrophe and a short 'est'."
+  }
+]

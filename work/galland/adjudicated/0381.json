@@ -1,0 +1,16 @@
+[
+  {
+    "first": "Gabre",
+    "second": "Galere",
+    "correct": "Galere[?]",
+    "verdict": "second",
+    "note": "G, a, a tall thin l, a faint small loop, then re; the loop stands apart from the tall stroke, so l and e, not b."
+  },
+  {
+    "first": "habi=",
+    "second": "habi",
+    "correct": "habi-",
+    "verdict": "neither",
+    "note": "Single stroke joined to the i, not double."
+  }
+]

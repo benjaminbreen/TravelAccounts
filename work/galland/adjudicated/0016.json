@@ -1,0 +1,70 @@
+[
+ {
+  "first": "auoir",
+  "second": "avoir",
+  "correct": "avoir",
+  "verdict": "second",
+  "note": "later hand, v"
+ },
+ {
+  "first": "huit",
+  "second": "huict",
+  "correct": "huict",
+  "verdict": "second"
+ },
+ {
+  "first": "auec",
+  "second": "avec",
+  "correct": "avec",
+  "verdict": "second",
+  "note": "later hand"
+ },
+ {
+  "first": "en delices extraordinaires",
+  "second": "vn delice extraordinaire",
+  "correct": "vn delice extraordinaire",
+  "verdict": "second",
+  "note": "vn above struck des; final s of both words struck"
+ },
+ {
+  "first": "dont",
+  "second": "",
+  "correct": "",
+  "verdict": "second",
+  "note": "the word before il y avoit is struck and not readable"
+ },
+ {
+  "first": "auoit",
+  "second": "avoit",
+  "correct": "avoit",
+  "verdict": "second"
+ },
+ {
+  "first": "",
+  "second": "des Esclaves",
+  "correct": "",
+  "verdict": "first",
+  "note": "a stroke runs through des Esclaves as well as turcs; doubtful, it may be a lead-in line"
+ },
+ {
+  "first": "que ce fust",
+  "second": "qu on y allast apres disné",
+  "correct": "qu'on y allast",
+  "verdict": "neither",
+  "note": "the interlining ends qu'on y allast; apres and disné are struck"
+ },
+ {
+  "first": "Gr=",
+  "second": "gr",
+  "correct": "gr[and]",
+  "verdict": "second",
+  "note": "abbreviation, lower-case g"
+ },
+ {
+  "first": "arriuée et",
+  "second": "arrivée",
+  "correct": "arrivée",
+  "verdict": "second",
+  "note": "v; the et after it is struck"
+ }
+]

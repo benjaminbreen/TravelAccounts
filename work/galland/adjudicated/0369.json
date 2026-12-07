@@ -1,0 +1,16 @@
+[
+  {
+    "first": "presents",
+    "second": "présens",
+    "correct": "présents",
+    "verdict": "neither",
+    "note": "Accent on the e and final ts both visible."
+  },
+  {
+    "first": "la",
+    "second": "le",
+    "correct": "le[?]",
+    "verdict": "second",
+    "note": "l followed by an e loop, then a blotted letter (perhaps les altered to le)."
+  }
+]

@@ -1,0 +1,23 @@
+[
+  {
+    "first": "ane=",
+    "second": "ane",
+    "correct": "ane-",
+    "verdict": "neither",
+    "note": "Single stroke joined to the e, not double."
+  },
+  {
+    "first": "verdissent",
+    "second": "recréent",
+    "correct": "recréent[?]",
+    "verdict": "second",
+    "note": "Short word in the margin: r e c r é e n t with an accent; no tall ss."
+  },
+  {
+    "first": "τοῦ",
+    "second": "τȣ",
+    "correct": "τοῦ",
+    "verdict": "equivalent",
+    "note": "Written with the ου ligature and a circumflex; the brief writes ligatures out in ordinary letters."
+  }
+]

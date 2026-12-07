@@ -1,0 +1,22 @@
+{
+  "leaf": 363,
+  "kind": "journal",
+  "running_head": "148",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "",
+      "date_iso": null,
+      "place_ms": "",
+      "margin": "",
+      "text": "de Saint Jacques. Les anciens\nGrecs les nommoient κτηνες[?]. les\nlatins du nom de pecten, et les Grecs\nmodernes les appellent κτενια,\nauec vn rapport entier à l'ancien\nnom. Je trouuai ce mets fort bon\net ^fort^ delicat et en mangeai auec\ngrand appetit. Mais nostre Caloier\nregala ses Confreres, de poisson ma=\nriné et confit dans le vinaigre, le\nRosmarin et autres herbes odorifer\nantes, qu'il auoit apporté de Smyrne.\n~~lequel n'estoit pas mauuais~~. Il leur fit\nboire aussi d'vne eau de vie ^tres cordiale^ tirée\nauec la Mariolaine ~~qui estoit tres~~\n~~cordiale~~ et[?] ~~estendit sa largesse~~ ^en fit part[?]^ à la\nplus part des autres Caloiers qui\nn'auoient pas mangé auec nous,\nlesquels en furent d'autant plus\nsatisfaits qu'ils n'auoient pas\naccoustumé de boire vne si excellente",
+      "translation": "de Saint Jacques [scallops]. The ancient Greeks called them κτηνες [ktenes], the Latins by the name of pecten, and the modern Greeks call them κτενια [ktenia], keeping entirely to the ancient name. I found this dish very good and very delicate and ate it with a great appetite.\n\nBut our Caloier [monk] treated his brethren to fish marinated and pickled in vinegar, rosemary and other aromatic herbs, which he had brought from Smyrne [Smyrna, İzmir]. He also gave them to drink a very cordial brandy distilled with marjoram, and shared it with most of the other Caloiers who had not eaten with us, who were all the more pleased with it as they were not accustomed to drink so excellent",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "The ancient Greek word in line 2 is written in small Greek letters; the third letter is an H-shaped eta (read as κτηνες). Line 7: 'fort' is written above the line after 'et', which is not struck. The insertion above struck 'estendit sa largesse' is small and partly hidden by the strokes; read as 'en fit part' with doubt. 'et' after struck 'cordiale' is smeared in grey, and a faint grey mark like 'Il' stands above it; whether 'et' is cancelled cannot be seen.",
+  "summary": "Galland gives the ancient Greek, Latin and modern Greek names for scallops (κτενες, pecten, κτενια). The monk treats his brethren to pickled fish from Smyrna and a marjoram brandy, which he shares with the other monks."
+}

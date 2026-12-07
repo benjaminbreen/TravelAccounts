@@ -1,0 +1,16 @@
+[
+ {
+  "first": "ensuitte",
+  "second": "ensuite",
+  "correct": "ensuite",
+  "verdict": "second",
+  "note": "One t."
+ },
+ {
+  "first": "refectoire",
+  "second": "refertoire",
+  "correct": "refectoire",
+  "verdict": "first",
+  "note": "The c before t has the r-like form usual in this hand (as in Grecs, nuict)."
+ }
+]

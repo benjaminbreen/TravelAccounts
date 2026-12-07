@@ -1,0 +1,41 @@
+[
+ {
+  "first": "",
+  "second": "coste extremement montagneuse",
+  "correct": "~~coste extremement montagneuse~~",
+  "verdict": "first",
+  "note": "A stroke runs through these three words; 'C'est vne' is clear of it."
+ },
+ {
+  "first": "enuirons",
+  "second": "environs",
+  "correct": "environs",
+  "verdict": "second",
+  "note": "Later-hand insertion; the letter is the looped v also seen in its 'd'vne'."
+ },
+ {
+  "first": "agreable p",
+  "second": "",
+  "correct": "",
+  "verdict": "second",
+  "note": "'agreable.' in the main text is struck with the rest of its line, so nothing stands here unstruck; the 'p' is a letter struck inside the cancelled marginal passage."
+ },
+ {
+  "first": "serui",
+  "second": "servi",
+  "correct": "serui",
+  "verdict": "first"
+ },
+ {
+  "first": "vne",
+  "second": "une",
+  "correct": "vne",
+  "verdict": "first"
+ },
+ {
+  "first": "auoir",
+  "second": "avoir",
+  "correct": "auoir",
+  "verdict": "first"
+ }
+]

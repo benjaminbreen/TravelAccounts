@@ -1,0 +1,30 @@
+[
+  {
+    "first": "ell",
+    "second": "elles",
+    "correct": "ell[?]",
+    "verdict": "first",
+    "note": "Three letters ell with a stroke across the ll; no es is written."
+  },
+  {
+    "first": "celuy",
+    "second": "ce",
+    "correct": "ce~~luy~~[?]",
+    "verdict": "second",
+    "note": "ce stands clear; the letters after it are blotted out by a stroke."
+  },
+  {
+    "first": "teste",
+    "second": "veste",
+    "correct": "teste",
+    "verdict": "first",
+    "note": "Initial t with crossbar, unlike the v of veste in line 2."
+  },
+  {
+    "first": "arrouser",
+    "second": "arroser",
+    "correct": "arro~~u~~ser[?]",
+    "verdict": "neither",
+    "note": "A letter between o and s is cancelled by a vertical stroke: arrouser altered to arroser."
+  }
+]

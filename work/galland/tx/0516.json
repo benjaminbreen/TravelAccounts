@@ -1,0 +1,18 @@
+{
+  "leaf": 516,
+  "kind": "journal",
+  "running_head": "301",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "",
+      "date_iso": null,
+      "place_ms": "",
+      "margin": "",
+      "text": "vn courant vers la Mer Noire. si l'on ne fait\na l'entrée des Dardanelles vne experience sem=\nblable a celle qui a esté faite icy dans le Bos=\nphore pour sçauoir s'il y a pareillement\ndeux Courants contraires l'vn superieur et\nl'autre inferieur. Si cela est ainsi, comme\nil y a tres grande apparence, il ne faut\npoint douter qu'il n'y ait deux courants sem\nblables au destroit de Gibraltar, puisqu'il n'y a\npoint d'autre endroit d'ou l'on puisse tirer\nl'origine de ce contre courant. Cette decou\nuerte nous donne occasion de respondre a\nAristote qui craignoit que la vase des grandes\nriuieres qui se dechargent dans la Mer\nnoire n'arriuasse[blot] enfin a la remplir et\nla rendre innauigable, parcequ'elle n'a\npoint tant de fond que les autres mers. Car\nil est aisé de voir que ce contre courant doit\nempescher que cette vase ne fasse ce qu'il\npretendoit supposé que ces riuieres en ~~pussent[?]~~ ^poussent^\nvne si grande quantité. Par ce que i'ay dit",
+      "translation": "a current towards the Black Sea, unless an experiment like the one made here in the Bosphorus is made at the entrance of the Dardanelles, to find out whether there are likewise two opposing currents, one upper and the other lower. If that is so, as is very likely, there can be no doubt that there are two similar currents in the Strait of Gibraltar, since there is no other place from which the origin of this counter-current can be derived.\n\nThis discovery gives us the means to answer Aristotle, who feared that the silt of the great rivers that empty into the Black Sea would end by filling it and making it unnavigable, because it is not as deep as the other seas. For it is easy to see that this counter-current must prevent the silt from doing what he claimed, supposing that these rivers carry down so great a quantity of it. From what I have said"
+    }
+  ],
+  "uncertain": "Line 15: the end of 'n'arriuasse' is covered by a blot (probably 'n'arriuassent'). Line 20: the struck word before 'poussent' is not clear; read tentatively as 'pussent'. 'poussent' is written above at the line end. The opening 'si' is written with a small s after a full stop. Paraph at foot not transcribed.",
+  "summary": "Galland proposes testing for a double current at the entrance of the Dardanelles, and if found, infers a similar pair of currents at the Strait of Gibraltar as the source. He uses the counter-current to answer Aristotle's fear that river silt would fill the Black Sea and make it unnavigable."
+}

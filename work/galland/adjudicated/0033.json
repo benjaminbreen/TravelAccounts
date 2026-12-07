@@ -1,0 +1,23 @@
+[
+ {
+  "first": "",
+  "second": "ou",
+  "correct": "ou",
+  "verdict": "second",
+  "note": "ou written above the struck de"
+ },
+ {
+  "first": "",
+  "second": "y",
+  "correct": "y",
+  "verdict": "second",
+  "note": "small y before est"
+ },
+ {
+  "first": "a",
+  "second": "",
+  "correct": "",
+  "verdict": "second",
+  "note": "after n'y there is only a caret; a point de place is rewritten once, at the right"
+ }
+]

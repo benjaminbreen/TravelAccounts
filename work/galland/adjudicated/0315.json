@@ -1,0 +1,16 @@
+[
+ {
+  "first": "Carauanse=",
+  "second": "Carauanse",
+  "correct": "Carauanse=",
+  "verdict": "first",
+  "note": "a small tick and a stroke after the word, taken as the division mark"
+ },
+ {
+  "first": "accrois= sement",
+  "second": "accroi= =ssement",
+  "correct": "accroi= =ssement",
+  "verdict": "second",
+  "note": "line ends accroi=, next begins =ssement"
+ }
+]

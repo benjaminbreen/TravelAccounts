@@ -1,0 +1,34 @@
+[
+ {
+  "first": "",
+  "second": "La",
+  "correct": "",
+  "verdict": "first",
+  "note": "La above the first line is struck."
+ },
+ {
+  "first": "garde meuble dinairement",
+  "second": "gardemeuble",
+  "correct": "gardemeuble",
+  "verdict": "second",
+  "note": "dinairement is struck with the line before it; gardemeuble is written as one word."
+ },
+ {
+  "first": "vne",
+  "second": "une",
+  "correct": "vne",
+  "verdict": "first"
+ },
+ {
+  "first": "coffres",
+  "second": "cofres",
+  "correct": "cofres",
+  "verdict": "second"
+ },
+ {
+  "first": "vne",
+  "second": "une",
+  "correct": "vne",
+  "verdict": "first"
+ }
+]

@@ -1,0 +1,16 @@
+{
+  "leaf": 250,
+  "kind": "journal",
+  "running_head": "35",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "29. auril.",
+      "date_iso": "1680-04-29",
+      "place_ms": "",
+      "margin": "29. auril.",
+      "text": "Je me mis donc en voiage, et\nm'embarquai le vingtneufuieme\nAuril sur le soir sur vn des Caiques\nqui font ordinairement les voiages de\nChio a Smyrne, ~~lequel~~ ^Celuici^ estoit conduit\npar six hommes pour ramer dans la\nbonnasse. Nous nous y trouuasmes\ndix ou douze passagers, Francs, Turcs,\nGrecs, Albanois, Papas, femmes et\nenfans, chascun dans son Poste ou\nil falloit tousiour demeurer assis\nsans changer de place. Le Carauokyri\nou conducteur du Caïque nous auoit\nplacé ~~a~~ ^en^ Pouppe, vn Latin de Chio et\nmoy, ou nous estions plus commode=\nment que les autres, auec cette\negalité neantmoins, que nous cou\nchasmes tous à l'air cette nuict, et\nla nuict qui suiuit.\nL'Embat, qui est vn vent du\nPonent lequel regne a Smyrne tout"
+    }
+  ],
+  "uncertain": "The page opens a new paragraph (indented), so it is not marked as continued. Marginal date '29. auril.' in the right margin, small; the year 1680 is inferred, not written. 'Celuici' above struck 'lequel' is in lighter ink. 'en' above struck 'a' before 'Pouppe': the two small letters are read from context of shape, could be 'la'[?]. Two dots under 'Papas' (line 9), meaning unclear. 'Caiques' in line 3 has no visible diaeresis; 'Caïque' in line 13 has one. 'tousiour' is written without final s. 'Carauokyri' read letter by letter; the fourth and fifth letters (a, u) are close together."
+}

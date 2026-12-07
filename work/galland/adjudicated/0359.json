@@ -1,0 +1,30 @@
+[
+  {
+    "first": "fust",
+    "second": "fut",
+    "correct": "fut",
+    "verdict": "second",
+    "note": "No long s."
+  },
+  {
+    "first": "Metelin",
+    "second": "Métélin",
+    "correct": "Mételin",
+    "verdict": "neither",
+    "note": "One accent, on the first e."
+  },
+  {
+    "first": "",
+    "second": "et",
+    "correct": "^ou^ et",
+    "verdict": "first",
+    "note": "ou stands above the gap before et; et is not struck."
+  },
+  {
+    "first": "et",
+    "second": "",
+    "correct": "^ou^ et",
+    "verdict": "first",
+    "note": "Same place as the previous difference."
+  }
+]

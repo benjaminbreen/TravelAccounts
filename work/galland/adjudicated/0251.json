@@ -1,0 +1,21 @@
+[
+ {
+  "first": "dixe",
+  "second": "dix",
+  "correct": "dixe",
+  "verdict": "first"
+ },
+ {
+  "first": "dixe",
+  "second": "dix",
+  "correct": "dixe",
+  "verdict": "first"
+ },
+ {
+  "first": "Embat",
+  "second": "imbat",
+  "correct": "imbat",
+  "verdict": "second",
+  "note": "Small i with its dot here; Embat with capital E on the previous page."
+ }
+]

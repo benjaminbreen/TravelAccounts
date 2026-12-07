@@ -1,0 +1,1430 @@
+[
+ {
+  "id": "corinth",
+  "type": "place",
+  "name": "Corinthe",
+  "forms": [
+   "entre Corinthe",
+   "entre corinthe"
+  ],
+  "modern": "Corinth, Greece",
+  "lat": 37.94,
+  "lon": 22.93,
+  "approx": true,
+  "note": "Kaki Scala lies between Corinth and Megara. Corinth, at the isthmus joining the Peloponnese to the mainland. The name also occurs in \"raisin de Corinthe\" (currants).",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "megara",
+  "type": "place",
+  "name": "Megare",
+  "forms": [
+   "Megare",
+   "megare"
+  ],
+  "modern": "Megara, Greece",
+  "lat": 37.9964,
+  "lon": 23.3444,
+  "approx": false,
+  "note": "Kaki Scala lies between Corinth and Megara. Megara, town of West Attica on the Saronic Gulf.",
+  "sources": [
+   "Wikipedia, 'Megara' (summary and coordinates)"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q184864"
+ },
+ {
+  "id": "patras",
+  "type": "place",
+  "name": "Patras",
+  "forms": [
+   "Patras",
+   "patras"
+  ],
+  "modern": "Patras, Greece",
+  "lat": 38.25,
+  "lon": 21.7333,
+  "approx": false,
+  "note": "The French consul Chastaignier landed there from Marseille, in the gulf of Lepanto, to go overland to Athens. Patras, port of the north-western Peloponnese.",
+  "sources": [
+   "Wikipedia, 'Patras' (summary and coordinates)"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q133123"
+ },
+ {
+  "id": "kythnos",
+  "type": "place",
+  "name": "Thermia",
+  "forms": [
+   "Thermia",
+   "Termia"
+  ],
+  "modern": "Kythnos, Cyclades, Greece",
+  "lat": 37.3858,
+  "lon": 24.4281,
+  "approx": false,
+  "note": "Island of the bandits who seized the consul Chastaignier at Kaki Scala, carried him off for ransom, and killed him when the Sultan's galleys arrived. Thermia is the common name of Kythnos, in the western Cyclades.",
+  "sources": [
+   "Wikipedia, 'Kythnos' (https://en.wikipedia.org/wiki/Kythnos)"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q739779"
+ },
+ {
+  "id": "kakia-skala",
+  "type": "place",
+  "name": "Kaki Scala",
+  "forms": [
+   "Kaki Scala",
+   "Kaki scala"
+  ],
+  "modern": "Kakia Skala, West Attica, Greece",
+  "lat": 37.9782,
+  "lon": 23.283,
+  "approx": true,
+  "note": "A very dangerous pass on the gulf of Egina between Corinth and Megara, \"as the name shows in vulgar Greek\"; Chastaignier was taken there by bandits. Kakia Skala (\"bad stair\"), the cliff road of the ancient Scironian rocks.",
+  "sources": [
+   "ToposText, 'Skironian rocks' (https://topostext.org/place/380232LSki)"
+  ],
+  "checked": true
+ },
+ {
+  "id": "saronic-gulf",
+  "type": "place",
+  "name": "Golfe d'Egina",
+  "forms": [
+   "Egina"
+  ],
+  "modern": "Saronic Gulf, Greece",
+  "lat": 37.7,
+  "lon": 23.6,
+  "approx": true,
+  "note": "The gulf on which Kaki Scala lies, between Corinth and Megara. The Saronic Gulf, named by Galland from the island of Aegina.",
+  "sources": [
+   "Wikipedia, 'Saronic Gulf' (summary and coordinates)"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q211779"
+ },
+ {
+  "id": "astypalaia",
+  "type": "place",
+  "name": "Stampalie",
+  "forms": [
+   "Stampalie",
+   "stampalie",
+   "Astypalæa"
+  ],
+  "modern": "Astypalaia, Dodecanese, Greece",
+  "lat": 36.55,
+  "lon": 26.35,
+  "approx": false,
+  "note": "Island, anciently Astypalæa, where the ship of the privateer Crevilier blew up. Astypalaia, called Stampalia by the Italians.",
+  "sources": [
+   "Wikipedia, 'Astypalaia' (https://en.wikipedia.org/wiki/Astypalaia)"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q216768"
+ },
+ {
+  "id": "santorini",
+  "type": "place",
+  "name": "Santorin",
+  "forms": [
+   "Santorin",
+   "santorin"
+  ],
+  "modern": "Santorini (Thira), Cyclades, Greece",
+  "lat": 36.415,
+  "lon": 25.4325,
+  "approx": false,
+  "note": "Island where one of Crevilier's lieutenants caused disorder. Santorini, in the southern Cyclades.",
+  "sources": [
+   "Wikipedia, 'Santorini' (summary and coordinates)"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q129296"
+ },
+ {
+  "id": "la-ciotat",
+  "type": "place",
+  "name": "la Ciouta",
+  "forms": [
+   "Ciouta"
+  ],
+  "modern": "La Ciotat, Bouches-du-Rhône, France",
+  "lat": 43.1769,
+  "lon": 5.6086,
+  "approx": false,
+  "note": "Home of the privateer Crevilier; its wine is surpassed by a muscat of Candie. Galland first wrote \"Ciota\" and corrected it to \"Ciouta\", the Provençal form. La Ciotat, port between Marseille and Toulon.",
+  "sources": [],
+  "checked": false,
+  "ref": "wikidata:Q231554"
+ },
+ {
+  "id": "villefranche-sur-mer",
+  "type": "place",
+  "name": "Villefranche",
+  "forms": [
+   "Villefranche"
+  ],
+  "modern": "Villefranche-sur-Mer, Alpes-Maritimes, France",
+  "lat": 43.705,
+  "lon": 7.3125,
+  "approx": false,
+  "note": "Crevilier took its flag during the war between France and Spain, so as not to fight his countrymen. Villefranche, then the port of the Duke of Savoy near Nice.",
+  "sources": [],
+  "checked": false,
+  "ref": "wikidata:Q207080"
+ },
+ {
+  "id": "monaco",
+  "type": "place",
+  "name": "Mourgues",
+  "forms": [
+   "Mourgues"
+  ],
+  "modern": "Monaco",
+  "lat": 43.7311,
+  "lon": 7.42,
+  "approx": false,
+  "note": "In a struck passage Crevilier is said to have meant to take the flag of \"Mourgues\"; the reading is doubtful. Mourgues is the old Provençal and French name of Monaco.",
+  "sources": [],
+  "checked": false,
+  "ref": "wikidata:Q235"
+ },
+ {
+  "id": "rhodes",
+  "type": "place",
+  "name": "Rhodes",
+  "forms": [
+   "Rhodes",
+   "Rhode"
+  ],
+  "modern": "Rhodes, Greece",
+  "lat": 36.17,
+  "lon": 27.92,
+  "approx": false,
+  "note": "The Serdar who commanded the Sultan's galleys was Beg of Rhodes. Its ancient coins show the head of the Sun, like a cameo Galland saw. The Tripoli corsairs left Foggia for Rhodes.",
+  "sources": [
+   "Wikipedia, 'Rhodes' (summary and coordinates)"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q43048"
+ },
+ {
+  "id": "byblos",
+  "type": "place",
+  "name": "Byblus",
+  "forms": [
+   "Byblus",
+   "Byblis"
+  ],
+  "modern": "Byblos (Jbeil), Lebanon",
+  "lat": 34.1236,
+  "lon": 35.6519,
+  "approx": false,
+  "note": "Phoenician city whose colonists, according to Stephanus of Byzantium, first settled Milo and named it Byblis. Byblos, on the coast of Lebanon north of Beirut.",
+  "sources": [
+   "Wikipedia, 'Byblos' (summary and coordinates)"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q173532"
+ },
+ {
+  "id": "padua",
+  "type": "place",
+  "name": "Padoüe",
+  "forms": [
+   "Padoüe"
+  ],
+  "modern": "Padua, Italy",
+  "lat": 45.4078,
+  "lon": 11.8733,
+  "approx": false,
+  "note": "Where the physician of Milo took his doctorate. Padua, whose university trained many Greeks from Venetian and Ottoman lands.",
+  "sources": [
+   "Wikipedia, 'Padua' (summary and coordinates)"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q617"
+ },
+ {
+  "id": "kimolos",
+  "type": "place",
+  "name": "l'Argentiere",
+  "forms": [
+   "Argentiere",
+   "Kimolo"
+  ],
+  "modern": "Kimolos, Cyclades, Greece",
+  "lat": 36.8086,
+  "lon": 24.5631,
+  "approx": false,
+  "note": "Island north of Milo, called Kimolo by the Greeks. Galland is held there three days by the wind and describes its one walled village of over 250 families, its crops, plants and cheeses, and derives the name from a silver mine. Kimolos, known to westerners as Argentiera.",
+  "sources": [
+   "Wikipedia, 'Kimolos' (https://en.wikipedia.org/wiki/Kimolos)"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q919194"
+ },
+ {
+  "id": "antimilos",
+  "type": "place",
+  "name": "Antimilo",
+  "forms": [
+   "Antimilo",
+   "Erimomilo"
+  ],
+  "modern": "Antimilos, Cyclades, Greece",
+  "lat": 36.7869,
+  "lon": 24.2386,
+  "approx": false,
+  "note": "A high desert rock before the port of Milo, commonly Antimilo, locally Erimomilo, \"Milo the desert\". A principal man of Milo owns it for its wild goats and its ladanum. Antimilos, north-west of Milos, still known for its wild goats.",
+  "sources": [
+   "Wikipedia, 'Antimilos' (summary and coordinates)"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q492087"
+ },
+ {
+  "id": "polyaigos",
+  "type": "place",
+  "name": "l'Isle bruslée",
+  "forms": [
+   "Isle bruslée",
+   "Hyppolineo"
+  ],
+  "modern": "Polyaigos, Cyclades, Greece",
+  "lat": 36.7514,
+  "lon": 24.6364,
+  "approx": false,
+  "note": "A rock opposite the Argentiere, called the Burnt Island and in Greek \"Hyppolineo\" (doubtful reading). With the Argentiere and Milo it forms a port with three entrances where Christian privateers anchor. Polyaigos, east of Kimolos and Milos, known in modern times as Polyvos or Nipolyvos.",
+  "sources": [
+   "Ephorate of Antiquities of Cyclades, 'Polyaigos' (https://cyclades.culture.gov.gr/en/location/polyaigos/)",
+   "Wikipedia, 'Polyaigos' (https://en.wikipedia.org/wiki/Polyaigos)"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q1540206"
+ },
+ {
+  "id": "livorno",
+  "type": "place",
+  "name": "Ligourne",
+  "forms": [
+   "Ligourne"
+  ],
+  "modern": "Livorno, Italy",
+  "lat": 43.5519,
+  "lon": 10.3083,
+  "approx": false,
+  "note": "The polacre at Milo was bound only for Ligourne, in a struck passage. Merchants of Chio trade there. Livorno (Leghorn), the free port of Tuscany.",
+  "sources": [],
+  "checked": false,
+  "ref": "wikidata:Q6761"
+ },
+ {
+  "id": "pollonia-milos",
+  "type": "place",
+  "name": "Apollonia",
+  "forms": [
+   "Apollonia"
+  ],
+  "modern": "Pollonia, Milos, Greece",
+  "lat": 36.762,
+  "lon": 24.525,
+  "approx": true,
+  "note": "A place six miles from the village of Milo, named from a chapel, the only building there. The boat of the polacre takes Galland off there, and he embarks there again on 14 November. Pollonia, on the north-east point of Milos facing Kimolos. Cydonia in Crete also once bore the name.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "crete",
+  "type": "place",
+  "name": "Candie",
+  "forms": [
+   "Candie",
+   "candie",
+   "Crete"
+  ],
+  "modern": "Crete, Greece",
+  "lat": 35.21,
+  "lon": 24.91,
+  "approx": false,
+  "note": "The island and kingdom, taken from Venice in the war of Candie (1645–1669). Galland describes its two climates, crops, trade, wine, honey and cheese, and the rocks Venice still holds off its coast. Crete. The same word names the town of Candia (Heraklion).",
+  "sources": [],
+  "checked": false,
+  "ref": "wikidata:Q34374"
+ },
+ {
+  "id": "thessaloniki",
+  "type": "place",
+  "name": "Thessalonique",
+  "forms": [
+   "Thessalonique"
+  ],
+  "modern": "Thessaloniki, Greece",
+  "lat": 40.6403,
+  "lon": 22.9356,
+  "approx": false,
+  "note": "Seat of a French consulate newly set up by Guilleragues. Galland was to go there with the consul from Milo. Relatives of the late consul lodge him at Milo on his return.",
+  "sources": [
+   "Wikipedia, 'Thessaloniki' (summary and coordinates)"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q17151"
+ },
+ {
+  "id": "chania",
+  "type": "place",
+  "name": "la Canée",
+  "forms": [
+   "Canée",
+   "canée",
+   "cannée",
+   "Canéa",
+   "Cydonia",
+   "τάχάνια"
+  ],
+  "modern": "Chania, Crete, Greece",
+  "lat": 35.5167,
+  "lon": 24.0167,
+  "approx": false,
+  "note": "Galland stays from 17 November 1679 to 12 January 1680 and describes the walls, port, mosques, garrison, plain and trade. He places it on the site of Cydonia and derives Venetian Canéa from Greek τὰ Χανιά. Chania, founded on the site of ancient Kydonia; Ottoman since 1645.",
+  "sources": [
+   "Wikipedia, 'Chania' (https://en.wikipedia.org/wiki/Chania)"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q182299"
+ },
+ {
+  "id": "syria",
+  "type": "place",
+  "name": "Syrie",
+  "forms": [
+   "Syrie"
+  ],
+  "modern": "Syria",
+  "lat": 35.0,
+  "lon": 38.0,
+  "approx": true,
+  "note": "Wheat is loaded on its coast, in a struck passage. Dioscorides describes its plants. The Ottoman provinces of the Levant coast and their hinterland.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "provence",
+  "type": "place",
+  "name": "Prouence",
+  "forms": [
+   "Prouence"
+  ],
+  "modern": "Provence, France",
+  "lat": 43.5,
+  "lon": 5.5,
+  "approx": true,
+  "note": "Two barques of Provence lie at Milo. Galland compares Greek cheeses with the brousses of Provence, recalls the epithymum he saw near the Sainte-Baume, and notes that land snails are prized there.",
+  "sources": [
+   "Wikipedia, 'Provence' (summary and coordinates)"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q101081"
+ },
+ {
+  "id": "sublime-porte",
+  "type": "place",
+  "name": "la Porte",
+  "forms": [
+   "a la Porte aupres",
+   "afaire a la Porte"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The Sultan's court and government at Constantinople. A church cannot be built without its leave; the true Janissary Aga resides there. The Sublime Porte.",
+  "sources": [],
+  "checked": false,
+  "ref": "wikidata:Q18871"
+ },
+ {
+  "id": "souda",
+  "type": "place",
+  "name": "la Sude",
+  "forms": [
+   "Sude",
+   "Sudde"
+  ],
+  "modern": "Souda islet, Souda Bay, Crete, Greece",
+  "lat": 35.489,
+  "lon": 24.152,
+  "approx": false,
+  "note": "A rock in a gulf of Candie with a Venetian fortress and a garrison of four to five hundred. Galland's tartane is held there more than three weeks in January 1680; he finds fossil shells in its rock. Souda islet, kept by Venice after 1669 and lost to the Ottomans in 1715.",
+  "sources": [
+   "Wikipedia, 'Souda (island)' (https://en.wikipedia.org/wiki/Souda_(island))"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q2532466"
+ },
+ {
+  "id": "spinalonga",
+  "type": "place",
+  "name": "Spina longa",
+  "forms": [
+   "Spina longa"
+  ],
+  "modern": "Spinalonga, Crete, Greece",
+  "lat": 35.2975,
+  "lon": 25.7381,
+  "approx": false,
+  "note": "Venetian fortress on a rock off the north coast of Candie, under the same general as la Sude. Spinalonga, in the gulf of Elounda, held by Venice until 1715.",
+  "sources": [
+   "Wikipedia, 'Gramvousa' (https://en.wikipedia.org/wiki/Gramvousa)",
+   "Wikipedia, 'Spinalonga' (summary and coordinates)"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q916136"
+ },
+ {
+  "id": "gramvousa",
+  "type": "place",
+  "name": "les Garbuges",
+  "forms": [
+   "Garbuges"
+  ],
+  "modern": "Imeri Gramvousa, Crete, Greece",
+  "lat": 35.6111,
+  "lon": 23.5792,
+  "approx": false,
+  "note": "Venetian fortress on rocks off Candie. A Turkish merchantman chased by a Christian privateer was wrecked in its port, and Venice is still paying the Sultan for it. Gramvousa (Venetian Garabusa), off north-western Crete, kept by Venice in 1669 and betrayed to the Ottomans in 1691.",
+  "sources": [
+   "Wikipedia, 'Gramvousa' (https://en.wikipedia.org/wiki/Gramvousa)"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q1600173"
+ },
+ {
+  "id": "kythira",
+  "type": "place",
+  "name": "Cerigo",
+  "forms": [
+   "Cerigo",
+   "Cythera",
+   "Cythere",
+   "Porphyris",
+   "Kirigos",
+   "κήριγος"
+  ],
+  "modern": "Kythira, Greece",
+  "lat": 36.2575,
+  "lon": 22.9975,
+  "approx": false,
+  "note": "Venetian island at the entrance of the Archipelago, sixty miles round. The tartane shelters there twice in February 1680. Galland gives its ancient names, history, temple of Venus, plants, fossils and rock-cut tombs, and says its seven or eight thousand people are ill-used by Venetian officers. Kythira, called Cerigo under Venice.",
+  "sources": [
+   "Wikipedia, 'Kythira' (https://en.wikipedia.org/wiki/Kythira)"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q207239"
+ },
+ {
+  "id": "tinos",
+  "type": "place",
+  "name": "Tino",
+  "forms": [
+   "Tino"
+  ],
+  "modern": "Tinos, Cyclades, Greece",
+  "lat": 37.6167,
+  "lon": 25.1333,
+  "approx": false,
+  "note": "Venetian island in the middle of the Archipelago, the only one not subject to the Sultan. Eight slaves escaped from a galley at Chio landed there. Galland's ship passes at night between Tino and Mycono. Tinos, held by Venice until 1715.",
+  "sources": [],
+  "checked": false,
+  "ref": "wikidata:Q211285"
+ },
+ {
+  "id": "ottoman-empire",
+  "type": "place",
+  "name": "Empire Ottoman",
+  "forms": [
+   "Empire Ottoman",
+   "Empire des Turcs",
+   "places fortes de Turquie"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The gates of all its strongholds are shut during the Friday prayer. People of Cerigo flee Venetian rule into it. The Ottoman Empire under Mehmed IV.",
+  "sources": [],
+  "checked": false,
+  "ref": "wikidata:Q12560"
+ },
+ {
+  "id": "jerusalem",
+  "type": "place",
+  "name": "Hierusalem",
+  "forms": [
+   "Hierusalem"
+  ],
+  "modern": "Jerusalem",
+  "lat": 31.7789,
+  "lon": 35.2256,
+  "approx": false,
+  "note": "Galland had been there with the ambassador Nointel. He mentions its Greek patriarchate and the dispute over the holy fire of Holy Saturday.",
+  "sources": [
+   "Wikipedia, 'Jerusalem' (summary and coordinates)"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q1218"
+ },
+ {
+  "id": "knossos",
+  "type": "place",
+  "name": "Gnossus",
+  "forms": [
+   "Gnossus"
+  ],
+  "modern": "Knossos, Crete, Greece",
+  "lat": 35.2981,
+  "lon": 25.1631,
+  "approx": false,
+  "note": "Ancient city of Crete, named with Gortyn and Cydonia; Galland saw its medals at la Canée. Knossos, south of Heraklion.",
+  "sources": [
+   "Wikipedia, 'Knossos' (summary and coordinates)"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q173527"
+ },
+ {
+  "id": "gortyn",
+  "type": "place",
+  "name": "Gortyn",
+  "forms": [
+   "Gortyn"
+  ],
+  "modern": "Gortyn, Crete, Greece",
+  "lat": 35.0631,
+  "lon": 24.9469,
+  "approx": false,
+  "note": "Ancient city of Crete, named with Gnossus and Cydonia. Gortyn, in the Messara plain, capital of Roman Crete.",
+  "sources": [
+   "Wikipedia, 'Gortyn' (summary and coordinates)"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q2352674"
+ },
+ {
+  "id": "verou",
+  "type": "place",
+  "name": "le Verou",
+  "forms": [
+   "Verou",
+   "Varous"
+  ],
+  "modern": "",
+  "lat": 35.515,
+  "lon": 24.008,
+  "approx": true,
+  "note": "A small village a musket shot west of la Canée where the Greek shopkeepers sleep. The French call it le Verou, from \"Varous\", which Galland says means a suburb in Turkish. The word is Turkish varoş, suburb. The western suburb of Chania outside the walls.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "cairo",
+  "type": "place",
+  "name": "le Caire",
+  "forms": [
+   "Caire"
+  ],
+  "modern": "Cairo, Egypt",
+  "lat": 30.0444,
+  "lon": 31.2358,
+  "approx": false,
+  "note": "The commander at la Canée is compared with the Janissary Aga of the militia of Cairo.",
+  "sources": [
+   "Wikipedia, 'Cairo' (summary and coordinates)"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q85"
+ },
+ {
+  "id": "chios",
+  "type": "place",
+  "name": "Chio",
+  "forms": [
+   "Chio",
+   "Scio"
+  ],
+  "modern": "Chios, Greece",
+  "lat": 38.3725,
+  "lon": 26.1375,
+  "approx": false,
+  "note": "Island and town. Galland stays from 2 to 16 May 1680 and describes the monasteries, the Campo, castle, Latin and Greek churches, government, mastic revenue, dress and antiquities. \"Scio\" is the Genoese spelling. Tripoli and Algiers corsairs lie there. Chios; the coordinates are those of the town.",
+  "sources": [],
+  "checked": false,
+  "ref": "wikidata:Q160483"
+ },
+ {
+  "id": "kissamos",
+  "type": "place",
+  "name": "Kissamo",
+  "forms": [
+   "Kissamo"
+  ],
+  "modern": "Kissamos, Crete, Greece",
+  "lat": 35.4833,
+  "lon": 23.65,
+  "approx": true,
+  "note": "The plain of la Canée stretches eighteen or twenty miles west towards it. Kissamos (Kastelli), on the gulf of the same name in north-western Crete.",
+  "sources": [
+   "Wikipedia, 'Kissamos' (summary and coordinates)"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q1021629"
+ },
+ {
+  "id": "sfakia",
+  "type": "place",
+  "name": "la Sphachie",
+  "forms": [
+   "Sphachie"
+  ],
+  "modern": "Sfakia, Crete, Greece",
+  "lat": 35.2,
+  "lon": 24.1333,
+  "approx": true,
+  "note": "A place towards the south coast of Candie with excellent pastures, source of the best goat's cheese. Sfakia, the mountain district of south-western Crete.",
+  "sources": [
+   "Wikipedia, 'Sfakia' (summary and coordinates)"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q1451297"
+ },
+ {
+  "id": "sainte-baume",
+  "type": "place",
+  "name": "la Sainte Baume",
+  "forms": [
+   "Baume"
+  ],
+  "modern": "Sainte-Baume, Provence, France",
+  "lat": 43.3167,
+  "lon": 5.75,
+  "approx": true,
+  "note": "Galland had seen epithymum on a mountain of Provence not far from it. The Sainte-Baume, mountain range and pilgrimage cave of Mary Magdalene east of Marseille.",
+  "sources": [
+   "Wikipedia, 'Sainte-Baume' (summary and coordinates)"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q581005"
+ },
+ {
+  "id": "mar-saba",
+  "type": "place",
+  "name": "Saint Sabba",
+  "forms": [
+   "Saint Sabba"
+  ],
+  "modern": "Mar Saba, West Bank",
+  "lat": 31.705,
+  "lon": 35.3311,
+  "approx": false,
+  "note": "Monastery in Palestine of which an Acacius named in a manuscript at la Canée was abbot. Mar Saba, the Greek Orthodox lavra of St Sabas in the Kidron valley east of Bethlehem.",
+  "sources": [
+   "Wikipedia, 'Mar Saba' (summary and coordinates)"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q1059946"
+ },
+ {
+  "id": "palestine",
+  "type": "place",
+  "name": "Palestine",
+  "forms": [
+   "Palestine"
+  ],
+  "modern": "Palestine",
+  "lat": 31.0,
+  "lon": 35.0,
+  "approx": true,
+  "note": "Country of the monastery of Saint Sabba.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "akrotiri-crete",
+  "type": "place",
+  "name": "Cap Meleque",
+  "forms": [
+   "Meleque",
+   "Melecas"
+  ],
+  "modern": "Akrotiri peninsula, Chania, Crete, Greece",
+  "lat": 35.55,
+  "lon": 24.1333,
+  "approx": true,
+  "note": "Cape called Melecas by the islanders, with Spada the most advanced of the island. Galland walks its coast from la Sude and notes a Turkish battery, fossils, plants and thyme honey. The Akrotiri peninsula between Chania and Souda Bay, also called Melechas.",
+  "sources": [
+   "InterKriti, 'Akrotiri' (https://interkriti.org/crete/hania/akrotiri.html)",
+   "Wikipedia, 'Akrotiri, Crete' (https://en.wikipedia.org/wiki/Akrotiri,_Crete)"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q421226"
+ },
+ {
+  "id": "cape-spatha",
+  "type": "place",
+  "name": "Spada",
+  "forms": [
+   "Spada"
+  ],
+  "modern": "Cape Spatha, Rodopos peninsula, Crete, Greece",
+  "lat": 35.69,
+  "lon": 23.73,
+  "approx": true,
+  "note": "Cape opposite Cap Meleque to the west; the two are the most advanced of the island. Cape Spatha, the tip of the Rodopos peninsula west of the gulf of Chania.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "marathi-souda",
+  "type": "place",
+  "name": "Marotti",
+  "forms": [
+   "Marotti"
+  ],
+  "modern": "Marathi, Akrotiri, Crete, Greece",
+  "lat": 35.499,
+  "lon": 24.179,
+  "approx": true,
+  "note": "Anchorage a mile from the fortress of la Sude, named from a rock; the usual anchorage of the Sultan's galleys between la Canée and Candie. The reading may be \"Marossi\". Marathi, at the mouth of Souda Bay, with the islet of Palaiosouda or Marati.",
+  "sources": [
+   "Wikipedia, 'Palaiosouda' (https://en.wikipedia.org/wiki/Palaiosouda)"
+  ],
+  "checked": true
+ },
+ {
+  "id": "sternes-akrotiri",
+  "type": "place",
+  "name": "les Cisternes",
+  "forms": [
+   "Cisternais",
+   "Cisternes"
+  ],
+  "modern": "Sternes, Akrotiri, Crete, Greece",
+  "lat": 35.506,
+  "lon": 24.166,
+  "approx": true,
+  "note": "Village on the height of Cap Meleque, named from its many rock-cut cisterns. Galland tastes its honey, which he ranks with that of Narbonne, and praises its wine. Sternes, a village of the Akrotiri peninsula above Souda Bay.",
+  "sources": [
+   "Wikipedia, 'Akrotiri, Crete' (https://en.wikipedia.org/wiki/Akrotiri,_Crete)",
+   "InterKriti, 'Akrotiri' (https://interkriti.org/crete/hania/akrotiri.html)"
+  ],
+  "checked": true
+ },
+ {
+  "id": "narbonne",
+  "type": "place",
+  "name": "Narbonne",
+  "forms": [
+   "Narbonne"
+  ],
+  "modern": "Narbonne, France",
+  "lat": 43.1836,
+  "lon": 3.0042,
+  "approx": false,
+  "note": "Its honey is the standard against which Galland measures the honey of the Cisternes.",
+  "sources": [
+   "Wikipedia, 'Narbonne' (summary and coordinates)"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q6555"
+ },
+ {
+  "id": "saint-laurent-du-var",
+  "type": "place",
+  "name": "Saint Laurent",
+  "forms": [
+   "Saint Laurent"
+  ],
+  "modern": "Saint-Laurent-du-Var, Alpes-Maritimes, France",
+  "lat": 43.668,
+  "lon": 7.188,
+  "approx": true,
+  "note": "Galland is not sure he would not prefer a muscat of Candie to the wine of Saint Laurent. Probably Saint-Laurent-du-Var in Provence, known in his time for its muscat.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "avlemonas",
+  "type": "place",
+  "name": "Cale de Saint Nicolas",
+  "forms": [
+   "S[ain]t. Nicolas"
+  ],
+  "modern": "Avlemonas, Kythira, Greece",
+  "lat": 36.226,
+  "lon": 23.081,
+  "approx": true,
+  "note": "Cove and chapel on the east of Cerigo where the tartane anchors twice in February 1680; a Greek priest says mass there for a quarter écu. Ruins of a castle stand on a height nearby. Probably the bay of Avlemonas, formerly the port of Agios Nikolaos.",
+  "sources": [
+   "Visit Kythera, 'Avlemonas' (https://visitkythera.com/fr/?p=876)"
+  ],
+  "checked": true
+ },
+ {
+  "id": "cape-maleas",
+  "type": "place",
+  "name": "Cap Saint Ange",
+  "forms": [
+   "Cap Saint Ange",
+   "cap S[ain]t. Ange"
+  ],
+  "modern": "Cape Maleas, Peloponnese, Greece",
+  "lat": 36.438,
+  "lon": 23.1986,
+  "approx": false,
+  "note": "Forms with Cerigo the channel into the Archipelago. Cape Maleas, the south-eastern point of the Peloponnese, called Capo Sant'Angelo by western sailors.",
+  "sources": [],
+  "checked": false,
+  "ref": "wikidata:Q1471621"
+ },
+ {
+  "id": "zakynthos",
+  "type": "place",
+  "name": "Zante",
+  "forms": [
+   "Zante"
+  ],
+  "modern": "Zakynthos, Greece",
+  "lat": 37.8,
+  "lon": 20.75,
+  "approx": false,
+  "note": "Galland compares a gale off Cerigo with a storm suffered near Zante on the voyage out. Zakynthos, Venetian island in the Ionian Sea.",
+  "sources": [],
+  "checked": false,
+  "ref": "wikidata:Q144880"
+ },
+ {
+  "id": "england",
+  "type": "place",
+  "name": "Angleterre",
+  "forms": [
+   "Angleterre"
+  ],
+  "modern": "England",
+  "lat": 53.13,
+  "lon": -1.38,
+  "approx": true,
+  "note": "A ship entering the Archipelago is taken for English. Galland reports news of the English ambassador at the Porte, Sir John Finch, who awaits an answer from England.",
+  "sources": [],
+  "checked": false,
+  "ref": "wikidata:Q21"
+ },
+ {
+  "id": "phoenicia",
+  "type": "place",
+  "name": "Phenicie",
+  "forms": [
+   "Phenicie,"
+  ],
+  "modern": "Phoenicia (coast of Lebanon)",
+  "lat": 34.12,
+  "lon": 35.65,
+  "approx": true,
+  "note": "Home of Cytherus, who according to Stephanus gave his name to Cythera.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "platanistus",
+  "type": "place",
+  "name": "Platanistus",
+  "forms": [
+   "Platanistus",
+   "Platanistuntem"
+  ],
+  "modern": "Cape Spathi, Kythira, Greece",
+  "lat": 36.385,
+  "lon": 22.95,
+  "approx": true,
+  "note": "The northern cape of Cerigo in Pausanias, forty stades from Onougnathos. Galland blames Guillet for taking it for an island. The northern point of Kythira, Cape Spathi.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "onugnathus",
+  "type": "place",
+  "name": "Onougnathos",
+  "forms": [
+   "Onougnathos",
+   "machoire d'Asne"
+  ],
+  "modern": "Elafonisos, Laconia, Greece",
+  "lat": 36.4875,
+  "lon": 22.9625,
+  "approx": true,
+  "note": "The cape of the Peloponnese nearest to Cerigo, \"ass's jaw\", about five miles off. Onugnathus is the present island of Elafonisos, a peninsula in antiquity.",
+  "sources": [],
+  "checked": false,
+  "ref": "wikidata:Q96408"
+ },
+ {
+  "id": "antikythera",
+  "type": "place",
+  "name": "la Cerigote",
+  "forms": [
+   "Cerigote"
+  ],
+  "modern": "Antikythera, Greece",
+  "lat": 35.8667,
+  "lon": 23.3,
+  "approx": false,
+  "note": "Forms with Cerigo and Candie the great channel used by large ships. Antikythera, called Cerigotto by the Venetians.",
+  "sources": [],
+  "checked": false,
+  "ref": "wikidata:Q213730"
+ },
+ {
+  "id": "peloponnese",
+  "type": "place",
+  "name": "Peloponnese",
+  "forms": [
+   "Peloponnese"
+  ],
+  "modern": "Peloponnese, Greece",
+  "lat": 37.4,
+  "lon": 22.3,
+  "approx": true,
+  "note": "Its nearest cape lies about five miles from Cerigo.",
+  "sources": [
+   "Wikipedia, 'Peloponnese' (summary and coordinates)"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q78967"
+ },
+ {
+  "id": "boeae",
+  "type": "place",
+  "name": "Boée",
+  "forms": [
+   "Boée",
+   "Boeas"
+  ],
+  "modern": "Neapoli Voion, Laconia, Greece",
+  "lat": 36.5122,
+  "lon": 23.06,
+  "approx": true,
+  "note": "Town opposite Cythera in the passage of Pausanias that Galland quotes against Guillet. Boeae, ancient town of southern Laconia at the present Neapoli Voion.",
+  "sources": [
+   "Wikipedia, 'Boeae' (summary and coordinates)"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q11909406"
+ },
+ {
+  "id": "scandea",
+  "type": "place",
+  "name": "Scandea",
+  "forms": [
+   "Scandea"
+  ],
+  "modern": "Palaiopoli, near Avlemonas, Kythira, Greece",
+  "lat": 36.23,
+  "lon": 23.06,
+  "approx": true,
+  "note": "Ancient port of the town of Cythera, whose people Heraclides says lived on cooked cheese. Scandea stood on the bay of Avlemonas on the east coast of Kythira.",
+  "sources": [
+   "Wikipedia, 'Kythira' (https://en.wikipedia.org/wiki/Kythira)"
+  ],
+  "checked": true
+ },
+ {
+  "id": "smyrna",
+  "type": "place",
+  "name": "Smyrne",
+  "forms": [
+   "Smyrne"
+  ],
+  "modern": "İzmir, Turkey",
+  "lat": 38.4186,
+  "lon": 27.1392,
+  "approx": false,
+  "note": "Galland arrives on 26 March 1680 and makes it his base for the journeys to Chio and Metelin. He sees statues, inscriptions and cabinets, buys manuscripts and medals, has a quartan fever, and sails from it for Constantinople.",
+  "sources": [
+   "Wikipedia, 'Smyrna' (summary and coordinates)"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q1379299"
+ },
+ {
+  "id": "bosphorus",
+  "type": "place",
+  "name": "Canal de la Mer Noire",
+  "forms": [
+   "Canal de la Mer Noire",
+   "Canal de la Mer noire",
+   "Bosphore"
+  ],
+  "modern": "Bosphorus, Turkey",
+  "lat": 41.1194,
+  "lon": 29.0753,
+  "approx": true,
+  "note": "The channel of the Black Sea, where Turks entertain French officers. Galland reports observations of its two contrary currents and salt bottom water, and cites the treatise of Gyllius on the Thracian Bosphorus.",
+  "sources": [
+   "Wikipedia, 'Bosporus' (summary and coordinates)"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q35958"
+ },
+ {
+  "id": "fener",
+  "type": "place",
+  "name": "Phanari",
+  "forms": [
+   "Phanari",
+   "ou Fanal"
+  ],
+  "modern": "Fener, Istanbul, Turkey",
+  "lat": 41.0289,
+  "lon": 28.9519,
+  "approx": false,
+  "note": "The Greek quarter of Constantinople, where a fire consumed more than eight hundred houses while the king's ship was there. Fener, on the Golden Horn, seat of the Greek patriarchate.",
+  "sources": [
+   "Wikipedia, 'Fener' (summary and coordinates)"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q985842"
+ },
+ {
+  "id": "agia-kyriaki-milos",
+  "type": "place",
+  "name": "Sainte Cyriaque",
+  "forms": [
+   "Sainte Cyriaque",
+   "Santa Kiriaki"
+  ],
+  "modern": "Agia Kyriaki, Milos, Greece",
+  "lat": 36.672,
+  "lon": 24.487,
+  "approx": true,
+  "note": "Chapel on the south side of Milo, a little right of the road to the shore, which gives its name to the anchorage below. The hot ground Galland describes is near it. Agia Kyriaki, on the south coast of Milos, where the ground still gives off hot gases.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "anazarbus",
+  "type": "place",
+  "name": "Anazarbe",
+  "forms": [
+   "Anazarbe"
+  ],
+  "modern": "Anavarza, Adana, Turkey",
+  "lat": 37.2639,
+  "lon": 35.9056,
+  "approx": false,
+  "note": "City of Cilicia, home of Dioscorides.",
+  "sources": [
+   "Wikipedia, 'Anazarbus' (summary and coordinates)"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q219525"
+ },
+ {
+  "id": "cilicia",
+  "type": "place",
+  "name": "Cilicie",
+  "forms": [
+   "Cilicie"
+  ],
+  "modern": "Cilicia, Turkey",
+  "lat": 36.985,
+  "lon": 35.12,
+  "approx": true,
+  "note": "Country of Anazarbus, the city of Dioscorides.",
+  "sources": [
+   "Wikipedia, 'Cilicia' (summary and coordinates)"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q620864"
+ },
+ {
+  "id": "egypt",
+  "type": "place",
+  "name": "Egypte",
+  "forms": [
+   "Egypte"
+  ],
+  "modern": "Egypt",
+  "lat": 26.0,
+  "lon": 30.0,
+  "approx": true,
+  "note": "Dioscorides describes its plants; coins of Philip and Numerian were struck there. Merchants of Chio trade there, and saiques on the Egypt run touch at Chio.",
+  "sources": [],
+  "checked": false,
+  "ref": "wikidata:Q79"
+ },
+ {
+  "id": "lycia",
+  "type": "place",
+  "name": "Lycie",
+  "forms": [
+   "Lycie"
+  ],
+  "modern": "Lycia, Turkey",
+  "lat": 36.7333,
+  "lon": 29.9,
+  "approx": true,
+  "note": "Among the countries whose plants Dioscorides describes.",
+  "sources": [
+   "Wikipedia, 'Lycia' (summary and coordinates)"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q18927"
+ },
+ {
+  "id": "pamphylia",
+  "type": "place",
+  "name": "Pamphilie",
+  "forms": [
+   "Pamphilie"
+  ],
+  "modern": "Pamphylia, Turkey",
+  "lat": 37.0,
+  "lon": 31.0,
+  "approx": true,
+  "note": "Among the countries whose plants Dioscorides describes.",
+  "sources": [
+   "Wikipedia, 'Pamphylia' (summary and coordinates)"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q585250"
+ },
+ {
+  "id": "cappadocia",
+  "type": "place",
+  "name": "Cappadoce",
+  "forms": [
+   "Cappadoce"
+  ],
+  "modern": "Cappadocia, Turkey",
+  "lat": 38.6183,
+  "lon": 34.8672,
+  "approx": true,
+  "note": "Among the countries whose plants Dioscorides describes.",
+  "sources": [
+   "Wikipedia, 'Cappadocia' (summary and coordinates)"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q217265"
+ },
+ {
+  "id": "greece",
+  "type": "place",
+  "name": "Grece",
+  "forms": [
+   "Grece"
+  ],
+  "modern": "Greece",
+  "lat": 39.0,
+  "lon": 22.0,
+  "approx": true,
+  "note": "Dioscorides describes its plants. Galland speaks of the places he has frequented there, of students who go from it to Rome, of its Seven Sages, and of the Capuchin mission of Greece.",
+  "sources": [],
+  "checked": false,
+  "ref": "wikidata:Q41"
+ },
+ {
+  "id": "antiparos",
+  "type": "place",
+  "name": "Antiparos",
+  "forms": [
+   "Antiparos"
+  ],
+  "modern": "Antiparos, Cyclades, Greece",
+  "lat": 37.0094,
+  "lon": 25.0608,
+  "approx": false,
+  "note": "A priest of the island gave a privateer captain an agate cameo with a head of the Sun or Apollo, which Galland saw at Milo.",
+  "sources": [
+   "Wikipedia, 'Antiparos' (summary and coordinates)"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q216985"
+ },
+ {
+  "id": "caen",
+  "type": "place",
+  "name": "Caen",
+  "forms": [
+   "Caen"
+  ],
+  "modern": "Caen, France",
+  "lat": 49.1814,
+  "lon": -0.3636,
+  "approx": false,
+  "note": "Named in a note by a later hand as the place of printing of a historical dictionary of 1786.",
+  "sources": [
+   "Wikipedia, 'Caen' (summary and coordinates)"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q41185"
+ },
+ {
+  "id": "phocaea",
+  "type": "place",
+  "name": "Foggia",
+  "forms": [
+   "Foggia",
+   "Fogliari",
+   "Phocæa",
+   "Φωκαῖς",
+   "φωκᾶια"
+  ],
+  "modern": "Foça, İzmir, Turkey",
+  "lat": 38.6675,
+  "lon": 26.7581,
+  "approx": false,
+  "note": "Town on the gulf of Smyrna, called Foggia by Turks and Franks. Galland argues it stands on the site of ancient Phocæa, though an \"old Foggia\" is shown outside the gulf. He describes its two harbours, walls and the Tripoli corsairs married there. Foça (Eski Foça), ancient Phocaea.",
+  "sources": [
+   "Wikipedia, 'Foça' (https://en.wikipedia.org/wiki/Foça)",
+   "Wikipedia, 'Phocaea' (summary and coordinates)"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q428732"
+ },
+ {
+  "id": "mytilene",
+  "type": "place",
+  "name": "Metelin",
+  "forms": [
+   "Metelin",
+   "Mételin",
+   "metelin",
+   "Mitylini",
+   "Mitylene"
+  ],
+  "modern": "Mytilene, Lesbos, Greece",
+  "lat": 39.1036,
+  "lon": 26.5547,
+  "approx": false,
+  "note": "Capital of the island, Mitylini to the Greeks. Galland uses the name for the island too. He lands at the port, sees the metropolitan church, and recognises Strabo's two harbours and the former islet, now a peninsula with a castle. Mytilene; the ancient city began on an islet later joined to Lesbos.",
+  "sources": [
+   "Wikipedia, 'Mytilene' (https://en.wikipedia.org/wiki/Mytilene)"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q189059"
+ },
+ {
+  "id": "lesbos",
+  "type": "place",
+  "name": "Lesbos",
+  "forms": [
+   "Lesbos"
+  ],
+  "modern": "Lesbos, Greece",
+  "lat": 39.21,
+  "lon": 26.28,
+  "approx": false,
+  "note": "The ancient name of the island Galland calls Metelin. He coasts it in June 1680, stays at a monastery, and sets out from Strabo, Pliny and Pausanias its size, ancient towns, mountains, produce and famous natives.",
+  "sources": [
+   "Wikipedia, 'Lesbos' (summary and coordinates)"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q128087"
+ },
+ {
+  "id": "cyprus",
+  "type": "place",
+  "name": "Chypre",
+  "forms": [
+   "Chypre",
+   "Chypres"
+  ],
+  "modern": "Cyprus",
+  "lat": 35.0,
+  "lon": 33.0,
+  "approx": true,
+  "note": "Transparent pebbles found on Metelin resemble the \"diamonds of Cyprus\". A French merchant of Cyprus is ordered to Constantinople by a command obtained from the Vizier.",
+  "sources": [],
+  "checked": false,
+  "ref": "wikidata:Q229"
+ },
+ {
+  "id": "mount-ida",
+  "type": "place",
+  "name": "mont Ida",
+  "forms": [
+   "mont Ida"
+  ],
+  "modern": "Kaz Dağı, Turkey",
+  "lat": 39.7,
+  "lon": 26.8333,
+  "approx": true,
+  "note": "Mountain at the limit of the country of Troy, its foot in the gulf of Adramyttium; famous from Homer, not for its height. Mount Ida in the Troad, now Kaz Dağı.",
+  "sources": [
+   "Wikipedia, 'Mount Ida (Turkey)' (summary and coordinates)"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q1127771"
+ },
+ {
+  "id": "molyvos",
+  "type": "place",
+  "name": "Molyno",
+  "forms": [
+   "Molyno"
+  ],
+  "modern": "Molyvos (Mithymna), Lesbos, Greece",
+  "lat": 39.3667,
+  "lon": 26.1667,
+  "approx": false,
+  "note": "\"Molyno\" in the later table of contents is a misreading of Galland's Molyuo, a large village of Metelin on a sugar-loaf hill with an old castle on top, where his boat anchors. Molyvos, the ancient Methymna, on the north coast of Lesbos.",
+  "sources": [],
+  "checked": false,
+  "ref": "wikidata:Q132198"
+ },
+ {
+  "id": "tenedos",
+  "type": "place",
+  "name": "Tenedos",
+  "forms": [
+   "Tenedos",
+   "Ténedos",
+   "adasi",
+   "Leucophrys",
+   "Lycophrys"
+  ],
+  "modern": "Bozcaada, Turkey",
+  "lat": 39.8219,
+  "lon": 26.0289,
+  "approx": false,
+  "note": "Small island fertile in muscat wine and wheat, with one village of Turks and Greeks and a fort under which Galland's boat shelters. The Venetians took it in the Candia war and lost it again. He discusses its coin and the story of the axe of Tennes. Tenedos, Turkish Bozcaada, anciently Leukophrys.",
+  "sources": [
+   "Wikipedia, 'Tenedos' (https://en.wikipedia.org/wiki/Tenedos)"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q211817"
+ },
+ {
+  "id": "gallipoli",
+  "type": "place",
+  "name": "Gallipoli",
+  "forms": [
+   "Gallipoli"
+  ],
+  "modern": "Gelibolu, Turkey",
+  "lat": 40.4139,
+  "lon": 26.6703,
+  "approx": false,
+  "note": "Galland is kept there by rain and north wind. The town is large, unwalled and much deserted, with a neglected arsenal for galleys, a bezestein, an old castle and great cemeteries. It was the first town the Turks took in Europe. Gelibolu, on the Dardanelles, captured by the Ottomans in 1354.",
+  "sources": [
+   "Wikipedia, 'Gallipoli' (https://en.wikipedia.org/wiki/Gallipoli)"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q216907"
+ }
+]

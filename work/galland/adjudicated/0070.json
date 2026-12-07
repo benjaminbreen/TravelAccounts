@@ -1,0 +1,23 @@
+[
+ {
+  "first": "on",
+  "second": "un",
+  "correct": "un[?]",
+  "verdict": "second",
+  "note": "The first letter is a closed bowl, o or u. The words are in the later hand."
+ },
+ {
+  "first": "trouue",
+  "second": "trouve",
+  "correct": "trouve",
+  "verdict": "second",
+  "note": "v form, in the later hand."
+ },
+ {
+  "first": "commune",
+  "second": "communement",
+  "correct": "communement",
+  "verdict": "second",
+  "note": "'ment' is written below 'commune' in the margin; the stroke through its end runs on to the right as a flourish of the t and is not taken as a strike."
+ }
+]

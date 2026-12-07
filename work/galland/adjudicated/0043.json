@@ -1,0 +1,22 @@
+[
+ {
+  "first": "suiuit",
+  "second": "suivit",
+  "correct": "suivit",
+  "verdict": "second"
+ },
+ {
+  "first": "",
+  "second": "pu",
+  "correct": "pu",
+  "verdict": "second",
+  "note": "the insertion reads 'Il eust pu' and the original 'pu' stands on the line"
+ },
+ {
+  "first": "qu il",
+  "second": "",
+  "correct": "qu'il",
+  "verdict": "first",
+  "note": "the stroke through 'portoit' begins at the l of 'qu'il'; 'qu'i' is not struck"
+ }
+]

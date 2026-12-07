@@ -1,0 +1,23 @@
+[
+ {
+  "first": "y",
+  "second": "",
+  "correct": "~~y~~",
+  "verdict": "second",
+  "note": "y at the start of the line is crossed out"
+ },
+ {
+  "first": "rafraichisse=",
+  "second": "rafraichisse",
+  "correct": "rafraichisse",
+  "verdict": "second",
+  "note": "line-end mark is the single long filler stroke, not a hyphen or =; left out"
+ },
+ {
+  "first": "Tri=",
+  "second": "Tri",
+  "correct": "Tri",
+  "verdict": "second",
+  "note": "line-end mark is the single long filler stroke, not a hyphen or =; left out"
+ }
+]

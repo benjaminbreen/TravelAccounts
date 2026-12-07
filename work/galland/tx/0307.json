@@ -1,0 +1,20 @@
+{
+  "leaf": 307,
+  "kind": "journal",
+  "running_head": "92",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "",
+      "date_iso": null,
+      "place_ms": "",
+      "margin": "",
+      "text": "auec le chant des hommes, et i'eus\nvn grand plaisir à leur entendre\nchanter le Rosaire dans l'Eglise\ndes Dominicains auec les hommes\nqui faisoient vn Choeur et elles vn\nautre. Le Deüil qu'elles portent\nde leurs Maris ou de leurs Parens\nest ~~fascheux~~ ^onereux^. ~~[illegible]~~ ^Car^ apres leur\nmort elles sont obligées de demeu=\nrer quarante jours sans sortir, dans\nvne chambre tendüe de noir et\nobscure, sans faire de cuisine et\nsans manger autre chose que ce\nque leurs parens leurs enuoient,\nLe mangeant a terre et sans table\nqu'on a soin d'emporter hors de\nla chambre où elles sont.\nIl y a dans l'Isle vn Bourg qu'\non appelle Volisso ^[illegible]^ fort ancien,\npuisque les Autheurs ecriuent qu'\nHomere y ~~a~~ trauailla a ses poesies.",
+      "translation": "with the singing of the men, and I had great pleasure in hearing them sing the Rosary in the church of the Dominicans with the men, who formed one choir and they another. The mourning they wear for their husbands or their relations is burdensome, for after their death they are obliged to remain forty days without going out, in a room hung with black and darkened, without doing any cooking and without eating anything but what their relations send them, eating it on the ground and without a table, which is taken care to carry out of the room where they are.\n\nThere is in the island a town called Volisso [Volissos], very ancient, since the authors write that Homere [Homer] worked at his poems there.",
+      "lat_ms": "",
+      "lon_ms": ""
+    }
+  ],
+  "uncertain": "'onereux' is written above struck 'fascheux'. Before 'apres' a word is struck (heavily inked, possibly 'Car' itself) with 'Car' written above. Above 'Volisso fort' a word is written that cannot be read with confidence (it looks like 'orguion' or 'orgueil'); it is left out of the translation. In 'y a trauaillé' the 'a' is struck and the final 'é' of 'trauaillé' appears altered to 'a', giving 'y trauailla'. A caret-like mark stands at the end of the line 'obscure, sans faire de cuisine et'.",
+  "summary": "Galland describes the Latin women singing the Rosary in alternate choirs in the Dominican church at Chios and their forty days of mourning shut in a black-hung room; he then turns to the town of Volissos, where Homer is said to have worked on his poems."
+}

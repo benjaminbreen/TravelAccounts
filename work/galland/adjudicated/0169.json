@@ -1,0 +1,29 @@
+[
+  {
+    "first": "stratagome",
+    "second": "stratageme",
+    "correct": "stratagome",
+    "verdict": "first",
+    "note": "The letter after g is closed and round, an o as written; possibly a blotted e."
+  },
+  {
+    "first": "arriua",
+    "second": "arriva",
+    "correct": "arriva",
+    "verdict": "second",
+    "note": "Marginal insertion in the smaller hand, with v."
+  },
+  {
+    "first": "une",
+    "second": "vne",
+    "correct": "vne",
+    "verdict": "second"
+  },
+  {
+    "first": "asseuré",
+    "second": "assuré",
+    "correct": "assuré",
+    "verdict": "second",
+    "note": "No e between the long s pair and u."
+  }
+]

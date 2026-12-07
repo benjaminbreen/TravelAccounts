@@ -1,0 +1,1223 @@
+[
+ {
+  "id": "herod-the-great",
+  "type": "person",
+  "name": "Herod the Great",
+  "forms": [
+   "Grand Herode"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Galland says Herod paid for the repair of the harbour of Chios when he passed, on his return from Rome as Galland believes. Herod the Great, king of Judaea (d. 4 BC). Josephus records his gift to Chios for rebuilding a ruined portico, made on his voyage to join Agrippa.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "selim-ii",
+  "type": "person",
+  "name": "Selim II",
+  "forms": [
+   "Sultan Selim"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Named as son of the great Soliman and predecessor of Murad, to date the Greek universal history Galland bought at Chios. Selim II, Ottoman sultan 1566–1574.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "murad-iii",
+  "type": "person",
+  "name": "Murad III",
+  "forms": [
+   "Murad"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The universal history in vulgar Greek that Galland bought at Chios ran from the Creation to his reign. Murad III, Ottoman sultan 1574–1595.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "john-of-damascus",
+  "type": "person",
+  "name": "John of Damascus",
+  "forms": [
+   "Damascene"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Hymns of his are explained in the third manuscript Galland bought at Chios. John of Damascus (d. about 750), theologian and writer of canons for the Greek church.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "cosmas-the-melodist",
+  "type": "person",
+  "name": "Cosmas the Melodist",
+  "forms": [
+   "Cosmas"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "A monk whose hymns are explained in the same manuscript; Galland cites his hymn for Maundy Thursday and its commentary as teaching transubstantiation. Cosmas of Maiuma, hymn-writer of the eighth century and foster-brother of John of Damascus.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "theophanes-the-branded",
+  "type": "person",
+  "name": "Theophanes (hymn-writer)",
+  "forms": [
+   "Theophanes"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Hymns by one Theophanes are explained in the manuscript bought at Chios, with those of John of Damascus and Cosmas. Probably Theophanes Graptos (the Branded), metropolitan of Nicaea (d. 845), the third of the chief writers of canons.",
+  "sources": [],
+  "checked": false,
+  "leaves": [
+   [
+    321,
+    321
+   ]
+  ]
+ },
+ {
+  "id": "theophanes-of-mytilene",
+  "type": "person",
+  "name": "Theophanes of Mytilene",
+  "forms": [
+   "Theophanes"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Historian of Mytilene and great favourite of Pompey, named from Strabo among the famous men of the town. Theophanes accompanied Pompey on his eastern campaigns in the 60s BC and wrote their history; Pompey restored the freedom of Mytilene for his sake.",
+  "sources": [],
+  "checked": false,
+  "leaves": [
+   [
+    436,
+    436
+   ]
+  ]
+ },
+ {
+  "id": "arnauld-antoine",
+  "type": "person",
+  "name": "Antoine Arnauld",
+  "forms": [
+   "Arnaud"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Galland bought a Greek manuscript for a profession of faith that bears on Arnauld's dispute with the minister Claude over transubstantiation. Antoine Arnauld (1612–1694), Jansenist theologian, author with Pierre Nicole of <i>La Perpétuité de la foi</i>, for which the ambassador Nointel gathered attestations from the Eastern churches.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "claude-jean",
+  "type": "person",
+  "name": "Jean Claude",
+  "forms": [
+   "Claude"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The minister who, Galland says, falsely claimed that the Greek Church denied transubstantiation. Jean Claude (1619–1687), Reformed pastor at Charenton, opponent of Arnauld and Nicole in the controversy over the Eucharist.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "john-the-monk",
+  "type": "person",
+  "name": "John the Monk",
+  "forms": [
+   "nommé Jean"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Author of a hymn in praise of the Holy Spirit in the manuscript bought at Chios, which holds the Greek doctrine of the procession from the Father. Hymns headed 'John the Monk' in Greek service books are commonly ascribed to John of Damascus; Galland treats him as a separate writer.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "lucaris-cyril",
+  "type": "person",
+  "name": "Cyril Lucaris",
+  "forms": [
+   "Cyrille Lucar"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Patriarch in whose time, Galland says, some Greeks of Constantinople were won over by the articles of Calvin's confession, pressed on the Greek Church by a minister from Holland. Cyril Lucaris (1572–1638), patriarch of Constantinople, whose Calvinist Confession was printed at Geneva in 1629. The minister is Antoine Léger, chaplain of the Dutch embassy.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "calvin-john",
+  "type": "person",
+  "name": "John Calvin",
+  "forms": [
+   "Caluin"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Galland calls 'Calvinised Greeks' those who accepted the articles of Calvin's profession of faith in the time of Cyril Lucaris. John Calvin (1509–1564), the Geneva reformer.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "leon-hagiographer",
+  "type": "person",
+  "name": "Leon",
+  "forms": [
+   "nommé Leon"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Author of Lives of the Saints, of great esteem and authority among the Greeks; Galland bought the first part in manuscript at Smyrna. Not identified.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "philogenes",
+  "type": "person",
+  "name": "Philogenes",
+  "forms": [
+   "Philogenes"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Athenian who with Damon led the colony that founded Phocaea. The founders are so named by Pausanias in his account of the Ionian cities.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "damon",
+  "type": "person",
+  "name": "Damon",
+  "forms": [
+   "Damon"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Athenian who with Philogenes led the colony that founded Phocaea, as Pausanias reports.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "harpagus",
+  "type": "person",
+  "name": "Harpagus",
+  "forms": [
+   "Harpagus"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Commander of the Median army that burnt the temple of Minerva at Phocaea. Harpagus, general of Cyrus the Great, besieged Phocaea about 546 BC; most of the inhabitants left by sea, as Herodotus tells.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "minerva",
+  "type": "person",
+  "name": "Minerva",
+  "forms": [
+   "Minerue"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The Phocaeans built her a temple that was still admired after the army of Harpagus had burnt it. Minerva is the Greek Athena; Pausanias mentions the burnt temple of Athena at Phocaea.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "marchant-nicolas",
+  "type": "person",
+  "name": "Nicolas Marchant",
+  "forms": [
+   "Marchant"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The late M. Marchant, director of the Jardin Royal des Plantes, had described to Galland the adrachne, which he first saw on Lesbos. Nicolas Marchant (d. June 1678), botanist of the Académie des sciences, named in 1674 director of the cultivation of plants at the Jardin Royal in Paris.",
+  "sources": [
+   "<i>Dictionary of Scientific Biography</i>, s.v. Marchant, Jean, https://encyclopedia.com/science/dictionaries-thesauruses-pictures-and-press-releases/marchant-jean"
+  ],
+  "checked": true
+ },
+ {
+  "id": "george-saint",
+  "type": "person",
+  "name": "Saint George",
+  "forms": [
+   "S[ain]t. George",
+   "St. George"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "A half-ruined chapel of St George stood on a deserted shore of Lesbos and another, roofless, on an islet in the gulf of Kalloni; at both the Greek master of the boat offered incense and a candle. The saint is also painted on horseback in Greek churches Galland saw earlier.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "maximo",
+  "type": "person",
+  "name": "Maximo",
+  "forms": [
+   "Maximo"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Greek monk (Caloier, Papa) of the monastery tou Leimonos on Lesbos, who took Galland there from Smyrna to see its manuscripts. He lodged Galland in his rooms, was on bad terms with the Ecclesiarch, went with him on excursions, and was angered when Galland denied the miracle of the holy fire. Not identified.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "symeon-metaphrastes",
+  "type": "person",
+  "name": "Symeon Metaphrastes",
+  "forms": [
+   "Metaphraste"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "His Lives of the Saints were among the manuscripts of the monastery tou Leimonos. Symeon Metaphrastes, Byzantine official of the tenth century, compiled the standard Greek collection of saints' lives arranged by month.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "severus-gabriel",
+  "type": "person",
+  "name": "Gabriel Severus",
+  "forms": [
+   "Gabriel",
+   "Philadelphie"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Galland bought at the monastery tou Leimonos the autograph, full of erasures, of a book by Gabriel of Philadelphia defending the Greek Church against the Latin. Gabriel Severus (about 1540–1616), metropolitan of Philadelphia from 1577, lived at Venice as bishop of the Greeks and wrote against the Jesuits Possevino and Bellarmine.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Gabriel_Severus"
+  ],
+  "checked": true
+ },
+ {
+  "id": "capitan-pascha",
+  "type": "person",
+  "name": "Capitan Pascha",
+  "forms": [
+   "Capitan Pascha",
+   "Capitan Pacha"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The Ottoman admiral (kapudan paşa). Passing Lesbos in spring 1680 he demanded 500 écus of the monastery tou Leimonos and carried the superior to Chios, where the money was borrowed. The office changed hands in 1680, Bozoklu Mustafa Pasha being appointed that year. Kara Mustafa Pasha had held it earlier, as Galland notes elsewhere.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Kapudan_Pashas"
+  ],
+  "checked": true
+ },
+ {
+  "id": "ignatius-agallianos",
+  "type": "person",
+  "name": "Ignatius, metropolitan of Methymna",
+  "forms": [
+   "Ignace"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Metropolitan of Methymna who, the monks told Galland, founded the monastery tou Leimonos about 150 years before; his portrait hung in the church with a lamp before it. Ignatios Agallianos founded the Leimonos monastery near Kalloni in 1526.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Leimonos_monastery"
+  ],
+  "checked": true
+ },
+ {
+  "id": "michael-archangel",
+  "type": "person",
+  "name": "Saint Michael",
+  "forms": [
+   "S[ain]t. Michel",
+   "Taxiarkhis"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The monastery tou Leimonos is dedicated to St Michael, whom the Greeks call, without naming him, Taxiarkhis. The word is Greek taxiarches, commander of the heavenly host, the usual Greek title of the archangel.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "patriarch-of-jerusalem",
+  "type": "person",
+  "name": "Patriarch of Jerusalem",
+  "forms": [
+   "Patriarche de Hierusalem"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Galland argues that the descent of the holy fire at the Holy Sepulchre rests only on the word of the patriarch, who, he says, admitted to some Turks that it was a device to draw pilgrims. Dositheos II was Greek patriarch of Jerusalem from 1669 to 1707; Galland was at Jerusalem with Nointel in 1674.",
+  "sources": [],
+  "checked": false,
+  "leaves": [
+   [
+    397,
+    398
+   ]
+  ]
+ },
+ {
+  "id": "alcaeus",
+  "type": "person",
+  "name": "Alcaeus",
+  "forms": [
+   "Alcée"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Poet of Mytilene who described the seditions of the island. Alcaeus of Mytilene, lyric poet of about 600 BC, opponent of the tyrants and of Pittacus.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "pittacus",
+  "type": "person",
+  "name": "Pittacus",
+  "forms": [
+   "Pittacus"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Party leader who freed Mytilene from those who sought the tyranny; one of the Seven Sages. Pittacus of Mytilene governed the city for ten years in the early sixth century BC.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "sappho",
+  "type": "person",
+  "name": "Sappho",
+  "forms": [
+   "Sapho"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The famous Sappho was of Lesbos; the little that survives of her poems, Galland says, sets her above all other women. Lyric poet of about 600 BC.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "bostangi-baschi",
+  "type": "word",
+  "name": "Bostangi Baschi",
+  "forms": [
+   "Bostangi Baschi",
+   "Bostangi baschi",
+   "Bostangi"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "A Bostangi Baschi born at Parakila on Lesbos owned the finest tower there and the boat Galland sailed in; dismissed, he had lately been recalled to another post. Galland also names the kiosk of the Bostangi Baschi on the shore at Constantinople. Turkish bostancıbaşı, commander of the palace gardeners, who guarded the seraglio and policed the shores.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "theophrastus",
+  "type": "person",
+  "name": "Theophrastus",
+  "forms": [
+   "Theophraste",
+   "Tyrtame"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Eressus was his birthplace; his parents named him Tyrtame, and his master Aristotle changed the name to Theophrastus. Theophrastus of Eresos (about 371–287 BC), successor of Aristotle and author of the <i>Enquiry into Plants</i>. The story of the name is in Strabo, book 13.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "aristotle",
+  "type": "person",
+  "name": "Aristotle",
+  "forms": [
+   "Aristote"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Master of Theophrastus and Phanias. Galland cites his book on the constitution of Tenedos, through the epitome of Stephanus of Byzantium, for the king who executed his own son for adultery; and his fear that river silt would fill the Black Sea (<i>Meteorology</i>, book 1), which Galland answers from the counter-current of the Bosphorus.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "phanias",
+  "type": "person",
+  "name": "Phanias",
+  "forms": [
+   "Phanias"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Another disciple of Aristotle from Eressus. Phanias (Phaenias) of Eresos, Peripatetic philosopher of the fourth century BC, named with Theophrastus by Strabo.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "john-the-baptist",
+  "type": "person",
+  "name": "Saint John the Baptist",
+  "forms": [
+   "S[ain]t. Jean"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "On his feast, 4 July by Galland's calendar and 24 June by the Greek, the islanders of Lesbos bathed in the sea in memory of his baptism of Christ. The Nativity of John the Baptist.",
+  "sources": [],
+  "checked": false,
+  "leaves": [
+   [
+    419,
+    419
+   ]
+  ]
+ },
+ {
+  "id": "nicholas-saint",
+  "type": "person",
+  "name": "Saint Nicholas",
+  "forms": [
+   "Nicolas"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The metropolitan church of Mytilene, which Galland found small and dark, is dedicated to him. Nicholas of Myra. The seat of Potamon stood in its court.",
+  "sources": [],
+  "checked": false,
+  "leaves": [
+   [
+    434,
+    434
+   ]
+  ]
+ },
+ {
+  "id": "potamon",
+  "type": "person",
+  "name": "Potamon",
+  "forms": [
+   "Potamon",
+   "ΠΟΤΑΜΩΝΟΣ"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Galland copied the inscription on a marble seat of honour in the court of the metropolitan church of Mytilene, 'of Potamon son of Lesbonax', and identifies him with the orator named by Strabo as his contemporary. Potamon of Mytilene, rhetor and envoy of his city to Rome under Caesar and Augustus.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "lesbonax",
+  "type": "person",
+  "name": "Lesbonax",
+  "forms": [
+   "Lesbonax",
+   "ΛΕΣΒΩΝΑΚΤΟΣ"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Father of Potamon, named on the marble seat at Mytilene. Lesbonax of Mytilene, philosopher of the first century BC, honoured on coins of the city.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "diophanes",
+  "type": "person",
+  "name": "Diophanes",
+  "forms": [
+   "Diophanes"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Orator of Mytilene named by Strabo as earlier than Potamon. Diophanes of Mytilene, rhetorician, teacher of Tiberius Gracchus, killed in 133 BC.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "lesbocles",
+  "type": "person",
+  "name": "Lesbocles",
+  "forms": [
+   "Lesbocles"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Orator of Mytilene named by Strabo with Potamon as a man of his own time. A rhetor of the age of Augustus, also mentioned by the elder Seneca.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "crinagoras",
+  "type": "person",
+  "name": "Crinagoras",
+  "forms": [
+   "Crinago"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Named from Strabo among the famous men of Mytilene. Crinagoras, epigrammatist of the Greek Anthology and envoy of Mytilene to Caesar and Augustus.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "pompey",
+  "type": "person",
+  "name": "Pompey",
+  "forms": [
+   "Pompée"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Theophanes the historian of Mytilene was his great favourite. Gnaeus Pompeius Magnus (106–48 BC).",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "simeon-stylites",
+  "type": "person",
+  "name": "Saint Simeon Stylites",
+  "forms": [
+   "Simeon Stylite"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "A Greek church at Mytilene is dedicated to him; Galland found it no finer than the metropolitan church, with ancient column shafts and capitals in its cemetery. Simeon the Stylite (d. 459), the Syrian ascetic who lived on a pillar.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "apollo",
+  "type": "person",
+  "name": "Apollo",
+  "forms": [
+   "Apollon,",
+   "Hecatos",
+   "Smintheus",
+   "Cilleus"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Galland follows Strabo in deriving Hecatonnesi from Hecatos, a name of Apollo, who was worshipped in these islands and on the mainland opposite as Smintheus, Cilleus and Grynaeus. The passage is in Strabo, book 13. Statues and a coin head of Apollo are mentioned earlier in the letters.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "reis",
+  "type": "word",
+  "name": "Reis",
+  "forms": [
+   "Reis"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The master of the chember on which Galland sailed from Smyrna to Constantinople, never named. He armed crew and passengers against corsairs, would not pass a night at sea, landed goods at Gallipoli and Rodosto, and fired a gun for the start of Ramadan. Turkish reis, from Arabic, captain of a vessel.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "gyllius-petrus",
+  "type": "person",
+  "name": "Petrus Gyllius",
+  "forms": [
+   "Petrus Gyllius",
+   "P. Gyllius"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Galland praises the exactness of his treatise on the Thracian Bosphorus, doubts that Belon drew on his papers, and cites his report that fishermen's nets were carried up towards the Black Sea. Pierre Gilles (1490–1555) was at Constantinople from 1544; <i>De Bosporo Thracio</i> was printed at Lyon in 1561.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "tennes",
+  "type": "person",
+  "name": "Tennes",
+  "forms": [
+   "Tennés",
+   "Tennes",
+   "Tenne"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Son of Cycnus, from whom Tenedos is named. Galland tells how his stepmother accused him falsely, how he was thrown into the sea in a chest with his sister and landed on the island, and how he cut the cable of his father's ship with an axe. The story is in Pausanias, book 10, and Stephanus of Byzantium.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "cycnus",
+  "type": "person",
+  "name": "Cycnus",
+  "forms": [
+   "Cycnus"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "King at Colonae in the Troad, of Thracian origin, father of Tennes and Hemithea. Galland takes one of the two heads on the coin of Tenedos for his. The legendary Cycnus, son of Poseidon, killed by Achilles at Troy.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "janus",
+  "type": "person",
+  "name": "Janus",
+  "forms": [
+   "Janus"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The two joined heads on the coin of Tenedos are compared to the two heads of Janus, the Roman god shown on the Republican bronze as.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "proclea",
+  "type": "person",
+  "name": "Proclea",
+  "forms": [
+   "Proclée"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "First wife of Cycnus and mother of Tennes and Hemithea.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "hemithea",
+  "type": "person",
+  "name": "Hemithea",
+  "forms": [
+   "Hemithée"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Daughter of Cycnus, thrown into the sea in a chest with her brother Tennes.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "philonome",
+  "type": "person",
+  "name": "Philonome",
+  "forms": [
+   "Philonomé"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Second wife of Cycnus, who fell in love with her stepson Tennes and, refused, accused him falsely.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "hippolytus",
+  "type": "person",
+  "name": "Hippolytus",
+  "forms": [
+   "Hippolyte"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The coldness of Tennes towards his stepmother is compared to that of Hippolytus, son of Theseus.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "phaedra",
+  "type": "person",
+  "name": "Phaedra",
+  "forms": [
+   "Phedre"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The malice of Philonome is compared to that of Phaedra, wife of Theseus, who accused her stepson Hippolytus.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "mehmed-iv",
+  "type": "person",
+  "name": "Mehmed IV",
+  "forms": [
+   "Grand Seigneur",
+   "G[rand]. S[eigneur].",
+   "Gr[and]. Seigneur",
+   "Gr[and] Seigneur",
+   "G[rand]. Seigneur",
+   "grand Seigneur",
+   "S[a]. H[autesse].",
+   "sa Hautesse",
+   "Sa Hautesse",
+   "sa H[autesse]."
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The sultan, never named. Galland sees him ride to St Sophia for the Bairam and leave Constantinople for Adrianople in state on 28 October 1680, and describes his dress, his face and his diamond of 94 carats. Mehmed IV (1642–1693) reigned from 1648 until he was deposed in 1687.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "ptolemy",
+  "type": "person",
+  "name": "Ptolemy",
+  "forms": [
+   "Ptolomee"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Galland identifies the Redeston of Ptolemy with Rodosto. Claudius Ptolemy, geographer of the second century AD; his Rhaidestos is the ancient Bisanthe, now Tekirdağ.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "hayatizade-mustafa-feyzi",
+  "type": "person",
+  "name": "Hekimbaschi",
+  "forms": [
+   "Hekimbaschi",
+   "Medecin du Grand Seigneur"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The sultan's first physician, a Jewish renegade, who drew the revenue of the office of cadi of Rodosto through a deputy; Galland saw him ride out of the seraglio at the Bairam. Hayatizade Mustafa Feyzi Efendi, formerly Moses ben Raphael Abravanel, was chief physician (hekimbaşı) from 1669 to 1691 and died in 1692.",
+  "sources": [
+   "<i>TDV İslâm Ansiklopedisi</i>, s.v. Hayâtîzâde Mustafa Feyzî, https://islamansiklopedisi.org.tr/hayatizade-mustafa-feyzi"
+  ],
+  "checked": true
+ },
+ {
+  "id": "turhan-sultan",
+  "type": "person",
+  "name": "Turhan Sultan",
+  "forms": [
+   "Sultane Mere",
+   "Reine mere"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The sultan's mother, an enemy of the grand vizier, said to be paying from her own money the levy for the coming campaign. She left Constantinople two days after the sultan. The new mosque by the custom house bears her title. Turhan Hatice Sultan (d. 1683), mother of Mehmed IV, completed the Yeni Cami at Eminönü.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "kara-mustafa-pasha",
+  "type": "person",
+  "name": "Kara Mustafa Pasha",
+  "forms": [
+   "Cara Mustapha",
+   "Grand Vizir",
+   "grand Vizir",
+   "Grand vizir",
+   "G[rand]. Vizir",
+   "le Vizir",
+   "Le Vizir",
+   "du Vizir"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The grand vizier, named once. Galland reports his exactions on the English and Dutch over their capitulations, his refusal of the sofa to the French ambassador, and the general hatred of him. Merzifonlu Kara Mustafa Pasha, grand vizier from 1676, was executed in December 1683 after the defeat before Vienna.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "finch-john",
+  "type": "person",
+  "name": "Sir John Finch",
+  "forms": [
+   "M[onsieu]r. Finch",
+   "bassadeur d'Angleterre"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "English ambassador at the Porte. The Vizir kept the English capitulations at an audience, took 40,000 to 50,000 écus to return them and then demanded 400 purses more; Finch stood firm and was given six months to write home. Sir John Finch (1626–1682), physician, ambassador from 1672 to 1681.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/John_Finch_(ambassador)"
+  ],
+  "checked": true
+ },
+ {
+  "id": "cherubin-d-orleans",
+  "type": "person",
+  "name": "Chérubin d'Orléans",
+  "forms": [
+   "P[ère]. Cherubin"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Maker of the binocular telescope ('binocle') that Guilleragues gave the Vizir, so richly mounted that it was valued at 200 louis d'or. Chérubin d'Orléans (Michel Lasseré, 1614–1697), Capuchin, described his binocular telescope in <i>La dioptrique oculaire</i> (1671) and <i>La vision parfaite</i> (1677).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ch%C3%A9rubin_d%27Orl%C3%A9ans"
+  ],
+  "checked": true
+ },
+ {
+  "id": "hungarian-count",
+  "type": "person",
+  "name": "Count of Hungary",
+  "forms": [
+   "Comte d'Hongrie"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "A Hungarian count of old nobility who came to the Porte to be made prince of Transylvania in place of Apafi, was held nineteen months in the Seven Towers, and now lives near the Patriarchate while the Vizir waits for Apafi's 30,000 écus. Probably Count László Csáky, who fled to the Porte with Pál Béldi in 1678; Galland gives no name.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "apafi-mihaly",
+  "type": "person",
+  "name": "Mihály Apafi",
+  "forms": [
+   "Michel Abaffi"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Prince of Transylvania, by whose intrigues the Hungarian count was imprisoned in the Seven Towers, and who has promised the Vizir 30,000 écus for his head. Mihály Apafi I (1632–1690), prince of Transylvania from 1661 under Ottoman suzerainty.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "koprulu-fazil-ahmed-pasha",
+  "type": "person",
+  "name": "Köprülü Fazıl Ahmed Pasha",
+  "forms": [
+   "Akmed Pacha",
+   "Cuprulï"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The late vizier, named only as brother of the man newly admitted among the viziers; 'Cuprulï' is added above the line. Köprülü Fazıl Ahmed Pasha (1635–1676), grand vizier from 1661 to his death, the predecessor of Kara Mustafa.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "koprulu-fazil-mustafa-pasha",
+  "type": "person",
+  "name": "Köprülü Fazıl Mustafa Pasha",
+  "forms": [
+   "frere du feu Vizir"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Brother of the late vizier, not named. The sultan admitted him among the seven viziers in 1680 without consulting the grand vizier and is said to have offered him the grand vizierate. He rode with the viziers on 28 October and escorted the queen mother. Köprülü Fazıl Mustafa Pasha (1637–1691), grand vizier from 1689.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/K%C3%B6pr%C3%BCl%C3%BC_Faz%C4%B1l_Mustafa_Pasha"
+  ],
+  "checked": true
+ },
+ {
+  "id": "vani-mehmed-efendi",
+  "type": "person",
+  "name": "Vani Mehmed Efendi",
+  "forms": [
+   "Vanli Efendi"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The sultan's preceptor, who told him that the empire groaned under the exactions of Cara Mustapha and prompted the promotion of the late vizier's brother. Vani Mehmed Efendi (d. 1685), preacher from Van, brought to court by Fazıl Ahmed Pasha, was preacher to Mehmed IV and sultan's teacher from 1665.",
+  "sources": [
+   "<i>TDV İslâm Ansiklopedisi</i>, s.v. Mehmed Efendi, Vanî, https://islamansiklopedisi.org.tr/mehmed-efendi-vani"
+  ],
+  "checked": true
+ },
+ {
+  "id": "hussein-aga",
+  "type": "person",
+  "name": "Hussein Aga",
+  "forms": [
+   "Hussein Aga",
+   "grand Doannier"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The chief customs officer, as hated as the Vizir; nearly dismissed in August 1680, he kept his place by the sultan's favour and his skill in squeezing those who dealt with him. The queen mother was entertained at his expense on her first halt. Hüseyin Ağa, customs farmer (gümrük emini) of Constantinople. Not identified further.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "hassan-aga",
+  "type": "person",
+  "name": "Hassan Aga",
+  "forms": [
+   "Hassan Aga"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Renegade from Toulon, taken as a ship's boy of about ten by the Vizir when he was Capitan Pascha, and made by him Khaznadar or grand treasurer. Well disposed to the French, he was removed on the complaints of the envious after rendering exact accounts; the Vizir gave him his own wife. Not identified further.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "dhermange",
+  "type": "person",
+  "name": "Dhermange",
+  "forms": [
+   "hermange",
+   "Medecin de M[onsieu]r. de Guilleragues",
+   "medecin de M[onsieu]r. De Guilleragues"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Physician to the ambassador Guilleragues. He pointed out the Hekimbaschi, whom he had visited; went to Bursa with Père Besnier and observed the mineral waters there; and prescribed quinquina for Galland's quartan fever. The name is divided at a line end and the reading is doubtful. Not identified.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "juvenal",
+  "type": "person",
+  "name": "Juvenal",
+  "forms": [
+   "Juuenal",
+   "Lectica Mathonis"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The stout Muphti filling his coach reminds Galland of Juvenal's 'Lectica Mathonis plena ipso', the litter of the lawyer Matho full of himself (<i>Satires</i> 1.32–33).",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "catalcali-ali-efendi",
+  "type": "person",
+  "name": "Muphti",
+  "forms": [
+   "Muphti"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The Muphti, head of the religion, not named: a very stout man who filled his coach at the Bairam and rode beside the grand vizier at the sultan's departure. The şeyhülislam from 1674 to 1686 was Çatalcalı Ali Efendi.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Sheikh-ul-Islams_of_the_Ottoman_Empire"
+  ],
+  "checked": true
+ },
+ {
+  "id": "musahib-mustafa-pasha",
+  "type": "person",
+  "name": "Mussahib",
+  "forms": [
+   "Mussahib"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The sultan's favourite, not named. His household, all mounted, opened the march of 28 October 1680, and he rode among the viziers. Turkish musahib, companion. Musahib Mustafa Pasha (d. 1686), favourite of Mehmed IV, married the sultan's daughter Hatice in 1675.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hatice_Sultan_(daughter_of_Mehmed_IV)"
+  ],
+  "checked": true
+ },
+ {
+  "id": "constantine-the-great",
+  "type": "person",
+  "name": "Constantine the Great",
+  "forms": [
+   "Gr[and]. Constantin",
+   "de Constantin."
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "He raised the porphyry column now called the burnt column (Çemberlitaş). The sultan's diamond of 94 carats was found in 1680 in ruins that the people take for his palace, probably the Byzantine palace by the land walls now called Tekfur Sarayı. Constantine I, emperor 306–337.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "muhammad",
+  "type": "person",
+  "name": "Muhammad",
+  "forms": [
+   "de Mahomet"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The Emirs in green turbans claim descent from him, and supposed relics of his, garments and shirts, were carried in a chest on a camel in the sultan's march. The Prophet of Islam (d. 632).",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "gulnus-sultan",
+  "type": "person",
+  "name": "Sultane Reine",
+  "forms": [
+   "Sultane Reine"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The sultan's consort, not named. A French craftsman showed Galland a jewel for an aigrette made for her, of two large emeralds set with diamonds and rubies, valued at 15,000 to 20,000 livres. Emetullah Rabia Gülnuş Sultan (d. 1715), haseki of Mehmed IV and mother of Mustafa II and Ahmed III.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "chigi-nephew",
+  "type": "person",
+  "name": "Nephew of Cardinal Chigi",
+  "forms": [
+   "Cardinal Chigi",
+   "Gentilhomme Italien"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "An Italian gentleman, since returned to Italy, who with Père Besnier measured the surface current and the counter-current of the Bosphorus, weighed water drawn from the bottom, and climbed Mount Olympus above Bursa. The experiments match those Luigi Ferdinando Marsili made at Constantinople in 1680 and printed at Rome in 1681; Marsili is not known as a Chigi nephew.",
+  "sources": [
+   "Soffientino and Pilson, \"The Bosporus Strait: A Special Place in the History of Oceanography\", <i>Oceanography</i> 18.2 (2005), https://tos.org/oceanography/article/the-bosporus-strait-a-special-place-in-the-history-ofoceanography",
+   "https://en.wikipedia.org/wiki/Luigi_Ferdinando_Marsili"
+  ],
+  "checked": true
+ }
+]

@@ -1,0 +1,16 @@
+[
+ {
+  "first": "Chomber",
+  "second": "Chember",
+  "correct": "Chember",
+  "verdict": "second",
+  "note": "the vowel is an ink-filled e like the second e of the word"
+ },
+ {
+  "first": "Bababouroun",
+  "second": "Baba bouroun",
+  "correct": "Baba bouroun",
+  "verdict": "second",
+  "note": "two words"
+ }
+]

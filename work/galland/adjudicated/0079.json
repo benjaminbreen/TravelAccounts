@@ -1,0 +1,16 @@
+[
+ {
+  "first": "ie",
+  "second": "je",
+  "correct": "je",
+  "verdict": "second",
+  "note": "Interlinear revision; j with a descender."
+ },
+ {
+  "first": "parmi",
+  "second": "pour",
+  "correct": "pour",
+  "verdict": "second",
+  "note": "p-o-u-r, no m or dotted i."
+ }
+]

@@ -1,0 +1,27 @@
+[
+  {
+    "first": "reflechie",
+    "second": "refleschie",
+    "correct": "refleschie",
+    "verdict": "second"
+  },
+  {
+    "first": "reflechie",
+    "second": "refleschie",
+    "correct": "refleschie",
+    "verdict": "second"
+  },
+  {
+    "first": "esta",
+    "second": "estant",
+    "correct": "esta[blot]",
+    "verdict": "equivalent",
+    "note": "The same word; a blot covers its last letters, which the first reading marks and the second supplies."
+  },
+  {
+    "first": "reflechie",
+    "second": "refleschie",
+    "correct": "refleschie",
+    "verdict": "second"
+  }
+]

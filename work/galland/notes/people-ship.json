@@ -1,0 +1,830 @@
+[
+ {
+  "id": "hardi",
+  "type": "ship",
+  "name": "Le Hardi",
+  "forms": [
+   "le Hardi",
+   "vaisseau du Roy",
+   "Vaisseau du Roy"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "King's ship of forty to fifty guns, commanded by the Marquis de La Porte, which carried Guilleragues from Toulon to Constantinople and escorted the convoy in which Galland sailed. On her return in 1680 she brought Nointel past Milo and took off Turkish slaves. Perhaps the fifth-rate renamed Hardi in 1678, which a list of Louis XIV's ships gives 34 guns.",
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Liste_des_vaisseaux_de_Louis_XIV"
+  ],
+  "checked": false,
+  "leaves": [
+   [
+    6,
+    187
+   ]
+  ]
+ },
+ {
+  "id": "jesuits",
+  "type": "people",
+  "name": "Jesuits",
+  "forms": [
+   "Jesuites",
+   "Jesuite",
+   "Jésuites",
+   "Jésuite"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Two fathers, one of them Father Nau, and a brother sail in the flute with Galland. The order has thirteen members and the most richly decorated church at Malta, a house of ten islanders with three or four congregations at Chio, and fathers at Smyrna who supply Galland with quinquina. The Society of Jesus.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "knights-of-malta",
+  "type": "people",
+  "name": "Knights of Malta",
+  "forms": [
+   "Cheualiers",
+   "Cheualier de Malte",
+   "chevaliers"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Knights travel to Malta under the escort of the King's ship, one commands Pantelleria for Spain, and the grand crosses and knights attend Guilleragues. They regret the Inquisitor's power and complain of the long reign of the Grand Master. The Order of St John, then under Nicolas Cotoner, Grand Master from 1663 to April 1680.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Nicolas_Cotoner"
+  ],
+  "checked": true
+ },
+ {
+  "id": "sards",
+  "type": "people",
+  "name": "Sards",
+  "forms": [
+   "Sarde"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Galland says the Sard language is peculiar to the island and nearer to Latin than Italian is, and that Sard horses are esteemed. The people of Sardinia.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "maltese",
+  "type": "people",
+  "name": "Maltese",
+  "forms": [
+   "Maltois"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "They call Pantelleria Cosra and gather cumin seed there for trade. Galland says the common people speak a language close to Arabic, though Greek was once spoken on the island; he first wrote \"the language of the Moors\". He visits a Maltese physician's cabinet, and names a Maltese renegade captain.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "saracens",
+  "type": "people",
+  "name": "Saracens",
+  "forms": [
+   "Sarazins"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Named in a struck passage on the islands between Africa and Sicily, which they held when they were masters of Sicily. The Arabs of North Africa, who ruled Sicily, Malta and Pantelleria from the ninth to the eleventh century.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "turks",
+  "type": "people",
+  "name": "Turks",
+  "forms": [
+   "Turcs",
+   "Turc",
+   "Turque"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The ruling nation of the islands and coasts on Galland's route: garrisons and officers at la Canée, Chio and Mytilene, merchants, passengers and sailors, slaves at Malta and Milo. He describes their customs, their treatment of the Greeks and their neglect of harbours and buildings. Ottoman Muslims generally, whatever their origin.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "spaniards",
+  "type": "people",
+  "name": "Spaniards",
+  "forms": [
+   "Espagnols"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Knights of the Spanish nation at Malta, who with the Italians and others pay their respects to Guilleragues.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "italians",
+  "type": "people",
+  "name": "Italians",
+  "forms": [
+   "Italiens"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Knights of the Italian langue at Malta. Galland notes that only the French and the Italians call Kimolos l'Argentiere.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "greeks",
+  "type": "people",
+  "name": "Greeks",
+  "forms": [
+   "Grecs",
+   "grecs",
+   "Grecque",
+   "Grecques",
+   "grecque",
+   "rit Grec",
+   "Grec vulgaire"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The Orthodox islanders and townspeople among whom Galland travels. He records their names for places, plants and shellfish, their dances, funerals, fasts and calendar, the ignorance he finds in clergy and people, and their dealings with Turks, Latins and corsairs. He argues at length that the Greek church agrees with Rome on the Eucharist.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "venetians",
+  "type": "people",
+  "name": "Venetians",
+  "forms": [
+   "Venitiens",
+   "Venitien",
+   "venitien",
+   "nitiens"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "They hold Cephalonia, Zante, Thiaki, Cerigo, Tino and the forts of la Sude, Spina longa and the Garbuges off Candie. Galland blames them for giving up fugitive slaves to the Turks at la Canée and Constantinople and for stripping the Cretan monasteries of manuscripts. Venice had lost Crete itself to the Ottomans in 1669.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "romans",
+  "type": "people",
+  "name": "Romans",
+  "forms": [
+   "Romains"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The ancient Romans: they ruined Samé in Cephalonia, built amphitheatres and the costly fish-channels called Euripi, used vitex for basket-work, and ruled Phocaea.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "cephallenians",
+  "type": "people",
+  "name": "Kephallenes",
+  "forms": [
+   "Kephallenes",
+   "Kephallines"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Ancient name of the people of Cephalonia. Strabo held that in Homer's time only the people bore this name and the island was called Samos; Galland disagrees and thinks the island's name was left out of the poems for the metre. Homer's Kephallenes are the subjects of Odysseus.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "latins",
+  "type": "people",
+  "name": "Latins",
+  "forms": [
+   "Latins",
+   "latins",
+   "Eglise Latine",
+   "Euesque Latin",
+   "Prestre Latin",
+   "latin de Chio"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Christians of the Roman rite in the Greek islands: a few at Cephalonia, Milo and the Argentiere, nearly all the people of Syra, and a large community at Chio with five churches. Galland describes their bishops, processions and relations with the Greeks. Most descend from Genoese and Venetian settlers.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "schiavoni",
+  "type": "people",
+  "name": "Esclavons",
+  "forms": [
+   "Esclauons"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Five companies of them garrison Argostoli and the two fortresses of Cephalonia for Venice, under the Governator delle armi. The Schiavoni or Oltremarini, Venice's overseas infantry, recruited mainly in Dalmatia.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Oltremarini"
+  ],
+  "checked": true
+ },
+ {
+  "id": "dominicans",
+  "type": "people",
+  "name": "Dominicans",
+  "forms": [
+   "Dominicains",
+   "Dominicain",
+   "Jacobins",
+   "Jacobin"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "They have a convent at Argostoli with a single religious, where the Latin bishop of Cephalonia, a Dominican, resides, and the second Latin church of Chio with eight or ten religious, all islanders. Galland first wrote Jacobins, the French name for the order.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "franciscans",
+  "type": "people",
+  "name": "Cordeliers",
+  "forms": [
+   "Cordeliers",
+   "cordeliers",
+   "Recollets",
+   "Soccolants"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "They have a convent of two or three religious at Argostoli, where Galland first wrote Recollets, and the third Latin church of Chio with seven or eight, whom he also calls Soccolants. Franciscans; Cordeliers is the French name, and Soccolanti (Zoccolanti) the Italian name for the Observant branch.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "tipaldi",
+  "type": "people",
+  "name": "Thibaldi",
+  "forms": [
+   "Thibaldi"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "One of three factions of Cephalonia, named after its chiefs. A fountain at Lixouri marks the boundary between them and those of the Seta, which neither side dares pass. Probably the Tipaldi (Typaldos), a noble family of Lixouri.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "seta",
+  "type": "people",
+  "name": "Seta",
+  "forms": [
+   "ceux de la Seta",
+   "la Seta"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "One of three factions of Cephalonia, divided from the Thibaldi by a fountain at Lixouri. Not identified.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "metaxas",
+  "type": "people",
+  "name": "Metaxas",
+  "forms": [
+   "Metaxas"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The most powerful of three factions of Cephalonia, which once took the field with artillery to besiege the fortress. Its chief, one of the richest men of the island, has a son banished and living at Toulon, who killed the Vaivode of Clarence. The Metaxas are a noble family of Cephalonia.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "english",
+  "type": "people",
+  "name": "English",
+  "forms": [
+   "Anglois"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "They buy the currants of Cephalonia and Zante and keep a consul there. Galland sails from Milo to Smyrna in an English merchantman. They are at war with Algiers and at peace with Tunis and Tripoli. At Constantinople the Grand Vizier extorts money for the return of their capitulations from the ambassador, Sir John Finch.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "maniots",
+  "type": "people",
+  "name": "Maniotes",
+  "forms": [
+   "Maniotes"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Galland sees their coast, high and barren rock as far as Cape Matapan, from the sea. The people of the Mani peninsula in the southern Peloponnese, known in this period for independence and piracy.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Maniots"
+  ],
+  "checked": true
+ },
+ {
+  "id": "capuchins",
+  "type": "people",
+  "name": "Capuchins",
+  "forms": [
+   "Capucins",
+   "Capucin"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "French Capuchin missions in the Archipelago: a small convent at Milo built by the Christian privateers during the war of Candia, a house at Syra, a chaplain to the consul at la Canée, and the convent at Chio where Galland lodges and Father Basile of Noyon is superior. He meets four more bound for the mission of Greece.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "corsairs",
+  "type": "people",
+  "name": "Corsairs",
+  "forms": [
+   "Corsaires",
+   "corsaires",
+   "Corsaire",
+   "Armateurs",
+   "Armateur",
+   "armateur"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Galland uses Armateurs for the Christian privateers of the Archipelago, who winter at Milo and the Argentiere and sell prizes to French merchants; their chief Crevilier was blown up with his ship at Stampalia. Corsaires also covers the ships of Tripoli, Tunis and Algiers. Hugues Creveliers died off Astypalaia on 24–25 September 1679.",
+  "sources": [
+   "G. Koutzakiotis, \"Occasioned by the death of Creveliers off Astypalaia\" (2023), abstract, https://helios.eie.gr/helios/handle/10442/18865"
+  ],
+  "checked": true
+ },
+ {
+  "id": "phoenicians",
+  "type": "people",
+  "name": "Phoenicians",
+  "forms": [
+   "Pheniciens"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Galland cites Stephanus of Byzantium for a Phoenician colony from Byblus as the first settlers of Milo, and thinks them likely settlers of Cerigo since they were the first navigators.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "french",
+  "type": "people",
+  "name": "French",
+  "forms": [
+   "François",
+   "Françoise",
+   "françois",
+   "Francois",
+   "francois",
+   "Francoise"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The French nation in the Levant: knights at Malta, consuls and merchants at Milo, la Canée, Chio, Smyrna and Constantinople, Capuchin missionaries, and officers in Venetian service. France was at war with Tripoli and at peace with Tunis, and Galland hides from the corsairs as a Frenchman.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "genoese",
+  "type": "people",
+  "name": "Genoese",
+  "forms": [
+   "Genois"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The islanders of the Argentiere tell of a powerful Genoese who worked the silver mine there and built the tower and village. Galland also notes that the Latins of Chio descend from Genoese, who turned the name Chio into Scio. Genoa held Chios from 1346 to 1566.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Maona_of_Chios_and_Phocaea"
+  ],
+  "checked": true
+ },
+ {
+  "id": "ottomans",
+  "type": "people",
+  "name": "Ottomans",
+  "forms": [
+   "Ottomans"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Their power was long balanced against that of the Venetians at Candie. The Ottoman dynasty and empire; elsewhere Galland says Turcs.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "portuguese",
+  "type": "people",
+  "name": "Portuguese",
+  "forms": [
+   "Portugais",
+   "portugais"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The Pacha of Candie, the famous Scheitan, is a Portuguese renegade who distinguished himself at the siege.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "janissaries",
+  "type": "people",
+  "name": "Janissaries",
+  "forms": [
+   "Janissaires",
+   "Janissaire"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The garrison of la Canée, under a chief wrongly called Janissaire Aga, since that title belongs to the commander at the Porte and the one at Cairo. At Constantinople they line the Sultan's route and march out with their officers. The Ottoman standing infantry (Turkish yeniçeri).",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "franks",
+  "type": "people",
+  "name": "Franks",
+  "forms": [
+   "Francs",
+   "francs",
+   "Frangs"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Western Europeans in the Levant, as Greeks and Turks called them. They are forbidden to enter the castle of Chio and share the town with the Greeks. Galland cites their names for Foggia and Metelin and a Greek tract against the Franks or Latins.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "jews",
+  "type": "people",
+  "name": "Jews",
+  "forms": [
+   "Juifs",
+   "Juifues",
+   "Juif"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Communities at la Canée, in the castle of Chio (about five hundred), at Foggia and Gallipoli, and passengers on the boat from Smyrna. Galland says there are almost none at Metelin or Athens because the people are too sharp for them. Two at la Canée collect medals for Venetians. The Sultan's physician is a renegade Jew.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "armenians",
+  "type": "people",
+  "name": "Armenians",
+  "forms": [
+   "Armeniens"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Among the inhabitants of la Canée and Gallipoli. Galland saw none at Mytilene.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "provencals",
+  "type": "people",
+  "name": "Provençals",
+  "forms": [
+   "prouençaux",
+   "Prouençaux"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Galland gives their names for a sow-thistle, coste conighiere, and for limpets, alapedes. Provençal sailors manned much of the French shipping in the Levant.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "lacedaemonians",
+  "type": "people",
+  "name": "Lacedaemonians",
+  "forms": [
+   "Lacedemoniens"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Cerigo was almost always subject to them, because it lies off their coast. The Spartans.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "athenians",
+  "type": "people",
+  "name": "Athenians",
+  "forms": [
+   "Atheniens",
+   "atheniens",
+   "Athéniens"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "They took Cerigo when they gained the upper hand over the Lacedaemonians. Two Athenians led the founders of Phocaea. A proverb current at Lesbos couples them with the Mytilenians for bad faith.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "maronites",
+  "type": "people",
+  "name": "Maronites",
+  "forms": [
+   "Maronite"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "A Maronite passenger in the English ship is threatened with the stick by the Tunis captain to make him say whether Venetians or Frenchmen are aboard. The Maronites are Eastern Catholics of Mount Lebanon.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "albanians",
+  "type": "people",
+  "name": "Albanians",
+  "forms": [
+   "Albanois"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Among the passengers in the caique from Chio to Smyrna.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "giustiniani",
+  "type": "people",
+  "name": "Giustiniani",
+  "forms": [
+   "Justiniani",
+   "Iustiniani"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The family that governed Chio: their palaces stood in the castle, trade flourished under them, and they kept the harbour from silting. They failed to send the tribute for two or three years. Galland cites a history by one of them. The Genoese company of the Giustiniani held Chios from 1346 until the Ottoman seizure of 1566.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Maona_of_Chios_and_Phocaea"
+  ],
+  "checked": true
+ },
+ {
+  "id": "protestants",
+  "type": "people",
+  "name": "Protestants",
+  "forms": [
+   "Religion prétendüe réformée",
+   "pretendüe reformée"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "\"Those of the so-called reformed religion\", the French Calvinists. Galland sets a Greek profession of faith against them in the dispute over whether the Greek church holds the Roman doctrine of the Eucharist, and answers their claim that such witnesses are latinised Greeks. The dispute is that of Arnauld and Nicole with Jean Claude.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "karaburun-people",
+  "type": "people",
+  "name": "Karabourniotes",
+  "forms": [
+   "bourniotes",
+   "bourniote"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Men of Kara bouroun, where Galland is told the Turks drink wine and murders go unpunished. Their chief boards his boat at Nerdeban, drinks the wine and threatens to carry off the young Greek travelling with him. Karaburun is the peninsula north of Çeşme, facing Chios.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Karaburun"
+  ],
+  "checked": true
+ },
+ {
+  "id": "medes",
+  "type": "people",
+  "name": "Medes",
+  "forms": [
+   "Medes"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The army of the Medes under Harpagus burnt the temple of Minerva at Phocaea. Harpagus was the general of Cyrus who took the Ionian cities about 545 BC.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "phocaeans",
+  "type": "people",
+  "name": "Phocaeans",
+  "forms": [
+   "Phocæens"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The people of Phocaea, who left their city when it was attacked, landed in Corsica, fought the Carthaginians, and of whom a part founded Marseille. The story is from Herodotus.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "carthaginians",
+  "type": "people",
+  "name": "Carthaginians",
+  "forms": [
+   "Carthaginois"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Fought the Phocaeans who had settled in Corsica. The sea battle off Alalia, about 540 BC.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "persians",
+  "type": "people",
+  "name": "Persians",
+  "forms": [
+   "Persans"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The harm they did to Phocaea led its people to swear not to return. The Persians of Cyrus, whom Galland also calls Medes.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "mytilenians",
+  "type": "people",
+  "name": "Mytilenians",
+  "forms": [
+   "Mityleniens"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The people of Mytilene. Their neighbours' proverb couples them with the Athenians for bad faith. The ancient Mytilenians honoured their fellow citizen Potamon with an inscribed marble seat.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "aeolians",
+  "type": "people",
+  "name": "Aeolians",
+  "forms": [
+   "Æoliens"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Lesbos was their chief seat after they crossed from the mainland. Galland explains the form τῶ for τοῦ in an inscription at Mytilene as their dialect. The Aeolic Greeks of Lesbos and the coast opposite.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "christians",
+  "type": "people",
+  "name": "Christians",
+  "forms": [
+   "Chrestiens",
+   "chrestiens",
+   "chrestiennes"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Galland notes that the Turks cover all Christian nations with the word Ghiaour, infidel, and that Christians themselves use it in speaking with Turks. He also calls the privateers of the Archipelago Armateurs chrestiens.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "dutch",
+  "type": "people",
+  "name": "Dutch",
+  "forms": [
+   "Hollandois"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Dutch merchants at Smyrna, one of whom owns marble statues and inscriptions; Le Duc is their physician. At Constantinople the Vizier makes them renew their capitulations for the fees, and refuses their Bairam presents because they were offered before the French ambassador's.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "tartars",
+  "type": "people",
+  "name": "Tartars",
+  "forms": [
+   "Tartares"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Followers of the Tartar prince who lives at the Porte as a kind of hostage. They ride in the Sultan's procession wearing the calpak, though Muslims. Crimean Tatars; the Ottomans kept princes of the Giray house at hand.",
+  "sources": [],
+  "checked": false
+ }
+]

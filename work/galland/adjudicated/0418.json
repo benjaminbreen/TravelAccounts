@@ -1,0 +1,37 @@
+[
+ {
+  "first": "Eresso",
+  "second": "Erisso",
+  "correct": "Erisso",
+  "verdict": "second",
+  "note": "i, not e, after r"
+ },
+ {
+  "first": "an=",
+  "second": "an",
+  "correct": "an-",
+  "verdict": "second",
+  "note": "single stroke"
+ },
+ {
+  "first": "changeast",
+  "second": "changea",
+  "correct": "changeast",
+  "verdict": "first",
+  "note": "s and t stand before the struck \"à\""
+ },
+ {
+  "first": "en=",
+  "second": "en",
+  "correct": "en-",
+  "verdict": "second",
+  "note": "single stroke"
+ },
+ {
+  "first": "",
+  "second": "de celuici",
+  "correct": "Du lieu[?]",
+  "verdict": "neither",
+  "note": "a large D, then about five letters with one tall l and a dotted i; too short for \"de celuici\""
+ }
+]

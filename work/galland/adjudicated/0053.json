@@ -1,0 +1,16 @@
+[
+  {
+    "first": "Venise auquel",
+    "second": "Venize au quel",
+    "correct": "Venize, au quel",
+    "verdict": "second",
+    "note": "The fourth consonant is a z, as in 'quinze'; 'au quel' is written as two words."
+  },
+  {
+    "first": "iusqu",
+    "second": "jusqu",
+    "correct": "jusqu",
+    "verdict": "second",
+    "note": "Later hand; the initial descends below the line."
+  }
+]

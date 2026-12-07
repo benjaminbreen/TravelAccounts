@@ -1,0 +1,90 @@
+[
+ {
+  "first": "cannonier hesita longtemps a",
+  "second": "cannonnier differa long tems",
+  "correct": "cannonnier differa longtems,",
+  "verdict": "second",
+  "note": "'longtems' is written as one word; no 'a' after it."
+ },
+ {
+  "first": "vn",
+  "second": "un",
+  "correct": "vn",
+  "verdict": "first",
+  "note": "Not decisive; old form kept."
+ },
+ {
+  "first": "estant",
+  "second": "il eust esté enfin",
+  "correct": "il eust esté enfin",
+  "verdict": "second"
+ },
+ {
+  "first": "vn",
+  "second": "un",
+  "correct": "vn",
+  "verdict": "first",
+  "note": "Not decisive; old form kept."
+ },
+ {
+  "first": "fist",
+  "second": "fit",
+  "correct": "fist",
+  "verdict": "first"
+ },
+ {
+  "first": "vn",
+  "second": "un",
+  "correct": "vn",
+  "verdict": "first",
+  "note": "Not decisive; old form kept."
+ },
+ {
+  "first": "vn",
+  "second": "un",
+  "correct": "vn",
+  "verdict": "first",
+  "note": "Not decisive; old form kept."
+ },
+ {
+  "first": "vne couverture",
+  "second": "une couuerture",
+  "correct": "vne couuerture",
+  "verdict": "neither"
+ },
+ {
+  "first": "vn",
+  "second": "un",
+  "correct": "vn",
+  "verdict": "first",
+  "note": "Not decisive; old form kept."
+ },
+ {
+  "first": "vn",
+  "second": "un",
+  "correct": "vn",
+  "verdict": "first",
+  "note": "Not decisive; old form kept."
+ },
+ {
+  "first": "Vn",
+  "second": "un",
+  "correct": "un",
+  "verdict": "second",
+  "note": "This line is in the hand of the slip leaves 0063-0064, which writes u and v in the modern way."
+ },
+ {
+  "first": "estant trouué",
+  "second": "Etant trouvé",
+  "correct": "Etant trouvé",
+  "verdict": "second",
+  "note": "Same later hand."
+ },
+ {
+  "first": "vn",
+  "second": "un",
+  "correct": "un",
+  "verdict": "second",
+  "note": "Same later hand."
+ }
+]

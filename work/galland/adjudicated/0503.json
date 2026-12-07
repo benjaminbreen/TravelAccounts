@@ -1,0 +1,16 @@
+[
+  {
+    "first": "Ils",
+    "second": "Il",
+    "correct": "Ils",
+    "verdict": "first",
+    "note": "A small s before 'ne'."
+  },
+  {
+    "first": "Louriers",
+    "second": "leuriers",
+    "correct": "leuriers",
+    "verdict": "second",
+    "note": "Small initial l; the second letter is the looped e."
+  }
+]

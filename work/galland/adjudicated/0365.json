@@ -1,0 +1,16 @@
+[
+  {
+    "first": "l extremité a",
+    "second": "",
+    "correct": "_a l'extremité_",
+    "verdict": "neither",
+    "note": "The line runs under a l'extremité, beginning under the a; it is an underline marking deletion, not a strike."
+  },
+  {
+    "first": "cette",
+    "second": "ceste",
+    "correct": "ceste",
+    "verdict": "second",
+    "note": "Long s and t ligature."
+  }
+]

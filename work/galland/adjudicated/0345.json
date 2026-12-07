@@ -1,0 +1,22 @@
+[
+  {
+    "first": "ieune",
+    "second": "jeune",
+    "correct": "jeune",
+    "verdict": "second",
+    "note": "Initial descends below the line."
+  },
+  {
+    "first": "iamais",
+    "second": "jamais",
+    "correct": "jamais",
+    "verdict": "second",
+    "note": "Initial descends below the line."
+  },
+  {
+    "first": "phyosionomie",
+    "second": "physionomie",
+    "correct": "physionomie",
+    "verdict": "second"
+  }
+]

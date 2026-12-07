@@ -1,0 +1,16 @@
+[
+ {
+  "first": "adroit enseveli",
+  "second": "a demi enseueli",
+  "correct": "a demi enseveli",
+  "verdict": "neither",
+  "note": "'a demi' (a, d, e, m, dotted i); 'enseveli' with a pointed v in the small hand"
+ },
+ {
+  "first": "servoit",
+  "second": "seruoit",
+  "correct": "servoit",
+  "verdict": "first",
+  "note": "pointed v in the small hand"
+ }
+]

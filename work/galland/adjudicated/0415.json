@@ -1,0 +1,16 @@
+[
+ {
+  "first": "Constinople",
+  "second": "Cons tinople",
+  "correct": "Constinople",
+  "verdict": "first",
+  "note": "written as one word"
+ },
+ {
+  "first": "ceste",
+  "second": "cette",
+  "correct": "ceste",
+  "verdict": "first",
+  "note": "long s and t"
+ }
+]

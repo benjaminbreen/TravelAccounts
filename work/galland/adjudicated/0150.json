@@ -1,0 +1,16 @@
+[
+ {
+  "first": "manquent",
+  "second": "manque",
+  "correct": "manque~~[illegible]~~",
+  "verdict": "neither",
+  "note": "'manque' is followed by a blot that covers the ending; the letters under it cannot be read."
+ },
+ {
+  "first": "introduitte",
+  "second": "introduite",
+  "correct": "introduite",
+  "verdict": "second",
+  "note": "One t."
+ }
+]

@@ -1,0 +1,15 @@
+[
+ {
+  "first": "Il",
+  "second": "Et",
+  "correct": "Il",
+  "verdict": "first"
+ },
+ {
+  "first": "Trenuti",
+  "second": "Tremiti",
+  "correct": "Trenuti[?]",
+  "verdict": "first",
+  "note": "four minims between e and t with an arc over the last two, read nu; \"Tremiti\" cannot be excluded"
+ }
+]

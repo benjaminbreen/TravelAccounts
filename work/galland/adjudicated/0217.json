@@ -1,0 +1,23 @@
+[
+ {
+  "first": "[On",
+  "second": "On",
+  "correct": "On",
+  "verdict": "second",
+  "note": "the bracket before 'On' is an editor's deletion mark, described in uncertain; square brackets are kept for editorial matter"
+ },
+ {
+  "first": "vaißeaux",
+  "second": "vaisseaux",
+  "correct": "vaisseaux",
+  "verdict": "second",
+  "note": "long s + s"
+ },
+ {
+  "first": "Vaißeau",
+  "second": "Vaisseau",
+  "correct": "Vaisseau",
+  "verdict": "second",
+  "note": "long s + s"
+ }
+]

@@ -1,0 +1,30 @@
+[
+  {
+    "first": "Jean",
+    "second": "Iean",
+    "correct": "Iean",
+    "verdict": "second",
+    "note": "The capital stands on the line."
+  },
+  {
+    "first": "auoit enuoyé",
+    "second": "avoit envoyé",
+    "correct": "avoit envoyé",
+    "verdict": "second",
+    "note": "Later hand; v in both words."
+  },
+  {
+    "first": "trouuer et",
+    "second": "trouver",
+    "correct": "trouver",
+    "verdict": "second",
+    "note": "'trouv er' written with a gap; no separate 'et'."
+  },
+  {
+    "first": "auoit",
+    "second": "avoit",
+    "correct": "avoit",
+    "verdict": "second",
+    "note": "Later hand."
+  }
+]

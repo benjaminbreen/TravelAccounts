@@ -1,0 +1,28 @@
+[
+  {
+    "first": "boettes",
+    "second": "boüettes",
+    "correct": "bouettes",
+    "verdict": "neither",
+    "note": "A letter stands between o and e; no diaeresis is visible."
+  },
+  {
+    "first": "vne",
+    "second": "vn",
+    "correct": "vne",
+    "verdict": "first",
+    "note": "An e follows 'vn' before 'ouurier'; a slip of the pen."
+  },
+  {
+    "first": "emerandes",
+    "second": "emeraudes",
+    "correct": "emeraudes",
+    "verdict": "second"
+  },
+  {
+    "first": "disposé",
+    "second": "disposés",
+    "correct": "disposés",
+    "verdict": "second"
+  }
+]

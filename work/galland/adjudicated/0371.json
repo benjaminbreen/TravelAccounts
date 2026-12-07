@@ -1,0 +1,51 @@
+[
+  {
+    "first": "",
+    "second": "en rond",
+    "correct": "en rond sur les gerbes",
+    "verdict": "second",
+    "note": "Only dessus is struck; en rond stands once on the line and the insertion is written above \"rond, de\"."
+  },
+  {
+    "first": "en rond",
+    "second": "",
+    "correct": "en rond sur les gerbes",
+    "verdict": "second",
+    "note": "Same placement as the previous record."
+  },
+  {
+    "first": "chacun",
+    "second": "cheuaux",
+    "correct": "cheuaux[?]",
+    "verdict": "second",
+    "note": "Small word above plus with a reference sign; begins ch and ends aux."
+  },
+  {
+    "first": "",
+    "second": "pres",
+    "correct": "pres",
+    "verdict": "second",
+    "note": "Written in the right margin with a sign, replacing struck voisins."
+  },
+  {
+    "first": "",
+    "second": "tenoit",
+    "correct": "tenoit vn fouet asses long",
+    "verdict": "second",
+    "note": "tenoit stands in the right margin with no sign; it replaces the struck \"par le licol auec\" and is placed after it."
+  },
+  {
+    "first": "tenoit",
+    "second": "",
+    "correct": "tenoit vn fouet asses long",
+    "verdict": "second",
+    "note": "Same placement as the previous record."
+  },
+  {
+    "first": "cens",
+    "second": "cent",
+    "correct": "cent",
+    "verdict": "second",
+    "note": "Final t with a long stroke, as in cent on the next page."
+  }
+]

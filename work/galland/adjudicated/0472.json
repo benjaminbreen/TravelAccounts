@@ -1,0 +1,16 @@
+[
+  {
+    "first": "",
+    "second": "et",
+    "correct": "et",
+    "verdict": "second",
+    "note": "'et' with a point is written above, between 'Europe,' and 'aiant'"
+  },
+  {
+    "first": "cette",
+    "second": "ceste",
+    "correct": "ceste",
+    "verdict": "second",
+    "note": "long s before the t"
+  }
+]

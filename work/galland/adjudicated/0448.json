@@ -1,0 +1,23 @@
+[
+ {
+  "first": "me",
+  "second": "mes",
+  "correct": "mes",
+  "verdict": "second",
+  "note": "small final s before the comma"
+ },
+ {
+  "first": "Bababouroun",
+  "second": "Baba bouroun",
+  "correct": "Baba bouroun",
+  "verdict": "second",
+  "note": "written as two words"
+ },
+ {
+  "first": "fois",
+  "second": "ois",
+  "correct": "ois",
+  "verdict": "second",
+  "note": "no f visible; space left where it should stand"
+ }
+]

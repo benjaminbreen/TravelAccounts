@@ -1,0 +1,23 @@
+[
+ {
+  "first": "lui",
+  "second": "luy",
+  "correct": "lui",
+  "verdict": "first",
+  "note": "three minims, no descender"
+ },
+ {
+  "first": "à",
+  "second": "trop",
+  "correct": "trop",
+  "verdict": "second",
+  "note": "the line over \"trop\" is the t crossbar as in \"estoit\"; a small blotted mark after it at the line end is not read"
+ },
+ {
+  "first": "",
+  "second": "Saint",
+  "correct": "Saint",
+  "verdict": "second",
+  "note": "only \"et\" is struck; the line after \"Saint\" is the t stroke running to the margin"
+ }
+]

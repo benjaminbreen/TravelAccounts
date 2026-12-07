@@ -1,0 +1,30 @@
+[
+  {
+    "first": "le deffend",
+    "second": "se defend",
+    "correct": "se deffend",
+    "verdict": "neither",
+    "note": "First letter is a long s; the middle has two tall f strokes."
+  },
+  {
+    "first": "paruenir",
+    "second": "parvenir",
+    "correct": "parvenir",
+    "verdict": "second",
+    "note": "Later hand; pointed v."
+  },
+  {
+    "first": "insulaires",
+    "second": "",
+    "correct": "~~insulaires~~",
+    "verdict": "second",
+    "note": "The interlinear 'insulaires' is struck through with a heavy line; 'les' before it is not."
+  },
+  {
+    "first": "Cyclamine",
+    "second": "Cyclami",
+    "correct": "Cyclami~~ne~~^en^",
+    "verdict": "second",
+    "note": "A stroke runs through the final 'ne', with 'en' above."
+  }
+]

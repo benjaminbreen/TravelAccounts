@@ -1,0 +1,43 @@
+[
+ {
+  "first": "e",
+  "second": "",
+  "correct": "e",
+  "verdict": "equivalent",
+  "note": "The strike over \"par l'anse\" stops short of the final e; the whole word is cancelled."
+ },
+ {
+  "first": "qu vne",
+  "second": "une",
+  "correct": "qu'une",
+  "verdict": "neither",
+  "note": "Written qu'une with u; the strike over the interlinear line does not clearly reach it."
+ },
+ {
+  "first": "n observent",
+  "second": "nobser= vent",
+  "correct": "nobser= vent",
+  "verdict": "equivalent",
+  "note": "Line division in the marginal passage."
+ },
+ {
+  "first": "bienseance",
+  "second": "bien= seance loger si estroitement",
+  "correct": "bienseance",
+  "verdict": "first",
+  "note": "\"loger si estroitement,\" has a line through it and is struck."
+ },
+ {
+  "first": "sont couchés",
+  "second": "couchès",
+  "correct": "sont couchès",
+  "verdict": "first",
+  "note": "The bar at sont is a pen stroke joining the words, not a strike."
+ },
+ {
+  "first": "a leur",
+  "second": "aux",
+  "correct": "aux",
+  "verdict": "second"
+ }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "first": "Ianissaire",
+    "second": "Janissaire",
+    "correct": "Ianissaire",
+    "verdict": "first",
+    "note": "The capital stands on the line and does not descend."
+  },
+  {
+    "first": "semblable",
+    "second": "semblables",
+    "correct": "semblable",
+    "verdict": "first",
+    "note": "Only a comma-like stroke after the e."
+  },
+  {
+    "first": "",
+    "second": "toute mée",
+    "correct": "toute ~~parse~~- / mée",
+    "verdict": "second",
+    "note": "Only 'parse' is struck; 'toute' has its t-bars and 'mée' is untouched."
+  },
+  {
+    "first": "derrierre",
+    "second": "derriere",
+    "correct": "derrierre",
+    "verdict": "first"
+  }
+]

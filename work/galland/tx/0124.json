@@ -1,0 +1,22 @@
+{
+ "leaf": 124,
+ "kind": "journal",
+ "running_head": "116",
+ "entries": [
+  {
+   "continued": true,
+   "date_ms": "",
+   "date_iso": null,
+   "place_ms": "",
+   "margin": "",
+   "text": "grande authorité a la Canée, ~~ayant~~ ^a cause^ des officiers ^qui sont au dessus de luy qui d'ailleurs font tres peu de cas de ses jugemens; comme a l'occasion de cette femme accusée de magie et qui fut comme j'ay dit plus haut condamnée quoy qu'il eut refusé de souscrire a son jugement^\n~~Lettes[?]~~ ^~~[illegible]~~^ ~~au dessus de luy~~ ^~~et~~^ ~~qui luy font vn grand~~\n~~Ombrage par le peu d'estime qu'ils font de~~\n~~ses iugemens. Car quoy qu'au suiet de la~~ ^~~Il auoit refusé de souscrire a la mort de la femme accusée de Magie~~^\n~~femme accusée de Magie, il eut refusé~~\n~~de souscrire a sa mort, Neanmoins le~~ ^~~mais~~^\n~~Bacha ne laissa point~~ ^~~pas~~^ ~~de passer outre~~, ~~et~~\n~~de proceder a l'execution~~.\n^outre les puissances^ ~~Aprés ces puissances~~, il y a vn Aga qui\ncommande au petit fort de l'entrée du port\nvn chef des Canonniers, et vn autre de\nceux qui sont emploiés dans ~~les viures~~ ^l'artillerie et ^les^ munitions^\nqu'on appelle, Gebegis.\n~~Et~~ Quoy que la ~~ville~~ ^Canée^ soit habitée ^par^ des Turcs,\ndes Grecs, des Juifs et ~~d'~~ ^des^ Armeniens, ~~Neanmoins~~\nelle n'est ~~point~~ ^pas neanmoins^ trop peuplée, ~~de quoy~~ ^~~on~~ Et^ l'on attri=\nbüe la cause au rauage que la peste y fit\nil y a deux ans. ~~En general autrement~~ ^~~d'ailleurs~~[?]^ l'Isle ~~n'est~~ ^est fort eloignée de l'Etat où elle etoit autrefois: une partie des habitans est perie pendant la guerre; l'autre est allé chercher ailleurs une demeure plus seure et plus libre^\n~~point peuplée~~ ^~~habitée peuplée~~^ ~~comme autrefois, vne bonne~~\n~~partie des habitans qui manquent ont~~ ^~~sont~~^\n^~~qui a duré si longues années~~ ~~pendant plusieurs années~~^\n~~ont perit pendant la guerre, et l'autre qui est~~\n~~la moindre, est allé chercher en d'autres~~\n~~pays vne demeure plus seure, et plus libre~~.",
+   "translation": "great authority at la Canée [Chania], because of the officers who are above him, who besides take very little account of his judgements; as on the occasion of that woman accused of magic, who, as I said above, was condemned although he had refused to sign her sentence.\n\nBesides the authorities there is an Aga who commands the little fort at the entrance of the port, a chief of the gunners, and another over those employed in the artillery and munitions, who are called Gebegis.\n\nAlthough la Canée is inhabited by Turks, Greeks, Jews and Armenians, it is nevertheless not very populous, and the cause is put down to the ravages the plague made there two years ago. The island is very far from the state it was in formerly: part of the inhabitants perished during the war; the rest have gone elsewhere to look for a safer and freer home.",
+   "lat_ms": "",
+   "lon_ms": "",
+   "lat": null,
+   "lon": null
+  }
+ ],
+ "uncertain": "Heavily revised page. The long replacement 'qui sont au dessus de luy ... souscrire a son jugement' stands in the left margin, keyed by a caret after 'officiers'; 'officiers' itself may be an insertion at the line end. The first struck word of line 2 ('Lettes'?) and the word written above it are unclear. The original account of the Pasha overriding the Cadi in the case of the woman accused of magic (lines 2-8) is struck, along with interlinear and right-margin revisions of it. Above 'les viures' (struck) is written 'les ... artillerie et munitions'; 'et munitions' may itself be struck. In the line 'de quoy l'on attri=' the word written above 'de quoy' (read 'on') and another above 'attri' are unclear. 'y fit' appears to be struck or overwritten. The last six lines on the island's depopulation are struck and replaced by a passage in the left margin; the interlinear 'qui a duré si longues années' and 'pendant plusieurs années' are both struck. Galland's 'Gebegis' (Turkish cebeci, armourers) copied as written. Adjudicated: 'outre les puissances'; 'l'artillerie et munitions' with 'les' above; a struck 'on' and 'Et' above 'de quoy'; 'fit' has a line under it and is kept; the word above 'En general' (d'ailleurs?) is struck.",
+ "summary": "Galland notes the Cadi's limited authority at Chania, the officers of the port fort and artillery (the Gebegis), and the town's mixed population of Turks, Greeks, Jews and Armenians, thinned by plague two years earlier, while Crete as a whole was depopulated by the war."
+}

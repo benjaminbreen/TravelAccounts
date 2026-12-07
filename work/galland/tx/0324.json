@@ -1,0 +1,22 @@
+{
+  "leaf": 324,
+  "kind": "journal",
+  "running_head": "109",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "",
+      "date_iso": null,
+      "place_ms": "",
+      "margin": "",
+      "text": "dire pour en infirmer ~~l'auth~~ l'authorité\nque ce soit vne profession de foy de\nGrecs Latinisés, puis qu'on y trouue\nle dogme des Grecs touchant la proces\nsion du Saint Esprit, laquelle n'est\nattribüee seulement qu'a Dieu le Pere\npar ces paroles: Ἓν πνεῦμα ἅγιον\nἐκ θεοῦ τὴν ὕπαρξιν ἔχον, καὶ διὰ\nυἱοῦ πεφηνὸς δηλαδὴ τοῖς ἀνθρώποις\nεἰκὼν τοῦ υἱοῦ. Cela veut dire. Vn\nSaint Esprit qui a son existence de\nDieu, et qui a esté reuelé aux hom\nmes par le fils. L'image du fils. Le\nmesme dogme se trouue aussi dans\nvn Hymne a la loüange du S[ain]t. Esprit\ncomposé par vn moine nommé Jean,\net dans le commentaire, dont ie ne\nconnois point l'autheur, parceque\nle liure n'a point de commencement.\nLa mesme verité de la transsubs\ntantiation est establie dans vn autre",
+      "translation": "say, to weaken its authority, that it is a profession of faith of Latinised Greeks, since one finds in it the dogma of the Greeks concerning the procession of the Holy Spirit, which is attributed only to God the Father, in these words: Ἓν πνεῦμα ἅγιον ἐκ θεοῦ τὴν ὕπαρξιν ἔχον, καὶ διὰ υἱοῦ πεφηνὸς δηλαδὴ τοῖς ἀνθρώποις εἰκὼν τοῦ υἱοῦ [One Holy Spirit, having its existence from God, and manifested, that is, to men through the Son; image of the Son]. That is to say: one Holy Spirit which has its existence from God, and which has been revealed to men by the Son; the image of the Son. The same dogma is also found in a hymn in praise of the Holy Spirit composed by a monk named Jean [John], and in the commentary, whose author I do not know, because the book has no beginning.\n\nThe same truth of transubstantiation is established in another",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "Line 1: a struck word before 'l'authorité', read as 'l'auth' (a false start). Greek written with ligatures and contractions (θεȣ, υἱȣ, τȣ); accents and breathings partly doubtful, especially 'Ἓν', 'πεφηνὸς' (ending could be read -οὶ) and 'εἰκὼν'. 'attribüee', 'loüange' with diaeresis as written.",
+  "summary": "Galland answers the objection that the profession of faith comes from Latinised Greeks by quoting its Greek statement that the Holy Spirit proceeds from God the Father, found also in a hymn by a monk named Jean and its commentary; he begins on another passage on transubstantiation."
+}

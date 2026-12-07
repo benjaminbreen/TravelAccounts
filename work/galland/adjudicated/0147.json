@@ -1,0 +1,21 @@
+[
+ {
+  "first": "petrifiée",
+  "second": "petrifiées",
+  "correct": "petrifiées",
+  "verdict": "second"
+ },
+ {
+  "first": "jusqu",
+  "second": "iusqu",
+  "correct": "iusqu",
+  "verdict": "second"
+ },
+ {
+  "first": "tagnes",
+  "second": "tagne",
+  "correct": "tagnes",
+  "verdict": "first",
+  "note": "A small s follows the e before the comma."
+ }
+]

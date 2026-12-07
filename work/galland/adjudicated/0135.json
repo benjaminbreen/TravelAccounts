@@ -1,0 +1,43 @@
+[
+ {
+  "first": "qui",
+  "second": "",
+  "correct": "",
+  "verdict": "second",
+  "note": "\"qui\" above the struck \"lequel\" has a stroke through it"
+ },
+ {
+  "first": "",
+  "second": "soüillent",
+  "correct": "~~soüillent~~",
+  "verdict": "neither",
+  "note": "struck by a line, with diaeresis"
+ },
+ {
+  "first": "escriture",
+  "second": "ecriture",
+  "correct": "ecriture",
+  "verdict": "second"
+ },
+ {
+  "first": "iuger",
+  "second": "juger",
+  "correct": "juger",
+  "verdict": "second",
+  "note": "later hand, long j"
+ },
+ {
+  "first": "i",
+  "second": "j",
+  "correct": "j",
+  "verdict": "second",
+  "note": "later hand, long j"
+ },
+ {
+  "first": "iuger",
+  "second": "juger",
+  "correct": "juger",
+  "verdict": "second",
+  "note": "later hand, long j"
+ }
+]

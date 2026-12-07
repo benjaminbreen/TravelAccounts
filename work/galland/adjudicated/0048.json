@@ -1,0 +1,22 @@
+[
+ {
+  "first": "deuant le public",
+  "second": "",
+  "correct": "deuant le public",
+  "verdict": "first",
+  "note": "written above the boxed deletion and not itself struck through"
+ },
+ {
+  "first": "",
+  "second": "a",
+  "correct": "a",
+  "verdict": "second",
+  "note": "the strokes end at 'qu''; the a is overwritten heavily and stands"
+ },
+ {
+  "first": "osoient",
+  "second": "oseroient",
+  "correct": "oseroient",
+  "verdict": "second"
+ }
+]

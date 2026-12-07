@@ -1,0 +1,23 @@
+[
+  {
+    "first": "les plus grosses pierres de fondement aux edifices qu ils entreprennent",
+    "second": "",
+    "correct": "les plus grosses pierres de fondement aux\nedifices qu'ils entreprennent.",
+    "verdict": "equivalent",
+    "note": "The two lines are cancelled by two long flat crossing strokes; under the brief such a passage is transcribed without strike marks and described in 'uncertain', as the first reading does."
+  },
+  {
+    "first": "Neau=",
+    "second": "Nean=",
+    "correct": "Neant=",
+    "verdict": "neither",
+    "note": "The word ends in the usual nt ligature before the = sign."
+  },
+  {
+    "first": "occupoi",
+    "second": "occupai",
+    "correct": "occupoi",
+    "verdict": "first",
+    "note": "Two round letters between p and i."
+  }
+]

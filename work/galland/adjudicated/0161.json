@@ -1,0 +1,28 @@
+[
+ {
+  "first": "dont",
+  "second": "",
+  "correct": "~~^dont[?]^~~",
+  "verdict": "second",
+  "note": "the small word above the start of line 2 lies inside the cancelled passage; it may be 'dont' or 'deux'"
+ },
+ {
+  "first": "pouuoient",
+  "second": "pouvoient",
+  "correct": "pouvoient",
+  "verdict": "second",
+  "note": "later hand, pointed v"
+ },
+ {
+  "first": "une",
+  "second": "vne",
+  "correct": "vne",
+  "verdict": "second"
+ },
+ {
+  "first": "peussent",
+  "second": "pussent",
+  "correct": "pussent",
+  "verdict": "second"
+ }
+]

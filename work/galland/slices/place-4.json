@@ -1,0 +1,1152 @@
+[
+ {
+  "type": "place",
+  "key": "ordymnos",
+  "forms": [
+   "Ordymnus"
+  ],
+  "leaves": [
+   410
+  ],
+  "what": [
+   "Mountain of Lesbos named by Pliny (410)."
+  ]
+ },
+ {
+  "type": "place",
+  "key": "macistus",
+  "forms": [
+   "Macistus"
+  ],
+  "leaves": [
+   410
+  ],
+  "what": [
+   "Mountain of Lesbos named by Pliny (410)."
+  ]
+ },
+ {
+  "type": "place",
+  "key": "creon-mount",
+  "forms": [
+   "Creon"
+  ],
+  "leaves": [
+   410
+  ],
+  "what": [
+   "Mountain of Lesbos named by Pliny (410)."
+  ]
+ },
+ {
+  "type": "place",
+  "key": "olympus-lesbos",
+  "forms": [
+   "Olympus",
+   "l'Olympe",
+   "mont S[ain]t. Elie"
+  ],
+  "leaves": [
+   410
+  ],
+  "what": [
+   "Mount Olympus of Lesbos, the highest, towards the south-east, with a bare summit; the islanders call it Mount St Elias and climb it once a year in devotion (410)."
+  ]
+ },
+ {
+  "type": "place",
+  "key": "vasilika",
+  "forms": [
+   "Vasilika"
+  ],
+  "leaves": [
+   410
+  ],
+  "what": [
+   "The wheat country on the side of the gulf of Kaloni opposite the monastery's lands, called Vasilika, 'the royal or imperial country' (410)."
+  ]
+ },
+ {
+  "type": "place",
+  "key": "vrisia",
+  "forms": [
+   "Vrisia"
+  ],
+  "leaves": [
+   420,
+   421
+  ],
+  "what": [
+   "Village on the south coast of Metelin from which a sailor brings bread, wine, brandy and eggs, and where he was nearly held as a corsairs' spy (420-422)."
+  ]
+ },
+ {
+  "type": "place",
+  "key": "cape-st-mary",
+  "forms": [
+   "Cap de S[ain]te Marie"
+  ],
+  "leaves": [
+   432
+  ],
+  "what": [
+   "Cape eighteen miles from the town of Metelin, towards which the embat carried the Chember (432)."
+  ]
+ },
+ {
+  "type": "place",
+  "key": "gulf-of-edremit",
+  "forms": [
+   "Golfe de Trenuti"
+  ],
+  "leaves": [
+   432,
+   433
+  ],
+  "what": [
+   "Gulf (reading of the name doubtful; the gulf of Adramyttium) towards which they tacked, bounded by Cape Cana on the east and Cape Lectos on the west (432-433)."
+  ]
+ },
+ {
+  "type": "place",
+  "key": "cape-cana",
+  "forms": [
+   "Cana,"
+  ],
+  "leaves": [
+   432
+  ],
+  "what": [
+   "Ancient name of the cape that closes the gulf on the east (432)."
+  ]
+ },
+ {
+  "type": "place",
+  "key": "baba-burnu",
+  "forms": [
+   "Cap Lectos",
+   "Baba Bouroun"
+  ],
+  "leaves": [
+   433
+  ],
+  "what": [
+   "Cape Lectos (reading doubtful), now Baba Bouroun, closing the gulf on the west (433)."
+  ]
+ },
+ {
+  "type": "place",
+  "key": "lesbos",
+  "forms": [
+   "Lesbos"
+  ],
+  "leaves": [
+   437,
+   438,
+   442
+  ],
+  "what": [
+   "Ancient name of the island of Metelin: Aeolians lived there (437); its former splendour judged only from fragments (438); gulf of Pyrrha (442)."
+  ]
+ },
+ {
+  "type": "place",
+  "key": "cnidus",
+  "forms": [
+   "Gnidos"
+  ],
+  "leaves": [
+   442
+  ],
+  "what": [
+   "Town divided by a channel like Mytilene, according to Pausanias (442)."
+  ]
+ },
+ {
+  "type": "place",
+  "key": "gulf-of-pyrrha",
+  "forms": [
+   "Golfe de Pyrrha"
+  ],
+  "leaves": [
+   442
+  ],
+  "what": [
+   "Gulf in Lesbos which Strabo calls an Euripus; Galland supposes because it is long and narrow (442)."
+  ]
+ },
+ {
+  "type": "place",
+  "key": "cape-santa-maria-lesbos",
+  "forms": [
+   "Cap de S[ain]te Marie",
+   "Malia"
+  ],
+  "leaves": [
+   444
+  ],
+  "what": [
+   "Cape of Lesbos, anciently Malia; olive grounds and country towers extend eighteen miles along the coast to its point. Galland thinks 'Maria' was made from 'Malia' (444)."
+  ]
+ },
+ {
+  "type": "place",
+  "key": "cape-salomon-crete",
+  "forms": [
+   "Cap Salomon",
+   "Sammonium"
+  ],
+  "leaves": [
+   444
+  ],
+  "what": [
+   "Eastern cape of Candia, anciently Sammonium, cited as a parallel change of name (444)."
+  ]
+ },
+ {
+  "type": "place",
+  "key": "hecatonnesi",
+  "forms": [
+   "Hecatonnessi"
+  ],
+  "leaves": [
+   445
+  ],
+  "what": [
+   "Islands opposite Metelin where the chember anchors on 11th; low, fertile, sesame being harvested, no fort, visited by corsairs. Authors differ whether there were twenty or forty (445-446)."
+  ]
+ },
+ {
+  "type": "place",
+  "key": "cape-baba",
+  "forms": [
+   "Baba bouroun",
+   "Bababouroun",
+   "Lectos"
+  ],
+  "leaves": [
+   448,
+   450,
+   455
+  ],
+  "what": [
+   "Cape Baba bouroun, anciently Lectos; a ridge rises from it to Ida (448-449). The chember anchors under it on the 14th, near the tomb of the Turk called Baba from whom it is named (455)."
+  ]
+ },
+ {
+  "type": "place",
+  "key": "gulf-of-adramyttium",
+  "forms": [
+   "d'Adramyttium"
+  ],
+  "leaves": [
+   449
+  ],
+  "what": [
+   "Gulf at the foot of Ida, by some called the gulf of Mount Ida (449)."
+  ]
+ },
+ {
+  "type": "place",
+  "key": "troy",
+  "forms": [
+   "Troie"
+  ],
+  "leaves": [
+   449,
+   457,
+   458
+  ],
+  "what": [
+   "The country of Troy bounded by Ida (449); an old slave freed after forty years is landed near ancient Troy (457); Tenedos famous for lying near it (458)."
+  ]
+ },
+ {
+  "type": "place",
+  "key": "phrygia",
+  "forms": [
+   "Phrygie"
+  ],
+  "leaves": [
+   449
+  ],
+  "what": [
+   "Borders on Ida (449)."
+  ]
+ },
+ {
+  "type": "place",
+  "key": "cyzicus",
+  "forms": [
+   "Cyzique"
+  ],
+  "leaves": [
+   449,
+   453,
+   454
+  ],
+  "what": [
+   "Borders on Ida (449); Priapus is near it, and Galland ends the Hellespont at the cape nearest Cyzicus (453-454)."
+  ]
+ },
+ {
+  "type": "place",
+  "key": "petra-lesbos",
+  "forms": [
+   "Petra"
+  ],
+  "leaves": [
+   451,
+   452
+  ],
+  "what": [
+   "Place ten or twelve miles below Molyuo with better anchorage (451); Galland inclines to think the ancient name was that of this place; Belon took Petra for the town of Mytilene (452)."
+  ]
+ },
+ {
+  "type": "place",
+  "key": "sigri",
+  "forms": [
+   "Sigrium",
+   "Sigri"
+  ],
+  "leaves": [
+   452
+  ],
+  "what": [
+   "Cap Sigrium, now Sigri (452)."
+  ]
+ },
+ {
+  "type": "place",
+  "key": "hellespont",
+  "forms": [
+   "Hellespont",
+   "Dardanelles"
+  ],
+  "leaves": [
+   453,
+   454,
+   478,
+   515,
+   516
+  ],
+  "what": [
+   "The Hellespont: Belon ends it at Gallipoli, Strabo at Sestos and Abydos, Pliny near Priapus; Galland follows Pliny (453-454). The cape ending the channel doubled (478). The strait of the Dardanelles, where Galland wants the Bosphorus experiment repeated (515-516)."
+  ]
+ },
+ {
+  "type": "place",
+  "key": "propontis",
+  "forms": [
+   "Propontide"
+  ],
+  "leaves": [
+   453,
+   454,
+   511,
+   512,
+   515
+  ],
+  "what": [
+   "Sea of Marmara; where it begins (453-454); the Bosphorus surface current runs towards it (511-512, 515)."
+  ]
+ },
+ {
+  "type": "place",
+  "key": "priapus",
+  "forms": [
+   "Priapus",
+   "Priapos"
+  ],
+  "leaves": [
+   453,
+   454
+  ],
+  "what": [
+   "Town near Cyzicus to which Pliny extends the Hellespont (453-454)."
+  ]
+ },
+ {
+  "type": "place",
+  "key": "thrace",
+  "forms": [
+   "Thrace"
+  ],
+  "leaves": [
+   453,
+   458,
+   512
+  ],
+  "what": [
+   "The coast of Thrace opposite Priapus (453); Cycnus of Thracian origin (458)."
+  ]
+ },
+ {
+  "type": "place",
+  "key": "sestos",
+  "forms": [
+   "Sestos"
+  ],
+  "leaves": [
+   454
+  ],
+  "what": [
+   "With Abydos, where Strabo begins the Hellespont (454)."
+  ]
+ },
+ {
+  "type": "place",
+  "key": "abydos",
+  "forms": [
+   "Abydos"
+  ],
+  "leaves": [
+   454,
+   464
+  ],
+  "what": [
+   "Strabo's limit of the Hellespont and of the Propontis coast of Asia (454); Spon denies it stood at the castle of Asia, Galland thinks it did (464-465)."
+  ]
+ },
+ {
+  "type": "place",
+  "key": "aegean-sea",
+  "forms": [
+   "Ægée"
+  ],
+  "leaves": [
+   454,
+   514
+  ],
+  "what": [
+   "The Aegean, where the Hellespont ends according to Strabo (454); the Black Sea waters run down into it (514)."
+  ]
+ },
+ {
+  "type": "place",
+  "key": "cape-sigeum",
+  "forms": [
+   "Cap Sigée",
+   "Cap Iegni",
+   "Cap Iegnitcher"
+  ],
+  "leaves": [
+   454,
+   463
+  ],
+  "what": [
+   "Cape Sigeum, now Cap Iegni Tcheri (454) or Iegnitcher (463, reading doubtful), with the village of Neochorio; reached at sunset on the 16th."
+  ]
+ },
+ {
+  "type": "place",
+  "key": "troad",
+  "forms": [
+   "Troade"
+  ],
+  "leaves": [
+   456,
+   461
+  ],
+  "what": [
+   "The coast of the Troad, rowed along on the 15th (456); Colonae a town of the Troad (461)."
+  ]
+ },
+ {
+  "type": "place",
+  "key": "lemnos",
+  "forms": [
+   "Lemnos"
+  ],
+  "leaves": [
+   457
+  ],
+  "what": [
+   "Report that Christian corsairs had ravaged it; in fact fifteen men plundered one village and carried off a Turk and his family (457)."
+  ]
+ },
+ {
+  "type": "place",
+  "key": "colonae",
+  "forms": [
+   "Colone"
+  ],
+  "leaves": [
+   461
+  ],
+  "what": [
+   "Town of the Troad opposite Tenedos where Cycnus reigned (461)."
+  ]
+ },
+ {
+  "type": "place",
+  "key": "neochorio",
+  "forms": [
+   "Neochorio"
+  ],
+  "leaves": [
+   463
+  ],
+  "what": [
+   "Village at Cape Sigeum (463)."
+  ]
+ },
+ {
+  "type": "place",
+  "key": "ghiaourkioi",
+  "forms": [
+   "Ghiaourkioi"
+  ],
+  "leaves": [
+   463
+  ],
+  "what": [
+   "Village a little below Neochorio; the name means village of the Christians (463)."
+  ]
+ },
+ {
+  "type": "place",
+  "key": "castles-of-the-dardanelles",
+  "forms": [
+   "chasteau d'Asie",
+   "chasteaux vieux",
+   "chasteau"
+  ],
+  "leaves": [
+   463,
+   464,
+   465
+  ],
+  "what": [
+   "The new castle of Asia, passed at night on the 16th (463-464); the old castles and the old castle of Asia, with a fair-sized village, where passengers are landed and taken up; Galland thinks Abydos stood here (464-465)."
+  ]
+ },
+ {
+  "type": "place",
+  "key": "europe",
+  "forms": [
+   "Europe"
+  ],
+  "leaves": [
+   465,
+   467,
+   472,
+   478
+  ],
+  "what": [
+   "The European shore of the straits, coasted (465, 472, 478); Gallipoli the first town the Turks reached in Europe (467)."
+  ]
+ },
+ {
+  "type": "place",
+  "key": "lampsacus",
+  "forms": [
+   "Lampsaco"
+  ],
+  "leaves": [
+   467,
+   477
+  ],
+  "what": [
+   "Opposite Gallipoli; the Turks embarked there to cross to Europe (467). The ruins at Camarais lie about midway between it and Parium; the people of Paesus moved there (477)."
+  ]
+ },
+ {
+  "type": "place",
+  "key": "galata",
+  "forms": [
+   "Galata"
+  ],
+  "leaves": [
+   470,
+   483,
+   494
+  ],
+  "what": [
+   "A French merchant of Galata whose agent Galland meets (470); Galland crosses to it by caique and lodges with French merchants of Marseille (483); crosses from it to see the Bairam (494)."
+  ]
+ },
+ {
+  "type": "place",
+  "key": "megri",
+  "forms": [
+   "Megri"
+  ],
+  "leaves": [
+   470
+  ],
+  "what": [
+   "Place opposite the island of Imbros, a hundred miles from the mouth of the strait, home of the Jew who loaded a saique of alum there for Venice (470)."
+  ]
+ },
+ {
+  "type": "place",
+  "key": "imbros",
+  "forms": [
+   "Imbro"
+  ],
+  "leaves": [
+   470
+  ],
+  "what": [
+   "Island opposite Megri (470)."
+  ]
+ },
+ {
+  "type": "place",
+  "key": "kamares",
+  "forms": [
+   "Kamarais",
+   "Kemerler",
+   "Camarais"
+  ],
+  "leaves": [
+   473,
+   476
+  ],
+  "what": [
+   "Village on the Asian side, Kamarais or, to the Turks, Kemerler, named from ancient vaults inland; about forty Turkish and forty Greek families at a river mouth, with no bread or meat to be had. Wind-bound there from the 23rd to the 30th. Greek church of St Dimitri with inscriptions; ruins of a large town with a theatre, which Galland takes for Paesus; timber for the sultan's galleys shipped and chembers built there (472-478)."
+  ]
+ },
+ {
+  "type": "place",
+  "key": "seraglio-constantinople",
+  "forms": [
+   "Serrail"
+  ],
+  "leaves": [
+   473,
+   482,
+   483,
+   494,
+   496,
+   498,
+   515
+  ],
+  "what": [
+   "The sultan's seraglio at Constantinople: onions carried for it (473); the chember anchors under its point by the kitchens and is towed along its walls past four batteries to the kiosk of the Bostangi Baschi (482-483); the square and gate of the seraglio at the Bairam and the departure (494, 496, 498); its point and the Bosphorus current (515)."
+  ]
+ },
+ {
+  "type": "place",
+  "key": "st-dimitri-kamares",
+  "forms": [
+   "Dimitre"
+  ],
+  "leaves": [
+   475,
+   476
+  ],
+  "what": [
+   "Greek church at Camarais dedicated to St Dimitri, with two Greek inscriptions and one Latin, one over the porch said to name the founder (475-476)."
+  ]
+ },
+ {
+  "type": "place",
+  "key": "parium",
+  "forms": [
+   "Parium"
+  ],
+  "leaves": [
+   477
+  ],
+  "what": [
+   "Ancient town; Camarais lies about midway between it and Lampsacus (477)."
+  ]
+ },
+ {
+  "type": "place",
+  "key": "paesus",
+  "forms": [
+   "Pæsus",
+   "Apæsus"
+  ],
+  "leaves": [
+   477
+  ],
+  "what": [
+   "Ancient town and river between Lampsacus and Parium (Strabo book 13; Homer's Iliad), ruined in Strabo's time; Galland identifies the ruins at Camarais with it. Readings marked doubtful (477)."
+  ]
+ },
+ {
+  "type": "place",
+  "key": "myriophyto",
+  "forms": [
+   "Myriophyto"
+  ],
+  "leaves": [
+   478
+  ],
+  "what": [
+   "Village on the European coast passed on the 30th (478)."
+  ]
+ },
+ {
+  "type": "place",
+  "key": "khora",
+  "forms": [
+   "Khora"
+  ],
+  "leaves": [
+   478
+  ],
+  "what": [
+   "Village on the European coast passed on the 30th (478)."
+  ]
+ },
+ {
+  "type": "place",
+  "key": "ganos",
+  "forms": [
+   "Gonos"
+  ],
+  "leaves": [
+   478
+  ],
+  "what": [
+   "Village on the European coast passed on the 30th; reading doubtful, probably Ganos (478)."
+  ]
+ },
+ {
+  "type": "place",
+  "key": "pactye",
+  "forms": [
+   "Pactie"
+  ],
+  "leaves": [
+   478
+  ],
+  "what": [
+   "Ancient town in the bay beyond the cape that ends the Hellespont, answering to Cardia across the isthmus (478)."
+  ]
+ },
+ {
+  "type": "place",
+  "key": "cardia",
+  "forms": [
+   "Cardia"
+  ],
+  "leaves": [
+   478
+  ],
+  "what": [
+   "Ancient town on the gulf of Melas, at the other end of the isthmus of the Chersonese (478)."
+  ]
+ },
+ {
+  "type": "place",
+  "key": "gulf-of-melas",
+  "forms": [
+   "Golfe Melas"
+  ],
+  "leaves": [
+   478
+  ],
+  "what": [
+   "Gulf on which Cardia stood (478)."
+  ]
+ },
+ {
+  "type": "place",
+  "key": "thracian-chersonese",
+  "forms": [
+   "sonnese"
+  ],
+  "leaves": [
+   478,
+   479
+  ],
+  "what": [
+   "The Chersonese, whose isthmus ran from Pactye to Cardia. Written 'Kher- / sonnese' across leaves 478-479, with 'sonnese' as catchword."
+  ]
+ },
+ {
+  "type": "place",
+  "key": "heraclea-perinthus",
+  "forms": [
+   "Heraclée"
+  ],
+  "leaves": [
+   480
+  ],
+  "what": [
+   "Passed about three in the afternoon after Rodosto (480)."
+  ]
+ },
+ {
+  "type": "place",
+  "key": "selymbria",
+  "forms": [
+   "Seliurée"
+  ],
+  "leaves": [
+   480
+  ],
+  "what": [
+   "Passed in the night without being seen (480)."
+  ]
+ },
+ {
+  "type": "place",
+  "key": "buyukcekmece",
+  "forms": [
+   "Ponte grande",
+   "Boiouk Tchesmegé"
+  ],
+  "leaves": [
+   481
+  ],
+  "what": [
+   "Ponte grande, in Turkish Boiouk Tchesmegé, a small town at the head of a little gulf, reached early in the morning (481)."
+  ]
+ },
+ {
+  "type": "place",
+  "key": "kucukcekmece",
+  "forms": [
+   "Ponte piccolo",
+   "Gutchuk Tchesmegé"
+  ],
+  "leaves": [
+   481
+  ],
+  "what": [
+   "Ponte piccolo or Gutchuk Tchesmegé, with a gulf and a lagoon where freshwater fish are caught for Constantinople (481)."
+  ]
+ },
+ {
+  "type": "place",
+  "key": "san-stefano",
+  "forms": [
+   "San Stephano"
+  ],
+  "leaves": [
+   481
+  ],
+  "what": [
+   "Reached about four o'clock, where the north wind struck and forced the chember to anchor and lower the mainsail (481)."
+  ]
+ },
+ {
+  "type": "place",
+  "key": "kiosk-of-the-bostanci-basi",
+  "forms": [
+   "Kiosque du Bostangi"
+  ],
+  "leaves": [
+   482,
+   483
+  ],
+  "what": [
+   "Kiosk on the seraglio shore to which the chember is towed; two black eunuchs ride out of a gate near it; the current spins the vessel after passing it (482-483)."
+  ]
+ },
+ {
+  "type": "place",
+  "key": "rhone",
+  "forms": [
+   "Rhosne"
+  ],
+  "leaves": [
+   483
+  ],
+  "what": [
+   "The Rhône at its fastest, to which the current off the seraglio is compared (483)."
+  ]
+ },
+ {
+  "type": "place",
+  "key": "yeni-cami",
+  "forms": [
+   "Mosquée neuue"
+  ],
+  "leaves": [
+   483
+  ],
+  "what": [
+   "The new mosque, also called of the queen mother, near the great custom house where the chember lands (483)."
+  ]
+ },
+ {
+  "type": "place",
+  "key": "pera",
+  "forms": [
+   "Pera"
+  ],
+  "leaves": [
+   484
+  ],
+  "what": [
+   "Where Galland is taken to greet the ambassador (484)."
+  ]
+ },
+ {
+  "type": "place",
+  "key": "davutpasa",
+  "forms": [
+   "Daout Pascha",
+   "Daoud"
+  ],
+  "leaves": [
+   484,
+   497
+  ],
+  "what": [
+   "Country house two leagues from the city on the Adrianople road, where the sultan was staying with his household encamped around (484); his pavilion pitched near it before the departure (497, written 'Daoud / Pacha')."
+  ]
+ },
+ {
+  "type": "place",
+  "key": "ragusa",
+  "forms": [
+   "Raguse"
+  ],
+  "leaves": [
+   487
+  ],
+  "what": [
+   "Its ambassadors at the Porte live quietly (487)."
+  ]
+ },
+ {
+  "type": "place",
+  "key": "poland",
+  "forms": [
+   "Pologne"
+  ],
+  "leaves": [
+   487,
+   503
+  ],
+  "what": [
+   "The resident of Poland at the Porte (487); the small leopards used for hunting are said to be found there (503)."
+  ]
+ },
+ {
+  "type": "place",
+  "key": "holy-roman-empire",
+  "forms": [
+   "Residens de"
+  ],
+  "leaves": [
+   487
+  ],
+  "what": [
+   "The resident of the Emperor at the Porte, who lives quietly, watching only for designs against his prince's states (487)."
+  ]
+ },
+ {
+  "type": "place",
+  "key": "sublime-porte",
+  "forms": [
+   "a la Porte",
+   "de la Porte"
+  ],
+  "leaves": [
+   487,
+   488,
+   489,
+   494,
+   495
+  ],
+  "what": [
+   "The Ottoman court ('la Porte'): foreign residents there (487), the Hungarian count's suit (488-489), the grandees of the Porte (494), the Tartar prince (495)."
+  ]
+ },
+ {
+  "type": "place",
+  "key": "hungary",
+  "forms": [
+   "Hongrie",
+   "Hongrois"
+  ],
+  "leaves": [
+   488,
+   489
+  ],
+  "what": [
+   "Country of the count held at Constantinople and of the gentleman imprisoned with him (488-489)."
+  ]
+ },
+ {
+  "type": "place",
+  "key": "transylvania",
+  "forms": [
+   "Transsylua-"
+  ],
+  "leaves": [
+   488
+  ],
+  "what": [
+   "Principality held by Michel Abaffi, sought by the Hungarian count (488). The name is divided at the line end."
+  ]
+ },
+ {
+  "type": "place",
+  "key": "seven-towers",
+  "forms": [
+   "Sept Tours",
+   "Sept tours"
+  ],
+  "leaves": [
+   488,
+   489
+  ],
+  "what": [
+   "Prison at Constantinople where the Hungarian count was held nineteen months, and another Hungarian gentleman too (488-489)."
+  ]
+ },
+ {
+  "type": "place",
+  "key": "patriarchate-constantinople",
+  "forms": [
+   "Patriarchat"
+  ],
+  "leaves": [
+   488
+  ],
+  "what": [
+   "The Hungarian count now lives in a poor house on the shore near it (488)."
+  ]
+ },
+ {
+  "type": "place",
+  "key": "hagia-sophia",
+  "forms": [
+   "Sophie"
+  ],
+  "leaves": [
+   494
+  ],
+  "what": [
+   "St Sophia, where the sultan goes for the Bairam prayer by the small door nearest the seraglio (494). Written 'S[ain]te. / Sophie' across a line end."
+  ]
+ },
+ {
+  "type": "place",
+  "key": "kamianets-podilskyi",
+  "forms": [
+   "Caminiete"
+  ],
+  "leaves": [
+   498
+  ],
+  "what": [
+   "The expedition of 'Caminiete' (reading doubtful; Kamieniec), for which Galland saw the sultan leave Adrianople (498)."
+  ]
+ },
+ {
+  "type": "place",
+  "key": "gate-of-adrianople",
+  "forms": [
+   "Porte d'Andrinople"
+  ],
+  "leaves": [
+   498
+  ],
+  "what": [
+   "City gate at the end of the street from the seraglio along which the procession passes (498)."
+  ]
+ },
+ {
+  "type": "place",
+  "key": "column-of-constantine",
+  "forms": [
+   "Colomne de",
+   "Colomne bruslée"
+  ],
+  "leaves": [
+   498
+  ],
+  "what": [
+   "Porphyry column raised by Constantine, now called the burnt column; Galland watches the procession from a shop opposite (498)."
+  ]
+ },
+ {
+  "type": "place",
+  "key": "ottoman-empire",
+  "forms": [
+   "pire Ottoman"
+  ],
+  "leaves": [
+   505
+  ],
+  "what": [
+   "The harness and jewels seem to Galland worthy of the greatness and wealth of the Ottoman Empire (505). 'Em- / pire' is divided at the line end."
+  ]
+ },
+ {
+  "type": "place",
+  "key": "croatia",
+  "forms": [
+   "Croatie"
+  ],
+  "leaves": [
+   508
+  ],
+  "what": [
+   "Eight horses of Croatia draw the sultan's coach (508)."
+  ]
+ },
+ {
+  "type": "place",
+  "key": "black-sea",
+  "forms": [
+   "Mer Noire",
+   "Mer noire",
+   "Mere Noire"
+  ],
+  "leaves": [
+   511,
+   512,
+   513,
+   514,
+   515,
+   516
+  ],
+  "what": [
+   "The channel of the Black Sea (Bosphorus): the surface current runs down from it and a faster under-current runs up to it (511-516); Aristotle's fear that river silt would fill it (516)."
+  ]
+ },
+ {
+  "type": "place",
+  "key": "bursa",
+  "forms": [
+   "Brousse"
+  ],
+  "leaves": [
+   513,
+   514
+  ],
+  "what": [
+   "Journey there by Père Benier, the Italian gentleman and Dhermange; its mineral waters (513-514)."
+  ]
+ },
+ {
+  "type": "place",
+  "key": "mount-olympus-bithynia",
+  "forms": [
+   "mont Olympe"
+  ],
+  "leaves": [
+   513
+  ],
+  "what": [
+   "Mount Olympus of Bithynia, climbed from Brousse as far as the snow allowed, with a tube of quicksilver (513-514)."
+  ]
+ },
+ {
+  "type": "place",
+  "key": "gibraltar",
+  "forms": [
+   "Gibraltar"
+  ],
+  "leaves": [
+   516
+  ],
+  "what": [
+   "If there are two currents at the Dardanelles there must be two at the strait of Gibraltar (516)."
+  ]
+ }
+]

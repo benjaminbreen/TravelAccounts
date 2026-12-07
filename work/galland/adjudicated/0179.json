@@ -1,0 +1,9 @@
+[
+  {
+    "first": "com=",
+    "second": "com",
+    "correct": "com",
+    "verdict": "second",
+    "note": "A single stroke after 'com', unlike the double = of 'mar=' lower on the page."
+  }
+]

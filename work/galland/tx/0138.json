@@ -1,0 +1,20 @@
+{
+  "leaf": 138,
+  "kind": "journal",
+  "running_head": "130",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "",
+      "date_iso": null,
+      "place_ms": "",
+      "margin": "",
+      "text": "appellent Melecas, ~~le grand Cap de ce Cap~~[?] ^ce cap et celuy de^ Spada\nqui luy est opposé ~~vers le~~ ^au^ couchant ~~est le plus~~ ^sont les plus^\nauancéz de toute l'Isle. ~~Mais~~ le vent tres frais\njoint à vne Mer excessiuement haute que\nnous trouuasmes à la pointe nous mit dans\nvn grand danger. ~~Cinq~~ ^~~plusieurs~~^ deux ou trois coups de\nMer ~~aiant~~ couu~~rant~~ ^rirent^[?] nostre tillac d'eau,\nnostre voile d'auant ~~fut rendue~~ ^deuint^ inutile par\nvne rupture qui se fit au cable qui seruoit\nà la ranger, à quoy il n'y eut ~~point~~ ^pas^ d'autre\nremede que de changer les voiles latines en\n~~voiles~~ quarrées. Cette manoeuure ~~donna vne~~ ^fatigua fort^\n~~grande fatigue~~ ~~aux~~ ^les^ matelots qui n'estoient\nque ~~quatre ou~~ cinq, ^~~encore~~^ ~~et vn grand sujet de crain~~=\n~~dre a deux ou trois personnes qui y estions pas~~-\n~~=sagers dans le temps que nous demeurasmes~~\n~~sans voile, que le bastiment estant agité au~~\n~~gré des vagues pouuoit estre porté contre la~~\n~~coste prochaine, ou les rochers qui la bordoient~~\n~~nous menaçoient d'vn naufrage ineuitable~~. +++ ^nous demeurames sans voilles notre Bâtiment agité violament et prest à estre porté contre la coste prochaine ~~ou contre les ro~~ qui etoit bordée de Rochers ce qui causa des frayeurs mortels au passagers qui etoient avec nous^\n~~La tourmente estoit si grande dans cette ren~~-\n~~contre qu'il m'arriua vne chose que ie ne~~\n~~me souuiens pas d'auoir eprouué sur mer~~",
+      "translation": "call Melecas; this cape and that of Spada, which faces it to the west, are the most projecting points of the whole island. The very fresh wind, joined to an exceedingly high sea that we met at the point, put us in great danger. Two or three seas covered our deck with water, and our foresail became useless through a break in the rope that served to trim it, for which there was no other remedy than to change the lateen sails for square ones. This manoeuvre greatly tired the sailors, who were only five. We remained without sails, our vessel violently tossed and ready to be carried against the nearby coast, which was lined with rocks, which caused mortal terror to the passengers who were with us.",
+      "lat_ms": "",
+      "lon_ms": ""
+    }
+  ],
+  "uncertain": "Later hand: 'ce cap et celuy de', 'au', 'sont les plus', 'deuint', 'pas', 'fatigua fort', 'les', 'encore' (struck), and the long note in the left margin 'nous demeurames sans voilles ... qui etoient avec nous', placed here where the struck passage it replaces ends (marked '+++' in the right margin). The struck words before 'Spada' in line 1 are illegible apart from 'Cap'. In line 7 the verb is uncertain: 'couu' followed by struck letters, with 'rirent' (or 'virent') written above. The long passage from 'et vn grand sujet de craindre' to the foot of the page ('... eprouué sur mer') is struck line by line; it is clearly legible. 'mortels au passagers' as written in the margin note.",
+  "summary": "Galland names Cape Melecas and Cape Spada, opposite it to the west, as the most projecting points of the island. Off the point a strong wind and very high sea endangered the tartane: seas swept the deck, the foresail rope broke, and the five sailors had to change from lateen to square sails; the ship drifted towards the rocky coast, to the terror of the passengers."
+}

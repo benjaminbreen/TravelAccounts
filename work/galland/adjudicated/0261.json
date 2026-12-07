@@ -1,0 +1,15 @@
+[
+ {
+  "first": "Superieure",
+  "second": "Superieur",
+  "correct": "Superieure",
+  "verdict": "first",
+  "note": "A closed e loop follows the r before the filler stroke."
+ },
+ {
+  "first": "Neanmoins",
+  "second": "Neantmoins",
+  "correct": "Neantmoins",
+  "verdict": "second"
+ }
+]

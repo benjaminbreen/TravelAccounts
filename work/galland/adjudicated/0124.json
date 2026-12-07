@@ -1,0 +1,54 @@
+[
+ {
+  "first": "Entre",
+  "second": "outre",
+  "correct": "outre",
+  "verdict": "second"
+ },
+ {
+  "first": "les",
+  "second": "l",
+  "correct": "l'",
+  "verdict": "second"
+ },
+ {
+  "first": "",
+  "second": "les",
+  "correct": "les",
+  "verdict": "second",
+  "note": "\"les\" written above \"et munitions\""
+ },
+ {
+  "first": "on",
+  "second": "Et",
+  "correct": "Et",
+  "verdict": "second",
+  "note": "struck \"on\" then \"Et\""
+ },
+ {
+  "first": "",
+  "second": "fit",
+  "correct": "fit",
+  "verdict": "second",
+  "note": "line under the word, not through it"
+ },
+ {
+  "first": "d ailleurs",
+  "second": "",
+  "correct": "",
+  "verdict": "second",
+  "note": "the interlinear word (d'ailleurs?) is struck"
+ },
+ {
+  "first": "vne",
+  "second": "une",
+  "correct": "une",
+  "verdict": "second"
+ },
+ {
+  "first": "vne",
+  "second": "une",
+  "correct": "une",
+  "verdict": "second"
+ }
+]

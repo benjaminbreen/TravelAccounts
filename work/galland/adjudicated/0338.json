@@ -1,0 +1,9 @@
+[
+  {
+    "first": "aurions",
+    "second": "auions",
+    "correct": "auions",
+    "verdict": "second",
+    "note": "No r: a-u-i-o-n-s, unlike aurions in the next line."
+  }
+]

@@ -1,0 +1,62 @@
+[
+ {
+  "first": "con",
+  "second": "con=",
+  "correct": "con-",
+  "verdict": "first",
+  "note": "a single stroke"
+ },
+ {
+  "first": "receut admirable",
+  "second": "reçut admirable=",
+  "correct": "reçut admirable-",
+  "verdict": "neither",
+  "note": "'reçut' with a cedilla and no e; the word is divided with a single stroke"
+ },
+ {
+  "first": "comme il a",
+  "second": "",
+  "correct": "comme il a",
+  "verdict": "first",
+  "note": "'il a' is clear of the strokes; the line over 'Mais' only grazes the top of 'comme'"
+ },
+ {
+  "first": "Vaivode",
+  "second": "Vaiuode",
+  "correct": "Vaivode",
+  "verdict": "first"
+ },
+ {
+  "first": "dans la resolution desesperée vn moment de se satisfaire",
+  "second": "",
+  "correct": "",
+  "verdict": "second",
+  "note": "the addition is written above the line 'L'aide de ses amis, il arma vn Brigantin' and belongs after 'Brigantin'"
+ },
+ {
+  "first": "",
+  "second": "dans la resolution d espier le moment de se satisfaire",
+  "correct": "dans la resolution ~~[illegible]~~ d'espier[?] le moment de se satisfaire",
+  "verdict": "second",
+  "note": "'le moment' is clear; 'd'espier' is written above a struck word and remains doubtful"
+ },
+ {
+  "first": "vn",
+  "second": "un",
+  "correct": "un",
+  "verdict": "second"
+ },
+ {
+  "first": "auis",
+  "second": "avis alla",
+  "correct": "avis",
+  "verdict": "neither",
+  "note": "'avis' with v; 'alla' has a stroke through it like 'il'"
+ },
+ {
+  "first": "Vaivode",
+  "second": "Vaiuode",
+  "correct": "Vaivode",
+  "verdict": "first"
+ }
+]

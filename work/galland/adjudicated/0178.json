@@ -1,0 +1,22 @@
+[
+  {
+    "first": "nuits",
+    "second": "nuicts",
+    "correct": "nuicts",
+    "verdict": "second"
+  },
+  {
+    "first": "vingtcinquie=",
+    "second": "vingt cinquie",
+    "correct": "vingt cinquie",
+    "verdict": "second",
+    "note": "Two words; the stroke after 'cinquie' is a single long line filler, not =."
+  },
+  {
+    "first": "suiuis",
+    "second": "suivis",
+    "correct": "suivis",
+    "verdict": "second",
+    "note": "Insertion in the smaller hand, with v."
+  }
+]

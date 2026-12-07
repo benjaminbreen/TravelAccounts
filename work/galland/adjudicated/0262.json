@@ -1,0 +1,16 @@
+[
+ {
+  "first": "",
+  "second": "l",
+  "correct": "^l'^",
+  "verdict": "second",
+  "note": "l and an apostrophe written above the struck word at the line end."
+ },
+ {
+  "first": "colonne",
+  "second": "colomne",
+  "correct": "colomne",
+  "verdict": "second",
+  "note": "Five minims between o and e."
+ }
+]

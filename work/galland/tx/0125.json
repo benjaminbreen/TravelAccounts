@@ -1,0 +1,22 @@
+{
+ "leaf": 125,
+ "kind": "journal",
+ "running_head": "117",
+ "entries": [
+  {
+   "continued": false,
+   "date_ms": "",
+   "date_iso": null,
+   "place_ms": "",
+   "margin": "",
+   "text": "~~Le terroir de~~ la Canée est vne belle\nplaine qui s'estend depuis le Golfe de la\nSude ~~iusques~~ bien loin du costé d'occident\nvers Kissamo enuiron dix huict ou vingt\nmilles, ~~[illegible] prés d'vne lieue, ou elle est la~~ ^~~[illegible]~~^\n~~plus espaisse, et de deux ou trois lieues ou elle~~\n~~est la plus large~~. Le terr~~ain~~ ^oir^ en est gras et\nfertile et ~~porte~~ ^produit^ toute sorte de grains en\nabondance. Les Oliuiers ~~qui y sont plantés~~\n~~et~~ qui paroissent de loin comme vne\n~~longue~~ ^grande^ forest, font sa plus grande richesse.\nIl y a aussi de beaux Jardins remplis\nd'orangers, de citronniers, de limoniers, de\nGrenadiers, ~~et de~~ ^~~toutes les~~^ ~~toutes ces sortes d'arbres qui~~ ^et de toutes les diferentes sortes d'arbres qui viennent ~~dans~~ sous ce climat^\n~~viennent dans les pais qui sont sous le~~\n~~mesme climat~~. On y voit ~~mesme~~ encore\nles arbres qui portent les coins ~~et~~ qui ont pris\nleur nom Latin de, _mala Cydonia_ ~~de cet~~ ^de cet endroit^\n~~endroit~~, car il y en auoit apparemment au\ntrefois en plus grande quantité qu'a present.\n~~Et~~ ^~~or~~[?]^ ces iardins sont arrousés par des fontai=\nnes et des ruisseaux, dont il y en a d'assés\ngros, pour faire tourner des moulins.",
+   "translation": "La Canée [Chania] is a fine plain which stretches from the Gulf of la Sude [Souda] a long way westward towards Kissamo [Kissamos], about eighteen or twenty miles. Its soil is rich and fertile and produces all sorts of grain in abundance. The olive trees, which from a distance look like a great forest, are its chief wealth.\n\nThere are also fine gardens full of orange trees, citron trees, lemon trees, pomegranate trees and all the different sorts of trees that grow in this climate. One also still sees there the trees that bear quinces, which took their Latin name, mala Cydonia, from this place, for there were apparently more of them formerly than at present. These gardens are watered by springs and streams, some of which are large enough to turn mills.",
+   "lat_ms": "",
+   "lon_ms": "",
+   "lat": null,
+   "lon": null
+  }
+ ],
+ "uncertain": "The page opens with a new paragraph, so 'continued' is false. 'dix' is written with a long tail on the x that could be read 'dixe'. The struck passage on the width of the plain (end of line 5 to line 7) is heavily cancelled and only partly read; an interlinear word above it is illegible. 'terrain' is corrected to 'terroir' by writing 'oir' above. The replacement for the struck 'toutes ces sortes d'arbres qui viennent dans les pais qui sont sous le mesme climat' is in the right margin, keyed by a small circle. 'mala Cydonia' is underlined. The word above struck 'Et' in the third-last line is read 'Or' with doubt. Adjudicated: the small word above struck 'Et' is blotted out.",
+ "summary": "Galland describes the plain of Chania from the Gulf of Souda west towards Kissamos, its grain and olive groves, and gardens of citrus, pomegranates and quinces (mala Cydonia, named from Cydonia), watered by springs and streams strong enough to turn mills."
+}

@@ -1,0 +1,20 @@
+{
+  "leaf": 88,
+  "kind": "journal",
+  "running_head": "80",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "",
+      "date_iso": null,
+      "place_ms": "",
+      "margin": "",
+      "text": "^bien eloigné de certaines^ ~~[illegible]~~ gens, qui preferent des historiettes\ngrossierement deguisées, a des recits verita\nbles et fidelles, ^i'ose me flater que vous aurez esté content de^ ~~ie me persuade que~~ ma\nsincerité. ~~ne vous aurès~~ ^~~pas~~^ ~~point deplu~~. Sans\n~~mentir~~, Il seroit estrange que i'eusse la\npensée de deguiser ^ce que Jay vu dans mes voyages^ ~~la moindre chose contre~~\nle ~~temoignage de mes yeux~~, ^moi qui n'ai conceu^ ~~moy qui n'ay~~\n~~iamais conceu~~ la passion de voiager, que\npour apprendre, et ^pour^ connoistre la verité. ~~Je~~\n~~sçais bien qu'il est difficile de la connoistre~~\n~~et que mille obstacles nous empeschent~~\n~~souuent de l'apperceuoir. Aussi,~~ ^Si^ ~~si ie ne suis~~\n~~pas tousiours assés heureux pour la decouurir,~~\n~~ie me console de ce que ie n'oublie aucun~~\n~~des moiens qui sont~~ ^en^ ~~dans mon pouuoir~~\n~~pour y paruenir~~.\n~~Apres cela~~ ^d'aillieurs^, supposé que ce que i'ecris,\nparoisse vn iour aux yeux du public, ie\nme mets fort peu en peine des Censeurs,\nde ceux particulierement, qui ~~a peine~~ ^[illegible]^ des\n^amusements frivolles ou qui n'ayant^ ~~[illegible]~~ iamais sortis des portes de leur\nville, ~~et~~ ^~~et~~^ veulent neantmoins, iuger souue-\nrainement des relations des pays estrangers.",
+      "translation": "...far removed from certain people who prefer crudely disguised little stories to true and faithful accounts, I dare flatter myself that you will have been pleased with my sincerity. Honestly, it would be strange if I had the thought of disguising what I have seen in my travels, I who conceived the passion for travelling only in order to learn and to know the truth.\n\nBesides, supposing that what I write should one day appear before the eyes of the public, I trouble myself very little about the critics, particularly those who [care for] frivolous amusements, or who, never having gone out of the gates of their town, nevertheless wish to pass sovereign judgement on accounts of foreign countries.",
+      "lat_ms": "",
+      "lon_ms": ""
+    }
+  ],
+  "uncertain": "Revisions throughout are in a smaller, later hand: 'bien eloigné de certaines' (top-left margin, replacing a struck word), 'i'ose me flater que vous aurez esté content de', 'ce que i'ay vu dans mes voyages', 'moi qui n'ai conceu', 'pour', 'Si', 'en', 'd'aillieurs', and 'amusements frivolles' in the left margin with 'ou qui n'ayant' above the line. The passage 'Je sçais bien ... pour y paruenir' (seven lines) is struck line by line and also crossed by a long diagonal line. 'Sans' at the end of line 4 appears not to be struck while 'mentir' below it is. The word written above struck 'a peine' in the second paragraph is unreadable, so the final sense of 'qui ... des amusements frivolles' is incomplete; the struck word before 'iamais' is unreadable. Before 'veulent' a short word is blotted out on the line (et [?]) and a small 'et' above it is struck too.",
+  "summary": "Galland, in the preface to the second letter, protests his sincerity: he travels only to learn the truth and would not disguise what he has seen. He cares little for critics who have never left their own town yet judge accounts of foreign countries."
+}

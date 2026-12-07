@@ -1,0 +1,27 @@
+{
+  "leaf": 3,
+  "kind": "title",
+  "running_head": "",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "",
+      "date_iso": null,
+      "place_ms": "",
+      "margin": "[later hand] Ier _Examiné_\n[later hand] Par Antoine\nGalland profess[eur].\nen langue arabe,\n& de l'acad[émie]. des\nB[elles]. L[ettres]. mort\nen 1715.\n[later hand] novemb[re][?]\nannée 1679[?]",
+      "text": "VOIAGE FAIT ~~EN~~ ^dans^\nLE LEVANT\n\nPAR ANTOINE GALLAND",
+      "translation": "Voyage made in the Levant. By Antoine Galland."
+    },
+    {
+      "continued": false,
+      "date_ms": "A Milo le 1. ^de^ Nou[embre] 1679",
+      "date_iso": "1679-11-01",
+      "place_ms": "Milo",
+      "margin": "",
+      "text": "Lettre premiere\na\nMonsieur L'Abbé de la\nchambre\n\nA Milo le 1. ^de^ Nou[embre] _1679_\n\nMonsieur\n\n^Des que ie fus^\n~~Estant~~ arriué a Malte, ~~ieus soin~~[?] ^ie ne manquai pas^\nde vous informer ~~en peu de mots~~ ^en peu de mots^, de la\nreception que ~~l'on y~~[?] ^le grand Maistre^ fit a M[onsieu]r. de Guillera-\ngues, ^et des honneurs ~~[illegible]~~ qu'il lui rendit.^ ~~afin que dans le temps que tout~~\n~~Paris publieroit les honneurs qu'il a~~\n~~receus~~ ^~~receües[?]~~^, vous ne ~~pussiez pas me~~ ^a[?]^ ~~reprocher~~ ^~~redire[?]~~^\n~~d'auoir esté negligent, si vous en~~ ^~~d'en auoir[?]~~ eu[?]^\n~~sçauiez plustost la nouvelle par la voix~~",
+      "translation": "First letter to Monsieur l'Abbé de La Chambre.\n\nAt Milo [Milos], 1 November 1679.\n\nMonsieur,\n\nAs soon as I had arrived at Malta, I did not fail to inform you briefly of the reception that the Grand Master gave M. de Guilleragues, and of the honours he paid him. [The rest of the page is struck through. Its first state reads: so that, at the time when all Paris would be proclaiming the honours he had received, you could not reproach me with having been negligent, if you learned the news sooner by word of mouth. The few words written above the struck lines (perhaps 'receües', 'a', 'redire', 'd'en auoir eu', all struck except 'a' and 'eu') are not clear enough to construe.]"
+    }
+  ],
+  "uncertain": "Later hands: 'Ier Examiné' at the head of the page; the note in the left margin ('Par Antoine Galland profess. ... mort en 1715'); the note at the right, read 'novembr' and 'année 1679' but uncertain; a heavily inked mark at top right (perhaps 'Br' with flourishes) not read. 'PAR ANTOINE GALLAND' is in capitals and may also be an addition. In the date line 'de' is written above the line between '1.' and 'Nou'; a small mark follows 'Nou'; '1679' is underlined. Revisions in a smaller, thinner cursive, probably a later hand: 'Des que ie fus', 'ie ne manquai pas', 'en peu de mots' rewritten above the struck original, 'le grand Maistre', 'et des honneurs ... qu'il lui rendit.' (a word or two after 'honneurs' struck and illegible), and the words above the last three lines, read doubtfully as 'receües' (struck), 'a', 'redire' (struck), 'd'en auoir' (struck) and 'eu'. Struck words read doubtfully: 'ieus soin' after 'Malte,', 'l'on y' after 'que'. The last four and a half lines are struck through line by line; the first state is read as given. Library stamp and the foot paraph not transcribed; mirror-image show-through of the facing page is visible across the leaf.",
+  "summary": "Title page of the account, 'Voiage fait dans le Levant par Antoine Galland', and the opening of the first letter to the abbé de La Chambre, dated Milo 1 November 1679. Galland says that on arriving at Malta he wrote to report the reception the Grand Master gave M. de Guilleragues; the rest of the page is struck out and revised."
+}

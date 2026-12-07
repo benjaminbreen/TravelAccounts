@@ -1,0 +1,35 @@
+[
+ {
+  "first": "bien",
+  "second": "fort",
+  "correct": "fort",
+  "verdict": "second",
+  "note": "looped f, o, r, t"
+ },
+ {
+  "first": "eust",
+  "second": "eut",
+  "correct": "eust",
+  "verdict": "first"
+ },
+ {
+  "first": "plustost",
+  "second": "plustot",
+  "correct": "plustost",
+  "verdict": "first"
+ },
+ {
+  "first": "",
+  "second": "essuyames",
+  "correct": "essuyames[?]",
+  "verdict": "second",
+  "note": "cramped; doubt kept"
+ },
+ {
+  "first": "embouchure",
+  "second": "embouchéure",
+  "correct": "emboucheure",
+  "verdict": "neither",
+  "note": "e and u between ch and re; no accent seen"
+ }
+]

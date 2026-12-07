@@ -1,0 +1,23 @@
+[
+  {
+    "first": "iuste",
+    "second": "juste",
+    "correct": "juste",
+    "verdict": "second",
+    "note": "Initial descends below the line."
+  },
+  {
+    "first": "iettée",
+    "second": "jettée",
+    "correct": "jettée",
+    "verdict": "second",
+    "note": "Initial descends below the line."
+  },
+  {
+    "first": "",
+    "second": "=",
+    "correct": "=",
+    "verdict": "second",
+    "note": "Short double stroke after d' at the line end."
+  }
+]

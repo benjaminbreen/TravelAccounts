@@ -1,0 +1,23 @@
+[
+  {
+    "first": "κτενες",
+    "second": "κτηνες",
+    "correct": "κτηνες[?]",
+    "verdict": "second",
+    "note": "Third letter is an H-shaped eta, unlike the epsilon in fifth place."
+  },
+  {
+    "first": "",
+    "second": "et",
+    "correct": "et",
+    "verdict": "second",
+    "note": "No stroke through et beyond the cross of its t; fort is written above after it."
+  },
+  {
+    "first": "et",
+    "second": "Il",
+    "correct": "et[?]",
+    "verdict": "unreadable",
+    "note": "et is smeared in grey and a faint grey mark like Il stands above it; the image does not show whether et is cancelled or the mark is writing."
+  }
+]

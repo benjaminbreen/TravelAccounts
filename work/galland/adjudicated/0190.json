@@ -1,0 +1,16 @@
+[
+ {
+  "first": "auoit",
+  "second": "avoit",
+  "correct": "avoit",
+  "verdict": "second",
+  "note": "marginal addition in a smaller later cursive that spells with v"
+ },
+ {
+  "first": "souuerains",
+  "second": "souverains",
+  "correct": "souverains",
+  "verdict": "second",
+  "note": "marginal addition in a smaller later cursive that spells with v"
+ }
+]

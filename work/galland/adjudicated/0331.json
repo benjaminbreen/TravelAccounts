@@ -1,0 +1,16 @@
+[
+ {
+  "first": "lattinisés",
+  "second": "latinisés",
+  "correct": "latinisés",
+  "verdict": "second",
+  "note": "second tall stroke is the i caught by the cross-bar of t; only three minims follow"
+ },
+ {
+  "first": "Con stantinople",
+  "second": "Cons tantinople",
+  "correct": "Cons tantinople",
+  "verdict": "second",
+  "note": "line divides after Cons"
+ }
+]

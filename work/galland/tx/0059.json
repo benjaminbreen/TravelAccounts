@@ -1,0 +1,22 @@
+{
+  "leaf": 59,
+  "kind": "journal",
+  "running_head": "53",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "le Lundy 23.e",
+      "date_iso": "1679-10-23",
+      "place_ms": "Milo",
+      "margin": "[later hand] 23. oct.",
+      "text": "a Bagdad prit congé de M[onsieu]r. l'Ambassadeur\n~~pour~~ ^et^ continu~~er~~ ^a^ sa route vers Alexandrete,\nauec vn autre vaisseau destiné pour ~~cette~~\nmesme Eschelle.\nNous arriuasmes a Milo le Lundy 23.e\napres disné ou le vaisseau du Roy moüilla\ndans le port que les Insulaires appellent\nGorfo, d'vn nom corrompu de Golfo. ~~Je m'y~~ ^i'y^\ndebarquai pour faire le voiage de Candie,\net de la celuy de Thessalonique, ou, Salonique\ncomme on la nomme presentement auec\nM[onsieu]r. Iean Bonnet [?] de Cassis a qui M[onsieu]r. de\nGuilleragues venoit de donner les Prouisions\npour y aller exercer le Consulat de France.\nM[onsieu]r. l'Ambassadeur receut les complimens de\nl'Euesque Latin des P[eres]. P[eres]. Capucins et du Consul\nFrançois ~~a qui il auoit enuoié~~ ^il avoit envoyé^ ordre ~~de le~~ ^a ce dernier de le^\nvenir ~~trouuer~~ ^trouver pour quelques affaires qu'il avoit ~~[illegible]~~ a luy communiquer^; ~~et apres qu'il eust acheué quel~~\n^ensuitte^\n~~que affaire auec luy~~ ^~~et~~^, le vaisseau se remit a\nla voile le lendemain auant le jour, ~~pour~~ ^afin^ ne\npoint perdre le vent fauorable qui pouuoit\nle porter hors de l'Archipel en peu de temps. ~~et~~\n~~selon la coustume des vaisseaux du Roy qui ne~~\n~~[illegible] vne [illegible] pour le passer~~",
+      "translation": "to Bagdad [Baghdad], took leave of Monsieur the Ambassador and continued on his way towards Alexandrete [Iskenderun], with another ship bound for the same port of call.\n\nWe arrived at Milo [Milos] on Monday the 23rd after dinner, where the King's ship anchored in the harbour that the islanders call Gorfo, a corrupt form of Golfo. I disembarked there to make the journey to Candie [Crete], and from there to Thessalonique [Thessaloniki], or Salonique as it is now called, with Monsieur Jean Bonnet [?] of Cassis, to whom Monsieur de Guilleragues had just given the letters of appointment to go and hold the French consulate there. Monsieur the Ambassador received the compliments of the Latin bishop, of the Capuchin Fathers and of the French consul. He had sent the last of these an order to come to him, for some business he had to communicate to him. Then the ship set sail again the next day before daybreak, so as not to lose the favourable wind that could carry it out of the Archipelago in a short time.",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "Later hand: 'et' and 'a' in the second line (making 'et continua'), 'i'y' above the struck 'Je m'y', 'il avoit envoyé', 'a ce dernier de le', the long insertion 'trouver pour quelques affaires qu'il avoit ... a luy communiquer' running into the right margin (a short struck word before 'a luy' is illegible), 'ensuitte' (left margin), 'afin', and the marginal '23. oct.'. In 'ensuitte' the struck word written above the end of the struck 'que affaire auec luy' is probably 'et'. The two struck lines at the foot are only partly legible ('selon la coustume des vaisseaux du Roy qui ne', then a line ending perhaps 'pour le passer'). 'Bonnet': the middle letters could be read 'rm'. 'pour ~~cette~~ mesme': 'cette' appears struck, though the sense needs it. 'P. P.' expanded as Peres. 23 October 1679 was a Monday. In the interlinear 'trouver' the last two letters stand a little apart from 'trouv'; there is no separate 'et'.",
+  "summary": "The sentence from the previous page ends with the Chevalier d'Arvieux (travelling with the bishop bound on mission to Baghdad) taking leave of the ambassador to continue to Alexandretta. On Monday 23 October the King's ship anchors at Milos in the harbour called Gorfo; Galland disembarks there to go to Crete and then to Salonica with Jean Bonnet of Cassis, newly appointed French consul there. The ambassador receives the Latin bishop, the Capuchins and the French consul, and the ship sails next morning before dawn."
+}

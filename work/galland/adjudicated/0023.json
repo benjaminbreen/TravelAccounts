@@ -1,0 +1,70 @@
+[
+ {
+  "first": "d",
+  "second": "",
+  "correct": "",
+  "verdict": "second",
+  "note": "the d' is struck"
+ },
+ {
+  "first": "adiousté",
+  "second": "adioutté",
+  "correct": "adiousté",
+  "verdict": "first",
+  "note": "long s and t"
+ },
+ {
+  "first": "res",
+  "second": "tres",
+  "correct": "res",
+  "verdict": "first",
+  "note": "only res shows beyond the blot"
+ },
+ {
+  "first": "",
+  "second": "r",
+  "correct": "M[onsieu]r.",
+  "verdict": "second",
+  "note": "small superscript letter after M"
+ },
+ {
+  "first": "q",
+  "second": "que",
+  "correct": "que",
+  "verdict": "second",
+  "note": "cramped but written out"
+ },
+ {
+  "first": "auoit",
+  "second": "avoit",
+  "correct": "avoit",
+  "verdict": "second"
+ },
+ {
+  "first": "ressemblance",
+  "second": "resemblance",
+  "correct": "resemblance",
+  "verdict": "second",
+  "note": "one s"
+ },
+ {
+  "first": "trouuent",
+  "second": "trouvent",
+  "correct": "trouvent",
+  "verdict": "second"
+ },
+ {
+  "first": "quelque",
+  "second": "",
+  "correct": "",
+  "verdict": "second",
+  "note": "the interlining above bien que tout is struck; its reading is doubtful"
+ },
+ {
+  "first": "",
+  "second": "ie luy",
+  "correct": "ie luy",
+  "verdict": "second",
+  "note": "ie stands in the line, luy in the interlining before J'aurois pu"
+ }
+]

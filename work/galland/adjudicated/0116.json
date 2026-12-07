@@ -1,0 +1,30 @@
+[
+  {
+    "first": "reservez",
+    "second": "reseruez",
+    "correct": "reservez",
+    "verdict": "first",
+    "note": "Pointed v in the marginal word."
+  },
+  {
+    "first": "erent",
+    "second": "rerent",
+    "correct": "rerent",
+    "verdict": "second",
+    "note": "Above the struck ending stands r-e-r-e-n-t."
+  },
+  {
+    "first": "",
+    "second": "que",
+    "correct": "que[?]",
+    "verdict": "second",
+    "note": "'que' stands before 'Grecs', written heavily (perhaps over 'aux'), with the caret for 'les' after it; it does not appear to be cancelled."
+  },
+  {
+    "first": "des moindres",
+    "second": "de celles",
+    "correct": "des ~~celles~~ ^~~moindres~~[?]^",
+    "verdict": "neither",
+    "note": "'des' stands with its s. 'celles' has a stroke through it, and the word written above it (probably 'moindres') also has a line through its whole length, so neither word is left standing."
+  }
+]

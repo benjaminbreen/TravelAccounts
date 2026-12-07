@@ -1,0 +1,15 @@
+[
+ {
+  "first": "i adiouterai",
+  "second": "ie dirai",
+  "correct": "ie dirai",
+  "verdict": "second"
+ },
+ {
+  "first": "trouve quelquefois",
+  "second": "trouue quelque fois",
+  "correct": "trouve quelque fois",
+  "verdict": "first",
+  "note": "Later-hand 'trouve' has v. The word division (quelque fois) is a minor difference and is left."
+ }
+]

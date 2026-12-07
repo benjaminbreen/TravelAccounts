@@ -1,0 +1,16 @@
+[
+ {
+  "first": "acorder",
+  "second": "accorder",
+  "correct": "accorder",
+  "verdict": "second",
+  "note": "a small second c stands between c and o"
+ },
+ {
+  "first": "Saint",
+  "second": "Sainct",
+  "correct": "Sainct",
+  "verdict": "second",
+  "note": "n, c, t after Sai"
+ }
+]

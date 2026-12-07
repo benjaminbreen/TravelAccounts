@@ -1,0 +1,22 @@
+[
+ {
+  "first": "",
+  "second": "tout",
+  "correct": "tout",
+  "verdict": "second",
+  "note": "'tout' stands clear after 'gouuernent'; the stroke begins at 'ont tousiours'."
+ },
+ {
+  "first": "leur",
+  "second": "",
+  "correct": "leur",
+  "verdict": "first",
+  "note": "'leur' written above the struck line end is not struck."
+ },
+ {
+  "first": "asseurés",
+  "second": "assurés",
+  "correct": "assurés",
+  "verdict": "second"
+ }
+]

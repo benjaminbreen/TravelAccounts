@@ -1,0 +1,89 @@
+[
+  {
+    "first": "+",
+    "second": "",
+    "correct": "^+^",
+    "verdict": "equivalent",
+    "note": "A small cross stands above 'essuiames'; the first reader gives it in the text, the second in the notes."
+  },
+  {
+    "first": "des",
+    "second": "",
+    "correct": "~~des~~",
+    "verdict": "second",
+    "note": "The stroke through 'fus consolé de voir que' runs on through 'des'."
+  },
+  {
+    "first": "attendirent",
+    "second": "attendoient",
+    "correct": "attendoient",
+    "verdict": "second"
+  },
+  {
+    "first": "Enfin",
+    "second": "",
+    "correct": "",
+    "verdict": "second",
+    "note": "Placement: the rewritten 'Enfin' stands above the line after 'entrasmes'."
+  },
+  {
+    "first": "",
+    "second": "Enfin",
+    "correct": "Nous entrasmes ^Enfin^ auec",
+    "verdict": "second",
+    "note": "Same difference of placement."
+  },
+  {
+    "first": "Je",
+    "second": "Ie",
+    "correct": "Je",
+    "verdict": "first",
+    "note": "The capital descends below the line."
+  },
+  {
+    "first": "Paquet",
+    "second": "Pacquet",
+    "correct": "Pacquet",
+    "verdict": "second"
+  },
+  {
+    "first": "",
+    "second": "|",
+    "correct": "|",
+    "verdict": "second",
+    "note": "A vertical stroke stands before the struck 'Mais estant tombé'."
+  },
+  {
+    "first": "Thessalonique",
+    "second": "Thessal= onique",
+    "correct": "Tessal[?]=\nonique",
+    "verdict": "neither",
+    "note": "Divided 'Tessal=' / 'onique' in the margin; no h can be seen after the capital, which is heavily written."
+  },
+  {
+    "first": "i",
+    "second": "j",
+    "correct": "j",
+    "verdict": "second",
+    "note": "'j'avois' in the marginal passage (later hand)."
+  },
+  {
+    "first": "retenu",
+    "second": "retenue",
+    "correct": "retenue",
+    "verdict": "second"
+  },
+  {
+    "first": "accompagnée",
+    "second": "acompagnée",
+    "correct": "acompagnée",
+    "verdict": "second"
+  },
+  {
+    "first": "iours",
+    "second": "jours",
+    "correct": "jours",
+    "verdict": "second",
+    "note": "Marginal passage, later hand."
+  }
+]

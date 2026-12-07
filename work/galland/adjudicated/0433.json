@@ -1,0 +1,16 @@
+[
+ {
+  "first": "quelque",
+  "second": "",
+  "correct": "~~quelque chose~~",
+  "verdict": "second",
+  "note": "the stroke runs through both words; \"le vent\" above replaces them"
+ },
+ {
+  "first": "",
+  "second": "+++ L eau tomboit",
+  "correct": "^ou +++^ L'eau tomboit[?]",
+  "verdict": "second",
+  "note": "'ou' and a sign of three crosses above the line; 'L'eau' stands, the next letters are heavily inked over and end in 'boit' in the margin; 'iettoit' at the start of the next line is struck"
+ }
+]

@@ -1,0 +1,18 @@
+{
+ "leaf": 232,
+ "kind": "journal",
+ "running_head": "17",
+ "entries": [
+  {
+   "continued": true,
+   "date_ms": "",
+   "date_iso": null,
+   "place_ms": "",
+   "margin": "",
+   "text": "~~escrit~~ ^graué^ en lettres grecques qui conte=\nnoient quatre inscriptions faites\nsous différens Empereurs Romains\noù il estoit parlé d'vn Bacchus Briséen,\net de certains ieux appellés Iselysiens\nqui se celebroient a ~~l'~~^son^ honneur ~~du\nmesme Dieu~~. Et ce qu'il y auoit de plus\ncurieux estoit vne lettre de l'Empereur\nM[arc]. Aurele n'estant encore que Cesar\naddressée aux ~~Confreres~~ ^mystes^ de ce dieu, par\nla quelle il les remercie des complimens\nqu'ils luy auoient faits ~~a~~ ^lors^ la naissance\nd'vn fils qui luy estoit né.\nLa plus ancienne de ces Inscriptions\n~~parloit~~ ^faisoit mention^ de l'Empereur Domitien de\nqui l'on auoit effacé le nom exprés, comme\nil estoit aisé de le voir, puisque d'ailleurs\ntoute l'Inscription estoit tres bien con-\nseruée. Il y a lieu de soupçonner que\ncela peut auoir esté fait apres sa\nmort en haine de ses mechantes",
+   "translation": "engraved in Greek letters, which contained four inscriptions made under different Roman emperors, in which there was mention of a Bacchus Briséen [Briseus] and of certain games called Iselysiens [?], which were celebrated in his honour. And what was most curious was a letter of the Emperor M[arcus] Aurele [Aurelius], when he was still only Caesar, addressed to the mystes [initiates] of this god, in which he thanks them for the compliments they had paid him at the birth of a son who had been born to him.\n\nThe oldest of these inscriptions made mention of the Emperor Domitian, whose name had been deliberately erased, as was easy to see, since the rest of the inscription was very well preserved. There is reason to suspect that this may have been done after his death out of hatred for his wicked"
+  }
+ ],
+ "uncertain": "'graué' above struck 'escrit'; 'son' above struck 'l''; 'du mesme Dieu' struck; 'mystes' above struck 'Confreres'; 'lors' above struck 'a' (no 'de' added, reading 'lors' slightly doubtful); 'faisoit mention' in the right margin with a line to struck 'parloit'. These corrections are in a smaller hand and may be later; hand not certain. 'Iselysiens' read as written; the second and third letters are not fully certain. 'M.' expanded as M[arc]; the scribe writes only 'M.'.",
+ "summary": "Description of the large marble with Greek inscriptions from the Roman imperial period mentioning Bacchus Briseus and games in his honour, including a letter of Marcus Aurelius as Caesar thanking the god's initiates for congratulations on a son's birth; the oldest names Domitian, whose name had been deliberately erased."
+}

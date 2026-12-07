@@ -1,0 +1,15 @@
+[
+ {
+  "first": "Na",
+  "second": "Na=",
+  "correct": "Na=",
+  "verdict": "second"
+ },
+ {
+  "first": "vn",
+  "second": "un",
+  "correct": "un",
+  "verdict": "second",
+  "note": "Later hand, round u."
+ }
+]

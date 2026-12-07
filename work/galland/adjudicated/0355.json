@@ -1,0 +1,37 @@
+[
+  {
+    "first": "Isle",
+    "second": "Jsle ou",
+    "correct": "Isle, ou",
+    "verdict": "second",
+    "note": "ou is smeared but has no stroke through it and stands. The capital is convention only (one form for I and J); I kept."
+  },
+  {
+    "first": "deuotion porta",
+    "second": "déuotion engagea",
+    "correct": "déuotion ~~de~~ ^~~porta~~^ ^engagea^",
+    "verdict": "second",
+    "note": "porta above the line is struck; engagea, between two rules in the left margin, replaces it."
+  },
+  {
+    "first": "C est",
+    "second": "Cet",
+    "correct": "Cet[?]",
+    "verdict": "second",
+    "note": "C'est with the ending overwritten to make Cet."
+  },
+  {
+    "first": "parceque",
+    "second": "et parce que",
+    "correct": "^fait,^ et parceque",
+    "verdict": "second",
+    "note": "et is not struck; caret marks below it place fait before it. Word division of parceque left as in the first reading."
+  },
+  {
+    "first": "Il",
+    "second": "Jl",
+    "correct": "Il",
+    "verdict": "equivalent",
+    "note": "Convention only: this hand has one capital form for I and J; the first reading's I is kept."
+  }
+]

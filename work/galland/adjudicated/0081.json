@@ -1,0 +1,29 @@
+[
+ {
+  "first": "esté",
+  "second": "eté",
+  "correct": "eté",
+  "verdict": "second",
+  "note": "Marginal addition; no s."
+ },
+ {
+  "first": "sçauez",
+  "second": "sçaués",
+  "correct": "sçaués",
+  "verdict": "second"
+ },
+ {
+  "first": "dans",
+  "second": "dan",
+  "correct": "dan[?]",
+  "verdict": "second",
+  "note": "No final s; the vowel may be e."
+ },
+ {
+  "first": "Mais l",
+  "second": "",
+  "correct": "Mais l",
+  "verdict": "first",
+  "note": "No stroke visible through 'Mais'; 'l'' stands before the struck interlinear phrase."
+ }
+]

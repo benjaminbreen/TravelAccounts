@@ -1,0 +1,27 @@
+{
+  "leaf": 517,
+  "kind": "journal",
+  "running_head": "302",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "",
+      "date_iso": null,
+      "place_ms": "",
+      "margin": "",
+      "text": "que l'eau du fond du Bosphore est plus\nsalée que celle qui est au dessus on peut dem=\nander pourquoi il arriue ici le contraire\nde ce que l'on remarque dans la grande Mer\nou l'eau douce est au dessous, et l'eau salée au\ndessus. Il me semble que l'eau salée estant\nici en plus de volume, elle suit la nature des\nchoses pesantes qui supportent tousiours les plus\nlegeres.\nJe finis en vous informant que la fieure\nquarte m'aiant repris en venant ici ie l'ai\nchassée vne autrefois par trois prises de Kina\nKina qui m'ont esté ordonnées ~~de cette maniere~~\npar le Medecin de M[onsieu]r. de Guilleragues ~~afin de~~\n~~de la mieux [illegible]~~.",
+      "translation": "that the water at the bottom of the Bosphorus is saltier than the water above it, one may ask why the contrary happens here of what is observed in the open sea, where the fresh water is below and the salt water above. It seems to me that the salt water, being here in greater volume, follows the nature of heavy things, which always bear up the lighter ones.\n\nI end by informing you that the quartan fever having taken hold of me again on my way here, I drove it off once more with three doses of Kina Kina [quinine bark], which were prescribed for me by the physician of Monsieur de Guilleragues."
+    },
+    {
+      "continued": false,
+      "date_ms": "ce 1. Nouembre 1680",
+      "date_iso": "1680-11-01",
+      "place_ms": "",
+      "margin": "[later hand] Veu[?] et\nexaminé\nMoreau de Mautour",
+      "text": "Je suis\nMonsieur\nVostre tres humble et tres\nobeissant seruiteur\nce 1. Nouembre\n1680\nGalland",
+      "translation": "I am, Sir, your most humble and most obedient servant, Galland. 1 November 1680."
+    }
+  ],
+  "uncertain": "Line 8: 'supportent' is partly covered by an ink blot or overwriting before 'tousiours'. Lines 13-15: 'de cette maniere' struck; 'afin de / de la mieux ...' struck, last word not legible (perhaps a form of 'determiner'). At the lower left, in a different hand, a note reads 'Veu[?] et / examiné / Moreau de Mautour', underlined with a long flourish; the first word is doubtful. The year '1680' stands on the same line as 'Moreau de Mautour', just left of the paraph, below 'ce 1. Nouembre'; taken here as part of the letter's date line. The paraph before 'Galland' and the library stamp are not transcribed.",
+  "summary": "Galland explains the saltier bottom water of the Bosphorus by its greater volume and weight, and closes the letter saying his quartan fever returned and was cured with three doses of quinine prescribed by the physician of M. de Guilleragues. The letter is signed Galland and dated 1 November 1680, with a later note 'examined' by Moreau de Mautour."
+}

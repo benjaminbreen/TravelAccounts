@@ -1,0 +1,23 @@
+[
+  {
+    "first": "la",
+    "second": "le",
+    "correct": "la",
+    "verdict": "first",
+    "note": "the vowel is a closed a; there is a blot at its foot"
+  },
+  {
+    "first": "fon",
+    "second": "fon=",
+    "correct": "fon=",
+    "verdict": "second",
+    "note": "two short strokes"
+  },
+  {
+    "first": "ruinez",
+    "second": "ruinés",
+    "correct": "ruinez",
+    "verdict": "first",
+    "note": "the last letter is a z with a cross-stroke, unlike the s of renuersés beside it"
+  }
+]

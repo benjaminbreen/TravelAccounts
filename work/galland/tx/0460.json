@@ -1,0 +1,20 @@
+{
+  "leaf": 460,
+  "kind": "journal",
+  "running_head": "245",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "",
+      "date_iso": null,
+      "place_ms": "",
+      "margin": "",
+      "text": "et represente d'vn costé deux testes l'vne\nd'vn viellard auec vne barbe et l'autre\nd'vn ieune homme sans barbe iointes\na peu pres comme les deux testes de Janus.\n~~qu'on voit dans les Medailles Romaines~~. Au\nreuers il y a vne double hache auec vne\ngrappe de raisin, vn hibou et le mot ΤΕΝΕΔΙ-\nΩΝ[?] au milieu d'vne couronne de feuillages.\nNous sommes obligé ~~a l'Epitomateur~~ ^a celuy qui a fait l'abbregé^ de\nStephanus de n'auoir point retranché la\nparticularité qu'il a tirée du liure d'Aristote\ntouchant la Republique de Tenedos qui nous\napprend ce qui a donné occasion aux Insu-\nlaires de fabriquer cette medaille. Aristote\na remarqué qu'vn certain Roy de cette Isle\nauoit fait vne loy par laquelle les adulteres\ntant l'homme que la femme estoient con-\ndamnés a la mort, et que son fils aiant esté\nconuaincu de ce crime, il n'auoit point vou-\nlu qu'il fut exempt du chastiment qu'il auoit\nordonné. Depuis cela la hache de Tenedos",
+      "translation": "...and shows on one side two heads, one of an old man with a beard and the other of a young man without a beard, joined much like the two heads of Janus. On the reverse there is a double axe with a bunch of grapes, an owl, and the word ΤΕΝΕΔΙΩΝ [of the Tenedians] in the middle of a wreath of leaves.\n\nWe are obliged to the man who made the abridgement of Stephanus [Stephanus of Byzantium] for not having cut out the detail he took from Aristotle's book on the constitution of Tenedos, which tells us what gave the islanders occasion to strike this medal. Aristotle remarked that a certain king of this island had made a law by which adulterers, both the man and the woman, were condemned to death, and that when his son was convicted of this crime he would not allow him to be exempt from the punishment he had ordained. Since then the axe of Tenedos",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "'Janus' has its last letters written over a first attempt. The whole line 'qu'on voit dans les Medailles Romaines' is struck. The Greek word is divided ΤΕΝΕΔΙ- / ΩΝ; the first letter of the second line could be Ω or Σ; Δ is written like a capital A. 'a l'Epitomateur' is struck and 'a celuy qui a fait l'abbregé' written above. The end of 'Stephanus' is overwritten. 'viellard' as written.",
+  "summary": "Description of the Tenedos coin: a double head on the obverse and a double axe, grapes, owl and the legend of the Tenedians on the reverse. Galland explains the axe from Aristotle's account, preserved in the epitome of Stephanus, of a king of Tenedos who let his own son suffer his law against adultery."
+}

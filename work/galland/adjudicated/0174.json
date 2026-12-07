@@ -1,0 +1,30 @@
+[
+  {
+    "first": "ce qui",
+    "second": "",
+    "correct": "~~ce qui~~",
+    "verdict": "second",
+    "note": "The marginal words are scribbled over with loops, most heavily on 'ce'."
+  },
+  {
+    "first": "vrai",
+    "second": "vray",
+    "correct": "vray",
+    "verdict": "second",
+    "note": "The last letter has a descender."
+  },
+  {
+    "first": "",
+    "second": "est aisé",
+    "correct": "~~est aisé~~",
+    "verdict": "first",
+    "note": "A stroke runs through both words."
+  },
+  {
+    "first": "prattiquent",
+    "second": "pratiquent",
+    "correct": "prattiquent",
+    "verdict": "first",
+    "note": "Two t."
+  }
+]

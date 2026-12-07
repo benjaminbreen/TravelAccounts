@@ -1,0 +1,23 @@
+[
+  {
+    "first": "donc",
+    "second": "",
+    "correct": "~~donc[?]~~",
+    "verdict": "neither",
+    "note": "a stroke runs through the word; reading doubtful"
+  },
+  {
+    "first": "",
+    "second": "le tems La connoissance que i en me marquer",
+    "correct": "le tems. La connoissance que i'en ... me marquer",
+    "verdict": "second",
+    "note": "the strokes stop before these words"
+  },
+  {
+    "first": "",
+    "second": "galeres si veritable",
+    "correct": "galeres ... si veritable",
+    "verdict": "second",
+    "note": "not reached by the strokes"
+  }
+]

@@ -1,0 +1,16 @@
+[
+  {
+    "first": "eux",
+    "second": "ceux",
+    "correct": "ceux",
+    "verdict": "second",
+    "note": "Four letters; the first two are c and e (the c is formed like an e)."
+  },
+  {
+    "first": "moyen",
+    "second": "ieune",
+    "correct": "ieune",
+    "verdict": "second",
+    "note": "Dotted i, e, u, n, e."
+  }
+]

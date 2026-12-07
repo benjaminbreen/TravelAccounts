@@ -1,0 +1,23 @@
+[
+  {
+    "first": "Chembers",
+    "second": "Chemberr",
+    "correct": "Chembers[?]",
+    "verdict": "first",
+    "note": "the last letter has the form of this hand's final s, as in 'Gonos'"
+  },
+  {
+    "first": "passasmes",
+    "second": "passames",
+    "correct": "passasmes",
+    "verdict": "first",
+    "note": "a small short s stands between a and m"
+  },
+  {
+    "first": "Cher",
+    "second": "Kher",
+    "correct": "Kher",
+    "verdict": "second",
+    "note": "the capital is angular, like the K of 'Khora' on this page, not the round C of 'Chembers'"
+  }
+]

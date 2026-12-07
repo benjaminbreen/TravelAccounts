@@ -1,0 +1,18 @@
+{
+ "leaf": 455,
+ "kind": "journal",
+ "running_head": "240",
+ "entries": [
+  {
+   "continued": true,
+   "date_ms": "Samedi 14.",
+   "date_iso": "1680-09-14",
+   "place_ms": "",
+   "margin": "14. oct.",
+   "text": "Samedi 14e. d'ou nous partismes auec\nvn autre Chember qui n'estoit arriué\nque le iour d'auparauant, quoy qu'il\nfut parti de Smyrne 4. iours auant\nnous. La Tramontane ne permit point\nque nous ~~passass~~^fussi^ons plus loin que le\nCap de Baba bouroun d'ou il n'y a que\ndix à douze mille de trajet iusqu'à\nMolyuo. Nous moüillasmes au dessous\net le moüillage y est tres bon pour ce vent\net le Leuant, assez pres du tombeau\nd'vn Turc éleué sur la pointe du Cap\nqui en a tiré son nom, parce qu'on l'\nappelloit Baba à cause de sa vieillesse,\ncomme on appelle encore parmi les Turcs\nceux qui ont la barbe blanche au lieu\nde les appeller par leur veritable nom\nlors qu'on l'ignore. Du haut de la coste\nqui est là assés escarpée, il parut sur le\nsoir vne bande de sept cheures sauuages.\nTrois Turcs du Chember qui nous",
+   "translation": "Saturday the 14th, from where we left with another Chomber [a small Turkish vessel], which had arrived only the day before although it had left Smyrne [Smyrna, İzmir] four days before us. The Tramontane [north wind] did not allow us to get further than Cape Bababouroun [Baba Burnu], from where it is only ten to twelve miles across to Molyuo [Molyvos]. We anchored below it, and the anchorage there is very good for this wind and the east wind, quite near the tomb of a Turk raised on the point of the cape, which has taken its name from him, because he was called Baba on account of his old age, as among the Turks those who have white beards are still called, instead of by their real name when it is not known. From the top of the coast, which is rather steep there, a band of seven wild goats appeared towards evening. Three Turks from the Chember who"
+  }
+ ],
+ "uncertain": "The left margin has '14. oct.' (the next page has '15. oct.' beside 'dimanche 15'). date_iso follows the marginal month, but 14 October 1680 was a Monday, not a Saturday; Saturday 14 fits September 1680 or October 1679. The boat is spelled 'Chomber' in line 2 and 'Chember' in the last line. Line 6: 'passass' struck and 'fussi' written above, giving 'fussions'. 'Turcs' could be read 'Tures'. Paraph at foot not transcribed.",
+ "summary": "On Saturday the 14th Galland's boat leaves Molyvos with another Turkish boat from Smyrna but the north wind stops them at Cape Bababouroun, where they anchor near the tomb of the Turk 'Baba' who gave the cape its name; in the evening seven wild goats appear on the cliffs."
+}

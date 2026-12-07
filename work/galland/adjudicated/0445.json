@@ -1,0 +1,22 @@
+[
+ {
+  "first": "il ils",
+  "second": "elle",
+  "correct": "~~il~~^elle^",
+  "verdict": "second",
+  "note": "\"il\" on the line altered to \"elle\" by \"le\" added above it"
+ },
+ {
+  "first": "adorés",
+  "second": "adorée",
+  "correct": "adorée",
+  "verdict": "second",
+  "note": "final e squeezed in after \"adoré\""
+ },
+ {
+  "first": "Grynæus",
+  "second": "Grynaus",
+  "correct": "Grynæus[?]",
+  "verdict": "first"
+ }
+]

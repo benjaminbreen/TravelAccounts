@@ -1,0 +1,30 @@
+[
+  {
+    "first": "con",
+    "second": "con=",
+    "correct": "con=",
+    "verdict": "second",
+    "note": "double stroke"
+  },
+  {
+    "first": "",
+    "second": "le",
+    "correct": "le",
+    "verdict": "second",
+    "note": "'le' is written above the end of the line, over 'qui en fait'"
+  },
+  {
+    "first": "qui en",
+    "second": "il est",
+    "correct": "qui en[?]",
+    "verdict": "unreadable",
+    "note": "two or three small words above struck 'lequel est'; the last looks like 'en', the rest cannot be settled"
+  },
+  {
+    "first": "de d vn chacun",
+    "second": "des deffuns",
+    "correct": "des deffuns[?]",
+    "verdict": "second",
+    "note": "'d'vn' and 'chascun' are both struck; the words above 'puissance' read as 'des deffuns' with doubt"
+  }
+]

@@ -1,0 +1,49 @@
+[
+ {
+  "first": "y pourroit luy meme resister cela",
+  "second": "",
+  "correct": "",
+  "verdict": "second",
+  "note": "the interlinear words (pouuoir eux meme resister) and cela are struck; the stroke stops short of the y"
+ },
+ {
+  "first": "establissement",
+  "second": "Etablissement",
+  "correct": "Etablissement",
+  "verdict": "second"
+ },
+ {
+  "first": "fort",
+  "second": "",
+  "correct": "",
+  "verdict": "second",
+  "note": "the small word above seroit is struck"
+ },
+ {
+  "first": "",
+  "second": "quois",
+  "correct": "quois[?]",
+  "verdict": "second"
+ },
+ {
+  "first": "",
+  "second": "&",
+  "correct": "&[?]",
+  "verdict": "second",
+  "note": "a sign after ornée that looks like & ; could be an insertion mark"
+ },
+ {
+  "first": "Mathias",
+  "second": "Matthias",
+  "correct": "Matthias",
+  "verdict": "second",
+  "note": "two t"
+ },
+ {
+  "first": "i",
+  "second": "j",
+  "correct": "i",
+  "verdict": "first",
+  "note": "short letter, no descender"
+ }
+]

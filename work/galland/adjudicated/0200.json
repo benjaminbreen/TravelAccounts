@@ -1,0 +1,51 @@
+[
+ {
+  "first": "cette",
+  "second": "ceste",
+  "correct": "ceste",
+  "verdict": "second",
+  "note": "long s and t"
+ },
+ {
+  "first": "neanmoins",
+  "second": "",
+  "correct": "",
+  "verdict": "second",
+  "note": "the insertion stands above fait acquisition, not at the head of the line"
+ },
+ {
+  "first": "",
+  "second": "neanmoins",
+  "correct": "neanmoins",
+  "verdict": "second",
+  "note": "same insertion"
+ },
+ {
+  "first": "Numerien",
+  "second": "Numerion",
+  "correct": "Numerion",
+  "verdict": "second",
+  "note": "o before the final n"
+ },
+ {
+  "first": "dans",
+  "second": "",
+  "correct": "",
+  "verdict": "second",
+  "note": "aussi en is written above dans le, beginning over dans"
+ },
+ {
+  "first": "au revers",
+  "second": "dans",
+  "correct": "dans",
+  "verdict": "second",
+  "note": "au revers stands lower, after the blot, in the interlinear row over the next line"
+ },
+ {
+  "first": "",
+  "second": "au revers",
+  "correct": "au revers",
+  "verdict": "second",
+  "note": "same; it follows l'Egypte qui, a struck word and the blot"
+ }
+]

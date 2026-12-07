@@ -1,0 +1,23 @@
+[
+ {
+  "first": "voyagés",
+  "second": "dans le commerce du monde",
+  "correct": "~~voyagés[?]~~ dans le commerce du monde",
+  "verdict": "second",
+  "note": "the word above veu le monde is itself struck; the phrase in the left margin between rules replaces it"
+ },
+ {
+  "first": "à peu pres",
+  "second": "se vestent apeupres",
+  "correct": "se vestent[?] à peu pres",
+  "verdict": "second",
+  "note": "word above struck s'habillent: tall s at the start and tall st in the middle, se vestent probable"
+ },
+ {
+  "first": "",
+  "second": "naturellement",
+  "correct": "~~naturellement~~[?]",
+  "verdict": "first",
+  "note": "a line runs through the word, with a row of dots over its end; whether struck stays doubtful"
+ }
+]

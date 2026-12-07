@@ -1,0 +1,18 @@
+{
+  "leaf": 267,
+  "kind": "journal",
+  "running_head": "52",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "",
+      "date_iso": null,
+      "place_ms": "",
+      "margin": "Dans vn autre voiage\nque i'y fis en 1687. vn\nCaloier m'asseura qu'il\nauoit eu entrée dans\ncette Tour et qu'il y auoit\nveu plusieurs M[anu]s[crit]s.",
+      "text": "auec toute son authorité, parcequ=\nil y auoit dans le Monastere deux\nregles également[?] indispensa-\nbles, et auxquelles c'estoit vn grand\ncrime parmi eux de contreuenir,\nl'vne de ne laisser passer la porte a\naucune femme et l'autre de n'ad=\nmettre aucun estranger dans la\ntour dont on luy parloit. Il adiousta\nqu'on pouuoit le croire sur sa parole\nqu'il n'y auoit la pour tout manus\ncrit que deux Euangiles, et que s'il y\nen auoit d'autres il les feroit sortir\npour me donner la satisfaction\nde les voir.\nIl ne fallut pas dauantage pour\nme persuader qu'il n'y a plus que des\nManuscrits fort communs dans ce\nMonastere, et qu'il falloit à l'aue\nnir que les Curieux cessassent\nd'y songer. ~~dauantage~~.",
+      "translation": "with all his authority, because there were in the Monastery two equally indispensable rules, which it was a great crime among them to contravene: one, not to let any woman pass the gate, and the other, not to admit any stranger into the tower he was being asked about. He added that we could take his word for it that there were no manuscripts there except two Gospel books, and that if there were others he would have them brought out to give me the satisfaction of seeing them.\n\nNothing more was needed to persuade me that there are now only very common Manuscripts in this Monastery, and that in future the Curious should stop thinking about it.\n\n[Marginal note:] On another journey that I made there in 1687, a Caloier [Greek monk] assured me that he had had entry into this Tower and that he had seen several manuscripts there."
+    }
+  ],
+  "uncertain": "Line 3: 'également' has letters written over or corrected in the middle ('égal' followed by an overwritten syllable and 'lement'); the reading is doubtful. 'parcequ=' with a double hyphen at the line end. 'dauantage' at the end of the last line is struck through. The note in the left margin (about a visit in 1687) is in a smaller, lighter writing and is a later addition; it has its own paraph beneath it. 'Mss.' in the note is expanded as 'manuscrits'. Paraph at foot not transcribed.",
+  "summary": "The abbot of Nea Moni refuses Galland entry to the tower, citing rules against admitting women or strangers, and says it holds only two Gospel books; Galland concludes that only common manuscripts remain. A marginal note adds that on a later visit in 1687 a monk told him he had seen several manuscripts in the tower."
+}

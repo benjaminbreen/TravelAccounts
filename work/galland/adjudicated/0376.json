@@ -1,0 +1,69 @@
+[
+  {
+    "first": "pouvoir",
+    "second": "pouuoir",
+    "correct": "pouuoir",
+    "verdict": "second",
+    "note": "Marginal passage: rounded u, not v."
+  },
+  {
+    "first": "souffrimes avant",
+    "second": "souffrismes auant",
+    "correct": "souffrismes auant[?]",
+    "verdict": "second",
+    "note": "Long s before mes; u in auant; the end of auant is lost at the edge."
+  },
+  {
+    "first": "arriver",
+    "second": "arriuer",
+    "correct": "arriuer",
+    "verdict": "second"
+  },
+  {
+    "first": "auparavant",
+    "second": "auparauant",
+    "correct": "auparauant",
+    "verdict": "second"
+  },
+  {
+    "first": "olivier",
+    "second": "oliuier",
+    "correct": "oliuier",
+    "verdict": "second"
+  },
+  {
+    "first": "",
+    "second": "lassitude et de foiblesse",
+    "correct": "lassitude et de foiblesse",
+    "verdict": "second",
+    "note": "The horizontal line through these words is thin and pale like the lattice of cancellation lines and leaves no coherent text; treated as part of the general cancellation, not a separate strike."
+  },
+  {
+    "first": "",
+    "second": "estoit moins",
+    "correct": "estoit moins",
+    "verdict": "second",
+    "note": "As the previous record."
+  },
+  {
+    "first": "tant",
+    "second": "tout",
+    "correct": "tant",
+    "verdict": "first",
+    "note": "Second letter is a, unlike the o of tout in line 2."
+  },
+  {
+    "first": "",
+    "second": "esprits nous le suiuismes",
+    "correct": "esprits nous le suiuismes",
+    "verdict": "second",
+    "note": "As for lassitude et de foiblesse."
+  },
+  {
+    "first": "où",
+    "second": "bientost au Monastere ou",
+    "correct": "bientost au Monastere ou",
+    "verdict": "second",
+    "note": "As for lassitude et de foiblesse; no accent visible on ou."
+  }
+]

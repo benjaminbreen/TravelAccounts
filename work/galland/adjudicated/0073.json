@@ -1,0 +1,42 @@
+[
+ {
+  "first": "tient",
+  "second": "",
+  "correct": "tient",
+  "verdict": "first",
+  "note": "No stroke visible through 'tient'; 'pretend' written above it."
+ },
+ {
+  "first": "preser",
+  "second": "preser=",
+  "correct": "preser=",
+  "verdict": "second"
+ },
+ {
+  "first": "commenç",
+  "second": "commença",
+  "correct": "commenç",
+  "verdict": "first",
+  "note": "The stroke covers 'ant'."
+ },
+ {
+  "first": "vne quarriere",
+  "second": "",
+  "correct": "vne quarrierre",
+  "verdict": "neither",
+  "note": "Stands before the insertion, as in the first reading; spelled quarrierre."
+ },
+ {
+  "first": "",
+  "second": "vne quarrierre",
+  "correct": "",
+  "verdict": "first",
+  "note": "'dans l'Isle' is written above ', d'ou' after the noun, with no caret; the noun is not repeated here."
+ },
+ {
+  "first": "touiours",
+  "second": "tousiours",
+  "correct": "tousiours",
+  "verdict": "second"
+ }
+]

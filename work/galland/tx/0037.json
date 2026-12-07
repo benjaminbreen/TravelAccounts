@@ -1,0 +1,22 @@
+{
+  "leaf": 37,
+  "kind": "journal",
+  "running_head": "31",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "la nuict du cinq au six",
+      "date_iso": "1679-10-06",
+      "place_ms": "",
+      "margin": "",
+      "text": "lendemain~~:~~ ~~parceque bien que~~ la Tramontane\nqui souffloit ~~fust beaucoup pour~~ ^etoit[?] favorable a^ nostre route;\n~~Neanmoins~~ ^Mais^ elle donnoit si fort au trauers\nde l'entrée du Port, qu'il n'y eut pas eu\nmoien d'en sortir, pour nous mettre a la\nvoile. ~~Mais~~ le vent ~~ayant~~ changea la nuict\ndu cinq au six et ~~se remettre~~ ^se tourna^ au Lebeche qui\nn'estoit pas seulement bon pour nous faire\nsortir hors du port, mais encore ~~fauorable~~ pour\nle chemin que nous auions a tenir; M[onsieu]r. le\nMarquis De la Porte ~~leua~~ ^fit lever^ l'ancre des la pointe\ndu jour, et ~~fit~~ remorquer son vaisseau hors du\nport par les chaloupes des autres vaisseaux, par\nce que le vent ~~ne souffloit~~ ^n'etoit^ pas assés fort pour ~~faire~~ se\nseruir des voiles. Les vaisseaux et ^les^ autres basti=\nmens iusqu'au nombre de treize qui ~~de~~\n~~uoient aller~~ ^estoient^ sous son escorte ne differerent\npas ~~long temps~~ a le suiure. Ils demeurerent\ntous sur les bords en attendant que M[onsieu]r. ~~l'Am~~ ^de Guilleragues^\n~~bassadeur~~ se fut embarqué, excepté le vaisseau\ndu Roy qui moüilla, pour ne pas estre exposé\na s'approcher trop prés de la Coste. ~~Enfin il~~ ^peu apres^\n~~ne fut pas plustost arriué auec Madame l'Am~~",
+      "translation": "next day. The Tramontane [north wind] that was blowing was favourable to our route; but it blew so hard across the entrance of the harbour that there would have been no means of getting out of it to set sail. The wind changed in the night of the fifth to the sixth and turned to the Lebeche [south-west wind], which was not only good for getting us out of the harbour but also for the course we had to hold. Monsieur the Marquis De la Porte had the anchor weighed at daybreak and had his ship towed out of the harbour by the boats of the other ships, because the wind was not strong enough to use the sails. The ships and the other vessels, thirteen in number, that were under his escort were not slow to follow him. They all stood off and on near the shore waiting until Monsieur de Guilleragues had embarked, except the King's ship, which anchored so as not to be exposed to coming too close to the coast. Shortly after",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "The insertions ('etoit favorable a', 'Mais', 'se tourna', 'fit lever', 'n'etoit', 'les', 'estoient', 'de Guilleragues', 'peu apres') are in a smaller hand, probably later. The 'n'' of 'n'estoit' at the start of line 8 is heavily inked and may be struck. 'changea' could be read 'changé a'. The first word of the insertion in line 2 is read 'etoit' with doubt (it could be 'estoit'). The last line, struck, was the start of a sentence about the ambassador arriving with Madame l'Ambassadrice. A blot in the lower left corner.",
+  "summary": "Galland describes the departure from Malta: a north wind kept the ships in harbour until it shifted south-west in the night of 5-6 October 1679, when the Marquis de la Porte had his ship towed out at dawn and the thirteen vessels under his escort followed, waiting offshore for the ambassador Guilleragues to embark."
+}

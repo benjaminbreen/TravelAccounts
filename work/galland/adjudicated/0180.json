@@ -1,0 +1,23 @@
+[
+ {
+  "first": "en=",
+  "second": "en",
+  "correct": "en=",
+  "verdict": "first",
+  "note": "single stroke at the line end after a divided word; kept as the division mark"
+ },
+ {
+  "first": "=",
+  "second": "",
+  "correct": "=",
+  "verdict": "first",
+  "note": "single stroke at the line end after a divided word; kept as the division mark"
+ },
+ {
+  "first": "esten=",
+  "second": "esten",
+  "correct": "esten=",
+  "verdict": "first",
+  "note": "single stroke at the line end after a divided word; kept as the division mark"
+ }
+]

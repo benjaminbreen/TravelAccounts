@@ -1,0 +1,16 @@
+{
+  "leaf": 445,
+  "kind": "journal",
+  "running_head": "230",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "le Mercredi onzieme",
+      "date_iso": null,
+      "place_ms": "",
+      "margin": "11. oct.[?]\nL. 13.",
+      "text": "ce port aiant cessé auec vn grand Calme,\nnous en sortismes le Mercredi onzieme\nauant le jour et taschasmes d'auancer a\nforce de rames. Mais le mesme vent de\nTramontane aiant recommencé vne autre\nfois nous ne fimes pas grand chemin ~~aiant~~ ^et nous^\n~~esté~~ ^fusmes^ obligés de moüiller apres quelques bordées\ndeuant vne de plusieurs Isles qui sont vis\na vis de Metelin. Les Anciens au rapport\nde Strabon, les appelloient, Hecatonnessi,\ncomme qui auroit dit Apollonnessi, Isles\nconsacrées a Apollon, parce que cette diuinité\n~~payenne~~ s'appelloit aussi du nom d'Hecatos,\net qu'~~il~~^elle^ estoit adorée dans ces Isles de mesme\nqu'en la terre ferme voisine sous les noms\nde Smintheus, Cilleus, et Grynaus. Je\nn'ay rien appris qui puisse accorder le diffe=\nrent des autheurs touchant le nombre qu'il\ny en a, les vns voulant qu'il y en eust\nvingt et les autres quarante. mais ce que\nie sçay est qu'elles ne sont point de ces Isles a"
+    }
+  ],
+  "uncertain": "Date: the text gives only 'le Mercredi onzieme'. The faint marginal note against line 2 looks like '11. oct.' but the month is very pale and not certain; 11 October 1680 was a Friday, while a Wednesday the 11th falls in September 1680 or October 1679, so date_iso is left null. The marginal note and the two interlinear replacements 'et nous' (line 6) and 'fusmes' (line 7) are in a paler ink than the text; I cannot say whose hand. 'L. 13.' in the margin against line 10 is the reference to Strabon's book. Line 2 'Mercredi': the c looks like an e ('Mereredi'); 'sortismes' could be 'sortimes'. Line 11 'Apollonnessi': the fourth and fifth letters are blotted or corrected. Line 14: 'il' of 'qu'il' is overwritten with 'elle' written above, and 'adorée' has its last e added or altered. Line 16 'Grynaus': may be meant for 'Grynæus'; 'Cilleus' could be 'Cillens' (u/n alike). Line 13: the struck word is read 'payenne'."
+}

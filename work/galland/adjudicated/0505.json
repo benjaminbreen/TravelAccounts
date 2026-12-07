@@ -1,0 +1,16 @@
+[
+  {
+    "first": "des",
+    "second": "de",
+    "correct": "des ~~pea~~",
+    "verdict": "neither",
+    "note": "A small s follows 'de'; the struck word is three letters, 'pea', abandoned and begun again on the next line."
+  },
+  {
+    "first": "preuention",
+    "second": "prevention tion",
+    "correct": "^preuention[?]^ / tion",
+    "verdict": "neither",
+    "note": "The insertion stands above the struck 'preoccupa-' with u as in Galland's spelling; 'tion' at the start of the next line is not struck."
+  }
+]

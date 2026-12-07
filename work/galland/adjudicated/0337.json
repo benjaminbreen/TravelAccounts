@@ -1,0 +1,22 @@
+[
+ {
+  "first": "de choses",
+  "second": "",
+  "correct": "~~de~~ ~~choses~~",
+  "verdict": "neither",
+  "note": "both 'de' (line end) and 'choses' (next line) are struck; the struck word is 'choses'"
+ },
+ {
+  "first": "Neanmoins",
+  "second": "Neantmoins",
+  "correct": "Neantmoins",
+  "verdict": "second"
+ },
+ {
+  "first": "",
+  "second": "t",
+  "correct": "auoi~~ent~~^t^",
+  "verdict": "second",
+  "note": "'ent' struck and a faint t in paler ink written above"
+ }
+]

@@ -1,0 +1,1175 @@
+[
+ {
+  "id": "tekirdag",
+  "type": "place",
+  "name": "Rodosto",
+  "forms": [
+   "Rodostone",
+   "Rodosto",
+   "Resiston",
+   "Redeston"
+  ],
+  "modern": "Tekirdağ, Turkey",
+  "lat": 40.9778,
+  "lon": 27.5153,
+  "approx": false,
+  "note": "Town on the Thracian shore of the Sea of Marmara, reached at evening on the way to Constantinople: a roadstead without a harbour, built on two hills and the valley between, with eight or ten mosques, busier than Gallipoli because of the traffic to Adrianople. Galland equates it with the Resiston and Redeston of the ancient geographers. Tekirdağ, the ancient Bisanthe or Rhaedestus.",
+  "sources": [
+   "Wikipedia, \"Tekirdağ\", https://en.wikipedia.org/wiki/Tekirda%C4%9F"
+  ],
+  "checked": true
+ },
+ {
+  "id": "edirne",
+  "type": "place",
+  "name": "Andrinople",
+  "forms": [
+   "Andrinople"
+  ],
+  "modern": "Edirne, Turkey",
+  "lat": 41.677,
+  "lon": 26.556,
+  "approx": false,
+  "note": "Residence of the sultan for part of the year. Travellers from Constantinople shorten the road to it by sailing to Rodosto. Galland saw the Bairam there in 1671-1673 and the sultan's departure for the Kamieniec campaign, and the court sets out to winter there in 1680. A gate of Constantinople is named after it. Edirne, the Ottoman capital before 1453.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "nea-moni",
+  "type": "place",
+  "name": "Neamoni",
+  "forms": [
+   "Neamoni",
+   "neamoni"
+  ],
+  "modern": "Nea Moni, Chios, Greece",
+  "lat": 38.3739,
+  "lon": 26.0556,
+  "approx": false,
+  "note": "Monastery in the mountains of Chios, which Galland visited on 6 May 1680 in search of Greek manuscripts. He describes the church, the patristic manuscripts, a closed tower, about two hundred monks, their lands and flocks, the cistern and the fountain under plane trees. Nea Moni, founded by Constantine IX Monomachos in the mid eleventh century.",
+  "sources": [
+   "Wikipedia, \"Nea Moni of Chios\", https://en.wikipedia.org/wiki/Nea_Moni_of_Chios"
+  ],
+  "checked": true
+ },
+ {
+  "id": "gulf-of-smyrna",
+  "type": "place",
+  "name": "Golfe de Smyrne",
+  "forms": [
+   "Golfe de Smyrne",
+   "golfe de Smyrne"
+  ],
+  "modern": "Gulf of İzmir, Turkey",
+  "lat": 38.5,
+  "lon": 26.85,
+  "approx": true,
+  "note": "The gulf entered at Cape Karaburun. Galland notes its shells, collected by the Dutch consul, the irregular rise and fall of its water, and the imbat, its ordinary summer wind. He follows Strabo in placing Leucae and Phocaea within it. The Gulf of İzmir.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "kea",
+  "type": "place",
+  "name": "Zia",
+  "forms": [
+   "Zia"
+  ],
+  "modern": "Kea, Cyclades, Greece",
+  "lat": 37.62,
+  "lon": 24.33,
+  "approx": true,
+  "note": "Island where the English ship had put in before Milo. Kea, the ancient Ceos, called Zia or Zea by the Franks.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "karaburun",
+  "type": "place",
+  "name": "Cap Carabouroun",
+  "forms": [
+   "Carabouroun",
+   "Cara bouroun",
+   "Kara bouroun"
+  ],
+  "modern": "Karaburun peninsula, İzmir province, Turkey",
+  "lat": 38.633,
+  "lon": 26.517,
+  "approx": true,
+  "note": "Cape at the entrance of the gulf of Smyrna. A Turkish passenger landed there tells Galland that its villages are almost wholly Turkish, ungoverned and given to wine; the country has springs, raisins and good honey. On the return voyage the boat shelters on its eastern side at Nerdeban. The Karaburun peninsula, the ancient Mimas. Its people appear as Karabourniotes.",
+  "sources": [
+   "Wikipedia, \"Karaburun\", https://en.wikipedia.org/wiki/Karaburun"
+  ],
+  "checked": true
+ },
+ {
+  "id": "mykonos",
+  "type": "place",
+  "name": "Mycono",
+  "forms": [
+   "Mycono"
+  ],
+  "modern": "Mykonos, Cyclades, Greece",
+  "lat": 37.45,
+  "lon": 25.35,
+  "approx": true,
+  "note": "The ship passes by night through the strait between Tinos and Mykonos.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "syros",
+  "type": "place",
+  "name": "Syra",
+  "forms": [
+   "Syra",
+   "Syros"
+  ],
+  "modern": "Syros, Cyclades, Greece",
+  "lat": 37.44,
+  "lon": 24.91,
+  "approx": true,
+  "note": "Island passed towards evening, where Galland has never been able to land. Its inhabitants are nearly all Latins, with a bishop, a few priests and a house of two or three French Capuchins. He recalls the quarrel between Guillet and Spon over it. Syros, whose Catholic bishopric dates from the Venetian period.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "venetiko",
+  "type": "place",
+  "name": "Venetico",
+  "forms": [
+   "Venetico"
+  ],
+  "modern": "Venetiko islet, off Cape Masticho, Chios, Greece",
+  "lat": 38.13,
+  "lon": 26.01,
+  "approx": true,
+  "note": "Reef or rock off the southern point of Chios, which the ship approaches before a night of calm. The islet of Venetiko.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "asia-minor",
+  "type": "place",
+  "name": "Asie",
+  "forms": [
+   "Asie",
+   "Anatolie"
+  ],
+  "modern": "Anatolia, Turkey",
+  "lat": 39.0,
+  "lon": 30.0,
+  "approx": true,
+  "note": "The mainland opposite Chios and Lesbos, which Galland also calls Anatolie and identifies with ancient Ionia. Chios draws its wheat from it and goods once crossed from it to the island. The word also names the Asian shore of the Dardanelles and its castle.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "ionia",
+  "type": "place",
+  "name": "Ionie",
+  "forms": [
+   "Ionie",
+   "Ioniens"
+  ],
+  "modern": "Ionia, western coast of Turkey",
+  "lat": 38.2,
+  "lon": 27.2,
+  "approx": true,
+  "note": "Ancient name of the mainland across the channel from Chios. The Ionians counted Chios among their chief cities, and Phocaea stood at the northern edge of their country, founded like the rest by settlers from Attica. The coast between the Hermus and the Maeander.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "algiers",
+  "type": "place",
+  "name": "Alger",
+  "forms": [
+   "Alger"
+  ],
+  "modern": "Algiers, Algeria",
+  "lat": 36.75,
+  "lon": 3.06,
+  "approx": false,
+  "note": "Its corsairs are at war with the English, and its ships call at Chios. Soldiers from Algiers ships stab a Venetian trumpeter at Smyrna and two of them are killed by Venetian sailors. The Ottoman regency of Algiers.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "tunis",
+  "type": "place",
+  "name": "Tunis",
+  "forms": [
+   "Tunis"
+  ],
+  "modern": "Tunis, Tunisia",
+  "lat": 36.8,
+  "lon": 10.18,
+  "approx": false,
+  "note": "Home port of the corsair ship met in the channel of Chios. France and England are at peace with Tunis, and its ships call at Chios. The Ottoman regency of Tunis.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "sifnos",
+  "type": "place",
+  "name": "Siphanto",
+  "forms": [
+   "Siphanto"
+  ],
+  "modern": "Sifnos, Cyclades, Greece",
+  "lat": 36.97,
+  "lon": 24.72,
+  "approx": true,
+  "note": "Island near Milo off which the English pink was found waterlogged. Sifnos, called Siphanto by the Franks.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "stadium-smyrna",
+  "type": "place",
+  "name": "Stadium",
+  "forms": [
+   "Stadium"
+  ],
+  "modern": "İzmir, Turkey",
+  "lat": 38.416,
+  "lon": 27.135,
+  "approx": true,
+  "note": "The ancient stadium of Smyrna. The statues, heads and inscriptions to Dionysus Briseus that Galland copied for Spon were found in a vineyard a little below it. The stadium lay on the western slope of Mount Pagos (Kadifekale); nothing of it stands today.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "council-of-florence",
+  "type": "place",
+  "name": "Concile de Florence",
+  "forms": [
+   "Concile de Florence"
+  ],
+  "modern": "Florence, Italy",
+  "lat": 43.77,
+  "lon": 11.25,
+  "approx": false,
+  "note": "Council at which the Greeks agreed to the procession of the Holy Spirit through the Son, cited against a Greek profession of faith that names the Father alone. The council of Ferrara and Florence, where union between the Greek and Latin churches was proclaimed in 1439.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "jardin-du-roi",
+  "type": "place",
+  "name": "Jardin du Roy",
+  "forms": [
+   "Jardin du Roy",
+   "Jardin Royal"
+  ],
+  "modern": "Jardin des Plantes, Paris, France",
+  "lat": 48.844,
+  "lon": 2.36,
+  "approx": false,
+  "note": "The royal garden of medicinal plants at Paris. Galland does not remember seeing the Leontopetalon there, and he knew the Adrachne only from the account of its late director Marchant. Founded in 1635, now the Jardin des Plantes.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "saip",
+  "type": "place",
+  "name": "Saip",
+  "forms": [
+   "Saip"
+  ],
+  "modern": "Saip, Karaburun, İzmir province, Turkey",
+  "lat": 38.65,
+  "lon": 26.5,
+  "approx": true,
+  "note": "Village nearest the sea at Cape Karaburun, with several mills and an anchorage for the vessels of the country, where the caique lands its Turkish passenger. Saip, now a neighbourhood of Karaburun.",
+  "sources": [
+   "Wikipedia, \"Karaburun\", https://en.wikipedia.org/wiki/Karaburun"
+  ],
+  "checked": true
+ },
+ {
+  "id": "pelinaio",
+  "type": "place",
+  "name": "Mont Saint Elie",
+  "forms": [
+   "mont S[ain]t. Elie",
+   "Saint Elie"
+  ],
+  "modern": "Mount Pelinaio, Chios, Greece",
+  "lat": 38.55,
+  "lon": 26.0,
+  "approx": true,
+  "note": "Highest mountain of Chios, in the north of the island, named from a chapel of Saint Elias on its summit. The caique from Smyrna makes the east coast of the island below it. Mount Pelinaio, whose summit is called Profitis Ilias. Galland gives the same name to Mount Olympus on Lesbos.",
+  "sources": [],
+  "checked": false,
+  "leaves": [
+   [
+    255,
+    255
+   ],
+   [
+    309,
+    309
+   ]
+  ]
+ },
+ {
+  "id": "oinousses",
+  "type": "place",
+  "name": "Agnousès",
+  "forms": [
+   "agnousès",
+   "Spalmador"
+  ],
+  "modern": "Oinousses, Greece",
+  "lat": 38.517,
+  "lon": 26.217,
+  "approx": false,
+  "note": "Islands lying across the channel of Chios, so that from a distance they seem to close it; there is a passage on the island side and another on the mainland side. The Greeks call them Agnousès and the charts Spalmador. The Oinousses, also written Aignousa or Egnousa.",
+  "sources": [
+   "Wikipedia, \"Oinousses\", https://en.wikipedia.org/wiki/Oinousses"
+  ],
+  "checked": true
+ },
+ {
+  "id": "delphinium-chios",
+  "type": "place",
+  "name": "Port Dauphin",
+  "forms": [
+   "port Dauphin",
+   "Delphini-"
+  ],
+  "modern": "Delfini, near Lagkada, Chios, Greece",
+  "lat": 38.4885,
+  "lon": 26.132,
+  "approx": false,
+  "note": "Harbour on the east coast of Chios, north of the town, where the caique is becalmed. Galland gives its ancient name as Delphinium. The bay of Delfini, near the site of the Delphinium that the Athenians fortified in 412 BC.",
+  "sources": [
+   "Wikipedia, \"Delphinium (Chios)\", https://en.wikipedia.org/wiki/Delphinium_(Chios)"
+  ],
+  "checked": true
+ },
+ {
+  "id": "muscovy",
+  "type": "place",
+  "name": "Moscouie",
+  "forms": [
+   "Moscouie"
+  ],
+  "modern": "Russia",
+  "lat": 55.75,
+  "lon": 37.62,
+  "approx": true,
+  "note": "A silver-gilt censer at Nea Moni, with three small bell-towers, was made there, as its lettering showed. Galland counts all Muscovy as dependent on the patriarch of Constantinople. The Russian state; Moscow had its own patriarch from 1589.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "nicaea",
+  "type": "place",
+  "name": "Nicée",
+  "forms": [
+   "Nicée"
+  ],
+  "modern": "İznik, Turkey",
+  "lat": 40.43,
+  "lon": 29.72,
+  "approx": false,
+  "note": "A volume in the abbot's room at Nea Moni held the canons of the council held there, with those of nine other councils, arranged under fifty titles. The first council of Nicaea, 325.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "ancyra",
+  "type": "place",
+  "name": "Ancyre",
+  "forms": [
+   "Ancyre"
+  ],
+  "modern": "Ankara, Turkey",
+  "lat": 39.93,
+  "lon": 32.86,
+  "approx": false,
+  "note": "A volume in the abbot's room at Nea Moni held the canons of the council held there, with those of nine other councils, arranged under fifty titles. The council of Ancyra, 314.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "neocaesarea",
+  "type": "place",
+  "name": "NeoCesarée",
+  "forms": [
+   "NeoCesarée"
+  ],
+  "modern": "Niksar, Turkey",
+  "lat": 40.59,
+  "lon": 36.95,
+  "approx": false,
+  "note": "A volume in the abbot's room at Nea Moni held the canons of the council held there, with those of nine other councils, arranged under fifty titles. The council of Neocaesarea in Pontus, about 315.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "sardica",
+  "type": "place",
+  "name": "Sardis",
+  "forms": [
+   "Sardis"
+  ],
+  "modern": "Sofia, Bulgaria",
+  "lat": 42.7,
+  "lon": 23.32,
+  "approx": false,
+  "note": "A volume in the abbot's room at Nea Moni held the canons of the council held there, with those of nine other councils, arranged under fifty titles. Galland writes Sardis, but the canons are those of the council of Sardica, held about 343.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "gangra",
+  "type": "place",
+  "name": "Gangre",
+  "forms": [
+   "Gangre"
+  ],
+  "modern": "Çankırı, Turkey",
+  "lat": 40.6,
+  "lon": 33.62,
+  "approx": false,
+  "note": "A volume in the abbot's room at Nea Moni held the canons of the council held there, with those of nine other councils, arranged under fifty titles. The council of Gangra in Paphlagonia, about 340.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "laodicea-on-the-lycus",
+  "type": "place",
+  "name": "Laodicée de Phrygie",
+  "forms": [
+   "Laodicée"
+  ],
+  "modern": "Laodicea on the Lycus, near Denizli, Turkey",
+  "lat": 37.836,
+  "lon": 29.108,
+  "approx": false,
+  "note": "A volume in the abbot's room at Nea Moni held the canons of the council held there, with those of nine other councils, arranged under fifty titles. The council of Laodicea in Phrygia, later fourth century.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "ephesus",
+  "type": "place",
+  "name": "Ephese",
+  "forms": [
+   "Ephese"
+  ],
+  "modern": "Ephesus, near Selçuk, Turkey",
+  "lat": 37.94,
+  "lon": 27.34,
+  "approx": false,
+  "note": "A volume in the abbot's room at Nea Moni held the canons of the council held there, with those of nine other councils, arranged under fifty titles. The council of Ephesus, 431.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "chalcedon",
+  "type": "place",
+  "name": "Chalcedoine",
+  "forms": [
+   "Chalcedoine"
+  ],
+  "modern": "Kadıköy, Istanbul, Turkey",
+  "lat": 40.99,
+  "lon": 29.03,
+  "approx": false,
+  "note": "A volume in the abbot's room at Nea Moni held the canons of the council held there, with those of nine other councils, arranged under fifty titles. The council of Chalcedon, 451.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "antioch",
+  "type": "place",
+  "name": "Antioche",
+  "forms": [
+   "Antioche"
+  ],
+  "modern": "Antakya, Turkey",
+  "lat": 36.2,
+  "lon": 36.16,
+  "approx": false,
+  "note": "The canons of its council were in the volume of councils in the abbot's room at Nea Moni. It is also one of the four patriarchates of the Greek church. Antioch on the Orontes; the council is that of 341.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "agios-minas-chios",
+  "type": "place",
+  "name": "Saint Minas",
+  "forms": [
+   "Minas"
+  ],
+  "modern": "Monastery of Agios Minas, near Neochori, Chios, Greece",
+  "lat": 38.3,
+  "lon": 26.12,
+  "approx": true,
+  "note": "Monastery on a small hill near the sea, visited on the way back from Nea Moni. It has a painted church, paper manuscripts of the common sort and about eighty monks. Galland praises the view to Samos, Ikaria, the mastic villages and the Campo. The monastery of Agios Minas, south of the town of Chios.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "kampos-chios",
+  "type": "place",
+  "name": "Campo",
+  "forms": [
+   "Campo"
+  ],
+  "modern": "Kampos, Chios, Greece",
+  "lat": 38.33,
+  "lon": 26.13,
+  "approx": true,
+  "note": "Plain about five miles long and a league wide between the monastery of Saint Minas and the town of Chios, filled with solidly built towers, each with a walled garden of vines, trees and grain. Nearly every Turkish, Latin or Greek townsman owns one. The Kampos, the district of country houses south of the town.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "samos",
+  "type": "place",
+  "name": "Samos",
+  "forms": [
+   "Samos"
+  ],
+  "modern": "Samos, Greece",
+  "lat": 37.75,
+  "lon": 26.83,
+  "approx": true,
+  "note": "Island seen to the south-east from the monastery of Saint Minas on Chios.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "ikaria",
+  "type": "place",
+  "name": "Nicarie",
+  "forms": [
+   "Nica="
+  ],
+  "modern": "Ikaria, Greece",
+  "lat": 37.6,
+  "lon": 26.15,
+  "approx": true,
+  "note": "Island seen to the south from the monastery of Saint Minas on Chios. Ikaria, called Nicaria by the Franks.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "noyon",
+  "type": "place",
+  "name": "Noyon",
+  "forms": [
+   "Noyon"
+  ],
+  "modern": "Noyon, Oise, France",
+  "lat": 49.58,
+  "lon": 3.0,
+  "approx": false,
+  "note": "Home town of Father Basile, superior of the Capuchins at Chios.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "naxos",
+  "type": "place",
+  "name": "Naxie",
+  "forms": [
+   "Naxie"
+  ],
+  "modern": "Naxos, Cyclades, Greece",
+  "lat": 37.08,
+  "lon": 25.47,
+  "approx": true,
+  "note": "Galland had heard the Jesuit Father Lumaca preach there in Italian before the ambassador Nointel. The Franks call its people Naxiot, after the Greek Naxiotis.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "philadelphia-titular-see",
+  "type": "place",
+  "name": "Philadelphie",
+  "forms": [
+   "delphie"
+  ],
+  "modern": "Alaşehir, Turkey",
+  "lat": 38.35,
+  "lon": 28.52,
+  "approx": true,
+  "note": "Title under which the Latin bishop of Chios served as coadjutor before he succeeded, so that the see should not lie vacant while Rome was consulted. A titular bishopric, probably Philadelphia in Lydia, now Alaşehir.",
+  "sources": [],
+  "checked": false,
+  "leaves": [
+   [
+    290,
+    290
+   ]
+  ]
+ },
+ {
+  "id": "genoa",
+  "type": "place",
+  "name": "Gennes",
+  "forms": [
+   "Gennes"
+  ],
+  "modern": "Genoa, Italy",
+  "lat": 44.41,
+  "lon": 8.93,
+  "approx": false,
+  "note": "Most of the rich Latin families of Chios come from there, and Galland derives the name Scio from Genoese speech. Genoa held Chios through the Giustiniani from 1346 to 1566.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "cesme",
+  "type": "place",
+  "name": "Tchesmé",
+  "forms": [
+   "Tchesmé",
+   "Perama"
+  ],
+  "modern": "Çeşme, İzmir province, Turkey",
+  "lat": 38.3244,
+  "lon": 26.3031,
+  "approx": false,
+  "note": "Village on the mainland opposite Chios, eighteen miles across, through which the goods of Asia once passed to the island. Galland says it was formerly called Perama, 'passage', and is now Tchesmé, 'fountain' in Turkish. Çeşme, whose name is the Persian and Turkish word for a spring.",
+  "sources": [
+   "Wikipedia, \"Çeşme\", https://en.wikipedia.org/wiki/%C3%87e%C5%9Fme"
+  ],
+  "checked": true
+ },
+ {
+  "id": "volissos",
+  "type": "place",
+  "name": "Volisso",
+  "forms": [
+   "Volisso"
+  ],
+  "modern": "Volissos, Chios, Greece",
+  "lat": 38.483,
+  "lon": 25.975,
+  "approx": false,
+  "note": "Old town of Chios where Homer is said to have worked at his poems. Its women wear bow-shaped earrings and a shield-shaped buckle in memory of driving off corsairs. Volissos, in the north-west of the island, where the ancient Life of Homer places the poet.",
+  "sources": [
+   "Wikipedia, \"Volissos\", https://en.wikipedia.org/wiki/Volissos"
+  ],
+  "checked": true
+ },
+ {
+  "id": "kardamyla",
+  "type": "place",
+  "name": "Cardamyla",
+  "forms": [
+   "Cardamyla"
+  ],
+  "modern": "Kardamyla, Chios, Greece",
+  "lat": 38.533,
+  "lon": 26.083,
+  "approx": false,
+  "note": "Village of Chios. Galland was told that an hour from it stands the remnant of a building of large stones, thought to be a pagan temple. Kardamyla, in the north-east of the island opposite the Oinousses.",
+  "sources": [
+   "Wikipedia, \"Kardamyla\", https://en.wikipedia.org/wiki/Kardamyla"
+  ],
+  "checked": true
+ },
+ {
+  "id": "calabria",
+  "type": "place",
+  "name": "Calabre",
+  "forms": [
+   "Calabre"
+  ],
+  "modern": "Calabria, Italy",
+  "lat": 39.0,
+  "lon": 16.5,
+  "approx": true,
+  "note": "Greeks live there as subjects of Spain, a case Galland cites in the argument over Latinised Greeks. It is also the country of the renegade who succeeded Hassan Aga. Calabria, then part of the Spanish kingdom of Naples.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "sancak-kalesi",
+  "type": "place",
+  "name": "Chasteaux du golfe de Smyrne",
+  "forms": [
+   "chasteaux"
+  ],
+  "modern": "Sancak Kalesi (Yenikale), İzmir, Turkey",
+  "lat": 38.42,
+  "lon": 27.03,
+  "approx": true,
+  "note": "The castles in the gulf of Smyrna. On the first night of the voyage to Lesbos the boat anchors on shoals six miles beyond them. Probably the Ottoman fort built in the later seventeenth century at the narrows of the gulf, Sancak Kalesi; Galland writes of castles in the plural.",
+  "sources": [],
+  "checked": false,
+  "leaves": [
+   [
+    338,
+    338
+   ]
+  ]
+ },
+ {
+  "id": "uzunada",
+  "type": "place",
+  "name": "Isle d'Eglen",
+  "forms": [
+   "Eglen"
+  ],
+  "modern": "Uzunada, Gulf of İzmir, Turkey",
+  "lat": 38.5044,
+  "lon": 26.7147,
+  "approx": true,
+  "note": "Island in the gulf of Smyrna, without water and inhabited only by rabbits, where the boat lies for six hours in great heat. It is opposite the port of Nerdeban on the Karaburun side and a few miles from the cape before Foça. Probably Uzunada, the ancient Drymoussa, which lies off the village of Eğlenhoca.",
+  "sources": [
+   "Wikipedia, \"Uzunada\", https://en.wikipedia.org/wiki/Uzunada",
+   "Wikipedia, \"Karaburun\" (Eğlenhoca among the neighbourhoods), https://en.wikipedia.org/wiki/Karaburun"
+  ],
+  "checked": true
+ },
+ {
+  "id": "nerdeban",
+  "type": "place",
+  "name": "Nerdeban",
+  "forms": [
+   "Nerdeban"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Small harbour on the Karaburun side of the gulf of Smyrna, opposite the island of Eglen, fit only for small craft and named from a village a mile off behind a hill. The boat takes refuge there and is bullied by a boatmaster of Karaburun. It lay on the coast near Mordoğan and Eğlenhoca. Not identified.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "leucae",
+  "type": "place",
+  "name": "Leucæ",
+  "forms": [
+   "Leucæ"
+  ],
+  "modern": "near Üçtepeler, Foça, İzmir province, Turkey",
+  "lat": 38.56,
+  "lon": 26.87,
+  "approx": true,
+  "note": "Ancient town in the gulf of Smyrna, which Strabo names before Phocaea; Galland uses the passage to fix the site of Phocaea. Leucae in Ionia, on the north shore of the gulf.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "attica",
+  "type": "place",
+  "name": "Attique",
+  "forms": [
+   "Attique"
+  ],
+  "modern": "Attica, Greece",
+  "lat": 38.0,
+  "lon": 23.7,
+  "approx": true,
+  "note": "Country from which the founders of Phocaea and the other Ionian cities crossed to Asia under the Athenians Philogenes and Damon.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "phocis",
+  "type": "place",
+  "name": "Phocide",
+  "forms": [
+   "Phocide"
+  ],
+  "modern": "Phocis, Greece",
+  "lat": 38.5,
+  "lon": 22.5,
+  "approx": true,
+  "note": "Region of central Greece. Pausanias says that Phocaea took its name from it, because most of its founders came from there.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "aeolis",
+  "type": "place",
+  "name": "Æolide",
+  "forms": [
+   "Æolide"
+  ],
+  "modern": "Aeolis, north-western coast of Turkey",
+  "lat": 38.9,
+  "lon": 27.0,
+  "approx": true,
+  "note": "Ancient country bordering Phocaea on the north, which Galland says was also called Mysia. It was the mainland opposite Lesbos, held by the Aeolians, and reached to Mount Ida.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "mysia",
+  "type": "place",
+  "name": "Mysie",
+  "forms": [
+   "Mysie"
+  ],
+  "modern": "Mysia, north-western Turkey",
+  "lat": 39.8,
+  "lon": 28.0,
+  "approx": true,
+  "note": "Given as another name of Aeolis, on the borders of which Phocaea stood. Mysia was the region of north-western Asia Minor inland from the Aeolian coast.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "corsica",
+  "type": "place",
+  "name": "Corse",
+  "forms": [
+   "Corse"
+  ],
+  "modern": "Corsica, France",
+  "lat": 42.15,
+  "lon": 9.1,
+  "approx": true,
+  "note": "Island where the Phocaeans settled after leaving their city and fought the Carthaginians. The colony was Alalia, and the sea battle took place about 540 BC.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "parakila",
+  "type": "place",
+  "name": "Parakyla",
+  "forms": [
+   "Parakylas",
+   "Parakila",
+   "Parakyla"
+  ],
+  "modern": "Parakila (Parakoila), Lesbos, Greece",
+  "lat": 39.1694,
+  "lon": 26.1406,
+  "approx": false,
+  "note": "Village on the west side of the gulf of Kalloni, about a mile from the shore, home of Galland's boatmaster. He lands there, later lodges nine days in a garden arbour, and sails again on 1 July 1680. The village is in two parts and two parishes, with square two-storey towers lived in by Turks. Parakila.",
+  "sources": [
+   "Wikipedia, \"Parakoila\", https://en.wikipedia.org/wiki/Parakoila"
+  ],
+  "checked": true
+ },
+ {
+  "id": "methymna",
+  "type": "place",
+  "name": "Methymne",
+  "forms": [
+   "Methymne",
+   "Methymna"
+  ],
+  "modern": "Molyvos (Mithymna), Lesbos, Greece",
+  "lat": 39.367,
+  "lon": 26.167,
+  "approx": false,
+  "note": "Ancient city of Lesbos. Galland believes it abandoned and ruined for centuries, surviving only in the title of the metropolitan who lives at Akherona. Methymna in fact stood at Molyvos, which he visited without recognising it.",
+  "sources": [
+   "Wikipedia, \"Mithymna\", https://en.wikipedia.org/wiki/Mithymna"
+  ],
+  "checked": true
+ },
+ {
+  "id": "leimonos-monastery",
+  "type": "place",
+  "name": "Monastere de la Prairie",
+  "forms": [
+   "τοῦ λειμῶνος",
+   "του Λειμῶνος",
+   "Monastere de la prairie",
+   "Monastere de la Prairie"
+  ],
+  "modern": "Leimonos Monastery, near Kalloni, Lesbos, Greece",
+  "lat": 39.2479,
+  "lon": 26.1722,
+  "approx": false,
+  "note": "Monastery 'of the meadow' on Lesbos, dedicated to the archangel Michael, in a small flowery plain ringed by mountains. Galland stays four days, buys seven Greek manuscripts and describes its buildings, revenues, farms and more than a hundred monks. Leimonos Monastery, founded in 1526 by Ignatios Agallianos, metropolitan of Methymna.",
+  "sources": [
+   "Wikipedia, \"Leimonos monastery\", https://en.wikipedia.org/wiki/Leimonos_monastery"
+  ],
+  "checked": true
+ },
+ {
+  "id": "papiana-lesbos",
+  "type": "place",
+  "name": "Papianas",
+  "forms": [
+   "Papianas"
+  ],
+  "modern": "Papiana, Kalloni, Lesbos, Greece",
+  "lat": 39.24,
+  "lon": 26.21,
+  "approx": true,
+  "note": "Village in the plain at the head of the gulf of Kalloni, one of nine pointed out to Galland from a hill above the mills, each a quarter or half a league from the next. Papiana, now part of Kalloni.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "kerami-lesbos",
+  "type": "place",
+  "name": "Kerami",
+  "forms": [
+   "Kerami"
+  ],
+  "modern": "Kerami, Kalloni, Lesbos, Greece",
+  "lat": 39.25,
+  "lon": 26.22,
+  "approx": true,
+  "note": "Village in the plain at the head of the gulf of Kalloni, one of nine pointed out to Galland from a hill above the mills, each a quarter or half a league from the next. Kerami.",
+  "sources": [
+   "Wikipedia, \"Kalloni\", https://en.wikipedia.org/wiki/Kalloni"
+  ],
+  "checked": true
+ },
+ {
+  "id": "argiana-lesbos",
+  "type": "place",
+  "name": "Arianas",
+  "forms": [
+   "Arianas"
+  ],
+  "modern": "Argiana, Kalloni, Lesbos, Greece",
+  "lat": 39.24,
+  "lon": 26.2,
+  "approx": true,
+  "note": "Village in the plain at the head of the gulf of Kalloni, one of nine pointed out to Galland from a hill above the mills, each a quarter or half a league from the next. Probably Argiana, now part of Kalloni.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "ampeliotti",
+  "type": "place",
+  "name": "Ampeliotti",
+  "forms": [
+   "Ampeliotti"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Village in the plain at the head of the gulf of Kalloni, one of nine pointed out to Galland from a hill above the mills, each a quarter or half a league from the next. Not identified.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "kalloni-town",
+  "type": "place",
+  "name": "Akheronas",
+  "forms": [
+   "Akherona"
+  ],
+  "modern": "Kalloni, Lesbos, Greece",
+  "lat": 39.233,
+  "lon": 26.25,
+  "approx": true,
+  "note": "Village in the plain at the head of the gulf of Kalloni where the metropolitan of Methymna resides. Probably the present town of Kalloni, which bore the name Achyron from the fifteenth century and is still the seat of the metropolis of Methymna.",
+  "sources": [
+   "Greek Wikipedia, \"Καλλονή Λέσβου\", https://el.wikipedia.org/wiki/Καλλονή_Λέσβου"
+  ],
+  "checked": true
+ },
+ {
+  "id": "dafia",
+  "type": "place",
+  "name": "Edaphia",
+  "forms": [
+   "Edaphia"
+  ],
+  "modern": "Dafia, Lesbos, Greece",
+  "lat": 39.235,
+  "lon": 26.19,
+  "approx": true,
+  "note": "Village in the plain at the head of the gulf of Kalloni, one of nine pointed out to Galland from a hill above the mills, each a quarter or half a league from the next. Probably Dafia, a kilometre west of Kalloni.",
+  "sources": [
+   "Greek Wikipedia, \"Καλλονή Λέσβου\", https://el.wikipedia.org/wiki/Καλλονή_Λέσβου"
+  ],
+  "checked": true
+ },
+ {
+  "id": "esomeria",
+  "type": "place",
+  "name": "Esomeria",
+  "forms": [
+   "Esomeria"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Village in the plain at the head of the gulf of Kalloni, one of nine pointed out to Galland from a hill above the mills, each a quarter or half a league from the next. Perhaps Sumuria, a quarter of Kalloni. Not identified.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "pharangas",
+  "type": "place",
+  "name": "Pharangas",
+  "forms": [
+   "Pharangas"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Village in the plain at the head of the gulf of Kalloni, one of nine pointed out to Galland from a hill above the mills, each a quarter or half a league from the next. Not identified.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "aios-kosmas",
+  "type": "place",
+  "name": "Aios Kosmas",
+  "forms": [
+   "Kosmas"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Village in the plain at the head of the gulf of Kalloni, one of nine pointed out to Galland from a hill above the mills, each a quarter or half a league from the next. The name means Saint Cosmas. Not identified.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "kalloni",
+  "type": "place",
+  "name": "Kaloni",
+  "forms": [
+   "Kaloni",
+   "Caloni"
+  ],
+  "modern": "Gulf of Kalloni, Lesbos, Greece",
+  "lat": 39.2,
+  "lon": 26.24,
+  "approx": true,
+  "note": "Place on the shore at the head of the gulf, destroyed and uninhabited in 1680, which gives the gulf its name. Galland lands and re-embarks in the gulf, identifies it with the ancient Euripus of Pyrrha, and notes the prized wheat of its eastern side. The name now belongs to the town inland, which he calls Akherona.",
+  "sources": [
+   "Wikipedia, \"Kalloni\", https://en.wikipedia.org/wiki/Kalloni"
+  ],
+  "checked": true
+ },
+ {
+  "id": "holy-sepulchre",
+  "type": "place",
+  "name": "Saint Sepulchre",
+  "forms": [
+   "Sepulchre"
+  ],
+  "modern": "Church of the Holy Sepulchre, Jerusalem",
+  "lat": 31.7785,
+  "lon": 35.2296,
+  "approx": false,
+  "note": "Church at Jerusalem where the holy fire is said to come down from heaven on Holy Saturday. Galland shakes the monks' belief by getting one who had been present to admit that it rests on the patriarch's word alone.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "lesbos-ancient-names",
+  "type": "place",
+  "name": "Anciens noms de Lesbos",
+  "forms": [
+   "Hemerte",
+   "Lasia",
+   "Pelasgia",
+   "Ægira",
+   "Æthiope",
+   "Macaria"
+  ],
+  "modern": "Lesbos, Greece",
+  "lat": 39.2,
+  "lon": 26.2,
+  "approx": true,
+  "note": "Names that Lesbos bore before its present one, taken from Pliny, whom Galland read in his arbour at Parakila with Strabo and Pausanias. The list is in the Natural History, book 5, where the first name is Himerte.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "antissa",
+  "type": "place",
+  "name": "Antissa",
+  "forms": [
+   "Antissa"
+  ],
+  "modern": "Ancient Antissa, near Skalochori, Lesbos, Greece",
+  "lat": 39.3,
+  "lon": 26.0,
+  "approx": true,
+  "note": "Ancient city of Lesbos. Galland first suggests that it was Molyvos, then rejects this and places it further west, short of Cape Sigri. The site is on the north-west coast of the island.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "molyvos",
+  "type": "place",
+  "name": "Molyuo",
+  "forms": [
+   "Molyuo",
+   "Molyno"
+  ],
+  "modern": "Molyvos (Mithymna), Lesbos, Greece",
+  "lat": 39.367,
+  "lon": 26.167,
+  "approx": false,
+  "note": "Large village of Lesbos on a sugar-loaf hill crowned by an old castle, with Turks and Greeks in equal numbers, a small basin for caiques and an open roadstead. Galland finds column fragments, potsherds and a terracotta head, and thinks its ancient name lost. It is the ancient Methymna.",
+  "sources": [
+   "Wikipedia, \"Mithymna\", https://en.wikipedia.org/wiki/Mithymna"
+  ],
+  "checked": true
+ },
+ {
+  "id": "pyrrha",
+  "type": "place",
+  "name": "Pyrrha",
+  "forms": [
+   "Pyrrha"
+  ],
+  "modern": "Ancient Pyrrha, east shore of the Gulf of Kalloni, Lesbos, Greece",
+  "lat": 39.1606,
+  "lon": 26.2864,
+  "approx": false,
+  "note": "Ancient city on the gulf of Kalloni, which was called the Euripus of Pyrrha. Galland says it was overthrown by earthquakes but keeps its name; his boatmaster loads planks there for a Turkish merchant of the place. The site is on the east shore of the gulf, near Achladeri.",
+  "sources": [
+   "Wikipedia, \"Pyrrha (Lesbos)\", https://en.wikipedia.org/wiki/Pyrrha_(Lesbos)"
+  ],
+  "checked": true
+ },
+ {
+  "id": "eressos",
+  "type": "place",
+  "name": "Erisso",
+  "forms": [
+   "Eressus",
+   "Erisso",
+   "Erizzo"
+  ],
+  "modern": "Eresos, Lesbos, Greece",
+  "lat": 39.171,
+  "lon": 25.931,
+  "approx": false,
+  "note": "Large village two or three miles inland, the remnant of ancient Eressus, birthplace of Theophrastus and Phanias. At its beach Galland meets a bark from Marseille and the local Aga, sees wool loaded, and climbs a steep hill to ancient ruins and a worn inscription. Eresos; the ancient city stood by the shore at Skala Eresou.",
+  "sources": [
+   "Wikipedia, \"Eresos\", https://en.wikipedia.org/wiki/Eresos"
+  ],
+  "checked": true
+ },
+ {
+  "id": "lepetymnos",
+  "type": "place",
+  "name": "Lepethymus",
+  "forms": [
+   "Lepethymus"
+  ],
+  "modern": "Mount Lepetymnos, Lesbos, Greece",
+  "lat": 39.34,
+  "lon": 26.27,
+  "approx": true,
+  "note": "First of the mountains of Lesbos named by Pliny. Galland thinks none of them recognisable except Olympus. Mount Lepetymnos, in the north of the island above Molyvos.",
+  "sources": [],
+  "checked": false
+ }
+]

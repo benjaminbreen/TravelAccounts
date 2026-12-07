@@ -1,0 +1,1636 @@
+[
+ {
+  "id": "ecclesiarch",
+  "type": "word",
+  "name": "Ecclésiarque",
+  "forms": [
+   "Ecclésiarque",
+   "Ecclesiarque"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Galland explains the word as sacristan. The ecclesiarch of Nea Moni shows the church and manuscripts and lodges the visitors; another keeps the key of a monastery's books and, being jaundiced, is won over by the promise of rhubarb. Greek ἐκκλησιάρχης, the monk in charge of the church and its contents.",
+  "sources": [
+   "Wikipedia, \"Sacristan\", https://en.wikipedia.org/wiki/Sacristan"
+  ],
+  "checked": true
+ },
+ {
+  "id": "hieromonk",
+  "type": "word",
+  "name": "Ieromonakhi",
+  "forms": [
+   "Ieromonakhi"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Galland's name for the monks who say mass, which he renders \"Religieux Sacrés\"; there are about forty at Nea Moni. Greek ἱερομόναχοι, hieromonks, monks who are also priests.",
+  "sources": [
+   "Wikipedia, \"Hieromonk\", https://en.wikipedia.org/wiki/Hieromonk"
+  ],
+  "checked": true
+ },
+ {
+  "id": "wind-names",
+  "type": "word",
+  "name": "Wind names (Siroc, Mestre, Tramontane, Grec, Labesche)",
+  "forms": [
+   "Siroc",
+   "Mestre et Tramontane",
+   "Mestre Tramontane",
+   "Tramontane",
+   "Grec et Leuant",
+   "labesche",
+   "au Grec",
+   "Grec Tramontane"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Galland gives winds and bearings by the Italian compass names used by Levant sailors: Tramontane north, Grec north-east (greco), Levant east, Siroc south-east (scirocco), Labesche south-west (libeccio), Mestre north-west (maestro). Grec Tramontane is north-north-east; it holds his vessel at Kamarais for a week.",
+  "sources": [
+   "Wikipedia, \"Tramontane\", https://en.wikipedia.org/wiki/Tramontane",
+   "Wikipedia, \"Gregale\", https://en.wikipedia.org/wiki/Gregale",
+   "Wikipedia, \"Libeccio\", https://en.wikipedia.org/wiki/Libeccio",
+   "Wikipedia, \"Sirocco\", https://en.wikipedia.org/wiki/Sirocco"
+  ],
+  "checked": true
+ },
+ {
+  "id": "bazar",
+  "type": "word",
+  "name": "Bazar",
+  "forms": [
+   "Bazar"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Glossed by Galland as \"marché\". Persian and Turkish bazar, a market.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "beguines",
+  "type": "word",
+  "name": "Béguines",
+  "forms": [
+   "Béguines"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Galland's comparison for women of Chios who wear the habit of a religious order and live in their own homes. The Beguines were lay religious women of western Europe, chiefly the Low Countries, who lived in community without formal vows.",
+  "sources": [
+   "Wikipedia, \"Beguines and Beghards\", https://en.wikipedia.org/wiki/Beguines_and_Beghards"
+  ],
+  "checked": true
+ },
+ {
+  "id": "kyrie-vrexe",
+  "type": "word",
+  "name": "Kyrie Vrexe",
+  "forms": [
+   "Vrexe"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Response of the people in a procession for rain, translated by Galland \"Lord, send rain\". Greek Κύριε, βρέξε.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "caloieres",
+  "type": "word",
+  "name": "Caloieres",
+  "forms": [
+   "Caloieres"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Galland's word for the Greek nuns of Chios, who are bound by no vow and live by working silk. From Greek καλόγρια, nun, the feminine of καλόγερος, monk; the French form of the time was caloyer, caloyère.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "avanie",
+  "type": "word",
+  "name": "Auanies",
+  "forms": [
+   "auanies"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Extortions by the Turkish authorities, to which Galland says a vacant see would be exposed. Avanie was the Levant term for a payment exacted from Christians and foreigners on a pretext; the French word comes through Italian avania.",
+  "sources": [
+   "Wiktionnaire, \"avanie\", https://fr.wiktionary.org/wiki/avanie"
+  ],
+  "checked": true
+ },
+ {
+  "id": "oka",
+  "type": "word",
+  "name": "Oque",
+  "forms": [
+   "l'oque"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "A weight which Galland reckons at two and a half French pounds. The Ottoman okka of 400 dirhems, about 1.28 kilograms.",
+  "sources": [
+   "Wikipedia, \"Oka (mass)\", https://en.wikipedia.org/wiki/Oka_(mass)"
+  ],
+  "checked": true
+ },
+ {
+  "id": "imeroschinos",
+  "type": "word",
+  "name": "Imeroschinos",
+  "forms": [
+   "Imeroschinos"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The Chiot name of the cultivated lentisk that yields mastic; Galland translates \"lentisque domestique\". Greek ἥμερος σχῖνος, the mastic tree, Pistacia lentiscus, grown for its resin in the south of Chios.",
+  "sources": [
+   "Wikipedia, \"Pistacia lentiscus\", https://en.wikipedia.org/wiki/Pistacia_lentiscus",
+   "Wikipedia, \"Mastic (plant resin)\", https://en.wikipedia.org/wiki/Mastic_(plant_resin)"
+  ],
+  "checked": true
+ },
+ {
+  "id": "agrioschinos",
+  "type": "word",
+  "name": "Agrioschinos",
+  "forms": [
+   "Agrioschinos"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The wild lentisk, \"lentisque sauvage\", which Galland distinguishes from the cultivated tree that gives mastic. Greek ἄγριος σχῖνος, the wild form of Pistacia lentiscus.",
+  "sources": [
+   "Wikipedia, \"Pistacia lentiscus\", https://en.wikipedia.org/wiki/Pistacia_lentiscus"
+  ],
+  "checked": true
+ },
+ {
+  "id": "bourse",
+  "type": "word",
+  "name": "Bourse",
+  "forms": [
+   "bourses"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "A sum of money in Turkish accounts. Galland reckons sixty purses at thirty thousand écus and four hundred at two hundred thousand, so five hundred écus to the purse. Turkish kese, the purse of 500 piastres.",
+  "sources": [],
+  "checked": false,
+  "leaves": [
+   [
+    295,
+    295
+   ],
+   [
+    485,
+    485
+   ]
+  ]
+ },
+ {
+  "id": "proverb-green-horse",
+  "type": "word",
+  "name": "Proverb of the green horse",
+  "forms": [
+   "εἶδες χιώτην φρόνιμον",
+   "An ides alogo",
+   "prasino, ides Khioti phronimo"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Greek proverb which Galland gives in Greek letters and in Latin letters: if you have seen a green horse you have seen a wise man of Chios. He thinks the saying satirical but not without foundation.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "chiot",
+  "type": "word",
+  "name": "Chiot",
+  "forms": [
+   "Chiot",
+   "Chiotis",
+   "Chiote"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Name for a native of Chios. Galland finds \"Chien\" rude and ambiguous and follows the French of the Levant, who say Chiot, feminine Chiote, after Greek Χιώτης.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "island-demonyms",
+  "type": "word",
+  "name": "Naxiot, Miliot, Patiniot, Tiniot, Candiot",
+  "forms": [
+   "Naxiot",
+   "Miliot",
+   "Patimot",
+   "Tiniot",
+   "Naxiotis",
+   "Miliotis",
+   "Patiniotis",
+   "Tiniotis",
+   "Naxiote",
+   "Miliote",
+   "Patiniote",
+   "Timite",
+   "Candiot",
+   "Candiote"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Names for the people of Naxos, Milos, Patmos, Tinos and Crete, which the French merchants of the Levant form on the Greek names in -ιώτης. Galland thinks only Candiot and Candiote are received in French. \"Patimot\" and \"Timite\" in the manuscript are probably slips for Patiniot and Tiniote.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "limonium-intra-limonium",
+  "type": "word",
+  "name": "Limonium intra limonium",
+  "forms": [
+   "limonium intra limonium"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Latin, a lemon within a lemon. Galland uses the phrase for a lemon tree in the Capuchins' garden at Chios whose fruit encloses a second fruit.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "tespih-agaci",
+  "type": "word",
+  "name": "Thespi agadgi",
+  "forms": [
+   "pi agadgi"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Turkish name, \"rosary tree\", of the tree called Solomon's tree in the Capuchins' garden at Chios. Galland describes elder-like leaves, clusters of pale violet scented flowers and a ribbed stone made into rosary beads. Turkish tespih ağacı, the bead-tree, Melia azedarach.",
+  "sources": [
+   "Wikipedia, \"Melia azedarach\", https://en.wikipedia.org/wiki/Melia_azedarach"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q162171"
+ },
+ {
+  "id": "protos-strategos",
+  "type": "word",
+  "name": "πρῶτος στρατηγὸς",
+  "forms": [
+   "πρῶτος στρατηγὸς"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Title of the magistrate who set up an inscription at Chios in honour of Lucius Verus; Galland translates \"first praetor or first judge\". The first strategos was the senior member of the board of generals, the chief magistracy of many Greek cities under Roman rule.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "caravanserai",
+  "type": "word",
+  "name": "Carauanserails",
+  "forms": [
+   "Carauanse="
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Inns which the Turks build for travellers. From Persian karvansaray, a roadside inn for merchants and caravans.",
+  "sources": [
+   "Wikipedia, \"Caravanserai\", https://en.wikipedia.org/wiki/Caravanserai"
+  ],
+  "checked": true
+ },
+ {
+  "id": "fregate",
+  "type": "word",
+  "name": "Fregate",
+  "forms": [
+   "Fregates",
+   "fregate"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "In Galland's usage a small open boat: the craft on the run to Egypt and the boat belonging to the larger vessel in which he sails round Lesbos. In the Mediterranean of his time a frégate was a light oared boat, not a warship.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "dogmata-orthodoxa",
+  "type": "word",
+  "name": "Δόγματα ὀρθόδοξα",
+  "forms": [
+   "θόδοξα ἅπερ ἐξέθεντο οἱ ἅγιοι ἀπό",
+   "Dogmes Orthodoxes arrestés",
+   "Antitype",
+   "οὐκ ἀντίτυπόν",
+   "ἐκεῖνο ἐστὶ τὸ ἅγιον σῶμα καὶ τί",
+   "ἐκ θεοῦ τὴν ὕπαρξιν ἔχον, καὶ διὰ"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Title of a Greek profession of faith of nearly five pages in a manuscript of hymns that Galland bought at Chios. He quotes it on the Eucharist, which it says is not the antitype or figure of Christ's body and blood but the body and blood themselves, and on the procession of the Holy Spirit from the Father. The text is not identified.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "grecs-latinises",
+  "type": "word",
+  "name": "Grecs latinisés",
+  "forms": [
+   "Grecs latinisés",
+   "Grecs Latinisés",
+   "Grecs Caluinisés"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Term of Protestant writers for Greeks whose belief on the Eucharist is supposed to have been changed by dealings with the Latins. Galland denies that there are any and says that hidden doubters would better be called \"Grecs Calvinisés\". The argument belongs to the controversy between Antoine Arnauld and the minister Jean Claude over the faith of the Greek Church.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "capitulations",
+  "type": "word",
+  "name": "Capitulations",
+  "forms": [
+   "Capitulations"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The treaty privileges of the English and Dutch nations with the Porte, which the Grand Vizier keeps back or renews for money. The capitulations (Turkish ahdname) were the grants by which the sultans gave Christian powers rights of trade and consular jurisdiction.",
+  "sources": [
+   "Wikipedia, \"Capitulations of the Ottoman Empire\", https://en.wikipedia.org/wiki/Capitulations_of_the_Ottoman_Empire"
+  ],
+  "checked": true
+ },
+ {
+  "id": "bonnasse",
+  "type": "word",
+  "name": "Bonnasse",
+  "forms": [
+   "bonnasses",
+   "bonnasse"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "A calm at sea. The Levant sailors' word, from Italian bonaccia; standard French bonace.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "karavokyris",
+  "type": "word",
+  "name": "Karauokyri",
+  "forms": [
+   "Karauokyri",
+   "Carauokyri"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Galland's title for the Greek master of a boat, used throughout for the old master, a man of Parakila, of the boat that carries him round Lesbos and to Smyrna, and once for the master of a larger boat. Greek καραβοκύρης, ship's master and owner.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "canauette",
+  "type": "word",
+  "name": "Canauette",
+  "forms": [
+   "canauette"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "A small case holding two Venice bottles, which a corsair's man overlooks when he takes Galland's wine. A bottle-case; the usual French form is cantine or cave, and the word is the Provençal diminutive of the same kind.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "phoca",
+  "type": "word",
+  "name": "Phoca",
+  "forms": [
+   "Phoca"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The seal. Galland cites Stephanus of Byzantium for the derivation of the name Phocaea from it. Greek φώκη, Latin phoca.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "galiote",
+  "type": "word",
+  "name": "Galiote",
+  "forms": [
+   "Galiotes",
+   "Galiote",
+   "Galiotte",
+   "galiote"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The oared vessel of the Christian corsairs, feared by the Greek and Turkish coasters; one of eighty men had taken a vessel like Galland's that summer. A galiot was a small galley moved by oars and sail.",
+  "sources": [
+   "Wikipedia, \"Galiot\", https://en.wikipedia.org/wiki/Galiot"
+  ],
+  "checked": true
+ },
+ {
+  "id": "patelides",
+  "type": "word",
+  "name": "Patelidés",
+  "forms": [
+   "Patelidés"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Greek name of a shellfish that clings to the rocks, which Galland's party gather on Lesbos and eat raw like oysters. Modern Greek πεταλίδες, limpets.",
+  "sources": [
+   "Wiktionary, \"πεταλίδα\", https://en.wiktionary.org/wiki/πεταλίδα"
+  ],
+  "checked": true
+ },
+ {
+  "id": "alapedes",
+  "type": "word",
+  "name": "Alapedes",
+  "forms": [
+   "Alapedes"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The Provençal name, according to Galland, of the shellfish the Greeks call Patelidés. Occitan arapeda, French arapède, the limpet.",
+  "sources": [
+   "Wiktionnaire, \"arapède\", https://fr.wiktionary.org/wiki/arapède"
+  ],
+  "checked": true
+ },
+ {
+  "id": "ligaries",
+  "type": "word",
+  "name": "Ligariés",
+  "forms": [
+   "Ligariés"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Modern Greek name of the agnus castus, from which a basket-maker on Galland's boat cuts rods; the shrub is abundant on Lesbos. Greek λυγαριά, a shrub with pliant twigs used in basketry; the chaste tree, Vitex agnus-castus.",
+  "sources": [
+   "Wiktionary, \"λυγαριά\", https://en.wiktionary.org/wiki/λυγαριά",
+   "Wikipedia, \"Vitex agnus-castus\", https://en.wikipedia.org/wiki/Vitex_agnus-castus"
+  ],
+  "checked": true
+ },
+ {
+  "id": "serper",
+  "type": "word",
+  "name": "Serper",
+  "forms": [
+   "serpasmes"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "\"Nous serpasmes\": we weighed anchor. Serper, a Mediterranean and galley term for raising the anchor, cognate with Italian salpare.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "oeconome",
+  "type": "word",
+  "name": "Oeconome",
+  "forms": [
+   "Oeconome",
+   "oeconome"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The steward or procurator of a monastery on Lesbos, who oversees the harvest. Greek οἰκονόμος, the monk who manages a house's property.",
+  "sources": [],
+  "checked": false,
+  "leaves": [
+   [
+    362,
+    365
+   ]
+  ]
+ },
+ {
+  "id": "ktenia",
+  "type": "word",
+  "name": "κτενια",
+  "forms": [
+   "κτενια",
+   "κτηνες"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Names of the scallops of the gulf of Kalloni: κτένες in ancient Greek, pecten in Latin, κτένια in the Greek of Galland's day. Modern Greek χτένι, a scallop, literally a comb.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "papouches",
+  "type": "word",
+  "name": "Papouches",
+  "forms": [
+   "pouches"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "\"Papouches à la Turque\", the slippers worn by the nuns of a convent on Lesbos. Turkish pabuç, from Persian papush, a heelless slipper; French babouche.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "metochi",
+  "type": "word",
+  "name": "Metochi",
+  "forms": [
+   "metochi"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "A farm belonging to a monastery. Greek μετόχι, a dependency or estate of a monastery, held to give it income.",
+  "sources": [
+   "Wikipedia, \"Metochion\", https://en.wikipedia.org/wiki/Metochion"
+  ],
+  "checked": true
+ },
+ {
+  "id": "taxiarkhis",
+  "type": "word",
+  "name": "Taxiarkhis",
+  "forms": [
+   "Taxiarkhis"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Greek title of St Michael, which Galland explains as prince and chief of the hierarchy of angels. Ταξιάρχης, the Taxiarch, the usual Greek name of the archangel as commander of the heavenly host.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "serrail",
+  "type": "word",
+  "name": "Serrail",
+  "forms": [
+   "Serrail",
+   "serrail"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The sultan's palace at Constantinople, to which a monastery of Lesbos owes a tribute of oil, and along whose walls Galland's vessel is towed into the harbour. Topkapı Palace; the French word comes through Italian serraglio from Persian saray.",
+  "sources": [
+   "Wikipedia, \"Seraglio\", https://en.wikipedia.org/wiki/Seraglio"
+  ],
+  "checked": true
+ },
+ {
+  "id": "aspougla",
+  "type": "word",
+  "name": "Aspougla",
+  "forms": [
+   "Aspougla"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Name that a miller monk on Lesbos gives Galland for the asphodel. The reading is doubtful. Not identified.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "picrouotano",
+  "type": "word",
+  "name": "Picrouotano",
+  "forms": [
+   "Picrouotano"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Name that a miller monk on Lesbos gives for the heliotrope, which he says is good against scorpion stings. The reading is doubtful. The word is Greek πικροβότανο, \"bitter herb\".",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "glystrida",
+  "type": "word",
+  "name": "Glystrida",
+  "forms": [
+   "glystrida"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Modern Greek name of purslane, given to Galland by a miller monk on Lesbos. Greek γλιστρίδα, common purslane, Portulaca oleracea.",
+  "sources": [
+   "Wiktionary, \"γλιστρίδα\", https://en.wiktionary.org/wiki/γλιστρίδα"
+  ],
+  "checked": true
+ },
+ {
+  "id": "metania",
+  "type": "word",
+  "name": "Metania",
+  "forms": [
+   "Metania"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The only word of greeting among the monks, which Galland translates \"penitence\". Greek μετάνοια, repentance; also the bow or prostration with which Orthodox monks salute one another.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "euloghison-patere",
+  "type": "word",
+  "name": "Euloghison patere",
+  "forms": [
+   "euloghison",
+   "o Khristos"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "\"Bless, father\", said by a monk in drinking to another's health; the other answers \"o Khristos\", may Christ bless. Greek εὐλόγησον, πάτερ and ὁ Χριστός, the usual monastic request for a blessing and its reply.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "athenians-proverb",
+  "type": "word",
+  "name": "Proverb of the Athenians and Mytileneans",
+  "forms": [
+   "Αθηναῖοι κακοὶ καὶ Μιτυληναῖοι",
+   "τὸ βραδὺ, καὶ ἄλλα κάμνουν τὸ"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Greek proverb current among the neighbours of Lesbos: the Athenians are bad and so are the Mytileneans; they say one thing in the evening and do another in the morning. Galland adds that for this reason there are no Jews at Mytilene or at Athens.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "echelle",
+  "type": "word",
+  "name": "Echelle",
+  "forms": [
+   "echelle"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "A trading port of the Levant, here Smyrna. The échelles du Levant were the Ottoman ports where French merchants had a consul and a settled nation; the word renders Italian scala and Turkish iskele, a landing place.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "drogman",
+  "type": "word",
+  "name": "Drogman",
+  "forms": [
+   "Drogman"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "An interpreter; the dragoman of the Aga of Eressos speaks Italian. From Arabic tarjuman through Italian dragomanno.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "levend",
+  "type": "word",
+  "name": "Leuentes",
+  "forms": [
+   "leuentes"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "\"Leuentes ou soldats\": the soldiers of the Tripoli corsair ships, some of them married at Phocaea. Turkish levend, the irregular soldiers of the Ottoman navy and of the Barbary corsairs.",
+  "sources": [
+   "Wikipedia, \"Levend\", https://en.wikipedia.org/wiki/Levend"
+  ],
+  "checked": true
+ },
+ {
+  "id": "chember",
+  "type": "word",
+  "name": "Chember",
+  "forms": [
+   "Chember",
+   "chember"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The kind of coasting vessel, commanded by a Turkish reis with Greek sailors and carrying about forty people, in which Galland sails from Smyrna to Constantinople. It ships water when close-hauled and is towed along the shore against the current. Such vessels were built on the coast of the Sea of Marmara. Galland does not explain the word. Not identified.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "reis",
+  "type": "word",
+  "name": "Reis",
+  "forms": [
+   "Reis"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The Turkish master of the vessel that takes Galland from Smyrna to Constantinople. Turkish reis, from Arabic ra'is, a ship's captain.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "orse",
+  "type": "word",
+  "name": "Orse",
+  "forms": [
+   "l'orse"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "\"Aller a l'orse\", to luff, to sail close to the wind. A Levant sea term from Italian orza, the weather side.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "metropolite",
+  "type": "word",
+  "name": "Metropolite",
+  "forms": [
+   "Metropolite"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The Greek metropolitan. Galland sees his throne in the church of Mytilene and the ancient marble seat he uses in certain ceremonies, and notes that the metropolitan of Mytilene also has the church of Tenedos. A metropolitan is the bishop of a chief see of the Orthodox Church.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "proedria",
+  "type": "word",
+  "name": "ΠΡΟΕΔΡΙΑ",
+  "forms": [
+   "ΠΡΟΕΔΡΙΑ"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Last word of the inscription on the marble seat of Potamon son of Lesbonax at Mytilene, which Galland translates \"throne or first place\". He defends ΤΩ in the same inscription as the Aeolic genitive of the article. Greek προεδρία, the right to a front seat at public spectacles, granted as an honour.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "euripe",
+  "type": "word",
+  "name": "Euripe",
+  "forms": [
+   "Euripe"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Pausanias's word for the channel that divided ancient Mytilene. Galland says \"canal\" renders it well, as it does the ornamental fish-channels of the Romans, but not where it means a gulf such as that of Pyrrha. Greek εὔριπος, a narrow strait with a strong current, first of all that of Chalcis.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "apollonnessi",
+  "type": "word",
+  "name": "Apollonnessi",
+  "forms": [
+   "Apollonnessi"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Galland's explanation of Hecatonnessi, the ancient name of the islands opposite Mytilene: islands sacred to Apollo, who was also called Hecatos. They are the Ayvalık Islands, of which Cunda is the largest. The name Apollonesos is recorded for them.",
+  "sources": [
+   "Wikipedia, \"Ayvalık Islands\", https://en.wikipedia.org/wiki/Ayvalık_Islands"
+  ],
+  "checked": true
+ },
+ {
+  "id": "bouroun",
+  "type": "word",
+  "name": "Bouroun",
+  "forms": [
+   "bouroun"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Turkish burun, nose and hence cape, in the name Baba bouroun, Cape Baba, the western point of Asia Minor.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "modius",
+  "type": "word",
+  "name": "Modius",
+  "forms": [
+   "Modius"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The head-dress on a terracotta head of a woman found at Molyvos. Modius is the antiquaries' name for a flat-topped cylindrical crown worn by divinities in Greek and Roman art, named after the Roman corn measure.",
+  "sources": [
+   "Wikipedia, \"Modius (headdress)\", https://en.wikipedia.org/wiki/Modius_(headdress)"
+  ],
+  "checked": true
+ },
+ {
+  "id": "baba",
+  "type": "word",
+  "name": "Baba",
+  "forms": [
+   "Baba à cause"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The Turk buried on Cape Baba was called Baba, father, on account of his age; Galland says the Turks address any white-bearded man so when they do not know his name. Baba is a Turkish honorific for an old or holy man.",
+  "sources": [
+   "Wikipedia, \"Baba (honorific)\", https://en.wikipedia.org/wiki/Baba_(honorific)"
+  ],
+  "checked": true
+ },
+ {
+  "id": "tenedion",
+  "type": "word",
+  "name": "ΤΕΝΕΔΙΩΝ",
+  "forms": [
+   "ΤΕΝΕΔΙ-"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Legend, \"of the Tenedians\", within a wreath on the reverse of a coin of Tenedos that Galland describes, with a double axe, a bunch of grapes and an owl; the obverse has two joined heads. The janiform head and double axe are the regular types of the silver coins of Tenedos.",
+  "sources": [
+   "Wikipedia, \"Tenedos\", https://en.wikipedia.org/wiki/Tenedos"
+  ],
+  "checked": true
+ },
+ {
+  "id": "hache-de-tenedos",
+  "type": "word",
+  "name": "Hache de Tenedos",
+  "forms": [
+   "hache de Tenedos"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Proverb, the axe of Tenedos. Galland gives two accounts: from Aristotle, by way of Stephanus of Byzantium, a king of Tenedos who put adulterers to death by the axe and did not spare his son; from Pausanias, Tennes cutting his father's cable with an axe, whence the saying for a flat refusal.",
+  "sources": [
+   "Wikipedia, \"Tenedos\", https://en.wikipedia.org/wiki/Tenedos"
+  ],
+  "checked": true
+ },
+ {
+  "id": "tennou-hedos",
+  "type": "word",
+  "name": "Τέννου ἕδος",
+  "forms": [
+   "Τέννου",
+   "ἕδος"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "\"Seat or dwelling of Tennes\", the derivation Galland gives for the name Tenedos. The ancient writers likewise derived the island's name from its hero Tennes.",
+  "sources": [
+   "Wikipedia, \"Tenedos\", https://en.wikipedia.org/wiki/Tenedos"
+  ],
+  "checked": true
+ },
+ {
+  "id": "ghiaour",
+  "type": "word",
+  "name": "Ghiaour",
+  "forms": [
+   "Ghiaour"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Turkish for infidel, applied to all Christian nations. Galland says the word is an insult in itself but that Christians now use it of themselves in speaking with Turks; Ghiaourkioi is \"village of the Christians\". Turkish gâvur, from Persian gabr.",
+  "sources": [
+   "Wikipedia, \"Giaour\", https://en.wikipedia.org/wiki/Giaour"
+  ],
+  "checked": true
+ },
+ {
+  "id": "bezestein",
+  "type": "word",
+  "name": "Bezestein",
+  "forms": [
+   "Bezestein"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The covered market at Gallipoli, a solid brick building where the finest goods are sold. Turkish bedesten or bezistan, the market hall at the centre of an Ottoman town's commercial quarter, where the most valuable goods were kept and sold.",
+  "sources": [
+   "Wikipedia, \"Bedesten\", https://en.wikipedia.org/wiki/Bedesten"
+  ],
+  "checked": true
+ },
+ {
+  "id": "bagne",
+  "type": "word",
+  "name": "Bagne",
+  "forms": [
+   "bagne"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The place at Gallipoli where the slaves were shut up. From Italian bagno, the name given to the slave prisons of Constantinople and the Barbary ports.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "turban",
+  "type": "word",
+  "name": "Turban",
+  "forms": [
+   "Turban"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Galland notes turbans carved on Turkish gravestones at Gallipoli and, in the processions at Constantinople, the great turbans of the men of law, the sultan's ceremonial turban with three aigrettes and the four-cornered campaign turbans of the viziers. The form of the turban marked rank and office among the Ottomans.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "minbar",
+  "type": "word",
+  "name": "Member",
+  "forms": [
+   "Member"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The pulpit of the open-air mosque at Gallipoli, which Galland says the imam mounts to read the Koran. Arabic minbar, Turkish minber, the pulpit from which the Friday sermon is given.",
+  "sources": [
+   "Wikipedia, \"Minbar\", https://en.wikipedia.org/wiki/Minbar"
+  ],
+  "checked": true
+ },
+ {
+  "id": "alcoran",
+  "type": "word",
+  "name": "Alcoran",
+  "forms": [
+   "Alcoran"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The Koran. It is read from the pulpit at Gallipoli; in the sultan's procession one copy is carried in a small silver box on the standard of the Emirs and another in a gilt coffer on a camel. Alcoran, with the Arabic article, was the usual French form of the time.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "khacam",
+  "type": "word",
+  "name": "Khacam",
+  "forms": [
+   "Khacam"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "A rabbi with whom Galland disputes on religion at the house of a Jewish wine-seller in Gallipoli. Hebrew hakham, \"wise\", the title of a rabbi among the Sephardic Jews of the Ottoman Empire.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "aspre",
+  "type": "word",
+  "name": "Aspre",
+  "forms": [
+   "aspre"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "A small Turkish coin; at Gallipoli one aspre pays for a coffee and as long a stay in the coffee-house as one likes. The akçe, the Ottoman silver coin known in Europe as the asper, of which 120 made a piastre.",
+  "sources": [
+   "Wikipedia, \"Akçe\", https://en.wikipedia.org/wiki/Akçe"
+  ],
+  "checked": true
+ },
+ {
+  "id": "ramazan",
+  "type": "word",
+  "name": "Ramazan",
+  "forms": [
+   "Ramazan"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The Muslim month of fasting. Galland sees it begin at the new moon while he lies wind-bound in the Sea of Marmara, gives its limits as 24 September and 23 October, and finds the minarets of Constantinople lit with lamps on his arrival. Ramadan of the year 1091 of the Hijra.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "rosch-haschana",
+  "type": "word",
+  "name": "Rosch haschana",
+  "forms": [
+   "Rosch haschana"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The first day of the Jewish year, kept for two days so strictly that the Jews aboard the vessels at Kamarais did not leave them. Hebrew Rosh Hashanah, the new year festival, which falls in September or early October.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "bostangi-baschi",
+  "type": "word",
+  "name": "Bostangi Baschi",
+  "forms": [
+   "Bostangi"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The officer whose kiosk stands on the shore under the Seraglio, to which Galland's vessel is towed against the current. Turkish bostancıbaşı, head of the corps of gardeners, who guarded the palace and policed the shores of the Bosphorus.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "chiaoux",
+  "type": "word",
+  "name": "Chiaoux",
+  "forms": [
+   "chaoux",
+   "Chiaoux"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Officers sent with the Porte's commands, and in the processions men in tall turbans who lead the sultan's spare horses. Turkish çavuş, the messengers and ushers of the Imperial Council.",
+  "sources": [
+   "Wikipedia, \"Chiaus\", https://en.wikipedia.org/wiki/Chiaus"
+  ],
+  "checked": true
+ },
+ {
+  "id": "bairam",
+  "type": "word",
+  "name": "Bairam",
+  "forms": [
+   "Bairam"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The feast that ends Ramazan, kept on 24 October 1680. Presents are made to the Grand Vizier, and Galland describes the sultan's procession to St Sophia. Turkish bayram; here the lesser Bairam, Eid al-Fitr.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "khaznadar",
+  "type": "word",
+  "name": "Khaznadar",
+  "forms": [
+   "Khaznadar"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "\"Khaznadar, ou grand Thresorier\" of the Grand Vizier. Turkish hazinedar, treasurer of a great household.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "capitan-pascha",
+  "type": "word",
+  "name": "Capitan Pascha",
+  "forms": [
+   "Capitan Pascha"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Admiral of the Ottoman fleet, an office the Grand Vizier had held before. Turkish kapudan paşa, grand admiral of the navy.",
+  "sources": [
+   "Wikipedia, \"Kapudan Pasha\", https://en.wikipedia.org/wiki/Kapudan_Pasha"
+  ],
+  "checked": true
+ },
+ {
+  "id": "janissaries",
+  "type": "word",
+  "name": "Janissaires",
+  "forms": [
+   "Janissaire",
+   "Ianissaire"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The sultan's paid infantry. They line the way at the Bairam and keep order in the streets, their officers ride in the processions, and four with ornamented muskets walk beside each vizier. The Janissaire Aga is their commander. Turkish yeniçeri, \"new troops\".",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "calpak",
+  "type": "word",
+  "name": "Calpak",
+  "forms": [
+   "Calpak"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The cap worn by the Tartars in the Bairam procession, \"a la grecque\". Turkish kalpak, a high-crowned cap of felt or fur.",
+  "sources": [
+   "Wikipedia, \"Kalpak\", https://en.wikipedia.org/wiki/Kalpak"
+  ],
+  "checked": true
+ },
+ {
+  "id": "muteferricas",
+  "type": "word",
+  "name": "Muteferricas",
+  "forms": [
+   "Muteferricas"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Officers who ride in the Bairam procession after the Chiaoux. Turkish müteferrika, a corps of mounted gentlemen attached to the sultan's person, drawn largely from the sons of great officers.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "pachas",
+  "type": "word",
+  "name": "Pachas",
+  "forms": [
+   "Pachas"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The pashas ride with the viziers in the Bairam procession. Pasha was the title of Ottoman governors and officers of the highest rank.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "peiques",
+  "type": "word",
+  "name": "Peiques",
+  "forms": [
+   "Peiques"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "One of the three kinds of footmen who walk beside the sultan, in tall silver caps with a small aigrette, armed with bow and arrows. Turkish peyk, the sultan's foot messengers.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "solaques",
+  "type": "word",
+  "name": "Solaques",
+  "forms": [
+   "Solaques",
+   "Solacs"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "One of the three kinds of footmen about the sultan, with great aigrettes like those of the Janissary captains. The Solacs Baschis are their officers. Turkish solak, \"left-handed\", the archers of the Janissary corps who formed the sultan's foot guard. The manuscript also has the doubtful spellings Solarques and Solars.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "schatirs",
+  "type": "word",
+  "name": "Schatirs",
+  "forms": [
+   "Schatirs"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "One of the three kinds of footmen about the sultan, armed \"a la Romaine\" with double axes of silver gilt. Turkish şatır, running footmen who went beside the horse of the sultan or of a great officer.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "capigis",
+  "type": "word",
+  "name": "Capigis",
+  "forms": [
+   "Capigis"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Gate-keepers of the palace, who ride in brocade robes and ceremonial turbans. Turkish kapıcı, door-keeper; their chiefs, the kapıcıbaşıs, carried the sultan's orders.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "chorbaji",
+  "type": "word",
+  "name": "Soruagis",
+  "forms": [
+   "Soruagi"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "\"Soruagis ou Capitaines de Janissaires\", in caps with great aigrettes; one is posted in each quarter to keep order, and they march in the processions. Turkish çorbacı, literally the man in charge of the soup, commander of a Janissary orta or company.",
+  "sources": [
+   "Wikipedia, \"Chorbaji\", https://en.wikipedia.org/wiki/Chorbaji"
+  ],
+  "checked": true
+ },
+ {
+  "id": "selictar",
+  "type": "word",
+  "name": "Selictar",
+  "forms": [
+   "Selictar"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The officer who follows the sultan carrying a sabre covered with diamonds. Turkish silahdar ağa, the sultan's sword-bearer and principal page.",
+  "sources": [
+   "Wikipedia, \"Silahdar Agha\", https://en.wikipedia.org/wiki/Silahdar_Agha"
+  ],
+  "checked": true
+ },
+ {
+  "id": "delis",
+  "type": "word",
+  "name": "Delis",
+  "forms": [
+   "Delis"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "\"Delis ou enfans perdus\", horsemen armed with lance and sabre and dressed to inspire terror, whom Galland compares to French dragoons. Turkish deli, \"mad, daring\", light cavalry who served as shock troops and as guards of great officers.",
+  "sources": [
+   "Wikipedia, \"Deli (Ottoman troops)\", https://en.wikipedia.org/wiki/Deli_(Ottoman_troops)"
+  ],
+  "checked": true
+ },
+ {
+  "id": "serden-ghetchti",
+  "type": "word",
+  "name": "Serden ghetchti",
+  "forms": [
+   "Serden ghetchti"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Another name the Turks give the Delis, which Galland renders \"men who have lost their wits\", since they take any risk to win a command. Turkish serdengeçti, \"one who has given up his head\", the name of volunteers for the most dangerous assaults.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "agas",
+  "type": "word",
+  "name": "Agas",
+  "forms": [
+   "Agas"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The Agas of the Mussahib's household ride in his train, each followed by four or six armed youths. Turkish ağa, a title of officers and of the chief servants of a great house.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "ichoglans",
+  "type": "word",
+  "name": "Ichoglans",
+  "forms": [
+   "Ichoglans"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The sultan's pages, mounted and in mail with a satin robe worn as a scarf: the forty who attend his person and about two hundred of the other chambers. Galland judges them bred in softness. Turkish iç oğlanı, the pages of the inner palace, trained in its chambers for the sultan's service.",
+  "sources": [
+   "Wikipedia, \"Enderûn\", https://en.wikipedia.org/wiki/Enderûn"
+  ],
+  "checked": true
+ },
+ {
+  "id": "kiaia",
+  "type": "word",
+  "name": "Kiaia",
+  "forms": [
+   "Kiaia"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "\"Le Kiaia ou Intendant de la maison\" of the Mussahib. Turkish kâhya or kethüda, the steward and deputy of a great officer.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "diuan",
+  "type": "word",
+  "name": "Diuan",
+  "forms": [
+   "Diuan"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The Imperial Council. Galland mentions its clerks, the robes the Capigis wear there and the four viziers who sit in it. Turkish divan.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "emirs",
+  "type": "word",
+  "name": "Emirs",
+  "forms": [
+   "Emirs"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Those who claim descent from Mahomet, known by their green turbans and, in the procession, poorly mounted from affected modesty; their standard carries a Koran. The Ottomans called the Prophet's descendants emir, seyyid or şerif.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "dogangis",
+  "type": "word",
+  "name": "Dogangis",
+  "forms": [
+   "Dogangis"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The sultan's falconers, each with a bird of prey on the fist. Turkish doğancı.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "chokadar",
+  "type": "word",
+  "name": "Chokadar",
+  "forms": [
+   "Chokadar"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "One of the officers of the sultan's person who ride behind him. Turkish çuhadar, the page who kept the sultan's outer garments.",
+  "sources": [
+   "Wikipedia, \"Enderûn\", https://en.wikipedia.org/wiki/Enderûn"
+  ],
+  "checked": true
+ },
+ {
+  "id": "ibrictar",
+  "type": "word",
+  "name": "Ibrictar",
+  "forms": [
+   "Ibrictar"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "One of the officers of the sultan's person who ride behind him; the reading is doubtful. Turkish ibrikdar, the page who carried the ewer for the sultan's ablutions.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "tulbanddar",
+  "type": "word",
+  "name": "Tulbanddar",
+  "forms": [
+   "Tulbanddar"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "One of the officers of the sultan's person who ride behind him. Turkish tülbentdar or dülbend ağası, the page who kept the sultan's turbans.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "kislar-aga",
+  "type": "word",
+  "name": "Kislar Aga",
+  "forms": [
+   "Kislar"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Chief of the black eunuchs, who rides behind the sultan. Turkish kızlar ağası, head of the eunuchs who guarded the imperial harem and one of the most powerful officers of the palace.",
+  "sources": [
+   "Wikipedia, \"Kizlar Agha\", https://en.wikipedia.org/wiki/Kizlar_Agha"
+  ],
+  "checked": true
+ },
+ {
+  "id": "capi-aga",
+  "type": "word",
+  "name": "Capi Aga",
+  "forms": [
+   "Capi Aga"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Chief of the white eunuchs, who rides behind the sultan. Turkish kapı ağası, \"agha of the gate\", head of the white eunuchs who supervised the pages of the palace.",
+  "sources": [
+   "Wikipedia, \"Kizlar Agha\", https://en.wikipedia.org/wiki/Kizlar_Agha",
+   "Wikipedia, \"Ottoman Imperial Harem\", https://en.wikipedia.org/wiki/Ottoman_Imperial_Harem"
+  ],
+  "checked": true
+ },
+ {
+  "id": "spahis",
+  "type": "word",
+  "name": "Spahis",
+  "forms": [
+   "Spahis"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The cavalry who close the march, armed with sabre, bow and a half-pike with a pennon; they take more than half an hour to file past in disorder. Turkish sipahi, here the paid horsemen of the Porte.",
+  "sources": [],
+  "checked": false
+ }
+]

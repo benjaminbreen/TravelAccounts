@@ -1,0 +1,23 @@
+[
+ {
+  "first": "Vaiss au",
+  "second": "Saique",
+  "correct": "~~bateau~~ ^Saique^",
+  "verdict": "second",
+  "note": "the whole of 'bateau' is struck; the word above reads Saique"
+ },
+ {
+  "first": "ecritte",
+  "second": "ecri",
+  "correct": "ecritte",
+  "verdict": "first",
+  "note": "final 'tte' retouched in darker ink and touched by the line-end stroke; not struck"
+ },
+ {
+  "first": "",
+  "second": "qui",
+  "correct": "^ce^ qui",
+  "verdict": "second",
+  "note": "'qui' is retouched in darker ink, not struck; 'ce' written above before it"
+ }
+]

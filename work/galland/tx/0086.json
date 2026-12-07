@@ -1,0 +1,31 @@
+{
+  "leaf": 86,
+  "kind": "journal",
+  "running_head": "78",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "du premier de Nouembre",
+      "date_iso": "1679-11-01",
+      "place_ms": "",
+      "margin": "",
+      "text": "~~ment, Mais comme elle ne va qu'a Ligourne~~\n~~ou ie n'ay point de connoissance pour~~\nre~~commander mon parquet, ie trouue plus~~\n~~a propos d'attendre quelque bastiment qui~~\n~~aille a Marseille~~ a droiture.\n~~Bien~~ ^Quoi^ que ie datte ma ^cette premiere^ lettre du premier\nde Nouembre, ~~ie ne fais~~ ^on ne celebre^ pourtant ~~point~~ ^pas ici^ au-\niourd'huy la feste de tous les Saints. ~~Je ne dois~~ ^Elle n'arrivera^\n~~la celebrer~~ que dans dix iours, parceque\nnostre Eglise Latine, suit icy le vieux Calen-\ndrier, pour s'accommoder auec les Grecs.",
+      "translation": "[Struck through, first state: ...ment; but as it goes only to Ligourne [Livorno], where I have no acquaintance to whom to entrust my packet, I think it better to wait for some vessel going directly to Marseille.]\n\nAlthough I date this first letter the first of November, the feast of All Saints is not celebrated here today. It will not come for ten days, because our Latin Church here follows the old calendar, to accommodate itself to the Greeks.",
+      "lat_ms": "",
+      "lon_ms": ""
+    },
+    {
+      "continued": false,
+      "date_ms": "",
+      "date_iso": null,
+      "place_ms": "",
+      "margin": "",
+      "text": "Je suis\nMonsieur\nVostre tres humble et\ntres obeissant seruiteur\nGalland",
+      "translation": "I am, Monsieur, your very humble and very obedient servant, Galland",
+      "lat_ms": "",
+      "lon_ms": ""
+    }
+  ],
+  "uncertain": "The first five lines (end of the sentence about the polacre, Ligourne and Marseille) are struck through. Interlinear revisions 'Quoi', 'cette premiere', 'on ne celebre', 'pas ici', 'Elle n'arrivera' are in a smaller hand, probably later. Under the revision the text is incomplete: 'la celebrer' is struck so the final state reads 'Elle n'arrivera que dans dix iours'. Galland's signature closes the first letter; the date is the letter's date as stated in the text. The strokes do not reach 're' at the start of line 3 or 'a droiture.' in line 5. 'ma' is not struck although 'cette premiere' is written above it.",
+  "summary": "End of the first letter: Galland notes that although the letter is dated 1 November, All Saints is kept ten days later at Milo because the Latin church there follows the old calendar to suit the Greeks. Signed Galland."
+}

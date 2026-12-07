@@ -1,0 +1,3592 @@
+[
+ {
+  "type": "person",
+  "key": "galland",
+  "forms": [
+   "Galland"
+  ],
+  "leaves": [
+   517
+  ],
+  "what": "Antoine Galland, the writer; signs the letter at Constantinople, 1 November 1680 (517)."
+ },
+ {
+  "type": "person",
+  "key": "la-chambre",
+  "forms": [
+   "Monsieur"
+  ],
+  "leaves": [
+   517
+  ],
+  "what": "The abbé de La Chambre, addressee of the letter; not named, only addressed as 'Monsieur' in the closing formula (517)."
+ },
+ {
+  "type": "person",
+  "key": "guilleragues",
+  "forms": [
+   "M[onsieu]r. l'Ambassadeur",
+   "M[onsieu]r. de Guilleragues",
+   "M[onsieu]r. De Guilleragues",
+   "l'amb[assadeu]r. de France"
+  ],
+  "leaves": [
+   484,
+   486,
+   487,
+   494,
+   514,
+   517
+  ],
+  "what": "French ambassador at the Porte. Galland pays his respects at Pera on arrival (484); the Vizir still refuses him the audience on the sofa a year after his arrival but grants what he asks for the merchants (486); his presents to the Vizir, including a binocular telescope by Père Cherubin, and at the Bairam (487); his household watches the Bairam procession (494); his physician (494, 514, 517)."
+ },
+ {
+  "type": "person",
+  "key": "potamon",
+  "forms": [
+   "Potamon",
+   "ΠΟΤΑΜΩΝΟΣ"
+  ],
+  "leaves": [
+   436
+  ],
+  "what": "Potamon son of Lesbonax, orator of Mytilene; his marble seat of honour with the inscription stands in the court of the metropolitan church (435-436). Galland identifies him with the Potamon of Strabo."
+ },
+ {
+  "type": "person",
+  "key": "lesbonax",
+  "forms": [
+   "Lesbonax",
+   "ΛΕΣΒΩΝΑΚΤΟΣ"
+  ],
+  "leaves": [
+   436
+  ],
+  "what": "Father of Potamon, named in the inscription on the marble seat at Mytilene (436)."
+ },
+ {
+  "type": "person",
+  "key": "strabo",
+  "forms": [
+   "Strabon"
+  ],
+  "leaves": [
+   436,
+   440,
+   441,
+   442,
+   445,
+   448,
+   449,
+   453,
+   454,
+   458,
+   477,
+   479
+  ],
+  "what": "Strabo, Geography, cited throughout: on Potamon and the famous men of Mytilene (436); the two harbours of Mytilene, quoted (440-441); the gulf of Pyrrha called Euripus (442); the Hecatonnesi (445); Cape Lectos and Ida (448-449); book 13 on the limits of the Hellespont, where Galland thinks him wrong (453-454); circuit of Tenedos (458); book 13 on Paesus between Lampsacus and Parium (477); 'Resiston' for Rodosto (479)."
+ },
+ {
+  "type": "person",
+  "key": "diophanes",
+  "forms": [
+   "Diophanes"
+  ],
+  "leaves": [
+   436
+  ],
+  "what": "Orator of Mytilene named by Strabo as earlier than Potamon (436)."
+ },
+ {
+  "type": "person",
+  "key": "lesbocles",
+  "forms": [
+   "Lesbocles"
+  ],
+  "leaves": [
+   436
+  ],
+  "what": "Orator of Mytilene named by Strabo with Potamon (436)."
+ },
+ {
+  "type": "person",
+  "key": "crinagoras",
+  "forms": [],
+  "leaves": [
+   436
+  ],
+  "what": "Crinagoras of Mytilene, named by Strabo with Potamon (436). The name is divided at the line end in the text ('Crinago / ras')."
+ },
+ {
+  "type": "person",
+  "key": "theophanes",
+  "forms": [
+   "Theophanes"
+  ],
+  "leaves": [
+   436
+  ],
+  "what": "Theophanes of Mytilene, historian and favourite of Pompey, named by Strabo (436)."
+ },
+ {
+  "type": "person",
+  "key": "pompey",
+  "forms": [
+   "Pompée"
+  ],
+  "leaves": [
+   436
+  ],
+  "what": "Pompey; Theophanes the historian was his great favourite (436)."
+ },
+ {
+  "type": "person",
+  "key": "simeon-stylites",
+  "forms": [
+   "Simeon Stylite"
+  ],
+  "leaves": [
+   437
+  ],
+  "what": "Saint to whom a Greek church at Mytilene is dedicated; Galland finds it no finer than the metropolitan church, with ancient column shafts and capitals in its cemetery (437-438)."
+ },
+ {
+  "type": "person",
+  "key": "pausanias",
+  "forms": [
+   "Pausanias"
+  ],
+  "leaves": [
+   441,
+   461,
+   462
+  ],
+  "what": "Pausanias, cited for the channel (Euripus) that divided Mytilene, compared with Cnidus (441-442), and, with the marginal reference 'L. 10.', for the story of Cycnus, Tennes and the axe of Tenedos (461-462)."
+ },
+ {
+  "type": "person",
+  "key": "pliny",
+  "forms": [
+   "Pline"
+  ],
+  "leaves": [
+   450,
+   453,
+   454
+  ],
+  "what": "Pliny, Natural History: describes the Troad coast confusedly compared with Strabo (450); book 4 ch. 12 and book 5 ch. 32 cited for the extent of the Hellespont as far as Priapus, which Galland prefers to Strabo's view (453-454)."
+ },
+ {
+  "type": "person",
+  "key": "homer",
+  "forms": [
+   "Homere"
+  ],
+  "leaves": [
+   449,
+   477
+  ],
+  "what": "Homer: his poems made the country of Troy famous (449); the Iliad mentions Paesus (477)."
+ },
+ {
+  "type": "person",
+  "key": "belon-pierre",
+  "forms": [
+   "Belon"
+  ],
+  "leaves": [
+   452,
+   453
+  ],
+  "what": "Pierre Belon, Observations: Galland faults him for taking Petra for the town of Mytilene on his passage from Constantinople to Alexandria, and for ending the Hellespont at Gallipoli; says he attended more to nature than to ancient geography, and that such mistakes show he did not draw on Gyllius's papers (452-453)."
+ },
+ {
+  "type": "person",
+  "key": "gyllius-petrus",
+  "forms": [
+   "Petrus Gyllius",
+   "P. Gyllius"
+  ],
+  "leaves": [
+   453,
+   512
+  ],
+  "what": "Pierre Gilles, treatise on the Thracian Bosphorus (De Bosporo Thracio): praised for exactness; some thought Belon took his best material from Gyllius's memoirs (453). Fishermen told him their nets were carried upstream, from which he inferred a counter-current towards the Black Sea 'nearly 140 years ago' (512-513)."
+ },
+ {
+  "type": "person",
+  "key": "virgil",
+  "forms": [
+   "Est in conspectu Tenedos notissima fama"
+  ],
+  "leaves": [
+   458
+  ],
+  "what": "Virgil, Aeneid 2.21-22, quoted without the author's name on Tenedos in sight of Troy (458)."
+ },
+ {
+  "type": "person",
+  "key": "stephanus-byzantinus",
+  "forms": [
+   "Stephanus"
+  ],
+  "leaves": [
+   460
+  ],
+  "what": "Stephanus of Byzantium; the maker of the abridgement of his work kept the passage from Aristotle on the republic of Tenedos that explains the coin with the double axe (460)."
+ },
+ {
+  "type": "person",
+  "key": "aristotle",
+  "forms": [
+   "Aristote"
+  ],
+  "leaves": [
+   460,
+   516
+  ],
+  "what": "Aristotle: his book on the Republic of Tenedos, cited through the epitome of Stephanus, for the king who had his own son executed under his law against adulterers (460); and his fear that the silt of the great rivers would fill the Black Sea, which the counter-current answers (516)."
+ },
+ {
+  "type": "person",
+  "key": "tennes",
+  "forms": [
+   "Tennés",
+   "Tennes",
+   "Tenne"
+  ],
+  "leaves": [
+   458,
+   461,
+   462
+  ],
+  "what": "Tennes son of Cycnus, from whom Tenedos is named; the story of his stepmother's false accusation, the chest thrown into the sea, and his cutting the cable of his father's vessel with an axe (458, 461-462). Written 'Tenne' once on 461."
+ },
+ {
+  "type": "person",
+  "key": "cycnus",
+  "forms": [
+   "Cycnus"
+  ],
+  "leaves": [
+   458,
+   461,
+   462
+  ],
+  "what": "King at Colonae in the Troad, of Thracian origin, father of Tennes and Hemithea (458, 461-462). One of the two heads on the coin of Tenedos would be his (462); the name is divided 'Cyc- / nus' there."
+ },
+ {
+  "type": "person",
+  "key": "proclea",
+  "forms": [
+   "Proclée"
+  ],
+  "leaves": [
+   461
+  ],
+  "what": "First wife of Cycnus, mother of Tennes and Hemithea (461)."
+ },
+ {
+  "type": "person",
+  "key": "hemithea",
+  "forms": [
+   "Hemithée"
+  ],
+  "leaves": [
+   461
+  ],
+  "what": "Daughter of Cycnus, thrown into the sea in a chest with her brother Tennes (461)."
+ },
+ {
+  "type": "person",
+  "key": "philonome",
+  "forms": [
+   "Philonomé"
+  ],
+  "leaves": [
+   461
+  ],
+  "what": "Second wife of Cycnus, who fell in love with Tennes and accused him falsely (461)."
+ },
+ {
+  "type": "person",
+  "key": "hippolytus",
+  "forms": [
+   "Hippolyte"
+  ],
+  "leaves": [
+   461
+  ],
+  "what": "Hippolytus, to whose coldness that of Tennes is compared (461)."
+ },
+ {
+  "type": "person",
+  "key": "phaedra",
+  "forms": [
+   "Phedre"
+  ],
+  "leaves": [
+   461
+  ],
+  "what": "Phaedra, to whose malice that of Philonome is compared (461)."
+ },
+ {
+  "type": "person",
+  "key": "spon-jacob",
+  "forms": [
+   "M[onsieu]r. Spon"
+  ],
+  "leaves": [
+   464
+  ],
+  "what": "Jacob Spon, one of the latest to write of the Dardanelles castles; he holds that Abydos was not at the site of the castle of Asia because the channel is not narrowest there. Galland disagrees, arguing from the speed of the current (464-465)."
+ },
+ {
+  "type": "person",
+  "key": "ptolemy",
+  "forms": [
+   "Ptolomee"
+  ],
+  "leaves": [
+   479
+  ],
+  "what": "Ptolemy, whose 'Redeston' Galland identifies with Rodosto (479)."
+ },
+ {
+  "type": "person",
+  "key": "mehmed-iv",
+  "forms": [
+   "Grand Seigneur",
+   "G[rand]. S[eigneur].",
+   "Gr[and]. Seigneur",
+   "S[a]. H[autesse].",
+   "sa Hautesse",
+   "Sa Hautesse",
+   "sa H[autesse].",
+   "grand Seigneur"
+  ],
+  "leaves": [
+   473,
+   478,
+   480,
+   484,
+   487,
+   490,
+   491,
+   493,
+   494,
+   495,
+   496,
+   497,
+   498,
+   502,
+   505,
+   506,
+   507,
+   508,
+   509
+  ],
+  "what": "The sultan (Mehmed IV), never named. Onions carried for his seraglio (473); timber for his galleys (478); encamped at Daout Pascha on Galland's arrival (484); admits the late Vizir's brother among the viziers (490); goes to St Sophia for the Bairam, his dress described (493-497); his public departure for Adrianople on 28 October, with a description of his person, dress and the 94-carat diamond (497-509)."
+ },
+ {
+  "type": "person",
+  "key": "kara-mustafa-pasha",
+  "forms": [
+   "Cara Mustapha",
+   "Grand Vizir",
+   "grand Vizir",
+   "G[rand]. Vizir",
+   "le Vizir",
+   "Le Vizir",
+   "du Vizir"
+  ],
+  "leaves": [
+   484,
+   485,
+   486,
+   487,
+   488,
+   489,
+   490,
+   491,
+   492,
+   496,
+   500,
+   501,
+   502,
+   509
+  ],
+  "what": "The grand vizier, named once as Cara Mustapha (490). His exactions on the English and Dutch over their capitulations (484-486); more restraint towards the French, but refuses the audience on the sofa (486-487); holds the Hungarian count for Abaffi's 30,000 ecus (488-489); generally hated, denounced to the sultan by Vanli Efendi and the queen mother (489-491); formerly Capitan Pascha, patron of Hassan Aga to whom he gave his own wife (492-493); in the Bairam and departure processions (496, 500-502); returns from the camp to Constantinople (509)."
+ },
+ {
+  "type": "person",
+  "key": "finch-john",
+  "forms": [
+   "M[onsieu]r. Finch"
+  ],
+  "leaves": [
+   485
+  ],
+  "what": "Ambassador of the king of England at the Porte. The Vizir took 40,000-50,000 ecus to return the English capitulations and then demanded 400 purses more; Finch stood firm and was given six months to write home (485)."
+ },
+ {
+  "type": "person",
+  "key": "cherubin-pere",
+  "forms": [
+   "P[ère]. Cherubin"
+  ],
+  "leaves": [
+   487
+  ],
+  "what": "Père Cherubin (Chérubin d'Orléans), maker of the binocular telescope ('binocle') that Guilleragues gave the Vizir, mounted so richly that it was valued at 200 louis d'or (487)."
+ },
+ {
+  "type": "person",
+  "key": "hungarian-count",
+  "forms": [
+   "Comte d'Hongrie"
+  ],
+  "leaves": [
+   488,
+   489
+  ],
+  "what": "An unnamed Hungarian count of old nobility who came to the Porte to ask to be made prince of Transylvania in place of Michel Abaffi; held nineteen months in the Seven Towers, now in a poor house near the Patriarchate, kept by the Vizir until Abaffi pays 30,000 ecus for his head (488-489). Written 'Compte' on 489. Another Hungarian gentleman with him, a former ambassador to the Porte, was imprisoned too (489)."
+ },
+ {
+  "type": "person",
+  "key": "apafi-mihaly",
+  "forms": [
+   "Michel Abaffi"
+  ],
+  "leaves": [
+   488,
+   489
+  ],
+  "what": "Prince of Transylvania, called 'grec[?]' and a foreigner; by his intrigues the Hungarian count was imprisoned, and he has promised the Vizir 30,000 ecus to have him beheaded (488-489)."
+ },
+ {
+  "type": "person",
+  "key": "koprulu-fazil-ahmed-pasha",
+  "forms": [
+   "Akmed Pacha",
+   "Cuprulï"
+  ],
+  "leaves": [
+   490
+  ],
+  "what": "The late grand vizier Akmed Pacha, with 'Cuprulï' added above the line (490). Mentioned only as brother of the newly made vizier."
+ },
+ {
+  "type": "person",
+  "key": "koprulu-fazil-mustafa-pasha",
+  "forms": [
+   "frere du feu Vizir"
+  ],
+  "leaves": [
+   490,
+   502,
+   509
+  ],
+  "what": "Brother of the late Vizir Akmed Pacha Cuprulï, not named. The sultan admitted him among the seven viziers without consulting the grand vizier, and is said to have offered him the grand vizierate, which he declined (490); rides among the four viziers of the Divan (502); escorts the queen mother out of Constantinople (509)."
+ },
+ {
+  "type": "person",
+  "key": "vani-efendi",
+  "forms": [
+   "Vanli Efendi"
+  ],
+  "leaves": [
+   490
+  ],
+  "what": "The sultan's preceptor, who represented to him that the empire groaned under Cara Mustapha's exactions and prompted the elevation of the late Vizir's brother (490)."
+ },
+ {
+  "type": "person",
+  "key": "turhan-sultan",
+  "forms": [
+   "Sultane Mere",
+   "Reine mere"
+  ],
+  "leaves": [
+   483,
+   490,
+   509
+  ],
+  "what": "The sultan's mother, not named; enemy of the grand vizier, said to be paying from her own money the levy the sultan was to raise for the campaign (490-491). The new mosque by the great custom house is called 'de la Reine mere' (483). She left Constantinople two days after the sultan, escorted by the late Vizir's brother (509)."
+ },
+ {
+  "type": "person",
+  "key": "sultane-reine",
+  "forms": [
+   "Sultane Reine"
+  ],
+  "leaves": [
+   510
+  ],
+  "what": "The sultan's consort, not named; a French craftsman was making a jewel for an aigrette for her, with two large emeralds, valued at 15,000-20,000 livres (510)."
+ },
+ {
+  "type": "person",
+  "key": "hussein-aga",
+  "forms": [
+   "Hussein Aga",
+   "grand Doannier"
+  ],
+  "leaves": [
+   491,
+   509
+  ],
+  "what": "The chief customs officer (grand Doannier), as hated as the Vizir; nearly dismissed in August but kept for his skill in squeezing those who deal with him (491). The queen mother was entertained at his expense at her first halt (509)."
+ },
+ {
+  "type": "person",
+  "key": "hassan-aga",
+  "forms": [
+   "Hassan Aga"
+  ],
+  "leaves": [
+   491,
+   493
+  ],
+  "what": "Renegade from Toulon, taken as a ship's boy at about ten by the Vizir when Capitan Pascha; made Khaznadar (grand treasurer), well disposed to the French; removed on the complaints of the envious after rendering exact accounts; the Vizir, chosen to marry a princess, gave him his own wife (491-493)."
+ },
+ {
+  "type": "person",
+  "key": "calabrian-renegade",
+  "forms": [
+   "Renegat de Calabre"
+  ],
+  "leaves": [
+   493
+  ],
+  "what": "Unnamed renegade from Calabria who succeeded Hassan Aga as grand treasurer; generally disliked for his haughty manners (493)."
+ },
+ {
+  "type": "person",
+  "key": "hekimbaschi",
+  "forms": [
+   "Hekimbaschi",
+   "Medecin du Grand Seigneur"
+  ],
+  "leaves": [
+   480,
+   494
+  ],
+  "what": "The sultan's chief physician ('L'Hekimbaschi ou 1.er medecin'), not named. Described as a Jewish renegade who enjoys the revenue of the office of cadi of Rodosto, exercised by a deputy (480); first of the grandees seen leaving the seraglio at the Bairam (494). Taken here as one man; the text does not say so."
+ },
+ {
+  "type": "person",
+  "key": "dhermange",
+  "forms": [
+   "hermange",
+   "Medecin de M[onsieu]r. de Guilleragues",
+   "medecin de M[onsieu]r. De Guilleragues"
+  ],
+  "leaves": [
+   494,
+   514,
+   517
+  ],
+  "what": "M. Dhermange, physician to the ambassador. Points out the Hekimbaschi, whom he had visited (494); went to Brousse with Père Benier and made observations on the mineral waters there, which Galland expects him to publish (514); prescribed three doses of quinquina for Galland's quartan fever (517). The name is divided 'D- / hermange' at the line end."
+ },
+ {
+  "type": "person",
+  "key": "tartar-prince",
+  "forms": [
+   "de Tartarie"
+  ],
+  "leaves": [
+   495
+  ],
+  "what": "The prince of Tartary who lives at the Porte as a kind of hostage; rides out of the seraglio at the Bairam followed by Tartars wearing the calpak (494-495)."
+ },
+ {
+  "type": "person",
+  "key": "juvenal",
+  "forms": [
+   "Juuenal",
+   "Lectica Mathonis"
+  ],
+  "leaves": [
+   495
+  ],
+  "what": "Juvenal (Satires 1.32-33), 'Lectica Mathonis plena ipso', recalled at the sight of the fat Muphti filling his coach (495)."
+ },
+ {
+  "type": "person",
+  "key": "muphti",
+  "forms": [
+   "Muphti"
+  ],
+  "leaves": [
+   495,
+   502
+  ],
+  "what": "The Muphti, head of the religion, not named; very stout, in a coach at the Bairam (495); rides beside the grand vizier at the sultan's departure (502)."
+ },
+ {
+  "type": "person",
+  "key": "mussahib",
+  "forms": [
+   "Mussahib"
+  ],
+  "leaves": [
+   498,
+   499,
+   500,
+   502
+  ],
+  "what": "The sultan's favourite ('Mussahib ou fauori du G. Seigneur'), not named. His household, all mounted, opens the march of 28 October: delis, agas, ichoglans, officers, his kiaia and a band (498-500); he rides among the viziers (502, as 'le fauori de S. H.')."
+ },
+ {
+  "type": "person",
+  "key": "constantine-the-great",
+  "forms": [
+   "Gr[and]. Constantin",
+   "de Constantin."
+  ],
+  "leaves": [
+   498,
+   506
+  ],
+  "what": "Constantine the Great, who raised the porphyry column now called the burnt column (498); the ruins popularly taken for his palace, where the sultan's 94-carat diamond was found this year (506-507)."
+ },
+ {
+  "type": "person",
+  "key": "muhammad",
+  "forms": [
+   "de Mahomet"
+  ],
+  "leaves": [
+   501,
+   504
+  ],
+  "what": "The Prophet: the Emirs with green turbans claim descent from him (501); supposed relics of his, garments and shirts, carried in a chest on a camel (504)."
+ },
+ {
+  "type": "person",
+  "key": "besnier-pere",
+  "forms": [
+   "Pere Benier",
+   "P[ere]. Benier"
+  ],
+  "leaves": [
+   510,
+   511,
+   512,
+   513,
+   514,
+   515
+  ],
+  "what": "Père Benier (reading doubtful, perhaps Besnier), from whom Galland parted at Milo over a year before; found again at Constantinople. With a nephew of Cardinal Chigi he observed the under-current of the Bosphorus with a sounding lead and a knotted line, drew water from the bottom and weighed it, and carried a tube of quicksilver up Mount Olympus of Bithynia (510-515)."
+ },
+ {
+  "type": "person",
+  "key": "chigi-nephew",
+  "forms": [
+   "Cardinal Chigi",
+   "Gentilhomme Italien"
+  ],
+  "leaves": [
+   511,
+   513,
+   514
+  ],
+  "what": "A nephew of Cardinal Chigi, not named, called 'ce Gentilhomme' and 'le Gentilhomme Italien'; made the Bosphorus observations and the journey to Brousse with Père Benier and has returned to Italy (511, 513, 514)."
+ },
+ {
+  "type": "person",
+  "key": "moreau-de-mautour",
+  "forms": [
+   "Moreau de Mautour"
+  ],
+  "leaves": [
+   517
+  ],
+  "what": "Later hand in the margin beside the signature: 'Veu[?] et examiné Moreau de Mautour' (517). Not in Galland's text."
+ },
+ {
+  "type": "person",
+  "key": "reis-of-the-chember",
+  "forms": [
+   "Reis"
+  ],
+  "leaves": [
+   446,
+   450,
+   457,
+   465,
+   475,
+   479,
+   482,
+   483
+  ],
+  "what": "The master (Turkish Reis, never glossed) of the chember on which Galland travels from Smyrna, not named. Arms crew and Turkish passengers against corsairs (446-447); will not pass nights at sea (450); hurries under the fort of Tenedos (457); lands goods at Gallipoli and Rodosto (465, 479); announces Ramazan with a swivel-gun shot (475); has the vessel towed along the seraglio walls and answers the black eunuchs (482-483). On 446 the word is also used of the master of a captured chember."
+ },
+ {
+  "type": "person",
+  "key": "facteur",
+  "forms": [
+   "facteur"
+  ],
+  "leaves": [
+   470,
+   471,
+   473,
+   474
+  ],
+  "what": "Agent of a French merchant of Galata, not named, who arrives at Gallipoli the same day as Galland with a Jew of Megri after loading a saique with alum for Venice; shows Galland the shelly rock, eats with him daily, crosses to Camarais in an onion caique and shares provisions there (470-474)."
+ },
+ {
+  "type": "person",
+  "key": "janus",
+  "forms": [
+   "Janus"
+  ],
+  "leaves": [
+   460
+  ],
+  "what": "The two joined heads on the coin of Tenedos are compared to the two heads of Janus (460)."
+ },
+ {
+  "type": "person",
+  "key": "apollo",
+  "forms": [
+   "Apollon",
+   "Hecatos",
+   "Smintheus",
+   "Cilleus",
+   "Grynæus"
+  ],
+  "leaves": [
+   445
+  ],
+  "what": "Apollo, also called Hecatos, from which Galland derives Hecatonnesi; worshipped in these islands and the mainland opposite as Smintheus, Cilleus and Grynæus (last reading doubtful) (445)."
+ },
+ {
+  "type": "place",
+  "key": "mytilene",
+  "forms": [
+   "Metelin",
+   "Mételin"
+  ],
+  "leaves": [
+   437,
+   439,
+   440,
+   441,
+   442,
+   445,
+   448,
+   450,
+   452,
+   459
+  ],
+  "what": "Metelin, used both for the town and for the island of Lesbos. The metropolitan church and the seat of Potamon (435-437); the old town recognisable in the new, with Strabo's two harbours, the former islet now a peninsula with a castle, the inhabitants, gardens and olive grounds (440-444); sails 11th (445); the metropolitan has the church of Tenedos under him (459)."
+ },
+ {
+  "type": "place",
+  "key": "lesbos",
+  "forms": [
+   "Lesbos"
+  ],
+  "leaves": [
+   437,
+   438,
+   442
+  ],
+  "what": "Ancient name of the island of Metelin: Aeolians lived there (437); its former splendour judged only from fragments (438); gulf of Pyrrha (442)."
+ },
+ {
+  "type": "place",
+  "key": "athens",
+  "forms": [
+   "Athenes"
+  ],
+  "leaves": [
+   437
+  ],
+  "what": "Galland had seen marble seats there somewhat like that of Potamon, but inferior (437)."
+ },
+ {
+  "type": "place",
+  "key": "cnidus",
+  "forms": [
+   "Gnidos"
+  ],
+  "leaves": [
+   442
+  ],
+  "what": "Town divided by a channel like Mytilene, according to Pausanias (442)."
+ },
+ {
+  "type": "place",
+  "key": "gulf-of-pyrrha",
+  "forms": [
+   "Golfe de Pyrrha"
+  ],
+  "leaves": [
+   442
+  ],
+  "what": "Gulf in Lesbos which Strabo calls an Euripus; Galland supposes because it is long and narrow (442)."
+ },
+ {
+  "type": "place",
+  "key": "cape-santa-maria-lesbos",
+  "forms": [
+   "Cap de S[ain]te Marie",
+   "Malia"
+  ],
+  "leaves": [
+   444
+  ],
+  "what": "Cape of Lesbos, anciently Malia; olive grounds and country towers extend eighteen miles along the coast to its point. Galland thinks 'Maria' was made from 'Malia' (444)."
+ },
+ {
+  "type": "place",
+  "key": "chios",
+  "forms": [
+   "Chio"
+  ],
+  "leaves": [
+   444
+  ],
+  "what": "Country houses in the olive grounds of Metelin are fewer than at Chio (444)."
+ },
+ {
+  "type": "place",
+  "key": "cape-salomon-crete",
+  "forms": [
+   "Cap Salomon",
+   "Sammonium"
+  ],
+  "leaves": [
+   444
+  ],
+  "what": "Eastern cape of Candia, anciently Sammonium, cited as a parallel change of name (444)."
+ },
+ {
+  "type": "place",
+  "key": "crete",
+  "forms": [
+   "Candie"
+  ],
+  "leaves": [
+   444,
+   459
+  ],
+  "what": "Candia: its eastern cape (444); the war of Candia, during which the Venetians took Tenedos and the Turks retook it (459)."
+ },
+ {
+  "type": "place",
+  "key": "hecatonnesi",
+  "forms": [
+   "Hecatonnessi"
+  ],
+  "leaves": [
+   445
+  ],
+  "what": "Islands opposite Metelin where the chember anchors on 11th; low, fertile, sesame being harvested, no fort, visited by corsairs. Authors differ whether there were twenty or forty (445-446)."
+ },
+ {
+  "type": "place",
+  "key": "cape-baba",
+  "forms": [
+   "Baba bouroun",
+   "Bababouroun",
+   "Lectos"
+  ],
+  "leaves": [
+   448,
+   450,
+   455
+  ],
+  "what": "Cape Baba bouroun, anciently Lectos; a ridge rises from it to Ida (448-449). The chember anchors under it on the 14th, near the tomb of the Turk called Baba from whom it is named (455)."
+ },
+ {
+  "type": "place",
+  "key": "mount-ida",
+  "forms": [
+   "mont Ida"
+  ],
+  "leaves": [
+   449
+  ],
+  "what": "Mountain at the limit of the country of Troy, its foot in the gulf of Adramyttium; famous from Homer, not for its height (449)."
+ },
+ {
+  "type": "place",
+  "key": "gulf-of-adramyttium",
+  "forms": [
+   "d'Adramyttium"
+  ],
+  "leaves": [
+   449
+  ],
+  "what": "Gulf at the foot of Ida, by some called the gulf of Mount Ida (449)."
+ },
+ {
+  "type": "place",
+  "key": "troy",
+  "forms": [
+   "Troie"
+  ],
+  "leaves": [
+   449,
+   457,
+   458
+  ],
+  "what": "The country of Troy bounded by Ida (449); an old slave freed after forty years is landed near ancient Troy (457); Tenedos famous for lying near it (458)."
+ },
+ {
+  "type": "place",
+  "key": "troad",
+  "forms": [
+   "Troade"
+  ],
+  "leaves": [
+   456,
+   461
+  ],
+  "what": "The coast of the Troad, rowed along on the 15th (456); Colonae a town of the Troad (461)."
+ },
+ {
+  "type": "place",
+  "key": "phrygia",
+  "forms": [
+   "Phrygie"
+  ],
+  "leaves": [
+   449
+  ],
+  "what": "Borders on Ida (449)."
+ },
+ {
+  "type": "place",
+  "key": "cyzicus",
+  "forms": [
+   "Cyzique"
+  ],
+  "leaves": [
+   449,
+   453,
+   454
+  ],
+  "what": "Borders on Ida (449); Priapus is near it, and Galland ends the Hellespont at the cape nearest Cyzicus (453-454)."
+ },
+ {
+  "type": "place",
+  "key": "aeolis",
+  "forms": [
+   "Æolide"
+  ],
+  "leaves": [
+   449
+  ],
+  "what": "Borders on Ida (449)."
+ },
+ {
+  "type": "place",
+  "key": "tenedos",
+  "forms": [
+   "Tenedos",
+   "Ténedos",
+   "adasi",
+   "Leucophrys",
+   "Lycophrys"
+  ],
+  "leaves": [
+   450,
+   456,
+   457,
+   458,
+   460,
+   461,
+   462
+  ],
+  "what": "Island, called by the Turks Bo[z]ché adasi (the first word is corrected and divided at the line end), anciently Leucophrys (461; written 'Lycophrys' on 462). Approached on the 15th; the chember shelters under the fort (456-457). Small, fertile in muscat wine and wheat, one village of Turks and Greeks, fort and fortlet, taken by the Venetians in the Candia war and retaken by treachery; Greek church under the metropolitan of Metelin (458-459). Its coin and the story of the axe (459-462)."
+ },
+ {
+  "type": "place",
+  "key": "molyvos",
+  "forms": [
+   "Molyuo"
+  ],
+  "leaves": [
+   450,
+   451,
+   452,
+   454,
+   455
+  ],
+  "what": "Large village of Metelin on a sugar-loaf hill with an old castle, Turks and Greeks in about equal numbers, a small basin for caiques and an open road; ancient remains, potsherds and a terracotta head on the point. Anchored there until the 14th (450-452, 454-455). First occurrence marked doubtful."
+ },
+ {
+  "type": "place",
+  "key": "petra-lesbos",
+  "forms": [
+   "Petra"
+  ],
+  "leaves": [
+   451,
+   452
+  ],
+  "what": "Place ten or twelve miles below Molyuo with better anchorage (451); Galland inclines to think the ancient name was that of this place; Belon took Petra for the town of Mytilene (452)."
+ },
+ {
+  "type": "place",
+  "key": "antissa",
+  "forms": [
+   "Antissa"
+  ],
+  "leaves": [
+   452
+  ],
+  "what": "Ancient town on that side, short of Cape Sigrium; Galland does not think Molyuo was Antissa (452)."
+ },
+ {
+  "type": "place",
+  "key": "sigri",
+  "forms": [
+   "Sigrium",
+   "Sigri"
+  ],
+  "leaves": [
+   452
+  ],
+  "what": "Cap Sigrium, now Sigri (452)."
+ },
+ {
+  "type": "place",
+  "key": "constantinople",
+  "forms": [
+   "Constantinople"
+  ],
+  "leaves": [
+   452,
+   472,
+   473,
+   478,
+   480,
+   481,
+   484,
+   485,
+   494,
+   495,
+   498,
+   509
+  ],
+  "what": "Belon sailed from it to Alexandria (452). Galland's destination (472-473); timber and fish sent there (478, 481); arrival by the seraglio point, lamps on the minarets for Ramazan (481-482); state of affairs there (484-485); the Bairam and the sultan's departure seen in the city (494-498); the Vizir returns there (509). Margin on 484 in a later hand: 'arriuée a Constantinople Octobre 1680'."
+ },
+ {
+  "type": "place",
+  "key": "alexandria",
+  "forms": [
+   "Alexandrie"
+  ],
+  "leaves": [
+   452
+  ],
+  "what": "Belon's destination from Constantinople (452)."
+ },
+ {
+  "type": "place",
+  "key": "hellespont",
+  "forms": [
+   "Hellespont",
+   "Dardanelles"
+  ],
+  "leaves": [
+   453,
+   454,
+   478,
+   515,
+   516
+  ],
+  "what": "The Hellespont: Belon ends it at Gallipoli, Strabo at Sestos and Abydos, Pliny near Priapus; Galland follows Pliny (453-454). The cape ending the channel doubled (478). The strait of the Dardanelles, where Galland wants the Bosphorus experiment repeated (515-516)."
+ },
+ {
+  "type": "place",
+  "key": "gallipoli",
+  "forms": [
+   "Gallipoli"
+  ],
+  "leaves": [
+   453,
+   454,
+   465,
+   466,
+   467,
+   469,
+   470,
+   472,
+   474,
+   480
+  ],
+  "what": "Reached about the 17th; kept there by rain and north wind. Large, unwalled, much deserted: abandoned quarters, neglected arsenal with sheds for 15-20 galleys, basin, bagnio, bezestein, old square castle, great cemeteries; first town the Turks took in Europe; built of a shelly stone quarried at the point; open-air mosque and beacon (465-472). Rodosto is more peopled (480)."
+ },
+ {
+  "type": "place",
+  "key": "propontis",
+  "forms": [
+   "Propontide"
+  ],
+  "leaves": [
+   453,
+   454,
+   511,
+   512,
+   515
+  ],
+  "what": "Sea of Marmara; where it begins (453-454); the Bosphorus surface current runs towards it (511-512, 515)."
+ },
+ {
+  "type": "place",
+  "key": "priapus",
+  "forms": [
+   "Priapus",
+   "Priapos"
+  ],
+  "leaves": [
+   453,
+   454
+  ],
+  "what": "Town near Cyzicus to which Pliny extends the Hellespont (453-454)."
+ },
+ {
+  "type": "place",
+  "key": "thrace",
+  "forms": [
+   "Thrace"
+  ],
+  "leaves": [
+   453,
+   458,
+   512
+  ],
+  "what": "The coast of Thrace opposite Priapus (453); Cycnus of Thracian origin (458)."
+ },
+ {
+  "type": "place",
+  "key": "rodosto",
+  "forms": [
+   "Rodosto",
+   "Resiston",
+   "Redeston"
+  ],
+  "leaves": [
+   453,
+   479,
+   480
+  ],
+  "what": "Nearer than Gallipoli to the Thracian coast opposite Priapus (453). Reached at evening; a road, no harbour; on two hills and a valley, eight or ten mosques, busier than Gallipoli because of traffic between Constantinople and Adrianople. Galland identifies it with Strabo's 'Resiston' (reading doubtful) and Ptolemy's Redeston (479-480)."
+ },
+ {
+  "type": "place",
+  "key": "sestos",
+  "forms": [
+   "Sestos"
+  ],
+  "leaves": [
+   454
+  ],
+  "what": "With Abydos, where Strabo begins the Hellespont (454)."
+ },
+ {
+  "type": "place",
+  "key": "abydos",
+  "forms": [
+   "Abydos"
+  ],
+  "leaves": [
+   454,
+   464
+  ],
+  "what": "Strabo's limit of the Hellespont and of the Propontis coast of Asia (454); Spon denies it stood at the castle of Asia, Galland thinks it did (464-465)."
+ },
+ {
+  "type": "place",
+  "key": "aegean-sea",
+  "forms": [
+   "Ægée"
+  ],
+  "leaves": [
+   454,
+   514
+  ],
+  "what": "The Aegean, where the Hellespont ends according to Strabo (454); the Black Sea waters run down into it (514)."
+ },
+ {
+  "type": "place",
+  "key": "asia",
+  "forms": [
+   "Asie"
+  ],
+  "leaves": [
+   454,
+   464,
+   472
+  ],
+  "what": "The Asian shore of the straits (454, 464, 472); for the castles see castles-of-the-dardanelles."
+ },
+ {
+  "type": "place",
+  "key": "europe",
+  "forms": [
+   "Europe"
+  ],
+  "leaves": [
+   465,
+   467,
+   472,
+   478
+  ],
+  "what": "The European shore of the straits, coasted (465, 472, 478); Gallipoli the first town the Turks reached in Europe (467)."
+ },
+ {
+  "type": "place",
+  "key": "cape-sigeum",
+  "forms": [
+   "Cap Sigée",
+   "Cap Iegni",
+   "Cap Iegnitcher"
+  ],
+  "leaves": [
+   454,
+   463
+  ],
+  "what": "Cape Sigeum, now Cap Iegni Tcheri (454) or Iegnitcher (463, reading doubtful), with the village of Neochorio; reached at sunset on the 16th."
+ },
+ {
+  "type": "place",
+  "key": "smyrna",
+  "forms": [
+   "Smyrne"
+  ],
+  "leaves": [
+   455,
+   459,
+   473,
+   474
+  ],
+  "what": "Port of departure: another chember had left it four days earlier (455); Galland bought the coin of Tenedos there (459); still has bread and wine from Smyrna at Camarais (473-474)."
+ },
+ {
+  "type": "place",
+  "key": "lemnos",
+  "forms": [
+   "Lemnos"
+  ],
+  "leaves": [
+   457
+  ],
+  "what": "Report that Christian corsairs had ravaged it; in fact fifteen men plundered one village and carried off a Turk and his family (457)."
+ },
+ {
+  "type": "place",
+  "key": "colonae",
+  "forms": [
+   "Colone"
+  ],
+  "leaves": [
+   461
+  ],
+  "what": "Town of the Troad opposite Tenedos where Cycnus reigned (461)."
+ },
+ {
+  "type": "place",
+  "key": "neochorio",
+  "forms": [
+   "Neochorio"
+  ],
+  "leaves": [
+   463
+  ],
+  "what": "Village at Cape Sigeum (463)."
+ },
+ {
+  "type": "place",
+  "key": "ghiaourkioi",
+  "forms": [
+   "Ghiaourkioi"
+  ],
+  "leaves": [
+   463
+  ],
+  "what": "Village a little below Neochorio; the name means village of the Christians (463)."
+ },
+ {
+  "type": "place",
+  "key": "castles-of-the-dardanelles",
+  "forms": [
+   "chasteau d'Asie",
+   "chasteaux vieux",
+   "chasteau"
+  ],
+  "leaves": [
+   463,
+   464,
+   465
+  ],
+  "what": "The new castle of Asia, passed at night on the 16th (463-464); the old castles and the old castle of Asia, with a fair-sized village, where passengers are landed and taken up; Galland thinks Abydos stood here (464-465)."
+ },
+ {
+  "type": "place",
+  "key": "lampsacus",
+  "forms": [
+   "Lampsaco"
+  ],
+  "leaves": [
+   467,
+   477
+  ],
+  "what": "Opposite Gallipoli; the Turks embarked there to cross to Europe (467). The ruins at Camarais lie about midway between it and Parium; the people of Paesus moved there (477)."
+ },
+ {
+  "type": "place",
+  "key": "galata",
+  "forms": [
+   "Galata"
+  ],
+  "leaves": [
+   470,
+   483,
+   494
+  ],
+  "what": "A French merchant of Galata whose agent Galland meets (470); Galland crosses to it by caique and lodges with French merchants of Marseille (483); crosses from it to see the Bairam (494)."
+ },
+ {
+  "type": "place",
+  "key": "megri",
+  "forms": [
+   "Megri"
+  ],
+  "leaves": [
+   470
+  ],
+  "what": "Place opposite the island of Imbros, a hundred miles from the mouth of the strait, home of the Jew who loaded a saique of alum there for Venice (470)."
+ },
+ {
+  "type": "place",
+  "key": "imbros",
+  "forms": [
+   "Imbro"
+  ],
+  "leaves": [
+   470
+  ],
+  "what": "Island opposite Megri (470)."
+ },
+ {
+  "type": "place",
+  "key": "venice",
+  "forms": [
+   "Venise"
+  ],
+  "leaves": [
+   470
+  ],
+  "what": "Destination of the saique of alum (470)."
+ },
+ {
+  "type": "place",
+  "key": "kamares",
+  "forms": [
+   "Kamarais",
+   "Kemerler",
+   "Camarais"
+  ],
+  "leaves": [
+   473,
+   476
+  ],
+  "what": "Village on the Asian side, Kamarais or, to the Turks, Kemerler, named from ancient vaults inland; about forty Turkish and forty Greek families at a river mouth, with no bread or meat to be had. Wind-bound there from the 23rd to the 30th. Greek church of St Dimitri with inscriptions; ruins of a large town with a theatre, which Galland takes for Paesus; timber for the sultan's galleys shipped and chembers built there (472-478)."
+ },
+ {
+  "type": "place",
+  "key": "st-dimitri-kamares",
+  "forms": [
+   "Dimitre"
+  ],
+  "leaves": [
+   475,
+   476
+  ],
+  "what": "Greek church at Camarais dedicated to St Dimitri, with two Greek inscriptions and one Latin, one over the porch said to name the founder (475-476)."
+ },
+ {
+  "type": "place",
+  "key": "parium",
+  "forms": [
+   "Parium"
+  ],
+  "leaves": [
+   477
+  ],
+  "what": "Ancient town; Camarais lies about midway between it and Lampsacus (477)."
+ },
+ {
+  "type": "place",
+  "key": "paesus",
+  "forms": [
+   "Pæsus",
+   "Apæsus"
+  ],
+  "leaves": [
+   477
+  ],
+  "what": "Ancient town and river between Lampsacus and Parium (Strabo book 13; Homer's Iliad), ruined in Strabo's time; Galland identifies the ruins at Camarais with it. Readings marked doubtful (477)."
+ },
+ {
+  "type": "place",
+  "key": "myriophyto",
+  "forms": [
+   "Myriophyto"
+  ],
+  "leaves": [
+   478
+  ],
+  "what": "Village on the European coast passed on the 30th (478)."
+ },
+ {
+  "type": "place",
+  "key": "khora",
+  "forms": [
+   "Khora"
+  ],
+  "leaves": [
+   478
+  ],
+  "what": "Village on the European coast passed on the 30th (478)."
+ },
+ {
+  "type": "place",
+  "key": "ganos",
+  "forms": [
+   "Gonos"
+  ],
+  "leaves": [
+   478
+  ],
+  "what": "Village on the European coast passed on the 30th; reading doubtful, probably Ganos (478)."
+ },
+ {
+  "type": "place",
+  "key": "pactye",
+  "forms": [
+   "Pactie"
+  ],
+  "leaves": [
+   478
+  ],
+  "what": "Ancient town in the bay beyond the cape that ends the Hellespont, answering to Cardia across the isthmus (478)."
+ },
+ {
+  "type": "place",
+  "key": "cardia",
+  "forms": [
+   "Cardia"
+  ],
+  "leaves": [
+   478
+  ],
+  "what": "Ancient town on the gulf of Melas, at the other end of the isthmus of the Chersonese (478)."
+ },
+ {
+  "type": "place",
+  "key": "gulf-of-melas",
+  "forms": [
+   "Golfe Melas"
+  ],
+  "leaves": [
+   478
+  ],
+  "what": "Gulf on which Cardia stood (478)."
+ },
+ {
+  "type": "place",
+  "key": "thracian-chersonese",
+  "forms": [
+   "sonnese"
+  ],
+  "leaves": [
+   478,
+   479
+  ],
+  "what": "The Chersonese, whose isthmus ran from Pactye to Cardia. Written 'Kher- / sonnese' across leaves 478-479, with 'sonnese' as catchword."
+ },
+ {
+  "type": "place",
+  "key": "adrianople",
+  "forms": [
+   "Andrinople"
+  ],
+  "leaves": [
+   480,
+   484,
+   493,
+   497,
+   498
+  ],
+  "what": "Rodosto is busy with those going by sea between Constantinople and Adrianople when the sultan resides there (480); Daout Pascha is on the road to it (484); Galland saw the Bairam there in 1671-1673 and the sultan's departure for the Kamieniec campaign (493, 497); the sultan sets out to winter there (497). The gate of Adrianople at Constantinople (498)."
+ },
+ {
+  "type": "place",
+  "key": "heraclea-perinthus",
+  "forms": [
+   "Heraclée"
+  ],
+  "leaves": [
+   480
+  ],
+  "what": "Passed about three in the afternoon after Rodosto (480)."
+ },
+ {
+  "type": "place",
+  "key": "selymbria",
+  "forms": [
+   "Seliurée"
+  ],
+  "leaves": [
+   480
+  ],
+  "what": "Passed in the night without being seen (480)."
+ },
+ {
+  "type": "place",
+  "key": "buyukcekmece",
+  "forms": [
+   "Ponte grande",
+   "Boiouk Tchesmegé"
+  ],
+  "leaves": [
+   481
+  ],
+  "what": "Ponte grande, in Turkish Boiouk Tchesmegé, a small town at the head of a little gulf, reached early in the morning (481)."
+ },
+ {
+  "type": "place",
+  "key": "kucukcekmece",
+  "forms": [
+   "Ponte piccolo",
+   "Gutchuk Tchesmegé"
+  ],
+  "leaves": [
+   481
+  ],
+  "what": "Ponte piccolo or Gutchuk Tchesmegé, with a gulf and a lagoon where freshwater fish are caught for Constantinople (481)."
+ },
+ {
+  "type": "place",
+  "key": "san-stefano",
+  "forms": [
+   "San Stephano"
+  ],
+  "leaves": [
+   481
+  ],
+  "what": "Reached about four o'clock, where the north wind struck and forced the chember to anchor and lower the mainsail (481)."
+ },
+ {
+  "type": "place",
+  "key": "seraglio-constantinople",
+  "forms": [
+   "Serrail"
+  ],
+  "leaves": [
+   473,
+   482,
+   483,
+   494,
+   496,
+   498,
+   515
+  ],
+  "what": "The sultan's seraglio at Constantinople: onions carried for it (473); the chember anchors under its point by the kitchens and is towed along its walls past four batteries to the kiosk of the Bostangi Baschi (482-483); the square and gate of the seraglio at the Bairam and the departure (494, 496, 498); its point and the Bosphorus current (515)."
+ },
+ {
+  "type": "place",
+  "key": "kiosk-of-the-bostanci-basi",
+  "forms": [
+   "Kiosque du Bostangi"
+  ],
+  "leaves": [
+   482,
+   483
+  ],
+  "what": "Kiosk on the seraglio shore to which the chember is towed; two black eunuchs ride out of a gate near it; the current spins the vessel after passing it (482-483)."
+ },
+ {
+  "type": "place",
+  "key": "rhone",
+  "forms": [
+   "Rhosne"
+  ],
+  "leaves": [
+   483
+  ],
+  "what": "The Rhône at its fastest, to which the current off the seraglio is compared (483)."
+ },
+ {
+  "type": "place",
+  "key": "yeni-cami",
+  "forms": [
+   "Mosquée neuue"
+  ],
+  "leaves": [
+   483
+  ],
+  "what": "The new mosque, also called of the queen mother, near the great custom house where the chember lands (483)."
+ },
+ {
+  "type": "place",
+  "key": "marseille",
+  "forms": [
+   "Marseille"
+  ],
+  "leaves": [
+   484
+  ],
+  "what": "Home of the French merchants at Galata with whom Galland lodges (484)."
+ },
+ {
+  "type": "place",
+  "key": "pera",
+  "forms": [
+   "Pera"
+  ],
+  "leaves": [
+   484
+  ],
+  "what": "Where Galland is taken to greet the ambassador (484)."
+ },
+ {
+  "type": "place",
+  "key": "davutpasa",
+  "forms": [
+   "Daout Pascha",
+   "Daoud"
+  ],
+  "leaves": [
+   484,
+   497
+  ],
+  "what": "Country house two leagues from the city on the Adrianople road, where the sultan was staying with his household encamped around (484); his pavilion pitched near it before the departure (497, written 'Daoud / Pacha')."
+ },
+ {
+  "type": "place",
+  "key": "england",
+  "forms": [
+   "Angleterre"
+  ],
+  "leaves": [
+   485
+  ],
+  "what": "Finch awaits an answer from England (485)."
+ },
+ {
+  "type": "place",
+  "key": "cyprus",
+  "forms": [
+   "Chypres"
+  ],
+  "leaves": [
+   486
+  ],
+  "what": "A French merchant of Cyprus against whom there are complaints is ordered to Constantinople by a command obtained from the Vizir (486)."
+ },
+ {
+  "type": "place",
+  "key": "ragusa",
+  "forms": [
+   "Raguse"
+  ],
+  "leaves": [
+   487
+  ],
+  "what": "Its ambassadors at the Porte live quietly (487)."
+ },
+ {
+  "type": "place",
+  "key": "poland",
+  "forms": [
+   "Pologne"
+  ],
+  "leaves": [
+   487,
+   503
+  ],
+  "what": "The resident of Poland at the Porte (487); the small leopards used for hunting are said to be found there (503)."
+ },
+ {
+  "type": "place",
+  "key": "holy-roman-empire",
+  "forms": [
+   "Residens de"
+  ],
+  "leaves": [
+   487
+  ],
+  "what": "The resident of the Emperor at the Porte, who lives quietly, watching only for designs against his prince's states (487)."
+ },
+ {
+  "type": "place",
+  "key": "hungary",
+  "forms": [
+   "Hongrie",
+   "Hongrois"
+  ],
+  "leaves": [
+   488,
+   489
+  ],
+  "what": "Country of the count held at Constantinople and of the gentleman imprisoned with him (488-489)."
+ },
+ {
+  "type": "place",
+  "key": "transylvania",
+  "forms": [
+   "Transsylua-"
+  ],
+  "leaves": [
+   488
+  ],
+  "what": "Principality held by Michel Abaffi, sought by the Hungarian count (488). The name is divided at the line end."
+ },
+ {
+  "type": "place",
+  "key": "seven-towers",
+  "forms": [
+   "Sept Tours",
+   "Sept tours"
+  ],
+  "leaves": [
+   488,
+   489
+  ],
+  "what": "Prison at Constantinople where the Hungarian count was held nineteen months, and another Hungarian gentleman too (488-489)."
+ },
+ {
+  "type": "place",
+  "key": "patriarchate-constantinople",
+  "forms": [
+   "Patriarchat"
+  ],
+  "leaves": [
+   488
+  ],
+  "what": "The Hungarian count now lives in a poor house on the shore near it (488)."
+ },
+ {
+  "type": "place",
+  "key": "toulon",
+  "forms": [
+   "Toulon"
+  ],
+  "leaves": [
+   491
+  ],
+  "what": "Birthplace of the renegade Hassan Aga (491)."
+ },
+ {
+  "type": "place",
+  "key": "calabria",
+  "forms": [
+   "Calabre"
+  ],
+  "leaves": [
+   493
+  ],
+  "what": "Country of the renegade who succeeded Hassan Aga (493)."
+ },
+ {
+  "type": "place",
+  "key": "hagia-sophia",
+  "forms": [
+   "Sophie"
+  ],
+  "leaves": [
+   494
+  ],
+  "what": "St Sophia, where the sultan goes for the Bairam prayer by the small door nearest the seraglio (494). Written 'S[ain]te. / Sophie' across a line end."
+ },
+ {
+  "type": "place",
+  "key": "kamianets-podilskyi",
+  "forms": [
+   "Caminiete"
+  ],
+  "leaves": [
+   498
+  ],
+  "what": "The expedition of 'Caminiete' (reading doubtful; Kamieniec), for which Galland saw the sultan leave Adrianople (498)."
+ },
+ {
+  "type": "place",
+  "key": "gate-of-adrianople",
+  "forms": [
+   "Porte d'Andrinople"
+  ],
+  "leaves": [
+   498
+  ],
+  "what": "City gate at the end of the street from the seraglio along which the procession passes (498)."
+ },
+ {
+  "type": "place",
+  "key": "column-of-constantine",
+  "forms": [
+   "Colomne de",
+   "Colomne bruslée"
+  ],
+  "leaves": [
+   498
+  ],
+  "what": "Porphyry column raised by Constantine, now called the burnt column; Galland watches the procession from a shop opposite (498)."
+ },
+ {
+  "type": "place",
+  "key": "ottoman-empire",
+  "forms": [
+   "pire Ottoman"
+  ],
+  "leaves": [
+   505
+  ],
+  "what": "The harness and jewels seem to Galland worthy of the greatness and wealth of the Ottoman Empire (505). 'Em- / pire' is divided at the line end."
+ },
+ {
+  "type": "place",
+  "key": "croatia",
+  "forms": [
+   "Croatie"
+  ],
+  "leaves": [
+   508
+  ],
+  "what": "Eight horses of Croatia draw the sultan's coach (508)."
+ },
+ {
+  "type": "place",
+  "key": "milos",
+  "forms": [
+   "Milo"
+  ],
+  "leaves": [
+   510
+  ],
+  "what": "Where Galland parted from Père Benier more than a year before (510)."
+ },
+ {
+  "type": "place",
+  "key": "black-sea",
+  "forms": [
+   "Mer Noire",
+   "Mer noire",
+   "Mere Noire"
+  ],
+  "leaves": [
+   511,
+   512,
+   513,
+   514,
+   515,
+   516
+  ],
+  "what": "The channel of the Black Sea (Bosphorus): the surface current runs down from it and a faster under-current runs up to it (511-516); Aristotle's fear that river silt would fill it (516)."
+ },
+ {
+  "type": "place",
+  "key": "bosphorus",
+  "forms": [
+   "Bosphore",
+   "Bos="
+  ],
+  "leaves": [
+   453,
+   511,
+   512,
+   515,
+   516,
+   517
+  ],
+  "what": "The Bosphorus: Gyllius's treatise on the Thracian Bosphorus (453, 512); the observations of the two currents and the salt bottom water (511-517, called 'le Canal de la Mer Noire' on 511)."
+ },
+ {
+  "type": "place",
+  "key": "italy",
+  "forms": [
+   "Italie"
+  ],
+  "leaves": [
+   511,
+   514
+  ],
+  "what": "The nephew of Cardinal Chigi has gone back there (511)."
+ },
+ {
+  "type": "place",
+  "key": "bursa",
+  "forms": [
+   "Brousse"
+  ],
+  "leaves": [
+   513,
+   514
+  ],
+  "what": "Journey there by Père Benier, the Italian gentleman and Dhermange; its mineral waters (513-514)."
+ },
+ {
+  "type": "place",
+  "key": "mount-olympus-bithynia",
+  "forms": [
+   "mont Olympe"
+  ],
+  "leaves": [
+   513
+  ],
+  "what": "Mount Olympus of Bithynia, climbed from Brousse as far as the snow allowed, with a tube of quicksilver (513-514)."
+ },
+ {
+  "type": "place",
+  "key": "mediterranean",
+  "forms": [
+   "Mer Mediterranée",
+   "mer Mediterranée"
+  ],
+  "leaves": [
+   514,
+   515
+  ],
+  "what": "Benier and the Italian conclude that its waters run up to the Black Sea; Galland doubts it until the experiment is repeated at the Dardanelles (514-515)."
+ },
+ {
+  "type": "place",
+  "key": "gibraltar",
+  "forms": [
+   "Gibraltar"
+  ],
+  "leaves": [
+   516
+  ],
+  "what": "If there are two currents at the Dardanelles there must be two at the strait of Gibraltar (516)."
+ },
+ {
+  "type": "place",
+  "key": "sublime-porte",
+  "forms": [
+   "a la Porte",
+   "de la Porte"
+  ],
+  "leaves": [
+   487,
+   488,
+   489,
+   494,
+   495
+  ],
+  "what": "The Ottoman court ('la Porte'): foreign residents there (487), the Hungarian count's suit (488-489), the grandees of the Porte (494), the Tartar prince (495)."
+ },
+ {
+  "type": "people",
+  "key": "turks",
+  "forms": [
+   "Turc"
+  ],
+  "leaves": [
+   438,
+   439,
+   443,
+   447,
+   450,
+   455,
+   458,
+   459,
+   463,
+   464,
+   467,
+   468,
+   470,
+   473,
+   474,
+   475,
+   481,
+   487,
+   491,
+   493,
+   499,
+   503
+  ],
+  "what": "Turks, throughout: a Turkish sailor of the chember, son of a Greek mother and baptised, drinks wine with Galland (438-439); inhabitants of Mytilene, Molyuo, Tenedos, Gallipoli, Camarais; Turkish passengers; their cemeteries, prayers, Ramazan and Bairam; their names for places."
+ },
+ {
+  "type": "people",
+  "key": "greeks",
+  "forms": [
+   "Grecs",
+   "vn Grec"
+  ],
+  "leaves": [
+   436,
+   439,
+   443,
+   450,
+   458,
+   459,
+   468,
+   473
+  ],
+  "what": "Greeks: live mixed with Turks at Mytilene (443), Molyuo (450), Tenedos (459), Gallipoli (468), Camarais (473); island Greeks serve with the corsairs to escape Turkish rule (458); their name for Tenedos (458). On 436 the form is 'mots Grecs', of the language."
+ },
+ {
+  "type": "people",
+  "key": "mytilenians",
+  "forms": [
+   "Mityleniens"
+  ],
+  "leaves": [
+   437
+  ],
+  "what": "The ancient people of Mytilene, who honoured Potamon with the seat (437)."
+ },
+ {
+  "type": "people",
+  "key": "aeolians",
+  "forms": [
+   "Æoliens"
+  ],
+  "leaves": [
+   437
+  ],
+  "what": "Inhabited Lesbos and the mainland opposite; the form τῶ for του in the inscription is theirs (437)."
+ },
+ {
+  "type": "people",
+  "key": "romans",
+  "forms": [
+   "Romains"
+  ],
+  "leaves": [
+   442
+  ],
+  "what": "Built the fish-channels called Euripi at great expense (442)."
+ },
+ {
+  "type": "people",
+  "key": "jews",
+  "forms": [
+   "Juif",
+   "iuif"
+  ],
+  "leaves": [
+   443,
+   469,
+   470,
+   471,
+   473,
+   474,
+   475,
+   480
+  ],
+  "what": "Only two or three Jews at Mytilene (443); Jews at Gallipoli, a Jew of Megri in the alum trade, a Jewish wine-seller and a Khacam with whom Galland disputes (469-471); the Jew will not eat fowls not killed by his law (474); their new year (475); the sultan's physician a Jewish renegade (480)."
+ },
+ {
+  "type": "people",
+  "key": "armenians",
+  "forms": [
+   "Armeniens"
+  ],
+  "leaves": [
+   443,
+   469
+  ],
+  "what": "None seen at Mytilene (443); live at Gallipoli (469)."
+ },
+ {
+  "type": "people",
+  "key": "corsairs",
+  "forms": [
+   "Corsaires"
+  ],
+  "leaves": [
+   446,
+   457
+  ],
+  "what": "Christian corsairs: a galiot of eighty men took a chember in June off the Hecatonnesi (446); reported to have ravaged Lemnos, in fact fifteen men, the commander a Frank and the rest island Greeks (457-458)."
+ },
+ {
+  "type": "people",
+  "key": "franks",
+  "forms": [
+   "de Franc"
+  ],
+  "leaves": [
+   458
+  ],
+  "what": "Only the commander of the corsairs at Lemnos was a Frank (458)."
+ },
+ {
+  "type": "people",
+  "key": "venetians",
+  "forms": [
+   "Venitiens"
+  ],
+  "leaves": [
+   459
+  ],
+  "what": "Took Tenedos from the Turks in the Candia war and lost it by the treachery of their commander (459)."
+ },
+ {
+  "type": "people",
+  "key": "english",
+  "forms": [
+   "Anglois"
+  ],
+  "leaves": [
+   485,
+   487
+  ],
+  "what": "The English nation at Constantinople: the Vizir's exactions over their capitulations (485); their Bairam presents refused because offered before the French ambassador's (487)."
+ },
+ {
+  "type": "people",
+  "key": "dutch",
+  "forms": [
+   "Hollandois"
+  ],
+  "leaves": [
+   486,
+   487
+  ],
+  "what": "Made to renew their capitulations for the sake of the fees and presents (486); their Bairam presents refused (487)."
+ },
+ {
+  "type": "people",
+  "key": "french",
+  "forms": [
+   "françois",
+   "François"
+  ],
+  "leaves": [
+   470,
+   484,
+   486,
+   491,
+   510
+  ],
+  "what": "French merchants: of Galata (470), of Marseille at Galata (484), of Cyprus (486); Hassan Aga's goodwill to them (491); a French jeweller working for the court (510)."
+ },
+ {
+  "type": "people",
+  "key": "tartars",
+  "forms": [
+   "Tartares"
+  ],
+  "leaves": [
+   495
+  ],
+  "what": "Followers of the Tartar prince, wearing the calpak though Muslims (495)."
+ },
+ {
+  "type": "people",
+  "key": "christians",
+  "forms": [
+   "Chrestiens",
+   "chrestiennes",
+   "chrestiens"
+  ],
+  "leaves": [
+   457,
+   463
+  ],
+  "what": "All Christian nations are covered by the Turkish word Ghiaour, which Christians themselves use in speaking with Turks (463); Christian corsairs (457)."
+ },
+ {
+  "type": "word",
+  "key": "agio-vima",
+  "forms": [
+   "Vima"
+  ],
+  "leaves": [
+   435
+  ],
+  "what": "Greek, 'l'Agio= / Vima' (divided at the line end): the sanctuary of the church where the altar stands; the metropolitan's throne at Mytilene is more gilded than it (435)."
+ },
+ {
+  "type": "word",
+  "key": "metropolite",
+  "forms": [
+   "Metropolite",
+   "Metro"
+  ],
+  "leaves": [
+   435,
+   437,
+   459
+  ],
+  "what": "The Greek metropolitan: his throne, and the marble seat he uses in certain ceremonies (435); the metropolitan of Metelin has the church of Tenedos (459)."
+ },
+ {
+  "type": "word",
+  "key": "proedria",
+  "forms": [
+   "ΠΡΟΕΔΡΙΑ"
+  ],
+  "leaves": [
+   436
+  ],
+  "what": "Greek, in the inscription on the seat of Potamon; glossed 'Throsne, ou, prémiere place' (436)."
+ },
+ {
+  "type": "word",
+  "key": "to-aeolic-article",
+  "forms": [
+   "τῶ",
+   "του",
+   "τω"
+  ],
+  "leaves": [
+   436,
+   437
+  ],
+  "what": "Greek: ΤΩ in the inscription is not an error for του but the Aeolic form of the article (436-437)."
+ },
+ {
+  "type": "word",
+  "key": "caloier",
+  "forms": [
+   "Caloier"
+  ],
+  "leaves": [
+   438
+  ],
+  "what": "Greek monk (caloyer); Galland's guide at Mytilene, whom he takes to drink afterwards (438)."
+ },
+ {
+  "type": "word",
+  "key": "chember",
+  "forms": [
+   "chember",
+   "Chember",
+   "chamber"
+  ],
+  "leaves": [
+   438,
+   439,
+   446,
+   447,
+   455,
+   473,
+   478,
+   482,
+   483
+  ],
+  "what": "The kind of coasting vessel on which Galland sails from Smyrna to Constantinople, about forty people aboard; never glossed. Another like it was taken by corsairs (446); another sails in company from Molyuo (455); such vessels are built at Camarais (478). Struck form 'chamber' on 439."
+ },
+ {
+  "type": "word",
+  "key": "mussulman",
+  "forms": [
+   "Mussulman",
+   "Mahometan",
+   "Maho-"
+  ],
+  "leaves": [
+   439,
+   495
+  ],
+  "what": "Muslim: the sailor's father was 'bon Mussulman', so he could not avoid being 'Mahometan' (439); the Tartars are Mahometans (495)."
+ },
+ {
+  "type": "word",
+  "key": "saique",
+  "forms": [
+   "Saïque"
+  ],
+  "leaves": [
+   440,
+   470
+  ],
+  "what": "Saique, a large Levant trading vessel: they anchor in the south port of Mytilene (440); one loaded with alum for Venice (470)."
+ },
+ {
+  "type": "word",
+  "key": "tramontane",
+  "forms": [
+   "Tramontane"
+  ],
+  "leaves": [
+   441,
+   445,
+   448,
+   451,
+   455,
+   456,
+   466,
+   468,
+   472,
+   476,
+   478,
+   481,
+   482
+  ],
+  "what": "Italian name for the north wind, 'the most troublesome and commonest of all the winds of this country' (441); it delays the passage repeatedly. Also as a compass point (468, 476)."
+ },
+ {
+  "type": "word",
+  "key": "grec-tramontane",
+  "forms": [
+   "Grec Tramontane"
+  ],
+  "leaves": [
+   472,
+   478
+  ],
+  "what": "Italian wind name, north-north-east; drives the chember to Camarais on the 23rd and ceases on the night of the 29th-30th (472, 478)."
+ },
+ {
+  "type": "word",
+  "key": "ponent",
+  "forms": [
+   "Ponent"
+  ],
+  "leaves": [
+   472
+  ],
+  "what": "West wind (472)."
+ },
+ {
+  "type": "word",
+  "key": "euripe",
+  "forms": [
+   "Euripe"
+  ],
+  "leaves": [
+   442
+  ],
+  "what": "Greek/Latin Euripus: Pausanias's name for the channel that divided Mytilene; Galland says 'Canal' renders it well, also for the fish-channels of the Romans, but not where it means a gulf such as that of Pyrrha (441-442)."
+ },
+ {
+  "type": "word",
+  "key": "apollonnessi",
+  "forms": [
+   "Apollonnessi"
+  ],
+  "leaves": [
+   445
+  ],
+  "what": "Galland's explanation of Hecatonnessi: 'Isles consacrées a Apollon' (445)."
+ },
+ {
+  "type": "word",
+  "key": "galiote",
+  "forms": [
+   "galiote"
+  ],
+  "leaves": [
+   446
+  ],
+  "what": "A corsair galiot of eighty men (446)."
+ },
+ {
+  "type": "word",
+  "key": "baba",
+  "forms": [
+   "Baba à cause"
+  ],
+  "leaves": [
+   455
+  ],
+  "what": "Turkish: the Turk buried on the cape was called Baba because of his age, as Turks call white-bearded men whose name they do not know (455)."
+ },
+ {
+  "type": "word",
+  "key": "bouroun",
+  "forms": [
+   "bouroun"
+  ],
+  "leaves": [
+   448,
+   455
+  ],
+  "what": "Turkish for cape, in Baba bouroun; not glossed (448, 455)."
+ },
+ {
+  "type": "word",
+  "key": "caique",
+  "forms": [
+   "Caïque"
+  ],
+  "leaves": [
+   451,
+   473,
+   483
+  ],
+  "what": "Small local boat: a basin for the caiques of the country at Molyuo (451); a caique loaded with onions (473); Galland crosses to Galata in one (483)."
+ },
+ {
+  "type": "word",
+  "key": "modius",
+  "forms": [
+   "Modius"
+  ],
+  "leaves": [
+   451
+  ],
+  "what": "Latin: the head-dress worn by the terracotta woman's head found at Molyuo (451)."
+ },
+ {
+  "type": "word",
+  "key": "tenedion",
+  "forms": [
+   "ΤΕΝΕΔΙ-"
+  ],
+  "leaves": [
+   460
+  ],
+  "what": "Greek legend ΤΕΝΕΔΙΩΝ on the coin of Tenedos, within a wreath; divided at the line end (460)."
+ },
+ {
+  "type": "word",
+  "key": "hache-de-tenedos",
+  "forms": [
+   "hache de Tenedos"
+  ],
+  "leaves": [
+   460,
+   462
+  ],
+  "what": "Proverb, 'the axe of Tenedos': for acts of extraordinary cruelty, according to Aristotle (460-461); or, according to Pausanias, said when something is flatly refused (462)."
+ },
+ {
+  "type": "word",
+  "key": "tennou-hedos",
+  "forms": [
+   "ἕδος",
+   "Τέννου"
+  ],
+  "leaves": [
+   462
+  ],
+  "what": "Greek, Τέννου ἕδος, 'siege ou demeure de Tennes', Galland's derivation of the name Tenedos (462)."
+ },
+ {
+  "type": "word",
+  "key": "ghiaour",
+  "forms": [
+   "Ghiaour"
+  ],
+  "leaves": [
+   463
+  ],
+  "what": "Turkish: 'infidelle', covering all Christian nations; insulting in itself but now used by Christians themselves in speaking with Turks. Ghiaourkioi, 'village des Chrestiens' (463)."
+ },
+ {
+  "type": "word",
+  "key": "bezestein",
+  "forms": [
+   "Bezestein"
+  ],
+  "leaves": [
+   468
+  ],
+  "what": "Turkish: the covered market at Gallipoli, a solid brick building where the finest goods are sold (468)."
+ },
+ {
+  "type": "word",
+  "key": "bagne",
+  "forms": [
+   "bagne"
+  ],
+  "leaves": [
+   468
+  ],
+  "what": "Italian bagno: the place at Gallipoli where slaves were shut up (468)."
+ },
+ {
+  "type": "word",
+  "key": "member",
+  "forms": [
+   "Member"
+  ],
+  "leaves": [
+   470
+  ],
+  "what": "Arabic/Turkish minbar: the pulpit in the open-air mosque at Gallipoli 'ou l'Imam monte pour lire l'Alcoran' (470)."
+ },
+ {
+  "type": "word",
+  "key": "imam",
+  "forms": [
+   "Imam"
+  ],
+  "leaves": [
+   470
+  ],
+  "what": "The imam who goes up the Member to read the Koran (470)."
+ },
+ {
+  "type": "word",
+  "key": "alcoran",
+  "forms": [
+   "Alcoran"
+  ],
+  "leaves": [
+   470,
+   502,
+   504
+  ],
+  "what": "The Koran: read from the Member (470); carried in a small silver box on the standard of the Emirs (502) and in a gilt coffer on a camel (504)."
+ },
+ {
+  "type": "word",
+  "key": "khacam",
+  "forms": [
+   "Khacam"
+  ],
+  "leaves": [
+   471
+  ],
+  "what": "Hebrew hakham, a rabbi, with whom Galland disputes on religion at a Jewish wine-seller's in Gallipoli (471)."
+ },
+ {
+  "type": "word",
+  "key": "aspre",
+  "forms": [
+   "aspre"
+  ],
+  "leaves": [
+   472
+  ],
+  "what": "Small Turkish coin: one aspre pays for a coffee and as long a stay as one likes (472)."
+ },
+ {
+  "type": "word",
+  "key": "ramazan",
+  "forms": [
+   "Ramazan"
+  ],
+  "leaves": [
+   475,
+   482,
+   493
+  ],
+  "what": "The Turkish fast: begun at the new moon on Tuesday evening (475), given as 24 September to 23 October (493); lamps lit on the minarets (482)."
+ },
+ {
+  "type": "word",
+  "key": "bairam",
+  "forms": [
+   "Bairam"
+  ],
+  "leaves": [
+   487,
+   493,
+   497,
+   505,
+   506
+  ],
+  "what": "The feast after Ramazan, 24 October: presents to the Vizir (487); the sultan's procession to St Sophia (493-497); reference point for the departure (497, 505-506)."
+ },
+ {
+  "type": "word",
+  "key": "rosch-haschana",
+  "forms": [
+   "Rosch haschana"
+  ],
+  "leaves": [
+   475
+  ],
+  "what": "Hebrew: the first day of the Jewish year, kept for two days so strictly that Jews on the vessels did not leave them (475)."
+ },
+ {
+  "type": "word",
+  "key": "papas",
+  "forms": [
+   "Papas"
+  ],
+  "leaves": [
+   477
+  ],
+  "what": "Greek priests; with women and strangers, one of three sorts of people advised not to go far from the village of Camarais (477)."
+ },
+ {
+  "type": "word",
+  "key": "cadis",
+  "forms": [
+   "Cadis"
+  ],
+  "leaves": [
+   480,
+   495,
+   501
+  ],
+  "what": "Turkish judges: the office of cadi of Rodosto (480); 'Les Cadis ou Juges de Constantinople' (495); in the procession (501)."
+ },
+ {
+  "type": "word",
+  "key": "minarets",
+  "forms": [
+   "Minarets"
+  ],
+  "leaves": [
+   482
+  ],
+  "what": "Lamps lit on the minarets for Ramazan (482)."
+ },
+ {
+  "type": "word",
+  "key": "bostangi-baschi",
+  "forms": [
+   "Bostangi"
+  ],
+  "leaves": [
+   482,
+   483
+  ],
+  "what": "Turkish officer (head gardener) whose kiosk stands on the seraglio shore; not glossed (482-483)."
+ },
+ {
+  "type": "word",
+  "key": "capitulations",
+  "forms": [
+   "Capitulations"
+  ],
+  "leaves": [
+   485,
+   486
+  ],
+  "what": "The treaties of the English and Dutch with the Porte, kept back or renewed by the Vizir for money (485-486)."
+ },
+ {
+  "type": "word",
+  "key": "bourse",
+  "forms": [
+   "bourses"
+  ],
+  "leaves": [
+   485
+  ],
+  "what": "Purse, a Turkish unit of account: 'quatre cent bourses, qui font deux cent mille ecus' (485)."
+ },
+ {
+  "type": "word",
+  "key": "sofa",
+  "forms": [
+   "Sofa"
+  ],
+  "leaves": [
+   486
+  ],
+  "what": "The raised dais: the audience 'sur le Sofa' that Guilleragues demands of the Vizir (486)."
+ },
+ {
+  "type": "word",
+  "key": "chiaoux",
+  "forms": [
+   "chaoux",
+   "Chiaoux"
+  ],
+  "leaves": [
+   486,
+   495,
+   501,
+   504
+  ],
+  "what": "Turkish chavush, messengers and ushers: one sent with the command to Cyprus (486, struck); in the processions with tall turbans, leading the led horses (495, 501, 504)."
+ },
+ {
+  "type": "word",
+  "key": "khaznadar",
+  "forms": [
+   "Khaznadar"
+  ],
+  "leaves": [
+   491
+  ],
+  "what": "Turkish: 'Khaznadar, ou grand Thresorier' of the Vizir (491)."
+ },
+ {
+  "type": "word",
+  "key": "capitan-pascha",
+  "forms": [
+   "Capitan Pascha"
+  ],
+  "leaves": [
+   492
+  ],
+  "what": "Admiral of the fleet, the Vizir's former office (492)."
+ },
+ {
+  "type": "word",
+  "key": "janissaries",
+  "forms": [
+   "Janissaire",
+   "Ianissaire"
+  ],
+  "leaves": [
+   493,
+   494,
+   495,
+   496,
+   497,
+   502,
+   506
+  ],
+  "what": "The Janissaries: paid by the sultan (493); line the way at the Bairam (494); their captains and officers (495-496); order the streets (498); four with ornamented muskets about each vizier (502-503, 506). 'Janissaire Aga', their commander (496)."
+ },
+ {
+  "type": "word",
+  "key": "calpak",
+  "forms": [
+   "Calpak"
+  ],
+  "leaves": [
+   495
+  ],
+  "what": "Turkish cap: the Tartars wear 'Le Calpak a la grecque', with 'vn bonnet' added above the line (495)."
+ },
+ {
+  "type": "word",
+  "key": "muteferricas",
+  "forms": [
+   "Muteferricas"
+  ],
+  "leaves": [
+   495
+  ],
+  "what": "Turkish court officers in the Bairam procession; not glossed (495)."
+ },
+ {
+  "type": "word",
+  "key": "pachas",
+  "forms": [
+   "Pachas"
+  ],
+  "leaves": [
+   495
+  ],
+  "what": "Pashas, with the viziers in the Bairam procession (495)."
+ },
+ {
+  "type": "word",
+  "key": "peiques",
+  "forms": [
+   "Peiques"
+  ],
+  "leaves": [
+   495,
+   504,
+   506
+  ],
+  "what": "One of three sorts of pages (footmen) of the sultan, with tall silver caps and small aigrettes, armed with bow and arrows (495, 504, 506)."
+ },
+ {
+  "type": "word",
+  "key": "solaques",
+  "forms": [
+   "Solaques",
+   "Solarques",
+   "Solars",
+   "Solacs"
+  ],
+  "leaves": [
+   495,
+   504,
+   506
+  ],
+  "what": "One of three sorts of pages of the sultan, with aigrettes like the Soruagis (495, 504); 'Solacs Baschis' around the sultan (506). Spelt four ways; 'Solarques' and 'Solars' are marked doubtful."
+ },
+ {
+  "type": "word",
+  "key": "schatirs",
+  "forms": [
+   "Schatirs"
+  ],
+  "leaves": [
+   495,
+   506
+  ],
+  "what": "One of three sorts of pages of the sultan; armed 'a la Romaine' with double axes of silver gilt (495, 506)."
+ },
+ {
+  "type": "word",
+  "key": "capigis",
+  "forms": [
+   "Capigis"
+  ],
+  "leaves": [
+   496,
+   502
+  ],
+  "what": "Turkish gate-keepers, in brocade robes and ceremonial turbans (496, 502)."
+ },
+ {
+  "type": "word",
+  "key": "soruagis",
+  "forms": [
+   "Soruagi"
+  ],
+  "leaves": [
+   496,
+   498,
+   502,
+   504
+  ],
+  "what": "Turkish: 'Soruagis ou Capitaines de Janissaires', with caps with great aigrettes (496); one posted in each quarter (498); in the procession (502, 504). Several readings marked doubtful."
+ },
+ {
+  "type": "word",
+  "key": "selictar",
+  "forms": [
+   "Selictar"
+  ],
+  "leaves": [
+   497,
+   506,
+   507
+  ],
+  "what": "Turkish: the sultan's sword-bearer, carrying a sabre covered with diamonds (497, 506-507)."
+ },
+ {
+  "type": "word",
+  "key": "delis",
+  "forms": [
+   "Delis"
+  ],
+  "leaves": [
+   498
+  ],
+  "what": "Turkish: 'Delis ou enfans perdus', compared to French dragoons; armed with lance and sabre and dressed to inspire terror (498-499)."
+ },
+ {
+  "type": "word",
+  "key": "serden-ghetchti",
+  "forms": [
+   "Serden ghetchti"
+  ],
+  "leaves": [
+   499
+  ],
+  "what": "Turkish, another name for the Delis: 'gens qui ont perdu l'esprit', who risk everything to earn a command by taking heads (499)."
+ },
+ {
+  "type": "word",
+  "key": "agas",
+  "forms": [
+   "Agas"
+  ],
+  "leaves": [
+   499
+  ],
+  "what": "The Agas of the Mussahib's household, each followed by four or six armed youths (499)."
+ },
+ {
+  "type": "word",
+  "key": "ichoglans",
+  "forms": [
+   "Ichoglans"
+  ],
+  "leaves": [
+   500,
+   507,
+   509
+  ],
+  "what": "Turkish pages: mounted, in mail with a satin robe worn as a scarf (500); the forty who attend the sultan and about two hundred of the other chambers (507); bred in softness and never under fire (509)."
+ },
+ {
+  "type": "word",
+  "key": "kiaia",
+  "forms": [
+   "Kiaia"
+  ],
+  "leaves": [
+   500
+  ],
+  "what": "Turkish: 'Le Kiaia ou Intendant de la maison' of the Mussahib (500)."
+ },
+ {
+  "type": "word",
+  "key": "diuan",
+  "forms": [
+   "Diuan"
+  ],
+  "leaves": [
+   501,
+   502
+  ],
+  "what": "The Divan: its clerks (501), the robes the Capigis wear there, the four viziers of the Divan (502)."
+ },
+ {
+  "type": "word",
+  "key": "emirs",
+  "forms": [
+   "Emirs"
+  ],
+  "leaves": [
+   501
+  ],
+  "what": "Those claiming descent from Mahomet, known by green turbans, poorly mounted from affected modesty; their standard carries a Koran (501-502)."
+ },
+ {
+  "type": "word",
+  "key": "dogangis",
+  "forms": [
+   "Dogangis"
+  ],
+  "leaves": [
+   503
+  ],
+  "what": "Turkish falconers, each with a bird of prey on the fist (503)."
+ },
+ {
+  "type": "word",
+  "key": "chokadar",
+  "forms": [
+   "Chokadar"
+  ],
+  "leaves": [
+   507
+  ],
+  "what": "Officer of the sultan's person following him; not glossed (507)."
+ },
+ {
+  "type": "word",
+  "key": "ibrictar",
+  "forms": [
+   "Ibrictar"
+  ],
+  "leaves": [
+   507
+  ],
+  "what": "Officer of the sultan's person (ewer-bearer) following him; reading doubtful, not glossed (507)."
+ },
+ {
+  "type": "word",
+  "key": "tulbanddar",
+  "forms": [
+   "Tulbanddar"
+  ],
+  "leaves": [
+   507
+  ],
+  "what": "Officer of the sultan's person (turban-bearer) following him; not glossed (507)."
+ },
+ {
+  "type": "word",
+  "key": "kislar-aga",
+  "forms": [
+   "Kislar"
+  ],
+  "leaves": [
+   507
+  ],
+  "what": "Turkish: 'Kislar / Aga', chief of the black eunuchs (507)."
+ },
+ {
+  "type": "word",
+  "key": "capi-aga",
+  "forms": [
+   "Capi Aga"
+  ],
+  "leaves": [
+   507
+  ],
+  "what": "Turkish: chief of the white eunuchs (507)."
+ },
+ {
+  "type": "word",
+  "key": "spahis",
+  "forms": [
+   "Spahis"
+  ],
+  "leaves": [
+   508
+  ],
+  "what": "Turkish cavalry closing the march, armed with sabre, bow and half-pike with a pennon; more than half an hour filing past in disorder (508)."
+ },
+ {
+  "type": "word",
+  "key": "turban",
+  "forms": [
+   "Turban"
+  ],
+  "leaves": [
+   468,
+   495,
+   496,
+   497,
+   501,
+   503,
+   506
+  ],
+  "what": "Turbans carved on gravestones (468); the great turbans of the men of law, the sultan's ceremonial turban with three aigrettes, the viziers' four-cornered campaign turbans (495-497, 501-503, 506)."
+ },
+ {
+  "type": "goods",
+  "key": "seat-of-potamon",
+  "forms": [
+   "siege de marbre",
+   "sieges de"
+  ],
+  "leaves": [
+   435,
+   436,
+   437
+  ],
+  "what": "Antiquity: marble seat in the court of the metropolitan church at Mytilene, of one block, with lion's feet, two sphinxes as arms, tripods entwined by serpents and a footstool with a figure half woman half fish, inscribed for Potamon son of Lesbonax (435-437). Marble seats seen at Athens were inferior (437)."
+ },
+ {
+  "type": "goods",
+  "key": "sphinx",
+  "forms": [
+   "Sphinx"
+  ],
+  "leaves": [
+   435,
+   436
+  ],
+  "what": "Two sphinxes forming the arms of the seat of Potamon, the left fairly whole, the right broken and mended with iron (435-436)."
+ },
+ {
+  "type": "goods",
+  "key": "columns-and-capitals",
+  "forms": [
+   "Colomnes",
+   "colomnes",
+   "chapiteaux"
+  ],
+  "leaves": [
+   438,
+   451,
+   469,
+   476
+  ],
+  "what": "Antiquities: column shafts and Corinthian and Ionic capitals in the cemetery of St Simeon and about Mytilene (438); remains of columns at Molyuo (451, as 'colomnes'); a few pieces at Gallipoli (469); columns used as mooring posts and a piece of frieze in the landing stage at Camarais (476)."
+ },
+ {
+  "type": "goods",
+  "key": "wine",
+  "forms": [
+   "le vin",
+   "du vin",
+   "vin de Mételin",
+   "en vin"
+  ],
+  "leaves": [
+   438,
+   439,
+   459,
+   471,
+   474
+  ],
+  "what": "Wine: seawater in the wine at a tavern in Mytilene, though the wine of Metelin keeps its ancient reputation (438-440); muscat wine of Tenedos, excellent (459); a Jew's wine-shop at Gallipoli (471); none at Camarais, where Galland has some left from Smyrna (474)."
+ },
+ {
+  "type": "goods",
+  "key": "eau-de-vie",
+  "forms": [
+   "eau de vie"
+  ],
+  "leaves": [
+   439
+  ],
+  "what": "Brandy, which Galland had given the Turkish sailor at sea (439)."
+ },
+ {
+  "type": "goods",
+  "key": "olives",
+  "forms": [
+   "Oliuiers"
+  ],
+  "leaves": [
+   444
+  ],
+  "what": "Olive grounds and gardens on the south side of Metelin, stretching eighteen miles (444)."
+ },
+ {
+  "type": "goods",
+  "key": "sesame",
+  "forms": [
+   "Sesame"
+  ],
+  "leaves": [
+   446
+  ],
+  "what": "Being harvested on the Hecatonnesi (446)."
+ },
+ {
+  "type": "goods",
+  "key": "grain",
+  "forms": [
+   "bled",
+   "grains ca"
+  ],
+  "leaves": [
+   446,
+   459
+  ],
+  "what": "Several sorts of grain on the Hecatonnesi (446); Tenedos fertile in wheat (459)."
+ },
+ {
+  "type": "goods",
+  "key": "wild-goats",
+  "forms": [
+   "cheures sauuages"
+  ],
+  "leaves": [
+   455
+  ],
+  "what": "A band of seven wild goats seen above Cape Baba; three Turks go after them with guns and cannot get a shot (455-456)."
+ },
+ {
+  "type": "goods",
+  "key": "pottery-molyvos",
+  "forms": [
+   "vases de terres cuites",
+   "teste de femme de terre"
+  ],
+  "leaves": [
+   451
+  ],
+  "what": "Antiquities at Molyuo: a great quantity of broken terracotta vessels (urns, jugs, paterae), and a half-broken black terracotta head of a woman wearing the modius, found by Galland (451)."
+ },
+ {
+  "type": "goods",
+  "key": "coin-of-tenedos",
+  "forms": [
+   "daille",
+   "Medaille"
+  ],
+  "leaves": [
+   459,
+   460,
+   461,
+   462
+  ],
+  "what": "Antiquity: a coin ('Medaille') of Tenedos bought at Smyrna, nearly of the first size; two joined heads, bearded and beardless, and on the reverse a double axe, a bunch of grapes, an owl and ΤΕΝΕΔΙΩΝ in a wreath (459-462)."
+ },
+ {
+  "type": "goods",
+  "key": "gravestones",
+  "forms": [
+   "Epitaphe"
+  ],
+  "leaves": [
+   467,
+   468
+  ],
+  "what": "Turkish gravestones at Gallipoli, set at head and foot, of a shape Galland sketches, some of marble with an epitaph and a carved turban or woman's head-dress (467-468)."
+ },
+ {
+  "type": "goods",
+  "key": "shelly-stone",
+  "forms": [
+   "coquillages"
+  ],
+  "leaves": [
+   469,
+   470,
+   471
+  ],
+  "what": "Stone full of petrified shells, pebbles and gravel, very hard, of which the houses and gravestones of Gallipoli are built; quarried at the point. The agent thought it a relic of the Flood; Galland says such shells are found almost everywhere (469-471)."
+ },
+ {
+  "type": "goods",
+  "key": "alum",
+  "forms": [
+   "Alun"
+  ],
+  "leaves": [
+   470
+  ],
+  "what": "A saique of alum loaded at Megri for Venice (470)."
+ },
+ {
+  "type": "goods",
+  "key": "coffee",
+  "forms": [
+   "Cahué",
+   "Café",
+   "caffé"
+  ],
+  "leaves": [
+   472,
+   474,
+   475
+  ],
+  "what": "Coffee and coffee-houses at Gallipoli, an aspre a cup (472), and at Camarais until Ramazan began (474-475). Spelt Cahué, Café, caffé."
+ },
+ {
+  "type": "goods",
+  "key": "onions",
+  "forms": [
+   "oignons"
+  ],
+  "leaves": [
+   473
+  ],
+  "what": "A small caique loaded with onions for the sultan's seraglio (473)."
+ },
+ {
+  "type": "goods",
+  "key": "poultry-and-eggs",
+  "forms": [
+   "poules",
+   "des oeufs"
+  ],
+  "leaves": [
+   474
+  ],
+  "what": "A Turkish woman at Camarais sells and cooks a pair of fowls with eggs (474)."
+ },
+ {
+  "type": "goods",
+  "key": "bread",
+  "forms": [
+   "pain ni viande",
+   "besoin de pain"
+  ],
+  "leaves": [
+   473,
+   474
+  ],
+  "what": "No bread or meat at Camarais; Galland still has bread baked at Smyrna (473-474)."
+ },
+ {
+  "type": "goods",
+  "key": "ruins-at-kamares",
+  "forms": [
+   "Theatre"
+  ],
+  "leaves": [
+   476
+  ],
+  "what": "Antiquities at Camarais: ruins of a large town north of the village, with traces of a theatre on the shore, fine sea walls, thick land walls, and ancient vaults inland said to have inscriptions (476-477)."
+ },
+ {
+  "type": "goods",
+  "key": "inscriptions",
+  "forms": [
+   "Inscription"
+  ],
+  "leaves": [
+   436,
+   437,
+   475,
+   477
+  ],
+  "what": "Inscriptions: that of Potamon (436-437); two Greek and one Latin at St Dimitri, Camarais, and others reported at the vaults, none giving the town's name (475-477)."
+ },
+ {
+  "type": "goods",
+  "key": "ship-timber",
+  "forms": [
+   "bois propre"
+  ],
+  "leaves": [
+   478
+  ],
+  "what": "Timber for the sultan's galleys, brought from the forests round Camarais on carts drawn by buffaloes or oxen and shipped to Constantinople (478)."
+ },
+ {
+  "type": "goods",
+  "key": "buffaloes",
+  "forms": [
+   "bufles"
+  ],
+  "leaves": [
+   478
+  ],
+  "what": "Draw the timber carts at Camarais, with oxen (478)."
+ },
+ {
+  "type": "goods",
+  "key": "freshwater-fish",
+  "forms": [
+   "poisson d'eau douce"
+  ],
+  "leaves": [
+   481
+  ],
+  "what": "Caught in the lagoon at Ponte piccolo and taken to Constantinople (481)."
+ },
+ {
+  "type": "goods",
+  "key": "binocle",
+  "forms": [
+   "binocle"
+  ],
+  "leaves": [
+   487
+  ],
+  "what": "A binocular telescope by Père Cherubin, mounted and enriched to a value of 200 louis d'or, given by Guilleragues to the Vizir (487)."
+ },
+ {
+  "type": "goods",
+  "key": "brocade",
+  "forms": [
+   "brocard"
+  ],
+  "leaves": [
+   496,
+   502,
+   503,
+   504,
+   505,
+   506,
+   508
+  ],
+  "what": "Brocade: robes of the Capigis and the sultan, housings of the leopards, camels and dogs, robes of the ichoglans (496, 502-508)."
+ },
+ {
+  "type": "goods",
+  "key": "satin-and-velvet",
+  "forms": [
+   "satin",
+   "velours"
+  ],
+  "leaves": [
+   500,
+   502,
+   504,
+   508
+  ],
+  "what": "Satin robes of ichoglans and footmen; red velvet for the grand vizier's footmen; satin cushions of the litter (500, 502, 504, 508)."
+ },
+ {
+  "type": "goods",
+  "key": "diamonds",
+  "forms": [
+   "diamans",
+   "Diamans",
+   "diamant"
+  ],
+  "leaves": [
+   496,
+   497,
+   505,
+   506,
+   510
+  ],
+  "what": "Diamonds on the sultan's aigrettes, turban, robe, bridle and sabre (496-497, 505-506); the diamond of 94 carats on his finger, valued at 150,000 ecus, found this year in the ruins called the palace of Constantine (506); in the jewel for the Sultane Reine (510)."
+ },
+ {
+  "type": "goods",
+  "key": "pearls",
+  "forms": [
+   "perles"
+  ],
+  "leaves": [
+   497,
+   505,
+   506
+  ],
+  "what": "Pearls on the sultan's robe and housing and on the harness (497, 505-506)."
+ },
+ {
+  "type": "goods",
+  "key": "rubies",
+  "forms": [
+   "rubis"
+  ],
+  "leaves": [
+   505,
+   510
+  ],
+  "what": "On the harness of the led horses (505); in the jewel for the Sultane Reine (510)."
+ },
+ {
+  "type": "goods",
+  "key": "emeralds",
+  "forms": [
+   "emeraudes"
+  ],
+  "leaves": [
+   505,
+   510
+  ],
+  "what": "On the harness (505, divided 'eme- / raudes'); two large emeralds, one round and over an inch across but flawed ('iardinée'), one crescent-shaped, in the jewel for the Sultane Reine (510)."
+ },
+ {
+  "type": "goods",
+  "key": "sapphires",
+  "forms": [
+   "saphirs"
+  ],
+  "leaves": [
+   505
+  ],
+  "what": "On the harness of the led horses (505)."
+ },
+ {
+  "type": "goods",
+  "key": "mother-of-pearl-ivory-ebony",
+  "forms": [
+   "nacre de perle",
+   "Ebene"
+  ],
+  "leaves": [
+   503
+  ],
+  "what": "Musket stocks inlaid with mother-of-pearl, ivory and ebony (503)."
+ },
+ {
+  "type": "goods",
+  "key": "birds-of-prey",
+  "forms": [
+   "oiseau de proie"
+  ],
+  "leaves": [
+   503
+  ],
+  "what": "Carried by the Dogangis, of several kinds, neatly dressed (503)."
+ },
+ {
+  "type": "goods",
+  "key": "leopards",
+  "forms": [
+   "Leopard"
+  ],
+  "leaves": [
+   503
+  ],
+  "what": "Four hunting leopards of a small kind said to be found in Poland, carried on horses' cruppers under brocade housings, used for hare and deer (503)."
+ },
+ {
+  "type": "goods",
+  "key": "hounds",
+  "forms": [
+   "leuriers",
+   "limiers",
+   "epagneux"
+  ],
+  "leaves": [
+   503,
+   504
+  ],
+  "what": "Greyhounds in housings, lime-hounds, and spaniels spotted white, black and an artificial red (503-504)."
+ },
+ {
+  "type": "goods",
+  "key": "camels",
+  "forms": [
+   "chameaux"
+  ],
+  "leaves": [
+   504
+  ],
+  "what": "Two camels in brocade, one with the chest of relics of Mahomet, the other with the Koran (504)."
+ },
+ {
+  "type": "goods",
+  "key": "horses",
+  "forms": [
+   "cheuaux de main",
+   "cheuaux de Croatie",
+   "Caualle"
+  ],
+  "leaves": [
+   495,
+   500,
+   501,
+   504,
+   506,
+   508
+  ],
+  "what": "Led horses: nine at the Bairam (495), eight white ones of the Vizir (501), twenty-five richly harnessed before the sultan (504-505); the sultan's mare (506); eight Croatian coach horses (508)."
+ },
+ {
+  "type": "goods",
+  "key": "furs",
+  "forms": [
+   "peaux noires et blanches"
+  ],
+  "leaves": [
+   505
+  ],
+  "what": "Very costly black and white skins of uncommon animals used as housings on some led horses (505)."
+ },
+ {
+  "type": "goods",
+  "key": "horse-tails",
+  "forms": [
+   "queües de cheual"
+  ],
+  "leaves": [
+   499,
+   504
+  ],
+  "what": "Horse-tail standards: two before the Mussahib's officers (499), four before the camels (504)."
+ },
+ {
+  "type": "goods",
+  "key": "relics-of-muhammad",
+  "forms": [
+   "reliques de Mahomet"
+  ],
+  "leaves": [
+   504
+  ],
+  "what": "Supposed relics, garments and shirts, in a chest on a camel (504)."
+ },
+ {
+  "type": "goods",
+  "key": "quicksilver",
+  "forms": [
+   "vif argent"
+  ],
+  "leaves": [
+   514
+  ],
+  "what": "Quicksilver in a glass tube carried up Mount Olympus, standing a finger and a half higher than at the sea shore, as the text has it (514). A later table entry on 519 reads 'Vsage[?] du Vif[?] argent .... pag. 30.'"
+ },
+ {
+  "type": "goods",
+  "key": "mineral-waters-of-bursa",
+  "forms": [
+   "eaux minerales"
+  ],
+  "leaves": [
+   514
+  ],
+  "what": "Observed by Dhermange (514)."
+ },
+ {
+  "type": "goods",
+  "key": "quinquina",
+  "forms": [
+   "Kina"
+  ],
+  "leaves": [
+   517
+  ],
+  "what": "Medicine: three doses of 'Kina / Kina' drive off Galland's quartan fever for the second time, ordered by the ambassador's physician (517)."
+ },
+ {
+  "type": "goods",
+  "key": "louis-d-or",
+  "forms": [
+   "loüis d'or"
+  ],
+  "leaves": [
+   487
+  ],
+  "what": "Coin: the binocle valued at 200 louis d'or (487)."
+ },
+ {
+  "type": "goods",
+  "key": "weapons",
+  "forms": [
+   "fusils",
+   "Mousquets",
+   "mousquet"
+  ],
+  "leaves": [
+   447,
+   503,
+   506
+  ],
+  "what": "Guns, sabres and muskets shared out against corsairs (447); ornamented muskets carried by Janissaries (503, 506)."
+ }
+]

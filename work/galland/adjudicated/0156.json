@@ -1,0 +1,23 @@
+[
+ {
+  "first": "septiesme",
+  "second": "septieme",
+  "correct": "septieme",
+  "verdict": "second",
+  "note": "S-e-p-t-i-e-m-e, no long s before the m"
+ },
+ {
+  "first": "assez",
+  "second": "asses",
+  "correct": "asses",
+  "verdict": "second",
+  "note": "final s, not z"
+ },
+ {
+  "first": "fimes",
+  "second": "fismes",
+  "correct": "fimes",
+  "verdict": "first",
+  "note": "no s between i and m"
+ }
+]

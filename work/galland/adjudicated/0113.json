@@ -1,0 +1,37 @@
+[
+  {
+    "first": "iours",
+    "second": "Jours",
+    "correct": "jours",
+    "verdict": "neither",
+    "note": "A j with a descender, of ordinary size, unlike the short i of 'quinze iours' in the line above."
+  },
+  {
+    "first": "",
+    "second": "l",
+    "correct": "^de^ ~~premier~~",
+    "verdict": "first",
+    "note": "Above 'premier' stands 'de' followed by a small mark like a struck 'll'; it cannot be read as a word."
+  },
+  {
+    "first": "monta",
+    "second": "monta=",
+    "correct": "monta=",
+    "verdict": "second",
+    "note": "Double stroke at the line end."
+  },
+  {
+    "first": "Apollo",
+    "second": "Apollo=",
+    "correct": "Apollo=",
+    "verdict": "second",
+    "note": "Small double stroke after the name at the line end."
+  },
+  {
+    "first": "corrup",
+    "second": "corrup=",
+    "correct": "corrup-",
+    "verdict": "first",
+    "note": "Single stroke."
+  }
+]

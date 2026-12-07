@@ -1,0 +1,22 @@
+[
+ {
+  "first": "trans=",
+  "second": "trans",
+  "correct": "trans-",
+  "verdict": "second",
+  "note": "single stroke"
+ },
+ {
+  "first": "uallon",
+  "second": "vallon",
+  "correct": "vallon",
+  "verdict": "second",
+  "note": "pointed v"
+ },
+ {
+  "first": "aussitost",
+  "second": "aussitot",
+  "correct": "aussitost",
+  "verdict": "first"
+ }
+]

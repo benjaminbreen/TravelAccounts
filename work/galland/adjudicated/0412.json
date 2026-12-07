@@ -1,0 +1,16 @@
+[
+ {
+  "first": "λέγουσι",
+  "second": "λέγȣν",
+  "correct": "λέγουσι[?]",
+  "verdict": "unreadable",
+  "note": "five glyphs; the ending is not the clear ν of the second verb and the ου ligature is not distinct"
+ },
+ {
+  "first": "κάμνουσι",
+  "second": "κάμνȣν",
+  "correct": "κάμνουν",
+  "verdict": "second",
+  "note": "κ α μ ν ȣ ν; the ου ligature is written out in ordinary letters"
+ }
+]

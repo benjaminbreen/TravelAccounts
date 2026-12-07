@@ -1,0 +1,16 @@
+[
+  {
+    "first": "a quoi",
+    "second": "",
+    "correct": "~~a quoi~~[?]",
+    "verdict": "second",
+    "note": "The small word above struck auxquels has a stroke through it; the marginal addition already ends in auxquels."
+  },
+  {
+    "first": "disnasmes",
+    "second": "dinasmes",
+    "correct": "dinasmes",
+    "verdict": "second",
+    "note": "No s before the n."
+  }
+]

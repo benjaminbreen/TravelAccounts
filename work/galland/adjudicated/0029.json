@@ -1,0 +1,46 @@
+[
+ {
+  "first": "vn xemplaire",
+  "second": "un exemplaire",
+  "correct": "un xemplaire",
+  "verdict": "neither",
+  "note": "un with u; xemplaire begins with x"
+ },
+ {
+  "first": "Liure",
+  "second": "Livre",
+  "correct": "Liure",
+  "verdict": "first",
+  "note": "rounded letter, unlike the pointed v of avoit and arriva; doubtful"
+ },
+ {
+  "first": "Enuoyé",
+  "second": "Envoyé",
+  "correct": "Envoyé",
+  "verdict": "second"
+ },
+ {
+  "first": "auoit",
+  "second": "avoit",
+  "correct": "avoit",
+  "verdict": "second"
+ },
+ {
+  "first": "arriua",
+  "second": "arriva",
+  "correct": "arriva",
+  "verdict": "second"
+ },
+ {
+  "first": "ouurage",
+  "second": "ouvrage",
+  "correct": "ouvrage",
+  "verdict": "second"
+ },
+ {
+  "first": "reuocation",
+  "second": "revocation",
+  "correct": "revocation",
+  "verdict": "second"
+ }
+]

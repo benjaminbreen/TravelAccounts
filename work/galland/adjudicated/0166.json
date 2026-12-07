@@ -1,0 +1,23 @@
+[
+ {
+  "first": "presentement",
+  "second": "presentements",
+  "correct": "presentements",
+  "verdict": "second",
+  "note": "ends in -nts like 'contraints' beside it; a slip of the pen"
+ },
+ {
+  "first": "la",
+  "second": "le",
+  "correct": "la[?]",
+  "verdict": "first",
+  "note": "faint later insertion; the letter has a closed bowl and reads as a, not certain"
+ },
+ {
+  "first": "iour",
+  "second": "jour",
+  "correct": "jour",
+  "verdict": "second",
+  "note": "the letter descends below the line"
+ }
+]

@@ -1,0 +1,37 @@
+[
+ {
+  "first": "fust",
+  "second": "fut",
+  "correct": "fut",
+  "verdict": "second",
+  "note": "no s"
+ },
+ {
+  "first": "",
+  "second": "et",
+  "correct": "",
+  "verdict": "first",
+  "note": "only the accent of \"parlé\" is seen above the line"
+ },
+ {
+  "first": "achepta",
+  "second": "acheta",
+  "correct": "achepta",
+  "verdict": "first",
+  "note": "p with descender"
+ },
+ {
+  "first": "iour",
+  "second": "jour",
+  "correct": "jour",
+  "verdict": "second",
+  "note": "j descends below the line"
+ },
+ {
+  "first": "milles",
+  "second": "mille",
+  "correct": "mille~~s~~",
+  "verdict": "second",
+  "note": "final s cancelled by a heavy vertical stroke"
+ }
+]

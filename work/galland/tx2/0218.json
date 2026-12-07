@@ -1,0 +1,16 @@
+{
+  "leaf": 218,
+  "kind": "journal",
+  "running_head": "3",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "le dixseptieme du mois de Mars",
+      "date_iso": "1680-03-17",
+      "place_ms": "",
+      "text": "guerre. Mais, il n'en[?] auoit alors que\nvingt quatre auec vingt hommes seu-\nlement d'equipage, qui estoient trop peu\npour vne si grande machine. Il venoit\nde Venise, et aiant continüé sa route\niusqu'au Cap Carabouroun a l'entrée\ndu Golfe de Smyrne, vn temps contraire\net forcé l'auoit obligé de relascher et\nvenir aborder a l'Isle de Zia, et de là\na Milo apres s'estre mis vne autrefois\na la voile, comme exprés pour me tirer\nde ce lieu ou ie n'auois rien a faire.\nJe m'embarquai le mesme iour\nqui estoit le dixseptieme du mois de Mars.\nMais nous ne pusmes faire voile que\nle vingt vnieme au matin aiant\nperdu le iour d'auparauant, que le\nvent estoit fauorable, parceque trois\nmatelots auoient déserté pour se mettre\nen course sur la tartane qui m'auoit\napporté de la Canée, et que trois autres",
+      "margin": "17. mars"
+    }
+  ],
+  "uncertain": "Marked for deletion: lines 1 to 12 ('guerre. Mais' to 'rien a faire.') by a long diagonal line from the upper right to the lower left and a wavy vertical line through the text; a horizontal rule is drawn across the page under 'rien a faire.', closing the marked passage. 'Mais' at the start of line 15 is enclosed in a drawn box, apparently marking that word for deletion. Line 1: 'n'en' is blotted or overwritten and the reading is doubtful. 'seu-': a stroke after 'seu' at the line end, crossed by the diagonal line, taken as a division mark. 'continüé': two dots over the u. 'Carabouroun': letter by letter as read; the fifth letter could be 'b' only, the ending '-oun' fairly clear. 'Zia': the capital is a Z of unusual shape. 'exprés': accent as written. 'dixseptieme' written as one word. Margin: '17. mars' in a small hand at the right beside line 14; it is fainter than the text and may be a later hand, not certain. The year in date_iso is taken from the dates of the letters (first letter 1 November 1679, this one 1 November 1680). Line-end filler strokes and the paraph at the foot not transcribed."
+}

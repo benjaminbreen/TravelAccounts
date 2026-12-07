@@ -1,0 +1,22 @@
+{
+  "leaf": 38,
+  "kind": "journal",
+  "running_head": "32",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "iusqu'au onzieme",
+      "date_iso": "1679-10-11",
+      "place_ms": "",
+      "margin": "",
+      "text": "~~bassadrice que~~ nous nous mismes en route tout de bon\n~~en mettant~~ le Cap au Grec leuant qui ~~ne~~ nous portoit\n~~que~~ vers ^l'Isle de^ Zante. ~~Neanmoins nous fusmes ob~~\n~~ligés~~ Ne[?] le lendemain ~~de faire la veritable route~~ ^le vent se mit au Grec Tramontane, et^\n^nous fismes la veritable route la prouë vers l'Archipel^ ~~parce que le vent se mit au Grec Tramontane~~\nNous nauig^e^asmes paisiblement et sans\nfaire beaucoup de chemin iusqu'au onzieme,\n~~n'estant poussés~~ ^~~[illegible]~~^ ~~que par vn~~ ^~~[illegible]~~^ ~~petit vent qui~~\n~~souffloit auec peu de force~~. ~~Mais~~ Ce ~~grand Calme~~\n~~qui faisoit que chacun~~ ^on^ ne songeoit qu'a\niouer, et passer le temps agreablement, iusques ^on joua^\n~~a donner~~ ^~~[illegible]~~^ ~~sur le vaisseau du Roy le diuertissement~~ ^meme une comedie^\n~~de la Comedie~~ ^sur le vaisseau du Roi^ a ~~M[onsieu]r.~~ l'Ambassadeur, ~~se changea~~ ^lorsque nous fumes assaillis^\n~~a la fin en~~ ^par^ vne tempeste des plus furieuses. Nous\nvismes ce soir ^la^ plusieurs Siphons que les matelots\nappellent Scirons, Ce sont de petits nuages qui\ndescend~~ant~~^ent^ fort bas ~~iusques a~~ ^vers^ la surface de\nla mer, ^et^ font que l'eau s'eleue en boüillonnant\npour se ioindre a eux. les Mariniers craignent\nextremement de se trouuer trop prés de ces\nPhenomenes qui seroient capables d'abismer\nleurs vaisseaux, Quand le malheur veut\nqu'ils en soient trop voisins, les vns tirent",
+      "translation": "we set out in earnest, the bow towards the Grec leuant [east-north-east], which carried us towards the island of Zante [Zakynthos]. Next day the wind went into the Grec Tramontane [north-north-east], and we made our true course, the prow towards the Archipelago.\n\nWe sailed peacefully, and without making much way, until the eleventh. One thought only of gaming and passing the time pleasantly; a comedy was even performed on the King's ship for the Ambassador, when we were assailed by a most furious storm. That evening we saw several waterspouts, which the sailors call Scirons. They are small clouds that come down very low towards the surface of the sea and make the water rise boiling to join them. Seamen greatly fear finding themselves too near these phenomena, which could sink their ships. When ill luck has it that they are too close to them, some fire",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "Heavily revised in the upper half. The insertions ('l'Isle de', the two-line insertion 'le vent se mit au Grec Tramontane, et nous fismes la veritable route la prouë vers l'Archipel', 'e' in 'nauigeasmes', 'on', 'on joua', 'meme une comedie', 'sur le vaisseau du Roi', 'lorsque nous fumes assaillis' in the right margin, 'par', 'la', 'ent', 'vers', 'et') are in a smaller hand, probably later. Small interlinear words over the struck 'n'estant poussés' and 'petit vent' and over 'a donner' are themselves struck and illegible. The struck ending of 'descend-' may be 'ant' or 'oient'. The date of the storm is not stated exactly: the calm lasted 'iusqu'au onzieme', and the storm followed; date_iso takes the eleventh. A short, heavily inked word stands after the struck 'ligés' (read 'Ne' with doubt). 'Ce' before the struck 'grand Calme' is left standing. 'M.r' before 'l'Ambassadeur' is blotted out and a stroke may also run through 'l'Ambassadeur'.",
+  "summary": "The fleet leaves Malta heading east-north-east towards Zante, then with a north-north-east wind turns for the Archipelago. After a calm lasting until 11 October 1679, during which a comedy was performed for the ambassador on the King's ship, a violent storm strikes, and Galland describes the waterspouts ('Scirons') seen that evening and the sailors' fear of them."
+}

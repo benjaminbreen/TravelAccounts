@@ -1,0 +1,16 @@
+[
+  {
+    "first": "beumes",
+    "second": "busmes",
+    "correct": "beumes[?]",
+    "verdict": "first",
+    "note": "small quick script; there is no s before the m; beumes or bumes"
+  },
+  {
+    "first": "Jour",
+    "second": "tout",
+    "correct": "tout[?]",
+    "verdict": "second",
+    "note": "the first letter is a crossed t"
+  }
+]

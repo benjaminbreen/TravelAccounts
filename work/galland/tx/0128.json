@@ -1,0 +1,22 @@
+{
+ "leaf": 128,
+ "kind": "journal",
+ "running_head": "120",
+ "entries": [
+  {
+   "continued": true,
+   "date_ms": "",
+   "date_iso": null,
+   "place_ms": "",
+   "margin": "",
+   "text": "en aucun autre païs. Cela n'empesche\npas qu'il ne s'en recueille tousiours dans\nl'année de repos et mesme quelquefois vne\ndemy recolte. Et cela sans prendre le soin\nde cultiuer, ou de fumer les Oliuiers, comme\non fait ailleurs auec bien de la peine, et\npeu de profit. Nos Marchands ont beau-\ncoup gagné dans les premieres années ^en^ ache\nptant l'huile à vn grand marché tant des\nTurcs, que des Grecs qui n'auoient pas ~~[illegible]~~ de\nvases pour la conseruer. Mais depuis qu'ils se\nsont enrichis de nostre argent ils ont fait des\nMagazins pour la ~~conseruer~~ ^garder^, et comme ils\nen tiennent le prix bien plus haut qu'au-\ntrefois, nos Marchands ne peuuent plus en\nenuoier en France, où elle est presque au mesme\nprix. De plus, ils y acheptent de la soie, du\nfromage, de la cire et quelquefois du bled,\nlors qu'il y en a plus qu'il ~~n'est besoin~~ ^ne faut^ pour la\nprouision de l'Isle, comme il est arriué cette\nannée qu'vne compagnie de nos Marchands\nen a achepté pour charger plusieurs vaisseaux\net plusieurs barques, qui ont esté enuoiées",
+   "translation": "in any other country. This does not prevent some from always being gathered in the year of rest, and sometimes even half a harvest. And this without taking the trouble to cultivate or manure the olive trees, as is done elsewhere with much labour and little profit.\n\nOur merchants made a great deal in the first years by buying the oil very cheaply from both the Turks and the Greeks, who had no vessels to keep it in. But since they have grown rich on our money they have built storehouses to keep it, and as they hold the price much higher than before, our merchants can no longer send it to France, where it is at almost the same price.\n\nThey also buy silk, cheese, wax and sometimes wheat there, when there is more than is needed to supply the island, as happened this year, when a company of our merchants bought enough to load several ships and several barks, which were sent",
+   "lat_ms": "",
+   "lon_ms": "",
+   "lat": null,
+   "lon": null
+  }
+ ],
+ "uncertain": "A clean page with few corrections. A short struck word before 'de vases' is unread. 'en tiennent' may be written over other letters (it could be read 'entretiennent'). 'conseruer' is struck and 'garder' written above. In 'comme il est arriué', 'est' appears to be struck, with a caret mark below, but no replacement is visible; doubtful. 'vaisseaux' ends in a flourish at the edge. Adjudicated: 'acheptant', 'acheptent', 'achepté' are spelled with p; 'est' in 'il est arriué' has a mark beneath but is not struck.",
+ "summary": "Galland describes the Cretan olive-oil trade: harvests even in off years without cultivation, early French profits, and higher prices since local Turks and Greeks built storehouses, and other exports of silk, cheese, wax and surplus wheat bought by a French company that year."
+}

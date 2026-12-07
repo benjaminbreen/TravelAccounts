@@ -31,6 +31,14 @@ No edition or translation was found.
 
 No edition or translation was found; a machine transcription is online.
 
+**Galland's voyage to the Levant, 1679–1680.** Three letters from Antoine Galland to the abbé de La Chambre on his third journey to the Levant: Malta, Cephalonia, Milo, two months at Canea in Crete, Smyrna, Chio, Metelin, the Dardanelles and Constantinople. Bayerische Staatsbibliothek, Munich, Cod.gall. 727 and 728, Galland's own copy revised for a printing that did not take place.
+
+- 521 pages, about 88,000 words of French, with an English translation
+- the struck-out first state of the text and the insertions, marked as such
+- an introduction, 868 notes, a chronology fixed from Galland's weekdays, and maps of the journey
+
+No edition of the whole text was found; extracts on Smyrna are in print.
+
 ## Status of the texts
 
 The transcriptions were read from the page images by Claude Fable 5.2, an AI model made by Anthropic, under the editor's direction. No person has yet collated them against the manuscripts. Each account carries one of four labels: read once, sampled, read twice, collated.
@@ -41,6 +49,8 @@ Bishop of Nanking's journey (read twice): every page was read twice and the 504 
 Wreck of the Constantia (read twice): every page was read twice and 605 differences were settled against the image, 279 of them differences of convention. The first reading was wrong in 272 of 12,271 words, an accuracy of 97.8 per cent. Line ends cut off by the binding on left-hand pages are supplied in square brackets. The village names between the landing place and Martaban are the least certain readings.
 
 Kemp's voyage to Mexico (read twice): every page was read twice; 72 differences of substance were settled against the image, 24 of them differences of convention. The first reading was wrong in 21 of 10,770 words, an accuracy of 99.8 per cent. Most remaining doubts are in words Kemp struck out. A small note in another hand on the last page could not be read.
+
+Galland's voyage to the Levant (read twice): every page was read twice and 1,653 differences were settled against the image. The first reading was wrong in 1,904 of 81,390 words compared, an accuracy of 97.7 per cent; the count includes line-end strokes and hyphens treated differently by the two readings. Struck-out words and marginal notes were read twice but not compared word by word, and the first state under the deletions is the least certain part. Of the 868 notes, 304 rest on a source that was opened, in most cases a Wikipedia article.
 
 A fourth text was read and set aside. The Évora manuscript headed as a relation given by Estêvão Lopes of the Pacheco embassy to Peking (Cod. CXVI/2-11, n.º 45) proved to be a partial copy of a letter printed at Lisbon in 1754. The working files are in `work/lopes/`.
 

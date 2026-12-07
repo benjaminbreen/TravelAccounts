@@ -1,0 +1,16 @@
+[
+ {
+  "first": "leur",
+  "second": "luy",
+  "correct": "luy",
+  "verdict": "second",
+  "note": "faint insertion, three letters after \"en\", the last with a descender; doubt kept"
+ },
+ {
+  "first": "les",
+  "second": "ses",
+  "correct": "ses",
+  "verdict": "second",
+  "note": "long s with descender"
+ }
+]

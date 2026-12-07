@@ -1,0 +1,15 @@
+[
+  {
+    "first": "nuits",
+    "second": "nuicts",
+    "correct": "nuicts",
+    "verdict": "second"
+  },
+  {
+    "first": "Ils",
+    "second": "Il",
+    "correct": "Il",
+    "verdict": "second",
+    "note": "'Il' followed by a dot; no s."
+  }
+]

@@ -1,0 +1,44 @@
+[
+ {
+  "first": "",
+  "second": "de",
+  "correct": "de",
+  "verdict": "second",
+  "note": "the second line of the marginal note begins De la faculté; De is not struck"
+ },
+ {
+  "first": "",
+  "second": "sur tout",
+  "correct": "",
+  "verdict": "first",
+  "note": "pour montrer stands above the space after et and above sur; no caret"
+ },
+ {
+  "first": "sur tout",
+  "second": "",
+  "correct": "sur tout",
+  "verdict": "first",
+  "note": "see previous"
+ },
+ {
+  "first": "Il luy",
+  "second": "",
+  "correct": "",
+  "verdict": "second",
+  "note": "the words above Je luy are struck through"
+ },
+ {
+  "first": "Inquisiteur",
+  "second": "inqui=siteur",
+  "correct": "inqui=siteur",
+  "verdict": "second",
+  "note": "divided inqui= / siteur across two lines of the marginal insertion"
+ },
+ {
+  "first": "trouvai",
+  "second": "trouuai",
+  "correct": "trouvai",
+  "verdict": "first",
+  "note": "v with a tall first stroke"
+ }
+]

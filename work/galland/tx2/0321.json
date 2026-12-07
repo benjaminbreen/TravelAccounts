@@ -1,0 +1,15 @@
+{
+  "leaf": 321,
+  "kind": "journal",
+  "running_head": "106",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "",
+      "date_iso": null,
+      "place_ms": "",
+      "text": "Damascene d'vn Moine nommé\nCosmas, et d'vn Theophanes qui se\nchantent dans l'Eglise, Mais ce motif\nn'auroit point esté capable de m'obli\nger a l'achepter si ie n'y auois trouué\nvne profession de foy, où il y a vn passa\nge bien singulier sur le demeslé que\nM[onsieu]r. Arnaud a eu auec le Ministre Claude\ntouchant la transsubstantiation. Il\ndécide en peu de mots après toutes les\nautres authorités incontestables, la\nfausseté que ce dernier auoit attri\nbuée à l'Eglise Grecque sur ce suiet.\nCette Profession de foy qui contient\nprés de cinq pages d'vn charactere tres\nmenu et d'vne main scauante a\nces mots pour titre: Δόγματα ὀρ\nθόδοξα ἅπερ ἐξέθεντο οἱ ἅγιοι ἀπό\nστολοι καὶ πάντες οἱ ἅγιοι Πατέρες\nκαὶ οἰκουμενικοὶ διδάσκαλοι. C'est\nà dire: _Dogmes Orthodoxes arrestés_"
+    }
+  ],
+  "uncertain": "The Greek is written with ligatures (στ, ου as ȣ, ερ, πο); letters are resolved here. Accents and breathings on the Greek are small and not all certain: no accent is clearly visible on 'Δογματα', and the breathing on 'ὀρ' is written above and to the right. 'Arnaud' could be read 'Arnaud' or 'Arnaut'; the last letter is a 'd' with a looped ascender. 'scauante': no cedilla visible. 'après': the accent slopes like a grave. The last line is underlined from 'Dogmes' to the end."
+}

@@ -1,0 +1,1850 @@
+[
+ {
+  "type": "goods",
+  "key": "chicoree",
+  "forms": [
+   "chicorée sauuage"
+  ],
+  "leaves": [
+   199
+  ],
+  "what": [
+   "Wild chicory, white towards the root when gathered in sandy places; Lenten food (199)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "chardons",
+  "forms": [
+   "chardons"
+  ],
+  "leaves": [
+   200
+  ],
+  "what": [
+   "Thistles called Ascolymbros, eaten in Lent (200)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "asperges",
+  "forms": [
+   "asperges sauuages",
+   "Corruda"
+  ],
+  "leaves": [
+   200
+  ],
+  "what": [
+   "Wild asparagus, the herbalists' Corruda, called Asparagi at Milo (200)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "medailles",
+  "forms": [
+   "medailles",
+   "Medaille",
+   "Medailles",
+   "médaille"
+  ],
+  "leaves": [
+   200,
+   201,
+   202,
+   211,
+   240
+  ],
+  "what": [
+   "Ancient coins: a large bronze of Philip and a small one of Numerian, both struck in Egypt, bought from a privateer captain (200-201); coins of Rhodes (202); several bought at Smyrna (240); one of Tenedos in the contents (211)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "agathe",
+  "forms": [
+   "Agathe"
+  ],
+  "leaves": [
+   201,
+   202
+  ],
+  "what": [
+   "Agate cameo the size of a fifteen-sol piece, a white head of the Sun or Apollo on grey, given by a Papas of Antiparos who took it for a flint; damaged by soldiers with a hammer (201-202)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "statues",
+  "forms": [
+   "Statües",
+   "Statüe",
+   "Iupiter",
+   "Apollon",
+   "Python"
+  ],
+  "leaves": [
+   202,
+   231,
+   233,
+   237
+  ],
+  "what": [
+   "Marble statues at a Dutch merchant's at Smyrna: a Jupiter, a headless draped woman, another draped woman, antique heads, and an Apollo Pythius leaning on a trunk with the serpent Python, already sent to France (231, 233, 237); a later note says the Apollo is at Versailles (231). Apollo also on the cameo (202)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "manuscrits-grecs",
+  "forms": [
+   "Manuscrits",
+   "Manuscrit",
+   "manuscripts",
+   "Manuscripts"
+  ],
+  "leaves": [
+   205,
+   210,
+   240,
+   241,
+   249
+  ],
+  "what": [
+   "Greek manuscripts: two bought at Smyrna, a collection of councils with canonical letters and a catechism (240-241); sought at Neamoni (249); contents (210). Also Galland's own manuscripts examined in 1715 (205)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "raisins-secs",
+  "forms": [
+   "raisins secs",
+   "Raisin de Corinthe"
+  ],
+  "leaves": [
+   206,
+   254
+  ],
+  "what": [
+   "Raisins made by the Turks of Carabouroun and sold at Smyrna (254); currants in a later index note (206)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "pierre-a-blanchir",
+  "forms": [
+   "Pierre pour blanchir le linge"
+  ],
+  "leaves": [
+   206
+  ],
+  "what": [
+   "Stone for whitening linen in place of soap; later index note to page 67 (206)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "vif-argent",
+  "forms": [
+   "vif argent"
+  ],
+  "leaves": [
+   210,
+   245
+  ],
+  "what": [
+   "Quicksilver: ladies of Smyrna swallow one or two ounces to grow fat; harmless if pure, as miners swallow pounds of it to steal (245; contents 210)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "coquillages",
+  "forms": [
+   "coquillages",
+   "coquil-",
+   "Coquillages"
+  ],
+  "leaves": [
+   210,
+   246,
+   247,
+   248
+  ],
+  "what": [
+   "Shells of the gulf of Smyrna in the Dutch consul's cabinet, built into pyramids; different kinds grown together into small rockeries (246-248; contents 210)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "decoupures",
+  "forms": [
+   "decoupure",
+   "decoupures",
+   "découpures"
+  ],
+  "leaves": [
+   210,
+   247
+  ],
+  "what": [
+   "Paper cut-outs: the Dutch consul's of the Seraglio in colours, less fine than Bourgeon's (247; contents 210)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "lentisques",
+  "forms": [
+   "Lentisques"
+  ],
+  "leaves": [
+   210
+  ],
+  "what": [
+   "Mastic trees of Chio, taxed; contents list (210)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "inscriptions-smyrne",
+  "forms": [
+   "Bacchus Briséen",
+   "Bacchus Briseen",
+   "Inscriptions",
+   "Inscription",
+   "inscriptions",
+   "inscription"
+  ],
+  "leaves": [
+   211,
+   232,
+   233,
+   236,
+   237,
+   239
+  ],
+  "what": [
+   "Greek inscriptions at Smyrna: a marble with four texts on Bacchus Briseus and the Iselysian games, a letter of Marcus Aurelius, Domitian's name erased, a base of Oenomaus; copied and sent to Spon (232-233); fragments (236); a Christian and a pagan inscription in the church (239). Inscriptions at Camarais in the contents (211)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "concombres",
+  "forms": [
+   "Concombres"
+  ],
+  "leaves": [
+   211
+  ],
+  "what": [
+   "Cucumbers eaten raw; contents list (211)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "cailloux-transparens",
+  "forms": [
+   "Cailloux transparens"
+  ],
+  "leaves": [
+   211
+  ],
+  "what": [
+   "Transparent pebbles like Cyprus diamonds; contents list (211)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "fuzil",
+  "forms": [
+   "fuzil"
+  ],
+  "leaves": [
+   224
+  ],
+  "what": [
+   "A fine gun given by the English captain to the Beg of the galley (224)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "instruments-de-navigation",
+  "forms": [
+   "boussole",
+   "compas",
+   "Astrolabe",
+   "poudre à Canon"
+  ],
+  "leaves": [
+   228
+  ],
+  "what": [
+   "Carried off from the English ship by the Tunis soldiers: a hanging compass, dividers, an astrolabe, gunpowder, linen and a brass musketoon (228)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "huile",
+  "forms": [
+   "d'huile"
+  ],
+  "leaves": [
+   229
+  ],
+  "what": [
+   "Oil: cargo of the wrecked English pink; skins of oil washed up on Milo (229)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "peinture-antique",
+  "forms": [
+   "vne peinture",
+   "la peinture que",
+   "cette peinture"
+  ],
+  "leaves": [
+   234,
+   235,
+   236,
+   237
+  ],
+  "what": [
+   "Ancient painting at Smyrna on three superposed coats of plaster, said to be in oil: a horseman, a naked man about to be beheaded, three old men; perhaps a martyrdom (234-237)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "leontopetalon",
+  "forms": [
+   "Leontopetalon"
+  ],
+  "leaves": [
+   241,
+   242
+  ],
+  "what": [
+   "Plant covering the wheat fields at Smyrna before Easter, yellow flowers like cabbage, large round root sold by a Turk as Ier Soumon; engraved in the Académie's volume of rare plants (241-242)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "bled",
+  "forms": [
+   "de bled"
+  ],
+  "leaves": [
+   241
+  ],
+  "what": [
+   "Wheat fields at Smyrna covered with Leontopetalon (241)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "angelique",
+  "forms": [
+   "racine d'Angélique"
+  ],
+  "leaves": [
+   242
+  ],
+  "what": [
+   "Angelica root sold by a Turk, who calls it Deuenik (242)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "cynosorchis",
+  "forms": [
+   "Cynosorchis"
+  ],
+  "leaves": [
+   243
+  ],
+  "what": [
+   "Seen on the walk at Smyrna (243)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "satyrion",
+  "forms": [
+   "Satyrion"
+  ],
+  "leaves": [
+   243
+  ],
+  "what": [
+   "Seen on the walk at Smyrna (243)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "serpentaire",
+  "forms": [
+   "grande Serpentaire"
+  ],
+  "leaves": [
+   243
+  ],
+  "what": [
+   "Great dragon arum; Le Duc says one may handle a snake safely after handling its leaves (243)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "serpent",
+  "forms": [
+   "Serpent ou",
+   "gros serpent",
+   "vipere"
+  ],
+  "leaves": [
+   243
+  ],
+  "what": [
+   "A large snake lately killed, taken by Le Duc to make a remedy (243)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "ornithogalum",
+  "forms": [
+   "ornithogalum"
+  ],
+  "leaves": [
+   243,
+   244
+  ],
+  "what": [
+   "Its white flowers close at sunset (243-244)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "cancres",
+  "forms": [
+   "Cancres"
+  ],
+  "leaves": [
+   246,
+   247,
+   248
+  ],
+  "what": [
+   "Crabs: dried hermit crabs (Cancelli) in shells, sea spiders, shell-covered crabs with large black claws (Pagouria) (246-248)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "miel",
+  "forms": [
+   "miel"
+  ],
+  "leaves": [
+   254
+  ],
+  "what": [
+   "Excellent honey of Carabouroun (254)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "eau-de-vie",
+  "forms": [
+   "eau de vie"
+  ],
+  "leaves": [
+   260,
+   439
+  ],
+  "what": [
+   "Galland's provision, shared with the Papas and the master of the caique (260).",
+   "Brandy, which Galland had given the Turkish sailor at sea (439)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "marble",
+  "forms": [
+   "marbre",
+   "marbres"
+  ],
+  "leaves": [
+   262,
+   263,
+   268
+  ],
+  "what": [
+   "Church of Neamoni paved and faced with coloured marbles; columns of white marble; bases of red and white marble (262-263); marble refectory table (268)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "mosaics",
+  "forms": [
+   "Mosaïque"
+  ],
+  "leaves": [
+   262
+  ],
+  "what": [
+   "Dome and vault of the church of Neamoni (262)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "golden-bulls",
+  "forms": [
+   "Bulles d'or"
+  ],
+  "leaves": [
+   262
+  ],
+  "what": [
+   "Imperial bulls in the archives of Neamoni proving its date; read by Galland six or seven years before; copied for Nointel (262)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "porphyry",
+  "forms": [
+   "porphyre"
+  ],
+  "leaves": [
+   263
+  ],
+  "what": [
+   "Two porphyry columns in the nave of Neamoni (263)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "censer",
+  "forms": [
+   "encensoir"
+  ],
+  "leaves": [
+   264
+  ],
+  "what": [
+   "Silver-gilt, box-shaped with three small steeples, made in Muscovy; and a silver cross and Gospel book with crucifixes in relief, at Neamoni (264)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "olives",
+  "forms": [
+   "oliues",
+   "oliuiers",
+   "oliuier",
+   "Oliuiers",
+   "huile",
+   "huiles"
+  ],
+  "leaves": [
+   269,
+   271,
+   356,
+   362,
+   376,
+   383,
+   388,
+   389,
+   390,
+   395,
+   409,
+   422,
+   444
+  ],
+  "what": [
+   "Grown by the monks of Neamoni (269); olive trees on the way to saint Minas (271).",
+   "Olives: wild olives on the mountains (356, 409); the monastery's groves and oil, of which 100 quintals a year, valued at five écus the quintal, go to the Serrail (388-389); black olives in oil, the monks' fare (362, 383, 395).",
+   "Olive grounds and gardens on the south side of Metelin, stretching eighteen miles (444)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "plane-tree",
+  "forms": [
+   "Platanes"
+  ],
+  "leaves": [
+   270
+  ],
+  "what": [
+   "Shade the fountain before Neamoni (270)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "mules",
+  "forms": [
+   "mules"
+  ],
+  "leaves": [
+   270,
+   273,
+   276
+  ],
+  "what": [
+   "Ridden to the monasteries; the mules of Chio are good and fast (270, 273, 276)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "sheep-and-goats",
+  "forms": [
+   "moutons",
+   "cheures"
+  ],
+  "leaves": [
+   270
+  ],
+  "what": [
+   "Large flocks of the monks of Neamoni (270)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "rosemary",
+  "forms": [
+   "Rosmarin"
+  ],
+  "leaves": [
+   271,
+   363
+  ],
+  "what": [
+   "Hedges of it along the roads of Chio, taller than that grown near Paris (271).",
+   "Rosemary, in the marinade of the fish (363)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "mastic",
+  "forms": [
+   "Mastic"
+  ],
+  "leaves": [
+   274,
+   293,
+   294,
+   295,
+   309
+  ],
+  "what": [
+   "Villages that produce it lie west of saint Minas (274). The customs farmer takes the revenue, about twenty thousand écus, from the twenty-two villages by quota, shortfall paid at two écus the oque; found only in Chio (293-294). Dress privilege of the mastic peasants (294-295). Listed among products (309)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "silk-girdles",
+  "forms": [
+   "ceintures",
+   "Ceintures"
+  ],
+  "leaves": [
+   291,
+   292
+  ],
+  "what": [
+   "Made by the Greek nuns of Chio by a sleight of hand taught to little girls; Galland had orders to report on it so as to bring the manufacture to France (291-292)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "onions",
+  "forms": [
+   "oignons"
+  ],
+  "leaves": [
+   293,
+   473
+  ],
+  "what": [
+   "With silk, the only produce of Chio that pays a tithe (293).",
+   "A small caique loaded with onions for the sultan's seraglio (473)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "velvet",
+  "forms": [
+   "velours"
+  ],
+  "leaves": [
+   303,
+   305
+  ],
+  "what": [
+   "Boys' caps (303); women's cloaks and shoes at Chio (305)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "citrus",
+  "forms": [
+   "limoniers",
+   "citroniers",
+   "orangers"
+  ],
+  "leaves": [
+   310
+  ],
+  "what": [
+   "Gardens of lemons, citrons and oranges of several kinds; the Capuchins have a lemon tree that bears one lemon inside another (310)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "solomon-tree",
+  "forms": [
+   "arbres de Salomon"
+  ],
+  "leaves": [
+   310,
+   311
+  ],
+  "what": [
+   "Three uncommon trees in the Capuchins' garden: leaves like elder but smaller, pale violet scented flowers, fruit in clusters like small jujubes with a hard ribbed stone used for rosary beads; the Turks' 'Thespi agadgi' (310-311)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "elder",
+  "forms": [
+   "Sambucus"
+  ],
+  "leaves": [
+   310
+  ],
+  "what": [
+   "The leaves of Solomon's tree are compared to it (310)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "jujube",
+  "forms": [
+   "Iuiubes"
+  ],
+  "leaves": [
+   310
+  ],
+  "what": [
+   "The fruit of Solomon's tree is compared to it (310)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "storax",
+  "forms": [
+   "Storax"
+  ],
+  "leaves": [
+   311
+  ],
+  "what": [
+   "The stone of Solomon's tree is hard like that of the storax tree's fruit (311)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "inscriptions",
+  "forms": [
+   "Inscription"
+  ],
+  "leaves": [
+   312,
+   436,
+   437,
+   475,
+   477
+  ],
+  "what": [
+   "Greek inscription on a small column in the Capuchins' garden, a vow to Isis, Serapis and Harpocrates; another in a house wall in honour of Lucius Verus (312).",
+   "Inscriptions: that of Potamon (436-437); two Greek and one Latin at St Dimitri, Camarais, and others reported at the vaults, none giving the town's name (475-477)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "damask",
+  "forms": [
+   "damas"
+  ],
+  "leaves": [
+   318
+  ],
+  "what": [
+   "Made at Chio (318)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "buckram",
+  "forms": [
+   "boucassins"
+  ],
+  "leaves": [
+   318
+  ],
+  "what": [
+   "Silk 'boucassins' made at Chio (318)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "rabbits",
+  "forms": [
+   "lapins"
+  ],
+  "leaves": [
+   339
+  ],
+  "what": [
+   "The only inhabitants of the Isle d'Eglen (339)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "foggia-antiquities",
+  "forms": [
+   "Colonnes rompües",
+   "teste de marbre"
+  ],
+  "leaves": [
+   354
+  ],
+  "what": [
+   "The only antiquities seen at Foggia: broken and overturned columns and a marble head set high on a tower (354)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "adrachne",
+  "forms": [
+   "Adrachné"
+  ],
+  "leaves": [
+   355
+  ],
+  "what": [
+   "The adrachne [Arbutus andrachne], called Adrachni by the Caloier; like the arbutus with smaller leaves. Galland sees it for the first time on Metelin (355)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "arbutus",
+  "forms": [
+   "arbousier"
+  ],
+  "leaves": [
+   355
+  ],
+  "what": [
+   "The arbutus, to which the adrachne is compared (355)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "incense",
+  "forms": [
+   "encens"
+  ],
+  "leaves": [
+   355,
+   360
+  ],
+  "what": [
+   "Incense, offered with a candle by the Karauokyri at the chapels of St George (355, 360)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "firs-pines-planes",
+  "forms": [
+   "Sapins",
+   "sapins",
+   "platanes",
+   "Platane",
+   "de pins"
+  ],
+  "leaves": [
+   356,
+   409,
+   422
+  ],
+  "what": [
+   "Firs, pines and plane trees covering the mountains of Metelin (356, 409, 422)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "limpets",
+  "forms": [
+   "coquillages"
+  ],
+  "leaves": [
+   357
+  ],
+  "what": [
+   "Limpets, shellfish that cling to rocks, eaten raw like oysters (357)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "sea-snails",
+  "forms": [
+   "limaces"
+  ],
+  "leaves": [
+   357,
+   359
+  ],
+  "what": [
+   "Sea snails, boiled in sea water by the sailors and better than land snails (357, 359)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "oysters",
+  "forms": [
+   "huistres"
+  ],
+  "leaves": [
+   357,
+   362
+  ],
+  "what": [
+   "Oysters, as a comparison for limpets and pickled scallops (357, 362)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "bread",
+  "forms": [
+   "du pain",
+   "le pain",
+   "leur pain",
+   "cent pains",
+   "ces pains",
+   "mechant pain",
+   "bon pain",
+   "biscuit",
+   "pain ni viande",
+   "besoin de pain"
+  ],
+  "leaves": [
+   358,
+   365,
+   370,
+   371,
+   372,
+   383,
+   388,
+   395,
+   402,
+   420,
+   473,
+   474
+  ],
+  "what": [
+   "Bread: the monastery bakes 600 black loaves every three days, with bran and straw in them, which Galland cannot eat; he lives on Maximo's biscuit from Smyrna (371-372, 383, 395). Better bread at Parakila and Vrisia (402, 420). Sesame is strewn on bread (388).",
+   "No bread or meat at Camarais; Galland still has bread baked at Smyrna (473-474)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "agnus-castus",
+  "forms": [
+   "Agnus Castus",
+   "agnus castus",
+   "Agnus castus",
+   "gnus Castus",
+   "Vitex"
+  ],
+  "leaves": [
+   359,
+   386,
+   390,
+   391,
+   403,
+   422
+  ],
+  "what": [
+   "Agnus castus, the Vitex of the Romans, Ligariés in modern Greek. The false Caloier of Chio makes baskets of its shoots (359, 403); on Metelin it grows to the size of a tree, as at the monastery mill (390-391); with oleander along the streams (386, 422)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "wood-pigeons",
+  "forms": [
+   "pigeons ramiers",
+   "pigeon ramier"
+  ],
+  "leaves": [
+   359,
+   360,
+   373
+  ],
+  "what": [
+   "Young wood pigeons taken from nests on an islet; the sailor, keeping the fast of the Apostles, sells them cheap (359-360, 373)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "scallops",
+  "forms": [
+   "peignes"
+  ],
+  "leaves": [
+   362,
+   363
+  ],
+  "what": [
+   "Scallops ('coquilles de Saint Jacques') pickled in vinegar, served by the monks (362-363)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "marjoram-brandy",
+  "forms": [
+   "Mariolaine",
+   "eau de vie"
+  ],
+  "leaves": [
+   363,
+   421
+  ],
+  "what": [
+   "Brandy distilled with marjoram, a cordial Maximo shares with the monks (363); brandy bought at Vrisia (421)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "wool",
+  "forms": [
+   "de laine",
+   "la laine"
+  ],
+  "leaves": [
+   369,
+   414,
+   415,
+   417,
+   419
+  ],
+  "what": [
+   "Wool: fine woollen serge for the monks' shirts (369); 25 quintals loaded at Erizzo from a ruined church used as a store (414-419)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "cucumbers",
+  "forms": [
+   "concombres",
+   "Concombres",
+   "Concombre"
+  ],
+  "leaves": [
+   373,
+   403
+  ],
+  "what": [
+   "Cucumbers eaten raw and green, as a salad with pounded garlic in water or with salt alone; Galland eats them like the Greeks and suffers for it at Smyrna (373, 403)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "fruit-trees",
+  "forms": [
+   "pommes",
+   "poiriers",
+   "pommiers",
+   "peschers",
+   "Abricotiers",
+   "pruniers",
+   "noiers",
+   "noix"
+  ],
+  "leaves": [
+   374,
+   387,
+   388,
+   390
+  ],
+  "what": [
+   "Fruit and fruit trees of the monastery: nuts, apricots and apples at dessert (374); pears, apples, peaches and apricots in the gardens, with apple trees grafted to bear five or six kinds (387-388); pears, plums and walnuts by the mills (390)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "livestock",
+  "forms": [
+   "vaches",
+   "moutons",
+   "cheures",
+   "brebis",
+   "boeufs"
+  ],
+  "leaves": [
+   375,
+   389,
+   411
+  ],
+  "what": [
+   "Cattle, sheep and goats kept by the monastery and on the island's mountains (375, 389, 411)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "manuscripts",
+  "forms": [
+   "Manuscrits",
+   "manuscrits",
+   "Mss."
+  ],
+  "leaves": [
+   377,
+   378,
+   379,
+   380,
+   381,
+   382,
+   430
+  ],
+  "what": [
+   "Greek manuscripts of the monastery: mostly modern copies of Chrysostom, homilies and Metaphrastes, kept for reading in church; Galland buys seven neglected volumes, among them the autograph of Gabriel of Philadelphia, for 8 sequins and a Hungarian ducat (377-382). He ships his manuscripts from Smyrna (430)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "rhubarb",
+  "forms": [
+   "Rheubarbe"
+  ],
+  "leaves": [
+   378
+  ],
+  "what": [
+   "Rhubarb, which Galland prescribes for the jaundiced Ecclesiarque and promises to send from Smyrna (378)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "coins-sequins",
+  "forms": [
+   "Sekins",
+   "Hongre"
+  ],
+  "leaves": [
+   382
+  ],
+  "what": [
+   "Venetian sequins and a Hungarian ducat ('vn Hongre'): 8 sequins and one Hongre, making 22 1/4 écus, the price of the manuscripts (382)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "anemones",
+  "forms": [
+   "mones"
+  ],
+  "leaves": [
+   386
+  ],
+  "what": [
+   "Anemones ('ane-/mones', divided at the line end), flowering with asphodels all winter and spring in the monastery plain (386)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "asphodel",
+  "forms": [
+   "Asphodels"
+  ],
+  "leaves": [
+   386,
+   392
+  ],
+  "what": [
+   "Asphodels in the monastery plain (386); the miller monk calls the plant Aspougla (392)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "freshwater-crabs",
+  "forms": [
+   "Cancres"
+  ],
+  "leaves": [
+   390
+  ],
+  "what": [
+   "Crabs in the mill stream, which Maximo catches under stones and eats raw (390)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "heliotrope",
+  "forms": [
+   "Heliotrope",
+   "Scorpions"
+  ],
+  "leaves": [
+   392
+  ],
+  "what": [
+   "Heliotrope, said to be good against the sting of scorpions (392)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "purslane",
+  "forms": [
+   "pourpier"
+  ],
+  "leaves": [
+   392
+  ],
+  "what": [
+   "Purslane, glystrida in Greek (392)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "salt-pans",
+  "forms": [
+   "Salines"
+  ],
+  "leaves": [
+   393
+  ],
+  "what": [
+   "Salt pans beyond the villages at the head of the gulf of Kaloni (393)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "eggs",
+  "forms": [
+   "oeufs",
+   "œufs"
+  ],
+  "leaves": [
+   403,
+   421
+  ],
+  "what": [
+   "Eggs, with raw cucumbers almost Galland's only food during the Greek fast of the Apostles (403); bought at Vrisia (421)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "game",
+  "forms": [
+   "Cerfs",
+   "Sangliers",
+   "cheuaux sauuages",
+   "Renards",
+   "perdrix"
+  ],
+  "leaves": [
+   409,
+   411,
+   417
+  ],
+  "what": [
+   "Wild animals of Metelin: deer, boar and small wild horses (409); foxes the only harmful beast; partridges in greater number than anywhere, tame because not hunted (411); four partridges shot by a sailor of the Marseille bark (417)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "timber",
+  "forms": [
+   "planches"
+  ],
+  "leaves": [
+   414,
+   420,
+   422,
+   425
+  ],
+  "what": [
+   "Planks and other timber loaded at Pyrrha and along the coast for a Turkish merchant, to be sold at Smyrna; the corsairs at Foggia bargain for it (414, 420, 422, 425)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "rossoli",
+  "forms": [
+   "Rossoli",
+   "confitures"
+  ],
+  "leaves": [
+   416
+  ],
+  "what": [
+   "Rossoli (a liqueur) and sweetmeats, with which the captain of the Marseille bark treats the Aga of Erisso (416)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "eresos-inscription",
+  "forms": [
+   "Inscription"
+  ],
+  "leaves": [
+   417,
+   418
+  ],
+  "what": [
+   "Ruins of very ancient buildings and an almost effaced inscription on white marble on the hill above the beach of Erisso (417-418)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "cyprus-diamonds",
+  "forms": [
+   "diamans de Chypre",
+   "cailloux"
+  ],
+  "leaves": [
+   421
+  ],
+  "what": [
+   "Transparent pebbles found on a beach of Metelin, like those of Cyprus made into 'Cyprus diamonds'; a French lapidary has promised to polish a large one (421)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "quinquina",
+  "forms": [
+   "Kinkina",
+   "Kina"
+  ],
+  "leaves": [
+   430,
+   517
+  ],
+  "what": [
+   "Quinquina [Peruvian bark], one dose of which, got through the Jesuits, stops Galland's quartan fever at the fifth fit (430).",
+   "Medicine: three doses of 'Kina / Kina' drive off Galland's quartan fever for the second time, ordered by the ambassador's physician (517)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "coffee",
+  "forms": [
+   "Cahué",
+   "Café",
+   "caffé"
+  ],
+  "leaves": [
+   434,
+   472,
+   474,
+   475
+  ],
+  "what": [
+   "Coffee, drunk at Metelin in a place where Galland had drunk it six years before with Nointel (434).",
+   "Coffee and coffee-houses at Gallipoli, an aspre a cup (472), and at Camarais until Ramazan began (474-475). Spelt Cahué, Café, caffé."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "seat-of-potamon",
+  "forms": [
+   "siege de marbre",
+   "sieges de"
+  ],
+  "leaves": [
+   435,
+   436,
+   437
+  ],
+  "what": [
+   "Antiquity: marble seat in the court of the metropolitan church at Mytilene, of one block, with lion's feet, two sphinxes as arms, tripods entwined by serpents and a footstool with a figure half woman half fish, inscribed for Potamon son of Lesbonax (435-437). Marble seats seen at Athens were inferior (437)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "sphinx",
+  "forms": [
+   "Sphinx"
+  ],
+  "leaves": [
+   435,
+   436
+  ],
+  "what": [
+   "Two sphinxes forming the arms of the seat of Potamon, the left fairly whole, the right broken and mended with iron (435-436)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "columns-and-capitals",
+  "forms": [
+   "Colomnes",
+   "colomnes",
+   "chapiteaux"
+  ],
+  "leaves": [
+   438,
+   451,
+   469,
+   476
+  ],
+  "what": [
+   "Antiquities: column shafts and Corinthian and Ionic capitals in the cemetery of St Simeon and about Mytilene (438); remains of columns at Molyuo (451, as 'colomnes'); a few pieces at Gallipoli (469); columns used as mooring posts and a piece of frieze in the landing stage at Camarais (476)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "weapons",
+  "forms": [
+   "fusils",
+   "Mousquets",
+   "mousquet"
+  ],
+  "leaves": [
+   447,
+   503,
+   506
+  ],
+  "what": [
+   "Guns, sabres and muskets shared out against corsairs (447); ornamented muskets carried by Janissaries (503, 506)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "pottery-molyvos",
+  "forms": [
+   "vases de terres cuites",
+   "teste de femme de terre"
+  ],
+  "leaves": [
+   451
+  ],
+  "what": [
+   "Antiquities at Molyuo: a great quantity of broken terracotta vessels (urns, jugs, paterae), and a half-broken black terracotta head of a woman wearing the modius, found by Galland (451)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "coin-of-tenedos",
+  "forms": [
+   "daille",
+   "Medaille"
+  ],
+  "leaves": [
+   459,
+   460,
+   461,
+   462
+  ],
+  "what": [
+   "Antiquity: a coin ('Medaille') of Tenedos bought at Smyrna, nearly of the first size; two joined heads, bearded and beardless, and on the reverse a double axe, a bunch of grapes, an owl and ΤΕΝΕΔΙΩΝ in a wreath (459-462)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "gravestones",
+  "forms": [
+   "Epitaphe"
+  ],
+  "leaves": [
+   467,
+   468
+  ],
+  "what": [
+   "Turkish gravestones at Gallipoli, set at head and foot, of a shape Galland sketches, some of marble with an epitaph and a carved turban or woman's head-dress (467-468)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "shelly-stone",
+  "forms": [
+   "coquillages"
+  ],
+  "leaves": [
+   469,
+   470,
+   471
+  ],
+  "what": [
+   "Stone full of petrified shells, pebbles and gravel, very hard, of which the houses and gravestones of Gallipoli are built; quarried at the point. The agent thought it a relic of the Flood; Galland says such shells are found almost everywhere (469-471)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "alum",
+  "forms": [
+   "Alun"
+  ],
+  "leaves": [
+   470
+  ],
+  "what": [
+   "A saique of alum loaded at Megri for Venice (470)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "poultry-and-eggs",
+  "forms": [
+   "poules",
+   "des oeufs"
+  ],
+  "leaves": [
+   474
+  ],
+  "what": [
+   "A Turkish woman at Camarais sells and cooks a pair of fowls with eggs (474)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "ruins-at-kamares",
+  "forms": [
+   "Theatre"
+  ],
+  "leaves": [
+   476
+  ],
+  "what": [
+   "Antiquities at Camarais: ruins of a large town north of the village, with traces of a theatre on the shore, fine sea walls, thick land walls, and ancient vaults inland said to have inscriptions (476-477)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "ship-timber",
+  "forms": [
+   "bois propre"
+  ],
+  "leaves": [
+   478
+  ],
+  "what": [
+   "Timber for the sultan's galleys, brought from the forests round Camarais on carts drawn by buffaloes or oxen and shipped to Constantinople (478)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "buffaloes",
+  "forms": [
+   "bufles"
+  ],
+  "leaves": [
+   478
+  ],
+  "what": [
+   "Draw the timber carts at Camarais, with oxen (478)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "freshwater-fish",
+  "forms": [
+   "poisson d'eau douce"
+  ],
+  "leaves": [
+   481
+  ],
+  "what": [
+   "Caught in the lagoon at Ponte piccolo and taken to Constantinople (481)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "binocle",
+  "forms": [
+   "binocle"
+  ],
+  "leaves": [
+   487
+  ],
+  "what": [
+   "A binocular telescope by Père Cherubin, mounted and enriched to a value of 200 louis d'or, given by Guilleragues to the Vizir (487)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "louis-d-or",
+  "forms": [
+   "loüis d'or"
+  ],
+  "leaves": [
+   487
+  ],
+  "what": [
+   "Coin: the binocle valued at 200 louis d'or (487)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "horses",
+  "forms": [
+   "cheuaux de main",
+   "cheuaux de Croatie",
+   "Caualle"
+  ],
+  "leaves": [
+   495,
+   500,
+   501,
+   504,
+   506,
+   508
+  ],
+  "what": [
+   "Led horses: nine at the Bairam (495), eight white ones of the Vizir (501), twenty-five richly harnessed before the sultan (504-505); the sultan's mare (506); eight Croatian coach horses (508)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "brocade",
+  "forms": [
+   "brocard"
+  ],
+  "leaves": [
+   496,
+   502,
+   503,
+   504,
+   505,
+   506,
+   508
+  ],
+  "what": [
+   "Brocade: robes of the Capigis and the sultan, housings of the leopards, camels and dogs, robes of the ichoglans (496, 502-508)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "diamonds",
+  "forms": [
+   "diamans",
+   "Diamans",
+   "diamant"
+  ],
+  "leaves": [
+   496,
+   497,
+   505,
+   506,
+   510
+  ],
+  "what": [
+   "Diamonds on the sultan's aigrettes, turban, robe, bridle and sabre (496-497, 505-506); the diamond of 94 carats on his finger, valued at 150,000 ecus, found this year in the ruins called the palace of Constantine (506); in the jewel for the Sultane Reine (510)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "pearls",
+  "forms": [
+   "perles"
+  ],
+  "leaves": [
+   497,
+   505,
+   506
+  ],
+  "what": [
+   "Pearls on the sultan's robe and housing and on the harness (497, 505-506)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "horse-tails",
+  "forms": [
+   "queües de cheual"
+  ],
+  "leaves": [
+   499,
+   504
+  ],
+  "what": [
+   "Horse-tail standards: two before the Mussahib's officers (499), four before the camels (504)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "satin-and-velvet",
+  "forms": [
+   "satin",
+   "velours"
+  ],
+  "leaves": [
+   500,
+   502,
+   504,
+   508
+  ],
+  "what": [
+   "Satin robes of ichoglans and footmen; red velvet for the grand vizier's footmen; satin cushions of the litter (500, 502, 504, 508)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "mother-of-pearl-ivory-ebony",
+  "forms": [
+   "nacre de perle",
+   "Ebene"
+  ],
+  "leaves": [
+   503
+  ],
+  "what": [
+   "Musket stocks inlaid with mother-of-pearl, ivory and ebony (503)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "birds-of-prey",
+  "forms": [
+   "oiseau de proie"
+  ],
+  "leaves": [
+   503
+  ],
+  "what": [
+   "Carried by the Dogangis, of several kinds, neatly dressed (503)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "leopards",
+  "forms": [
+   "Leopard"
+  ],
+  "leaves": [
+   503
+  ],
+  "what": [
+   "Four hunting leopards of a small kind said to be found in Poland, carried on horses' cruppers under brocade housings, used for hare and deer (503)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "hounds",
+  "forms": [
+   "leuriers",
+   "limiers",
+   "epagneux"
+  ],
+  "leaves": [
+   503,
+   504
+  ],
+  "what": [
+   "Greyhounds in housings, lime-hounds, and spaniels spotted white, black and an artificial red (503-504)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "camels",
+  "forms": [
+   "chameaux"
+  ],
+  "leaves": [
+   504
+  ],
+  "what": [
+   "Two camels in brocade, one with the chest of relics of Mahomet, the other with the Koran (504)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "relics-of-muhammad",
+  "forms": [
+   "reliques de Mahomet"
+  ],
+  "leaves": [
+   504
+  ],
+  "what": [
+   "Supposed relics, garments and shirts, in a chest on a camel (504)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "rubies",
+  "forms": [
+   "rubis"
+  ],
+  "leaves": [
+   505,
+   510
+  ],
+  "what": [
+   "On the harness of the led horses (505); in the jewel for the Sultane Reine (510)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "emeralds",
+  "forms": [
+   "emeraudes"
+  ],
+  "leaves": [
+   505,
+   510
+  ],
+  "what": [
+   "On the harness (505, divided 'eme- / raudes'); two large emeralds, one round and over an inch across but flawed ('iardinée'), one crescent-shaped, in the jewel for the Sultane Reine (510)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "sapphires",
+  "forms": [
+   "saphirs"
+  ],
+  "leaves": [
+   505
+  ],
+  "what": [
+   "On the harness of the led horses (505)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "furs",
+  "forms": [
+   "peaux noires et blanches"
+  ],
+  "leaves": [
+   505
+  ],
+  "what": [
+   "Very costly black and white skins of uncommon animals used as housings on some led horses (505)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "quicksilver",
+  "forms": [
+   "vif argent"
+  ],
+  "leaves": [
+   514
+  ],
+  "what": [
+   "Quicksilver in a glass tube carried up Mount Olympus, standing a finger and a half higher than at the sea shore, as the text has it (514). A later table entry on 519 reads 'Vsage[?] du Vif[?] argent .... pag. 30.'"
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "mineral-waters-of-bursa",
+  "forms": [
+   "eaux minerales"
+  ],
+  "leaves": [
+   514
+  ],
+  "what": [
+   "Observed by Dhermange (514)."
+  ]
+ }
+]

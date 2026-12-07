@@ -1,0 +1,20 @@
+{
+ "leaf": 12,
+ "kind": "journal",
+ "running_head": "10",
+ "entries": [
+  {
+   "continued": true,
+   "date_ms": "le Dimanche vingt quatrieme",
+   "date_iso": "1679-09-24",
+   "place_ms": "",
+   "margin": "24 oct\nou",
+   "text": "ce qu'il n'y enuoioit pas luy mesme, ~~estant~~ ^parce que le vent ~~[illegible]~~^\n^fauorable l'auoit obligé de continuer sa route.^\n~~obligé de profiter du temps qui l'inuitoit a~~\n~~continuer sa route~~. Nous trouuasmes le vent\nContraire des le lendemain, et nous ~~fusmes tre~~ ^courusmes^\n^~~treize[?]~~ six iours^ ~~iours a courir la mer~~ sans sçauoir presque ou\nnous allions. ~~Et ie ne dirai rien que de~~\n~~vray, quand i'auancerai que~~ la pluspart de\nnos Pilotes, ^même^ auoient perdu la Tramontane.\n~~Enfin nous nous reconnusmes~~ ^enfin^ le Dimanche\nvingt quatrieme au Matin ~~que~~ nous nous\ntrouuasmes deuant les Imbres ~~qui~~ ^C'^ est vne\npetite Isle deserte auec quelques rochers, a l'\nentrée du Golfe de Carthage, ~~ou pour parler~~\n^ou^ comme on parle aujourd'huy, du Golfe de\nTunis. Il ~~me semble que~~ ceste Isle et ces\nrochers, sont ^si je ne me trompe^ ce que Pline le Naturaliste\nappelle, _Ægimori_. Nous doublasmes ensuite\nLe Cap Bon qui regarde la Sicile, et qui est\nLe plus auancé de toute l'Afrique dans la\nMer Mediterranée. Les Anciens L'appelloient\n_Promontorium Mercurij_: Le Cap de Mercure.\nNous decouurismes le mesme iour, la Panta=\n=larie qui en est eloignée de soixante milles,",
+   "translation": "that he was not sending there himself, because the favourable wind had obliged him to continue his course. We found the wind against us from the very next day, and we ran for six days scarcely knowing where we were going. Most of our pilots had even lost their bearings.\n\nAt last on the morning of Sunday the twenty-fourth we found ourselves off the Imbres [Zembra]. It is a small deserted island with some rocks, at the entrance of the Gulf of Carthage, or, as people say today, the Gulf of Tunis. This island and these rocks are, if I am not mistaken, what Pline the Naturalist [Pliny the Elder] calls Ægimori [Aegimuri]. We then rounded Cap Bon, which faces Sicily and is the farthest point of all Africa into the Mediterranean Sea. The ancients called it Promontorium Mercurij, the Cape of Mercury. The same day we sighted the Pantalarie [Pantelleria], which lies sixty miles from it,",
+   "lat_ms": "",
+   "lon_ms": ""
+  }
+ ],
+ "uncertain": "Heavily revised opening. 'parce que le vent' is written in the top right corner with a struck word under it, continuing with 'fauorable l'auoit obligé de continuer sa route.' above the struck line; 'l'auoit' could be 'l'auoir'. A light stroke may run through part of 'trouuasmes' in line 4. The struck word above 'iours' at the start of line 6 is read as 'treize' with doubt; 'six iours' written above. 'même' (with circumflex), 'enfin', 'courusmes', 'six iours', 'C'' and 'si je ne me trompe' are small insertions, probably in a later hand. The margin note '24 oct' is in a later hand. The name 'Ægimori' is underlined; the first letter appears to be the Æ ligature.",
+ "summary": "After leaving Cagliari the ships meet contrary winds and wander six days with the pilots disoriented. On Sunday 24 October they reach the Imbres (Zembra) at the entrance of the Gulf of Tunis, which Galland identifies with Pliny's Aegimori, round Cap Bon (Promontorium Mercurii) and sight Pantelleria."
+}

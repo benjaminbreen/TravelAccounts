@@ -1,0 +1,18 @@
+{
+ "leaf": 456,
+ "kind": "journal",
+ "running_head": "241",
+ "entries": [
+  {
+   "continued": true,
+   "date_ms": "dimanche 15. du mois",
+   "date_iso": "1680-09-15",
+   "place_ms": "",
+   "margin": "15. oct.",
+   "text": "accompagnoit allerent aprés auec des\nfuzils. Mais ~~ils retournerent auec con~~\n~~fusion et~~ ^ils^ firent voir qu'ils n'estoient\npas grands chasseurs n'ayant pu tirer vn\ncoup sur elles quoy qu'elles leurs eussent\ndonné belle plusieurs fois.\nLe iour suiuant dimanche 15. du mois\nnous leuasmes l'ancre au leuer de la\nlune enuiron quatre heures auant le\niour, et costoiasmes la coste de la Troade\nà la rame parce qu'il faisoit vne grande\nbonnasse, et que le peu de vent qui venoit\nde terre par interualle n'estoit pas capa-\nble de nous faire surmonter le courant\nà la voile. Enfin, le iour estant venu\nnous eusmes vn vent qui nous laissa\napprocher assés prés de l'Isle de Tenedos.\nMais s'estant mis a la Tramontane et\nnous aiant esté impossible de ~~prendre~~ ^gagner^ le\nport et nous mettre sous la forteresse, nous\n^iettasmes l'ancre^ ~~allasmes moüiller~~ vis a vis de l'Isle pres de",
+   "translation": "was accompanying us went after them with guns. But they showed that they were no great hunters, not having managed to fire a shot at them although the goats had given them a good chance several times.\n\nThe next day, Sunday the 15th of the month, we weighed anchor at moonrise, about four hours before daybreak, and coasted along the shore of the Troade [Troad] by oar, because there was a great calm and the little wind that came off the land at intervals was not enough to let us overcome the current under sail. At last, when day had come, we had a wind that let us approach quite near the island of Tenedos [Bozcaada]. But as it had gone round to the Tramontane [north] and we found it impossible to reach the harbour and put ourselves under the fortress, we cast anchor opposite the island near"
+  }
+ ],
+ "uncertain": "Lines 2-3: 'ils retournerent auec confusion' is struck; a word written above (read as 'ils') replaces it; whether 'et' before 'firent' is also struck is not certain. Line 19: 'prendre' struck, 'gagner' above. Last line: 'allasmes moüiller' struck, 'iettasmes l'ancre' written above. The margin gives '15. oct.' as on the previous page; note that 15 October 1680 was a Tuesday, not a Sunday (Sunday 15 fits September 1680 or October 1679). date_iso left null: the text gives the day only ('dimanche 15. du mois') and the month stands only in the marginal note, which is in a smaller hand. Paraph at foot not transcribed.",
+ "summary": "The Turks from the other boat fail to shoot the wild goats. On Sunday the 15th they set off by oar before dawn along the coast of the Troad, reach the neighbourhood of Tenedos with a morning wind, but the north wind keeps them from the harbour and they anchor opposite the island."
+}

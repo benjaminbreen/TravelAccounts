@@ -1,0 +1,16 @@
+[
+ {
+  "first": "",
+  "second": "&",
+  "correct": "&",
+  "verdict": "second",
+  "note": "a small ampersand before \"separées\""
+ },
+ {
+  "first": "conside",
+  "second": "conside=",
+  "correct": "conside=",
+  "verdict": "second",
+  "note": "double stroke at the line end"
+ }
+]

@@ -1,0 +1,23 @@
+[
+  {
+    "first": "puants",
+    "second": "puant",
+    "correct": "puants",
+    "verdict": "first",
+    "note": "Final ts clear."
+  },
+  {
+    "first": "Re=",
+    "second": "Re",
+    "correct": "Re-",
+    "verdict": "neither",
+    "note": "Single stroke joined to the e, not double."
+  },
+  {
+    "first": "aussi",
+    "second": "",
+    "correct": "~~aussi~~",
+    "verdict": "second",
+    "note": "A horizontal stroke runs through aussi at the head of the line."
+  }
+]

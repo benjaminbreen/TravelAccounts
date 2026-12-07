@@ -1,0 +1,35 @@
+[
+ {
+  "first": "Eueque",
+  "second": "Eveque",
+  "correct": "Eveque",
+  "verdict": "second"
+ },
+ {
+  "first": "",
+  "second": "ou est",
+  "correct": "ou est",
+  "verdict": "second",
+  "note": "in the second line of the marginal addition only 'l'Eglise' is struck; 'ou est' stands"
+ },
+ {
+  "first": "Metropolit",
+  "second": "Metropoli",
+  "correct": "Metropolit",
+  "verdict": "first",
+  "note": "the t is written before the blotted final letter"
+ },
+ {
+  "first": "Iambe",
+  "second": "Jambe",
+  "correct": "Iambe",
+  "verdict": "first",
+  "note": "the capital has the same shape as that of 'Il' in the line above"
+ },
+ {
+  "first": "vne",
+  "second": "une",
+  "correct": "une",
+  "verdict": "second"
+ }
+]

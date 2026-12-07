@@ -1,0 +1,9 @@
+[
+ {
+  "first": "ci",
+  "second": "ci=",
+  "correct": "ci=",
+  "verdict": "second",
+  "note": "Double stroke at the line end."
+ }
+]

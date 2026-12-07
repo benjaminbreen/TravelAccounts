@@ -1,0 +1,23 @@
+[
+ {
+  "first": "Sphinxe",
+  "second": "Sphinx",
+  "correct": "Sphinx",
+  "verdict": "second",
+  "note": "the x is made of two curves with a tail; no further e"
+ },
+ {
+  "first": "Sphinxe",
+  "second": "Sphinx",
+  "correct": "Sphinx",
+  "verdict": "second",
+  "note": "as above"
+ },
+ {
+  "first": "mor=",
+  "second": "mor",
+  "correct": "mor=",
+  "verdict": "first",
+  "note": "a short double stroke (=) stands after the divided word at the line end"
+ }
+]

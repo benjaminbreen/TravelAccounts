@@ -1,0 +1,23 @@
+[
+  {
+    "first": "auoit",
+    "second": "avoit",
+    "correct": "avoit",
+    "verdict": "second",
+    "note": "Insertion in the smaller hand, with v."
+  },
+  {
+    "first": "auoir",
+    "second": "avoir",
+    "correct": "avoir",
+    "verdict": "second",
+    "note": "Insertion in the smaller hand, with v."
+  },
+  {
+    "first": "que nostre Capitaine deuoit",
+    "second": "",
+    "correct": "~~que nostre Capitaine deuoit~~",
+    "verdict": "second",
+    "note": "These words are under the same looping strokes as the rest of the line."
+  }
+]

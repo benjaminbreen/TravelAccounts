@@ -1,0 +1,15 @@
+[
+ {
+  "first": "sauuer",
+  "second": "sauver",
+  "correct": "sauver",
+  "verdict": "second",
+  "note": "later hand, pointed v"
+ },
+ {
+  "first": "une",
+  "second": "vne",
+  "correct": "vne",
+  "verdict": "second"
+ }
+]

@@ -1,0 +1,23 @@
+[
+ {
+  "first": "cette",
+  "second": "ceste",
+  "correct": "cette",
+  "verdict": "first",
+  "note": "double t"
+ },
+ {
+  "first": "et de",
+  "second": "et= =de",
+  "correct": "et= =de",
+  "verdict": "equivalent",
+  "note": "et= at the line end and =de ses Legumes in the left margin; a difference of how the marginal addition is joined"
+ },
+ {
+  "first": "ΓΑΥΛΙΤΩΝ",
+  "second": "ΓΑΥΛΙΤΩ Ν",
+  "correct": "ΓΑΥΛΙΤΩΝ",
+  "verdict": "first",
+  "note": "one word; the omega is written in a cursive form"
+ }
+]

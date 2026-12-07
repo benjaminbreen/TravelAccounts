@@ -1,0 +1,34 @@
+[
+ {
+  "first": "hyuers",
+  "second": "Hyvers",
+  "correct": "Hyuers",
+  "verdict": "neither",
+  "note": "capital H, u"
+ },
+ {
+  "first": "chauffer",
+  "second": "chaufer",
+  "correct": "chaufer",
+  "verdict": "second"
+ },
+ {
+  "first": "vne",
+  "second": "une",
+  "correct": "une",
+  "verdict": "second"
+ },
+ {
+  "first": "couuertes",
+  "second": "couvertes",
+  "correct": "couvertes",
+  "verdict": "second"
+ },
+ {
+  "first": "se chauffast",
+  "second": "",
+  "correct": "se chauffast",
+  "verdict": "first",
+  "note": "\"se chauffast\" is itself struck, inside the cancelled passage"
+ }
+]

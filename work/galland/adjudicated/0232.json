@@ -1,0 +1,16 @@
+[
+ {
+  "first": "mystes",
+  "second": "prestres",
+  "correct": "mystes",
+  "verdict": "first",
+  "note": "six letters, no descender at the start"
+ },
+ {
+  "first": "lors",
+  "second": "sur",
+  "correct": "lors",
+  "verdict": "first",
+  "note": "tall first letter"
+ }
+]

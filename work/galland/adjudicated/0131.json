@@ -1,0 +1,42 @@
+[
+ {
+  "first": "seiour",
+  "second": "sejour",
+  "correct": "sejour",
+  "verdict": "second"
+ },
+ {
+  "first": "à",
+  "second": "",
+  "correct": "",
+  "verdict": "second",
+  "note": "\"a\" struck, \"de\" above"
+ },
+ {
+  "first": "petites",
+  "second": "petits",
+  "correct": "petits",
+  "verdict": "second",
+  "note": "the rewritten word above the line"
+ },
+ {
+  "first": "persones",
+  "second": "personnes",
+  "correct": "personnes",
+  "verdict": "second"
+ },
+ {
+  "first": "fin",
+  "second": "",
+  "correct": "",
+  "verdict": "second",
+  "note": "\"enfin\" struck, the stroke heaviest on \"en\""
+ },
+ {
+  "first": "",
+  "second": "le",
+  "correct": "le[?]",
+  "verdict": "unreadable",
+  "note": "cannot tell whether the stroke begins before or after \"le\""
+ }
+]

@@ -1,0 +1,3020 @@
+[
+ {
+  "type": "person",
+  "key": "la-chambre",
+  "forms": [
+   "Monsieur",
+   "Au mesme"
+  ],
+  "leaves": [
+   87,
+   126,
+   130,
+   136,
+   165
+  ],
+  "what": "The abbé de La Chambre, to whom the second letter is addressed from Milo, 16 March 1680 (87). Galland says he writes only on his orders and that his correspondent has no taste for fictions (87-88); addressed again at 130 and 136 (and in struck passages at 126 and 165)."
+ },
+ {
+  "type": "person",
+  "key": "cureau-de-la-chambre-marin",
+  "forms": [
+   "Pere vn des plus fameux Medecins"
+  ],
+  "leaves": [
+   130
+  ],
+  "what": "The addressee's father, called one of the most famous physicians of the age; not named (130). Presumably Marin Cureau de La Chambre."
+ },
+ {
+  "type": "person",
+  "key": "guilleragues",
+  "forms": [
+   "Guilleragues",
+   "guillerague"
+  ],
+  "leaves": [
+   90,
+   91
+  ],
+  "what": "French ambassador at Constantinople; had newly appointed the Consul of Thessalonica with whom Galland travels (90, later-hand margin 91)."
+ },
+ {
+  "type": "person",
+  "key": "consul-of-thessalonica",
+  "forms": [
+   "Consul de Thessalonique",
+   "consul de Tessal",
+   "de Thessalonique etabli",
+   "auparauant Consul de"
+  ],
+  "leaves": [
+   90,
+   91,
+   106,
+   110,
+   112,
+   113
+  ],
+  "what": "Newly appointed French consul of Thessalonica, formerly consul of Candie, not named. Travels with Galland from Milo to the Argentiere and la Canée to settle affairs (90-92, 106); held at la Sude by a storm (112); falls ill and dies at la Canée, which ends the planned journey to Thessalonica (113). His son had acted as consul of Candie in his place (112); possibly one of the 'Messieurs Bonnets' of 123."
+ },
+ {
+  "type": "person",
+  "key": "consul-of-thessalonica-son",
+  "forms": [
+   "fils du Consul de Thessalonique"
+  ],
+  "leaves": [
+   110,
+   112
+  ],
+  "what": "Son of the Consul of Thessalonica; had exercised the consulate of Candie at la Canée until a new consul came six or seven months before. Galland lodges in his house on the port (112). A struck passage has the son or nephew coming to la Sude to meet his father (110)."
+ },
+ {
+  "type": "person",
+  "key": "bonnet",
+  "forms": [
+   "Bonnets"
+  ],
+  "leaves": [
+   123
+  ],
+  "what": "'Messieurs Bonnets', whom the Dizdar of la Canée helped to keep the French consulate, which they held with distinction (123). Probably the family of the Consul of Thessalonica and his son."
+ },
+ {
+  "type": "person",
+  "key": "french-consul-canea",
+  "forms": [
+   "Consul de France",
+   "nouueau qui estoit venu",
+   "vn Consul et des Marchands",
+   "m'a fait le Consul"
+  ],
+  "leaves": [
+   112,
+   116,
+   127,
+   150
+  ],
+  "what": "The new French consul at la Canée, arrived six or seven months earlier, not named. Galland delivers a packet of letters to him (112); he and the French merchants occupy the best houses on the port (116); he gives Galland a stone in the shape of a crab (150). His Capuchin chaplain is at 112."
+ },
+ {
+  "type": "person",
+  "key": "capuchin-chaplain-canea",
+  "forms": [
+   "Capucin Aumosnier"
+  ],
+  "leaves": [
+   112
+  ],
+  "what": "Capuchin father, almoner or chaplain of the French consul at la Canée; Galland enters the town with him and merchants coming back from a burial (112)."
+ },
+ {
+  "type": "person",
+  "key": "surgeon-canea",
+  "forms": [
+   "Chirurgien"
+  ],
+  "leaves": [
+   112
+  ],
+  "what": "A surgeon just buried at la Canée, whom Galland had known on his voyage to Jerusalem; not named (112)."
+ },
+ {
+  "type": "person",
+  "key": "pre-georgi",
+  "forms": [
+   "Prè Georgi",
+   "Pré-Georgi",
+   "Prestre Latin",
+   "pretre Latin"
+  ],
+  "leaves": [
+   94,
+   95,
+   105,
+   107
+  ],
+  "what": "Latin priest of the Argentiere under the Latin bishop of Milo. Shows Galland the silver mine and herborises with him (94-95); names the tragacanth 'Aliphonos' (105); said the All Saints mass in a struck reading (107)."
+ },
+ {
+  "type": "person",
+  "key": "sakellario-of-argentiere",
+  "forms": [
+   "Sakellario"
+  ],
+  "leaves": [
+   94,
+   95
+  ],
+  "what": "Greek priest of some distinction at the Argentiere holding the office of Sakellario, second after the Oeconomos; goes with Galland and Prè Georgi to the mine (94-95). Not named."
+ },
+ {
+  "type": "person",
+  "key": "oeconomos-of-argentiere",
+  "forms": [
+   "Oeconomos",
+   "Oeco",
+   "oeconome",
+   "Oeconome",
+   "Loeconome"
+  ],
+  "leaves": [
+   94,
+   95,
+   102
+  ],
+  "what": "The Oeconomos, vicar of the bishop at the Argentiere (94-95). He built a fairly large church and had to pay 600 écus to a commander of the Grand Seigneur's galleys for building without leave of the Porte (102-103)."
+ },
+ {
+  "type": "person",
+  "key": "genoese-miner-of-argentiere",
+  "forms": [
+   "Genois"
+  ],
+  "leaves": [
+   94,
+   98,
+   99
+  ],
+  "what": "A powerful Genoese who, having read of a silver mine in the Argentiere, came with galleys and worked it (94); a tower on a rock in the sea and a ruined castle on the heights are attributed to him (98, 99)."
+ },
+ {
+  "type": "person",
+  "key": "pliny",
+  "forms": [
+   "Pline"
+  ],
+  "leaves": [
+   96,
+   104,
+   163
+  ],
+  "what": "Pliny, Natural History: cited for Terra Cimolia (96), for lentisk oil in books 15 and 24 (104), and for the name Porphyris of Cerigo (163)."
+ },
+ {
+  "type": "person",
+  "key": "dioscorides",
+  "forms": [
+   "Dioscoride"
+  ],
+  "leaves": [
+   104
+  ],
+  "what": "Dioscorides, 'ouvrage des plantes' (De materia medica): cited for the virtues of lentisk oil (104)."
+ },
+ {
+  "type": "person",
+  "key": "belon-pierre",
+  "forms": [
+   "Belon"
+  ],
+  "leaves": [
+   151,
+   152
+  ],
+  "what": "Pierre Belon, Observations: cited for the thistle Ascolymbros, also called Glycirrhizam (151-152)."
+ },
+ {
+  "type": "person",
+  "key": "stephanus-of-byzantium",
+  "forms": [
+   "Stephanus"
+  ],
+  "leaves": [
+   163
+  ],
+  "what": "Stephanus (of Byzantium): cited for the names Porphyrussa and Cythera of Cerigo, the latter from Cytherus of Phoenicia (163)."
+ },
+ {
+  "type": "person",
+  "key": "cytherus",
+  "forms": [
+   "Cytherus"
+  ],
+  "leaves": [
+   163
+  ],
+  "what": "Cytherus of Phoenicia, who according to Stephanus gave his name to Cythera (163)."
+ },
+ {
+  "type": "person",
+  "key": "pausanias",
+  "forms": [
+   "Pausanias"
+  ],
+  "leaves": [
+   164,
+   165,
+   167
+  ],
+  "what": "Pausanias (Description of Greece), quoted in Latin translation on Cythera, the cape Platanistus and the forty stades to Onougnathos (164-165); used to compare the ancient and present town of Cerigo (167)."
+ },
+ {
+  "type": "person",
+  "key": "guillet-georges",
+  "forms": [
+   "Guillet",
+   "Ancienne et nouuelle",
+   "Critique"
+  ],
+  "leaves": [
+   164,
+   165,
+   166
+  ],
+  "what": "Georges Guillet, 'Athenes ancienne et nouvelle': blamed for taking the cape Platanistus for an island through misreading the Latin Pausanias; his 'Critique' also shows little Latin (164-165). Galland complains of the approval the book had in Paris (166)."
+ },
+ {
+  "type": "person",
+  "key": "spon-jacob",
+  "forms": [
+   "M[onsieu]r. Spon"
+  ],
+  "leaves": [
+   166
+  ],
+  "what": "Jacob Spon, who corrected the faults in Guillet's book (166)."
+ },
+ {
+  "type": "person",
+  "key": "heraclides",
+  "forms": [
+   "Heraclides"
+  ],
+  "leaves": [
+   168
+  ],
+  "what": "Heraclides, 'Traitté des Republiques' (the surviving excerpts): the people of Cythera lived on cooked cheese and figs, had honey and wine, and were hard-working and fond of money (168)."
+ },
+ {
+  "type": "person",
+  "key": "acacius-of-saint-sabas",
+  "forms": [
+   "Acacius"
+  ],
+  "leaves": [
+   134
+  ],
+  "what": "Acacius, abbot and monk of Saint Sabba in Palestine, author of a commentary on the Canon of André de Crete. Galland buys a manuscript of it at la Canée and believes it unprinted; it bears on the change of the bread and wine (134)."
+ },
+ {
+  "type": "person",
+  "key": "andrew-of-crete",
+  "forms": [
+   "André de Crete",
+   "André"
+  ],
+  "leaves": [
+   134,
+   135
+  ],
+  "what": "André de Crete, called Patriarch of Hierusalem, author of the Canon, a penitential prayer of 253 verses still sung in the Greek church (134-135)."
+ },
+ {
+  "type": "person",
+  "key": "cartanus-joannicius",
+  "forms": [
+   "Joannicius Cartanus"
+  ],
+  "leaves": [
+   135,
+   136,
+   137
+  ],
+  "what": "Caloyer of Corfou, author of a book in vulgar Greek printed at Venice in 1556 that claims to gather the Old and New Testament, held apocryphal by the Greek church. Galland lists chapters 166-172 on the childhood of Christ and will send the book to France (135-137)."
+ },
+ {
+  "type": "person",
+  "key": "jesus-christ",
+  "forms": [
+   "Jesus christ",
+   "Jesus Christ",
+   "Jesus"
+  ],
+  "leaves": [
+   100,
+   134,
+   135,
+   136
+  ],
+  "what": "In pictures in the houses of the Argentiere (100); the Eucharist in Acacius's commentary (134); childhood miracles in the chapter titles of Cartanus's book (135-136)."
+ },
+ {
+  "type": "person",
+  "key": "saint-joseph",
+  "forms": [
+   "S[ain]t. Joseph",
+   "Joseph"
+  ],
+  "leaves": [
+   136
+  ],
+  "what": "In the chapter titles of Cartanus's book: makes a bed for a neighbour and Jesus lengthens a board (136)."
+ },
+ {
+  "type": "person",
+  "key": "virgin-mary",
+  "forms": [
+   "S[ainte]. vierge",
+   "la Vierge"
+  ],
+  "leaves": [
+   100
+  ],
+  "what": "Pictures of the Virgin in the houses of the Argentiere (100)."
+ },
+ {
+  "type": "person",
+  "key": "saint-george",
+  "forms": [
+   "St george",
+   "St. George"
+  ],
+  "leaves": [
+   100
+  ],
+  "what": "Pictures of St George on horseback in the houses of the Argentiere (100)."
+ },
+ {
+  "type": "person",
+  "key": "seignelay",
+  "forms": [
+   "Seignelai"
+  ],
+  "leaves": [
+   107
+  ],
+  "what": "M. de Seignelai: news reaches Milo of his arrival at Marseille, where a galley was put to sea before him in ten hours (107)."
+ },
+ {
+  "type": "person",
+  "key": "grand-duke-of-tuscany",
+  "forms": [
+   "Grand Duc"
+  ],
+  "leaves": [
+   92
+  ],
+  "what": "A Christian privateer at Milo held a commission from the Grand Duke (92); reading marked doubtful."
+ },
+ {
+  "type": "person",
+  "key": "grand-seigneur",
+  "forms": [
+   "Grand Seigneur",
+   "G[rand]. S[eigneur].",
+   "Gr[and] Seigneur",
+   "grand seigneur",
+   "sa Hautesse"
+  ],
+  "leaves": [
+   102,
+   103,
+   117,
+   120,
+   121,
+   122,
+   145
+  ],
+  "what": "The Ottoman sultan: his galleys (102, 145); orders to a vizier come from him alone (117); the Janissaire Aga at the Porte (120); claims a sum from Venice for a ship wrecked at the Garbuges (121); the Beg of one of his galleys (122)."
+ },
+ {
+  "type": "person",
+  "key": "scheitan-pacha",
+  "forms": [
+   "Scheitan Pacha",
+   "Scheitan"
+  ],
+  "leaves": [
+   117
+  ],
+  "what": "The 'famous Scheitan Pacha', Pacha of Candie, recovering there from his war expenses; a Portuguese renegade who distinguished himself at the siege of Candie (117). The first text and the later rewrite differ on whether the renegade, vizier and sick man of 117-118 is Scheitan or the commander at la Canée; see pacha-of-canea."
+ },
+ {
+  "type": "person",
+  "key": "pacha-of-canea",
+  "forms": [
+   "le Pacha",
+   "du Pacha",
+   "Bacha",
+   "celuy qui y commande",
+   "Pacha"
+  ],
+  "leaves": [
+   114,
+   117,
+   118,
+   119,
+   124
+  ],
+  "what": "The Pacha commanding at la Canée, who lives in the castle (114) and as a vizier takes orders only from the Grand Seigneur (117). The man of about sixty, bedridden, who brought a physician from Constantinople and had a woman strangled and exposed for bewitching his limbs, her son being arrested with her (118-119), over the Cadi's refusal (124), is either he or Scheitan Pacha; the text is ambiguous."
+ },
+ {
+  "type": "person",
+  "key": "venier",
+  "forms": [
+   "Venier"
+  ],
+  "leaves": [
+   122
+  ],
+  "what": "General Venier, Venetian general at la Sude, who enrolled in the garrison eight slaves escaped from a galley at Chio by way of Tino; they were given back to the Beg at la Canée in December 1679 by the Major of la Sude (122)."
+ },
+ {
+  "type": "person",
+  "key": "bailo-of-venice",
+  "forms": [
+   "Bail de Venise"
+  ],
+  "leaves": [
+   122
+  ],
+  "what": "The Venetian bailo at Constantinople, pressed by the Beg of the galley, has the Proveditor of the Gulf ordered to return the eight slaves (122)."
+ },
+ {
+  "type": "person",
+  "key": "governor-of-la-sude",
+  "forms": [
+   "vn Gouuerneur",
+   "et le Gouuerneur"
+  ],
+  "leaves": [
+   110
+  ],
+  "what": "Venetian governor of la Sude, who shows Galland medals he collects for his patron at Venice, all Latin and common (110). The garrison also has a Proveditor and a General."
+ },
+ {
+  "type": "person",
+  "key": "dizdar-of-canea",
+  "forms": [
+   "Dizdar"
+  ],
+  "leaves": [
+   123
+  ],
+  "what": "The Dizdar, governor of the place at la Canée: an old man who speaks a mixture of Spanish and Italian, likes the French and served the Bonnets (123)."
+ },
+ {
+  "type": "person",
+  "key": "cadi-of-canea",
+  "forms": [
+   "Cadis"
+  ],
+  "leaves": [
+   123,
+   124
+  ],
+  "what": "The Cadi of la Canée has little authority; he refused to subscribe to the sentence on the woman accused of magic (123-124)."
+ },
+ {
+  "type": "person",
+  "key": "provveditore-of-cerigo",
+  "forms": [
+   "tout a fait du Prouediteur",
+   "le Prouéditeur",
+   "le Prouediteur le luy",
+   "Le Prouediteur fit"
+  ],
+  "leaves": [
+   168,
+   169,
+   170
+  ],
+  "what": "Venetian Proveditor of Cerigo. The islanders complain less of him than of the Chancellor and the Ragionat (168); he tries to get barley from the captain of the tartane against a promise of wheat (169-170)."
+ },
+ {
+  "type": "person",
+  "key": "french-consul-cerigo",
+  "forms": [
+   "le fils du Consul aiant",
+   "le fils du consul",
+   "Pere qui estoit venu"
+  ],
+  "leaves": [
+   169
+  ],
+  "what": "The consul of France at Cerigo, who comes for his due of one piastre, and his son, sent by the Proveditor to propose the exchange of barley for wheat (169). Not named."
+ },
+ {
+  "type": "person",
+  "key": "dalence",
+  "forms": [
+   "Dalencé"
+  ],
+  "leaves": [
+   148
+  ],
+  "what": "M. Dalencé, in whose cabinet at Paris Galland had seen unpetrified shells of the large sea urchin (148)."
+ },
+ {
+  "type": "person",
+  "key": "captain-of-the-tartane",
+  "forms": [
+   "capitaine de la Tartane",
+   "nostre Capitaine",
+   "notre Capitaine",
+   "notre capitaine",
+   "nostre Pilote"
+  ],
+  "leaves": [
+   152,
+   155,
+   159,
+   160,
+   169,
+   170
+  ],
+  "what": "Master of the French tartane on which Galland sails from la Canée; tells him how to make fire with ferula stalks (152); refuses the Proveditor's bargain at Cerigo (169-170). The pilot is mentioned at 155 and 160."
+ },
+ {
+  "type": "ship",
+  "key": "polacre-milo-1679",
+  "forms": [
+   "Polacre"
+  ],
+  "leaves": [
+   90,
+   91
+  ],
+  "what": "Unnamed polacre lying in a creek of the Isle bruslée, on which Galland and the Consul of Thessalonica embark for Candie in November 1679; in the struck first text she was afterwards bound for Ligourne (90-91). Sails from Apollonia 14 November and reaches la Sude next day (107-108)."
+ },
+ {
+  "type": "ship",
+  "key": "privateer-milo-1679",
+  "forms": [
+   "Armateur chrestien",
+   "armateur chretien"
+  ],
+  "leaves": [
+   92,
+   121
+  ],
+  "what": "Ship of a Christian privateer with a commission of the Grand Duke, lying by the Isle bruslée with a 'Londre ou fregate' taken from the Turks (92). The struck first text has instead a ship under a Marseille captain with wheat from Syria (92). Another Christian privateer drove a Turkish merchantman on to the Garbuges (121)."
+ },
+ {
+  "type": "ship",
+  "key": "tartane-canea-1680",
+  "forms": [
+   "tartane",
+   "Tartane"
+  ],
+  "leaves": [
+   137,
+   138,
+   140,
+   152,
+   155,
+   156,
+   157,
+   158,
+   159,
+   160,
+   161,
+   169
+  ],
+  "what": "Small French tartane loaded with grain (barley, 169) on which Galland leaves la Canée on 12 January 1680; five sailors; weather-bound at la Sude and Marotti for three weeks, then at the Cale de St Nicolas in Cerigo (137-143, 152, 155-161)."
+ },
+ {
+  "type": "ship",
+  "key": "vaisseau-du-roy",
+  "forms": [
+   "vaisseau du Roy"
+  ],
+  "leaves": [
+   162
+  ],
+  "what": "The King's ship under whose escort Galland had passed near Cerigo on the outward voyage (162)."
+ },
+ {
+  "type": "place",
+  "key": "milos",
+  "forms": [
+   "Milo",
+   "milo"
+  ],
+  "leaves": [
+   87,
+   90,
+   91,
+   92,
+   93,
+   94,
+   96,
+   105,
+   106,
+   107,
+   137,
+   155,
+   156,
+   157
+  ],
+  "what": "The second letter is dated here, 16 March 1680 (87). Galland stays until 8 November 1679 (90), crosses the plain past walled fields (91), returns from the Argentiere on 11 November and embarks again on the 14th (107); sails for it again from Candie in January-February 1680 (137, 155-157)."
+ },
+ {
+  "type": "place",
+  "key": "apollonia-milos",
+  "forms": [
+   "Apollonia"
+  ],
+  "leaves": [
+   90,
+   107
+  ],
+  "what": "Place six miles from the village of Milo, named from a chapel, the only building there, where the boat takes Galland off (90, written 'Apollo-nia' across a line end) and again on 14 November (107)."
+ },
+ {
+  "type": "place",
+  "key": "isle-bruslee",
+  "forms": [
+   "Isle bruslée"
+  ],
+  "leaves": [
+   90,
+   91
+  ],
+  "what": "The 'burnt island' off Milo, in a creek of which the polacre and the privateer lie (90 struck, 91)."
+ },
+ {
+  "type": "place",
+  "key": "kimolos",
+  "forms": [
+   "Argentiere",
+   "argentiere",
+   "Kimolo"
+  ],
+  "leaves": [
+   90,
+   91,
+   92,
+   93,
+   94,
+   96,
+   98,
+   104,
+   105,
+   106
+  ],
+  "what": "L'Argentiere, called Kimolo or Kimolos by the Greeks. Galland is held there three days by the wind; alarm over four sail (92-93); origin of the name from a silver mine (93-98); eighteen miles round with one walled village of over 250 families, houses, churches, crops, lentisk oil, plants and cheeses (98-106)."
+ },
+ {
+  "type": "place",
+  "key": "crete",
+  "forms": [
+   "Candie",
+   "Crete",
+   "candie"
+  ],
+  "leaves": [
+   90,
+   91,
+   103,
+   107,
+   108,
+   109,
+   110,
+   111,
+   112,
+   113,
+   117,
+   126,
+   127,
+   129,
+   130,
+   133,
+   134,
+   142,
+   144,
+   145,
+   151,
+   153,
+   154,
+   155,
+   164,
+   169
+  ],
+  "what": "The island (also the kingdom of Crete): Galland means to cross to it (90-91); the war of Candie (103, 109, 111, 144); Venetian rocks along its coast (110, 120-121); said to hold no more than ten thousand Turks (120); two climates, crops and trade (124-130); wine and honey (153-155). The same word is used for the town; see candia."
+ },
+ {
+  "type": "place",
+  "key": "candia",
+  "forms": [
+   "ville de Candie",
+   "Pacha de Candie",
+   "pacha de Candie",
+   "prise de Candie",
+   "parti de Candie",
+   "de Candie a la Canée"
+  ],
+  "leaves": [
+   113,
+   117,
+   127,
+   142,
+   145
+  ],
+  "what": "The town of Candie, which Galland wished to see but could not because of rain and snow (113); its Pacha and its siege (117); French trade at la Canée since its fall (127); ships coming from it (142); galleys passing between it and la Canée (145)."
+ },
+ {
+  "type": "place",
+  "key": "chania",
+  "forms": [
+   "Canée",
+   "canée",
+   "cannée",
+   "Canéa",
+   "Cydonia",
+   "τάχάνια"
+  ],
+  "leaves": [
+   91,
+   110,
+   111,
+   113,
+   114,
+   117,
+   118,
+   119,
+   120,
+   122,
+   124,
+   125,
+   126,
+   127,
+   131,
+   133,
+   137,
+   141,
+   142,
+   145,
+   150
+  ],
+  "what": "La Canée, on the site of ancient Cydonia, earlier Apollonia; Greek τάχάνια, Venetian Canéa (113-114). Galland arrives 17 November 1679 and leaves 12 January 1680 (111, 113, 137). Walls, port, houses, mosques, officers, garrison, plain, trade, a Turkish wedding, medals and manuscripts (114-137)."
+ },
+ {
+  "type": "place",
+  "key": "souda",
+  "forms": [
+   "Sude",
+   "Sudde"
+  ],
+  "leaves": [
+   108,
+   110,
+   111,
+   112,
+   120,
+   122,
+   125,
+   137,
+   140,
+   142,
+   143,
+   144,
+   149,
+   154,
+   172
+  ],
+  "what": "La Sude, a rock in a gulf of Candie with a Venetian fortress and garrison of four to five hundred (108-110); five miles to the head of the gulf (110-111). The tartane is held there more than three weeks in January 1680 (137-143); fossil shells in its rock and bastions (149)."
+ },
+ {
+  "type": "place",
+  "key": "cape-meleque",
+  "forms": [
+   "Meleque",
+   "Melecas"
+  ],
+  "leaves": [
+   137,
+   138,
+   140,
+   142,
+   144,
+   153
+  ],
+  "what": "Cap Meleque, called Melecas by the islanders, with Spada the most advanced cape of the island (137-138). Galland walks its coast from la Sude: Turkish battery, round basin, fossils, plants, thyme honey (140-153)."
+ },
+ {
+  "type": "place",
+  "key": "cape-spada",
+  "forms": [
+   "Spada"
+  ],
+  "leaves": [
+   138
+  ],
+  "what": "Cape opposite Cap Meleque to the west (138)."
+ },
+ {
+  "type": "place",
+  "key": "marotti",
+  "forms": [
+   "Marotti"
+  ],
+  "leaves": [
+   140,
+   142,
+   145
+  ],
+  "what": "Anchorage a mile from the fortress of la Sude, named from a rock; usual anchorage of the Grand Seigneur's galleys (140, 142, 145). Reading marked doubtful (or Marossi)."
+ },
+ {
+  "type": "place",
+  "key": "cisternes",
+  "forms": [
+   "Cisternais",
+   "Cister=nais",
+   "Cisternes"
+  ],
+  "leaves": [
+   144,
+   153,
+   154
+  ],
+  "what": "Village on the height of Cap Meleque, named from its rock-cut cisterns (the name called a corruption of the Italian); about thirty families, a monastery ruined by the Venetians, good honey and wine (144, 153-154)."
+ },
+ {
+  "type": "place",
+  "key": "spinalonga",
+  "forms": [
+   "Spina longa"
+  ],
+  "leaves": [
+   110,
+   120
+  ],
+  "what": "Venetian fortress on a rock off Candie (110, 120)."
+ },
+ {
+  "type": "place",
+  "key": "gramvousa",
+  "forms": [
+   "Garbuges"
+  ],
+  "leaves": [
+   110,
+   120,
+   121
+  ],
+  "what": "Les Garbuges, Venetian fortress on rocks off Candie (110, 120); a Turkish merchantman chased by a Christian privateer was wrecked in its port and Venice is still paying for it (121). Reading doubtful at 110."
+ },
+ {
+  "type": "place",
+  "key": "kythera",
+  "forms": [
+   "Cerigo",
+   "Cythera",
+   "Cythere",
+   "Porphyris",
+   "russa",
+   "Kirigos",
+   "κήριγος"
+  ],
+  "leaves": [
+   110,
+   156,
+   162,
+   163,
+   164,
+   165,
+   167
+  ],
+  "what": "Cerigo, Venetian island at the entrance of the Archipelago (110). The tartane shelters at the Cale de St Nicolas in February 1680 (156-162). Ancient names Porphyrussa, Porphyris, Cythera; Greek κήριγος (163); sixty miles round (164); history, temple of Venus, port Scandea (167-168); seven to eight thousand inhabitants ill-used by Venetian officers (168-170); plants, fossils, rock-cut tombs (170-174)."
+ },
+ {
+  "type": "place",
+  "key": "cale-de-saint-nicolas",
+  "forms": [
+   "S[ain]t. Nicolas"
+  ],
+  "leaves": [
+   156,
+   158,
+   160,
+   161,
+   170,
+   172
+  ],
+  "what": "Cale and chapel of St Nicolas on the east of Cerigo, where the tartane anchors twice (156, 158, 160-161); the coast described (170, 172)."
+ },
+ {
+  "type": "place",
+  "key": "cape-malea",
+  "forms": [
+   "Cap Saint Ange",
+   "cap S[ain]t. Ange"
+  ],
+  "leaves": [
+   156,
+   158
+  ],
+  "what": "Cap Saint Ange, forming with Cerigo the channel into the Archipelago (156, 158)."
+ },
+ {
+  "type": "place",
+  "key": "platanistus",
+  "forms": [
+   "Platanistus",
+   "tanistus",
+   "Platanistuntem"
+  ],
+  "leaves": [
+   164,
+   165
+  ],
+  "what": "Northern cape of Cerigo in Pausanias, forty stades from Onougnathos; Guillet took it for an island (164-165)."
+ },
+ {
+  "type": "place",
+  "key": "onougnathos",
+  "forms": [
+   "Onougnathos",
+   "machoire d'Asne",
+   "Asini"
+  ],
+  "leaves": [
+   164,
+   165
+  ],
+  "what": "Nearest cape of the Peloponnese to Cerigo, 'ass's jaw', about five miles off (164-165)."
+ },
+ {
+  "type": "place",
+  "key": "antikythera",
+  "forms": [
+   "Cerigote"
+  ],
+  "leaves": [
+   164
+  ],
+  "what": "La Cerigote, forming with Cerigo and Candie the great channel used by large ships (164)."
+ },
+ {
+  "type": "place",
+  "key": "boeae",
+  "forms": [
+   "Boeas",
+   "Boée"
+  ],
+  "leaves": [
+   165
+  ],
+  "what": "Town opposite Cythera in the passage of Pausanias (165)."
+ },
+ {
+  "type": "place",
+  "key": "scandea",
+  "forms": [
+   "Scandea"
+  ],
+  "leaves": [
+   168
+  ],
+  "what": "Ancient port of the town of Cythera (168)."
+ },
+ {
+  "type": "place",
+  "key": "peloponnese",
+  "forms": [
+   "Peloponnese"
+  ],
+  "leaves": [
+   164
+  ],
+  "what": "Its nearest cape to Cerigo (164)."
+ },
+ {
+  "type": "place",
+  "key": "phoenicia",
+  "forms": [
+   "Phenicie"
+  ],
+  "leaves": [
+   163
+  ],
+  "what": "Home of Cytherus (163)."
+ },
+ {
+  "type": "place",
+  "key": "tinos",
+  "forms": [
+   "Tino"
+  ],
+  "leaves": [
+   110,
+   122
+  ],
+  "what": "Venetian island in the middle of the Archipelago (110); eight escaped slaves landed there (122)."
+ },
+ {
+  "type": "place",
+  "key": "archipelago",
+  "forms": [
+   "Archipel"
+  ],
+  "leaves": [
+   93,
+   110,
+   159,
+   160,
+   162
+  ],
+  "what": "Greeks of the Archipelago call the Argentiere Kimolo (93); Cerigo at its entrance, Tino in the middle (110); ships entering it past Cerigo (159-160, 162)."
+ },
+ {
+  "type": "place",
+  "key": "thessaloniki",
+  "forms": [
+   "Thessalonique"
+  ],
+  "leaves": [
+   90,
+   91,
+   106,
+   110,
+   112,
+   113
+  ],
+  "what": "Seat of the new French consulate; Galland was to go there with the consul (90, 91, 113)."
+ },
+ {
+  "type": "place",
+  "key": "livorno",
+  "forms": [
+   "Ligourne"
+  ],
+  "leaves": [
+   90
+  ],
+  "what": "Destination of the polacre in the struck first text (90)."
+ },
+ {
+  "type": "place",
+  "key": "tripoli",
+  "forms": [
+   "Tripoli"
+  ],
+  "leaves": [
+   92,
+   93,
+   142
+  ],
+  "what": "Ships of Tripoli feared at the Argentiere (92-93); a Tripoli ship loaded with wheat leaves Candie (142)."
+ },
+ {
+  "type": "place",
+  "key": "marseille",
+  "forms": [
+   "Marseille"
+  ],
+  "leaves": [
+   92,
+   107
+  ],
+  "what": "Arrival of Seignelai there (107); a Marseille captain in the struck text (92)."
+ },
+ {
+  "type": "place",
+  "key": "syria",
+  "forms": [
+   "Syrie"
+  ],
+  "leaves": [
+   92
+  ],
+  "what": "Wheat loaded on the coast of Syria, in the struck text (92)."
+ },
+ {
+  "type": "place",
+  "key": "provence",
+  "forms": [
+   "Prouence"
+  ],
+  "leaves": [
+   93,
+   106,
+   129,
+   130
+  ],
+  "what": "Two barques of Provence at Milo (93); cheeses called Brousses there (106); Epithymum seen on a mountain near the Sainte Baume (129-130)."
+ },
+ {
+  "type": "place",
+  "key": "sainte-baume",
+  "forms": [
+   "Baume"
+  ],
+  "leaves": [
+   130
+  ],
+  "what": "Mountain in Provence near which Galland had seen Epithymum (129-130)."
+ },
+ {
+  "type": "place",
+  "key": "france",
+  "forms": [
+   "France",
+   "france"
+  ],
+  "leaves": [
+   92,
+   107,
+   116,
+   128,
+   129,
+   136,
+   141,
+   143,
+   169
+  ],
+  "what": "News and ships from France (107, 141, 143); oil and wheat sent there (128-129); Cartanus's book to be sent (136)."
+ },
+ {
+  "type": "place",
+  "key": "paris",
+  "forms": [
+   "Paris",
+   "paris",
+   "Sorbonne",
+   "Place Roiale",
+   "Abbaye de sainte Geneuiefue"
+  ],
+  "leaves": [
+   99,
+   106,
+   109,
+   148,
+   149,
+   155,
+   166,
+   171
+  ],
+  "what": "Comparisons: the place de Sorbonne (99, struck), cheeses (106, struck), the Place Royale (109), cabinets of Sainte-Geneviève and M. Dalencé (148-149), the Paris pint (155), taste in books (166), oysters (171)."
+ },
+ {
+  "type": "place",
+  "key": "venice",
+  "forms": [
+   "Venise"
+  ],
+  "leaves": [
+   110,
+   122,
+   135,
+   144
+  ],
+  "what": "Patron of the governor of la Sude (110); the Bail (122); Cartanus's book printed there 1556 (135); its galleys (144)."
+ },
+ {
+  "type": "place",
+  "key": "constantinople",
+  "forms": [
+   "Constantinople",
+   "tinople"
+  ],
+  "leaves": [
+   116,
+   118,
+   122
+  ],
+  "what": "Its mosques (116); a physician fetched from there (118); the Venetian Bail (122)."
+ },
+ {
+  "type": "place",
+  "key": "ottoman-porte",
+  "forms": [
+   "La Porte",
+   "a la Porte aupres"
+  ],
+  "leaves": [
+   103,
+   120
+  ],
+  "what": "The Porte: church built without its leave (103); the true Janissaire Aga resides there (120)."
+ },
+ {
+  "type": "place",
+  "key": "turkey",
+  "forms": [
+   "places fortes de Turquie",
+   "Empire Ottoman",
+   "Empire des Turcs"
+  ],
+  "leaves": [
+   111,
+   119,
+   168
+  ],
+  "what": "Gates of all strongholds in Turkey shut during Friday prayer (111); Ottoman Empire (119); people of Cerigo flee into the Turkish empire (168)."
+ },
+ {
+  "type": "place",
+  "key": "jerusalem",
+  "forms": [
+   "Hierusalem"
+  ],
+  "leaves": [
+   112,
+   134
+  ],
+  "what": "Galland's earlier voyage to Jerusalem (112); patriarchate ascribed to André de Crete (134)."
+ },
+ {
+  "type": "place",
+  "key": "mar-saba",
+  "forms": [
+   "Saint Sabba"
+  ],
+  "leaves": [
+   134
+  ],
+  "what": "Monastery in Palestine of which Acacius was abbot (134)."
+ },
+ {
+  "type": "place",
+  "key": "palestine",
+  "forms": [
+   "Palestine"
+  ],
+  "leaves": [
+   134
+  ],
+  "what": "134, with Saint Sabba."
+ },
+ {
+  "type": "place",
+  "key": "malta",
+  "forms": [
+   "Malte"
+  ],
+  "leaves": [
+   121,
+   129,
+   141
+  ],
+  "what": "Galleys of Malta kept from Candie by the Venetians (121); wheat sent there (129); a French ship from Malta (141)."
+ },
+ {
+  "type": "place",
+  "key": "chios",
+  "forms": [
+   "Chio"
+  ],
+  "leaves": [
+   122
+  ],
+  "what": "Eight slaves escaped from a galley in the port of Chio (122)."
+ },
+ {
+  "type": "place",
+  "key": "cairo",
+  "forms": [
+   "Caire"
+  ],
+  "leaves": [
+   120
+  ],
+  "what": "The Janissaire Aga of the militia of Cairo (120)."
+ },
+ {
+  "type": "place",
+  "key": "kissamos",
+  "forms": [
+   "Kissamo"
+  ],
+  "leaves": [
+   125
+  ],
+  "what": "The plain of la Canée stretches west towards it (125)."
+ },
+ {
+  "type": "place",
+  "key": "sfakia",
+  "forms": [
+   "Sphachie"
+  ],
+  "leaves": [
+   129
+  ],
+  "what": "La Sphachie, on the south coast, source of the best cheese (129)."
+ },
+ {
+  "type": "place",
+  "key": "knossos",
+  "forms": [
+   "Gnossus"
+  ],
+  "leaves": [
+   114,
+   133
+  ],
+  "what": "Ancient city of Crete (114); its medals seen (133)."
+ },
+ {
+  "type": "place",
+  "key": "gortyn",
+  "forms": [
+   "Gortyn"
+  ],
+  "leaves": [
+   114
+  ],
+  "what": "Ancient city of Crete (114)."
+ },
+ {
+  "type": "place",
+  "key": "verou",
+  "forms": [
+   "Verou",
+   "Varous"
+  ],
+  "leaves": [
+   117
+  ],
+  "what": "Small village a musket shot west of la Canée where the Greek shopkeepers sleep; the French call it le Verou, from Varous (117)."
+ },
+ {
+  "type": "place",
+  "key": "corfu",
+  "forms": [
+   "Corfou"
+  ],
+  "leaves": [
+   136
+  ],
+  "what": "Home of the caloyer Joannicius Cartanus (136)."
+ },
+ {
+  "type": "place",
+  "key": "messina",
+  "forms": [
+   "Messine"
+  ],
+  "leaves": [
+   149
+  ],
+  "what": "One or two sea-urchin shells seen there (148-149)."
+ },
+ {
+  "type": "place",
+  "key": "zakynthos",
+  "forms": [
+   "Zante"
+  ],
+  "leaves": [
+   157
+  ],
+  "what": "A storm suffered near Zante on the outward voyage, used for comparison (157)."
+ },
+ {
+  "type": "place",
+  "key": "narbonne",
+  "forms": [
+   "Narbonne"
+  ],
+  "leaves": [
+   153
+  ],
+  "what": "Its honey, compared with that of the Cisternes (153)."
+ },
+ {
+  "type": "place",
+  "key": "la-ciotat",
+  "forms": [
+   "de la Ci"
+  ],
+  "leaves": [
+   155
+  ],
+  "what": "Wine of la Ciotat (written Ciota corrected to Ciouta), surpassed by a muscat of Candie (155)."
+ },
+ {
+  "type": "place",
+  "key": "saint-laurent",
+  "forms": [
+   "Saint Laurent"
+  ],
+  "leaves": [
+   155
+  ],
+  "what": "Wine of Saint Laurent, compared with the muscat of Candie (155)."
+ },
+ {
+  "type": "place",
+  "key": "mediterranean",
+  "forms": [
+   "Mediterranée"
+  ],
+  "leaves": [
+   163
+  ],
+  "what": "Phoenicians reached all its islands (163)."
+ },
+ {
+  "type": "place",
+  "key": "england",
+  "forms": [
+   "Angleterre",
+   "anglois"
+  ],
+  "leaves": [
+   162
+  ],
+  "what": "A ship entering the Archipelago is taken for English (162)."
+ },
+ {
+  "type": "place",
+  "key": "athens",
+  "forms": [
+   "Athenes"
+  ],
+  "leaves": [
+   164
+  ],
+  "what": "In the title of Guillet's book (164)."
+ },
+ {
+  "type": "people",
+  "key": "turks",
+  "forms": [
+   "Turcs",
+   "Turc"
+  ],
+  "leaves": [
+   92,
+   96,
+   109,
+   110,
+   111,
+   112,
+   115,
+   116,
+   117,
+   120,
+   121,
+   123,
+   124,
+   128,
+   131,
+   132,
+   144,
+   154,
+   168
+  ],
+  "what": "Prizes taken from them (92); galleys, garrison and officers in Candie; Friday prayer and closed gates (111-112); took la Canée (116-117); a Turkish wedding (131-133); Venetian deference to them (121-123)."
+ },
+ {
+  "type": "people",
+  "key": "greeks",
+  "forms": [
+   "Grecs",
+   "grecs",
+   "Grecque",
+   "Grecques"
+  ],
+  "leaves": [
+   93,
+   95,
+   105,
+   107,
+   113,
+   116,
+   117,
+   122,
+   124,
+   128,
+   133,
+   135,
+   136,
+   151,
+   152,
+   163
+  ],
+  "what": "Islanders of the Archipelago and Candie: names of places and plants in modern Greek (93, 95, 105, 113, 151-152, 163); one church left to them at la Canée (116); the Greek church and its books (134-136)."
+ },
+ {
+  "type": "people",
+  "key": "venetians",
+  "forms": [
+   "Venitiens",
+   "Venitien",
+   "venitien",
+   "nitiens"
+  ],
+  "leaves": [
+   93,
+   108,
+   110,
+   111,
+   113,
+   114,
+   116,
+   120,
+   121,
+   123,
+   133,
+   154,
+   168
+  ],
+  "what": "Hold la Sude, Spina longa, the Garbuges, Cerigo and Tino (108-110, 120); their compliance towards the Turks (121-123); stripped the monasteries of manuscripts (133); ruined the monastery at the Cisternes (154); misrule in Cerigo (168)."
+ },
+ {
+  "type": "people",
+  "key": "french",
+  "forms": [
+   "François",
+   "francois",
+   "Françoise",
+   "Françoises"
+  ],
+  "leaves": [
+   93,
+   111,
+   112,
+   116,
+   123,
+   137,
+   141
+  ],
+  "what": "French merchants and consul at la Canée (112, 116, 127-128); French killed near la Canée in the war (111); French vessels at la Sude (137, 141, 143)."
+ },
+ {
+  "type": "people",
+  "key": "italians",
+  "forms": [
+   "Italiens"
+  ],
+  "leaves": [
+   93
+  ],
+  "what": "With the French, the only ones to call Kimolo l'Argentiere (93)."
+ },
+ {
+  "type": "people",
+  "key": "genoese",
+  "forms": [
+   "Genois"
+  ],
+  "leaves": [
+   94,
+   98,
+   99
+  ],
+  "what": "See genoese-miner-of-argentiere (94, 98, 99)."
+ },
+ {
+  "type": "people",
+  "key": "franks",
+  "forms": [
+   "Francs"
+  ],
+  "leaves": [
+   122
+  ],
+  "what": "The 'Francs' of la Canée witness the return of the slaves (122)."
+ },
+ {
+  "type": "people",
+  "key": "latins",
+  "forms": [
+   "tins qui demeurent"
+  ],
+  "leaves": [
+   94
+  ],
+  "what": "A few Latins live at the Argentiere, served by the Latin priest (94, struck text)."
+ },
+ {
+  "type": "people",
+  "key": "jews",
+  "forms": [
+   "Juifs"
+  ],
+  "leaves": [
+   124,
+   133
+  ],
+  "what": "Among the inhabitants of la Canée (124); two Jews hold medals collected for Venetians (133)."
+ },
+ {
+  "type": "people",
+  "key": "armenians",
+  "forms": [
+   "Armeniens"
+  ],
+  "leaves": [
+   124
+  ],
+  "what": "Among the inhabitants of la Canée (124)."
+ },
+ {
+  "type": "people",
+  "key": "portuguese",
+  "forms": [
+   "Portugais",
+   "portugais"
+  ],
+  "leaves": [
+   117
+  ],
+  "what": "The Pacha is a Portuguese renegade (117)."
+ },
+ {
+  "type": "people",
+  "key": "provencals",
+  "forms": [
+   "prouençaux"
+  ],
+  "leaves": [
+   151
+  ],
+  "what": "Call the sow-thistle 'coste conighiere' (151)."
+ },
+ {
+  "type": "people",
+  "key": "ottomans",
+  "forms": [
+   "Ottomans"
+  ],
+  "leaves": [
+   113
+  ],
+  "what": "Their power long balanced against the Venetians at Candie (113)."
+ },
+ {
+  "type": "people",
+  "key": "romans",
+  "forms": [
+   "Romains"
+  ],
+  "leaves": [
+   146
+  ],
+  "what": "Their amphitheatres, surpassed by the natural basin near la Sude (146)."
+ },
+ {
+  "type": "people",
+  "key": "phoenicians",
+  "forms": [
+   "Pheniciens"
+  ],
+  "leaves": [
+   163
+  ],
+  "what": "First navigators, likely settlers of the islands (163)."
+ },
+ {
+  "type": "people",
+  "key": "lacedaemonians",
+  "forms": [
+   "Lacedemoniens",
+   "Lacedé="
+  ],
+  "leaves": [
+   167
+  ],
+  "what": "Cerigo almost always subject to them (167)."
+ },
+ {
+  "type": "people",
+  "key": "athenians",
+  "forms": [
+   "Atheniens",
+   "atheniens"
+  ],
+  "leaves": [
+   167
+  ],
+  "what": "Took Cerigo when they gained the upper hand (167)."
+ },
+ {
+  "type": "people",
+  "key": "janissaries",
+  "forms": [
+   "Janissaires"
+  ],
+  "leaves": [
+   119,
+   120
+  ],
+  "what": "Garrison of la Canée under a chief; a reinforcement arrives by galley (119-120)."
+ },
+ {
+  "type": "word",
+  "key": "sakellario",
+  "forms": [
+   "Sakellario",
+   "Σάκελλον",
+   "Σακελλάριος",
+   "Sacellum"
+  ],
+  "leaves": [
+   94,
+   95
+  ],
+  "what": "Greek church dignity, second after the Oeconomos; takes two shares of the fees. Derived by Galland from Latin Sacellum, modern Greek Σάκελλον, Σακελλάριος (94-95)."
+ },
+ {
+  "type": "word",
+  "key": "oeconomos",
+  "forms": [
+   "Oeconomos",
+   "Oeconome",
+   "oeconome",
+   "Loeconome",
+   "Oeco"
+  ],
+  "leaves": [
+   94,
+   95,
+   102
+  ],
+  "what": "The Oeconomos, 'comme le Vicaire de l'Evesque' (94-95, 102)."
+ },
+ {
+  "type": "word",
+  "key": "papas",
+  "forms": [
+   "Papas"
+  ],
+  "leaves": [
+   94,
+   95,
+   106
+  ],
+  "what": "Greek priest (94, 95); a man cannot become Papas because he has no children by his wife (106)."
+ },
+ {
+  "type": "word",
+  "key": "caloyer",
+  "forms": [
+   "Caloier",
+   "Caloiers"
+  ],
+  "leaves": [
+   133,
+   136
+  ],
+  "what": "Greek monk (133 struck, 136)."
+ },
+ {
+  "type": "word",
+  "key": "pre",
+  "forms": [
+   "Prè",
+   "Pretè",
+   "Frà",
+   "Frate"
+  ],
+  "leaves": [
+   95
+  ],
+  "what": "Italian: 'Prè' short for 'Pretè' as 'Frà' for 'Frate' (95)."
+ },
+ {
+  "type": "word",
+  "key": "cazal",
+  "forms": [
+   "Cazal"
+  ],
+  "leaves": [
+   90
+  ],
+  "what": "Struck and replaced by 'village' (90); Italian casale."
+ },
+ {
+  "type": "word",
+  "key": "calanque",
+  "forms": [
+   "Calanque",
+   "calanque"
+  ],
+  "leaves": [
+   90,
+   91
+  ],
+  "what": "Provençal: a small creek (90 struck, 91)."
+ },
+ {
+  "type": "word",
+  "key": "londre",
+  "forms": [
+   "Londre"
+  ],
+  "leaves": [
+   92
+  ],
+  "what": "'vne Londre ou fregate' taken from the Turks (92); a Levantine galley-type vessel."
+ },
+ {
+  "type": "word",
+  "key": "caraboa",
+  "forms": [
+   "Caraboa",
+   "caraboa"
+  ],
+  "leaves": [
+   96,
+   97
+  ],
+  "what": "Turkish name of the yellow vitriolic earth of the Argentiere, 'couleur noire', used to blacken leather; cleans red clay off the hands (96-97)."
+ },
+ {
+  "type": "word",
+  "key": "kechri",
+  "forms": [
+   "kechri"
+  ],
+  "leaves": [
+   103
+  ],
+  "what": "Name of the 'bled de Turquie' grown at the Argentiere (103)."
+ },
+ {
+  "type": "word",
+  "key": "brousses",
+  "forms": [
+   "Brousses"
+  ],
+  "leaves": [
+   105,
+   106
+  ],
+  "what": "Provençal name of soft fresh cheeses (105-106)."
+ },
+ {
+  "type": "word",
+  "key": "misitra",
+  "forms": [
+   "Misitrais",
+   "Mousitrais",
+   "Misitra"
+  ],
+  "leaves": [
+   106,
+   168
+  ],
+  "what": "Vulgar Greek name of the fresh cheeses called Brousses in Provence (106); perhaps the cooked cheese of Heraclides (168)."
+ },
+ {
+  "type": "word",
+  "key": "aliphonos",
+  "forms": [
+   "Aliphonos"
+  ],
+  "leaves": [
+   105
+  ],
+  "what": "Modern Greek name given by Pré-Georgi for a kind of tragacanth (105)."
+ },
+ {
+  "type": "word",
+  "key": "tachania",
+  "forms": [
+   "τάχάνια",
+   "Canéa"
+  ],
+  "leaves": [
+   114
+  ],
+  "what": "Modern Greek name of la Canée, a neuter plural, whence Venetian Canéa (114)."
+ },
+ {
+  "type": "word",
+  "key": "varous",
+  "forms": [
+   "Varous",
+   "Verou"
+  ],
+  "leaves": [
+   117
+  ],
+  "what": "'vn fauxbourg en langue Turque', corrupted by the French to le Verou (117). Reading marked doubtful."
+ },
+ {
+  "type": "word",
+  "key": "vizir",
+  "forms": [
+   "vizir",
+   "visir"
+  ],
+  "leaves": [
+   117
+  ],
+  "what": "Rank that frees a pacha from all orders but the Grand Seigneur's (117)."
+ },
+ {
+  "type": "word",
+  "key": "pacha",
+  "forms": [
+   "Pacha",
+   "Bacha",
+   "pacha"
+  ],
+  "leaves": [
+   114,
+   117,
+   118,
+   119,
+   124
+  ],
+  "what": "Ottoman governor (114, 117-119, 124)."
+ },
+ {
+  "type": "word",
+  "key": "girite",
+  "forms": [
+   "Girite"
+  ],
+  "leaves": [
+   119
+  ],
+  "what": "'ieu de la Girite, ou de la Canne': horsemen throwing canes at one another, played near la Canée (119)."
+ },
+ {
+  "type": "word",
+  "key": "janissaire-aga",
+  "forms": [
+   "Janissaire Aga",
+   "Janissaire"
+  ],
+  "leaves": [
+   119,
+   120
+  ],
+  "what": "Title given improperly to the chief of the janissaries at la Canée; the only true ones are at the Porte and at Cairo (119-120)."
+ },
+ {
+  "type": "word",
+  "key": "aga",
+  "forms": [
+   "vn Aga"
+  ],
+  "leaves": [
+   124
+  ],
+  "what": "An Aga commands the small fort at the harbour mouth of la Canée (124)."
+ },
+ {
+  "type": "word",
+  "key": "sorbagi",
+  "forms": [
+   "Sorbagio"
+  ],
+  "leaves": [
+   120
+  ],
+  "what": "Captains of the janissaries on guard at the gate (120). Reading marked doubtful."
+ },
+ {
+  "type": "word",
+  "key": "gebegi",
+  "forms": [
+   "Gebegis"
+  ],
+  "leaves": [
+   124
+  ],
+  "what": "Those employed in the artillery and munitions (first written 'viures') (124)."
+ },
+ {
+  "type": "word",
+  "key": "beg",
+  "forms": [
+   "Beg"
+  ],
+  "leaves": [
+   122
+  ],
+  "what": "The Beg of a galley of the Grand Seigneur, who reclaims his eight slaves (122)."
+ },
+ {
+  "type": "word",
+  "key": "dizdar",
+  "forms": [
+   "Dizdar"
+  ],
+  "leaves": [
+   123
+  ],
+  "what": "'proprement le Gouuerneur de la Place' (123)."
+ },
+ {
+  "type": "word",
+  "key": "cadi",
+  "forms": [
+   "Cadis"
+  ],
+  "leaves": [
+   123
+  ],
+  "what": "Judge (123)."
+ },
+ {
+  "type": "word",
+  "key": "provveditore",
+  "forms": [
+   "Prouediteur",
+   "Prouéditeur",
+   "provediteur",
+   "uediteur",
+   "Prouediteur du"
+  ],
+  "leaves": [
+   110,
+   122,
+   168,
+   169,
+   170
+  ],
+  "what": "Venetian Proveditor: at la Sude (110), of Tino (122), 'du Golfe' (122), of Cerigo (168-170)."
+ },
+ {
+  "type": "word",
+  "key": "bailo",
+  "forms": [
+   "Bail"
+  ],
+  "leaves": [
+   122
+  ],
+  "what": "The Venetian 'Bail' at Constantinople (122)."
+ },
+ {
+  "type": "word",
+  "key": "ragionat",
+  "forms": [
+   "Ragionat"
+  ],
+  "leaves": [
+   168
+  ],
+  "what": "Venetian accounting officer at Cerigo who, with the Chancellor, ruins the islanders by exactions (168)."
+ },
+ {
+  "type": "word",
+  "key": "imam",
+  "forms": [
+   "Imam"
+  ],
+  "leaves": [
+   132
+  ],
+  "what": "Walks before the bride in the Turkish wedding (132)."
+ },
+ {
+  "type": "word",
+  "key": "amin",
+  "forms": [
+   "Amin"
+  ],
+  "leaves": [
+   132
+  ],
+  "what": "Cried by a troop of children in answer to the prayers at the wedding (132)."
+ },
+ {
+  "type": "word",
+  "key": "sofa",
+  "forms": [
+   "Sofa"
+  ],
+  "leaves": [
+   131
+  ],
+  "what": "Cushions and carpets for the Sofa among the bride's goods (131)."
+ },
+ {
+  "type": "word",
+  "key": "galatsides",
+  "forms": [
+   "Gala=",
+   "tsides"
+  ],
+  "leaves": [
+   151
+  ],
+  "what": "Greek name of a sow-thistle eaten as salad, from its milk ('Gala=tsides' across a line end) (151)."
+ },
+ {
+  "type": "word",
+  "key": "coste-conighiere",
+  "forms": [
+   "coste conighiere"
+  ],
+  "leaves": [
+   151
+  ],
+  "what": "Provençal name of the same sow-thistle, because rabbits eat it (151)."
+ },
+ {
+  "type": "word",
+  "key": "ascolymbros",
+  "forms": [
+   "Ascolymbros"
+  ],
+  "leaves": [
+   151
+  ],
+  "what": "Greek name of a thistle eaten boiled with oil and vinegar (151)."
+ },
+ {
+  "type": "word",
+  "key": "glycirrhizam",
+  "forms": [
+   "Glycirrhizam"
+  ],
+  "leaves": [
+   152
+  ],
+  "what": "Other name of Ascolymbros according to Belon, from its sweet root (152)."
+ },
+ {
+  "type": "word",
+  "key": "skeletoura",
+  "forms": [
+   "Σκελετουρα"
+  ],
+  "leaves": [
+   152
+  ],
+  "what": "Peasants' name for the squill, whose corrosive root heals the sores of asses (152)."
+ },
+ {
+  "type": "word",
+  "key": "arthikia",
+  "forms": [
+   "ἀρθήκια",
+   "νάρθηξ"
+  ],
+  "leaves": [
+   152
+  ],
+  "what": "Modern Greek name of the ferula, corrupted from νάρθηξ (152)."
+ },
+ {
+  "type": "word",
+  "key": "thymos",
+  "forms": [
+   "Thymos"
+  ],
+  "leaves": [
+   153
+  ],
+  "what": "Peasants' name of thyme (153)."
+ },
+ {
+  "type": "word",
+  "key": "kirigos",
+  "forms": [
+   "κήριγος",
+   "Kirigos"
+  ],
+  "leaves": [
+   163
+  ],
+  "what": "Greek pronunciation of Cerigo; Galland does not know its origin (163)."
+ },
+ {
+  "type": "word",
+  "key": "onougnathos",
+  "forms": [
+   "Onougnathos"
+  ],
+  "leaves": [
+   164
+  ],
+  "what": "'machoire d'Asne' (164)."
+ },
+ {
+  "type": "word",
+  "key": "pyritae",
+  "forms": [
+   "Pyritæ"
+  ],
+  "leaves": [
+   97
+  ],
+  "what": "Ancient name of marcasites, because they strike fire (97)."
+ },
+ {
+  "type": "word",
+  "key": "epi",
+  "forms": [
+   "Epithymbra",
+   "Surthym"
+  ],
+  "leaves": [
+   130
+  ],
+  "what": "Epithymum 'comme qui diroit Surthym'; Epithymbra for savory with the same filaments; the prefix Epi (130)."
+ },
+ {
+  "type": "word",
+  "key": "piastre",
+  "forms": [
+   "piastre"
+  ],
+  "leaves": [
+   169
+  ],
+  "what": "The consul's due of one piastre at Cerigo (169)."
+ },
+ {
+  "type": "goods",
+  "key": "wheat",
+  "forms": [
+   "bled"
+  ],
+  "leaves": [
+   91,
+   92,
+   103,
+   128,
+   142,
+   169
+  ],
+  "what": "Grown at Milo (91) and the Argentiere (103); bought in Candie by French merchants and sent to Malta and France (128-129); cargo of a Tripoli ship (142); promised by the Proveditor of Cerigo (169). Also a struck cargo from Syria (92)."
+ },
+ {
+  "type": "goods",
+  "key": "barley",
+  "forms": [
+   "l'orge"
+  ],
+  "leaves": [
+   91,
+   103,
+   169,
+   170
+  ],
+  "what": "Grown at Milo (91) and the Argentiere (103); cargo of the tartane, coveted by the Proveditor of Cerigo (169-170)."
+ },
+ {
+  "type": "goods",
+  "key": "maize",
+  "forms": [
+   "bled de Turquie",
+   "kechri"
+  ],
+  "leaves": [
+   103
+  ],
+  "what": "'bled de Turquie qu'on appelle kechri', grown at the Argentiere (103)."
+ },
+ {
+  "type": "goods",
+  "key": "sesame",
+  "forms": [
+   "Sesame"
+  ],
+  "leaves": [
+   103
+  ],
+  "what": "Grown at the Argentiere; seed put on bread and cakes in the struck text (103)."
+ },
+ {
+  "type": "goods",
+  "key": "oleander",
+  "forms": [
+   "lauriers"
+  ],
+  "leaves": [
+   91
+  ],
+  "what": "Rose-laurels along the roads of Milo (91)."
+ },
+ {
+  "type": "goods",
+  "key": "saffron",
+  "forms": [
+   "Saffran"
+  ],
+  "leaves": [
+   91,
+   105
+  ],
+  "what": "Saffron flowers on the hills of Milo (91) and the Argentiere (105)."
+ },
+ {
+  "type": "goods",
+  "key": "cyclamen",
+  "forms": [
+   "Cyclamine",
+   "cyclamen",
+   "cyclam"
+  ],
+  "leaves": [
+   91,
+   105,
+   171
+  ],
+  "what": "Flowering in the rocks at Milo (91) and the Argentiere (105); in leaf at Cerigo (171)."
+ },
+ {
+  "type": "goods",
+  "key": "narcissus",
+  "forms": [
+   "Narcisse"
+  ],
+  "leaves": [
+   105
+  ],
+  "what": "A small single narcissus at the Argentiere (105)."
+ },
+ {
+  "type": "goods",
+  "key": "terra-cimolia",
+  "forms": [
+   "terre Cimolienne",
+   "Terra Cimolia"
+  ],
+  "leaves": [
+   96
+  ],
+  "what": "Pliny's Cimolian earth, recalled by the yellow vitriolic earth of the Argentiere; Galland cannot say it is the same (96)."
+ },
+ {
+  "type": "goods",
+  "key": "caraboa-earth",
+  "forms": [
+   "Caraboa",
+   "caraboa",
+   "terre iaune"
+  ],
+  "leaves": [
+   96,
+   97
+  ],
+  "what": "Yellow earth, vitriolic to the taste, used to blacken leather (96); takes red clay off the hands (97)."
+ },
+ {
+  "type": "goods",
+  "key": "fullers-earth",
+  "forms": [
+   "semblable a celle de Milo"
+  ],
+  "leaves": [
+   96,
+   97
+  ],
+  "what": "Earth like that of Milo used by the women of the Argentiere to wash linen in sea water and to clean the hair (96-97)."
+ },
+ {
+  "type": "goods",
+  "key": "red-earth",
+  "forms": [
+   "terre Rouge",
+   "terre rouge"
+  ],
+  "leaves": [
+   97
+  ],
+  "what": "A vein of sticky red earth at the Argentiere (97)."
+ },
+ {
+  "type": "goods",
+  "key": "silver-ore",
+  "forms": [
+   "mine d'argent",
+   "Mine d'Argent",
+   "terre noire"
+  ],
+  "leaves": [
+   94,
+   96,
+   97,
+   98,
+   99
+  ],
+  "what": "The silver mine of the Argentiere on the south-east shore; Galland takes pieces of a heavy black ore; abandoned for cost and want of wood (94-98)."
+ },
+ {
+  "type": "goods",
+  "key": "marcasite",
+  "forms": [
+   "Marcassites",
+   "Pyritæ"
+  ],
+  "leaves": [
+   97
+  ],
+  "what": "Fine marcasites gathered in the sea at the Argentiere; the ancients' Pyritæ (97)."
+ },
+ {
+  "type": "goods",
+  "key": "antiquities-of-kimolos",
+  "forms": [
+   "vestiges d'anciens",
+   "petits vases de",
+   "des tombeaux, et des"
+  ],
+  "leaves": [
+   99
+  ],
+  "what": "On the west and north-west of the Argentiere: remains of buildings, tombs, rock-cut sepulchres; Galland buys small clay vases painted black and red with two handles and festoons (99)."
+ },
+ {
+  "type": "goods",
+  "key": "olive-oil",
+  "forms": [
+   "l'huile",
+   "huile d'oliue",
+   "Oliuiers",
+   "oliuiers"
+  ],
+  "leaves": [
+   103,
+   104,
+   125,
+   127,
+   128
+  ],
+  "what": "The Argentiere lost its olives in the war of Candie (103). Chief trade of la Canée: a full crop every second year; prices now too high to ship to France (125, 127-128)."
+ },
+ {
+  "type": "goods",
+  "key": "lentisk",
+  "forms": [
+   "Lentisque"
+  ],
+  "leaves": [
+   103,
+   104,
+   152
+  ],
+  "what": "Lentisk grows in bushes at the Argentiere; its seed feeds women, children, hens and pigs and gives an oil for eating, burning and medicine (stomach, indigestion; Pliny, Dioscorides), sold at twice the price of olive oil; how it is pressed (103-104). Also on Cap Meleque (152)."
+ },
+ {
+  "type": "goods",
+  "key": "wine",
+  "forms": [
+   "et du vin suffisamment",
+   "achepter du vin",
+   "vin muscat",
+   "maluoisie",
+   "au vin de"
+  ],
+  "leaves": [
+   103,
+   154,
+   155,
+   168,
+   169,
+   170
+  ],
+  "what": "Enough at the Argentiere (103); good lighter wine at the Cisternes, no more malmsey made in Candie, an excellent muscat at forty sols the barrel (154-155); ancient Cythera (168); dear at Cerigo (169-170)."
+ },
+ {
+  "type": "goods",
+  "key": "figs",
+  "forms": [
+   "figuiers",
+   "figues"
+  ],
+  "leaves": [
+   103,
+   168
+  ],
+  "what": "Fig trees at the Argentiere (103); figs of ancient Cythera (168)."
+ },
+ {
+  "type": "goods",
+  "key": "palm",
+  "forms": [
+   "Palmier"
+  ],
+  "leaves": [
+   103
+  ],
+  "what": "Grows at the Argentiere (103)."
+ },
+ {
+  "type": "goods",
+  "key": "cheese",
+  "forms": [
+   "fromage"
+  ],
+  "leaves": [
+   105,
+   106,
+   128,
+   129,
+   168
+  ],
+  "what": "Fresh cheeses of the Argentiere, better than those of Milo (105-106); goat cheese of Candie in rounds of ten to twenty pounds, the best from la Sphachie (128-129); cooked cheese of Cythera (168)."
+ },
+ {
+  "type": "goods",
+  "key": "alectryolophos",
+  "forms": [
+   "Alectryolophos",
+   "Crista galli"
+  ],
+  "leaves": [
+   105
+  ],
+  "what": "Plant seen at the Argentiere (105)."
+ },
+ {
+  "type": "goods",
+  "key": "tragacanth",
+  "forms": [
+   "Tragacanthe",
+   "Tragacantha"
+  ],
+  "leaves": [
+   105,
+   171
+  ],
+  "what": "A kind at the Argentiere called Aliphonos (105); two kinds at Cerigo (171)."
+ },
+ {
+  "type": "goods",
+  "key": "medals",
+  "forms": [
+   "Medailles",
+   "médailles",
+   "dailles"
+  ],
+  "leaves": [
+   110,
+   133
+  ],
+  "what": "Latin, common medals shown by the governor of la Sude (110); at la Canée only medals of Gnossus, Cydonia and other Cretan towns in the hands of two Jews (133)."
+ },
+ {
+  "type": "goods",
+  "key": "greek-manuscripts",
+  "forms": [
+   "Manuscrit"
+  ],
+  "leaves": [
+   133,
+   135
+  ],
+  "what": "The Venetians long ago stripped the monasteries; Galland buys the commentary of Acacius (133-135)."
+ },
+ {
+  "type": "goods",
+  "key": "quince",
+  "forms": [
+   "mala Cydonia",
+   "les coins"
+  ],
+  "leaves": [
+   125
+  ],
+  "what": "Quince trees in the gardens of la Canée; Latin 'mala Cydonia' from the place (125)."
+ },
+ {
+  "type": "goods",
+  "key": "orange",
+  "forms": [
+   "orangers",
+   "oranges"
+  ],
+  "leaves": [
+   125,
+   127
+  ],
+  "what": "Gardens of la Canée (125); traded to the islands and mainland (127)."
+ },
+ {
+  "type": "goods",
+  "key": "lemon",
+  "forms": [
+   "citronniers",
+   "limoniers",
+   "Limons"
+  ],
+  "leaves": [
+   125,
+   127
+  ],
+  "what": "Gardens of la Canée (125); traded (127)."
+ },
+ {
+  "type": "goods",
+  "key": "pomegranate",
+  "forms": [
+   "Grenadiers"
+  ],
+  "leaves": [
+   125
+  ],
+  "what": "Gardens of la Canée (125)."
+ },
+ {
+  "type": "goods",
+  "key": "chestnut",
+  "forms": [
+   "chastaignes,"
+  ],
+  "leaves": [
+   127
+  ],
+  "what": "Abundant in Candie with oranges (127)."
+ },
+ {
+  "type": "goods",
+  "key": "walnut",
+  "forms": [
+   "de noix"
+  ],
+  "leaves": [
+   127
+  ],
+  "what": "Abundant in Candie with lemons (127)."
+ },
+ {
+  "type": "goods",
+  "key": "silk",
+  "forms": [
+   "de la soie"
+  ],
+  "leaves": [
+   128
+  ],
+  "what": "Bought by French merchants at la Canée (128)."
+ },
+ {
+  "type": "goods",
+  "key": "wax",
+  "forms": [
+   "de la cire",
+   "Cire"
+  ],
+  "leaves": [
+   104,
+   128
+  ],
+  "what": "Bought at la Canée (128); mixed with lentisk oil in Pliny (104)."
+ },
+ {
+  "type": "goods",
+  "key": "honey",
+  "forms": [
+   "miel"
+  ],
+  "leaves": [
+   153,
+   154,
+   168
+  ],
+  "what": "Thyme honey of the Cisternes and Cap Meleque, the best of Candie, equal to that of Narbonne (153-154); ancient Cythera (168)."
+ },
+ {
+  "type": "goods",
+  "key": "dittany",
+  "forms": [
+   "dictame"
+  ],
+  "leaves": [
+   129
+  ],
+  "what": "The famous dittany, peculiar to Candie, sent to Christendom; grows far in the mountains and Galland did not see it (129)."
+ },
+ {
+  "type": "goods",
+  "key": "epithymum",
+  "forms": [
+   "Epithymum",
+   "Epithy-"
+  ],
+  "leaves": [
+   129,
+   130
+  ],
+  "what": "Plant traded from Candie, also seen in Provence; a kind of thyme with filaments, 'Surthym' (129-130)."
+ },
+ {
+  "type": "goods",
+  "key": "epithymbra",
+  "forms": [
+   "Epithymbra",
+   "Sarriette"
+  ],
+  "leaves": [
+   130
+  ],
+  "what": "Savory with the same filaments (130)."
+ },
+ {
+  "type": "goods",
+  "key": "thyme",
+  "forms": [
+   "Thym"
+  ],
+  "leaves": [
+   130,
+   153,
+   171
+  ],
+  "what": "Commonest plant of Cap Meleque, burnt to heat ovens; makes the honey good (153); at Cerigo (171). See epithymum (130)."
+ },
+ {
+  "type": "goods",
+  "key": "sow-thistle",
+  "forms": [
+   "laiterons"
+  ],
+  "leaves": [
+   151
+  ],
+  "what": "Kind of sow-thistle eaten as salad, Greek Galatsides, Provençal coste conighiere (151)."
+ },
+ {
+  "type": "goods",
+  "key": "chicory",
+  "forms": [
+   "chicorée"
+  ],
+  "leaves": [
+   151,
+   171
+  ],
+  "what": "Wild chicory, and a spiny chicory near the sea (151); spiny wild chicory at Cerigo (171)."
+ },
+ {
+  "type": "goods",
+  "key": "burnet",
+  "forms": [
+   "Pimp"
+  ],
+  "leaves": [
+   151
+  ],
+  "what": "Burnet ('Pimpinelle' corrected to 'Pimprenelle') added to salads (151)."
+ },
+ {
+  "type": "goods",
+  "key": "golden-thistle",
+  "forms": [
+   "Ascolymbros",
+   "chardon"
+  ],
+  "leaves": [
+   151,
+   152
+  ],
+  "what": "Thistle eaten boiled; root eaten raw; Belon (151-152)."
+ },
+ {
+  "type": "goods",
+  "key": "carob",
+  "forms": [
+   "Caroubiers"
+  ],
+  "leaves": [
+   152
+  ],
+  "what": "Bushes on Cap Meleque (152)."
+ },
+ {
+  "type": "goods",
+  "key": "anagyris",
+  "forms": [
+   "Anagyris foetida"
+  ],
+  "leaves": [
+   152
+  ],
+  "what": "Bushes on Cap Meleque (152)."
+ },
+ {
+  "type": "goods",
+  "key": "squill",
+  "forms": [
+   "Squille"
+  ],
+  "leaves": [
+   152,
+   171
+  ],
+  "what": "Everywhere on Cap Meleque; root used on the sores of asses (152); at Cerigo (171)."
+ },
+ {
+  "type": "goods",
+  "key": "ferula",
+  "forms": [
+   "ferule"
+  ],
+  "leaves": [
+   152,
+   153
+  ],
+  "what": "Just sprouting; fire made by rubbing two dry peeled stalks (152-153)."
+ },
+ {
+  "type": "goods",
+  "key": "sage",
+  "forms": [
+   "grande sauge"
+  ],
+  "leaves": [
+   171
+  ],
+  "what": "At Cerigo (171)."
+ },
+ {
+  "type": "goods",
+  "key": "mandrake",
+  "forms": [
+   "Mandragore"
+  ],
+  "leaves": [
+   171
+  ],
+  "what": "In flower at Cerigo (171)."
+ },
+ {
+  "type": "goods",
+  "key": "aspalathus",
+  "forms": [
+   "Aspalathus"
+  ],
+  "leaves": [
+   171
+  ],
+  "what": "At Cerigo (171)."
+ },
+ {
+  "type": "goods",
+  "key": "hyacinth",
+  "forms": [
+   "hyacinthe"
+  ],
+  "leaves": [
+   171
+  ],
+  "what": "A kind in flower at Cerigo (171)."
+ },
+ {
+  "type": "goods",
+  "key": "spiny-broom",
+  "forms": [
+   "Genest épineux"
+  ],
+  "leaves": [
+   171
+  ],
+  "what": "At Cerigo (171)."
+ },
+ {
+  "type": "goods",
+  "key": "fossil-shells",
+  "forms": [
+   "coquilles marines",
+   "coquillages petrifiés",
+   "coquillages"
+  ],
+  "leaves": [
+   147,
+   148,
+   149,
+   150,
+   171,
+   172
+  ],
+  "what": "Petrified sea shells in the rocks of Cap Meleque up to the summit, and in the rock and bastions of la Sude (147-149); Galland holds they were bred in the sea (149); at Cerigo large oysters, scallops and urchins in a grey gravelly rock (171-172)."
+ },
+ {
+  "type": "goods",
+  "key": "sea-urchin",
+  "forms": [
+   "Vrsins",
+   "vrsins"
+  ],
+  "leaves": [
+   148,
+   149,
+   172
+  ],
+  "what": "Fossil shells of a kind of urchin no longer found in that sea; two living kinds fished at la Sude; unpetrified shells seen only in Paris cabinets and at Messina (148-149); other large fossil urchins or 'chastaignes de Mer' at Cerigo (172)."
+ },
+ {
+  "type": "goods",
+  "key": "petrified-crab",
+  "forms": [
+   "Cancre"
+  ],
+  "leaves": [
+   150,
+   151
+  ],
+  "what": "Stone in the exact form of a crab, given by the French consul at la Canée and said to be found in Candie; Galland judges it an internal cast (150-151)."
+ },
+ {
+  "type": "goods",
+  "key": "oyster",
+  "forms": [
+   "huistres"
+  ],
+  "leaves": [
+   171,
+   172
+  ],
+  "what": "Fossil oyster shells of extraordinary size at Cerigo; a living kind with one red spiny shell fished there (171-172)."
+ },
+ {
+  "type": "goods",
+  "key": "scallop",
+  "forms": [
+   "quilles de S[ain]t. Jacques"
+  ],
+  "leaves": [
+   172
+  ],
+  "what": "Large fossil scallop shells at Cerigo (172)."
+ },
+ {
+  "type": "goods",
+  "key": "purple",
+  "forms": [
+   "pourpre"
+  ],
+  "leaves": [
+   163
+  ],
+  "what": "The purple dye from shells fished on the shores of Cerigo, whence Porphyris (163)."
+ },
+ {
+  "type": "goods",
+  "key": "temple-of-venus-cythera",
+  "forms": [
+   "temple de Venus",
+   "Venus"
+  ],
+  "leaves": [
+   167
+  ],
+  "what": "Ancient temple of Venus 'la Celeste' in the town of Cythera, where the goddess was shown armed (167)."
+ },
+ {
+  "type": "goods",
+  "key": "rock-tombs-of-kythera",
+  "forms": [
+   "caueaux"
+  ],
+  "leaves": [
+   172,
+   173
+  ],
+  "what": "Near the ruined castle by the Cale de St Nicolas: rock worked with the chisel and a cliff cut into low wide vaults with troughs for bodies, some overturned by earthquakes (172-173)."
+ },
+ {
+  "type": "goods",
+  "key": "slaves",
+  "forms": [
+   "Esclaues",
+   "esclaues"
+  ],
+  "leaves": [
+   93,
+   122,
+   123
+  ],
+  "what": "Fear of being made slaves by Tripoli ships (93); eight slaves escaped from Chio and returned by the Venetians (122-123)."
+ }
+]

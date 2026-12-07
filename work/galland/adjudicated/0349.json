@@ -1,0 +1,37 @@
+[
+  {
+    "first": "Frangs",
+    "second": "Francs",
+    "correct": "Frangs",
+    "verdict": "first",
+    "note": "g with a descender."
+  },
+  {
+    "first": "Φωκαῖς",
+    "second": "Φωκᾶις",
+    "correct": "Φωκαῖς",
+    "verdict": "equivalent",
+    "note": "The circumflex lies across α and ι; the image does not favour either placement."
+  },
+  {
+    "first": "aujour=",
+    "second": "aujour",
+    "correct": "aujour",
+    "verdict": "second",
+    "note": "Single thin line-filling stroke, not a hyphen."
+  },
+  {
+    "first": "sortie",
+    "second": "suitte",
+    "correct": "suitte",
+    "verdict": "second",
+    "note": "Long s, then a crossbar over two stems (tt)."
+  },
+  {
+    "first": "",
+    "second": "pour",
+    "correct": "pour",
+    "verdict": "second",
+    "note": "Written small above the line before sa."
+  }
+]

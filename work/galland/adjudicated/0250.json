@@ -1,0 +1,35 @@
+[
+ {
+  "first": "dixe",
+  "second": "dix",
+  "correct": "dixe",
+  "verdict": "first"
+ },
+ {
+  "first": "chacun",
+  "second": "chascun",
+  "correct": "chascun",
+  "verdict": "second"
+ },
+ {
+  "first": "Caique",
+  "second": "Caïque",
+  "correct": "Caïque",
+  "verdict": "second",
+  "note": "Two dots run together over the i in this occurrence (du Caïque); Caiques in line 3 has one."
+ },
+ {
+  "first": "a la",
+  "second": "en",
+  "correct": "~~a~~ ^en^",
+  "verdict": "second",
+  "note": "a is struck and en written above it."
+ },
+ {
+  "first": "cou=",
+  "second": "cou",
+  "correct": "cou",
+  "verdict": "second",
+  "note": "The long stroke after cou is a line filler, set apart from the word."
+ }
+]

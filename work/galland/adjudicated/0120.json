@@ -1,0 +1,37 @@
+[
+ {
+  "first": "reuenu",
+  "second": "premier",
+  "correct": "du reuenu[?]",
+  "verdict": "unreadable",
+  "note": "tiny interlinear insertion, smudged; a dot near the end favours \"premier\" but the letters cannot be settled"
+ },
+ {
+  "first": "Sorbagio",
+  "second": "Sorbagis",
+  "correct": "Sorbagio[?]",
+  "verdict": "unreadable",
+  "note": "final letter a closed round form, o or s; not decidable"
+ },
+ {
+  "first": "",
+  "second": "La garnison de la Canée",
+  "correct": "La garnison de la Canée",
+  "verdict": "second",
+  "note": "marginal insertion replacing struck \"Cette garnison\""
+ },
+ {
+  "first": "en arriua",
+  "second": "y arriva",
+  "correct": "y arriva",
+  "verdict": "second",
+  "note": "after \"il\" a struck word, then \"y arriva\" with v"
+ },
+ {
+  "first": "seiour",
+  "second": "sejour",
+  "correct": "sejour",
+  "verdict": "second",
+  "note": "j with descender"
+ }
+]

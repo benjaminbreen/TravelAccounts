@@ -1,0 +1,22 @@
+{
+  "leaf": 326,
+  "kind": "journal",
+  "running_head": "111",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "",
+      "date_iso": null,
+      "place_ms": "",
+      "margin": "",
+      "text": "Grecs, ie veux rapporter icy tout ce\nqui peut seruir a ~~les desabuser. qu~~ ^prouuer le contraire^\nil ~~y en ait~~.\nIls comprennent generalement sous\nce nom tous les Grecs ~~qui sont~~ respandus\ndans la Sicile et dans la Calabre\nqui obeissent a l'Espagne, ceux qui\nsont suiets des Venitiens, et ceux des\nvilles maritimes de la Mer Mediterranée\net des Isles ou les Latins abordent pour\nfaire leur negoce. Ils adioustent qu'il\nne peut y auoir de veritables Grecs\nque ceux qui ne sont point suiets aux\nLatins, et qui sont dans des lieux\nsi eloignés, que les Latins ne puissent\nauoir aucune frequentation auec\neux. Il semble mesme qu'ils veu\nlent que les Grecs de Constantinople\nne soient point de veritables Grecs,\nquoyque Constantinople soit le siege\nou reside leur Patriarche, c'est a dire",
+      "translation": "Greeks, I wish to set down here everything that can serve to prove the contrary.\n\nUnder this name they generally include all the Greeks scattered through Sicily and Calabria, who obey Spain; those who are subjects of the Venetians; and those of the maritime towns of the Mediterranean Sea and of the islands where the Latins put in to trade. They add that there can be no true Greeks except those who are not subject to the Latins and who live in places so remote that the Latins can have no dealings with them. It even seems that they would have it that the Greeks of Constantinople are not true Greeks, although Constantinople is the seat where their Patriarch resides, that is to say",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "Lines 2-3 are revised: 'les desabuser. qu' and 'y en ait' are struck, with 'prouuer le contraire' written above; 'il' at the start of line 3 does not appear struck, though it is left without sense by the revision. The struck reading 'desabuser' is fairly clear; the struck 'qu' is doubtful. 'qui sont' before 'respandus' struck.",
+  "summary": "Galland sets out the Protestant claim that 'Latinised Greeks' include those of Sicily, Calabria, Venetian territories and Mediterranean ports, and even of Constantinople, so that only Greeks remote from Latins count as true Greeks."
+}

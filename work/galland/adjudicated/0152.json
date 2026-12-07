@@ -1,0 +1,50 @@
+[
+ {
+  "first": "Glycirrhizum",
+  "second": "Glycirrhizam",
+  "correct": "Glycirrhizam",
+  "verdict": "second",
+  "note": "The last vowel is a closed a."
+ },
+ {
+  "first": "sablonneuse",
+  "second": "sablonnese",
+  "correct": "sabloneuse[?]",
+  "verdict": "neither",
+  "note": "Later hand, cramped: after 'sablo' one n, then e, u, long s, e. Doubtful."
+ },
+ {
+  "first": "Carouliers",
+  "second": "Caroubiers",
+  "correct": "Caroubiers",
+  "verdict": "second",
+  "note": "The tall letter is a b with an open bowl."
+ },
+ {
+  "first": "Σκελλετρα",
+  "second": "Σκελετȣρα",
+  "correct": "Σκελετουρα",
+  "verdict": "second",
+  "note": "Letters as the second reader has them; the ου ligature is written out as the brief asks. No doubled λ."
+ },
+ {
+  "first": "ἀρθῆκα",
+  "second": "ἄρθηκια",
+  "correct": "ἀρθήκια",
+  "verdict": "neither",
+  "note": "Smooth breathing on α, acute on η, and the ending is -κια."
+ },
+ {
+  "first": "cette",
+  "second": "ceste",
+  "correct": "ceste",
+  "verdict": "second"
+ },
+ {
+  "first": "espreuue",
+  "second": "épreuue",
+  "correct": "espreuue[?]",
+  "verdict": "unreadable",
+  "note": "What stands between 'l'' and 'preuue' is under a blot with strokes above it; neither 'es' nor 'é' can be confirmed."
+ }
+]

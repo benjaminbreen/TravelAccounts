@@ -1,0 +1,14 @@
+[
+ {
+  "first": "chamber",
+  "second": "chember",
+  "correct": "chember",
+  "verdict": "second"
+ },
+ {
+  "first": "Neanmoins",
+  "second": "Neantmoins",
+  "correct": "Neantmoins",
+  "verdict": "second"
+ }
+]

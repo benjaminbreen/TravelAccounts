@@ -1,0 +1,16 @@
+[
+  {
+    "first": "Karau okyri",
+    "second": "Karauokyri",
+    "correct": "Karau[?]okyri",
+    "verdict": "equivalent",
+    "note": "Same letters, one word; the division comes from the doubt mark in the first reading."
+  },
+  {
+    "first": "vieillarde",
+    "second": "vieillard",
+    "correct": "vieillarde",
+    "verdict": "first",
+    "note": "d-e-d-e is written: vieillarde de."
+  }
+]

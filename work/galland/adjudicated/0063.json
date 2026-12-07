@@ -1,0 +1,37 @@
+[
+ {
+  "first": "delluy",
+  "second": "de luy",
+  "correct": "deluy",
+  "verdict": "second",
+  "note": "One l; written as one word."
+ },
+ {
+  "first": "misserables",
+  "second": "miserables",
+  "correct": "misserables",
+  "verdict": "first",
+  "note": "The long s looks doubled."
+ },
+ {
+  "first": "chatiés",
+  "second": "chasties",
+  "correct": "chasties",
+  "verdict": "second",
+  "note": "Long s before the t; no accent visible."
+ },
+ {
+  "first": "merité",
+  "second": "merités",
+  "correct": "merites[?]",
+  "verdict": "neither",
+  "note": "A short final stroke after the e, read as s; no accent."
+ },
+ {
+  "first": "les",
+  "second": "",
+  "correct": "~~les~~ (struck insertion)",
+  "verdict": "neither",
+  "note": "A word above 'ses deux' is struck through; read 'les'."
+ }
+]

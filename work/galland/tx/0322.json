@@ -1,0 +1,22 @@
+{
+  "leaf": 322,
+  "kind": "journal",
+  "running_head": "107",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "",
+      "date_iso": null,
+      "place_ms": "",
+      "margin": "",
+      "text": "_par les Saints Apostres, tous les Saints_\n_Peres et Docteurs Œcumeniques._\nVoicy le passage entier et mot pour\nmot comme il y est contenu:\nἩ δὲ ἁγία δωρεὰ ἧς μεταλαμβά\nνουσιν οἱ χριστιανοὶ οὐκ ἀντίτυπόν\nἐστι τοῦ σώματος καὶ αἵματος τοῦ\nθεοῦ ἡμῶν ἰησοῦ χριστοῦ. ἀλλ' αὐτὸ\nἐκεῖνο ἐστὶ τὸ ἅγιον σῶμα καὶ τί\nμιον αἷμα τοῦ κυρίου. ὅθεν καὶ οἱ\nμεταλαμβάνοντες τούτου ἀξίως, ἁγιω\nσύνης καὶ δόξης τοῦ υἱοῦ τοῦ θεοῦ πλη\nροῦνται. C'est a dire.\nMais le Saint present auquel les\nchrestiens participent n'est point\nl'Antitype ou figure du corps et du\nsang de nostre ~~Dieu et~~ Seigneur Jesus\nChrist: mais le mesme ~~Saint~~ ^Saint^ corps ~~Saint~~\net pretieux sang du Seigneur. D'ou\nvient que ceux qui le reçoiuent\ndignement sont remplis de la",
+      "translation": "by the holy Apostles, all the holy Fathers and Ecumenical Doctors.\n\nHere is the whole passage, word for word, as it is contained there:\n\nἩ δὲ ἁγία δωρεὰ ἧς μεταλαμβάνουσιν οἱ χριστιανοὶ οὐκ ἀντίτυπόν ἐστι τοῦ σώματος καὶ αἵματος τοῦ θεοῦ ἡμῶν ἰησοῦ χριστοῦ. ἀλλ' αὐτὸ ἐκεῖνο ἐστὶ τὸ ἅγιον σῶμα καὶ τίμιον αἷμα τοῦ κυρίου. ὅθεν καὶ οἱ μεταλαμβάνοντες τούτου ἀξίως, ἁγιωσύνης καὶ δόξης τοῦ υἱοῦ τοῦ θεοῦ πληροῦνται. [But the holy gift in which Christians partake is not an antitype of the body and blood of our God Jesus Christ, but is that very holy body and precious blood of the Lord; whence those who partake of it worthily are filled with the holiness and glory of the Son of God.] That is to say:\n\nBut the holy gift in which Christians partake is not the antitype or figure of the body and blood of our Lord Jesus Christ, but the very holy body and precious blood of the Lord. Whence it comes that those who receive it worthily are filled with the",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "The first two lines (end of the French title) are underlined. Greek is written with ligatures and contractions (ου as ȣ, στ as ϛ, ἀλλ' as a ligature, τοῦ with circumflex over ȣ); given in ordinary letters, accents as far as legible. A small mark above 'αἵματος' (like κ or a tick) is unexplained. Divided Greek words at line ends ('μεταλαμβά/νουσιν', 'τί/μιον', 'ἁγιω/σύνης', 'πλη/ροῦνται') have dashes in the margin that may be line-fillers. French line 'mais le mesme Saint corps Saint': 'Saint' before 'corps' struck with 'Saint' rewritten above it, and 'Saint' after 'corps' (at the margin) struck; the final reading appears to be 'le mesme Saint corps'. 'pretieux' as written.",
+  "summary": "Galland quotes in Greek, with a French translation, the passage of the profession of faith stating that the Eucharist is not the antitype or figure but the very body and blood of Christ."
+}

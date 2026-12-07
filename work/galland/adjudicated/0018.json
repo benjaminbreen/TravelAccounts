@@ -1,0 +1,21 @@
+[
+ {
+  "first": "apprestes",
+  "second": "apprestez",
+  "correct": "apprestez",
+  "verdict": "second"
+ },
+ {
+  "first": "apresdinez",
+  "second": "apres diner",
+  "correct": "apresdinez",
+  "verdict": "first"
+ },
+ {
+  "first": "",
+  "second": "le",
+  "correct": "le",
+  "verdict": "second",
+  "note": "le stands between the two struck pieces"
+ }
+]

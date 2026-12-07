@@ -1,0 +1,16 @@
+[
+ {
+  "first": "i",
+  "second": "j",
+  "correct": "j",
+  "verdict": "second",
+  "note": "initial with long descender"
+ },
+ {
+  "first": "de",
+  "second": "",
+  "correct": "de",
+  "verdict": "first",
+  "note": "de at the head of the line is thick and blotted but not struck through like the de in the line above"
+ }
+]

@@ -1,0 +1,51 @@
+[
+  {
+    "first": "",
+    "second": "Duc",
+    "correct": "Duc[?]",
+    "verdict": "second",
+    "note": "not struck by itself; reading of the word doubtful"
+  },
+  {
+    "first": "",
+    "second": "que le Capitaine auoit prise sur les Turcs Il se trouua",
+    "correct": "que le Capitaine auoit prise sur les Turcs, Il se trouua",
+    "verdict": "second",
+    "note": "the long line is at the baseline, an underline; only que is struck"
+  },
+  {
+    "first": "le lendemain",
+    "second": "l Argentiere",
+    "correct": "~~le lendemain~~ ... l'Argentiere",
+    "verdict": "second",
+    "note": "the second le lendemain is struck too; l'Argentiere at the line head is not struck"
+  },
+  {
+    "first": "a l ordinaire gardent les plus eleuez de l Isle selon la coustume paisans",
+    "second": "faisoient",
+    "correct": "qui ~~faisoient~~[?] / ~~garde [illegible] aux les plus eleuez de l'Isle, selon la coustume~~ / ~~païsans~~",
+    "verdict": "neither",
+    "note": "a l'ordinaire belongs to the later marginal text; the word after qui is faisoient, apparently struck; the garde line and païsans are struck"
+  },
+  {
+    "first": "bien",
+    "second": "",
+    "correct": "bien[?]",
+    "verdict": "first",
+    "note": "word above the line followed by a dash, not clearly struck; reading doubtful"
+  },
+  {
+    "first": "l on prit",
+    "second": "",
+    "correct": "l'on prit",
+    "verdict": "first",
+    "note": "no clear stroke through these words"
+  },
+  {
+    "first": "en uoier exprès afin que nous",
+    "second": "en=",
+    "correct": "d'en=\nuoier ~~des~~ exprès afin que nous ~~fussions informés~~",
+    "verdict": "neither",
+    "note": "line-end mark is =; otherwise as the first reading, the strokes do not clearly reach exprès and nous"
+  }
+]

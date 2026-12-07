@@ -1,0 +1,41 @@
+[
+ {
+  "first": "Janvier",
+  "second": "Januier",
+  "correct": "Januier",
+  "verdict": "second"
+ },
+ {
+  "first": "paroissant",
+  "second": "parut",
+  "correct": "parut",
+  "verdict": "second"
+ },
+ {
+  "first": "à peine",
+  "second": "=apeine",
+  "correct": "=apeine",
+  "verdict": "second",
+  "note": "one word in the left margin with = before it"
+ },
+ {
+  "first": "pouuoir",
+  "second": "pouvoir",
+  "correct": "pouvoir",
+  "verdict": "second",
+  "note": "later hand"
+ },
+ {
+  "first": "tiresmes",
+  "second": "tirasmes",
+  "correct": "tirasmes",
+  "verdict": "second"
+ },
+ {
+  "first": "Melegue",
+  "second": "Meleque",
+  "correct": "Meleque",
+  "verdict": "second",
+  "note": "same letter as the q of \"que\" beside it"
+ }
+]

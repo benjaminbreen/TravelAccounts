@@ -1,0 +1,22 @@
+[
+ {
+  "first": "pierriers",
+  "second": "perriers",
+  "correct": "p^i^erriers",
+  "verdict": "neither",
+  "note": "\"perriers\" on the line with a small dotted i added above between p and e"
+ },
+ {
+  "first": "nuit",
+  "second": "nuict",
+  "correct": "nuict",
+  "verdict": "second"
+ },
+ {
+  "first": "",
+  "second": "=",
+  "correct": "l'=",
+  "verdict": "second",
+  "note": "a short double stroke (=) stands after the divided word at the line end"
+ }
+]

@@ -1,0 +1,22 @@
+{
+  "leaf": 46,
+  "kind": "journal",
+  "running_head": "40",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "",
+      "date_iso": null,
+      "place_ms": "",
+      "margin": "",
+      "text": "~~qu'il seroit de besoin~~, et que par la derniere paix\nconclüe auec le grand Seigneur, a ce que l'on ~~tient~~ ^dit^,\nIl n'est ~~point~~ ^pas^ permis d'en fortifier aucune, tant\ndans l~~'Isle de~~ la Cephalonie que dans l'Isle de\nZante, la moindre armée qui s'y presenteroit\npourroit s'en rendre maistre sans beaucoup de\nresistance.\nArgostoli, ou i'ay ~~esté~~ ^mis pied a terre^ ~~aussi bien~~ ^de mesme^ qu'a Lixouri\nn'est pas vne place ancienne. Il n'y a pas long\ntemps qu'on l'a bastie sur le bord de la Mer, peu loin\nd'vn endroit qu'on appelle, _Cranea_, ou l'on trouue ^encore^\n^quelques^ ~~des~~ ruines anciennes. C'estoit la assurément qu'\nestoit située la ville des Craniens, puisque Strabon\nnous assure qu'elle estoit ~~dans~~ ^sur^ le Golfe. les Maisons\nd'Argostoli sont fort basses, à cause des Tremble-\nmens de terre ~~qui y sont~~ frequens, ~~lesquels~~ ^qui^ les\nrenuerseroient plus facilement, si elles estoient\nplus hautes. Il y en eut vn en 1660. qui ~~[illegible]~~ ^~~renuersa toutes~~[?]^ ^~~[illegible]~~^\n^endomagea toutes les maisons et dura quarante jours. sans neantmoins^\n~~quarante iours lequel renuersa toutes les maisons~~\n^que^ ~~Neantmoins~~ personne ~~ne~~ ^~~[illegible]~~^ fut ^~~neantmoins~~^ accablé sous les ruines,\n~~parceque~~ chascun ~~s'estoit~~ ^s'estant^ retiré ~~a la~~ ^en pleine^ Campagne\naux premieres secousses. Il commença en pleine\nLune par vn tres grand vent du Mistral.",
+      "translation": "as would be needed, and since by the last peace concluded with the Grand Seigneur [the Ottoman Sultan], so it is said, it is not permitted to fortify any of them, either on Cephalonie [Kefalonia] or on the island of Zante [Zakynthos], the smallest army that appeared there could make itself master of them without much resistance.\n\nArgostoli, where I went ashore, as I did at Lixouri, is not an old place. It was built not long ago on the seashore, not far from a spot called Cranea, where some ancient ruins are still found. That is certainly where the town of the Craniens [Cranii] stood, since Strabon [Strabo] assures us that it was on the gulf. The houses of Argostoli are very low because of the frequent earthquakes, which would overturn them more easily if they were higher. There was one in 1660 that damaged all the houses and lasted forty days, without anyone, however, being crushed under the ruins, since everyone had withdrawn into the open country at the first shocks. It began at full moon with a very strong mistral wind.",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "'Isle de' after 'dans l' is struck and boxed. In 'mis pied a terre' the first word may be touched by a stroke. 'Cranea' is underlined. 'encore' is in the right margin and 'quelques' in the left margin. The earthquake passage is heavily revised: after 'qui' at the end of the line a word is struck, with two struck interlinear words above it (the upper read doubtfully as 'renuersa toutes', the lower illegible, beginning 'Dit'); a new line 'endomagea toutes les maisons et dura quarante iours. sans neantmoins' is written between the lines, starting in the left margin, and the original line 'quarante iours lequel renuersa toutes les maisons' is struck; 'que' in the left margin replaces the struck 'Neantmoins'. Above 'ne fut' a struck word (perhaps 'n'estoit') and above 'accablé' a struck 'neantmoins'. The final reading of this sentence is uncertain. 'fréquens' has no accent ('frequens').",
+  "summary": "Because the peace with the Sultan forbids fortification on Cephalonia and Zante, any small army could take them. Galland, who went ashore at Argostoli and Lixouri, notes that Argostoli is a new town near the ruins of ancient Cranea, built low because of earthquakes, and describes the forty-day earthquake of 1660."
+}

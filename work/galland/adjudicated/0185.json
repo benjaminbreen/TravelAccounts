@@ -1,0 +1,9 @@
+[
+ {
+  "first": "vi=",
+  "second": "ri",
+  "correct": "ri-",
+  "verdict": "second",
+  "note": "first letter is r as in rit on the next line; single stroke divides the word"
+ }
+]

@@ -1,0 +1,1573 @@
+[
+ {
+  "id": "tramontane",
+  "type": "word",
+  "name": "Tramontane",
+  "forms": [
+   "Tramontane"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "One of the Mediterranean wind names that Galland defends against the king's order to use the Ocean names on his ships. The north and the north wind (Italian tramontana). Galland calls it the commonest and most troublesome wind of the Archipelago. To lose the tramontane is to lose one's bearings.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "mijour",
+  "type": "word",
+  "name": "Mijour",
+  "forms": [
+   "Mijour"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "One of the Mediterranean wind names that Galland defends against the king's order to use the Ocean names on his ships. The south and the south wind, Provençal miejour, which Galland glosses as Midy.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "ponent",
+  "type": "word",
+  "name": "Ponent",
+  "forms": [
+   "Ponent"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "One of the Mediterranean wind names that Galland defends against the king's order to use the Ocean names on his ships. The west and the west wind (Italian ponente).",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "levant-wind",
+  "type": "word",
+  "name": "Levant (wind)",
+  "forms": [
+   "Leuant",
+   "Grec leuant",
+   "Grec Leuant"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "One of the Mediterranean wind names that Galland defends against the king's order to use the Ocean names on his ships. The east and the east wind (Italian levante). Grec Levant is east-north-east. Elsewhere the word means the eastern Mediterranean.",
+  "sources": [],
+  "checked": false,
+  "leaves": [
+   [
+    5,
+    5
+   ],
+   [
+    7,
+    7
+   ],
+   [
+    10,
+    10
+   ],
+   [
+    38,
+    38
+   ],
+   [
+    43,
+    43
+   ],
+   [
+    58,
+    58
+   ]
+  ]
+ },
+ {
+  "id": "grec-wind",
+  "type": "word",
+  "name": "Grec (wind)",
+  "forms": [
+   "Grec Tramontane",
+   "Grec"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "One of the Mediterranean wind names that Galland defends against the king's order to use the Ocean names on his ships. The north-east and the north-east wind (Italian greco). Grec Tramontane is north-north-east.",
+  "sources": [],
+  "checked": false,
+  "leaves": [
+   [
+    5,
+    5
+   ],
+   [
+    38,
+    38
+   ],
+   [
+    58,
+    58
+   ]
+  ]
+ },
+ {
+  "id": "siroc",
+  "type": "word",
+  "name": "Siroc",
+  "forms": [
+   "Siroc"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "One of the Mediterranean wind names that Galland defends against the king's order to use the Ocean names on his ships. The south-east and the south-east wind (Italian scirocco).",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "lebeche",
+  "type": "word",
+  "name": "Lebeche",
+  "forms": [
+   "Lebeche"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "One of the Mediterranean wind names that Galland defends against the king's order to use the Ocean names on his ships. The south-west and the south-west wind (Italian libeccio).",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "mistral",
+  "type": "word",
+  "name": "Mistral",
+  "forms": [
+   "Mistral"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "One of the Mediterranean wind names that Galland defends against the king's order to use the Ocean names on his ships. The north-west and the north-west wind (Italian maestrale, Provençal mistral). An earthquake at Cephalonia began with a great wind from this quarter.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "patouillerie",
+  "type": "word",
+  "name": "Patoüillerie",
+  "forms": [
+   "Patoüillerie"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Name the sailors of Provence give to Pantelleria, for the trouble they meet in the storms there. A play on the island's name and the French patouiller, to flounder.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "greek-coin-legends",
+  "type": "word",
+  "name": "ΓΑΥΛΙΤΩΝ, ΜΕΛΙΤΑΙΩΝ",
+  "forms": [
+   "ΓΑΥΛΙΤΩΝ",
+   "ΜΕΛΙΤΑΙΩΝ"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Legends on ancient coins that Galland saw: 'of the Gaulitans' on a coin struck at Gozo, the ancient Gaulos, and 'of the Melitans' on coins of Malta. He takes them as proof that Greek was once spoken in both islands.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "conservador",
+  "type": "word",
+  "name": "Conservador",
+  "forms": [
+   "Conseruador"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Officer of the Order of St John at Malta who, with the captain of the port, came each evening to take the order from the ambassador Guilleragues. The Conventual Conservator was one of the financial officers of the Order.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "auberges",
+  "type": "word",
+  "name": "Auberges",
+  "forms": [
+   "Auberges"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The knights of the Auberges de France attend on Guilleragues at Malta. The auberges were the houses in which the knights of the Order of St John lodged by langue; the three French langues were France, Auvergne and Provence.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Auberge_de_France"
+  ],
+  "checked": true
+ },
+ {
+  "id": "costume",
+  "type": "word",
+  "name": "Costumé",
+  "forms": [
+   "Costumé"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Term of painting, from the Italian costume: fidelity to the dress, manners and history of the time represented. Galland finds Mattia Preti wanting in it, since in his Family of Darius Alexander is too old and the women wear modern dress.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "scirons",
+  "type": "word",
+  "name": "Scirons",
+  "forms": [
+   "Scirons",
+   "Siphons"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Waterspouts, which Galland calls Siphons and the sailors Scirons: small clouds that come down to the sea and draw the water up boiling. Sailors fire guns at them, or have the Gospel of St John read and cut the air with two knives. The sailors' word is probably the Italian scione, a waterspout.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "tartane",
+  "type": "word",
+  "name": "Tartane",
+  "forms": [
+   "Tartane"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "A tartane of the convoy puts in at Corfu, and Galland crosses from Chania to Milos in another. A small Mediterranean vessel for fishing and coastal trade, with a single mast and a large lateen sail.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tartane"
+  ],
+  "checked": true
+ },
+ {
+  "id": "governator-delle-armi",
+  "type": "word",
+  "name": "Governator delle armi",
+  "forms": [
+   "Gouernator delle armi"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Venetian title of the major who commands the troops of Cephalonia, with two companies of Dalmatians at the fortress. The holder in 1679 was a Frenchman from Pierrelatte. Italian governatore delle armi, governor of arms.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "provveditore",
+  "type": "word",
+  "name": "Provediteur",
+  "forms": [
+   "Prouediteur",
+   "Prouediteurs",
+   "Prouéditeur",
+   "provediteur"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Venetian governor. Galland names those of Cephalonia, who serve two years, of Souda, Tinos and Cerigo, and the Proveditor of the Gulf. Italian provveditore, a title of district governors in Venice's maritime possessions, held by noblemen for a few years.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Provveditore"
+  ],
+  "checked": true
+ },
+ {
+  "id": "contumace",
+  "type": "word",
+  "name": "Contumace",
+  "forms": [
+   "contumace"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "To be 'en contumace' in the Venetian service is to be without a post, so as to make room for other officers. Venetian contumacia, the interval during which a man who has held an office may not hold it again.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "vaivode",
+  "type": "word",
+  "name": "Vaivode",
+  "forms": [
+   "Vaiuode",
+   "Vaivode"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The Turkish governor of Clarence in the Morea, with whom Metaxas of Cephalonia took refuge and whom he afterwards killed. Turkish voyvoda, a title of local administrators and collectors of revenue in Ottoman provinces.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Voivode"
+  ],
+  "checked": true
+ },
+ {
+  "id": "kephali",
+  "type": "word",
+  "name": "Kephali and Lauraki",
+  "forms": [
+   "Kephali",
+   "Lauraki"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Greek names of the grey mullet and the sea bass of Cephalonia, in a sentence that Galland struck out. Modern Greek kephalos and lavraki.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "polacre",
+  "type": "word",
+  "name": "Polacre",
+  "forms": [
+   "Polacre"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "A polacre of the convoy fetches shipwrecked sailors from Zante, stops at Milos, and carries Galland towards Crete. A Mediterranean sailing vessel of two or three pole masts.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Polacca"
+  ],
+  "checked": true
+ },
+ {
+  "id": "saique",
+  "type": "word",
+  "name": "Saïque",
+  "forms": [
+   "Saïques",
+   "Saique",
+   "Saïque"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Trading vessel of the Levant. Greek saiques bound for Alexandria sail with the convoy and touch at Chios; Galland returns to Smyrna in one, and another loads alum for Venice. Turkish şayka.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "eschelle",
+  "type": "word",
+  "name": "Eschelle",
+  "forms": [
+   "Eschelle",
+   "eschelle"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "A port of the Ottoman Empire where the French traded: Galland uses it of Alexandretta and Smyrna. The Échelles du Levant were the seaports where the French traded under the capitulations.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Échelles_du_Levant"
+  ],
+  "checked": true,
+  "leaves": [
+   [
+    59,
+    59
+   ],
+   [
+    333,
+    333
+   ]
+  ]
+ },
+ {
+  "id": "gorfo",
+  "type": "word",
+  "name": "Gorfo",
+  "forms": [
+   "Gorfo",
+   "Golfo"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Name the islanders give to the port of Milos, a corruption of the Italian golfo, gulf. It is the great bay that opens on the north-west of the island.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "serdar",
+  "type": "word",
+  "name": "Serdar",
+  "forms": [
+   "Serdar",
+   "serdar"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Galland glosses it as the lieutenant of the Capitan Pacha, commanding the Grand Seigneur's galleys that came to Thermia and Milos; this one was the Beg of Rhodes. Turkish serdar, a military commander.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Serdar_(Ottoman_rank)"
+  ],
+  "checked": true
+ },
+ {
+  "id": "capitan-pasha",
+  "type": "word",
+  "name": "Capitan Pacha",
+  "forms": [
+   "capitan pacha"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The Ottoman admiral, whose lieutenant brought the galleys to Thermia. Turkish kapudan paşa, the supreme commander of the Ottoman navy, who also governed most of the Aegean islands.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kapudan_Pasha"
+  ],
+  "checked": true
+ },
+ {
+  "id": "carache",
+  "type": "word",
+  "name": "Carache",
+  "forms": [
+   "Carache",
+   "Caraches",
+   "raches et autres"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The tax paid to the Turks by their Christian subjects: 8,000 écus for Milos, some 7,000 heads of families at Chios. A monk's cap exempts from it. Turkish haraç, from Arabic kharaj, in Ottoman use a poll tax on non-Muslims.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kharaj"
+  ],
+  "checked": true
+ },
+ {
+  "id": "beg",
+  "type": "word",
+  "name": "Beg",
+  "forms": [
+   "Beg"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Turkish title. Galland gives it to the commander of a galley of the Grand Seigneur, to the Beg of Rhodes, and to the officer at Chios who commands only the galleys. Turkish bey.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "deghirmenlik-adasi",
+  "type": "word",
+  "name": "Deghirmenlik Adasi",
+  "forms": [
+   "Deghirmenlik",
+   "Adasi",
+   "Μύλος"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Turkish name of Milos, 'Island of the Mills'. Galland calls it a mistake that comes from confusing the island's name, written with eta, with mylos, a mill, written with upsilon. Değirmenlik is still the Turkish name of the island.",
+  "sources": [
+   "https://tr.wikipedia.org/wiki/Değirmenlik,_Yunanistan"
+  ],
+  "checked": true
+ },
+ {
+  "id": "caloyer",
+  "type": "word",
+  "name": "Caloier",
+  "forms": [
+   "Caloier",
+   "Caloiers",
+   "Caloïers",
+   "Caloger",
+   "καλογερος",
+   "Caloieres",
+   "Caloyers",
+   "Caloyeres"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Greek monk; Caloieres are nuns. Galland derives the word from kalogeros, 'good old man', and says it belongs properly to the lay brothers who work the land, the priests among them being hieromonks. A caloyer of Lesbos is his companion and guide there.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "cazal",
+  "type": "word",
+  "name": "Cazal",
+  "forms": [
+   "Cazal"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Galland's first word for the village of Milos, struck each time and replaced by 'village'. Italian casale, a village or hamlet.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "papas",
+  "type": "word",
+  "name": "Papas",
+  "forms": [
+   "Papas"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Greek priest. Galland reports that a papas marries once only, before ordination, that a childless man cannot be ordained, and that the title is given to priest-monks as well as parish priests. Greek papas.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "kera-papadia",
+  "type": "word",
+  "name": "Kera Papadia",
+  "forms": [
+   "Kera Papadia"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Title given to the wife of a papas, 'Madame la Papadia'. The wives of priests are the best treated women of Milos. Greek kyra papadia.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "cadi",
+  "type": "word",
+  "name": "Cadis",
+  "forms": [
+   "Cadis",
+   "Cadi"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Turkish judge; Galland writes Cadis in the singular too. The headmen of Milos keep cadis from settling there; at Chios the whole government rests on him; Phocaea has one. Turkish kadı.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "epitropes",
+  "type": "word",
+  "name": "Epitropes",
+  "forms": [
+   "Epitropes",
+   "Primats"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The headmen who govern Milos, raise the carache, and keep Turkish judges from settling in the island. Greek epitropoi, stewards or commissioners.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "calanque",
+  "type": "word",
+  "name": "Calanque",
+  "forms": [
+   "Calanque",
+   "calanque"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "A small creek. The polacre lay in one on the Isle Bruslée, off Kimolos. Provençal calanco.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "londre",
+  "type": "word",
+  "name": "Londre",
+  "forms": [
+   "Londre"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "'A londre or frigate' that a Christian privateer had taken from the Turks. A low oared vessel of the Levant, Italian londra.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "sakellario",
+  "type": "word",
+  "name": "Sakellario",
+  "forms": [
+   "Sakellario",
+   "Σάκελλον",
+   "Σακελλάριος",
+   "Sacellum"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Dignity of the Greek priest who guided Galland on Kimolos: second after the Oeconomos, with two shares of the fees. Galland derives it from Latin sacellum. The sakellarios was a treasurer in Byzantine use, from sakellion, purse or treasury, and the title continues in the Orthodox Church.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sakellarios"
+  ],
+  "checked": true
+ },
+ {
+  "id": "oeconomos",
+  "type": "word",
+  "name": "Oeconomos",
+  "forms": [
+   "Oeconomos",
+   "Oeconome",
+   "oeconome",
+   "Loeconome"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "First dignity among the Greek clergy of Kimolos, 'like the bishop's vicar'. He takes two shares of the fees and built the largest church outside the village. Greek oikonomos, steward.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "pre",
+  "type": "word",
+  "name": "Prè",
+  "forms": [
+   "Pretè",
+   "Frate"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Galland explains the name of the Latin priest of Kimolos, Prè Georgi: Prè is short for the Italian prete, priest, as Frà is for frate.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "caraboa",
+  "type": "word",
+  "name": "Caraboa",
+  "forms": [
+   "Caraboa",
+   "caraboa"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Turkish name, 'black colour', of a yellow earth of vitriolic taste on Kimolos, used to blacken leather; rubbed on with sea water it took the red clay off Galland's hands. Turkish kara boya, black dye. The earth is an iron sulphate, which blackens tanned leather.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "pyritae",
+  "type": "word",
+  "name": "Pyritæ",
+  "forms": [
+   "Pyritæ"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Ancient name of the marcasites that Galland finds on Kimolos, given because they strike fire as flints do. Greek pyrites, from pyr, fire; the mineral is iron pyrites.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "kechri",
+  "type": "word",
+  "name": "Kechri",
+  "forms": [
+   "kechri"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Name on Kimolos of the grain that Galland calls 'bled de Turquie', grown there with barley and sesame. Greek kechri is millet; 'bled de Turquie' was the usual French name for maize.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "brousses",
+  "type": "word",
+  "name": "Brousses",
+  "forms": [
+   "Brousses"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Provençal name of soft fresh cheeses, which Galland compares with the misitra of the Greek islands. The brousse is a fresh cheese of goat's or ewe's milk.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Brocciu"
+  ],
+  "checked": true
+ },
+ {
+  "id": "misitra",
+  "type": "word",
+  "name": "Misitra",
+  "forms": [
+   "Misitrais",
+   "Mousitrais",
+   "Misitra"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Vulgar Greek name of the fresh cheeses of Kimolos and most of the islands, better than the brousses of Provence. Galland thinks it may be the cooked cheese that Heraclides gives the people of Cythera. Greek myzithra, a whey cheese of sheep's or goat's milk.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mizithra"
+  ],
+  "checked": true
+ },
+ {
+  "id": "aliphonos",
+  "type": "word",
+  "name": "Aliphonos",
+  "forms": [
+   "Aliphonos"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Modern Greek name that Prè Georgi gave for a kind of tragacanth on Kimolos. Not identified.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "tachania",
+  "type": "word",
+  "name": "τὰ Χάνια",
+  "forms": [
+   "τάχάνια",
+   "Canéa"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Modern Greek name of Chania, a neuter plural, from which Galland says the Venetians made Canea, dropping the aspiration.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "pasha",
+  "type": "word",
+  "name": "Pacha",
+  "forms": [
+   "Pacha",
+   "Bacha",
+   "pacha"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Ottoman governor. Chania is subject to the Pacha of Candia, but its own commander has the rank of vizier and takes orders only from the Sultan. Turkish paşa.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "varous",
+  "type": "word",
+  "name": "Varous",
+  "forms": [
+   "Varous",
+   "Verou"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "'A suburb in the Turkish language', which the French corrupt to le Verou: the suburb of Chania outside the bastion where the Turks broke in. Turkish varoş, from Hungarian város, town.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Varoš"
+  ],
+  "checked": true
+ },
+ {
+  "id": "vizier",
+  "type": "word",
+  "name": "Vizir",
+  "forms": [
+   "vizir",
+   "visir"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Rank held by the pasha who commands at Chania, which frees him from all orders but the Sultan's. Turkish vezir; pashas of the highest rank bore the title as well as the Grand Vizier.",
+  "sources": [],
+  "checked": false,
+  "leaves": [
+   [
+    117,
+    117
+   ]
+  ]
+ },
+ {
+  "id": "girite",
+  "type": "word",
+  "name": "Girite",
+  "forms": [
+   "Girite"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "'The game of the Girite, or of the cane', which Galland watched near Chania: horsemen throwing canes at one another. Turkish cirit, jereed, a game on horseback in which blunt wooden javelins are thrown at the riders of the other side.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jereed"
+  ],
+  "checked": true
+ },
+ {
+  "id": "janissaire-aga",
+  "type": "word",
+  "name": "Janissaire Aga",
+  "forms": [
+   "Janissaire Aga"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Title given at Chania to the chief of the janissaries of the garrison; improperly, Galland says, since the only true ones are at the Porte and at Cairo. Turkish yeniçeri ağası, commander of the janissary corps.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "sorbagi",
+  "type": "word",
+  "name": "Sorbagio",
+  "forms": [
+   "Sorbagio"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Captains of the janissaries, on guard at the gate of Chania. Turkish çorbacı, 'soup man', the commander of a janissary orta or regiment.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Chorbaji"
+  ],
+  "checked": true
+ },
+ {
+  "id": "bailo",
+  "type": "word",
+  "name": "Bail",
+  "forms": [
+   "Bail"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The Venetian 'Bail' at Constantinople, to whom the Beg of a galley applied to recover eight escaped slaves. The bailo was the resident Venetian diplomat in the Ottoman capital.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bailo_of_Constantinople"
+  ],
+  "checked": true
+ },
+ {
+  "id": "dizdar",
+  "type": "word",
+  "name": "Dizdar",
+  "forms": [
+   "Dizdar"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "'Properly the governor of the place' at Chania; the holder was an old man who spoke half Spanish, half Italian, and favoured the French. Turkish dizdar, the warden of a fortress.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Dizdar"
+  ],
+  "checked": true
+ },
+ {
+  "id": "aga",
+  "type": "word",
+  "name": "Aga",
+  "forms": [
+   "vn Aga",
+   "Cet Aga",
+   "que l'Aga"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Turkish commander: of the small fort at the harbour mouth of Chania, of the castle of Chios, of Phocaea. Turkish ağa.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "gebegi",
+  "type": "word",
+  "name": "Gebegis",
+  "forms": [
+   "Gebegis"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Those employed in the artillery and munitions at Chania, under their own chief. Turkish cebeci, the armourers' corps of the Ottoman army.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "sofa",
+  "type": "word",
+  "name": "Sofa",
+  "forms": [
+   "Sofa"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The raised platform of a Turkish room, spread with carpets and cushions. Cushions for it are carried among a bride's goods at Chania; Guilleragues demands his audience of the Grand Vizier 'on the Sofa', that is, seated on the dais with him.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "imam",
+  "type": "word",
+  "name": "Imam",
+  "forms": [
+   "Imam"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "An imam walks before the bride in the Turkish wedding at Chania; the imam goes up the minbar of the mosque to read the Koran.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "amin",
+  "type": "word",
+  "name": "Amin",
+  "forms": [
+   "Amin"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Cried by a troop of children in answer to the prayers at the Turkish wedding at Chania. Arabic amin, amen.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "galatsides",
+  "type": "word",
+  "name": "Galatsides",
+  "forms": [
+   "Gala=",
+   "tsides",
+   "coste conighiere"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Greek name of a sow-thistle of the Cretan coast that Galland ate as salad, so called from its milk; the Provençaux call it 'coste conighiere' because rabbits eat it. Galatsida is the Cretan name of Reichardia picroides, eaten raw. The Provençal name is probably that of the same plant, called cousteline in Provence.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Reichardia_picroides",
+   "https://fr.wikipedia.org/wiki/Reichardia_picroides"
+  ],
+  "checked": true
+ },
+ {
+  "id": "ascolymbros",
+  "type": "word",
+  "name": "Ascolymbros",
+  "forms": [
+   "Ascolymbros",
+   "Glycirrhizam"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Greek name of a thistle eaten boiled with oil and vinegar in Crete and at Milos in Lent. Galland cites Belon, who says it is also called Glycirrhiza from its sweet root. It is the golden thistle, Scolymus hispanicus, Greek askolymbros.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "skeletoura",
+  "type": "word",
+  "name": "Σκελετουρα",
+  "forms": [
+   "Σκελετουρα"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Cretan peasants' name for the squill, whose corrosive root they use to heal the sores of asses. Askeletoura is still the Cretan name of the sea squill, Drimia maritima.",
+  "sources": [
+   "https://www.cretanbeaches.com/en/flora/sea-squill"
+  ],
+  "checked": true
+ },
+ {
+  "id": "arthikia",
+  "type": "word",
+  "name": "ἀρθήκια",
+  "forms": [
+   "ἀρθήκια",
+   "νάρθηξ"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Modern Greek name of the ferula in Crete, which Galland takes for a corruption of the ancient narthex. The plant is the giant fennel, Ferula communis, in whose stalk fire was carried.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "thymos",
+  "type": "word",
+  "name": "Thymos",
+  "forms": [
+   "Thymos"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Cretan peasants' name of thyme, which grows tall there; they pull it up dry for fuel.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "ragionat",
+  "type": "word",
+  "name": "Ragionat",
+  "forms": [
+   "Ragionat"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Venetian officer at Cerigo who, with the Chancellor, ruins the islanders by taking fees. Italian ragionato, accountant.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "piastre",
+  "type": "word",
+  "name": "Piastre",
+  "forms": [
+   "piastre"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The consul's due of one piastre at Cerigo. The piastre was the Spanish silver dollar and the Ottoman kuruş modelled on it.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "sambogna",
+  "type": "word",
+  "name": "Sambogna",
+  "forms": [
+   "Sambogna",
+   "chambogna",
+   "Sampogna"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The bagpipe to which the Greeks of Milos dance, with a small drum; Galland derives the name from Italian sampogna. It is the tsampouna, the droneless bagpipe of the Greek islands, named from Italian zampogna.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tsampouna"
+  ],
+  "checked": true
+ },
+ {
+  "id": "lyre",
+  "type": "word",
+  "name": "Lyre",
+  "forms": [
+   "lyre"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "A kind of six-stringed mandore that the Greeks of Milos call a lyre and others a lute, played for dancing when bagpipe and drum are wanting.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "pouttanes",
+  "type": "word",
+  "name": "Pouttanès and amorozés",
+  "forms": [
+   "poutta",
+   "amorozés"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Vulgar words for loose women and their lovers, used to Galland's surprise by the caloyer who preached at a funeral on Milos. Modern Greek poutanes and amorozes, both from Italian.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "pornai",
+  "type": "word",
+  "name": "πόρναι",
+  "forms": [
+   "πόρναι",
+   "πόρνος",
+   "πορνία"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Literary Greek words for harlots, fornicator and fornication, which the preacher at the funeral on Milos used to the men. The women were too ignorant to understand them.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "o-theos-synchorese",
+  "type": "word",
+  "name": "ὁ θεὸς συγχωρέση",
+  "forms": [
+   "ὁ θεὸς συγχωρέση"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Wish said for the soul by the men who kiss the body on the shoulder at a Greek funeral on Milos: 'may God forgive her'.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "chorton",
+  "type": "word",
+  "name": "χορτὸν",
+  "forms": [
+   "χορτὸν"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The only name the Greeks of Milos give wild rocket, gathered in Lent; it is common to all herbs. Greek chorton, herb; wild greens are still called chorta.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "lagochorton",
+  "type": "word",
+  "name": "λαγοχόρτον",
+  "forms": [
+   "αγοχόρτον"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "A sour herb with leaves like fennel, gathered on Milos in Lent. The name means 'hare's herb'. Not identified.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "asparagi",
+  "type": "word",
+  "name": "Asparagi",
+  "forms": [
+   "Asparagi"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Name given at Milos to wild asparagus, which the herbalists call Corruda; the cultivated kind is unknown there.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "lb",
+  "type": "word",
+  "name": "LB",
+  "forms": [
+   "LB:",
+   "λεγεων"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Letters on an Egyptian coin of Numerian. Galland first read them as the twelfth legion, having seen the word legeon in full on another coin, then corrected this to the second year of the reign. On coins of Alexandria L is the sign for 'year' and B the numeral 2.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "ramasan",
+  "type": "word",
+  "name": "Ramasan",
+  "forms": [
+   "Ramasan"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The Turkish month of fasting, Ramadan, during which Galland returned to Constantinople in 1680; he describes the feast that closes it.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "sequins",
+  "type": "word",
+  "name": "Sequins",
+  "forms": [
+   "sequins"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Venetian sequins: five make twelve and a half French écus, the price of Galland's passage to Smyrna; the English captain asked six with his table. The zecchino, the gold coin of Venice.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sequin_(coin)"
+  ],
+  "checked": true
+ },
+ {
+  "id": "pinco",
+  "type": "word",
+  "name": "Pinco",
+  "forms": [
+   "Pinco"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Italian name of the English vessel, a pink, in which Galland nearly sailed for Smyrna and which was wrecked. A small ship with a narrow stern.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "iselysiens",
+  "type": "word",
+  "name": "Ieux Iselysiens",
+  "forms": [
+   "Iselysiens"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Games that Galland read in the inscriptions of the initiates of Bacchus Briseus at Smyrna. The stone (I.Smyrna 731–732, with 600) lists 'those who have paid ta iselysia', the entrance fee of the association, under Titus and Domitian, whose name is erased. Galland took the word for the name of games.",
+  "sources": [
+   "https://philipharland.com/greco-roman-associations/190-subscriptions-of-the-initiates-of-dionysos-with-imperial-dedications/"
+  ],
+  "checked": true
+ },
+ {
+  "id": "mystes",
+  "type": "word",
+  "name": "Mystes",
+  "forms": [
+   "mystes"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The initiates of Bacchus Briseus at Smyrna, to whom Marcus Aurelius, still Caesar, wrote thanking them for their good wishes on the birth of a son. The letter, of 158, is addressed to the synod of Dionysos Breiseus (I.Smyrna 600).",
+  "sources": [
+   "https://philipharland.com/greco-roman-associations/192-letter-of-emperor-marcus-aurelius-to-the-synod-of-dionysos-breiseus/"
+  ],
+  "checked": true
+ },
+ {
+  "id": "tessellatum-opus",
+  "type": "word",
+  "name": "Tessellatum opus",
+  "forms": [
+   "tessellatum opus",
+   "Mosaique"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Latin name of mosaic, from the small coloured stones that compose it. The vault of the building at Smyrna where the inscriptions of Bacchus Briseus were found was so decorated, without figures.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "peri-phrangon",
+  "type": "word",
+  "name": "περὶ φράγγων",
+  "forms": [
+   "περὶ φράγγων"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Title of a short piece 'concerning the Franks or Latins' at the end of a Greek manuscript of councils that Galland bought at Smyrna: some twenty reproaches against the Roman church. It is one of the Byzantine lists of Latin errors that circulated under this title, often under the name of Photius.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "deuenik",
+  "type": "word",
+  "name": "Deuenik",
+  "forms": [
+   "Deuenik"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Name by which a Turk selling roots at Smyrna called angelica root. Not identified.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "ier-soumon",
+  "type": "word",
+  "name": "Ier Soumon",
+  "forms": [
+   "Ier Soumon"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Turkish name, 'bread of the earth', that a seller at Smyrna gave the thick round root of the Leontopetalon. Turkish yer somunu, 'earth loaf'. The name now belongs to cyclamen; Galland's plant, with yellow flowers and a deep tuber, is Leontice leontopetalum.",
+  "sources": [
+   "https://turkiyebitkileri.com/fotoğraf-galerisi/primulaceae-cuhaciceğigiller/cyclamen-yersomunu/cyclamen-coum.html",
+   "https://en.wikipedia.org/wiki/Leontice_leontopetalum"
+  ],
+  "checked": true
+ },
+ {
+  "id": "cancelli",
+  "type": "word",
+  "name": "Cancelli",
+  "forms": [
+   "Cancelli"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Name given by the writers on fishes to the small crabs that lodge in empty shells, which the Dutch consul at Smyrna kept dried in his cabinet. They are hermit crabs.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "pagouria",
+  "type": "word",
+  "name": "Pagouria",
+  "forms": [
+   "Pagouria",
+   "Pagouros",
+   "Pagurus"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Greek name at Smyrna of crabs with large black claws, from the ancient pagouros, Latin pagurus in Pliny. Galland explains it as 'with a tight tail'.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "carauokyri",
+  "type": "word",
+  "name": "Carauokyri",
+  "forms": [
+   "Carauokyri"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The master of the caique that carried Galland from Smyrna to Chios. Greek karavokyris, master of a vessel.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "caique",
+  "type": "word",
+  "name": "Caïque",
+  "forms": [
+   "Caiques",
+   "Caïque"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Boat of the country. Those that ply between Chios and Smyrna have six rowers and carry ten or twelve passengers; Galland crosses to Galata in one. Greek kaiki, Turkish kayık.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Caïque"
+  ],
+  "checked": true
+ },
+ {
+  "id": "embat",
+  "type": "word",
+  "name": "Embat",
+  "forms": [
+   "Embat",
+   "imbat",
+   "embat",
+   "ἐμβάτης",
+   "βαίνειν"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "West wind that blows at Smyrna all summer from ten or eleven in the morning till evening. Galland derives it from Greek embates, from embainein, to enter, because it enters the gulf. It is the imbat, the sea breeze of the Gulf of Smyrna.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "kyrie-eleison",
+  "type": "word",
+  "name": "Kyrie eleison",
+  "forms": [
+   "Kyrie eleison",
+   "Kyrie elei-"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "'Lord, have mercy.' Galland says the whole devotion of the Greek people is signs of the cross and Kyrie eleison. In a procession for rain at Chios a child sings it and the others answer 'Kyrie vrexe', Lord, send rain.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "agio-vima",
+  "type": "word",
+  "name": "Agio Vima",
+  "forms": [
+   "Agio Vima",
+   "Vima"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "'The place where the altar is' in a Greek church. Greek hagion bema, the sanctuary behind the screen.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "pronao",
+  "type": "word",
+  "name": "Pronao",
+  "forms": [
+   "pronao"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Galland glosses it as the nave of the monastery church on Chios, where there are columns of porphyry and white marble. Greek pronaos is properly the vestibule or narthex before the nave.",
+  "sources": [],
+  "checked": false
+ }
+]

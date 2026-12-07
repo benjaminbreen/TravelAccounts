@@ -1,0 +1,49 @@
+[
+  {
+    "first": "prise",
+    "second": "prix",
+    "correct": "prise",
+    "verdict": "first",
+    "note": "Five letters with a final e; the fourth could be s or x."
+  },
+  {
+    "first": "sol",
+    "second": "sols",
+    "correct": "sol.",
+    "verdict": "first"
+  },
+  {
+    "first": "ap=",
+    "second": "ap",
+    "correct": "ap",
+    "verdict": "second",
+    "note": "A single long stroke set off from the word, a line filler, not =."
+  },
+  {
+    "first": "le lundy",
+    "second": "",
+    "correct": "",
+    "verdict": "second",
+    "note": "The insertion 'nous partismes de là,' begins directly after 'Enfin,' above 'le', so 'le lundy' follows it."
+  },
+  {
+    "first": "",
+    "second": "le lundy",
+    "correct": "le lundy",
+    "verdict": "second",
+    "note": "Same point as the previous record."
+  },
+  {
+    "first": "nuit",
+    "second": "nuict",
+    "correct": "nuict",
+    "verdict": "second"
+  },
+  {
+    "first": "",
+    "second": "quoy qu il fut deux heures apres mi nuit avant que de pouvoir mettre a terre",
+    "correct": "^quoy qu'il fut deux heures apres mi nuit avant que de pouvoir mettre a terre^",
+    "verdict": "second",
+    "note": "Left-margin passage with a caret repeated after 'quatre heures,': an insertion to the text, not a note. It reads 'mi nuit'. Moved from 'margin' into the text."
+  }
+]

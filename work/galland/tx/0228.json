@@ -1,0 +1,22 @@
+{
+ "leaf": 228,
+ "kind": "journal",
+ "running_head": "13",
+ "entries": [
+  {
+   "continued": true,
+   "date_ms": "",
+   "date_iso": null,
+   "place_ms": "",
+   "margin": "",
+   "text": "la paix que ces Corsaires de Tunis ont\nauec les Anglois, les Soldats qui vinrent\nà bord se comport~~oient~~^erent^, comme si tout le\nvaisseau eust esté a leur disposition. ~~Car~~\npendant que ~~d'autres~~ ^les vns^ amusoient le Capi-\ntaine par des entretiens friuoles, ~~on vit~~ ^les autres^\nemporter ^ent^ impunement vne belle boussole\nsuspendüe en l'air, des compas sans les-\nquels on ne peut supputer la Nauigation\nsur les Cartes Marines, vn Astrolabe, de la\npoudre à Canon, du linge, et vn gros Mous=\nqueton de fonte qui valoit beaucoup d'ar-\ngent. Nostre Capitaine fut dans vne mor\ntification d'autant plus grande de cet\naffront qu'il auoit commandé en guerre\nvn vaisseau du Roy d'Angleterre, et qu'\nvne pareille affaire ne luy estoit point\narriuée depuis trente ans qu'il alloit\nà la mer. J'appris depuis à mon voiage\nde Chio que cette auanture auoit serui\nde passetemps presque a toute la ville.",
+   "translation": "the peace that these corsairs of Tunis have with the English, the soldiers who came aboard behaved as if the whole ship had been at their disposal. While some of them kept the captain busy with idle talk, the others carried off with impunity a fine compass hung in gimbals, the dividers without which one cannot work out the ship's course on the sea charts, an astrolabe, gunpowder, linen, and a large bronze musketoon that was worth a good deal of money. Our captain was all the more mortified by this affront because he had commanded one of the King of England's ships in war, and nothing of the kind had happened to him in the thirty years he had been going to sea. I learned later, on my journey to Chio [Chios], that this adventure had amused almost the whole town.",
+   "lat_ms": "",
+   "lon_ms": "",
+   "lat": null,
+   "lon": null
+  }
+ ],
+ "uncertain": "Later hand (faint, smaller): \"erent\" written above the ending of \"comportoient\" (to make \"comporterent\"), the old ending not struck; \"les vns\" written above \"d'autres\", which is not struck; \"on vit\" struck with \"les autres\" written above and to the right, with a caret; \"ent\" written above the end of \"emporter\" (to make \"emporterent\"). \"Car\" struck at the end of line 4, apparently in Galland's ink. \"seruy\" read with a final y. Page ends with a full stop and a line-filling stroke; no catchword. Adjudicated: 'oient' and 'd'autres' are struck.",
+ "summary": "Despite the peace between Tunis and England, the Tunisian soldiers who came aboard behaved as if they owned the ship, carrying off a compass, dividers, an astrolabe, gunpowder, linen and a bronze musketoon while others distracted the captain, a former commander of an English royal ship who had never suffered such an affront in thirty years at sea."
+}

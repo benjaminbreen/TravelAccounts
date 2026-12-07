@@ -1,0 +1,18 @@
+{
+ "leaf": 475,
+ "kind": "journal",
+ "running_head": "260",
+ "entries": [
+  {
+   "continued": true,
+   "date_ms": "lundy 30.",
+   "date_iso": "1680-09-30",
+   "place_ms": "",
+   "margin": "30. oct.",
+   "text": "^nous y beumes le caffé^\n~~maniere d'entretien~~ dans vn lieu ou\non le vendoit. Mais il fallut nous priuer\n~~de ce passetemps~~ les ~~autres~~ iours ~~qui suiuirent~~ ^suiuants^\nparceque les Turcs aiant remarqué la\nnouuelle Lune le Mardi au soir apres le\nsoleil couché, ils commencerent de ~~la~~ leur\nRamazan, ce que nostre Reis annonça par\nvn coup de perrier qu'il fit tirer, et ^ils^ ne\nmangerent ^plus^ que la nuict. Les Juifs auoient\naussi pris le mesme iour le premier de leur\nannée qu'ils nomment Rosch haschana dont\nils celebrerent la feste ^tout[?]^ ce iour la et le lendemain,\nMais auec tant de scrupule ou plustost de su\nperstition, que ceux qui estoient restés dans\nleurs bastimens n'en sortirent point ^pendant^ ces deux\niours. ~~la~~ Cependant nous ne pusmes\nquitter cet endroit que le lundy 30. c'est\npourquoy nous eusmes tout le temps de\nnous promener et de considerer les enuirons,\nque i'eus plus de curiosité de voir apres\nauoir leu deux Inscriptions Grecques et",
+   "translation": "We drank coffee there in a place where it was sold. But we had to go without it on the following days, because the Turks, having observed the new moon on the Tuesday evening after sunset, began their Ramazan [Ramadan], which our Reis [captain] announced by firing a shot from a perrier [small swivel gun], and they no longer ate except at night. The Jews had also taken the same day as the first of their year, which they call Rosch haschana, whose feast they celebrated all [?] that day and the next, but with so much scruple, or rather superstition, that those who had stayed in their boats did not leave them during those two days.\n\nHowever, we could not leave this place until Monday the 30th, so that we had all the time we wanted to walk about and look at the surroundings, which I was all the more curious to see after having read two Greek inscriptions and"
+  }
+ ],
+ "uncertain": "The first line, 'nous y beumes le caffé', is written above the first text line, beside the page number, with a bracket mark at the left, and replaces 'maniere d'entretien', which is struck (it completes 'Nous busmes le' at the foot of the previous page, where the rest of that line was struck). Line 3: 'de ce passetemps' and 'autres' struck; 'qui suiuirent' struck with 'suiuants' above. 'ils' inserted above 'ne' and 'plus' above 'que'. Line 12: a short word above 'feste ce', read as 'tout' with doubt. In the first line 'beumes' could be 'bumes'. Line 16: 'la' struck before 'Cependant'. The margin date '30. oct.' may be in a different hand. Year not stated on the page; date_iso left null as on the previous leaf (30 October fell on a Monday in 1679). Paraph at foot not transcribed.",
+ "summary": "At Camarais the travellers drank coffee until the Turks began Ramadan at the new moon on Tuesday evening, announced by the Reis with a gun-shot; the Jews kept Rosh Hashana the same day and the next and would not leave their boats. Held there until Monday the 30th, Galland explored the surroundings, prompted by two Greek inscriptions he had read."
+}

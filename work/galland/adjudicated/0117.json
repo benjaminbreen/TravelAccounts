@@ -1,0 +1,77 @@
+[
+  {
+    "first": "Varoust",
+    "second": "Varous",
+    "correct": "Varous[?]",
+    "verdict": "unreadable",
+    "note": "'Varous' is clear; one more letter follows under the start of the stroke that cancels 'que les Grecs luy' and cannot be told (t, i or a second s)."
+  },
+  {
+    "first": "le Pacha",
+    "second": "",
+    "correct": "~~le Pacha~~",
+    "verdict": "second",
+    "note": "A line runs along the foot of 'le Pacha' and 'celuy' is written above; taken as cancelled."
+  },
+  {
+    "first": "de",
+    "second": "du",
+    "correct": "^du^",
+    "verdict": "second",
+    "note": "'du' is written heavily over the earlier word, with a looped d."
+  },
+  {
+    "first": "de",
+    "second": "du",
+    "correct": "~~de~~[?] ~~la part du~~",
+    "verdict": "neither",
+    "note": "The stroke through 'la part' runs on through 'du'; 'de' at the end of the line above is blotted and seems struck too."
+  },
+  {
+    "first": "s qui n",
+    "second": "a",
+    "correct": "^s^[?] qui n'~~est~~",
+    "verdict": "first",
+    "note": "'qui' is not struck; the stroke begins at 'n'est'. The small letter above 'vieillesse' is doubtful (s or a)."
+  },
+  {
+    "first": "Canée",
+    "second": "cannée",
+    "correct": "cannée[?]",
+    "verdict": "second",
+    "note": "Marginal rewriting: 'ca', a blotted stroke, then 'nnée'/'née'; double n is the likelier."
+  },
+  {
+    "first": "la",
+    "second": "sa",
+    "correct": "sa",
+    "verdict": "second",
+    "note": "Long s: 'sa prise'."
+  },
+  {
+    "first": "+++ +++",
+    "second": "‡ voi plus ‡",
+    "correct": "+++ voit[?] ~~[illegible]~~ plus ~~que de~~[?] / +++",
+    "verdict": "second",
+    "note": "The sign is three crossed strokes in both places (a matter of rendering). After the first sign the margin has a word beginning 'voi', a struck line, and 'plus' followed by struck words; the first reader gave these only as illegible struck words."
+  },
+  {
+    "first": "la Brauoure",
+    "second": "sa Bravoure",
+    "correct": "sa Bravoure",
+    "verdict": "second",
+    "note": "Later hand, pointed v."
+  },
+  {
+    "first": "paruenu",
+    "second": "parvenu",
+    "correct": "parvenu",
+    "verdict": "second"
+  },
+  {
+    "first": "reuetu",
+    "second": "revetu",
+    "correct": "revetu",
+    "verdict": "second"
+  }
+]

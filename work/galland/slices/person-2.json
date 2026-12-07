@@ -1,0 +1,1171 @@
+[
+ {
+  "type": "person",
+  "key": "andrew-of-crete",
+  "forms": [
+   "André de Crete",
+   "André"
+  ],
+  "leaves": [
+   134,
+   135,
+   265
+  ],
+  "what": [
+   "André de Crete, called Patriarch of Hierusalem, author of the Canon, a penitential prayer of 253 verses still sung in the Greek church (134-135).",
+   "Homilies at Neamoni (265)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "cartanus-joannicius",
+  "forms": [
+   "Joannicius Cartanus"
+  ],
+  "leaves": [
+   135,
+   136,
+   137
+  ],
+  "what": [
+   "Caloyer of Corfou, author of a book in vulgar Greek printed at Venice in 1556 that claims to gather the Old and New Testament, held apocryphal by the Greek church. Galland lists chapters 166-172 on the childhood of Christ and will send the book to France (135-137)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "saint-joseph",
+  "forms": [
+   "S[ain]t. Joseph",
+   "Joseph"
+  ],
+  "leaves": [
+   136
+  ],
+  "what": [
+   "In the chapter titles of Cartanus's book: makes a bed for a neighbour and Jesus lengthens a board (136)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "dalence",
+  "forms": [
+   "Dalencé"
+  ],
+  "leaves": [
+   148
+  ],
+  "what": [
+   "M. Dalencé, in whose cabinet at Paris Galland had seen unpetrified shells of the large sea urchin (148)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "belon-pierre",
+  "forms": [
+   "Belon"
+  ],
+  "leaves": [
+   151,
+   152,
+   452,
+   453
+  ],
+  "what": [
+   "Pierre Belon, Observations: cited for the thistle Ascolymbros, also called Glycirrhizam (151-152).",
+   "Pierre Belon, Observations: Galland faults him for taking Petra for the town of Mytilene on his passage from Constantinople to Alexandria, and for ending the Hellespont at Gallipoli; says he attended more to nature than to ancient geography, and that such mistakes show he did not draw on Gyllius's papers (452-453)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "captain-of-the-tartane",
+  "forms": [
+   "capitaine de la Tartane",
+   "nostre Capitaine",
+   "notre Capitaine",
+   "notre capitaine",
+   "nostre Pilote"
+  ],
+  "leaves": [
+   152,
+   155,
+   159,
+   160,
+   169,
+   170
+  ],
+  "what": [
+   "Master of the French tartane on which Galland sails from la Canée; tells him how to make fire with ferula stalks (152); refuses the Proveditor's bargain at Cerigo (169-170). The pilot is mentioned at 155 and 160."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "stephanus-of-byzantium",
+  "forms": [
+   "Stephanus"
+  ],
+  "leaves": [
+   163,
+   350
+  ],
+  "what": [
+   "Stephanus (of Byzantium): cited for the names Porphyrussa and Cythera of Cerigo, the latter from Cytherus of Phoenicia (163).",
+   "Stephanus of Byzantium, Ethnica. Cited for the derivation of Phocæa from the seals (phoca) that followed the colony (350)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "cytherus",
+  "forms": [
+   "Cytherus"
+  ],
+  "leaves": [
+   163
+  ],
+  "what": [
+   "Cytherus of Phoenicia, who according to Stephanus gave his name to Cythera (163)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "pausanias",
+  "forms": [
+   "Pausanias"
+  ],
+  "leaves": [
+   164,
+   165,
+   167,
+   350,
+   405,
+   441,
+   461,
+   462
+  ],
+  "what": [
+   "Pausanias (Description of Greece), quoted in Latin translation on Cythera, the cape Platanistus and the forty stades to Onougnathos (164-165); used to compare the ancient and present town of Cerigo (167).",
+   "Pausanias, Description of Greece. Cited for Phocæa taking its name from the settlers from Phocis (350); one of the three authors Galland had with him at Parakila (405).",
+   "Pausanias, cited for the channel (Euripus) that divided Mytilene, compared with Cnidus (441-442), and, with the marginal reference 'L. 10.', for the story of Cycnus, Tennes and the axe of Tenedos (461-462)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "guillet-georges",
+  "forms": [
+   "Guillet",
+   "Ancienne et nouuelle",
+   "Critique"
+  ],
+  "leaves": [
+   164,
+   165,
+   166
+  ],
+  "what": [
+   "Georges Guillet, 'Athenes ancienne et nouvelle': blamed for taking the cape Platanistus for an island through misreading the Latin Pausanias; his 'Critique' also shows little Latin (164-165). Galland complains of the approval the book had in Paris (166)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "spon-jacob",
+  "forms": [
+   "M[onsieu]r. Spon"
+  ],
+  "leaves": [
+   166,
+   464
+  ],
+  "what": [
+   "Jacob Spon, who corrected the faults in Guillet's book (166).",
+   "Jacob Spon, one of the latest to write of the Dardanelles castles; he holds that Abydos was not at the site of the castle of Asia because the channel is not narrowest there. Galland disagrees, arguing from the speed of the current (464-465)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "heraclides",
+  "forms": [
+   "Heraclides"
+  ],
+  "leaves": [
+   168
+  ],
+  "what": [
+   "Heraclides, 'Traitté des Republiques' (the surviving excerpts): the people of Cythera lived on cooked cheese and figs, had honey and wine, and were hard-working and fond of money (168)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "provveditore-of-cerigo",
+  "forms": [
+   "tout a fait du Prouediteur",
+   "le Prouéditeur",
+   "le Prouediteur le luy",
+   "Le Prouediteur fit"
+  ],
+  "leaves": [
+   168,
+   169,
+   170
+  ],
+  "what": [
+   "Venetian Proveditor of Cerigo. The islanders complain less of him than of the Chancellor and the Ragionat (168); he tries to get barley from the captain of the tartane against a promise of wheat (169-170)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "french-consul-cerigo",
+  "forms": [
+   "le fils du Consul aiant",
+   "le fils du consul",
+   "Pere qui estoit venu"
+  ],
+  "leaves": [
+   169
+  ],
+  "what": [
+   "The consul of France at Cerigo, who comes for his due of one piastre, and his son, sent by the Proveditor to propose the exchange of barley for wheat (169). Not named."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "charetis",
+  "forms": [
+   "charetis"
+  ],
+  "leaves": [
+   180,
+   181,
+   182,
+   183,
+   184
+  ],
+  "what": [
+   "Caloyer who preached the funeral oration at Milo (180-182, not named there); Galland visits him and hears him lament the ignorance of the Greek clergy; he is from Candia and studied at Zante (183-184). The reading of the name is doubtful."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "platon",
+  "forms": [
+   "Platon"
+  ],
+  "leaves": [
+   181
+  ],
+  "what": [
+   "Plato, quoted by the Caloyer in his funeral oration among profane authors (181)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "guillet",
+  "forms": [
+   "Guillet"
+  ],
+  "leaves": [
+   183,
+   219,
+   406
+  ],
+  "what": [
+   "Georges Guillet, author of Athenes ancienne et nouvelle, written in the name of a supposed brother; Galland alludes to the conversation there with the Damaskinos of Athens (183) and to his quarrel with Spon over Syra (219).",
+   "Georges Guillet [de Saint-George], author of books on Athens and Sparta. Galland asks him 'and his geographers' whether he wrongs Strabo and Pliny in doubting their figures for the circuit of Lesbos (406)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "damaskinos",
+  "forms": [
+   "Damaskinos Jeromonachos"
+  ],
+  "leaves": [
+   183
+  ],
+  "what": [
+   "Hieromonk of Athens, interlocutor of the 'false brother' in Guillet's book (183)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "louis-xiv",
+  "forms": [
+   "ordre du Roy",
+   "Galeres du Roy",
+   "du Roi",
+   "sa Majesté",
+   "Sa Majesté"
+  ],
+  "leaves": [
+   185,
+   186,
+   187,
+   188,
+   190,
+   202,
+   231,
+   242
+  ],
+  "what": [
+   "The king of France, not named: his ship and galleys (185-188, 202, 231); insolent words about him punished at Constantinople (190); the volume of rare plants published by his magnificence (242)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "ciurani",
+  "forms": [
+   "Ciurani"
+  ],
+  "leaves": [
+   187
+  ],
+  "what": [
+   "Venetian ambassador brought to Constantinople by Venetian warships, which were in trouble for sheltering slaves (187)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "grand-vizir",
+  "forms": [
+   "Grand vizir",
+   "Grand Visir",
+   "Grand Vizir",
+   "Vizir",
+   "vizir"
+  ],
+  "leaves": [
+   187,
+   212,
+   333,
+   334,
+   335,
+   336
+  ],
+  "what": [
+   "The Grand Vizier, not named; Guilleragues had seen him only incognito (187). The contents list speaks of his greed (212).",
+   "Not named. Has the secretary of the Dutch resident bastinadoed (333); keeps the English capitulations to strike out an article, and returns them unchanged only for thirty thousand écus (334-336)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "capitan-pacha",
+  "forms": [
+   "Capitan Pacha"
+  ],
+  "leaves": [
+   189,
+   190
+  ],
+  "what": [
+   "Ottoman admiral; on Guilleragues's complaint had a Maltese renegade, captain of a galley, given three hundred blows, of which he died (190)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "matthiole",
+  "forms": [
+   "Matthiole"
+  ],
+  "leaves": [
+   198,
+   199
+  ],
+  "what": [
+   "Mattioli, commentator on Dioscorides; Galland corrects him on the anemone (number of petals, month of flowering) and says he had not travelled beyond parts of Germany; he criticises Belon (198-199)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "dioscoride",
+  "forms": [
+   "Dioscoride"
+  ],
+  "leaves": [
+   198,
+   199,
+   241
+  ],
+  "what": [
+   "Dioscorides, of Anazarbus in Cilicia, who treats the plants of his own country and the Levant (198); his description of the Leontopetalon confirmed (241)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "belon",
+  "forms": [
+   "Belon",
+   "Bélon"
+  ],
+  "leaves": [
+   199,
+   211
+  ],
+  "what": [
+   "Pierre Belon, whose travel observations Mattioli criticises (199); the contents list announces a refutation of him as a better naturalist than geographer (211)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "philippe-le-pere",
+  "forms": [
+   "Philippe le Pere"
+  ],
+  "leaves": [
+   200
+  ],
+  "what": [
+   "Emperor Philip the elder; large bronze coin struck in Egypt, reverse a woman holding a head of Serapis (200)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "numerien",
+  "forms": [
+   "Numerion"
+  ],
+  "leaves": [
+   200,
+   201
+  ],
+  "what": [
+   "Emperor Numerian (written Numerion on 200, Numerien across a line break on 201); small Egyptian coin with an eagle and the letters LB (200); another with the word for legion in full (201)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "moreau-de-mautour",
+  "forms": [
+   "Moreau de Mautour"
+  ],
+  "leaves": [
+   204,
+   205,
+   517
+  ],
+  "what": [
+   "Censor; signs 'Lû & examiné' at the end of the second letter (204) and the approbation of 5 June 1715 for printing (205).",
+   "Later hand in the margin beside the signature: 'Veu[?] et examiné Moreau de Mautour' (517). Not in Galland's text."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "chancelier",
+  "forms": [
+   "le Chancelier"
+  ],
+  "leaves": [
+   205
+  ],
+  "what": [
+   "The Chancellor of France in 1715, not named, by whose order the manuscripts were examined (205)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "ladvocat",
+  "forms": [
+   "Ladvocat"
+  ],
+  "leaves": [
+   209
+  ],
+  "what": [
+   "Author of the Dictionnaire historique, whose supplement attributes the fables of Pilpai to Galland (209, later note)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "pilpai",
+  "forms": [
+   "Pilpai"
+  ],
+  "leaves": [
+   209
+  ],
+  "what": [
+   "Pilpay, named for the fables (1714, 2 vols) attributed to Galland (209, later note)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "bourgeon",
+  "forms": [
+   "Bourgeon"
+  ],
+  "leaves": [
+   210,
+   247
+  ],
+  "what": [
+   "Maker of paper cut-outs admired at Paris, to which the Dutch consul's cut-out is compared (247; contents 210). The name is an insertion over a struck word."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "strabon",
+  "forms": [
+   "Strabon"
+  ],
+  "leaves": [
+   211
+  ],
+  "what": [
+   "Strabo; an error of his is announced in the contents list (211)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "benier",
+  "forms": [
+   "Bénier"
+  ],
+  "leaves": [
+   212
+  ],
+  "what": [
+   "Jesuit father whose observations on the channel of the Black Sea are listed in the contents (212). Spelling Bénier or Besnier."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "charles-ii",
+  "forms": [
+   "Roy d'Angleterre"
+  ],
+  "leaves": [
+   228
+  ],
+  "what": [
+   "King of England, not named; the English captain had commanded one of his ships in war (228)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "marc-aurele",
+  "forms": [
+   "M[arc]. Aurele"
+  ],
+  "leaves": [
+   232
+  ],
+  "what": [
+   "Marcus Aurelius; a letter of his as Caesar to the mystae of Bacchus Briseus, thanking them for congratulations on the birth of a son, on the marble at Smyrna (232)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "domitien",
+  "forms": [
+   "Domitien"
+  ],
+  "leaves": [
+   232,
+   233
+  ],
+  "what": [
+   "Emperor Domitian; his name deliberately erased in the oldest of the Smyrna inscriptions (232-233)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "oenomaus",
+  "forms": [
+   "Oenomaus"
+  ],
+  "leaves": [
+   233
+  ],
+  "what": [
+   "Dedicator of a base to Bacchus Briseus at Smyrna, inscribed on two sides (233)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "antonin",
+  "forms": [
+   "Antonin"
+  ],
+  "leaves": [
+   239
+  ],
+  "what": [
+   "Name in a Greek Christian inscription in the church dug up below the castle at Smyrna: Lord, have mercy on your servant Antonin (239)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "saint-basile",
+  "forms": [
+   "Basile"
+  ],
+  "leaves": [
+   240
+  ],
+  "what": [
+   "St Basil; his canonical letters in a Greek manuscript of councils bought at Smyrna (240)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "pierre-d-alexandrie",
+  "forms": [
+   "De Pierre"
+  ],
+  "leaves": [
+   240
+  ],
+  "what": [
+   "Peter, patriarch of Alexandria; canonical letters in the same manuscript (240)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "denys-d-alexandrie",
+  "forms": [
+   "Denis"
+  ],
+  "leaves": [
+   240
+  ],
+  "what": [
+   "Dionysius, patriarch of Alexandria; canonical letters in the same manuscript (240)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "pline",
+  "forms": [
+   "Pline"
+  ],
+  "leaves": [
+   241,
+   248
+  ],
+  "what": [
+   "Pliny, Natural History: his marks of the Leontopetalon (241); the word Pagurus (248)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "le-duc",
+  "forms": [
+   "Le Duc",
+   "le Duc"
+  ],
+  "leaves": [
+   241,
+   242,
+   243,
+   244,
+   245,
+   246
+  ],
+  "what": [
+   "Learned physician at Smyrna, physician to the Dutch merchants (struck text calls him of Normandy); shows Galland the Leontopetalon and other plants (241-243), tells of his plague cures (244) and of the ladies who swallow quicksilver (244-245); introduces him to the Dutch consul (245-246)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "academie-des-sciences",
+  "forms": [
+   "de l'Academie"
+  ],
+  "leaves": [
+   242
+  ],
+  "what": [
+   "The Académie des Sciences, cited for the first volume of rare plants published under the king, where the Leontopetalon is engraved (242)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "vandam",
+  "forms": [
+   "Vandam",
+   "Consul d'Hollande"
+  ],
+  "leaves": [
+   246,
+   247,
+   248
+  ],
+  "what": [
+   "Dutch consul at Smyrna; shows a cabinet of shells from the gulf, dried hermit crabs and sea spiders, and a paper cut-out of the Seraglio (246-248)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "magy",
+  "forms": [
+   "Magy"
+  ],
+  "leaves": [
+   249
+  ],
+  "what": [
+   "Director and shareholder of the Levant Company, who maintains Galland on this journey; came with Guilleragues, sent by Colbert to pay Nointel's debts; approved the trip to Chio. The whole passage is struck (249)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "rendi",
+  "forms": [
+   "Rendi"
+  ],
+  "leaves": [
+   261,
+   264,
+   266
+  ],
+  "what": [
+   "French vice-consul at Chio, chosen and named by the consul at Smyrne; takes Galland to Neamoni with a friend who knows the abbot (261); with him in the church (264); believed there were more manuscripts in the tower (266). The name is marked doubtful at 261."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "pere-basile-capucin",
+  "forms": [
+   "Pere Basile",
+   "Pere Superieur",
+   "P[ere]. Superieure"
+  ],
+  "leaves": [
+   261,
+   285
+  ],
+  "what": [
+   "Superior of the French Capuchins at Chio, from Noyon; lodges Galland in the convent (261); preaches twice in vulgar Greek at the processions for rain (285); his sermons are unpolished but moving (285-286)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "empress-irene",
+  "forms": [
+   "Irene"
+  ],
+  "leaves": [
+   262
+  ],
+  "what": [
+   "Empress, to whom the foundation of Neamoni is attributed; called mother of Constantin (262)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "constantine-vi",
+  "forms": [
+   "Constantin"
+  ],
+  "leaves": [
+   262
+  ],
+  "what": [
+   "Emperor, son of Irene; Galland calls him 'fils de Léon Copronyme' (262)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "leo-copronymus",
+  "forms": [
+   "Léon Copronyme"
+  ],
+  "leaves": [
+   262
+  ],
+  "what": [
+   "Named as father of the Constantin whose mother was Irene (262). Copronymus was the surname of Constantine V, father of Leo IV; the phrase runs the two together."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "john-chrysostom",
+  "forms": [
+   "saint Chrysostome",
+   "Chrysostome"
+  ],
+  "leaves": [
+   265,
+   379
+  ],
+  "what": [
+   "Homilies among the Greek manuscripts in the church of Neamoni (265).",
+   "St John Chrysostom; manuscripts of his works were among the books of the monastery (379)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "basil-of-caesarea",
+  "forms": [
+   "S[ain]t. Basile"
+  ],
+  "leaves": [
+   265,
+   266
+  ],
+  "what": [
+   "Homilies among the manuscripts at Neamoni (265, where the name is divided 'saint / Basile'); his canonical letters in the volume of councils in the abbot's room (266)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "ephrem",
+  "forms": [
+   "sainct Ephrem",
+   "saint Ephrem"
+  ],
+  "leaves": [
+   265,
+   272
+  ],
+  "what": [
+   "Homilies at Neamoni (265); a volume of his works without beginning or end shown at the monastery of saint Minas (272)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "gregory-of-nyssa",
+  "forms": [
+   "goire de Nysse"
+  ],
+  "leaves": [
+   265
+  ],
+  "what": [
+   "Homilies at Neamoni (265). The name is divided 'S. Gre- / goire de Nysse'."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "germanus-of-constantinople",
+  "forms": [
+   "S[ain]t. Germain"
+  ],
+  "leaves": [
+   265
+  ],
+  "what": [
+   "Patriarch of Constantinople; homilies at Neamoni (265)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "john-the-faster",
+  "forms": [
+   "saint Jean le Jeusneur"
+  ],
+  "leaves": [
+   265
+  ],
+  "what": [
+   "Patriarch of Constantinople; homilies at Neamoni (265)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "peter-of-alexandria",
+  "forms": [
+   "Pierre"
+  ],
+  "leaves": [
+   266
+  ],
+  "what": [
+   "Patriarch of Alexandria; canonical letters in the volume of councils at Neamoni (266)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "dionysius-of-alexandria",
+  "forms": [
+   "Denis"
+  ],
+  "leaves": [
+   266
+  ],
+  "what": [
+   "Patriarch of Alexandria; canonical letters in the volume of councils at Neamoni (266)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "theophilus-of-alexandria",
+  "forms": [
+   "Theophile"
+  ],
+  "leaves": [
+   266
+  ],
+  "what": [
+   "Patriarch of Alexandria; canonical letters in the volume of councils at Neamoni (266)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "justinian",
+  "forms": [
+   "Justinien"
+  ],
+  "leaves": [
+   266
+  ],
+  "what": [
+   "Emperor; his Novels in the volume of councils at Neamoni (266)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "heraclius",
+  "forms": [
+   "raclius"
+  ],
+  "leaves": [
+   266
+  ],
+  "what": [
+   "Emperor; his Novels in the volume of councils at Neamoni (266). The name is divided 'He- / raclius'."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "epiphanius",
+  "forms": [
+   "saint Epiphane"
+  ],
+  "leaves": [
+   266
+  ],
+  "what": [
+   "His treatise on heresies stands at the end of the volume of councils at Neamoni (266)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "john-climacus",
+  "forms": [
+   "saint Jean Clima"
+  ],
+  "leaves": [
+   266
+  ],
+  "what": [
+   "A well-written manuscript of him at Neamoni (266). The name is divided 'Clima- / que'."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "pope",
+  "forms": [
+   "Pape",
+   "Sa Sainteté"
+  ],
+  "leaves": [
+   280,
+   290,
+   331
+  ],
+  "what": [
+   "The Latins of Chio recognise his authority and he names their bishop (280, 290); 'Grecs latinisés' properly means Greeks who go to Rome to recognise him (331)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "lumaca",
+  "forms": [
+   "Pere Lumaca"
+  ],
+  "leaves": [
+   285,
+   286
+  ],
+  "what": [
+   "Jesuit of Chio; preaches in vulgar Greek at the processions for rain (285); Galland had heard him preach in Italian at Naxie before Nointel; learned, obliging, good company (286). The name is marked doubtful both times."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "isidore-of-chios",
+  "forms": [
+   "S[ain]t. Isidore"
+  ],
+  "leaves": [
+   287
+  ],
+  "what": [
+   "Patron of the town of Chio, where the place of his martyrdom is shown; rain fell on his feast, eight days after the processions (287)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "numerian",
+  "forms": [
+   "Numérien"
+  ],
+  "leaves": [
+   287
+  ],
+  "what": [
+   "Emperor under whom saint Isidore was martyred, according to the Roman Martyrology (287)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "martyrologe-romain",
+  "forms": [
+   "Martyrologe Romain"
+  ],
+  "leaves": [
+   287
+  ],
+  "what": [
+   "Book cited for the date of saint Isidore's martyrdom (287)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "ballarini",
+  "forms": [
+   "Ballarini"
+  ],
+  "leaves": [
+   288,
+   289
+  ],
+  "what": [
+   "Venetian ambassador at the Porte during the siege of Candie; had the order revoked that put the Latin bishop of Chio under the Greek metropolitan (289; the affair begins at 288)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "vincenzo-giustiniani",
+  "forms": [
+   "Vincenzo Jus",
+   "Vincenzo"
+  ],
+  "leaves": [
+   297,
+   298,
+   301
+  ],
+  "what": [
+   "Author of a manuscript history of Chio in Italian, seen by Galland; lived over a hundred years before and was employed in France under Charles 9e (297-298). Galland thinks the Histoire de Chio printed in France in quarto was made from it; it blames the Justiniani for withholding the tribute (298). Cited on the corruption of Chio into Scio (301). Written 'Vincenzo Jus= / tiniani' (297) and 'Vincenzo[?] Iustiniani' (301)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "charles-ix",
+  "forms": [
+   "Charles 9e"
+  ],
+  "leaves": [
+   298
+  ],
+  "what": [
+   "King of France in whose time Vincenzo Justiniani had employment in France (298)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "piali-pasha",
+  "forms": [
+   "Piali Bacha"
+  ],
+  "leaves": [
+   299
+  ],
+  "what": [
+   "Commander of the galley fleet; surprised and took the town of Chio in 1566 (299)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "suleiman-i",
+  "forms": [
+   "Sultan Soliman",
+   "grand Soliman"
+  ],
+  "leaves": [
+   299,
+   320
+  ],
+  "what": [
+   "Sultan under whom Chio was taken in 1566 (299); father of Sultan Selim (320)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "isis",
+  "forms": [
+   "Isis"
+  ],
+  "leaves": [
+   312
+  ],
+  "what": [
+   "Deity named with Serapis and Harpocrates in a Greek inscription on a small column in the Capuchins' garden at Chio, a vow for a whole family (312)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "serapis",
+  "forms": [
+   "Sera"
+  ],
+  "leaves": [
+   312
+  ],
+  "what": [
+   "Deity named in the same inscription (312). The name is divided 'Sera / pis'."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "harpocrates",
+  "forms": [
+   "Harpocrates"
+  ],
+  "leaves": [
+   312
+  ],
+  "what": [
+   "Deity named in the same inscription (312)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "lucius-verus",
+  "forms": [
+   "Lucius Verus"
+  ],
+  "leaves": [
+   312
+  ],
+  "what": [
+   "Emperor, colleague of Marc Aurele; honoured in an inscription in the wall of a private house at Chio (312)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "marcus-aurelius",
+  "forms": [
+   "Marc Aurele"
+  ],
+  "leaves": [
+   312
+  ],
+  "what": [
+   "Emperor with whom Lucius Verus shared the empire (312)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "pompeius-latrius",
+  "forms": [
+   "Pompeius",
+   "Latrius"
+  ],
+  "leaves": [
+   312
+  ],
+  "what": [
+   "Had the inscription to Lucius Verus set up for the people of Chio; styled 'protos strategos' (312). The name is divided over two lines."
+  ]
+ }
+]

@@ -1,0 +1,22 @@
+{
+ "leaf": 226,
+ "kind": "journal",
+ "running_head": "11",
+ "entries": [
+  {
+   "continued": true,
+   "date_ms": "",
+   "date_iso": null,
+   "place_ms": "",
+   "margin": "",
+   "text": "~~plus~~ aisé d'imaginer. ~~que de l'exprimer~~.\nJ'appris en sortant de cette prison que\nma precaution n'auoit pas esté inutile.\nCar, quoyque ce vaisseau qui nous\nauoit desia quitté et qui retournoit au\nport de Chio fut vn vaisseau de Tunis,\nNeantmoins le Capitaine n'auoit pas\nlaissé de demander au Pilote qui luy\nauoit esté enuoié, ^quels passagers il y auoient, s'ils estoient Venitiens ou François^ ~~si outre les passagers Veni\ntiens, puisque le vaisseau venoit de\nVenise il n'y en auoit point de François~~\nIl menaça mesme vn Maronite qu'il\nfit venir ~~aussi~~ deuant luy, de le mettre\nsous le baston pour le luy faire auoüer.\nMais, l'vn et l'autre eurent assés de\nresolution et de constance pour ne\nrien déclarer, quoyqu'il y eut vn\nVenitien qui s'estoit déguisé en Mari=\nnier, et trois François dont i'estois l'vn\nqui m'estois caché de la maniere\nque i'ay dite. Vn autre s'estoit ~~caché~~ ^a demi[?] enseveli dans le grauier qui servoit de leste.^",
+   "translation": "easy to imagine.\n\nOn coming out of this prison I learned that my precaution had not been useless. For although this ship, which had already left us and was returning to the port of Chio [Chios], was a ship of Tunis, the captain had nevertheless asked the pilot who had been sent to him what passengers there were on board, whether they were Venetians or Frenchmen. He even threatened a Maronite, whom he had brought before him, to put him under the stick to make him confess it. But both of them had enough resolve and steadfastness to declare nothing, although there was a Venetian who had disguised himself as a sailor, and three Frenchmen, of whom I was one, who had hidden myself in the way I have described. Another had half [?] buried himself in the gravel that served as ballast.",
+   "lat_ms": "",
+   "lon_ms": "",
+   "lat": null,
+   "lon": null
+  }
+ ],
+ "uncertain": "Page number read as 11 (written like \"ιι\"). Line 1: \"plus\" and \"que de l'exprimer\" struck. Later hand (faint): \"quels passagers il y auoient, s'ils estoient Venitiens ou François\" written above and beside line 9, replacing Galland's struck passage \"si outre les passagers Venitiens, puisque le vaisseau venoit de Venise il n'y en auoit point de François\" (lines 9-11). \"aussi\" struck in \"fit venir aussi\". At the foot, \"caché\" appears struck or overwritten, and an addition runs into the right margin: \"adroit[?] enseveli dans le\" in faint ink, then \"grauier qui servoit de leste.\" in darker ink; the first word may be an abbreviation of \"adroitement\"; whose hand the darker part is cannot be told. \"vaisseau\" in line 4 has a stroke through its last letter (perhaps a struck x or a comma). \"Neantmoins\" with a capital after a comma, as written. No catchword visible. Adjudicated: the first words of the addition at the foot read 'a demi'.",
+ "summary": "Galland learns that the Tunisian captain had questioned the pilot about Venetian or French passengers and threatened a Maronite with a beating; neither revealed that a Venetian was disguised as a sailor and three Frenchmen, Galland included, were hiding, one buried in the ballast gravel."
+}

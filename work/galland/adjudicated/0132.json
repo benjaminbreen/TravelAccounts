@@ -1,0 +1,37 @@
+[
+ {
+  "first": "",
+  "second": "habillez propremen",
+  "correct": "habillez proprement",
+  "verdict": "equivalent",
+  "note": "placement of an insertion written above \"reuestus de\" with no caret; the final t runs into the end stroke"
+ },
+ {
+  "first": "habillez proprement",
+  "second": "",
+  "correct": "habillez proprement",
+  "verdict": "equivalent",
+  "note": "same insertion as the previous record"
+ },
+ {
+  "first": "estoit",
+  "second": "estoient",
+  "correct": "estoient",
+  "verdict": "second",
+  "note": "longer than \"estoit\" two lines above; the ending is cramped or altered, kept with [?]"
+ },
+ {
+  "first": "ran",
+  "second": "=ran",
+  "correct": "=ran",
+  "verdict": "second",
+  "note": "a continuation mark stands before \"ran\" at the line start"
+ },
+ {
+  "first": "suivi",
+  "second": "suiui",
+  "correct": "suivi",
+  "verdict": "first",
+  "note": "later hand, pointed v"
+ }
+]

@@ -1,0 +1,30 @@
+[
+ {
+  "first": "avoit",
+  "second": "auoit",
+  "correct": "l'avoit[?]",
+  "verdict": "unreadable",
+  "note": "The letter is written over the page number."
+ },
+ {
+  "first": "",
+  "second": "bastir sans",
+  "correct": "bastir sans",
+  "verdict": "second",
+  "note": "Order of the line and the insertions above it."
+ },
+ {
+  "first": "bastir sans",
+  "second": "",
+  "correct": "",
+  "verdict": "second",
+  "note": "Same point of order."
+ },
+ {
+  "first": "",
+  "second": "ont",
+  "correct": "ont[?]",
+  "verdict": "unreadable",
+  "note": "Heavily inked; struck or overwritten, not decidable."
+ }
+]

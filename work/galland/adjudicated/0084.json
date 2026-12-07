@@ -1,0 +1,22 @@
+[
+  {
+    "first": "iouys",
+    "second": "ioüyt",
+    "correct": "ioüys[?]",
+    "verdict": "neither",
+    "note": "diaeresis over u is written; final letter looks like s with a tail, t not excluded"
+  },
+  {
+    "first": "Lau",
+    "second": "Lau=",
+    "correct": "Lau=",
+    "verdict": "second",
+    "note": "double stroke at the line end"
+  },
+  {
+    "first": "apprivoiser",
+    "second": "appriuoiser",
+    "correct": "appriuoiser",
+    "verdict": "second"
+  }
+]

@@ -1,0 +1,86 @@
+[
+  {
+    "first": "une",
+    "second": "vne",
+    "correct": "vne",
+    "verdict": "second"
+  },
+  {
+    "first": "une",
+    "second": "vne",
+    "correct": "vne",
+    "verdict": "second"
+  },
+  {
+    "first": "oursins",
+    "second": "vrsins",
+    "correct": "vrsins",
+    "verdict": "second"
+  },
+  {
+    "first": "une",
+    "second": "vne",
+    "correct": "vne",
+    "verdict": "second"
+  },
+  {
+    "first": "une",
+    "second": "vne",
+    "correct": "vne",
+    "verdict": "second"
+  },
+  {
+    "first": "",
+    "second": "les",
+    "correct": "les",
+    "verdict": "second",
+    "note": "Heavily inked at the line end but no strike line is visible; 'ces' follows on the next line."
+  },
+  {
+    "first": "et que",
+    "second": "et= =que",
+    "correct": "et=\n=que",
+    "verdict": "equivalent",
+    "note": "Linking marks in the two margins beside the line break; both readings have the same words."
+  },
+  {
+    "first": "j ay deuant parlé",
+    "second": "Jay",
+    "correct": "^~~dont i'ay deuant[?] parlé~~^ ^dont Jay^",
+    "verdict": "neither",
+    "note": "The interlinear replacement is struck through; 'dont Jay' stands in the left margin with a sign repeated above the line."
+  },
+  {
+    "first": "une",
+    "second": "vne",
+    "correct": "vne",
+    "verdict": "second"
+  },
+  {
+    "first": "une",
+    "second": "vne",
+    "correct": "vne",
+    "verdict": "second"
+  },
+  {
+    "first": "ne",
+    "second": "seulement",
+    "correct": "seulement",
+    "verdict": "second",
+    "note": "'seulement' is clear of the strokes; whatever follows the marginal 'qui' is under them."
+  },
+  {
+    "first": "si l on",
+    "second": "",
+    "correct": "en s'",
+    "verdict": "second",
+    "note": "Three small glyphs above the struck 'en', ending in a tall letter with an apostrophe: 'en s''."
+  },
+  {
+    "first": "",
+    "second": "s",
+    "correct": "s'",
+    "verdict": "second",
+    "note": "'approchant' alone stands above the struck 'venant'."
+  }
+]

@@ -1,0 +1,28 @@
+[
+  {
+    "first": "Tchoglans",
+    "second": "Ichoglans",
+    "correct": "Ichoglans",
+    "verdict": "second",
+    "note": "The capital is the same I/J form as in 'Intendant' on this page and 'Ianissaires' on the next leaves; it does not descend."
+  },
+  {
+    "first": "Tchoglans",
+    "second": "Ichoglans",
+    "correct": "Ichoglans",
+    "verdict": "second"
+  },
+  {
+    "first": "effet",
+    "second": "effect",
+    "correct": "effect",
+    "verdict": "second"
+  },
+  {
+    "first": "autre",
+    "second": "autres",
+    "correct": "autres",
+    "verdict": "second",
+    "note": "A small final s after the e."
+  }
+]

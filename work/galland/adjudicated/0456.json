@@ -1,0 +1,9 @@
+[
+  {
+    "first": "capa",
+    "second": "capa=",
+    "correct": "capa-",
+    "verdict": "first",
+    "note": "single stroke after the divided word, not a double one"
+  }
+]

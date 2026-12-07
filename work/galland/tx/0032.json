@@ -1,0 +1,22 @@
+{
+  "leaf": 32,
+  "kind": "journal",
+  "running_head": "26",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "",
+      "date_iso": null,
+      "place_ms": "",
+      "margin": "",
+      "text": "s'ils introduisoient a Malte vne authorité\n~~qui peust~~ ^capable de^ s'opposer a ses entreprises, ~~auxquelles~~ ^~~ne croyant pas qu'il~~^\n^~~y pouuoir eux meme resister~~^ ~~ils croyoient ne pouuoir resister. eux~~\n~~mesmes~~. ~~Pour~~ ^~~cela~~^ ~~quoy~~ ils ~~demanderent au~~ ^supplierent le^\nPape ~~qu'il leur~~ ^de leur^ accord~~ast~~^er^ vn Inquisiteur\nqu'ils n'eurent pas de peine a obtenir. Mais,\ndepuis ~~que l'Inquisition est establie parmi~~ ^l'Etablissement de ce tribunal^ ^chez^\neux, ils ont veu vn de leurs cheualiers estran\nglé, parce qu'il auoit maltraitté vn Domestique\nde l'Inquisiteur, ~~ce qui ne~~ ^~~fort~~[?]^ ~~seroit iamais~~\n~~arriué, s'ils n'eussent~~ ^~~essayé~~^ ~~pu se contenter de leur~~\n~~Euesque~~.\nL'Eglise de Saint Jean est la plus belle\nqu'il y ait a Malte, non pas a cause de sa\ngrandeur, car elle n'est ni bien longue, ni\nextremement large, mais pour les tableaux ^quois[?]^\n^dont la voute est ornée &[?]^ qui representent la vie de Saint Jean ~~dont~~\n~~la voute est ornée~~. Ils sont tous du Caualier\nMatthias qui les acheua en trois années. C'est\nle mesme dont ~~ie vous ay~~ ^i'ay^ desia parlé; ~~lequel~~ ^il vit encore et^\nest fort aagé, ~~ce qui fait que bien des lieux~~ ^plusieurs endroits^\nde la ville, tant particuliers, que publics,\nsont remplis de ses ouurages. Il y a aussi",
+      "translation": "if they introduced at Malte [Malta] an authority capable of opposing his undertakings. They begged the Pope to grant them an Inquisitor, whom they had no trouble in obtaining. But since the establishment of this tribunal among them, they have seen one of their knights strangled because he had ill-treated a servant of the Inquisitor.\n\nThe church of Saint Jean is the finest in Malte, not because of its size, for it is neither very long nor extremely wide, but for the paintings [quois [?]] with which the vault is adorned and [?] which represent the life of Saint Jean. They are all by the Cavalier Matthias [Mattia Preti], who finished them in three years. He is the same of whom I have already spoken; he is still alive and is very old, and many places in the town, private as well as public, are filled with his works. There is also",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "Heavily revised; struck text in lines 2-4 and 10-12 only partly legible. The insertions ('capable de', the struck 'y pouuoir eux meme resister' and 'cela', 'supplierent le', 'de leur', 'er', 'l'Etablissement de ce tribunal', 'chez', 'fort', 'dont la voute est ornée', 'i'ay', 'il vit encore et', 'plusieurs', 'endroits' in the left margin) are in a smaller hand, probably later. The insertion over 'ne seroit' ('fort') and the struck 'essayé' are doubtful readings, and it is not clear how much of the strangled-knight sentence was meant to survive after 'Inquisiteur'. A word in the right margin beside 'tableaux' looks like 'quois'; its purpose is unclear. The sign after 'ornée' is read '&' with doubt. 'accordast' corrected to 'accorder' by writing 'er' over the ending. The stroke through 'pouuoir eux meme resister' stops short of the 'y'.",
+  "summary": "Galland explains that the knights of Malta asked the Pope for an Inquisitor to counter their bishop, and since then have seen a knight strangled for mistreating the Inquisitor's servant. He then describes the church of Saint John, whose vault paintings of the saint's life are by the aged Cavalier Mattia Preti, whose works fill the town."
+}

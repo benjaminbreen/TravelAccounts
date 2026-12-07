@@ -1,0 +1,22 @@
+{
+  "leaf": 498,
+  "kind": "journal",
+  "running_head": "183",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "",
+      "date_iso": null,
+      "place_ms": "",
+      "margin": "",
+      "text": "pour l'expedition de Caminiete[?]. Estant\npassé ce iour la a Constantinople auant\nle iour auec deux amis, nous n'eusmes pas\nplustost pris place dans vne boutique de la\nrüe qui va depuis le Serrail iusqu'à la\nPorte d'Andrinople vis a uis la Colomne de\nPorphyre eleuée par le Gr[and]. Constantin, et\nnommée auiourd'hui la Colomne bruslée\nque nous vismes commencer la Marche.\nD'abord que parurent ceux qui marchoient\nles premiers on ietta au milieu de la rüe de\nla terre que chascun tenoit le long de sa maison\nafin que le cheual du Gr[and]. Seigneur fust plus\nferme a marcher. Et il y auoit de quartier\nen quartier vn Soruagi[?] auec quelques Ja-\nnissaires pour donner ordre que personne\nn'y manquast. Nous vismes premierement\npasser la maison du Mussahib ou fauori du G[rand].\nSeigneur composée toute de gens a cheual.\nCeux qui estoient a la teste, estoit vne com-\npagnie de Delis ou enfans perdus que l'on",
+      "translation": "for the expedition of Caminiete [Kamieniec] [?]. Having gone over that day to Constantinople before daybreak with two friends, we had no sooner taken our places in a shop on the street that runs from the Serrail [Seraglio] to the Porte d'Andrinople [Edirne Gate], opposite the column of porphyry erected by Constantine the Great and now called the Burnt Column, than we saw the march begin.\n\nAs soon as those who marched first appeared, earth was thrown into the middle of the street, which each person kept along the front of his house, so that the Grand Seigneur's horse might have firmer footing. And from quarter to quarter there was a Soruagi [?] with some Janissaires [Janissaries] to see that no one failed to do so. We first saw the household of the Mussahib, or favourite of the Grand Seigneur, pass by, made up entirely of men on horseback. Those at the head were a company of Delis, or enfans perdus [forlorn hope], whom one",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "Line 1: the place name reads 'Caminiete' with a point after it; final letters not certain. Line 15: the officer's title reads 'Soruagi'; the 'ru' could also be read 'rb' or 'ou'. The same word recurs on leaf 0502 ('Soruagis'). 'Colomne' is spelled with m twice. 'auiourd'hui' is written in darker ink than the surrounding words, possibly a later retracing. The last line ends with 'que l'on' and the following words begin the next page; no catchword. Paraph at the foot not transcribed.",
+  "summary": "Galland describes going before dawn to watch the Sultan's procession set out for the Kamieniec campaign from a shop near the Burnt Column of Constantine on the street to the Edirne Gate. Earth is spread on the street, Janissaries supervise, and the household of the Sultan's favourite (Mussahib) passes first, led by a company of Delis."
+}

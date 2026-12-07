@@ -1,0 +1,16 @@
+[
+ {
+  "first": "Sphinxe",
+  "second": "Sphinx",
+  "correct": "Sphinx",
+  "verdict": "second",
+  "note": "as on the page before"
+ },
+ {
+  "first": "ΠΡΟΕΔ ΡΙΑ",
+  "second": "ΠΡΟΕΔΡΙΑ",
+  "correct": "ΠΡΟΕΔΡΙΑ",
+  "verdict": "second",
+  "note": "one word; the fifth letter has a base stroke, Δ"
+ }
+]

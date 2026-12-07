@@ -1,0 +1,33 @@
+[
+ {
+  "first": "vitri",
+  "second": "vitri=",
+  "correct": "vitri=",
+  "verdict": "second"
+ },
+ {
+  "first": "usage",
+  "second": "= vsage",
+  "correct": "l'=\nvsage",
+  "verdict": "second"
+ },
+ {
+  "first": "usage",
+  "second": "vsage",
+  "correct": "vsage",
+  "verdict": "second"
+ },
+ {
+  "first": "sous",
+  "second": "",
+  "correct": "sous",
+  "verdict": "first",
+  "note": "The bar through the word is taken as the prolonged crossbar of the t of presentement; a strike cannot be ruled out."
+ },
+ {
+  "first": "cette",
+  "second": "ceste",
+  "correct": "ceste",
+  "verdict": "second"
+ }
+]

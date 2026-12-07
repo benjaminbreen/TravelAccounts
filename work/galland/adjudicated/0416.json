@@ -1,0 +1,29 @@
+[
+ {
+  "first": "nouuelles",
+  "second": "nouvelles",
+  "correct": "nouvelles",
+  "verdict": "second",
+  "note": "later insertion written with pointed v"
+ },
+ {
+  "first": "vne",
+  "second": "une",
+  "correct": "une",
+  "verdict": "second",
+  "note": "later insertion written with u"
+ },
+ {
+  "first": "disner",
+  "second": "diner",
+  "correct": "disner",
+  "verdict": "first"
+ },
+ {
+  "first": "de",
+  "second": "",
+  "correct": "~~de quoy~~",
+  "verdict": "second",
+  "note": "the stroke begins in the e of \"de\""
+ }
+]

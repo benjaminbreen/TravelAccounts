@@ -1,0 +1,18 @@
+{
+ "leaf": 340,
+ "kind": "journal",
+ "running_head": "125",
+ "entries": [
+  {
+   "continued": true,
+   "date_ms": "Le lendemain quatorzieme du mois",
+   "date_iso": "1680-06-14",
+   "place_ms": "",
+   "margin": "14.",
+   "text": "et à quatre ou cinq milles de l'Isle\nd'Eglen, où i'auois abordé en allant à\nChio. Mais ayant trouué que le\nvent en venoit directement à mesure\nque nous en approchions, ce fust inu-\ntilement que nous fismes plusieurs\nbordées pour nous ~~s[?]~~ mettre à l'abri.\nLes rises de vent estoient si véhementes\nque nous reculions plustost que d'\nauancer. De sorte que voiant l'impossi-\nbilité de prendre terre, nous tirasmes\nplus auant, et nous laissasmes tomber\nà vne brasse[?] ou deux d'eau sur des bas\nfonds où nous passasmes la nuict.\nLe lendemain quatorzieme du\nmois, le vent qui nous auoit donné\ntant de fatigue le jour précédent\nestant entierement cessé, et la Mer\nestant presque calme, nous nous\nremismes à la voile de bon matin.\nNostre Carauokyri vouloit aller aborder",
+   "translation": "and four or five miles from the island of Eglen, where I had landed on my way to Chio [Chios]. But finding that the wind came directly from it as we approached, we tacked several times in vain to get under shelter. The gusts of wind were so violent that we were going backwards rather than forwards. So, seeing that it was impossible to land, we went on further and dropped anchor in a fathom or two of water over shoals, where we spent the night.\n\nThe next day, the fourteenth of the month, the wind that had given us so much trouble the day before having stopped entirely and the sea being almost calm, we set sail again early in the morning. Our Carauokyri [ship's master] wanted to go and land"
+  }
+ ],
+ "uncertain": "Line 7: a single letter (probably 's') before 'mettre' is struck through. Line 13: 'brasse' is faint and looks retouched; there are small marks below it. 'Les rises de vent' is written so (for 'risées'). 'De sorte' and the last line 'Nostre Carauokyri vouloit' are in fainter ink than the rest. The marginal '14.' stands beside 'Le lendemain quatorzieme du mois'; the month is not named on this page, so the date is left without an ISO value. Paraph at foot not transcribed.",
+ "summary": "Trying to land near Eglen, the boat is driven back by violent gusts and anchors for the night over shoals. On the fourteenth of the month, with the wind dropped, they set sail again early, and the ship's master wants to land somewhere."
+}

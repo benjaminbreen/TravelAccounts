@@ -1,0 +1,22 @@
+{
+  "leaf": 365,
+  "kind": "journal",
+  "running_head": "150",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "",
+      "date_iso": null,
+      "place_ms": "",
+      "margin": "",
+      "text": "que l'oeconome nous auoit promises,\nelles furent prestes d'abord et nous n'eus=\nmes qu'à prendre congé de luy. Nous\nn'eusmes pas cheminé trois quart d'\nheures dans la mesme plaine que\nnous arriuasmes _a l'extremité_ a vne\nferme du Monastere ou l'on ~~assemble~~ ^ramasse^\ntous les grains de ceste grande plaine\nqui en depend. Elle est au pied d'vne\nmontagne ou est situé le Monastere\nà vn quart d'heure de chemin.\nNous y mismes pied à terre et nous\nn'en partismes pour aller au Mo-\nnastere que sur les quatre heures\napres Midy. Nous trouuasmes là\nd'autres Caloiers occupés au trauail\nde la saison, et à cuire le pain\nnécessaire à ceux qui s'emploioient\na amasser les grains de la Cam-\npagne; ~~lesquels~~ ^Ils^ receurent auec\nplaisir le Caloier qui m'auoit",
+      "translation": "that the steward had promised us; they were ready at once, and we had only to take leave of him. We had not gone three quarters of an hour through the same plain before we arrived at a farm of the monastery where all the grain of this great plain, which belongs to it, is gathered. It stands at the foot of a mountain on which the monastery is situated, a quarter of an hour's walk away.\n\nWe dismounted there and did not leave for the monastery until about four in the afternoon. We found there other Caloiers [monks] busy with the work of the season and with baking the bread needed by those who were employed in gathering in the grain of the countryside. They received with pleasure the Caloier who had",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "Line 6: 'a l'extremité' is underlined, the line beginning under the 'a', which marks it for deletion; the translation omits it. Line 7: 'assemble' struck with 'ramasse' written above. Line 20: 'lesquels' is struck and a short word, read as 'Ils', written above. 'receurent' is cramped and could be read 'receuirent'.",
+  "summary": "With fresh mounts the party crosses the plain to a monastery farm where the grain is gathered, below the mountain on which the monastery stands. At about four in the afternoon they go up to the monastery, where other monks are baking bread for the harvesters."
+}

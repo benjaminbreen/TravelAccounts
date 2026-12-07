@@ -1,0 +1,29 @@
+[
+ {
+  "first": "cru",
+  "second": "creu",
+  "correct": "creu",
+  "verdict": "second"
+ },
+ {
+  "first": "enten",
+  "second": "enten=",
+  "correct": "enten=",
+  "verdict": "second",
+  "note": "a short double stroke (=) stands after the divided word at the line end"
+ },
+ {
+  "first": "Musulman Neanmoins",
+  "second": "Mussulman Neantmoins",
+  "correct": "Mussulman Neantmoins",
+  "verdict": "second",
+  "note": "long s and s; t before m"
+ },
+ {
+  "first": "Metelin",
+  "second": "Mételin",
+  "correct": "Mételin",
+  "verdict": "second",
+  "note": "accent on the first e"
+ }
+]

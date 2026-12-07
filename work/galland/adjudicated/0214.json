@@ -1,0 +1,37 @@
+[
+ {
+  "first": "nouembr",
+  "second": "novembre",
+  "correct": "nouembr",
+  "verdict": "first",
+  "note": "u, not v; the ending is a flourish"
+ },
+ {
+  "first": "lettre",
+  "second": "ecrite",
+  "correct": "",
+  "verdict": "unreadable",
+  "note": "looks like 'herito'; neither reading can be confirmed"
+ },
+ {
+  "first": "&c",
+  "second": "",
+  "correct": "",
+  "verdict": "unreadable",
+  "note": "one or two letters before 'p.', perhaps 'ap.'"
+ },
+ {
+  "first": "Tenedo",
+  "second": "Tenedos",
+  "correct": "Tenedos",
+  "verdict": "second",
+  "note": "seven letters, the last an s or r"
+ },
+ {
+  "first": "243",
+  "second": "248",
+  "correct": "243",
+  "verdict": "first",
+  "note": "last figure open on the left, unlike the 8 of 1680"
+ }
+]

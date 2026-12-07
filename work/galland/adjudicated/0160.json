@@ -1,0 +1,15 @@
+[
+ {
+  "first": "vn=",
+  "second": "vn",
+  "correct": "vn",
+  "verdict": "second",
+  "note": "a single long stroke after 'vn', a line filler"
+ },
+ {
+  "first": "poupe",
+  "second": "pouppe",
+  "correct": "pouppe",
+  "verdict": "second"
+ }
+]

@@ -1,0 +1,23 @@
+[
+  {
+    "first": "",
+    "second": "er",
+    "correct": "~~attrap~~er",
+    "verdict": "second",
+    "note": "The stroke stops before the final er."
+  },
+  {
+    "first": "bouffées",
+    "second": "boufées",
+    "correct": "boufées",
+    "verdict": "second",
+    "note": "One f."
+  },
+  {
+    "first": "iettoient",
+    "second": "jettoient",
+    "correct": "jettoient",
+    "verdict": "second",
+    "note": "Initial descends below the line."
+  }
+]

@@ -1,0 +1,15 @@
+[
+  {
+    "first": "b",
+    "second": "",
+    "correct": "~~b[blot]es~~",
+    "verdict": "neither",
+    "note": "a word beginning b and ending es, ringed round and covered by the blot"
+  },
+  {
+    "first": "bordés",
+    "second": "bordeés",
+    "correct": "bordeés",
+    "verdict": "second"
+  }
+]

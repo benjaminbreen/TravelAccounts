@@ -1,0 +1,23 @@
+[
+ {
+  "first": "im=",
+  "second": "Im",
+  "correct": "Im",
+  "verdict": "second",
+  "note": "capital; line-end mark is the single long filler stroke, not a hyphen or =; left out"
+ },
+ {
+  "first": "Iustiniani",
+  "second": "Justiniani",
+  "correct": "Iustiniani",
+  "verdict": "equivalent",
+  "note": "capital I/J: the hand uses one descending form for both (same shape as in 'Il', 'Ils'); convention only"
+ },
+ {
+  "first": "",
+  "second": "chose",
+  "correct": "chose[?]",
+  "verdict": "second",
+  "note": "the interlinear addition has a further word after 'au present', read 'chose'; both words small and doubtful"
+ }
+]

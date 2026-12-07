@@ -1,0 +1,20 @@
+{
+  "leaf": 299,
+  "kind": "journal",
+  "running_head": "84",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "",
+      "date_iso": null,
+      "place_ms": "",
+      "margin": "",
+      "text": "obligés. Et ce fut pour cette raison que\nPiali Bacha chef de l'armée des galeres\nsurprit la ville, s'en rendit Maistre\net la reduisit à l'estat où elle est presen-\ntement, en l'année ~~15~~ 1566. du temps\nde l'Empereur Sultan Soliman.\nVne difficulté de langage m'oblige\nde faire icy vne petite digression, et\nde vous marquer que i'ay souffert\nquelque gesne dans tout ce que ie\nviens de dire de Chio, de n'auoir pu\nexprimer les habitans de la ville en\nvn seul mot. Il me semble que i'ay\nlu quelque part le mot de Chien,\nmais i'y trouue quelque chose de trop\nrude et trop rebutant, et sur tout\nvn Equiuoque tres manifeste, aussi les\nFrancois de ces quartiers qui sont\nà Smyrne, a Constantinople et ~~dans~~ ^du^\n~~les Isles~~ costé des Isles ne s'en seruent\niamais, mais d'vn autre qui leur",
+      "translation": "obliged. And it was for this reason that Piali Bacha [Piyale Pasha], commander of the fleet of galleys, took the town by surprise, made himself master of it and reduced it to the state in which it now is, in the year 1566, in the time of the Emperor Sultan Soliman [Suleiman].\n\nA difficulty of language obliges me to make a small digression here, and to tell you that I have felt some constraint, in all that I have just said of Chio [Chios], at not having been able to name the inhabitants of the town in a single word. I seem to have read somewhere the word Chien, but I find in it something too harsh and too off-putting, and above all a very obvious equivocation [with chien, 'dog']; so the French of these parts who are at Smyrne [Smyrna], at Constantinople and on the side of the Islands never use it, but another which to them",
+      "lat_ms": "",
+      "lon_ms": ""
+    }
+  ],
+  "uncertain": "The struck figure before 1566 looks like '15' (a false start). Above 'dans' (struck) is written 'du'; the following 'les Isles' is also struck, giving 'et du costé des Isles'. 'Equiuoque': u and n look alike in this hand; read as u. 'manifeste' has an ink blot or flourish at its end. 'Francois' has no cedilla.",
+  "summary": "Galland ends his account of Chios with its capture by Piali Pasha in 1566 under Suleiman, then begins a digression on what to call the inhabitants of the town, rejecting 'Chien' because of its double meaning."
+}

@@ -1,0 +1,15 @@
+[
+ {
+  "first": "environs",
+  "second": "enuirons",
+  "correct": "enuirons",
+  "verdict": "second"
+ },
+ {
+  "first": "interual",
+  "second": "Interval",
+  "correct": "Interual",
+  "verdict": "neither",
+  "note": "capital I as in \"Ils\"; u not v"
+ }
+]

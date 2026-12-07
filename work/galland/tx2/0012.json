@@ -1,0 +1,17 @@
+{
+  "leaf": 12,
+  "kind": "journal",
+  "running_head": "10",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "le Dimanche vingt quatrieme au Matin",
+      "date_iso": "1679-09-24",
+      "place_ms": "",
+      "margin": "[later hand] 24 oct",
+      "text": "ce qu'il n'y enuoioit pas luy mesme, ~~estant~~ ^parce que le vent ~~[illegible]~~^\n~~obligé de profiter du temps qui l'inuitoit a~~ ^fauorable l'auoit obligé de continuer sa route.^\n~~Continuer sa route~~. Nous trouuasmes le vent\nContraire des le lendemain, et nous ~~fusmes tre~~[?] ^courusmes^\n^~~[illegible]~~ six iours^ ~~iours a courir la mer~~[?] sans sçauoir presque ou\nnous allions. ~~Et Ie ne dirai rien que de\nvray, quand i'auancerai que~~ la pluspart de\nnos Pilotes ^même^ auoient perdu la Tramontane.\n~~Enfin Nous nous reconnusmes~~ ^enfin^ le Dimanche\nvingt quatrieme au Matin ~~que~~ nous nous\ntrouuasmes deuant les Imbres. ~~qui~~ ^C'^ est vne\npetite Isle deserte auec quelques rochers, a l'\nentrée du Golfe de Carthage, ~~ou pour parler~~\n^ou^ comme on parle aujourd'huy, du Golfe de\nTunis. Il ~~me semble que~~ ceste Isle et ces\nrochers, sont ^si je ne me trompe^ ce que Pline le Naturaliste\nappelle, _Ægimori_. Nous doublasmes ensuite\nLe Cap Bon qui regarde La Sicile, et qui est\nLe plus auancé de toute l'Afrique dans la\nMer Mediterranée. Les Anciens L'appelloient\n_Promontorium Mercurij_: Le Cap de Mercure.\nNous decouurismes le mesme iour, la Panta=\n=larie qui en est eloignée de soixante milles,"
+    }
+  ],
+  "uncertain": "The marginal \"24 oct\" beside the date is in a later hand. The text gives only \"le Dimanche vingt quatrieme\"; date_iso 1679-09-24 is given because 24 September 1679 was a Sunday and 24 October was not, so it disagrees with the marginal note and should be checked against the dates on neighbouring pages. The insertion at the top right (\"parce que le vent\", with a struck line under it) and the interlinear revisions (fauorable l'auoit obligé de continuer sa route, courusmes, six iours, même, enfin, C', ou, si je ne me trompe) are in a thinner cursive that looks like a later hand. In line 4 it is not certain that \"fusmes\" is struck; \"tre\" at the line end is the start of a number (treize[?]) carried to the next line, where the struck word above the line was not read. In line 5 \"iours a courir la mer\" has a line under or through it; whether \"la mer\" is struck is doubtful. \"Il\" before the struck \"me semble que\" is left standing. \"Imbres\": initial read as I. Diagonal marks across the page look like show-through.",
+  "note": ""
+}

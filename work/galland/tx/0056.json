@@ -1,0 +1,22 @@
+{
+  "leaf": 56,
+  "kind": "journal",
+  "running_head": "50",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "le 19.e d'Octobre",
+      "date_iso": "1679-10-19",
+      "place_ms": "",
+      "margin": "[later hand] 19. octob.",
+      "text": "dont le poisson est extremement gras. I'ay\nveu des Muges et des loups [?] qui en auoient\nesté tirés, longs comme le bras, et qui\nauoient vn doit de graisse. ~~Les Grecs les~~\n^~~les muges [illegible]~~^ ^~~les [illegible] Lauraki~~^\n~~appellent Kephali et Lauraki [?]~~.\nNous partismes de Cephalonie le 19.e\nd'Octobre auec vne Tramontane assés\nfraische et ^nous^ fusmes bientost a la veüe de\nla ville et forteresse de Zante, ou il y auoit\nplusieurs vaisseaux marchands Anglois a\nl'ancre. Nous passasmes entre l'Isle et la\nterre ferme de la Morée qui n'en est eloignée\nque de douze milles par vn Cap qui auance\nbeaucoup qu'on appelloit autrefois, Araxus. Il\ny a aujourd'huy vn chasteau de peu de Con-\nsequence au haut d'vne montagne qu'on\nappelle Castel Torneze. Ce Cap seruoit autre\nfois de Limites aux pays d'Elide et de\nMessene. Vne Polacre ^de nostre conuoi, qui^ ~~qui estoit venüe de auec~~\n~~nous de Cephalonie~~ ^y etoit venüe^ ~~a Zante~~, pour embarquer\nles matelots echappés du naufrage de la\nbarque qui s'estoit perdüe dans la tempeste ^dont j'ay^\n^parlée^ ~~que i'ay dite~~ ^~~[illegible]~~^, se mit a la voile pour ^~~et~~^ ~~nous~~ et nous",
+      "translation": "whose fish are extremely fat. I saw grey mullets and sea bass [?] taken from it as long as one's arm, with a finger's breadth of fat.\n\nWe left Cephalonie [Kefalonia] on 19 October with a fairly fresh tramontane, and were soon in sight of the town and fortress of Zante [Zakynthos], where several English merchant ships lay at anchor. We passed between the island and the mainland of the Morée [Morea], which is only twelve miles from it at a far-projecting cape formerly called Araxus. Today there is a castle of little consequence on top of a mountain, called Castel Torneze [Chlemoutsi, Castel Tornese]. This cape formerly served as the boundary between the countries of Elide [Elis] and Messene [Messenia]. A polacre of our convoy, which had come there to take on the sailors who escaped the wreck of the barque lost in the storm I have spoken of, set sail and we",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "'loups' is doubtful: the word looks like 'loupa'. The struck sentence giving the Greek names of the fish ('Les Grecs les appellent Kephali et Lauraki') has above it struck interlinear words in a later hand, only partly legible ('les muges ...', '... Lauraki'); 'Lauraki' may be 'Lauroki'. 'doit' is written for 'doigt'. Later hand: '19. octob.' in the left margin, 'nous' above 'fusmes', 'de nostre conuoi, qui', 'y etoit venüe' (left margin), 'dont j'ay parlée' (right and left margins), and a struck word above 'dite' (illegible). 'qui estoit' is boxed and struck; 'a Zante' appears struck with the rest of the phrase. 'Castel Torneze': the fifth letter could be o. The date is fixed by the text ('le 19.e d'Octobre'); the year 1679 is that of the voyage. 'pour' after 'a la voile' is not itself struck; the stroke above it belongs to a struck interlinear 'et'. The final text reads 'se mit a la voile pour et nous'.",
+  "summary": "After noting the large fat mullets of a fishery at Cephalonia, Galland records leaving the island on 19 October with a tramontane, passing Zante and English merchantmen at anchor, and sailing between Zante and the Morea past Cape Araxus and Castel Tornese, the old boundary of Elis and Messenia. A polacre of the convoy that had picked up survivors of the wrecked barque set sail with them."
+}

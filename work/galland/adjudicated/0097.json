@@ -1,0 +1,28 @@
+[
+ {
+  "first": "Emploÿent",
+  "second": "Emploient",
+  "correct": "Emploÿent",
+  "verdict": "first"
+ },
+ {
+  "first": "",
+  "second": "nous trouvames la un autre veine de terre Rouge",
+  "correct": "nous trouvames la un autre veine de terre Rouge",
+  "verdict": "equivalent",
+  "note": "Marginal replacement passage in the later hand: the first reading put it in margin, the second in the text. Now placed in the text."
+ },
+ {
+  "first": "comme on pourroit",
+  "second": "gluante quelle mavoit gasté les mains a ne pouvoir men debarasser pas meme avec Leau dela mere mes Conducteurs me firent # # prendre de la terre de caraboa dont Je me fus pas plutot frotté avec LEau dela mer que mes mains se trouvent dans leur Etat ordinaire si",
+  "correct": "comme auparauant",
+  "verdict": "second",
+  "note": "The first reading's \"comme on pourroit\" is the end of a struck interlinear line, read \"comme auparauant\"; the rest of the second reading here is the marginal passage, now placed in the text."
+ },
+ {
+  "first": "effect",
+  "second": "effet",
+  "correct": "effect",
+  "verdict": "first"
+ }
+]

@@ -1,0 +1,35 @@
+[
+ {
+  "first": "gez",
+  "second": "gés",
+  "correct": "gés",
+  "verdict": "second"
+ },
+ {
+  "first": "meme",
+  "second": "",
+  "correct": "",
+  "verdict": "second",
+  "note": "The second 'meme', above 'souleua', has a light stroke through it; doubtful."
+ },
+ {
+  "first": "la",
+  "second": "",
+  "correct": "la",
+  "verdict": "first",
+  "note": "The stroke begins at the end of 'la'; the article itself is clear."
+ },
+ {
+  "first": "paye",
+  "second": "paye=",
+  "correct": "paye=",
+  "verdict": "second"
+ },
+ {
+  "first": "pas",
+  "second": "",
+  "correct": "pas",
+  "verdict": "first",
+  "note": "'pas' above the struck 'point' is not itself struck."
+ }
+]

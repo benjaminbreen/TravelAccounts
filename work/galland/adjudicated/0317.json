@@ -1,0 +1,30 @@
+[
+ {
+  "first": "vien=",
+  "second": "vien",
+  "correct": "vien",
+  "verdict": "second",
+  "note": "line-end mark is the single long filler stroke, not a hyphen or =; left out"
+ },
+ {
+  "first": "quan=",
+  "second": "quan",
+  "correct": "quan",
+  "verdict": "second",
+  "note": "line-end mark is the single long filler stroke, not a hyphen or =; left out"
+ },
+ {
+  "first": "I",
+  "second": "J",
+  "correct": "I",
+  "verdict": "equivalent",
+  "note": "capital I/J: the hand uses one descending form for both (same shape as in 'Il', 'Ils'); convention only"
+ },
+ {
+  "first": "ren=",
+  "second": "ren",
+  "correct": "ren",
+  "verdict": "second",
+  "note": "line-end mark is the single long filler stroke, not a hyphen or =; left out"
+ }
+]

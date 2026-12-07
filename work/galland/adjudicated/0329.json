@@ -1,0 +1,16 @@
+[
+ {
+  "first": "meme",
+  "second": "mesme",
+  "correct": "mesme",
+  "verdict": "second",
+  "note": "long s visible"
+ },
+ {
+  "first": "suscep",
+  "second": "suscep=",
+  "correct": "suscep=",
+  "verdict": "second",
+  "note": "= at the line end; 'tibles' below at the right is a catchword, repeated at the head of the next page"
+ }
+]

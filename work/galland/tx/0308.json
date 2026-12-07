@@ -1,0 +1,20 @@
+{
+  "leaf": 308,
+  "kind": "journal",
+  "running_head": "93",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "",
+      "date_iso": null,
+      "place_ms": "",
+      "margin": "",
+      "text": "Les femmes de ce lieu portent encore\naujourd'huy des marques d'vne ~~ac~~\naction généreuse que celles qui les ont\nprécédées firent il y a plusieurs siecles.\nCes nouuelles Amazones aiant fait\nvne vigoureuse resistance contre\ndes corsaires qui estoient venus pour\npiller cette place ~~dans~~ ^en^ l'absence de\nleurs maris, elles ne souffrirent ~~pas~~ ^non^\nseulement qu'ils executassent leur ~~per\nnicieux~~ dessein, elles les contraignirent\nencore de se retirer honteusement.\nEn reconnoissance d'vne action si sig=\nnalée elles eurent la permission de\nporter des pendants d'oreille en forme\nd'arc et ~~des~~ ^vne^ boucle en forme de bouclier[?]\nsur l'estomach, ce que les femmes ~~d'au\niourd'huy n'ont~~ qui ~~les~~ ^leur^ ont ~~succedées~~ ^succedé^,\nn'ont point cessé de porter iusqu'a ^present^[?]\n~~iourd'huy~~ pour en conseruer la me\nmoire.",
+      "translation": "The women of this place still wear today the marks of a generous action that those who preceded them performed several centuries ago. These new Amazons, having put up a vigorous resistance against corsairs who had come to plunder this place in the absence of their husbands, not only did not allow them to carry out their design, but forced them besides to withdraw shamefully. In recognition of so notable an action they received permission to wear earrings in the form of a bow and a buckle in the form of a shield on the breast, which the women who have succeeded them have not ceased to wear until the present [?], to preserve the memory of it.",
+      "lat_ms": "",
+      "lon_ms": ""
+    }
+  ],
+  "uncertain": "Many corrections: 'ac' struck at a line end before 'action'; 'en' over struck 'dans'; 'non' over struck 'pas'; 'pernicieux' struck across the line break; 'vne' over struck 'des'; 'd'aujourd'huy n'ont' struck across the line break; 'leur' over struck 'les'; a word read as 'succedé' written over a struck word that looks like 'succedées'. Near the end, 'iusqu'a' is followed by letters written over the original (probably 'au' altered to begin 'present'), and 'iourd'huy' on the next line is struck: the reading 'iusqu'a present' is doubtful. 'bouclier' looks like 'bouchier' (cl and ch alike). 'estomach' has its c formed like r.",
+  "summary": "Galland tells how the women of Volissos earned, for repelling corsairs in their husbands' absence centuries ago, the right to wear bow-shaped earrings and a shield-shaped buckle on the breast, which their descendants still wear in memory of the deed."
+}

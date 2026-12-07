@@ -1,0 +1,16 @@
+{
+  "leaf": 221,
+  "kind": "journal",
+  "running_head": "6",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "24. mars",
+      "date_iso": "1680-03-24",
+      "place_ms": "Chio",
+      "margin": "",
+      "text": "les deux ou trois heures apres midy\ndans le temps que nous estions telle=\n=ment auancés et hors de danger d'en\npouuoir estre ioints auant la nuict, que\nl'vn et l'autre prit le parti de cesser\nde nous poursuiure.\nLa nuict vint auec vn grand\ncalme qui fit que nous nous trouuas=\nmes le lendemain dimanche vingt\nquatrieme, seulement deuant la ville\nde Chio. Nostre Capitaine arbora son\npauillon, mais comme il ne faisoit\npas assés de vent pour ~~le faire battre~~,\n~~et~~ donner lieu de le reconnoistre de là,\nparceque nous estions plus près de la\ncoste d'Asie, nous vismes bientost sortir\ndu port vne Galere et vn vaisseau qui\nvinrent sur nous. Ils le firent dans la\ncroiance que nostre vaisseau estoit de\nquelque Armateur chrestien que les\ndeux vaisseaux qui nous auoient\n[catchword] donné"
+    }
+  ],
+  "uncertain": "Left margin: \"24. mars\" beside lines 9-10 and \"Chio\" beside line 11, as marginal titles; the year 1680 is supplied from the letter, not written on the page. \"temps\": the final s is written over another letter. Line 13: the stroke runs through \"faire battre\" and seems to begin at \"le\"; \"et\" at the start of line 14 is also struck. Whether \"le\" is included in the deletion is not certain. \"assés\" and \"auancés\": accents could be grave. \"Asie\": a mark over the final e (\"Asiè\"?) is doubtful. \"Galere\": a possible accent on the second e."
+}

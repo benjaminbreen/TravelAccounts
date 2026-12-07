@@ -1,0 +1,20 @@
+{
+  "leaf": 135,
+  "kind": "journal",
+  "running_head": "127",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "",
+      "date_iso": null,
+      "place_ms": "",
+      "margin": "",
+      "text": "la pratique des liures sacrés. On le chante\n~~encore certains iours~~ dans l'Eglise Grecque à certains iours.\nJ'eus auec ce Manuscrit vn liure ~~Grec~~ ^en grec^\nvulgaire, imprimé à Venise en 1556. ~~lequel~~ ^~~qui~~^ ^que l'Eglise grecque^\n~~est receu~~ ^tient^ pour Apocryphe ~~dans l'Eglise Grecque~~\n~~auec iustice~~; ~~puisque~~ ^En effet^ sous pretexte de ren-\nfermer ce qu'il y a de plus beau dans l'ancien\n~~et~~ ^dans le^ Nouueau Testament, ~~on y remarque~~ ^[illegible] ~~trouue~~^ ^on y a inseré^\ndes absurdités et des Histoires faites à plaisir,\nqui corrompent non seulement la verité de\nl'Histoire ^sacrée et^ profane, mais ~~soüillent~~ encore\nla majesté de l'ecriture Sainte. ~~Car ie ne~~\n~~pense point qu'on en puisse porter vn iuge-~~\n~~ment plus raisonnable, aprés auoir leu~~\n~~les chapitres qui ont les titres qui suiuent,~~\n~~où l'on peut remarquer s'ils ne sont escrits~~\n~~auec vne grande ignorance, ou ^plustost^ vne insigne~~\n~~malice de l'Autheur~~. ^on ~~iugera~~ en peut juger par les titres de quelques chapitres que j'ay placez icy affin qu'on puisse juger de l'ignorance et de la malice de l'auteur^\nChap. 166 Comment Jesus Christ ~~se promenoit~~ ^iouoit^\nauec de petits enfans, ^et^ en resuscita vn qui\ns'estoit tué en tombant du haut d'vne\nmuraille. ~~ch. 166~~[?].\nChap. 167 Comment Jesus Christ fut enuoié à l'\n[catchword] eschole",
+      "translation": "practice of the sacred books. It is sung in the Greek Church on certain days.\n\nWith this manuscript I obtained a book in vulgar Greek, printed at Venise [Venice] in 1556, which the Greek Church holds to be apocryphal. Indeed, under pretext of containing what is finest in the Old and in the New Testament, absurdities and stories made up at pleasure have been inserted into it, which corrupt not only the truth of sacred and profane history but also the majesty of Holy Scripture. One can judge of it by the titles of some chapters, which I have placed here so that the ignorance and malice of the author may be judged.\n\nChap. 166. How Jesus Christ played with little children, and raised one of them who had been killed falling from the top of a wall.\n\nChap. 167. How Jesus Christ was sent to school",
+      "lat_ms": "",
+      "lon_ms": ""
+    }
+  ],
+  "uncertain": "Later hand (small cursive): 'en grec', 'qui' (struck), 'que l'Eglise grecque', 'tient', 'En effet', 'dans le', the words above 'on y remarque' (the first illegible, the second perhaps 'trouue', struck), 'on y a inseré', 'sacrée et', 'plustost', the long note in the right margin beginning 'on ~~iugera~~ en peut juger', 'iouoit', 'et', and the catchword 'eschole'. The struck reading 'auec iustice' and the struck words before 'dans l'Eglise' in line 2 are doubtful. The struck passage 'Car ie ne pense point ... malice de l'Autheur' is heavily inked; its reading is partly conjectural. 'Car' is enclosed in a drawn box. The chapter numbers 'Chap. 166' and 'Chap. 167' stand in the left margin; after 'muraille.' a short struck word appears to be the original chapter reference ('ch. 166'), later moved to the margin. Long rules after 'l'Autheur.' and 'muraille.'.",
+  "summary": "Galland notes that the Canon is sung in the Greek Church, then describes a vulgar-Greek book printed at Venice in 1556 that he obtained with the manuscript, an apocryphal life of Christ full of invented stories, and begins listing chapter titles (166-167) to show its absurdity."
+}

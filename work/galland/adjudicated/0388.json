@@ -1,0 +1,35 @@
+[
+  {
+    "first": "usage",
+    "second": "vsage",
+    "correct": "vsage",
+    "verdict": "second",
+    "note": "Pointed v."
+  },
+  {
+    "first": "qui",
+    "second": "qu",
+    "correct": "qu'",
+    "verdict": "second",
+    "note": "qu with an apostrophe at the line end; no i."
+  },
+  {
+    "first": "la",
+    "second": "sa",
+    "correct": "sa",
+    "verdict": "second",
+    "note": "Long s, the same letter as in sur on the same line."
+  },
+  {
+    "first": "oliviers",
+    "second": "oliuiers",
+    "correct": "oliuiers",
+    "verdict": "second"
+  },
+  {
+    "first": "Convent",
+    "second": "Conuent",
+    "correct": "Conuent",
+    "verdict": "second"
+  }
+]

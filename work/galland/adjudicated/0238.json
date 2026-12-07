@@ -1,0 +1,16 @@
+[
+ {
+  "first": "",
+  "second": "y",
+  "correct": "y",
+  "verdict": "second",
+  "note": "the stroke begins after 'y'; it may touch its tail"
+ },
+ {
+  "first": "",
+  "second": "eu",
+  "correct": "eu",
+  "verdict": "second",
+  "note": "'eu' is not struck"
+ }
+]

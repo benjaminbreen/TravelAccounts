@@ -1,0 +1,73 @@
+[
+ {
+  "first": "",
+  "second": "on massura quil ya quelques années on voyoit Encore dans cet endroit des restes de fourneaux",
+  "correct": "on massura quil ya quelques années on voyoit Encore dans cet endroit des restes de fourneaux",
+  "verdict": "equivalent",
+  "note": "Later-hand passage at the head of the page: first reading had it in margin, second in the text. Now in the text."
+ },
+ {
+  "first": "iusques",
+  "second": "",
+  "correct": "",
+  "verdict": "second",
+  "note": "iusques is struck, as is the word above it."
+ },
+ {
+  "first": "four",
+  "second": "tour",
+  "correct": "tour",
+  "verdict": "second"
+ },
+ {
+  "first": "village",
+  "second": "riuage",
+  "correct": "riuage",
+  "verdict": "second"
+ },
+ {
+  "first": "basty",
+  "second": "bastie",
+  "correct": "bastie",
+  "verdict": "second"
+ },
+ {
+  "first": "cette",
+  "second": "ceste",
+  "correct": "ceste",
+  "verdict": "second"
+ },
+ {
+  "first": "",
+  "second": "LIsle ny les Environs ne fournissent pas asses de bois pour Entretenir des fourn= eaux",
+  "correct": "L'Isle ny les Environs ne fournissent pas asses de bois pour Entretenir des fourn= eaux",
+  "verdict": "equivalent",
+  "note": "Marginal passage given in full in margin by the first reading and shortened in the text; now in full in the text."
+ },
+ {
+  "first": "iointes",
+  "second": "jointes",
+  "correct": "jointes",
+  "verdict": "second"
+ },
+ {
+  "first": "cette",
+  "second": "ceste",
+  "correct": "ceste",
+  "verdict": "second"
+ },
+ {
+  "first": "",
+  "second": "costé du Leuant",
+  "correct": "costé du Leuant",
+  "verdict": "second",
+  "note": "Order: the interlinear insertion follows the struck words it replaces."
+ },
+ {
+  "first": "costé du Leuant",
+  "second": "",
+  "correct": "",
+  "verdict": "second",
+  "note": "Same point of order."
+ }
+]

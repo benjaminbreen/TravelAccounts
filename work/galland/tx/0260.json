@@ -1,0 +1,19 @@
+{
+  "leaf": 260,
+  "kind": "journal",
+  "running_head": "45",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "",
+      "date_iso": null,
+      "place_ms": "",
+      "margin": "",
+      "text": "fromage, mais c'estoit du fromage\nqui degoustoit a le voir. Personne\nn'auoit ~~embarqué~~ ^eu soin de faire prouision^ de ~~la~~ viande, ~~du~~ ^de^\nvin et ~~de l'~~ ^d'^eau de vie que moy, non\npas mesme le latin de Chio parce\nqu'il estoit incommodé à ce qu'il disoit.\nNeantmoins son incommodité ne\nl'empescha point d'accepter l'offre que\nie luy fis d'vser de mes prouisions\ncomme des siennes. Pour le Papas\nqui ne mangeoit point de viande, il\naccepta volontiers de mon vin et de\nmon eau de vie. J'en regalai aussi le Cara\nuokyri, qui n'en auoit ni pour luy\nni pour ses matelots, dequoy ie m'eston-\nnai veu que le vin n'est point cher a\nChio. Mais ie trouuai fort bonne la\nla response qu'on me fit la dessus, qu'\nil n'estoit point necessaire que les mate-\nlots de ces petits bastimens beussent\ndu vin, ^parcequ'^ estant Grecs ~~particulierement~~ ^ils ne pouuoient point s'accoustumer^",
+      "translation": "cheese, but it was cheese that was disgusting to look at. No one but me had taken care to provide himself with meat, wine and brandy, not even the Latin [priest] of Chio [Chios], because he was unwell, as he said. Nevertheless his illness did not prevent him from accepting the offer I made him to use my provisions as his own. As for the Papas, who ate no meat, he willingly accepted some of my wine and my brandy. I also treated the Carauokyri [ship's master] to some, who had none either for himself or for his sailors, which surprised me, seeing that wine is not dear at Chio. But I found very good the answer I was given on this, that it was not necessary for the sailors of these small vessels to drink wine, because, being Greeks, they could not accustom themselves",
+      "uncertain": ""
+    }
+  ],
+  "uncertain": "Line 3: 'embarqué' struck and 'eu soin de faire prouision' written above; 'la' before 'viande' struck; the 'du' at the end of line 3 is struck and 'de' written above it, with a caret under the comma after 'viande'. Line 4: 'de l'' struck and 'd'' written above. 'la' repeated at the end of one line and the start of the next ('bonne la / la response'), a slip of the pen. Last line: 'parcequ'' inserted above with a caret; 'particulierement' struck; 'ils ne pouuoient point s'accoustumer' written above the line running into the right margin, its exact placement in the sentence uncertain. Paraph at foot not transcribed.",
+  "summary": "On the boat from Chios Galland alone has meat, wine and brandy; he shares them with the ailing Latin priest of Chios, the Greek Papas and the Carauokyri (master), and is told that Greek sailors on these small vessels need no wine."
+}

@@ -1,0 +1,107 @@
+{
+ "lede": "Galland dates most of his movements. The first map shows the whole journey from Toulon to Constantinople, the second the Aegean, the third the coast between Smyrna and the Dardanelles, where he made three voyages in small boats. Every point opens the page it comes from.",
+ "method": "Each place is put at the modern town or anchorage identified with the name in the manuscript. Hollow circles are estimates: anchorages Galland describes without a name that can be found today, and identifications that are probable only. Nine halts could not be placed and are not drawn. Dates are new style; where the manuscript's figure is a slip the date is fixed from the weekday. The dashed line joins the places in order; it does not trace the course sailed.",
+ "colors": {},
+ "maps": [
+  {
+   "id": "journey",
+   "kind": "detail",
+   "title": "Toulon to Constantinople, 1679–1680",
+   "width": 1100,
+   "height": 620,
+   "bbox": [
+    3.5,
+    33.5,
+    31.0,
+    44.5
+   ],
+   "connect": true,
+   "caption": "Out with the ambassador's convoy by Cagliari and Malta to Milo; to Crete and back; then by Smyrna, Chio and Metelin to Constantinople. Hollow circles are estimated positions.",
+   "labels": {},
+   "seaLabels": [
+    {
+     "text": "MEDITERRANEAN SEA",
+     "lat": 35.0,
+     "lon": 17.5,
+     "size": 12
+    },
+    {
+     "text": "Aegean Sea",
+     "lat": 37.6,
+     "lon": 25.4,
+     "size": 11
+    },
+    {
+     "text": "Black Sea",
+     "lat": 42.6,
+     "lon": 30.0,
+     "size": 11
+    }
+   ],
+   "itineraryTitle": "Movements",
+   "itineraryDates": "11 September 1679 – 28 October 1680"
+  },
+  {
+   "id": "aegean",
+   "kind": "detail",
+   "title": "The Aegean",
+   "width": 900,
+   "height": 900,
+   "bbox": [
+    22.3,
+    34.8,
+    29.6,
+    41.4
+   ],
+   "connect": true,
+   "caption": "Milo, Argentiere, Crete and Cerigo in the winter of 1679–1680; Smyrna, Chio, Metelin and the Dardanelles in 1680.",
+   "labels": {},
+   "seaLabels": [
+    {
+     "text": "Aegean Sea",
+     "lat": 37.7,
+     "lon": 25.3,
+     "size": 12
+    },
+    {
+     "text": "Sea of Crete",
+     "lat": 35.9,
+     "lon": 25.2,
+     "size": 11
+    },
+    {
+     "text": "Sea of Marmara",
+     "lat": 40.7,
+     "lon": 28.1,
+     "size": 10
+    }
+   ],
+   "itinerary": false
+  },
+  {
+   "id": "coast",
+   "kind": "detail",
+   "title": "Smyrna, Chio, Metelin and the Dardanelles",
+   "width": 900,
+   "height": 900,
+   "bbox": [
+    25.5,
+    38.1,
+    27.5,
+    40.6
+   ],
+   "connect": true,
+   "caption": "The voyages of April to July and of September 1680. Hollow circles are estimated positions.",
+   "labels": {},
+   "seaLabels": [
+    {
+     "text": "Gulf of Smyrna",
+     "lat": 38.55,
+     "lon": 26.85,
+     "size": 10
+    }
+   ],
+   "itinerary": false
+  }
+ ]
+}

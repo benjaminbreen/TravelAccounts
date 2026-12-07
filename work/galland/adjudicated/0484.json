@@ -1,0 +1,23 @@
+[
+  {
+    "first": "reuerence",
+    "second": "reverence",
+    "correct": "reverence",
+    "verdict": "second",
+    "note": "pointed v, in the smaller cursive of the insertion"
+  },
+  {
+    "first": "Neanmoins",
+    "second": "Neantmoins",
+    "correct": "Neantmoins",
+    "verdict": "second",
+    "note": "a short letter stands between n and m"
+  },
+  {
+    "first": "",
+    "second": "ie",
+    "correct": "ie",
+    "verdict": "second",
+    "note": "'ie' is written above 'i'ay', after the insertion 'de l'estat ou' and a small struck mark"
+  }
+]

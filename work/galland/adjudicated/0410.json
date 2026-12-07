@@ -1,0 +1,16 @@
+[
+ {
+  "first": "arrossés",
+  "second": "arrosés",
+  "correct": "arrossés",
+  "verdict": "first",
+  "note": "blotted, two long s forms"
+ },
+ {
+  "first": "sujet",
+  "second": "suiet",
+  "correct": "suiet",
+  "verdict": "second",
+  "note": "the letter does not descend"
+ }
+]

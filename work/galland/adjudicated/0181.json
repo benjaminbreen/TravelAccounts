@@ -1,0 +1,23 @@
+[
+ {
+  "first": "=",
+  "second": "",
+  "correct": "=",
+  "verdict": "first",
+  "note": "single stroke at the line end after a divided word; kept as the division mark"
+ },
+ {
+  "first": "deshon=",
+  "second": "deshon",
+  "correct": "deshon=",
+  "verdict": "first",
+  "note": "single stroke at the line end after a divided word; kept as the division mark"
+ },
+ {
+  "first": "eust pas",
+  "second": "eut prophané par",
+  "correct": "eust prophané par",
+  "verdict": "neither",
+  "note": "verb is eust with long s and t; the insertion above struck souillé reads prophané par"
+ }
+]

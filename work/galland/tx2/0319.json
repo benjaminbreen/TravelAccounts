@@ -1,0 +1,16 @@
+{
+  "leaf": 319,
+  "kind": "journal",
+  "running_head": "104",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "16. may[?]",
+      "date_iso": "1680-05-16",
+      "place_ms": "",
+      "margin": "16. may[?]\nMss. grecs.",
+      "text": "du mois de May sur le mesme ~~bateau~~ ^Saique^\nqui m'auoit amené pour retourner\na Smyrne ou nous arriuasmes le\nlendemain sans qu'il nous soit rien\narriué de particulier. Je n'emportai\nauec moy que trois Manuscrits Grecs\nseulement que i'eus d'vn particulier.\nL'vn contenoit L'Iliade d'Homere in\nfolio, acheuée seulement d'estre ecri~~tte~~[?]\nen 1486. ^ce^ qui n'est pas l'endroit par ou\ni'en fis[?] ~~estime~~ ^cas^ outre qu'elle n'estoit\necrite que sur du papier, mais par\nla glose interlinaire en bon Grec ancien\n~~qu'elle auoit~~ ^qui estoit^ sur chaque ~~charactere~~ ^vers^\n~~ecrite~~ ^marquée^ en characteres rouges. Ma\ndecouuerte auroit esté meilleure si\ni'auois rencontré en mesme temps\nL'Odyssée qui eust esté semblable. Car\nc'est vn ouurage qui peut estre d'vne\ngrande vtilité a ceux qui veulent\ns'appliquer a l'estude de ce Prince"
+    }
+  ],
+  "uncertain": "Line 1: the struck word under 'Saique' reads 'bateau'; the strokes cover 'bat' most heavily and 'au' is nearly clear. Line 9: the end of 'ecritte' is struck or blotted; unclear whether only the last letters are cancelled. Line 11: 'fis' may be 'fi' or 'fais'; the word above struck 'estime' looks like 'cas' (could be 'cal'). Line 14: the struck first state seems to be 'qu'elle auoit', with the final 'it' of 'auoit' left standing to serve 'estoit'; the struck word under 'vers' is 'charactere' or 'character'. Line 15: struck word under 'marquée' read as 'ecrite'. Margin: the note beside line 1 reads '16.' followed by a short word with a flourish, taken as 'may'; it and 'Mss. grecs.' may be in a later hand, I cannot tell. date_iso rests on that marginal note and the year 1680 from context. The insertions above the line look like a different, lighter pen from the main text; hand not determined."
+}

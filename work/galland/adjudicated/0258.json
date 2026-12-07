@@ -1,0 +1,20 @@
+[
+ {
+  "first": "parroisse",
+  "second": "paroisse",
+  "correct": "paroisse",
+  "verdict": "second"
+ },
+ {
+  "first": "parroissiens",
+  "second": "paroissiens",
+  "correct": "paroissiens",
+  "verdict": "second"
+ },
+ {
+  "first": "parroisse",
+  "second": "paroisse",
+  "correct": "paroisse",
+  "verdict": "second"
+ }
+]

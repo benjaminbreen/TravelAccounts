@@ -1,0 +1,16 @@
+[
+ {
+  "first": "",
+  "second": "t",
+  "correct": "ordinairem[ent]",
+  "verdict": "equivalent",
+  "note": "final flourish over m; where the bracket falls is a convention"
+ },
+ {
+  "first": "Jesuites",
+  "second": "Jésuites",
+  "correct": "Jésuites",
+  "verdict": "second",
+  "note": "accent over e"
+ }
+]

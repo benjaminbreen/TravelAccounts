@@ -1,0 +1,22 @@
+{
+  "leaf": 34,
+  "kind": "journal",
+  "running_head": "28",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "",
+      "date_iso": null,
+      "place_ms": "",
+      "margin": "",
+      "text": "bastie ~~de beaucoup pierres~~ ^solidement^ ~~et ayant~~ ^auec^ des Terrasses dont ^la veüe est fort belle^\n~~d'ou l'on a vne tres belle veüe~~ ^~~[illegible]~~^. Il ~~n'y a~~ ^ne sont^ que\ntreize Jesuites, tant Peres, que Freres dont la\nplus part sont de Sicile, et il y en a vn ^qui est^ François\n^et[?]^ qui confesse les Cheualiers ~~François~~ ^de la nation^. ~~Mais~~, ces bons peres\n~~Monsieur~~, ^le^ croiriés vous ~~[illegible]~~\nse piquent ~~[illegible]~~ ^a peu^ ~~tant~~ ^~~beaucoup~~^ de litterature ~~que les~~\n~~Jesuites de France~~? ~~Ce que ie vais vous dire~~\n~~en est vne marque assés conuainquante~~, ~~[illegible]~~\n~~puis~~que ~~l'A~~ le Pere ~~Beinier~~ ^Besnier[?]^ ~~[illegible]~~ scauant dans\nl'histoire des langues ~~qui passoit a Constanti~~ ^et de qui ie vous ai desia parlé^\n~~nople sur la Flute ou i'estois~~, m'a assuré qu'il n'auoit\n~~ne peust~~ ^~~pu~~^ ~~iamais~~ ^Jamais pu^ trouuer vn Virgile dans toute leur\nMaison, pas mesme parmi les liures ~~de celuy~~ ^du pere^\nqui enseign~~oit~~^ait[?]^ les humanités. ~~Je crois que ce~~\n~~Pere s'est acquis assés de reputation pour ne vous~~\n~~pas estre incomneu~~.\nJe ne m'arresterai pas a vous parler de la\nsituation ni des fortifications de Malte, non\nplus que ~~des~~ ^de plusieurs autres^ particularités ~~de toute l'Isle~~ ^qui se trouuent dans cete Isle^, puis\nqu'il ^y^ ~~[illegible]~~ a des plans et des liures qui en traittent\nsuffisamment. Je ne vous dirai rien ~~aussi~~ de\nl'Institution des cheualiers qui en sont les",
+      "translation": "solidly built, with terraces from which the view is very fine. There are only thirteen Jesuits, fathers as well as brothers, most of whom are from Sicile [Sicily], and there is one who is French and [?] who hears the confessions of the knights of that nation. Would you believe it, these good fathers pride themselves so little on literature that Father Besnier [?], learned in the history of languages, of whom I have already spoken to you, has assured me that he had never been able to find a Virgil in their whole house, not even among the books of the father who taught [?] the humanities.\n\nI will not stop to tell you of the situation or the fortifications of Malte [Malta], nor of several other particulars to be found in this island, since there are plans and books that treat of them sufficiently. Nor will I say anything of the institution of the knights who are its",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "Heavily revised; several struck passages illegible. The insertions ('solidement', 'auec', 'la veüe est fort belle' in the left margin, 'ne sont', 'qui est', 'de la nation', 'le', 'a peu', 'Besnier', 'et de qui ie vous ai desia parlé', 'Jamais pu' in the left margin, 'du pere', 'de plusieurs autres', 'qui se trouuent dans cete Isle', 'y') are in a smaller hand, probably later. The original struck name looks like 'Beinier' and the interlinear correction like 'Besnier'; both doubtful. The correction over the ending of 'enseignoit' is read 'ait' with doubt. The small word in the left margin before 'qui confesse' is 'et' or 'or' and is not struck. In 'puisque' only 'puis' is struck. A struck passage (lines 2-3 of the Besnier sentence) said that Besnier was travelling to Constantinople on the flute (store-ship) on which Galland sailed.",
+  "summary": "Galland describes the Jesuit house at Malta, with thirteen Jesuits mostly from Sicily and one Frenchman who confesses the French knights, and remarks on their lack of learning: Father Besnier told him there was not a Virgil in the house. He declines to describe the fortifications of Malta and the institution of the knights, since books already cover them."
+}

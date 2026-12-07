@@ -1,0 +1,22 @@
+{
+  "leaf": 321,
+  "kind": "journal",
+  "running_head": "106",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "",
+      "date_iso": null,
+      "place_ms": "",
+      "margin": "",
+      "text": "Damascene, d'vn Moine nommé\nCosmas, et d'vn Theophanes, qui se\nchantent dans l'Eglise. Mais ce motif\nn'auroit point esté capable de m'obli\nger a l'achepter si ie n'y auois trouué\nvne profession de foy, où il y a vn passa\nge bien singulier sur le demeslé que\nM[onsieu]r. Arnaud a eu auec le Ministre Claude\ntouchant la transsubstantiation. Il\ndécide en peu de mots apres toutes les\nautres authorités incontestables, la\nfausseté que ce dernier auoit attri\nbuée à l'Eglise grecque sur ce suiet.\nCette Profession de foy qui contient\nprés de cinq pages d'vn charactere tres\nmenu et d'vne main sçauante a\nces mots pour titre: Δογματα ὀρ\nθόδοξα ἅπερ ἐξέθεντο οἱ ἅγιοι ἀπό\nστολοι καὶ πάντες οἱ ἅγιοι πατέρες\nκαὶ οἰκουμενικοὶ διδάσκαλοι. C'est\nà dire: _Dogmes Orthodoxes arrestés_",
+      "translation": "Damascene [John of Damascus], by a monk named Cosmas and by one Theophanes, which are sung in the Church. But this reason would not have been enough to make me buy it, had I not found in it a profession of faith in which there is a very remarkable passage on the dispute that Monsieur Arnaud [Antoine Arnauld] has had with the minister Claude [Jean Claude] concerning transubstantiation. In a few words, after all the other incontestable authorities, it settles the falsehood that the latter had attributed to the Greek Church on this subject.\n\nThis profession of faith, which runs to nearly five pages in a very small script and in a learned hand, has these words for its title: Δογματα ὀρθόδοξα ἅπερ ἐξέθεντο οἱ ἅγιοι ἀπόστολοι καὶ πάντες οἱ ἅγιοι πατέρες καὶ οἰκουμενικοὶ διδάσκαλοι [Orthodox dogmas which the holy apostles and all the holy fathers and ecumenical teachers set forth]. That is to say: Orthodox dogmas established",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "Greek is written with ligatures (στ as ϛ, ου as ȣ, -ντο, ταυ-alpha); given here in ordinary letters. Accents and breathings follow the manuscript as far as they can be made out; those on 'Δογματα', 'ὀρ' (a small mark above, possibly a ligature sign) and 'ἐξέθεντο' are doubtful. Greek words divided at line ends ('ὀρ/θόδοξα', 'ἀπό/στολοι') carry a dash in the manuscript that may be a line-filler. 'Dogmes Orthodoxes arrestés' is underlined. 'Arnaud' spelled thus.",
+  "summary": "The third manuscript, a commentary on hymns of John of Damascus, Cosmas and Theophanes, contains a Greek profession of faith that Galland bought because it bears on the Arnauld–Claude dispute over transubstantiation; he quotes its Greek title."
+}

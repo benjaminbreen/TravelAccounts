@@ -1,0 +1,16 @@
+{
+  "leaf": 336,
+  "kind": "journal",
+  "running_head": "121",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "le douzieme de Juin",
+      "date_iso": "1680-06-12",
+      "place_ms": "Isle Mételin",
+      "margin": "_Isle Mételin_\n12. iuin",
+      "text": "^qu'^ trente mille écus.\nAyant demeuré enuiron trois\nsemaines à Smyrne ie fis vn autre\nvoiage de vingt cinq iours a l'Isle\nde Mételin. Je m'embarquai pour ce\nsuiet le douzieme de Juin de grand\nmatin après deux fortes secousses\nd'vn tremblement de terre qui se\nfirent sentir dans le temps que\nie me leuois.\nComme i'auois laissé le soin de\nchercher vne commodité pour faire\nce trajet, a vn jeune Grec que ie\nmenois auec moy, ie trouuai qu'il\nnous auoit retenu place dans vn\npetit bateau qui n'estoit conduit que\npar deux hommes, dont l'vn estoit si\naagé, qu'il n'estoit plus en estat de\nmettre en pratique ce qu'il sça\nuoit de l'art de la Nauigation. L'\nautre qui n'estoit pas dans vn aage"
+    }
+  ],
+  "uncertain": "\"qu'\" stands in the left margin before the first line, apparently an insertion joining this line to the corrected end of the page before (where \"qu'à\" is written above struck words); it may read \"qu'à\" with the second letter lost at the edge. Right margin beside lines 5-6: \"Isle Mételin\", underlined, and below it \"12. iuin\", in a smaller, finer script that may be a later hand; I cannot tell. The year 1680 in date_iso is taken from the brief, not from the page. \"suiet\" could be \"sujet\". \"Mételin\": one accent seen, on the first e. \"jeune\" and \"trajet\" have a descending j. \"sça\": cedilla faint. \"aagé,\" at the start of line 18 is very faint."
+}

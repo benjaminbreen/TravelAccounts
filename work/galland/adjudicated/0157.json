@@ -1,0 +1,16 @@
+[
+ {
+  "first": "tillar",
+  "second": "tillac",
+  "correct": "tillac",
+  "verdict": "second",
+  "note": "the last letter has the form of this hand's final c, as in 'auec' and 'Grec' on these pages"
+ },
+ {
+  "first": "cette",
+  "second": "ceste",
+  "correct": "cette",
+  "verdict": "first",
+  "note": "two crossed t's; no long s as in 'tempeste' beside it"
+ }
+]

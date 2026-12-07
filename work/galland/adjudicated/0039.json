@@ -1,0 +1,29 @@
+[
+ {
+  "first": "",
+  "second": "que",
+  "correct": "que",
+  "verdict": "second",
+  "note": "the strokes begin at l'effet; 'que' stands"
+ },
+ {
+  "first": "",
+  "second": "d",
+  "correct": "dvne",
+  "verdict": "second",
+  "note": "the inserted words begin 'dvne pluye', written without an apostrophe after the kept d'"
+ },
+ {
+  "first": "nuit",
+  "second": "nuict",
+  "correct": "nuict",
+  "verdict": "second"
+ },
+ {
+  "first": "",
+  "second": "[",
+  "correct": "[",
+  "verdict": "equivalent",
+  "note": "a square bracket is drawn before 'Cet accident'; a mark, not text, described in uncertain"
+ }
+]

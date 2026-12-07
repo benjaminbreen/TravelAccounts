@@ -1,0 +1,16 @@
+[
+ {
+  "first": "catemens",
+  "second": "catement",
+  "correct": "catemens",
+  "verdict": "first",
+  "note": "ends ns"
+ },
+ {
+  "first": "ensevelis",
+  "second": "enseuelis",
+  "correct": "enseuelis",
+  "verdict": "second",
+  "note": "u in Galland's hand"
+ }
+]

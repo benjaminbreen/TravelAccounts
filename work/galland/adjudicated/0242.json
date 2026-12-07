@@ -1,0 +1,16 @@
+[
+ {
+  "first": "Ter",
+  "second": "Ier",
+  "correct": "Ier",
+  "verdict": "second",
+  "note": "the first letter is I, without the looped bar of this hand's T"
+ },
+ {
+  "first": "iour",
+  "second": "jour",
+  "correct": "jour",
+  "verdict": "second",
+  "note": "the letter has a descender"
+ }
+]

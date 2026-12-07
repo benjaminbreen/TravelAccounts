@@ -1,0 +1,30 @@
+[
+  {
+    "first": "J",
+    "second": "I",
+    "correct": "I",
+    "verdict": "second",
+    "note": "The capital stands on the line."
+  },
+  {
+    "first": "i",
+    "second": "j",
+    "correct": "j",
+    "verdict": "second",
+    "note": "Later hand; the letter descends below the line."
+  },
+  {
+    "first": "parlé",
+    "second": "parlée",
+    "correct": "parlée",
+    "verdict": "second",
+    "note": "The margin has 'parleé', with a second e."
+  },
+  {
+    "first": "",
+    "second": "pour",
+    "correct": "pour",
+    "verdict": "second",
+    "note": "'pour' is not struck; the stroke above it cancels the interlinear 'et'."
+  }
+]

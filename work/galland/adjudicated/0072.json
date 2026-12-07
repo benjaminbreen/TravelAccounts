@@ -1,0 +1,55 @@
+[
+ {
+  "first": "bouillante l qu",
+  "second": "bouillonte",
+  "correct": "bouillante l' [qu' struck]",
+  "verdict": "neither",
+  "note": "Interlinear word is bouillante (a, then n). The l' at the head of line 2 is not struck; the stroke begins at eau and runs through qu' before 'a huict'."
+ },
+ {
+  "first": "huit",
+  "second": "huict",
+  "correct": "huict",
+  "verdict": "second"
+ },
+ {
+  "first": "dans la mer",
+  "second": "",
+  "correct": "",
+  "verdict": "second",
+  "note": "The interlinear 'dans la mer' has a stroke through it."
+ },
+ {
+  "first": "",
+  "second": "apporter",
+  "correct": "",
+  "verdict": "first",
+  "note": "The stroke over 'au Cazal' appears to begin at 'apporter' (blot on the a); doubtful."
+ },
+ {
+  "first": "auoit",
+  "second": "& avoit",
+  "correct": "avoit",
+  "verdict": "neither",
+  "note": "Marginal insertion in the lighter hand, spelled with v; the sign before it is the insertion mark answering the caret after 'bain', not &."
+ },
+ {
+  "first": "conserué",
+  "second": "conservé",
+  "correct": "conservé",
+  "verdict": "second",
+  "note": "Marginal insertion, written with v."
+ },
+ {
+  "first": "huit",
+  "second": "huict",
+  "correct": "huict",
+  "verdict": "second"
+ },
+ {
+  "first": "reduit",
+  "second": "reduict",
+  "correct": "reduict",
+  "verdict": "second"
+ }
+]

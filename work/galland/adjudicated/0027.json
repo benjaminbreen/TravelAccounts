@@ -1,0 +1,96 @@
+[
+ {
+  "first": "son",
+  "second": "lors",
+  "correct": "lors[?]",
+  "verdict": "second",
+  "note": "later-hand interlineation; first letter has no descender (l, not long s); ending doubtful"
+ },
+ {
+  "first": "liure i",
+  "second": "livre que j",
+  "correct": "livre que[?] i'ai",
+  "verdict": "neither",
+  "note": "livre with pointed v; the middle word is que, crossed by the cancelling diagonals; short i, no descender"
+ },
+ {
+  "first": "reueu",
+  "second": "reveu",
+  "correct": "reveu",
+  "verdict": "second"
+ },
+ {
+  "first": "auant",
+  "second": "avant",
+  "correct": "avant",
+  "verdict": "second"
+ },
+ {
+  "first": "",
+  "second": "je",
+  "correct": "",
+  "verdict": "first",
+  "note": "the interlinear word before l'ai is et, not je"
+ },
+ {
+  "first": "et",
+  "second": "",
+  "correct": "et",
+  "verdict": "first",
+  "note": "et stands both in the interlineation and on the line"
+ },
+ {
+  "first": "de",
+  "second": "de=",
+  "correct": "de=",
+  "verdict": "second",
+  "note": "two short strokes at the line end"
+ },
+ {
+  "first": "que",
+  "second": "",
+  "correct": "",
+  "verdict": "second",
+  "note": "que is written once, on the line, before the caret for je me suis proposé"
+ },
+ {
+  "first": "entreprise",
+  "second": "a",
+  "correct": "entreprise ... a",
+  "verdict": "neither",
+  "note": "entreprise is not struck (only l' and de ce trauail); on the next line n' is struck and a stands"
+ },
+ {
+  "first": "Ouurage",
+  "second": "Ouvrage",
+  "correct": "Ouvrage",
+  "verdict": "second"
+ },
+ {
+  "first": "Com",
+  "second": "Com=",
+  "correct": "Com-",
+  "verdict": "equivalent",
+  "note": "single long stroke at the line end after a divided word; kept as a hyphen"
+ },
+ {
+  "first": "ioie",
+  "second": "joie",
+  "correct": "joie",
+  "verdict": "second",
+  "note": "letter descends below the line"
+ },
+ {
+  "first": "auoir",
+  "second": "auoi",
+  "correct": "auoir",
+  "verdict": "first",
+  "note": "difference only in where the strike is taken to begin"
+ },
+ {
+  "first": "vn ouurage",
+  "second": "un ouvrage",
+  "correct": "un ouvrage",
+  "verdict": "second"
+ }
+]

@@ -1,0 +1,1510 @@
+[
+ {
+  "type": "people",
+  "key": "jesuits",
+  "forms": [
+   "Jesuites",
+   "Jesuite",
+   "Jésuites",
+   "Jésuite"
+  ],
+  "leaves": [
+   6,
+   33,
+   34,
+   48,
+   281,
+   283,
+   285,
+   430
+  ],
+  "what": [
+   "Two fathers and a brother on the flute (6); their church and house at Malta (33-34).",
+   "Fourth Latin church of Chio, ten islanders, with three or four congregations (281); their scholars in the procession (283); Father Lumaca (285).",
+   "The Jesuit fathers at Smyrna, through whom Galland obtained quinquina (430)."
+  ]
+ },
+ {
+  "type": "people",
+  "key": "knights-of-malta",
+  "forms": [
+   "Cheualiers",
+   "Cheualier de Malte",
+   "cheualiers",
+   "chevaliers"
+  ],
+  "leaves": [
+   7,
+   13,
+   16,
+   17,
+   18,
+   20,
+   26,
+   28,
+   31,
+   32,
+   34
+  ],
+  "what": [
+   "The Order: knights travelling to Malta (7); one commands Pantelleria (13); attend Guilleragues (16-18, 20); their quarrel with their bishop and the Inquisition (31-32); complaints against the Grand Master (35-36)."
+  ]
+ },
+ {
+  "type": "people",
+  "key": "sards",
+  "forms": [
+   "Sarde",
+   "Sardes"
+  ],
+  "leaves": [
+   11
+  ],
+  "what": [
+   "The Sard language, nearer Latin than Italian; Sard horses (11)."
+  ]
+ },
+ {
+  "type": "people",
+  "key": "maltese",
+  "forms": [
+   "Maltois"
+  ],
+  "leaves": [
+   13,
+   14,
+   23,
+   26,
+   28,
+   35
+  ],
+  "what": [
+   "Call Pantelleria Cosra (13); gather cumin seed (14); a Maltese physician's cabinet (23); speak a language close to Arabic (35)."
+  ]
+ },
+ {
+  "type": "people",
+  "key": "saracens",
+  "forms": [
+   "Sarazins"
+  ],
+  "leaves": [
+   14
+  ],
+  "what": [
+   "Struck passage on the African language kept since the islands were held by them (14)."
+  ]
+ },
+ {
+  "type": "people",
+  "key": "turks",
+  "forms": [
+   "Turcs",
+   "Turc ",
+   "Turc",
+   "Turque"
+  ],
+  "leaves": [
+   16,
+   18,
+   49,
+   66,
+   67,
+   70,
+   82,
+   83,
+   92,
+   96,
+   109,
+   110,
+   111,
+   112,
+   115,
+   116,
+   117,
+   120,
+   121,
+   123,
+   124,
+   128,
+   131,
+   132,
+   144,
+   154,
+   168,
+   275,
+   276,
+   277,
+   278,
+   279,
+   282,
+   287,
+   291,
+   294,
+   295,
+   311,
+   314,
+   320,
+   334,
+   337,
+   344,
+   345,
+   348,
+   352,
+   353,
+   356,
+   359,
+   361,
+   368,
+   385,
+   396,
+   398,
+   408,
+   413,
+   414,
+   416,
+   420,
+   425,
+   426,
+   429,
+   430,
+   431,
+   438,
+   439,
+   443,
+   447,
+   450,
+   455,
+   458,
+   459,
+   463,
+   464,
+   467,
+   468,
+   470,
+   473,
+   474,
+   475,
+   481,
+   487,
+   491,
+   493,
+   499,
+   503
+  ],
+  "what": [
+   "Turkish slaves serve drinks at Malta (16, 18); the Vaivode of Clarence (49); prizes taken from them by Crevilier (66-67); mistaken name for Milo (70); cadis kept out of Milo (82-83).",
+   "Prizes taken from them (92); galleys, garrison and officers in Candie; Friday prayer and closed gates (111-112); took la Canée (116-117); a Turkish wedding (131-133); Venetian deference to them (121-123).",
+   "At Chio: live in the castle, a few quarters of the town, about twenty-five thousand (275-279); pray for rain and watch the Christian processions (282, 287); let the harbour silt up, build only from piety (314-316). A Turk farms the customs (295). Two young Turkish oboe players in the boat to Metelin help against the Karabourniote (337, 344-345).",
+   "Turks: masters of Foggia and Metelin (352-353, 385, 396, 408); the Turk who fetched the party from Karaburun (356); Turks dig up a corsair's grave (361); the timber merchant of Pyrrha (414, 420, 425); the merchant who demands ten écus (426-427); passengers and master of the Chember (430).",
+   "Turks, throughout: a Turkish sailor of the chember, son of a Greek mother and baptised, drinks wine with Galland (438-439); inhabitants of Mytilene, Molyuo, Tenedos, Gallipoli, Camarais; Turkish passengers; their cemeteries, prayers, Ramazan and Bairam; their names for places."
+  ]
+ },
+ {
+  "type": "people",
+  "key": "spaniards",
+  "forms": [
+   "Espagnols"
+  ],
+  "leaves": [
+   20
+  ],
+  "what": [
+   "Knights of that nation attend Guilleragues at Malta (20)."
+  ]
+ },
+ {
+  "type": "people",
+  "key": "italians",
+  "forms": [
+   "Italiens"
+  ],
+  "leaves": [
+   21,
+   93
+  ],
+  "what": [
+   "Knights of that nation at Malta (21).",
+   "With the French, the only ones to call Kimolo l'Argentiere (93)."
+  ]
+ },
+ {
+  "type": "people",
+  "key": "greeks",
+  "forms": [
+   "Grecs",
+   "grecs",
+   "Grecque",
+   "Grecques",
+   "Grec",
+   "grec",
+   "vn Grec"
+  ],
+  "leaves": [
+   30,
+   43,
+   52,
+   56,
+   57,
+   66,
+   67,
+   82,
+   85,
+   86,
+   93,
+   95,
+   105,
+   107,
+   113,
+   116,
+   117,
+   122,
+   124,
+   128,
+   133,
+   135,
+   136,
+   151,
+   152,
+   163,
+   275,
+   277,
+   278,
+   279,
+   282,
+   288,
+   289,
+   290,
+   292,
+   294,
+   296,
+   300,
+   302,
+   323,
+   324,
+   325,
+   326,
+   328,
+   329,
+   330,
+   331,
+   332,
+   333,
+   336,
+   337,
+   344,
+   345,
+   346,
+   349,
+   353,
+   355,
+   356,
+   357,
+   359,
+   363,
+   367,
+   373,
+   376,
+   377,
+   378,
+   380,
+   384,
+   386,
+   388,
+   394,
+   400,
+   402,
+   403,
+   405,
+   407,
+   419,
+   421,
+   423,
+   424,
+   430,
+   436,
+   439,
+   443,
+   450,
+   458,
+   459,
+   468,
+   473
+  ],
+  "what": [
+   "Name for Cephalonia (43); Greek rite there (47); saïques of Greeks (57); do not regret Crevilier (66); wronged by corsairs (67); Kimolo (85); the Latin church at Milo keeps the old calendar with them (86). Their 'ignorance' in the case of conscience (82).",
+   "Islanders of the Archipelago and Candie: names of places and plants in modern Greek (93, 95, 105, 113, 151-152, 163); one church left to them at la Canée (116); the Greek church and its books (134-136).",
+   "At Chio some sixty thousand; churches under a metropolitan; quarrel with the Latin bishop (275-290); six deputies (292); dress (302). Their belief in transubstantiation and the 'latinised Greeks' (323-332). A young Greek of Smyrne travels with Galland (336-346); a renegade Greek rescues them (346).",
+   "Greeks, ancient and modern: their names for places, plants and shellfish; the few Greeks of Foggia (353); Galland's young Greek servant ('mon Grec'); Greek monks and nuns; the Greek church and its differences with the Latin (380, 400); Greek sailors (430).",
+   "Greeks: live mixed with Turks at Mytilene (443), Molyuo (450), Tenedos (459), Gallipoli (468), Camarais (473); island Greeks serve with the corsairs to escape Turkish rule (458); their name for Tenedos (458). On 436 the form is 'mots Grecs', of the language."
+  ]
+ },
+ {
+  "type": "people",
+  "key": "moors",
+  "forms": [
+   "langue des Mores"
+  ],
+  "leaves": [
+   35
+  ],
+  "what": [
+   "Struck: the language of the people of Malta, replaced by 'a language much like Arabic' (35)."
+  ]
+ },
+ {
+  "type": "people",
+  "key": "venetians",
+  "forms": [
+   "Venitiens",
+   "Venitien",
+   "venitien",
+   "nitiens"
+  ],
+  "leaves": [
+   42,
+   43,
+   47,
+   49,
+   50,
+   93,
+   108,
+   110,
+   111,
+   113,
+   114,
+   116,
+   120,
+   121,
+   123,
+   133,
+   154,
+   168,
+   382,
+   428,
+   429,
+   459
+  ],
+  "what": [
+   "Hold Cephalonia, Zante and Thiaki (43); their officers and titles (42, 47); send Metaxas away (49-50).",
+   "Hold la Sude, Spina longa, the Garbuges, Cerigo and Tino (108-110, 120); their compliance towards the Turks (121-123); stripped the monasteries of manuscripts (133); ruined the monastery at the Cisternes (154); misrule in Cerigo (168).",
+   "Venetian sailors at Smyrna who avenge their trumpeter on the Algiers soldiers (428-429); also 'Sekins Venitiens' (382).",
+   "Took Tenedos from the Turks in the Candia war and lost it by the treachery of their commander (459)."
+  ]
+ },
+ {
+  "type": "people",
+  "key": "romans",
+  "forms": [
+   "Romains"
+  ],
+  "leaves": [
+   44,
+   45,
+   52,
+   146,
+   352,
+   403,
+   442
+  ],
+  "what": [
+   "Ruined Samé (44-45).",
+   "Their amphitheatres, surpassed by the natural basin near la Sude (146).",
+   "Romans: Phocæa lasted to their rule (352); they used vitex for baskets (403).",
+   "Built the fish-channels called Euripi at great expense (442)."
+  ]
+ },
+ {
+  "type": "people",
+  "key": "kephallenes",
+  "forms": [
+   "Kephallenes",
+   "Kephallines"
+  ],
+  "leaves": [
+   44
+  ],
+  "what": [
+   "Ancient name of the people of Cephalonia, after Strabo (44)."
+  ]
+ },
+ {
+  "type": "people",
+  "key": "latins",
+  "forms": [
+   "Latins",
+   "tins qui demeurent",
+   "Latin de Chio",
+   "latin de Chio",
+   "latins",
+   "Latin",
+   "rit latin",
+   "Eglise Latine",
+   "l'Eglise latine"
+  ],
+  "leaves": [
+   47,
+   76,
+   94,
+   219,
+   240,
+   250,
+   257,
+   260,
+   275,
+   280,
+   282,
+   288,
+   289,
+   292,
+   301,
+   302,
+   306,
+   325,
+   326,
+   327,
+   328,
+   329,
+   330,
+   363,
+   373,
+   380,
+   381,
+   400
+  ],
+  "what": [
+   "The few of the Latin rite at Cephalonia (47) and Milo (76).",
+   "A few Latins live at the Argentiere, served by the Latin priest (94, struck text).",
+   "Latins (Roman Catholics): nearly all the people of Syra (219); the Greek tract 'on the Franks or Latins' (240); a Latin of Chio travels in the caique (250, 257, 260).",
+   "Roman Catholics of Chio, about six thousand, of Genoese origin: five churches, bishop named by the pope, processions (275-290); six deputies (292); keep Italian (301-302); their wives know only Greek (306). Latins in general as against Greeks (325-330).",
+   "The ancient Latins and their word pecten (363); the Latin rite and church, to which Galland and the Chio creditor belong and against which Gabriel of Philadelphia wrote (380, 381, 400)."
+  ]
+ },
+ {
+  "type": "people",
+  "key": "esclavons",
+  "forms": [
+   "Esclauons"
+  ],
+  "leaves": [
+   47,
+   54
+  ],
+  "what": [
+   "Companies of them garrison Cephalonia (47, 54)."
+  ]
+ },
+ {
+  "type": "people",
+  "key": "dominicans",
+  "forms": [
+   "Dominicains",
+   "Dominicain",
+   "Jacobins",
+   "Jacobin"
+  ],
+  "leaves": [
+   47,
+   280,
+   281,
+   307
+  ],
+  "what": [
+   "Convent at Argostoli, where the bishop, of that order, resides; 'Jacobin' corrected to 'Dominicain' (47).",
+   "Second Latin church of Chio, eight or ten religious, islanders (280-281); the rosary sung in their church (307)."
+  ]
+ },
+ {
+  "type": "people",
+  "key": "cordeliers",
+  "forms": [
+   "Cordeliers",
+   "cordeliers",
+   "Recollets",
+   "Soccolants"
+  ],
+  "leaves": [
+   47,
+   281
+  ],
+  "what": [
+   "Convent at Argostoli; 'Recollets' corrected to 'Cordeliers' (47).",
+   "Third Latin church of Chio, seven or eight religious (281)."
+  ]
+ },
+ {
+  "type": "people",
+  "key": "thibaldi",
+  "forms": [
+   "Thibaldi"
+  ],
+  "leaves": [
+   48
+  ],
+  "what": [
+   "One of three factions of Cephalonia (48)."
+  ]
+ },
+ {
+  "type": "people",
+  "key": "seta",
+  "forms": [
+   "ceux de la Seta"
+  ],
+  "leaves": [
+   48
+  ],
+  "what": [
+   "One of three factions of Cephalonia (48)."
+  ]
+ },
+ {
+  "type": "people",
+  "key": "metaxas",
+  "forms": [
+   "Metaxas"
+  ],
+  "leaves": [
+   48,
+   49
+  ],
+  "what": [
+   "The most powerful of the three factions of Cephalonia, once besieged the fortress with artillery; the family of the young Metaxas (48-49)."
+  ]
+ },
+ {
+  "type": "people",
+  "key": "english",
+  "forms": [
+   "Anglois"
+  ],
+  "leaves": [
+   52,
+   53,
+   55,
+   56,
+   485,
+   487
+  ],
+  "what": [
+   "Buy the Corinth grapes of Cephalonia, paying 15 écus duty the thousandweight; have a consul there; their ships at Zante (52-53, 55-56).",
+   "The English nation at Constantinople: the Vizir's exactions over their capitulations (485); their Bairam presents refused because offered before the French ambassador's (487)."
+  ]
+ },
+ {
+  "type": "people",
+  "key": "maniotes",
+  "forms": [
+   "Maniotes"
+  ],
+  "leaves": [
+   57
+  ],
+  "what": [
+   "Their coast, high barren rock as far as Cape Matapan (57)."
+  ]
+ },
+ {
+  "type": "people",
+  "key": "capuchins",
+  "forms": [
+   "Capucins"
+  ],
+  "leaves": [
+   59,
+   76,
+   261,
+   281,
+   285,
+   310,
+   312,
+   377,
+   416
+  ],
+  "what": [
+   "Compliment the ambassador at Milo (59); their small convent there, built by the Christian privateers during the war of Candia (76).",
+   "French mission at Chio, four fathers and two brothers; Galland lodges with them (261, 281); their superior preaches (285); their garden with the double lemon, Solomon's trees and an inscribed column (310, 312).",
+   "Capuchins: their cells as a measure of the monks' (377); four of them on the Marseille bark, bound for the mission of Greece (416)."
+  ]
+ },
+ {
+  "type": "people",
+  "key": "corsairs",
+  "forms": [
+   "Corsaires",
+   "corsaires",
+   "Armateurs",
+   "Arma-",
+   "Corsaire"
+  ],
+  "leaves": [
+   61,
+   63,
+   67,
+   68,
+   76,
+   79,
+   82,
+   85,
+   353,
+   356,
+   361,
+   414,
+   421,
+   423,
+   424,
+   425,
+   426,
+   427,
+   431,
+   446,
+   457
+  ],
+  "what": [
+   "Christian corsairs of the Levant, led by Crevilier, now reduced to six or seven from twenty-two ships five years before; the Pope recalled those under the Malta flag (61, 63, 67). Frenchmen at Milo trade with them (68); they built the Capuchin convent (76); use the port of Milo and Argentiere (79, 82, 85).",
+   "Corsairs. Those of Tripoli use Foggia and are feared by Galland, who hides from them in the boat (353, 415, 421-427, 431). Christian corsairs in galiots raid the coast of Metelin; one was buried on an islet and dug up by the Turks (356, 361, 414).",
+   "Christian corsairs: a galiot of eighty men took a chember in June off the Hecatonnesi (446); reported to have ravaged Lemnos, in fact fifteen men, the commander a Frank and the rest island Greeks (457-458)."
+  ]
+ },
+ {
+  "type": "people",
+  "key": "phoenicians",
+  "forms": [
+   "Pheniciens"
+  ],
+  "leaves": [
+   69,
+   163
+  ],
+  "what": [
+   "First settlers of Milo, from Byblus (69).",
+   "First navigators, likely settlers of the islands (163)."
+  ]
+ },
+ {
+  "type": "people",
+  "key": "french",
+  "forms": [
+   "François",
+   "francois",
+   "Françoise",
+   "Françoises",
+   "françois"
+  ],
+  "leaves": [
+   93,
+   111,
+   112,
+   116,
+   123,
+   137,
+   141,
+   416,
+   421,
+   426,
+   470,
+   484,
+   486,
+   491,
+   510
+  ],
+  "what": [
+   "French merchants and consul at la Canée (112, 116, 127-128); French killed near la Canée in the war (111); French vessels at la Sude (137, 141, 143).",
+   "Frenchmen: the Capuchins glad to meet one (416); a French lapidary at Constantinople (421); Galland declares himself French to the Turkish merchant (426).",
+   "French merchants: of Galata (470), of Marseille at Galata (484), of Cyprus (486); Hassan Aga's goodwill to them (491); a French jeweller working for the court (510)."
+  ]
+ },
+ {
+  "type": "people",
+  "key": "genoese",
+  "forms": [
+   "Genois"
+  ],
+  "leaves": [
+   94,
+   98,
+   99
+  ],
+  "what": [
+   "See genoese-miner-of-argentiere (94, 98, 99)."
+  ]
+ },
+ {
+  "type": "people",
+  "key": "ottomans",
+  "forms": [
+   "Ottomans"
+  ],
+  "leaves": [
+   113
+  ],
+  "what": [
+   "Their power long balanced against the Venetians at Candie (113)."
+  ]
+ },
+ {
+  "type": "people",
+  "key": "portuguese",
+  "forms": [
+   "Portugais",
+   "portugais"
+  ],
+  "leaves": [
+   117
+  ],
+  "what": [
+   "The Pacha is a Portuguese renegade (117)."
+  ]
+ },
+ {
+  "type": "people",
+  "key": "janissaries",
+  "forms": [
+   "Janissaires"
+  ],
+  "leaves": [
+   119,
+   120
+  ],
+  "what": [
+   "Garrison of la Canée under a chief; a reinforcement arrives by galley (119-120)."
+  ]
+ },
+ {
+  "type": "people",
+  "key": "franks",
+  "forms": [
+   "Francs",
+   "francs",
+   "Frangs",
+   "Franc",
+   "de Franc"
+  ],
+  "leaves": [
+   122,
+   277,
+   278,
+   349,
+   405,
+   415,
+   428,
+   430,
+   432,
+   458
+  ],
+  "what": [
+   "The 'Francs' of la Canée witness the return of the slaves (122).",
+   "Forbidden to enter the castle of Chio (277); with the Greeks they hold most of the town (278).",
+   "Franks, western Europeans in the Levant: their names for Foggia and Metelin (349, 405); the bark manned by Franks (415); at peace with the Tripoli soldiers at Smyrna (428); Galland the only Frank on the Chember (430); Foggia unfriendly to them (432).",
+   "Only the commander of the corsairs at Lemnos was a Frank (458)."
+  ]
+ },
+ {
+  "type": "people",
+  "key": "jews",
+  "forms": [
+   "Juifs",
+   "Juifues",
+   "Juif",
+   "iuif"
+  ],
+  "leaves": [
+   124,
+   133,
+   276,
+   279,
+   353,
+   412,
+   430,
+   443,
+   469,
+   470,
+   471,
+   473,
+   474,
+   475,
+   480
+  ],
+  "what": [
+   "Among the inhabitants of la Canée (124); two Jews hold medals collected for Venetians (133).",
+   "Live in the castle of Chio with the Turks (276); about five hundred (279).",
+   "Jews: three families at Foggia (353); none at Metelin or Athens (412); passengers on the Chember (430).",
+   "Only two or three Jews at Mytilene (443); Jews at Gallipoli, a Jew of Megri in the alum trade, a Jewish wine-seller and a Khacam with whom Galland disputes (469-471); the Jew will not eat fowls not killed by his law (474); their new year (475); the sultan's physician a Jewish renegade (480)."
+  ]
+ },
+ {
+  "type": "people",
+  "key": "armenians",
+  "forms": [
+   "Armeniens"
+  ],
+  "leaves": [
+   124,
+   443,
+   469
+  ],
+  "what": [
+   "Among the inhabitants of la Canée (124).",
+   "None seen at Mytilene (443); live at Gallipoli (469)."
+  ]
+ },
+ {
+  "type": "people",
+  "key": "provencals",
+  "forms": [
+   "prouençaux",
+   "Prouençaux"
+  ],
+  "leaves": [
+   151,
+   357
+  ],
+  "what": [
+   "Call the sow-thistle 'coste conighiere' (151).",
+   "The Provençals, who call limpets alapedes (357)."
+  ]
+ },
+ {
+  "type": "people",
+  "key": "lacedaemonians",
+  "forms": [
+   "Lacedemoniens",
+   "Lacedé="
+  ],
+  "leaves": [
+   167
+  ],
+  "what": [
+   "Cerigo almost always subject to them (167)."
+  ]
+ },
+ {
+  "type": "people",
+  "key": "athenians",
+  "forms": [
+   "Atheniens",
+   "atheniens",
+   "Athéniens"
+  ],
+  "leaves": [
+   167,
+   350,
+   411,
+   412
+  ],
+  "what": [
+   "Took Cerigo when they gained the upper hand (167).",
+   "Athenians: the founders of Phocæa (350); coupled with the Mityleniens in a proverb on bad faith (411-412)."
+  ]
+ },
+ {
+  "type": "people",
+  "key": "grecs",
+  "forms": [
+   "Grecs"
+  ],
+  "leaves": [
+   177,
+   181,
+   182,
+   183,
+   184,
+   185,
+   189,
+   199,
+   203,
+   210,
+   240,
+   241,
+   248,
+   249,
+   250,
+   255,
+   257,
+   260
+  ],
+  "what": [
+   "Greeks: their dances and funeral at Milo (177-183), carnival and Lent (182, 184-185, 199), ignorance of clergy and people (184, 257-259), tolerance of corsairs (203), names for plants and crabs (199-200, 248), sailors need no wine (260)."
+  ]
+ },
+ {
+  "type": "people",
+  "key": "turcs",
+  "forms": [
+   "Turcs",
+   "Turc"
+  ],
+  "leaves": [
+   185,
+   187,
+   188,
+   189,
+   202,
+   204,
+   210,
+   211,
+   239,
+   242,
+   249,
+   250,
+   253,
+   254,
+   259
+  ],
+  "what": [
+   "Turks: fourteen Turkish slaves (185, 202); they ill-treat those who yield and caress those who resist (189); a Turk directs the diggers at Smyrna (239) and one sells roots (242); the wine-drinking Turks of Carabouroun (253-254); passengers (250, 259)."
+  ]
+ },
+ {
+  "type": "people",
+  "key": "francais",
+  "forms": [
+   "François"
+  ],
+  "leaves": [
+   186,
+   190,
+   203,
+   219,
+   226,
+   227
+  ],
+  "what": [
+   "French: consul and merchants at Milo (186, 203), Capuchins at Syra (219), three French passengers hide from the Tunis corsair (226-227)."
+  ]
+ },
+ {
+  "type": "people",
+  "key": "venitiens",
+  "forms": [
+   "Venitiens",
+   "Venitien"
+  ],
+  "leaves": [
+   187,
+   189,
+   217,
+   226
+  ],
+  "what": [
+   "Venetians: persecuted at Constantinople for sheltering slaves (187-189); a Venetian passenger disguised as a sailor (226)."
+  ]
+ },
+ {
+  "type": "people",
+  "key": "capucins",
+  "forms": [
+   "Capucins"
+  ],
+  "leaves": [
+   191,
+   219,
+   256
+  ],
+  "what": [
+   "Capuchins: ring the alarm at Milo in the earthquake (191); two or three French ones at Syra (219); their convent at Chio where Galland means to lodge (256, divided at line end)."
+  ]
+ },
+ {
+  "type": "people",
+  "key": "corsaires",
+  "forms": [
+   "Corsaires",
+   "Armateurs chrestiens",
+   "Armateur chrestien"
+  ],
+  "leaves": [
+   203,
+   220,
+   221,
+   224,
+   225,
+   228,
+   254
+  ],
+  "what": [
+   "Christian privateers use the undefended islands in winter, sell prizes and slaves to French merchants at Milo, and are tolerated by Greeks and Turks (203-204); they do not land at Carabouroun (254). Also the Barbary corsairs of Algiers, Tunis and Tripoli (220, 224-228)."
+  ]
+ },
+ {
+  "type": "people",
+  "key": "anglais",
+  "forms": [
+   "Anglois"
+  ],
+  "leaves": [
+   204,
+   216,
+   217,
+   224,
+   228,
+   229
+  ],
+  "what": [
+   "English: more expensive for passage (217); at war with Algiers, at peace with Tunis and Tripoli (224, 228)."
+  ]
+ },
+ {
+  "type": "people",
+  "key": "maronites",
+  "forms": [
+   "Maronite"
+  ],
+  "leaves": [
+   226
+  ],
+  "what": [
+   "A Maronite passenger threatened with the stick by the Tunis captain (226)."
+  ]
+ },
+ {
+  "type": "people",
+  "key": "hollandais",
+  "forms": [
+   "Hollandois"
+  ],
+  "leaves": [
+   231,
+   245
+  ],
+  "what": [
+   "Dutch merchants of Smyrna: one owns the statues and inscriptions (231); Le Duc is their physician (245)."
+  ]
+ },
+ {
+  "type": "people",
+  "key": "francs",
+  "forms": [
+   "Francs"
+  ],
+  "leaves": [
+   240,
+   250
+  ],
+  "what": [
+   "Franks: in the title of a Greek tract (240); among the caique's passengers (250)."
+  ]
+ },
+ {
+  "type": "people",
+  "key": "juifs",
+  "forms": [
+   "Juifs"
+  ],
+  "leaves": [
+   249
+  ],
+  "what": [
+   "Jewish creditors of Nointel (249, struck)."
+  ]
+ },
+ {
+  "type": "people",
+  "key": "albanais",
+  "forms": [
+   "Albanois"
+  ],
+  "leaves": [
+   250
+  ],
+  "what": [
+   "Among the passengers in the caique (250)."
+  ]
+ },
+ {
+  "type": "people",
+  "key": "giustiniani",
+  "forms": [
+   "Justiniani",
+   "Iustiniani"
+  ],
+  "leaves": [
+   277,
+   295,
+   298,
+   314
+  ],
+  "what": [
+   "Family that governed Chio: their palaces in the castle (277); trade in their time (295); withheld the tribute (298, divided 'Justi / niani'); turned aside the drains and torrents from the harbour (314)."
+  ]
+ },
+ {
+  "type": "people",
+  "key": "french-merchants",
+  "forms": [
+   "Francois",
+   "françois"
+  ],
+  "leaves": [
+   299,
+   301
+  ],
+  "what": [
+   "French of Smyrne, Constantinople and the islands say 'Chiot' (299, 301)."
+  ]
+ },
+ {
+  "type": "people",
+  "key": "protestants",
+  "forms": [
+   "Religion prétendüe réformée"
+  ],
+  "leaves": [
+   323,
+   325,
+   326,
+   327,
+   328
+  ],
+  "what": [
+   "'Ceux de la Religion prétendue réformée': their dispute with the Catholics over the Greek belief in the Eucharist and their notion of latinised Greeks (323, 325-328)."
+  ]
+ },
+ {
+  "type": "people",
+  "key": "karabourniotes",
+  "forms": [
+   "bourniotes",
+   "bourniote"
+  ],
+  "leaves": [
+   343,
+   344,
+   347
+  ],
+  "what": [
+   "Men of Kara bouroun in a boat at Nerdeban; their chief drinks the monk's wine and boasts he will carry off the young Greek (343-347). Written 'Kara= / bourniotes' (343), 'Kara / bourniote' (347); at 344 inserted over a struck 'Karauokyri'."
+  ]
+ },
+ {
+  "type": "people",
+  "key": "medes",
+  "forms": [
+   "Medes"
+  ],
+  "leaves": [
+   351
+  ],
+  "what": [
+   "The Medes under Harpagus, who burnt the temple at Phocæa (351)."
+  ]
+ },
+ {
+  "type": "people",
+  "key": "phocaeans",
+  "forms": [
+   "Phocæens"
+  ],
+  "leaves": [
+   351
+  ],
+  "what": [
+   "The people of Phocæa, who left their city, fought the Carthaginians in Corsica and founded Marseille (351)."
+  ]
+ },
+ {
+  "type": "people",
+  "key": "carthaginians",
+  "forms": [
+   "Carthaginois"
+  ],
+  "leaves": [
+   351
+  ],
+  "what": [
+   "Fought the Phocæans in Corsica (351)."
+  ]
+ },
+ {
+  "type": "people",
+  "key": "persians",
+  "forms": [
+   "Persans"
+  ],
+  "leaves": [
+   352
+  ],
+  "what": [
+   "The Persians, whose harm to Phocæa led to the oath not to return (352)."
+  ]
+ },
+ {
+  "type": "people",
+  "key": "mytilenians",
+  "forms": [
+   "Mityleniens",
+   "Insulaires"
+  ],
+  "leaves": [
+   385,
+   408,
+   410,
+   411,
+   412,
+   420,
+   437
+  ],
+  "what": [
+   "The islanders of Metelin: freer under the Turks 150 years ago (385); their count of 365 villages (408); their name for Olympus (410); proverbially untrustworthy (411-412); bathe in the sea on St John's day (420).",
+   "The ancient people of Mytilene, who honoured Potamon with the seat (437)."
+  ]
+ },
+ {
+  "type": "people",
+  "key": "aeolians",
+  "forms": [
+   "Æoliens"
+  ],
+  "leaves": [
+   405,
+   437
+  ],
+  "what": [
+   "The Aeolians, whose chief seat was Lesbos (405).",
+   "Inhabited Lesbos and the mainland opposite; the form τῶ for του in the inscription is theirs (437)."
+  ]
+ },
+ {
+  "type": "people",
+  "key": "christians",
+  "forms": [
+   "Chrestiens",
+   "chrestiennes",
+   "chrestiens"
+  ],
+  "leaves": [
+   457,
+   463
+  ],
+  "what": [
+   "All Christian nations are covered by the Turkish word Ghiaour, which Christians themselves use in speaking with Turks (463); Christian corsairs (457)."
+  ]
+ },
+ {
+  "type": "people",
+  "key": "dutch",
+  "forms": [
+   "Hollandois"
+  ],
+  "leaves": [
+   486,
+   487
+  ],
+  "what": [
+   "Made to renew their capitulations for the sake of the fees and presents (486); their Bairam presents refused (487)."
+  ]
+ },
+ {
+  "type": "people",
+  "key": "tartars",
+  "forms": [
+   "Tartares"
+  ],
+  "leaves": [
+   495
+  ],
+  "what": [
+   "Followers of the Tartar prince, wearing the calpak though Muslims (495)."
+  ]
+ },
+ {
+  "type": "ship",
+  "key": "hardi",
+  "forms": [
+   "le Hardi"
+  ],
+  "leaves": [
+   6,
+   8,
+   15,
+   37,
+   39,
+   41,
+   58,
+   59
+  ],
+  "what": [
+   "King's ship of forty to fifty guns, commanded by the Marquis de La Porte, carrying Guilleragues from Toulon (6). Escorts the convoy; loses its main yard in the storm of 12 October (39); anchors at Cephalonia (41); reaches Milo 23 October (59). Elsewhere called only 'le vaisseau du Roy'."
+  ]
+ },
+ {
+  "type": "ship",
+  "key": "polacre-milo-1679",
+  "forms": [
+   "Polacre"
+  ],
+  "leaves": [
+   90,
+   91
+  ],
+  "what": [
+   "Unnamed polacre lying in a creek of the Isle bruslée, on which Galland and the Consul of Thessalonica embark for Candie in November 1679; in the struck first text she was afterwards bound for Ligourne (90-91). Sails from Apollonia 14 November and reaches la Sude next day (107-108)."
+  ]
+ },
+ {
+  "type": "ship",
+  "key": "privateer-milo-1679",
+  "forms": [
+   "Armateur chrestien",
+   "armateur chretien"
+  ],
+  "leaves": [
+   92,
+   121
+  ],
+  "what": [
+   "Ship of a Christian privateer with a commission of the Grand Duke, lying by the Isle bruslée with a 'Londre ou fregate' taken from the Turks (92). The struck first text has instead a ship under a Marseille captain with wheat from Syria (92). Another Christian privateer drove a Turkish merchantman on to the Garbuges (121)."
+  ]
+ },
+ {
+  "type": "ship",
+  "key": "tartane-canea-1680",
+  "forms": [
+   "tartane",
+   "Tartane"
+  ],
+  "leaves": [
+   137,
+   138,
+   140,
+   152,
+   155,
+   156,
+   157,
+   158,
+   159,
+   160,
+   161,
+   169
+  ],
+  "what": [
+   "Small French tartane loaded with grain (barley, 169) on which Galland leaves la Canée on 12 January 1680; five sailors; weather-bound at la Sude and Marotti for three weeks, then at the Cale de St Nicolas in Cerigo (137-143, 152, 155-161)."
+  ]
+ },
+ {
+  "type": "ship",
+  "key": "vaisseau-du-roy",
+  "forms": [
+   "vaisseau du Roy"
+  ],
+  "leaves": [
+   162
+  ],
+  "what": [
+   "The King's ship under whose escort Galland had passed near Cerigo on the outward voyage (162)."
+  ]
+ },
+ {
+  "type": "ship",
+  "key": "tartane",
+  "forms": [
+   "Tartane",
+   "tartane"
+  ],
+  "leaves": [
+   176,
+   218,
+   229
+  ],
+  "what": [
+   "The tartane, not named, that brought Galland from Canea to Milo (176 struck, 229); three English sailors desert to go privateering in it (218)."
+  ]
+ },
+ {
+  "type": "ship",
+  "key": "vaisseau-du-roi",
+  "forms": [
+   "Le vaisseau du Roy",
+   "le vaisseau du Roy"
+  ],
+  "leaves": [
+   185,
+   186,
+   187,
+   188,
+   189,
+   231
+  ],
+  "what": [
+   "The king's ship, not named, commanded by the Marquis de la Porte; returning from Constantinople with Nointel it anchors between Argentiere and Milo for half a day and embarks fourteen Turkish slaves (185-186); escorts a flute with 300 bales of silk, a ship and a bark from Smyrna (187); carries off about fifty escaped slaves (188-189); escorts the ship carrying the Apollo statue (231)."
+  ]
+ },
+ {
+  "type": "ship",
+  "key": "flute",
+  "forms": [
+   "la flute",
+   "la Flute"
+  ],
+  "leaves": [
+   186,
+   187
+  ],
+  "what": [
+   "Flute, not named, under the king's ship's escort, laden with 300 bales of silk; its captain lands Galland on the Argentiere side (186-187)."
+  ]
+ },
+ {
+  "type": "ship",
+  "key": "english-merchantman",
+  "forms": [
+   "vaisseau Anglois",
+   "seau marchand Anglois"
+  ],
+  "leaves": [
+   204,
+   216,
+   217,
+   218,
+   219,
+   220,
+   221,
+   222,
+   223,
+   224,
+   225,
+   226,
+   227,
+   228
+  ],
+  "what": [
+   "English merchant ship, not named, bound from Venice to Smyrna, pierced for 45 guns but carrying 24 and twenty men; puts in at Milo (204, where the word vaisseau is divided at the line end), takes Galland for six sequins (216-218), is stopped off Chio by a Turkish galley and a Tunis corsair, whose soldiers plunder it (221-228)."
+  ]
+ },
+ {
+  "type": "ship",
+  "key": "tunis-corsair",
+  "forms": [
+   "vaisseau de Tunis",
+   "vaisseau Corsaire"
+  ],
+  "leaves": [
+   220,
+   221,
+   222,
+   223,
+   224,
+   225,
+   226,
+   227,
+   228
+  ],
+  "what": [
+   "Corsair ship of Tunis, not named, one of two that chase the English ship; comes out of Chio towed by a galley, and its men question the pilot and plunder the ship while Galland hides in a chest (220-228)."
+  ]
+ },
+ {
+  "type": "ship",
+  "key": "pinco-anglois",
+  "forms": [
+   "Pinco"
+  ],
+  "leaves": [
+   229,
+   230
+  ],
+  "what": [
+   "English pink laden with oil, on which Galland nearly sailed for Smyrna; found waterlogged near Siphanto, two sailors saved from the top (229-230)."
+  ]
+ }
+]

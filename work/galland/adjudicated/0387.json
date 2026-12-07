@@ -1,0 +1,9 @@
+[
+  {
+    "first": "",
+    "second": "le",
+    "correct": "~~le~~",
+    "verdict": "first",
+    "note": "The word between et and chef is overwritten with strokes and marked beneath: struck."
+  }
+]

@@ -1,0 +1,15 @@
+[
+  {
+    "first": "oliviers",
+    "second": "oliuiers",
+    "correct": "oliuiers",
+    "verdict": "second"
+  },
+  {
+    "first": "",
+    "second": "formé",
+    "correct": "formé[?]",
+    "verdict": "second",
+    "note": "Small word above \"de Lauriers\": begins with an f-like loop and ends in é."
+  }
+]

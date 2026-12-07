@@ -1,0 +1,21 @@
+[
+ {
+  "first": "achetent",
+  "second": "acheptent",
+  "correct": "acheptent",
+  "verdict": "second"
+ },
+ {
+  "first": "vne",
+  "second": "une",
+  "correct": "une",
+  "verdict": "second",
+  "note": "The unstruck 'une partie des' is in rounder, upright letters unlike the struck 'vne partie' beside it."
+ },
+ {
+  "first": "chacun",
+  "second": "chascun",
+  "correct": "chascun",
+  "verdict": "second"
+ }
+]

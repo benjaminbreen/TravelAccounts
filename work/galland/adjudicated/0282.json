@@ -1,0 +1,30 @@
+[
+ {
+  "first": "",
+  "second": "t",
+  "correct": "publiquem[ent]",
+  "verdict": "equivalent",
+  "note": "final flourish over m; where the bracket falls is a convention"
+ },
+ {
+  "first": "",
+  "second": "auoient esté commandées",
+  "correct": "auoient esté commandées",
+  "verdict": "second",
+  "note": "auoient is written beside the struck word at the end of line 15 and esté commandées directly under struck instituées; no caret, so each follows the word it replaces"
+ },
+ {
+  "first": "auoient esté commandées",
+  "second": "",
+  "correct": "",
+  "verdict": "second",
+  "note": "same difference as the previous record"
+ },
+ {
+  "first": "mesme",
+  "second": "mesmes",
+  "correct": "mesme[?]",
+  "verdict": "unreadable",
+  "note": "final stroke may be the tail of e or an s"
+ }
+]

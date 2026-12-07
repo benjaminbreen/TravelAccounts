@@ -1,0 +1,30 @@
+[
+  {
+    "first": "cette",
+    "second": "ceste",
+    "correct": "ceste",
+    "verdict": "second",
+    "note": "Long s and t ligature, as in coste beside it."
+  },
+  {
+    "first": "des",
+    "second": "de",
+    "correct": "des",
+    "verdict": "first",
+    "note": "Small s before the line-filling stroke."
+  },
+  {
+    "first": "Il",
+    "second": "Jl",
+    "correct": "Il",
+    "verdict": "equivalent",
+    "note": "Convention only: this hand has one capital form for I and J; the first reading's I is kept."
+  },
+  {
+    "first": "ac=",
+    "second": "ac",
+    "correct": "ac",
+    "verdict": "second",
+    "note": "Single long line-filling stroke, not a hyphen."
+  }
+]

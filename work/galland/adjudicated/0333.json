@@ -1,0 +1,9 @@
+[
+ {
+  "first": "extremement",
+  "second": "extremem t",
+  "correct": "extremem[en]t",
+  "verdict": "second",
+  "note": "ends in m with a superscript t and flourish"
+ }
+]

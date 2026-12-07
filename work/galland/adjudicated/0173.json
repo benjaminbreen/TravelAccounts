@@ -1,0 +1,42 @@
+[
+  {
+    "first": "bien",
+    "second": "bas",
+    "correct": "bas",
+    "verdict": "second"
+  },
+  {
+    "first": "i y trouuai",
+    "second": "Jy trouvai",
+    "correct": "Jy trouvai",
+    "verdict": "second",
+    "note": "Insertion in the smaller hand: capital J, no apostrophe, v."
+  },
+  {
+    "first": "peuts",
+    "second": "peut",
+    "correct": "peut",
+    "verdict": "second",
+    "note": "The last stroke is the flourish of the t, not an s."
+  },
+  {
+    "first": "",
+    "second": "Et",
+    "correct": "~~Et~~",
+    "verdict": "first",
+    "note": "A horizontal stroke runs through 'Et'."
+  },
+  {
+    "first": "une",
+    "second": "vne",
+    "correct": "vne",
+    "verdict": "second"
+  },
+  {
+    "first": "enuirons",
+    "second": "Environs",
+    "correct": "Environs",
+    "verdict": "second",
+    "note": "Capital E and v in the smaller hand."
+  }
+]

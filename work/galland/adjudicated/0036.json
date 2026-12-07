@@ -1,0 +1,16 @@
+[
+ {
+  "first": "mist",
+  "second": "mit",
+  "correct": "mit",
+  "verdict": "second",
+  "note": "no long s"
+ },
+ {
+  "first": "qu on",
+  "second": "qui",
+  "correct": "qui",
+  "verdict": "second",
+  "note": "qu'il is struck whole; qui above"
+ }
+]

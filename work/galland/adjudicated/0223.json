@@ -1,0 +1,16 @@
+[
+ {
+  "first": "Apres",
+  "second": "",
+  "correct": "",
+  "verdict": "second",
+  "note": "'Apres' is struck through, with 'a' above"
+ },
+ {
+  "first": "Il",
+  "second": "",
+  "correct": "Il",
+  "verdict": "first",
+  "note": "a capital I/Il in dark ink stands over the struck 'on'"
+ }
+]

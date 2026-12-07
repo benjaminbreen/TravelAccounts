@@ -1,0 +1,30 @@
+[
+ {
+  "first": "neanmoins",
+  "second": "",
+  "correct": "neanmoins",
+  "verdict": "first",
+  "note": "the insertion stands above n'en, beginning just after personne; no caret"
+ },
+ {
+  "first": "",
+  "second": "neanmoins",
+  "correct": "",
+  "verdict": "first",
+  "note": "same insertion; see previous record"
+ },
+ {
+  "first": "eût",
+  "second": "et",
+  "correct": "eût",
+  "verdict": "first",
+  "note": "two small letters with a mark above them over the struck estant; kept with [?]"
+ },
+ {
+  "first": "ce",
+  "second": "",
+  "correct": "ce",
+  "verdict": "first",
+  "note": "two small unstruck letters at the line end after Porte, read ce or cs"
+ }
+]

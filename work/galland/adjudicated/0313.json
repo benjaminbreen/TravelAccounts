@@ -1,0 +1,44 @@
+[
+ {
+  "first": "uert",
+  "second": "=uert",
+  "correct": "=uert",
+  "verdict": "second",
+  "note": "= repeated at the start of the line"
+ },
+ {
+  "first": "ayant",
+  "second": "aiant",
+  "correct": "ayant",
+  "verdict": "first",
+  "note": "small interlinear word; descender of y visible, final letter indistinct"
+ },
+ {
+  "first": "restablir",
+  "second": "retablir",
+  "correct": "restablir",
+  "verdict": "first",
+  "note": "small interlinear word; a short s-stroke stands between e and t"
+ },
+ {
+  "first": "pres=",
+  "second": "pres",
+  "correct": "pres",
+  "verdict": "second",
+  "note": "line-end mark is the single long filler stroke, not a hyphen or =; left out"
+ },
+ {
+  "first": "entiere=",
+  "second": "entiere",
+  "correct": "entiere",
+  "verdict": "second",
+  "note": "line-end mark is the single long filler stroke, not a hyphen or =; left out"
+ },
+ {
+  "first": "en=",
+  "second": "en",
+  "correct": "en",
+  "verdict": "second",
+  "note": "line-end mark is the single long filler stroke, not a hyphen or =; left out"
+ }
+]

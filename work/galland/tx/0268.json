@@ -1,0 +1,18 @@
+{
+  "leaf": 268,
+  "kind": "journal",
+  "running_head": "53",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "",
+      "date_iso": null,
+      "place_ms": "",
+      "margin": "",
+      "text": "Pour reuenir a la description\nque i'en ay commencée, les Ca=\nloiers ne demeurent pas chascun[?]\ndans des cellules, comme ailleurs.\n~~[illegible]~~ Ils ont tous des des maisons et\ndes appartemens séparés qui for-\nment vne maniere de petit Bourg\nsur vn plan de cinq ou six cens pas en\nquarré, auec vne place quarrée\nplus longue que large, ou l'eglise\nest bastie et séparée des maisons.\nIls y viuent chascun dans leur\nparticulier au nombre de deux cens,\net ne mangent qu'vne fois ou deux\nl'année dans le Refectoire, qui est\ntres long et qui a vne table de\nmarbre de plusieurs pieces longue:\na proportion de ce nombre de Reli-\ngieux qui y doiuent manger. Ne\nantmoins ils prennent leur pain\nde la Communauté aux dépens",
+      "translation": "To return to the description of it that I began: the Caloiers [Greek monks] do not each live in cells, as elsewhere. They all have houses and separate apartments, which form a kind of small Town on a plan of five or six hundred paces square, with a square place, longer than it is wide, where the church is built, separate from the houses.\n\nThey live there each on his own, two hundred in number, and eat only once or twice a year in the Refectory, which is very long and has a marble table in several pieces, long in proportion to the number of Monks who are to eat there. Nevertheless they take their bread from the Community at the expense"
+    }
+  ],
+  "uncertain": "Line 3: the word after 'pas' is cramped and doubtful; read as 'chascun'. Line 5: a word at the start of the line is struck and unreadable; 'des' is written twice ('des des maisons'), a slip of the pen. 'Ne / antmoins' divided across lines with no mark. The page opens a new paragraph, so the entry is not marked as continued, though the sentence of the previous page ends at its foot. Paraph at foot not transcribed.",
+  "summary": "Galland describes the layout of Nea Moni: about two hundred monks live in separate houses forming a small town around a square with the church, and eat in the long refectory with its marble table only once or twice a year, though they draw their bread from the community."
+}

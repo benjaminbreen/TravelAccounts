@@ -1,0 +1,43 @@
+[
+ {
+  "first": "Payens",
+  "second": "Paiens",
+  "correct": "Paiens",
+  "verdict": "second"
+ },
+ {
+  "first": "re=",
+  "second": "re",
+  "correct": "re",
+  "verdict": "second",
+  "note": "line-end mark is the single long filler stroke, not a hyphen or =; left out"
+ },
+ {
+  "first": "colonne",
+  "second": "colomne",
+  "correct": "colomne",
+  "verdict": "second",
+  "note": "five minims between o and e"
+ },
+ {
+  "first": "con=",
+  "second": "con",
+  "correct": "con",
+  "verdict": "second",
+  "note": "line-end mark is the single long filler stroke, not a hyphen or =; left out"
+ },
+ {
+  "first": "vn",
+  "second": "e",
+  "correct": "d~~'vn~~^e^",
+  "verdict": "second",
+  "note": "'vn' crossed out and a small e written above the d"
+ },
+ {
+  "first": "Iuge",
+  "second": "Juge",
+  "correct": "Iuge",
+  "verdict": "equivalent",
+  "note": "capital I/J: the hand uses one descending form for both (same shape as in 'Il', 'Ils'); convention only"
+ }
+]

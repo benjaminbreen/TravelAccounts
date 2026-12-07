@@ -1,0 +1,37 @@
+[
+ {
+  "first": "l",
+  "second": "la",
+  "correct": "l'",
+  "verdict": "first",
+  "note": "\"la creance\" struck; \"l'opinion\" above"
+ },
+ {
+  "first": "",
+  "second": "&c",
+  "correct": "",
+  "verdict": "equivalent",
+  "note": "a sign like \"&c\" with a long rule after \"qu'ailleurs.\"; second transcribes it, first describes it in uncertain"
+ },
+ {
+  "first": "adiouster que",
+  "second": "",
+  "correct": "",
+  "verdict": "second",
+  "note": "\"adiouster que\" is struck through"
+ },
+ {
+  "first": "des",
+  "second": "lles",
+  "correct": "lles",
+  "verdict": "second",
+  "note": "\"lles\" above the blot completing \"feüi\""
+ },
+ {
+  "first": "",
+  "second": "vn",
+  "correct": "vn[?]",
+  "verdict": "unreadable",
+  "note": "smudged; cannot tell whether struck"
+ }
+]

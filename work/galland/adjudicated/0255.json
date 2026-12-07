@@ -1,0 +1,9 @@
+[
+ {
+  "first": "on les appelle du nom de Spalmador",
+  "second": "",
+  "correct": "~~on les appelle du~~ ~~nom de Spalmador.~~",
+  "verdict": "second",
+  "note": "A thin line runs through the body of the letters on both lines: struck, not underlined."
+ }
+]

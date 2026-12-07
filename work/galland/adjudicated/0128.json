@@ -1,0 +1,28 @@
+[
+ {
+  "first": "tant",
+  "second": "ptant",
+  "correct": "ptant",
+  "verdict": "second",
+  "note": "line begins \"ptant\""
+ },
+ {
+  "first": "achetent",
+  "second": "acheptent",
+  "correct": "acheptent",
+  "verdict": "second"
+ },
+ {
+  "first": "",
+  "second": "est",
+  "correct": "est",
+  "verdict": "second",
+  "note": "mark below the word, not a strike"
+ },
+ {
+  "first": "acheté",
+  "second": "achepté",
+  "correct": "achepté",
+  "verdict": "second"
+ }
+]

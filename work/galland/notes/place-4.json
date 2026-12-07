@@ -1,0 +1,1232 @@
+[
+ {
+  "id": "ordymnos",
+  "type": "place",
+  "name": "Ordymnus",
+  "forms": [
+   "Ordymnus"
+  ],
+  "modern": "Mount Ordymnos, western Lesbos",
+  "lat": 39.24,
+  "lon": 26.0,
+  "approx": true,
+  "note": "One of the five mountains of Lesbos named by Pliny. Galland thinks none but Olympus can now be recognised. The name is given today to the mountain above Antissa and Eressos in the west of the island.",
+  "sources": [
+   "Pliny, <i>Natural History</i> 5.140 (Latin text at penelope.uchicago.edu/Thayer)"
+  ],
+  "checked": true
+ },
+ {
+  "id": "macistus-lesbos",
+  "type": "place",
+  "name": "Macistus",
+  "forms": [
+   "Macistus"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "One of the five mountains of Lesbos named by Pliny, which Galland thinks can no longer be recognised. Not identified.",
+  "sources": [
+   "Pliny, <i>Natural History</i> 5.140 (Latin text at penelope.uchicago.edu/Thayer)"
+  ],
+  "checked": true
+ },
+ {
+  "id": "creon-lesbos",
+  "type": "place",
+  "name": "Creon",
+  "forms": [
+   "Creon"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "One of the five mountains of Lesbos named by Pliny, which Galland thinks can no longer be recognised. Not identified.",
+  "sources": [
+   "Pliny, <i>Natural History</i> 5.140 (Latin text at penelope.uchicago.edu/Thayer)"
+  ],
+  "checked": true
+ },
+ {
+  "id": "olympus-lesbos",
+  "type": "place",
+  "name": "Olympus",
+  "forms": [
+   "Olympus",
+   "l'Olympe",
+   "mont S[ain]t. Elie"
+  ],
+  "modern": "Mount Olympos, Lesbos",
+  "lat": 39.07,
+  "lon": 26.35,
+  "approx": true,
+  "note": "The highest mountain of Lesbos as Galland sees it, towards the south-east, with a bare summit. The islanders call it Mount St Elias and climb it once a year in devotion. Mount Olympos above Agiasos, 967 m, whose summit is still called Profitis Ilias. Pliny names it among the mountains of the island.",
+  "sources": [
+   "Pliny, <i>Natural History</i> 5.140 (Latin text at penelope.uchicago.edu/Thayer)",
+   "https://en.wikipedia.org/wiki/Lesbos"
+  ],
+  "checked": true,
+  "leaves": [
+   [
+    410,
+    410
+   ]
+  ]
+ },
+ {
+  "id": "vasilika-lesbos",
+  "type": "place",
+  "name": "Vasilika",
+  "forms": [
+   "Vasilika"
+  ],
+  "modern": "Vasilika, Lesbos",
+  "lat": 39.1,
+  "lon": 26.26,
+  "approx": true,
+  "note": "The wheat country on the side of the gulf of Kalloni opposite the monastery's lands. Galland explains the name as the royal or imperial country. The village and plain of Vasilika lie on the east shore of the gulf.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "vrisa",
+  "type": "place",
+  "name": "Vrisia",
+  "forms": [
+   "Vrisia"
+  ],
+  "modern": "Vrisa, Lesbos",
+  "lat": 39.03,
+  "lon": 26.2,
+  "approx": true,
+  "note": "Village on the south coast of Lesbos from which a sailor brings Galland bread, wine, brandy and eggs, and where the man was nearly held as a spy of the corsairs. Vrisa, east of the mouth of the gulf of Kalloni; the long deserted beach where the chember anchored is that of Vatera, 5 km south of the village.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Vrisa"
+  ],
+  "checked": true
+ },
+ {
+  "id": "cape-malea-lesbos",
+  "type": "place",
+  "name": "Cap de Sainte Marie",
+  "forms": [
+   "Cap de S[ain]te Marie",
+   "Malia"
+  ],
+  "modern": "Cape Agrilia (ancient Malea), Lesbos",
+  "lat": 38.97,
+  "lon": 26.61,
+  "approx": true,
+  "note": "South-eastern cape of Lesbos, eighteen miles from the town of Mytilene, with olive grounds and country towers along the coast between. Galland derives the name Maria from the ancient Malia. The ancient Cape Malea, now Cape Agrilia.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "gulf-of-edremit",
+  "type": "place",
+  "name": "Golfe de Trenuti",
+  "forms": [
+   "Golfe de Trenuti",
+   "d'Adramyttium"
+  ],
+  "modern": "Gulf of Edremit, Turkey",
+  "lat": 39.5,
+  "lon": 26.6,
+  "approx": true,
+  "note": "Gulf north-east of Lesbos, between Cape Cana on the east and Cape Lectos on the west, lying at the foot of Mount Ida; some call it the gulf of Mount Ida. The ancient gulf of Adramyttium, now the Gulf of Edremit. The reading of the name Trenuti is doubtful.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "cape-cana",
+  "type": "place",
+  "name": "Cana",
+  "forms": [
+   "Cana,"
+  ],
+  "modern": "Kara Dağ promontory, near Dikili, Turkey",
+  "lat": 39.0,
+  "lon": 26.8,
+  "approx": true,
+  "note": "Ancient name that Galland gives to the cape closing the gulf of Adramyttium on the east. Strabo's Cane or Canae, the promontory opposite the south-eastern point of Lesbos, now the Kara Dağ headland between Dikili and Çandarlı.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "cape-baba",
+  "type": "place",
+  "name": "Baba Bouroun",
+  "forms": [
+   "Cap Lectos",
+   "Baba Bouroun",
+   "Baba bouroun",
+   "Bababouroun",
+   "Lectos"
+  ],
+  "modern": "Cape Baba (Baba Burnu), Turkey",
+  "lat": 39.479,
+  "lon": 26.064,
+  "approx": false,
+  "note": "Cape closing the gulf of Adramyttium on the west, anciently Lectos, from which a ridge rises to Mount Ida. The chember anchors under it near the tomb of a Turk called Baba, from whom Galland says it is named. Cape Baba at Babakale, the westernmost point of Asia Minor. Piri Reis places a saint's grave there.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Babakale"
+  ],
+  "checked": true
+ },
+ {
+  "id": "lesbos",
+  "type": "place",
+  "name": "Lesbos",
+  "forms": [
+   "Lesbos"
+  ],
+  "modern": "Lesbos, Greece",
+  "lat": 39.17,
+  "lon": 26.25,
+  "approx": true,
+  "note": "Ancient name of the island that Galland calls Metelin after its chief town. He recalls that the Aeolians settled it and judges its former splendour from the fragments left.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lesbos"
+  ],
+  "checked": true
+ },
+ {
+  "id": "cnidus",
+  "type": "place",
+  "name": "Gnidos",
+  "forms": [
+   "Gnidos"
+  ],
+  "modern": "Knidos, Datça peninsula, Turkey",
+  "lat": 36.686,
+  "lon": 27.375,
+  "approx": true,
+  "note": "Town divided by a channel, according to Pausanias, as Mytilene was. Ancient Cnidus in Caria, at the tip of the Datça peninsula.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "gulf-of-kalloni",
+  "type": "place",
+  "name": "Golfe de Pyrrha",
+  "forms": [
+   "Golfe de Pyrrha"
+  ],
+  "modern": "Gulf of Kalloni, Lesbos",
+  "lat": 39.12,
+  "lon": 26.13,
+  "approx": true,
+  "note": "Gulf of Lesbos which Strabo calls a Euripus; Galland supposes because it is long and narrow. The gulf of Kalloni, named in antiquity from the town of Pyrrha on its eastern shore. Galland elsewhere calls it the gulf of Caloni.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lesbos"
+  ],
+  "checked": true
+ },
+ {
+  "id": "cape-sideros",
+  "type": "place",
+  "name": "Cap Salomon",
+  "forms": [
+   "Cap Salomon",
+   "Sammonium"
+  ],
+  "modern": "Cape Sideros or Cape Plaka, eastern Crete",
+  "lat": 35.25,
+  "lon": 26.31,
+  "approx": true,
+  "note": "Eastern cape of Crete, anciently Sammonium, cited as a name changed in the same way as Malia to Maria. The ancient Samonium or Salmone, the Capo Salomone of the Italian charts, at the north-east end of Crete.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "hecatonnesi",
+  "type": "place",
+  "name": "Hecatonnessi",
+  "forms": [
+   "Hecatonnessi"
+  ],
+  "modern": "Ayvalık Islands (Moschonisia), Turkey",
+  "lat": 39.34,
+  "lon": 26.62,
+  "approx": true,
+  "note": "Islands opposite Mytilene where the chember anchors: low and fertile, with sesame being harvested, no fort, and visited by corsairs. Galland follows Strabo in deriving the name from Apollo Hecatos and reports that authors count twenty or forty. The islands off Ayvalık, of which Cunda is the largest.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "troy",
+  "type": "place",
+  "name": "Troie",
+  "forms": [
+   "Troie"
+  ],
+  "modern": "Troy (Hisarlık), Turkey",
+  "lat": 39.957,
+  "lon": 26.239,
+  "approx": true,
+  "note": "The country of Troy is bounded by Mount Ida; an old slave freed after forty years is landed near the ancient town; Tenedos owes its fame to lying near it. Galland does not say where he places the site. Travellers of his time commonly took the ruins of Alexandria Troas for Troy.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "phrygia",
+  "type": "place",
+  "name": "Phrygie",
+  "forms": [
+   "Phrygie"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Ancient region of western Asia Minor. Galland says that Mount Ida borders on it, meaning the lesser or Hellespontine Phrygia.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "cyzicus",
+  "type": "place",
+  "name": "Cyzique",
+  "forms": [
+   "Cyzique"
+  ],
+  "modern": "Cyzicus, near Erdek, Turkey",
+  "lat": 40.39,
+  "lon": 27.87,
+  "approx": true,
+  "note": "Ancient town on the Propontis. Mount Ida's country reaches to it, Priapus is near it, and Galland ends the Hellespont at the cape nearest it. The ruins lie on the isthmus of the Kapıdağ peninsula.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "petra-lesbos",
+  "type": "place",
+  "name": "Petra",
+  "forms": [
+   "Petra"
+  ],
+  "modern": "Petra, Lesbos",
+  "lat": 39.327,
+  "lon": 26.176,
+  "approx": true,
+  "note": "Place ten or twelve miles below Molyvos with a better and safer anchorage. Galland inclines to think the ancient town of this coast stood here and not at Molyvos, and blames Belon for taking Petra for the town of Mytilene. Petra, on the north-west coast of Lesbos.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "sigri",
+  "type": "place",
+  "name": "Sigri",
+  "forms": [
+   "Sigrium",
+   "Sigri"
+  ],
+  "modern": "Sigri, Lesbos",
+  "lat": 39.21,
+  "lon": 25.85,
+  "approx": true,
+  "note": "Cape Sigrium of the ancients, now Sigri. Galland places Antissa on this side of it. The western cape of Lesbos and the village beside it.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "dardanelles",
+  "type": "place",
+  "name": "Hellespont",
+  "forms": [
+   "Hellespont",
+   "Dardanelles"
+  ],
+  "modern": "Dardanelles (Çanakkale Boğazı), Turkey",
+  "lat": 40.2,
+  "lon": 26.4,
+  "approx": true,
+  "note": "Galland compares the limits given to the Hellespont: Belon ends it at Gallipoli, Strabo at Sestos and Abydos, Pliny near Priapus, and he follows Pliny. He wants the experiment made on the Bosphorus currents to be repeated at the entrance of the Dardanelles. An earlier passage recalls the Venetian defeat of the Ottoman galleys there.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "sea-of-marmara",
+  "type": "place",
+  "name": "Propontide",
+  "forms": [
+   "Propontide"
+  ],
+  "modern": "Sea of Marmara",
+  "lat": 40.7,
+  "lon": 28.2,
+  "approx": true,
+  "note": "The Propontis. Galland discusses where it begins and the Hellespont ends, and reports that the surface current of the Bosphorus runs down into it.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "priapus",
+  "type": "place",
+  "name": "Priapus",
+  "forms": [
+   "Priapus",
+   "Priapos"
+  ],
+  "modern": "Karabiga, Turkey",
+  "lat": 40.4,
+  "lon": 27.3,
+  "approx": true,
+  "note": "Town near Cyzicus to which Pliny extends the Hellespont, the limit Galland accepts. Ancient Priapus, at Karabiga on the south shore of the Sea of Marmara.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "thrace",
+  "type": "place",
+  "name": "Thrace",
+  "forms": [
+   "Thrace"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The European shore of the Propontis opposite Priapus; Cycnus, father of Tennes, was of Thracian origin. The name also stands in the title of Gyllius's treatise on the Bosphorus of Thrace.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "sestos",
+  "type": "place",
+  "name": "Sestos",
+  "forms": [
+   "Sestos"
+  ],
+  "modern": "Sestos, near Eceabat, Turkey",
+  "lat": 40.285,
+  "lon": 26.405,
+  "approx": true,
+  "note": "With Abydos, the point where Strabo sets the limit of the Hellespont. Ancient town on the European shore of the Dardanelles, north of Eceabat.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "abydos",
+  "type": "place",
+  "name": "Abydos",
+  "forms": [
+   "Abydos"
+  ],
+  "modern": "Abydos, Nara Burnu, Turkey",
+  "lat": 40.195,
+  "lon": 26.405,
+  "approx": true,
+  "note": "Strabo's limit of the Hellespont on the Asian side. Spon denies that it stood at the castle of Asia; Galland thinks it did. The site is now placed at Nara Burnu, some 6 km north of the castle at Çanakkale, which agrees with Spon.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "aegean-sea",
+  "type": "place",
+  "name": "Mer Ægée",
+  "forms": [
+   "Ægée"
+  ],
+  "modern": "Aegean Sea",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The sea into which the Hellespont opens according to Strabo, and into which the waters of the Black Sea finally run.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "cape-sigeum",
+  "type": "place",
+  "name": "Cap Sigée",
+  "forms": [
+   "Cap Sigée",
+   "Cap Iegnitcher",
+   "Cap Iegni"
+  ],
+  "modern": "Yenişehir (Sigeion), near Kumkale, Turkey",
+  "lat": 39.99,
+  "lon": 26.181,
+  "approx": true,
+  "note": "Cape at the Asian entrance of the Hellespont, which Galland calls Cap Iegni Tcheri in his own day; he reaches it at sunset and names a village Neochorio there. The Sigean promontory, the ridge of Yenişehir south of Kumkale at the mouth of the Scamander.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sigeion"
+  ],
+  "checked": true
+ },
+ {
+  "id": "troad",
+  "type": "place",
+  "name": "Troade",
+  "forms": [
+   "Troade"
+  ],
+  "modern": "Troad (Biga peninsula), Turkey",
+  "lat": 39.8,
+  "lon": 26.3,
+  "approx": true,
+  "note": "The coast along which the chember is rowed from Cape Baba towards Tenedos; Colonae was one of its towns. The north-western corner of Asia Minor.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "lemnos",
+  "type": "place",
+  "name": "Lemnos",
+  "forms": [
+   "Lemnos"
+  ],
+  "modern": "Lemnos, Greece",
+  "lat": 39.92,
+  "lon": 25.25,
+  "approx": true,
+  "note": "Island reported to have been ravaged by Christian corsairs. Galland learns that fifteen men had plundered one village and carried off a Turk and his family.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "colonae",
+  "type": "place",
+  "name": "Colone",
+  "forms": [
+   "Colone"
+  ],
+  "modern": "Colonae, near Alemşah, Turkey",
+  "lat": 39.75,
+  "lon": 26.16,
+  "approx": true,
+  "note": "Town of the Troad opposite Tenedos where Cycnus reigned. Ancient Colonae, on the coast between Alexandria Troas and Beşika Bay.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "neochorio",
+  "type": "place",
+  "name": "Neochorio",
+  "forms": [
+   "Neochorio"
+  ],
+  "modern": "",
+  "lat": 39.99,
+  "lon": 26.18,
+  "approx": true,
+  "note": "Village that Galland places at Cape Sigeum. Probably the village of Yenişehir on the Sigean ridge, whose Turkish name has the same sense as the Greek, new village; a Yeniköy, in Greek Neochori, lies further south near Beşika Bay.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "ghiaourkioi",
+  "type": "place",
+  "name": "Ghiaourkioi",
+  "forms": [
+   "Ghiaourkioi"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Village a little below Neochorio, passed before Cape Sigeum. Galland explains the name as village of the Christians, from giaour, infidel, a word the Christians themselves use with the Turks. Later travellers give the name Giaurköy to the Greek village of Yenişehir on Cape Sigeum itself.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "dardanelles-castles",
+  "type": "place",
+  "name": "Castles of the Dardanelles",
+  "forms": [
+   "chasteau d'Asie",
+   "chasteaux vieux"
+  ],
+  "modern": "Çanakkale (Kale-i Sultaniye) and Kilitbahir, Turkey",
+  "lat": 40.147,
+  "lon": 26.402,
+  "approx": true,
+  "note": "Galland passes the new castle of Asia by night, then the old castles, landing passengers at the old castle of Asia, which has a fair-sized village; he thinks Abydos stood there. The new castle is Kumkale, built in 1659 at the mouth of the strait; the old pair are Çanakkale and Kilitbahir at the narrows.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "lampsacus",
+  "type": "place",
+  "name": "Lampsaco",
+  "forms": [
+   "Lampsaco"
+  ],
+  "modern": "Lapseki, Turkey",
+  "lat": 40.344,
+  "lon": 26.685,
+  "approx": true,
+  "note": "Town on the Asian shore opposite Gallipoli, where the Turks embarked when they first crossed to Europe. Galland measures from it to Parium to place Paesus, whose people moved to Lampsacus. Ancient Lampsacus, now Lapseki.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "galata",
+  "type": "place",
+  "name": "Galata",
+  "forms": [
+   "Galata"
+  ],
+  "modern": "Galata (Karaköy), Istanbul",
+  "lat": 41.0256,
+  "lon": 28.9741,
+  "approx": true,
+  "note": "Galland meets at Gallipoli the agent of a French merchant of Galata. On arriving he crosses there by caique and lodges with French merchants of Marseille, and he crosses from it to see the Bairam. The walled suburb on the north side of the Golden Horn, where the Frankish merchants lived.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "makri-evros",
+  "type": "place",
+  "name": "Megri",
+  "forms": [
+   "Megri"
+  ],
+  "modern": "Makri, Evros, Greece",
+  "lat": 40.85,
+  "lon": 25.75,
+  "approx": true,
+  "note": "Place opposite the island of Imbros, a hundred miles from the mouth of the strait, where a Jew had loaded a saique with alum for Venice. Probably Makri on the coast of Thrace west of Alexandroupoli, the nearest place of the name; alum was worked in the country behind this coast.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Makri,_Evros"
+  ],
+  "checked": true
+ },
+ {
+  "id": "imbros",
+  "type": "place",
+  "name": "Imbro",
+  "forms": [
+   "Imbro"
+  ],
+  "modern": "Imbros (Gökçeada), Turkey",
+  "lat": 40.16,
+  "lon": 25.84,
+  "approx": true,
+  "note": "Island opposite which Megri is said to lie.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "kamares-parium",
+  "type": "place",
+  "name": "Camarais",
+  "forms": [
+   "Kamarais",
+   "Kemerler",
+   "Camarais"
+  ],
+  "modern": "Kemer, Biga district, Çanakkale, Turkey",
+  "lat": 40.416,
+  "lon": 27.07,
+  "approx": false,
+  "note": "Village on the Asian side, Kemerler to the Turks, named from ancient vaults: about forty Turkish and forty Greek families at a river mouth, where Galland is wind-bound a week. He sees a theatre and fine walls and takes the ruins for Paesus. They are those of Parium, at the village of Kemer, the Greek Kamares.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Parium"
+  ],
+  "checked": true
+ },
+ {
+  "id": "topkapi-palace",
+  "type": "place",
+  "name": "Serrail",
+  "forms": [
+   "Serrail"
+  ],
+  "modern": "Topkapı Palace, Istanbul",
+  "lat": 41.0115,
+  "lon": 28.9834,
+  "approx": false,
+  "note": "The sultan's palace at Constantinople. The chember anchors under its point by the kitchens and is towed along its walls past four batteries; its square and gate are the scene of the Bairam procession and of the sultan's departure. Galland also notes the strength of the Bosphorus current off its point.",
+  "sources": [],
+  "checked": false,
+  "leaves": [
+   [
+    212,
+    508
+   ],
+   [
+    510,
+    520
+   ]
+  ]
+ },
+ {
+  "id": "st-demetrius-kamares",
+  "type": "place",
+  "name": "Saint Dimitre",
+  "forms": [
+   "Dimitre"
+  ],
+  "modern": "",
+  "lat": 40.416,
+  "lon": 27.07,
+  "approx": true,
+  "note": "Greek church at Camarais dedicated to St Demetrius, with two Greek inscriptions and a Latin one; the one over the porch was said to name the founder. The church stood in the Greek village of Kamares on the site of Parium. Not identified with any standing building.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "parium",
+  "type": "place",
+  "name": "Parium",
+  "forms": [
+   "Parium"
+  ],
+  "modern": "Kemer, Biga district, Çanakkale, Turkey",
+  "lat": 40.416,
+  "lon": 27.07,
+  "approx": false,
+  "note": "Ancient town. Galland reckons Camarais to lie about midway between it and Lampsacus, and so looks for another name for the ruins there. Parium was in fact at Camarais itself, the present village of Kemer.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Parium"
+  ],
+  "checked": true
+ },
+ {
+  "id": "paesus",
+  "type": "place",
+  "name": "Pæsus",
+  "forms": [
+   "Apæsus",
+   "Pæsus"
+  ],
+  "modern": "near Çardak, Çanakkale, Turkey",
+  "lat": 40.4,
+  "lon": 26.787,
+  "approx": true,
+  "note": "Ancient town and river between Lampsacus and Parium, named by Homer and ruined by Strabo's time, its people having moved to Lampsacus. Galland gives its name to the ruins at Camarais. Paesus is now placed about 10 km north-east of Çardak, well to the west of Camarais.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Paesus"
+  ],
+  "checked": true
+ },
+ {
+  "id": "murefte",
+  "type": "place",
+  "name": "Myriophyto",
+  "forms": [
+   "Myriophyto"
+  ],
+  "modern": "Mürefte, Tekirdağ, Turkey",
+  "lat": 40.667,
+  "lon": 27.25,
+  "approx": true,
+  "note": "First of three villages on the European coast passed after leaving Camarais. The Greek Myriophyton, now Mürefte, on the north shore of the Sea of Marmara.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/M%C3%BCrefte"
+  ],
+  "checked": true
+ },
+ {
+  "id": "hoskoy",
+  "type": "place",
+  "name": "Khora",
+  "forms": [
+   "Khora"
+  ],
+  "modern": "Hoşköy, Tekirdağ, Turkey",
+  "lat": 40.71,
+  "lon": 27.31,
+  "approx": true,
+  "note": "Second of three villages on the European coast passed after leaving Camarais. The Greek Chora, now Hoşköy, about 4.5 km south of Ganos.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ganos"
+  ],
+  "checked": true
+ },
+ {
+  "id": "ganos",
+  "type": "place",
+  "name": "Gonos",
+  "forms": [
+   "Gonos"
+  ],
+  "modern": "Gaziköy, Tekirdağ, Turkey",
+  "lat": 40.748,
+  "lon": 27.332,
+  "approx": false,
+  "note": "Third of three villages on the European coast passed after leaving Camarais; the reading of the name is doubtful. Ganos, now Gaziköy, under Mount Ganos.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ganos"
+  ],
+  "checked": true
+ },
+ {
+  "id": "pactye",
+  "type": "place",
+  "name": "Pactie",
+  "forms": [
+   "Pactie"
+  ],
+  "modern": "near Bolayır, Gallipoli peninsula, Turkey",
+  "lat": 40.47,
+  "lon": 26.8,
+  "approx": true,
+  "note": "Ancient town in a bay of the Propontis, facing Cardia across the isthmus of the Chersonese. Galland places it beyond the cape that ends the Hellespont. Ancient Pactye, on the Marmara side of the neck of the Gallipoli peninsula.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "cardia",
+  "type": "place",
+  "name": "Cardia",
+  "forms": [
+   "Cardia"
+  ],
+  "modern": "near Bakla Burnu, Gallipoli peninsula, Turkey",
+  "lat": 40.55,
+  "lon": 26.75,
+  "approx": true,
+  "note": "Ancient town on the gulf of Melas, at the other end of the isthmus of the Chersonese from Pactye. Its site lies at the head of the Gulf of Saros.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "gulf-of-saros",
+  "type": "place",
+  "name": "Golfe Melas",
+  "forms": [
+   "Golfe Melas"
+  ],
+  "modern": "Gulf of Saros, Turkey",
+  "lat": 40.6,
+  "lon": 26.5,
+  "approx": true,
+  "note": "Gulf on which Cardia stood. The ancient Melas gulf, now the Gulf of Saros, north of the Gallipoli peninsula.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "gallipoli-peninsula",
+  "type": "place",
+  "name": "Khersonnese",
+  "forms": [
+   "sonnese"
+  ],
+  "modern": "Gallipoli peninsula, Turkey",
+  "lat": 40.35,
+  "lon": 26.5,
+  "approx": true,
+  "note": "The Thracian Chersonese, whose isthmus Galland measures from Pactye to Cardia. The name is divided between two pages.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "marmara-ereglisi",
+  "type": "place",
+  "name": "Heraclée",
+  "forms": [
+   "Heraclée"
+  ],
+  "modern": "Marmara Ereğlisi, Tekirdağ, Turkey",
+  "lat": 40.97,
+  "lon": 27.955,
+  "approx": true,
+  "note": "Town passed about three in the afternoon after leaving Rodosto. Heraclea, the ancient Perinthus, now Marmara Ereğlisi.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "silivri",
+  "type": "place",
+  "name": "Seliurée",
+  "forms": [
+   "Seliurée"
+  ],
+  "modern": "Silivri, Istanbul, Turkey",
+  "lat": 41.074,
+  "lon": 28.246,
+  "approx": true,
+  "note": "Town passed in the night without being seen. The ancient Selymbria, now Silivri.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "buyukcekmece",
+  "type": "place",
+  "name": "Ponte grande",
+  "forms": [
+   "Ponte grande",
+   "Boiouk Tchesmegé"
+  ],
+  "modern": "Büyükçekmece, Istanbul, Turkey",
+  "lat": 41.02,
+  "lon": 28.585,
+  "approx": true,
+  "note": "Small town at the head of a little gulf, reached early in the morning; the Turks call it Boiouk Tchesmegé. Büyükçekmece, named Ponte Grande by the Franks from the long bridge across the mouth of its lagoon.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "kucukcekmece",
+  "type": "place",
+  "name": "Ponte piccolo",
+  "forms": [
+   "Ponte piccolo",
+   "Gutchuk Tchesmegé"
+  ],
+  "modern": "Küçükçekmece, Istanbul, Turkey",
+  "lat": 41.0,
+  "lon": 28.78,
+  "approx": true,
+  "note": "Place with a gulf and a lagoon running inland, where freshwater fish are caught for Constantinople. Küçükçekmece, west of the city.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "yesilkoy",
+  "type": "place",
+  "name": "San Stephano",
+  "forms": [
+   "San Stephano"
+  ],
+  "modern": "Yeşilköy, Istanbul, Turkey",
+  "lat": 40.96,
+  "lon": 28.823,
+  "approx": true,
+  "note": "Reached about four o'clock, where the north wind struck suddenly and forced the chember to anchor and lower the mainsail. San Stefano, now Yeşilköy, on the Marmara shore west of the city walls.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "kiosk-of-the-bostanci-basi",
+  "type": "place",
+  "name": "Kiosque du Bostangi Baschi",
+  "forms": [
+   "Kiosque du Bostangi"
+  ],
+  "modern": "Seraglio Point, Istanbul",
+  "lat": 41.016,
+  "lon": 28.985,
+  "approx": true,
+  "note": "Kiosk on the shore of the seraglio to which the chember is towed along the walls. Two black eunuchs ride out of a garden gate beside it, and beyond it the current spins the vessel round. One of the shore pavilions of Topkapı Palace near Seraglio Point, named from the head of the bostancıs, the palace gardeners and guards. The building is not identified.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "rhone",
+  "type": "place",
+  "name": "Rhosne",
+  "forms": [
+   "Rhosne"
+  ],
+  "modern": "Rhône",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Galland compares the current off the seraglio to the Rhône where it runs fastest.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "yeni-cami",
+  "type": "place",
+  "name": "Mosquée neuue",
+  "forms": [
+   "Mosquée neuue"
+  ],
+  "modern": "Yeni Cami (New Mosque), Eminönü, Istanbul",
+  "lat": 41.0169,
+  "lon": 28.9717,
+  "approx": false,
+  "note": "The new mosque, also called the queen mother's, near the great custom house where the chember lands. The Yeni Valide mosque at Eminönü, completed in 1665 by Turhan Sultan, mother of Mehmed IV.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "pera",
+  "type": "place",
+  "name": "Pera",
+  "forms": [
+   "Pera"
+  ],
+  "modern": "Beyoğlu, Istanbul",
+  "lat": 41.033,
+  "lon": 28.977,
+  "approx": true,
+  "note": "Where Galland is taken to pay his respects to the ambassador, the comte de Guilleragues. The hill above Galata, where the French embassy stood.",
+  "sources": [],
+  "checked": false,
+  "leaves": [
+   [
+    484,
+    484
+   ]
+  ]
+ },
+ {
+  "id": "davutpasa",
+  "type": "place",
+  "name": "Daout Pascha",
+  "forms": [
+   "Daout Pascha",
+   "Daoud"
+  ],
+  "modern": "Davutpaşa, Esenler, Istanbul",
+  "lat": 41.026,
+  "lon": 28.889,
+  "approx": true,
+  "note": "Country house two leagues from the city on the Adrianople road, where the sultan was staying with his household encamped around; his pavilion is pitched near it before the departure for Adrianople. The Davutpaşa pavilion and field outside the land walls, the usual first halt of the court and army on the road to Europe.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Davutpa%C5%9Fa_Barracks"
+  ],
+  "checked": true
+ },
+ {
+  "id": "ragusa",
+  "type": "place",
+  "name": "Raguse",
+  "forms": [
+   "Raguse"
+  ],
+  "modern": "Dubrovnik, Croatia",
+  "lat": 42.641,
+  "lon": 18.108,
+  "approx": false,
+  "note": "The ambassadors of Ragusa at the Porte live quietly. The republic of Ragusa, tributary to the sultan, sent envoys each year with its tribute.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "poland",
+  "type": "place",
+  "name": "Pologne",
+  "forms": [
+   "Pologne"
+  ],
+  "modern": "Poland",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The resident of Poland at the Porte lives quietly. The small leopards carried on horseback in the sultan's hunt are said to be found there.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "sublime-porte",
+  "type": "place",
+  "name": "la Porte",
+  "forms": [
+   "a la Porte",
+   "Grands de la Porte"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The Ottoman court and government. Galland uses the word for the place where foreign residents and suitors attend and for the grandees who salute the sultan at the Bairam. The same words in the name of the marquis de la Porte belong to the French naval officer.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "hungary",
+  "type": "place",
+  "name": "Hongrie",
+  "forms": [
+   "Hongrie",
+   "Hongrois"
+  ],
+  "modern": "Hungary",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Country of the count held at Constantinople while seeking the principality of Transylvania, and of another gentleman imprisoned with him in the Seven Towers.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "transylvania",
+  "type": "place",
+  "name": "Transsylvanie",
+  "forms": [
+   "Transsylua"
+  ],
+  "modern": "Transylvania, Romania",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Principality held under the sultan by Michel Abaffi, that is Michael I Apafi, prince from 1661 to 1690. A Hungarian count came to the Porte to ask for it in his place.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "yedikule",
+  "type": "place",
+  "name": "Sept Tours",
+  "forms": [
+   "Sept Tours",
+   "Sept tours"
+  ],
+  "modern": "Yedikule Fortress, Istanbul",
+  "lat": 40.9933,
+  "lon": 28.9231,
+  "approx": false,
+  "note": "Prison at Constantinople where the Hungarian count was held nineteen months through the intrigues of Abaffi, and another Hungarian gentleman also. The fortress of Yedikule at the southern end of the land walls, the state prison for foreign envoys and men of rank.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "patriarchate-constantinople",
+  "type": "place",
+  "name": "Patriarchat",
+  "forms": [
+   "Patriarchat"
+  ],
+  "modern": "Ecumenical Patriarchate, Fener, Istanbul",
+  "lat": 41.0291,
+  "lon": 28.9518,
+  "approx": false,
+  "note": "The Hungarian count lives in a poor house on the shore near it. The Greek patriarchate, at the church of St George in the Phanar on the Golden Horn since about 1600.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "hagia-sophia",
+  "type": "place",
+  "name": "Sainte Sophie",
+  "forms": [
+   "Sophie"
+  ],
+  "modern": "Hagia Sophia, Istanbul",
+  "lat": 41.0086,
+  "lon": 28.9802,
+  "approx": false,
+  "note": "The sultan goes there for the Bairam prayer, entering by the small door nearest the seraglio, between two lines of troops from the palace gate.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "kamianets-podilskyi",
+  "type": "place",
+  "name": "Caminiete",
+  "forms": [
+   "Caminiete"
+  ],
+  "modern": "Kamianets-Podilskyi, Ukraine",
+  "lat": 48.68,
+  "lon": 26.58,
+  "approx": false,
+  "note": "Galland saw the sultan leave Adrianople for the expedition against this place and compares that march with the one of 1680. The Polish fortress of Kamieniec in Podolia, taken by Mehmed IV in August 1672. The reading of the name is doubtful.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "edirnekapi",
+  "type": "place",
+  "name": "Porte d'Andrinople",
+  "forms": [
+   "Porte d'Andrinople"
+  ],
+  "modern": "Edirnekapı, Istanbul",
+  "lat": 41.0297,
+  "lon": 28.936,
+  "approx": false,
+  "note": "City gate at the end of the street that runs from the seraglio, along which the sultan's procession passes. The Adrianople gate of the land walls, Edirnekapı, at the end of the Divan Yolu.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "column-of-constantine",
+  "type": "place",
+  "name": "Colomne bruslée",
+  "forms": [
+   "Colomne de",
+   "Colomne bruslée"
+  ],
+  "modern": "Çemberlitaş, Istanbul",
+  "lat": 41.0087,
+  "lon": 28.9712,
+  "approx": false,
+  "note": "Porphyry column raised by Constantine the Great, called in Galland's day the burnt column. He watches the sultan's departure from a shop opposite. The column of the forum of Constantine, now Çemberlitaş.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "croatia",
+  "type": "place",
+  "name": "Croatie",
+  "forms": [
+   "Croatie"
+  ],
+  "modern": "Croatia",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Eight horses of Croatia draw the sultan's coach in the procession.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "black-sea",
+  "type": "place",
+  "name": "Mer Noire",
+  "forms": [
+   "Mer Noire",
+   "Mer noire",
+   "Mere Noire"
+  ],
+  "modern": "Black Sea",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Galland calls the Bosphorus the channel of the Black Sea. He reports the experiments showing a surface current running down from it and a faster under-current running up to it, and recalls Aristotle's view that the silt of the rivers would fill it.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "bursa",
+  "type": "place",
+  "name": "Brousse",
+  "forms": [
+   "Brousse"
+  ],
+  "modern": "Bursa, Turkey",
+  "lat": 40.183,
+  "lon": 29.067,
+  "approx": false,
+  "note": "Father Besnier, the Italian gentleman and Dhermange travelled there, examined its mineral waters, and went on to climb Mount Olympus. The old Ottoman capital in Bithynia, known for its hot springs.",
+  "sources": [],
+  "checked": false,
+  "leaves": [
+   [
+    513,
+    514
+   ]
+  ]
+ },
+ {
+  "id": "uludag",
+  "type": "place",
+  "name": "mont Olympe de Bithynie",
+  "forms": [
+   "mont Olympe"
+  ],
+  "modern": "Uludağ, Bursa, Turkey",
+  "lat": 40.07,
+  "lon": 29.22,
+  "approx": true,
+  "note": "Mountain climbed from Brousse as far as the snow allowed, with a tube of quicksilver to measure the height of the mercury. The Bithynian or Mysian Olympus, now Uludağ, 2,543 m.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "gibraltar",
+  "type": "place",
+  "name": "Gibraltar",
+  "forms": [
+   "Gibraltar"
+  ],
+  "modern": "Strait of Gibraltar",
+  "lat": 35.97,
+  "lon": -5.6,
+  "approx": true,
+  "note": "Galland argues that if there are two opposed currents at the Dardanelles there must also be two at the strait of Gibraltar.",
+  "sources": [],
+  "checked": false
+ }
+]

@@ -1,0 +1,30 @@
+[
+ {
+  "first": "ordinairement",
+  "second": "ordinairem",
+  "correct": "ordinairem[ent]",
+  "verdict": "second",
+  "note": "The interlinear word stops at m with a tail; abbreviation."
+ },
+ {
+  "first": "jarre",
+  "second": "jarre=",
+  "correct": "jarre",
+  "verdict": "first",
+  "note": "A single stroke at the line end."
+ },
+ {
+  "first": "mesme",
+  "second": "meme",
+  "correct": "mesme",
+  "verdict": "first",
+  "note": "Written with long s."
+ },
+ {
+  "first": "deuant",
+  "second": "devant",
+  "correct": "devant",
+  "verdict": "second",
+  "note": "Marginal words in the lighter hand, with v."
+ }
+]

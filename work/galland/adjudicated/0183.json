@@ -1,0 +1,23 @@
+[
+ {
+  "first": "ra=",
+  "second": "ra",
+  "correct": "ra=",
+  "verdict": "first",
+  "note": "single stroke at the line end after a divided word; kept as the division mark"
+ },
+ {
+  "first": "Prédi=",
+  "second": "Prédi",
+  "correct": "Prédi=",
+  "verdict": "first",
+  "note": "single stroke at the line end after a divided word; kept as the division mark"
+ },
+ {
+  "first": "Ieromonachos",
+  "second": "Jeromonachos",
+  "correct": "Jeromonachos",
+  "verdict": "second",
+  "note": "capital with crossbar and descender, the same shape as in Je me on the next line"
+ }
+]

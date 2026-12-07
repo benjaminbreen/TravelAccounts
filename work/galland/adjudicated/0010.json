@@ -1,0 +1,23 @@
+[
+ {
+  "first": "le Service",
+  "second": "Seruice",
+  "correct": "~~le~~ Seruice",
+  "verdict": "second",
+  "note": "le is blotted out; Seruice with u"
+ },
+ {
+  "first": "l",
+  "second": "",
+  "correct": "~~l'~~Esté",
+  "verdict": "second",
+  "note": "the l' is overwritten heavily and reads as cancelled"
+ },
+ {
+  "first": "Catala ne",
+  "second": "Catalane",
+  "correct": "Catala[n]ne",
+  "verdict": "first",
+  "note": "Catalane with a tilde over the n"
+ }
+]

@@ -1,0 +1,16 @@
+[
+  {
+    "first": "Iegnitcher autre fois",
+    "second": "Jegnitcheri autrefois",
+    "correct": "Iegnitcher[?], autre fois",
+    "verdict": "first",
+    "note": "the capital has the same form as this hand's I/J and T; after 'cher' stands a short upright mark with no dot, taken as a comma, though an i cannot be excluded"
+  },
+  {
+    "first": "&t",
+    "second": "d",
+    "correct": "d'",
+    "verdict": "second",
+    "note": "at the end of the line d' is written heavily over an earlier word and repeated in the left margin before 'iniurieux'"
+  }
+]

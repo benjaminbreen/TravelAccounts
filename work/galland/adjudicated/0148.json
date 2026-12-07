@@ -1,0 +1,23 @@
+[
+ {
+  "first": "qu",
+  "second": "que l",
+  "correct": "qu'lon",
+  "verdict": "neither",
+  "note": "Written qu, apostrophe, then 'lon': there is an l, but no e after qu and no second apostrophe."
+ },
+ {
+  "first": "",
+  "second": "et quoi que i en ay veües de petrifiées en quantité",
+  "correct": "",
+  "verdict": "first",
+  "note": "The passage is struck ('et quoi' clearly, the next line more faintly). Within it the word reads 'petrifiées', as the second reader has it."
+ },
+ {
+  "first": "",
+  "second": "de",
+  "correct": "",
+  "verdict": "first",
+  "note": "'de' at the line end is crossed out."
+ }
+]

@@ -1,0 +1,29 @@
+[
+ {
+  "first": "Colomnes",
+  "second": "Colonnes",
+  "correct": "Colomnes",
+  "verdict": "first",
+  "note": "five minims, mn"
+ },
+ {
+  "first": "voir",
+  "second": "voit",
+  "correct": "voit",
+  "verdict": "second",
+  "note": "final letter crossed, t"
+ },
+ {
+  "first": "entroits",
+  "second": "endroits",
+  "correct": "entroits",
+  "verdict": "first",
+  "note": "third letter is a crossed t, heavily inked, perhaps altered"
+ },
+ {
+  "first": "chamber",
+  "second": "chember",
+  "correct": "chember",
+  "verdict": "second"
+ }
+]

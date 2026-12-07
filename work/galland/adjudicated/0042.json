@@ -1,0 +1,41 @@
+[
+ {
+  "first": "iours",
+  "second": "jours",
+  "correct": "jours",
+  "verdict": "second",
+  "note": "the first letter has a long descender, unlike the i of 'iusqu'a' below"
+ },
+ {
+  "first": "Morée",
+  "second": "Moreé",
+  "correct": "Moreé",
+  "verdict": "second",
+  "note": "the accent stands over the final e"
+ },
+ {
+  "first": "Enuirons",
+  "second": "Environs",
+  "correct": "Environs",
+  "verdict": "second"
+ },
+ {
+  "first": "vn village",
+  "second": "un vilage",
+  "correct": "un vilage",
+  "verdict": "second"
+ },
+ {
+  "first": "Ambassadeur",
+  "second": "A bassadeur",
+  "correct": "Ambassadeur",
+  "verdict": "first",
+  "note": "A, m and b are all written; a stroke stands over the m"
+ },
+ {
+  "first": "rafraichissemens",
+  "second": "refraichissemens",
+  "correct": "rafraichissemens",
+  "verdict": "first"
+ }
+]

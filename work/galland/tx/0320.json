@@ -1,0 +1,22 @@
+{
+  "leaf": 320,
+  "kind": "journal",
+  "running_head": "105",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "",
+      "date_iso": null,
+      "place_ms": "",
+      "margin": "",
+      "text": "des Poetes auec moins de trauail et\nplus de profit.\nLe second Manuscrit estoit vn\ntres gros volume in quarto contenant\nen Grec vulgaire vne Histoire vni=\nuerselle depuis la creation du mon\n=de iusques au temps du Sultan\nMurad successeur du Sultan Selim\nfils du grand Soliman. Je le consi\nderai particulierement par ce qu'il\ncontenoit ~~de~~ l'Histoire des derniers\ntemps et de quelques demeslés entre\nles Patriarches de Constantinople\nqui pouuoient seruir ~~de quelque~~\n~~chose pour~~ ^a^ l'Histoire ecclesiastique\nde l'Eglise grecque qui est extreme\nment embrouillée depuis que les\nTurcs la Maistrisent.\nLe Troisieme estoit plus petit et\ncontenoit vn Commentaire sur de\ncertains Hymnes de Saint Jean",
+      "translation": "of the poets with less labour and more profit.\n\nThe second manuscript was a very large volume in quarto containing, in vulgar Greek, a universal history from the creation of the world up to the time of Sultan Murad [Murad III], successor of Sultan Selim, son of the great Soliman [Suleiman]. I examined it particularly because it contained the history of recent times and of some disputes between the Patriarchs of Constantinople, which could serve the ecclesiastical history of the Greek Church, which has been extremely confused since the Turks have mastered it.\n\nThe third was smaller and contained a commentary on certain hymns of Saint John",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "'derniers' (line 11) is written over heavily and may be struck; read as standing since 'des derniers temps' continues on the next line. 'de' before 'l'Histoire' appears struck. In line 15 'chose pour' is struck with 'a' written above; the initial 'c' of 'chose' may stand outside the stroke. Line-end hyphens in 'vni=' and 'mon=' / '=de' kept as written ('=' marks).",
+  "summary": "Galland describes the second and third Greek manuscripts he brought back: a large quarto universal history in vulgar Greek down to Sultan Murad, useful for the history of the Patriarchs of Constantinople, and a smaller commentary on hymns of Saint John."
+}

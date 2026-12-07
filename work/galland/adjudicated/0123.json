@@ -1,0 +1,55 @@
+[
+ {
+  "first": "s",
+  "second": "",
+  "correct": "",
+  "verdict": "second",
+  "note": "the letter(s) before \"excuser\" are blotted out"
+ },
+ {
+  "first": "vne",
+  "second": "une",
+  "correct": "une",
+  "verdict": "second"
+ },
+ {
+  "first": "",
+  "second": "barbare",
+  "correct": "barbare",
+  "verdict": "second",
+  "note": "only \"cette nature\" is struck"
+ },
+ {
+  "first": "pouuoit approuuer",
+  "second": "pouvoit aprouver",
+  "correct": "pouvoit aprouver",
+  "verdict": "second"
+ },
+ {
+  "first": "auoir serui",
+  "second": "avoir servi",
+  "correct": "avoir servi",
+  "verdict": "second"
+ },
+ {
+  "first": "disans eux",
+  "second": "",
+  "correct": "eux",
+  "verdict": "neither",
+  "note": "\"disans\" is struck through; a struck word and then an unstruck \"eux\" follow, all above the cancelled lines"
+ },
+ {
+  "first": "etoit",
+  "second": "est oit",
+  "correct": "est oit",
+  "verdict": "second",
+  "note": "\"oit\" added above \"c'est\"; \"est\" not struck"
+ },
+ {
+  "first": "quoy",
+  "second": "le quel",
+  "correct": "quoy",
+  "verdict": "first",
+  "note": "\"lequel\" struck, \"quoy\" above"
+ }
+]

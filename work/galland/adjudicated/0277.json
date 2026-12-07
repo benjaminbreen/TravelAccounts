@@ -1,0 +1,37 @@
+[
+ {
+  "first": "=gues",
+  "second": "gues",
+  "correct": "gues",
+  "verdict": "second",
+  "note": "no mark at the start of the line"
+ },
+ {
+  "first": "=ennent",
+  "second": "ennent",
+  "correct": "ennent",
+  "verdict": "second",
+  "note": "no mark at the start of the line"
+ },
+ {
+  "first": "insaltes",
+  "second": "insultes",
+  "correct": "insaltes",
+  "verdict": "first",
+  "note": "fourth letter is a closed a; slip of the pen"
+ },
+ {
+  "first": "",
+  "second": "excité",
+  "correct": "emu ^excité^",
+  "verdict": "equivalent",
+  "note": "excité stands above emu, which is not struck, with no caret; placement before or after is a convention"
+ },
+ {
+  "first": "excité",
+  "second": "",
+  "correct": "emu ^excité^",
+  "verdict": "equivalent",
+  "note": "same difference as the previous record"
+ }
+]

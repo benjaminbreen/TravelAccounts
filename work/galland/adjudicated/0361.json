@@ -1,0 +1,9 @@
+[
+  {
+    "first": "chemin",
+    "second": "",
+    "correct": "_chemin_",
+    "verdict": "first",
+    "note": "The line runs under the word, not through it; it marks it for deletion."
+  }
+]

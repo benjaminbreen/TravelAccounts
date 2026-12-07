@@ -1,0 +1,57 @@
+[
+ {
+  "first": "ie",
+  "second": "Je",
+  "correct": "Je",
+  "verdict": "second",
+  "note": "point after \"mangé\" and capital J"
+ },
+ {
+  "first": "tourmentes",
+  "second": "tourmente",
+  "correct": "tourmente",
+  "verdict": "second",
+  "note": "no s at the line end"
+ },
+ {
+  "first": "aprés d",
+  "second": "apres",
+  "correct": "apres d",
+  "verdict": "first",
+  "note": "a d stands before \"auoir\" after the struck words; the accent on \"apres\" is not settled here"
+ },
+ {
+  "first": "+++",
+  "second": "#",
+  "correct": "+++",
+  "verdict": "equivalent",
+  "note": "same reference sign rendered differently"
+ },
+ {
+  "first": "doublasmes",
+  "second": "doublames",
+  "correct": "doublasmes",
+  "verdict": "first",
+  "note": "a stroke stands between a and m in the rewritten word; doubtful"
+ },
+ {
+  "first": "du nord",
+  "second": "ou nous",
+  "correct": "ou nous",
+  "verdict": "second",
+  "note": "the second word is written like \"nous\" in the line above (final s like a looped d)"
+ },
+ {
+  "first": "Enfin",
+  "second": "",
+  "correct": "",
+  "verdict": "second",
+  "note": "\"Enfin\" has a line through it; \"Neantmoins\" below is struck in part and underlined"
+ },
+ {
+  "first": "allasmes",
+  "second": "allames",
+  "correct": "allames",
+  "verdict": "second"
+ }
+]

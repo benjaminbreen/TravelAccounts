@@ -1,0 +1,23 @@
+[
+ {
+  "first": "auoit",
+  "second": "avoit",
+  "correct": "avoit",
+  "verdict": "second",
+  "note": "later hand, pointed v"
+ },
+ {
+  "first": "auois",
+  "second": "avois",
+  "correct": "avois",
+  "verdict": "second",
+  "note": "later hand, pointed v"
+ },
+ {
+  "first": "auoit",
+  "second": "auroit",
+  "correct": "auroit",
+  "verdict": "second",
+  "note": "a-u-r-o-i-t; the later hand's r resembles v"
+ }
+]

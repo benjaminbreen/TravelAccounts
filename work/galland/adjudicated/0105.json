@@ -1,0 +1,22 @@
+[
+ {
+  "first": "d ailleurs",
+  "second": "dailleur",
+  "correct": "dailleurs[?]",
+  "verdict": "neither",
+  "note": "No apostrophe; the end of the word runs into the gutter."
+ },
+ {
+  "first": "aujourd",
+  "second": "auiourd",
+  "correct": "auiourd",
+  "verdict": "second"
+ },
+ {
+  "first": "",
+  "second": "de certains",
+  "correct": "de certains",
+  "verdict": "second",
+  "note": "Left unstruck."
+ }
+]

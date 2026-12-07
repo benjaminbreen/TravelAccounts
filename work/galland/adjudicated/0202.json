@@ -1,0 +1,30 @@
+[
+ {
+  "first": "ordinaire",
+  "second": "ordinaire=",
+  "correct": "ordinaire=",
+  "verdict": "second",
+  "note": "double stroke = divides the word at the line end"
+ },
+ {
+  "first": "",
+  "second": "et",
+  "correct": "et[?]",
+  "verdict": "second",
+  "note": "a small sign like et stands before qui above the struck words"
+ },
+ {
+  "first": "l eust",
+  "second": "",
+  "correct": "l'eust",
+  "verdict": "first",
+  "note": "l'eust above struck auroit is not itself struck"
+ },
+ {
+  "first": "cette",
+  "second": "ceste",
+  "correct": "ceste",
+  "verdict": "second",
+  "note": "long s and t"
+ }
+]

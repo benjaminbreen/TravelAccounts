@@ -1,0 +1,16 @@
+[
+ {
+  "first": "",
+  "second": "Turcs",
+  "correct": "~~Turcs~~",
+  "verdict": "first",
+  "note": "Turcs at the head of the line is struck through with the rest of the cancelled phrase"
+ },
+ {
+  "first": "sceusmes",
+  "second": "seusmes",
+  "correct": "seusmes",
+  "verdict": "second",
+  "note": "no c; a false start seu stands before it, joined by a stroke"
+ }
+]

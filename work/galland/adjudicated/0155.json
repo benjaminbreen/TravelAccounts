@@ -1,0 +1,36 @@
+[
+ {
+  "first": "assurement",
+  "second": "asseurement",
+  "correct": "asseurement",
+  "verdict": "second"
+ },
+ {
+  "first": "Ciota",
+  "second": "Ci",
+  "correct": "Ci~~o~~^ou^ta",
+  "verdict": "neither",
+  "note": "The letter after 'Ci' is blotted out and 'ou' written above it; 'ta' follows."
+ },
+ {
+  "first": "",
+  "second": "tat",
+  "correct": "ta",
+  "verdict": "neither",
+  "note": "The name ends in 'ta' with no final t; see the record before."
+ },
+ {
+  "first": "bout",
+  "second": "boute",
+  "correct": "bout[?]",
+  "verdict": "unreadable",
+  "note": "A heavy blot follows 'bout' and may cover an e."
+ },
+ {
+  "first": "1e",
+  "second": "1r",
+  "correct": "1e[?]",
+  "verdict": "unreadable",
+  "note": "The raised letter is a small hook with a point below; e and r are both possible."
+ }
+]

@@ -1,0 +1,23 @@
+[
+ {
+  "first": "",
+  "second": "soit",
+  "correct": "soit",
+  "verdict": "second",
+  "note": "'Soit' stands clear between the struck 'Neanmoins' and the struck 'que ce soit'."
+ },
+ {
+  "first": "",
+  "second": "tout",
+  "correct": "",
+  "verdict": "first",
+  "note": "The stroke crosses the latter part of 'toute' and runs beyond it; taken as cancelling the word. Doubtful."
+ },
+ {
+  "first": "rien ne qu elles leur manquant",
+  "second": "n ayant quelles",
+  "correct": "rien n'ayant quelles",
+  "verdict": "neither",
+  "note": "On the line 'qu'ell(es)' is struck and 'n'ayant' stands; above, 'rien' stands and 'ne' is struck; 'quelles' is added at the line end; 'leur manquant' above the next line has a stroke through it."
+ }
+]

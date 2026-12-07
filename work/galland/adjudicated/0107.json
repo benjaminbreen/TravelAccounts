@@ -1,0 +1,29 @@
+[
+ {
+  "first": "",
+  "second": "et",
+  "correct": "et",
+  "verdict": "second",
+  "note": "Order: the insertion stands above \"voiant\"."
+ },
+ {
+  "first": "et",
+  "second": "",
+  "correct": "",
+  "verdict": "second",
+  "note": "Same point of order."
+ },
+ {
+  "first": "qui",
+  "second": "",
+  "correct": "",
+  "verdict": "second",
+  "note": "The first word of the insertion is struck (et)."
+ },
+ {
+  "first": "venus",
+  "second": "vennus",
+  "correct": "vennus",
+  "verdict": "second"
+ }
+]

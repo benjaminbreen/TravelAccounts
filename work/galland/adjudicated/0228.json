@@ -1,0 +1,23 @@
+[
+ {
+  "first": "comportoient",
+  "second": "comport",
+  "correct": "comport",
+  "verdict": "second",
+  "note": "'oient' is struck, 'erent' above"
+ },
+ {
+  "first": "d autres",
+  "second": "",
+  "correct": "",
+  "verdict": "second",
+  "note": "a light stroke runs through 'd'autres'"
+ },
+ {
+  "first": "seruy",
+  "second": "serui",
+  "correct": "serui",
+  "verdict": "second",
+  "note": "no descender on the last letter"
+ }
+]

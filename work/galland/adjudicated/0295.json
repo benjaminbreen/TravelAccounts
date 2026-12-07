@@ -1,0 +1,16 @@
+[
+ {
+  "first": "Jusques",
+  "second": "Iusques",
+  "correct": "Jusques",
+  "verdict": "equivalent",
+  "note": "capital I/J: this hand has one form for both (the same letter opens 'Italien' and 'Il'); a convention, not a misreading"
+ },
+ {
+  "first": "Justiniani",
+  "second": "Iustiniani",
+  "correct": "Justiniani",
+  "verdict": "equivalent",
+  "note": "capital I/J: this hand has one form for both (the same letter opens 'Italien' and 'Il'); a convention, not a misreading"
+ }
+]

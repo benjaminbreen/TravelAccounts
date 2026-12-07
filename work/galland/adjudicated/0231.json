@@ -1,0 +1,9 @@
+[
+ {
+  "first": "au",
+  "second": "aux",
+  "correct": "aux",
+  "verdict": "second",
+  "note": "an x follows 'au'"
+ }
+]

@@ -1,0 +1,30 @@
+[
+ {
+  "first": "",
+  "second": "il",
+  "correct": "",
+  "verdict": "equivalent",
+  "note": "\"il\" stands above a line of the cancelled passage; difference of nesting"
+ },
+ {
+  "first": "en leurs",
+  "second": "dans les",
+  "correct": "dans[?] leurs",
+  "verdict": "neither",
+  "note": "a blotted word then \"...ns leurs saisons\""
+ },
+ {
+  "first": "auec",
+  "second": "avec",
+  "correct": "auec",
+  "verdict": "first",
+  "note": "rounded second letter"
+ },
+ {
+  "first": "",
+  "second": "a",
+  "correct": "",
+  "verdict": "first",
+  "note": "\"a\" is smeared through"
+ }
+]

@@ -1,0 +1,37 @@
+[
+  {
+    "first": "i ay",
+    "second": "Jay",
+    "correct": "Jay",
+    "verdict": "second",
+    "note": "capital J, no apostrophe"
+  },
+  {
+    "first": "le",
+    "second": "",
+    "correct": "le",
+    "verdict": "first",
+    "note": "stroke begins at temoignage"
+  },
+  {
+    "first": "Si en",
+    "second": "",
+    "correct": "Si ... en",
+    "verdict": "first",
+    "note": "neither interlinear word is struck itself; the passage is crossed by a diagonal"
+  },
+  {
+    "first": "aillieurs",
+    "second": "ailleurs",
+    "correct": "d'aillieurs",
+    "verdict": "first",
+    "note": "i after ll"
+  },
+  {
+    "first": "et",
+    "second": "",
+    "correct": "",
+    "verdict": "second",
+    "note": "the et above the line is struck; the word on the line is blotted out"
+  }
+]

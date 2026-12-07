@@ -1,0 +1,30 @@
+[
+ {
+  "first": "commandeurs",
+  "second": "co mandeurs",
+  "correct": "co[m]mandeurs",
+  "verdict": "second",
+  "note": "tilde over the m, expanded"
+ },
+ {
+  "first": "auoit",
+  "second": "avoit",
+  "correct": "avoit",
+  "verdict": "second",
+  "note": "later hand, v"
+ },
+ {
+  "first": "",
+  "second": "qu il eut que Commen dans desquels",
+  "correct": "",
+  "verdict": "equivalent",
+  "note": "struck interlinear words over the struck lines (qu'il eut, que, Commen[?], dans, de la part[?]); difference comes from how nested strike marks were written. Commen[?] added to the first reading."
+ },
+ {
+  "first": "",
+  "second": "beaux",
+  "correct": "",
+  "verdict": "first",
+  "note": "a stroke runs through beaux as well as de tres"
+ }
+]

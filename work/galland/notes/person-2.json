@@ -1,0 +1,1175 @@
+[
+ {
+  "id": "andrew-of-crete",
+  "type": "person",
+  "name": "Andrew of Crete",
+  "forms": [
+   "André de Crete",
+   "André"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Author of the Great Canon, a penitential hymn sung in the Greek church in Lent; Galland obtained a commentary on it by Acacius of Saint Sabas and saw his homilies at Nea Moni. Galland calls him patriarch of Jerusalem. He was a monk at Jerusalem and later archbishop of Gortyna in Crete (c. 650 – after 712).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Andrew_of_Crete"
+  ],
+  "checked": true,
+  "leaves": [
+   [
+    134,
+    135
+   ],
+   [
+    265,
+    265
+   ]
+  ]
+ },
+ {
+  "id": "kartanos-ioannikios",
+  "type": "person",
+  "name": "Ioannikios Kartanos",
+  "forms": [
+   "Joannicius Cartanus"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Monk of Corfu, author of a book in vernacular Greek that claims to gather the best of the Old and New Testaments. Galland has a copy printed at Venice in 1556, lists its chapters on the childhood of Christ, and says the Greek church holds it apocryphal. The work is the <i>Palaia te kai Nea Diatheke</i>, first printed in 1536 and attacked by Pachomios Rousanos.",
+  "sources": [
+   "https://orthodoxwiki.org/Ioannikios_Kartanos"
+  ],
+  "checked": true
+ },
+ {
+  "id": "alence-joachim-d",
+  "type": "person",
+  "name": "Dalencé",
+  "forms": [
+   "Dalencé"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Owner of a cabinet at Paris where Galland had seen unpetrified shells of the large sea urchin. Probably Joachim d'Alencé (c. 1640–1707), the Paris savant who dealt with the Académie des Sciences and published the <i>Connoissance des temps</i> from 1679; the source consulted does not mention his cabinet.",
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Joachim_d%27Alenc%C3%A9"
+  ],
+  "checked": false
+ },
+ {
+  "id": "belon-pierre",
+  "type": "person",
+  "name": "Pierre Belon",
+  "forms": [
+   "Belon",
+   "Bélon"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Cited for the name of a thistle. Galland faults him for taking Petra for the town of Mytilene and for ending the Hellespont at Gallipoli, and judges him a better naturalist than geographer. Pierre Belon (1517–1564) travelled in the Levant in 1546–1549 and published his <i>Observations</i> in 1553.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "stephanus-of-byzantium",
+  "type": "person",
+  "name": "Stephanus of Byzantium",
+  "forms": [
+   "Stephanus",
+   "Estienne de Byzance"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Cited for the first settlers of Milos, for the names Porphyrussa and Cythera, for the derivation of Phocaea from seals, and for the story behind the coins of Tenedos. Greek grammarian of the sixth century, author of the geographical lexicon <i>Ethnica</i>, which survives in an abridgement.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "cytherus",
+  "type": "person",
+  "name": "Cytherus",
+  "forms": [
+   "Cytherus"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "A Phoenician who, according to Stephanus of Byzantium, gave his name to the island of Cythera. A legendary eponym.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "pausanias",
+  "type": "person",
+  "name": "Pausanias",
+  "forms": [
+   "Pausanias"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Quoted in Latin translation on Cythera and the cape Platanistus, on the origin of the Phocaeans, on the channel that divided Mytilene, and on Tennes and the axe of Tenedos. Galland carried him on Lesbos. Greek author of the <i>Description of Greece</i>, second century AD.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "guillet-georges",
+  "type": "person",
+  "name": "Georges Guillet de Saint-George",
+  "forms": [
+   "Guillet",
+   "Ancienne et nouuelle"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Author of <i>Athènes ancienne et nouvelle</i> (1675), written in the name of a supposed brother, La Guilletière. Galland blames him for taking the cape Platanistus for an island through misreading the Latin Pausanias, mocks his quarrel with Spon, and regrets the favour the book found in Paris. Georges Guillet (c. 1625–1705) never visited Greece.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "spon-jacob",
+  "type": "person",
+  "name": "Jacob Spon",
+  "forms": [
+   "M[onsieu]r. Spon",
+   "Spon"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Corrected the faults of Guillet's book. Galland sends him copies of the Smyrna inscriptions for his collection, and disagrees with his view that Abydos did not stand at the castle of Asia. Jacob Spon (1647–1685), physician and antiquary of Lyon, travelled in Greece and the Levant in 1675–1676 and published his <i>Voyage</i> in 1678.",
+  "sources": [],
+  "checked": false,
+  "leaves": [
+   [
+    0,
+    119
+   ],
+   [
+    121,
+    520
+   ]
+  ]
+ },
+ {
+  "id": "heraclides-lembus",
+  "type": "person",
+  "name": "Heraclides",
+  "forms": [
+   "Heraclides"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Cited from what remains of his treatise on constitutions: the people of Cythera lived on cooked cheese and figs, had honey and wine, and were hard-working and fond of money. The excerpts go under the name of Heraclides Lembus, of the second century BC, who epitomised Aristotle's <i>Constitutions</i>.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Heraclides_Lembus"
+  ],
+  "checked": true
+ },
+ {
+  "id": "charetis",
+  "type": "person",
+  "name": "Charetis",
+  "forms": [
+   "charetis"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Monk who preached the funeral oration at Milos. Galland visits him and hears him lament the ignorance of the Greek clergy. He was from Crete and had studied at Zante. The reading of the name is doubtful. Not identified.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "plato",
+  "type": "person",
+  "name": "Plato",
+  "forms": [
+   "Platon"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Quoted among profane authors by the monk who preached the funeral oration at Milos. The Athenian philosopher (c. 428–348 BC).",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "damaskinos",
+  "type": "person",
+  "name": "Damaskinos",
+  "forms": [
+   "Damaskinos Jeromonachos"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Hieromonk of Athens with whom the supposed brother of Guillet converses in <i>Athènes ancienne et nouvelle</i>. Galland sets his own talk with the preacher of Milos against it as more sincere. Not identified.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "louis-xiv",
+  "type": "person",
+  "name": "Louis XIV",
+  "forms": [
+   "ordre du Roy",
+   "Galeres du Roy",
+   "du Roi",
+   "sa Majesté",
+   "Sa Majesté"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The king of France, not named. Galland speaks of his ship and galleys, of insolent words about him punished at Constantinople, and of the volume of rare plants published at his expense. Louis XIV (1638–1715) reigned from 1643.",
+  "sources": [],
+  "checked": false,
+  "leaves": [
+   [
+    185,
+    190
+   ],
+   [
+    202,
+    202
+   ],
+   [
+    231,
+    231
+   ],
+   [
+    242,
+    242
+   ]
+  ]
+ },
+ {
+  "id": "civran-pietro",
+  "type": "person",
+  "name": "Pietro Civran",
+  "forms": [
+   "Ciurani"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Venetian ambassador brought to Constantinople by warships that were then in trouble for sheltering slaves; he and his predecessor had not settled the matter when Galland wrote. Pietro Civran (1623–1687), bailo, reached Constantinople on 23 October 1679 and left in August 1681. He and his predecessor Giovanni Morosini paid the Grand Vizier 50,000 reali over the fugitive slaves.",
+  "sources": [
+   "Benzoni, \"Civran, Pietro\", <i>Dizionario Biografico degli Italiani</i> 26 (1982), https://www.treccani.it/enciclopedia/pietro-civran_(Dizionario-Biografico)/",
+   "Pedani, \"Venetian Hosts and Ottoman Guests in the Venedik Sarayı in Constantinople (c. 1670-1681)\", <i>Annali di Ca' Foscari. Serie orientale</i> 54 (2018)"
+  ],
+  "checked": true
+ },
+ {
+  "id": "kara-mustafa-pasha",
+  "type": "person",
+  "name": "Kara Mustafa Pasha",
+  "forms": [
+   "Cara Mustapha",
+   "Grand vizir",
+   "Grand Visir",
+   "Grand Vizir",
+   "grand Vizir"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The Grand Vizier. Guilleragues had seen him only incognito. He has the secretary of the Dutch resident bastinadoed, and returns the English capitulations unchanged only for thirty thousand écus. Galland names him once and speaks of his exactions. Merzifonlu Kara Mustafa Pasha (1634/35–1683) was Grand Vizier from 1676 until his execution after the siege of Vienna.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kara_Mustafa_Pasha"
+  ],
+  "checked": true
+ },
+ {
+  "id": "capitan-pasha",
+  "type": "word",
+  "name": "Capitan Pacha",
+  "forms": [
+   "Capitan Pacha",
+   "Capitan Pascha"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The admiral of the Ottoman fleet (Turkish <i>kapudan paşa</i>). On Guilleragues's complaint the holder had a Maltese renegade, captain of a galley, given three hundred blows for insolent words about the king of France; the man died of them. Kara Mustafa had held the office before he was Grand Vizier. The holder in early 1680 is not identified.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "mattioli",
+  "type": "person",
+  "name": "Pietro Andrea Mattioli",
+  "forms": [
+   "Matthiole"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Commentator on Dioscorides. Galland corrects him on the petals and flowering season of the anemone, notes that he had travelled no further than parts of Germany, and that he criticises Belon. Pietro Andrea Mattioli (1501–1578), physician of Siena, published his commentaries on Dioscorides from 1544.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "dioscorides",
+  "type": "person",
+  "name": "Dioscorides",
+  "forms": [
+   "Dioscoride"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Of Anazarbus in Cilicia; Galland says he describes the plants of his own country and the Levant, and finds his account of the Leontopetalon exact. Pedanius Dioscorides, Greek physician of the first century AD, author of <i>De materia medica</i>.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "philip-the-arab",
+  "type": "person",
+  "name": "Philip the Arab",
+  "forms": [
+   "Philippe le Pere"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Emperor on a large bronze coin struck in Egypt that Galland acquired at Milos; the reverse shows a woman holding a head of Serapis. Philip I, Roman emperor 244–249, called the elder to distinguish him from his son.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "numerian",
+  "type": "person",
+  "name": "Numerian",
+  "forms": [
+   "Numerion",
+   "Numérien"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Emperor on two small coins struck in Egypt, from which Galland argues that the letters on the reverse name a legion. Galland also says, citing the Roman Martyrology, that Saint Isidore of Chios was martyred under him. Numerian was Roman emperor in 283–284.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "moreau-de-mautour",
+  "type": "person",
+  "name": "Philibert-Bernard Moreau de Mautour",
+  "forms": [
+   "Moreau de Mautour"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Signs the approbation of 5 June 1715 for printing the voyages, having examined the manuscripts by order of the Chancellor. His paraph stands at the foot of the pages. Moreau de Mautour (1654–1737), auditor of the Chambre des comptes and member of the Académie des Inscriptions, was a colleague of Galland there.",
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Philibert-Bernard_Moreau_de_Mautour",
+   "Bauden, \"Nouveaux éclaircissements sur la vie et l'œuvre d'Antoine Galland\", <i>Journal Asiatique</i> 289.1 (2001), n. 89"
+  ],
+  "checked": true
+ },
+ {
+  "id": "voysin-daniel",
+  "type": "person",
+  "name": "The Chancellor",
+  "forms": [
+   "le Chancelier"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The Chancellor of France, by whose order Moreau de Mautour examined the manuscripts in June 1715. Not named. The office was then held by Daniel Voysin de la Noiraye, chancellor from 1714 to 1717.",
+  "sources": [],
+  "checked": false,
+  "leaves": [
+   [
+    205,
+    205
+   ]
+  ]
+ },
+ {
+  "id": "ladvocat-jean-baptiste",
+  "type": "person",
+  "name": "Jean-Baptiste Ladvocat",
+  "forms": [
+   "Ladvocat"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Named in a later note on Galland's life: the supplement to his historical dictionary attributes the fables of Pilpay to Galland. Jean-Baptiste Ladvocat (1709–1765), professor and librarian of the Sorbonne, published the <i>Dictionnaire historique portatif</i> in 1752.",
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Jean-Baptiste_Ladvocat"
+  ],
+  "checked": true
+ },
+ {
+  "id": "bidpai",
+  "type": "person",
+  "name": "Pilpay",
+  "forms": [
+   "Pilpai"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Named in a later note for the fables attributed to Galland. Bidpai or Pilpay is the sage to whom the fables of the <i>Kalila wa-Dimna</i> tradition are ascribed. Galland's <i>Contes et fables indiennes de Bidpaï et de Lokman</i>, from the Turkish, appeared after his death.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "bourgeon",
+  "type": "person",
+  "name": "Bourgeon",
+  "forms": [
+   "Bourgeon"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Maker of paper cut-outs much admired at Paris. Galland finds the Dutch consul's cut-paper view of the Seraglio far short of his work in precision and delicacy. The name is an insertion over a struck word. Not identified.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "strabo",
+  "type": "person",
+  "name": "Strabo",
+  "forms": [
+   "Strabon"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Galland's chief ancient guide to the coasts and islands. He carries him on Lesbos, tests his distances and the circuit he gives for the island, and announces one of his errors in the contents list. Greek geographer of Amasia (c. 64 BC – c. AD 24), author of the <i>Geography</i>.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "besnier",
+  "type": "person",
+  "name": "Pierre Besnier",
+  "forms": [
+   "Bénier",
+   "Benier",
+   "Besnier"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Jesuit, learned in the history of languages, who sailed from France with Galland, visited the Jesuits of Malta with him, and parted from him at Milos. At Constantinople he measured the current of the Bosphorus and drew water from the bottom to compare its salt and weight. Pierre Besnier (1648–1705), author of <i>La réunion des langues</i> (1674), died at Constantinople.",
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Pierre_Besnier"
+  ],
+  "checked": true
+ },
+ {
+  "id": "charles-ii-of-england",
+  "type": "person",
+  "name": "Charles II of England",
+  "forms": [
+   "Roy d'Angleterre"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The king of England, not named. The English captain robbed at Smyrna had commanded one of his ships in war. Charles II reigned from 1660 to 1685.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "marcus-aurelius",
+  "type": "person",
+  "name": "Marcus Aurelius",
+  "forms": [
+   "M[arc]. Aurele",
+   "Marc Aurele"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "A marble at Smyrna carries his letter, written as Caesar, thanking the initiates of Bacchus Briseus for their congratulations on the birth of a son. Galland also names him as colleague of Lucius Verus. Roman emperor 161–180; Caesar under Antoninus Pius from 139.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "domitian",
+  "type": "person",
+  "name": "Domitian",
+  "forms": [
+   "Domitien"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "His name was deliberately erased in the oldest of the inscriptions of the initiates of Bacchus at Smyrna. Roman emperor 81–96; his memory was condemned by the Senate after his murder.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "oenomaus",
+  "type": "person",
+  "name": "Oenomaus",
+  "forms": [
+   "Oenomaus"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Dedicator of a base to Bacchus Briseus at Smyrna, inscribed in the same words on front and back. Not identified.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "antonin",
+  "type": "person",
+  "name": "Antonin",
+  "forms": [
+   "Antonin"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Name in a Greek Christian inscription in the church dug up below the castle at Smyrna, asking the Lord's mercy on his servant. Not identified.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "basil-of-caesarea",
+  "type": "person",
+  "name": "Basil of Caesarea",
+  "forms": [
+   "S[ain]t. Basile",
+   "Basile"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "His canonical letters stand in a Greek manuscript of the councils that Galland bought at Smyrna and in another in the abbot's room at Nea Moni, where there were also homilies of his. Basil the Great (c. 330–379), bishop of Caesarea in Cappadocia.",
+  "sources": [],
+  "checked": false,
+  "leaves": [
+   [
+    240,
+    240
+   ],
+   [
+    265,
+    266
+   ]
+  ]
+ },
+ {
+  "id": "peter-of-alexandria",
+  "type": "person",
+  "name": "Peter of Alexandria",
+  "forms": [
+   "De Pierre"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Patriarch of Alexandria whose canonical letter stands in the manuscripts of the councils that Galland bought at Smyrna and saw at Nea Moni. Peter I, bishop of Alexandria from 300, martyred in 311.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "dionysius-of-alexandria",
+  "type": "person",
+  "name": "Dionysius of Alexandria",
+  "forms": [
+   "Denis"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Patriarch of Alexandria whose canonical letter stands in the manuscripts of the councils that Galland bought at Smyrna and saw at Nea Moni. Dionysius the Great, bishop of Alexandria 248–264.",
+  "sources": [],
+  "checked": false,
+  "leaves": [
+   [
+    240,
+    240
+   ],
+   [
+    266,
+    266
+   ]
+  ]
+ },
+ {
+  "id": "theophilus-of-alexandria",
+  "type": "person",
+  "name": "Theophilus of Alexandria",
+  "forms": [
+   "Theophile"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Patriarch of Alexandria whose canonical letters stand in the volume of the councils at Nea Moni. Theophilus, bishop of Alexandria 385–412.",
+  "sources": [],
+  "checked": false,
+  "leaves": [
+   [
+    266,
+    266
+   ]
+  ]
+ },
+ {
+  "id": "pliny-the-elder",
+  "type": "person",
+  "name": "Pliny the Elder",
+  "forms": [
+   "Pline"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Cited throughout for the names, sizes and products of the islands; Galland doubts his figure for the circuit of Lesbos, confirms his marks of the Leontopetalon and takes from him the word Pagurus. Gaius Plinius Secundus (AD 23/24–79), author of the <i>Natural History</i>.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "le-duc",
+  "type": "person",
+  "name": "Le Duc",
+  "forms": [
+   "Le Duc",
+   "le Duc"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Learned physician at Smyrna, physician to the Dutch merchants; a struck phrase makes him a Norman. He shows Galland the Leontopetalon and other plants, tells of his cures in the plague and of the ladies who swallow quicksilver to grow plump, and presents him to the Dutch consul. Not identified.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "dam-jacob-van",
+  "type": "person",
+  "name": "Jacob van Dam",
+  "forms": [
+   "Vandam",
+   "Consul d'Hollande"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Dutch consul at Smyrna. He shows Galland a cabinet of shells gathered on the shores of the gulf and built into pyramids, dried hermit crabs and sea spiders, and a cut-paper view of the Seraglio. Jacob van Dam was consul of the Dutch nation at Smyrna from 1668 to 1688.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "magy",
+  "type": "person",
+  "name": "Magy",
+  "forms": [
+   "Magy"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Director and shareholder of the Compagnie du Levant, which maintained Galland on this journey. He came out with Guilleragues, sent by Colbert to settle Nointel's debts to Turkish and Jewish creditors, and approved Galland's trip to Chios. Galland struck the whole passage. Not identified.",
+  "sources": [
+   "Bauden, \"Nouveaux éclaircissements sur la vie et l'œuvre d'Antoine Galland\", <i>Journal Asiatique</i> 289.1 (2001) (for the Compagnie du Levant as Galland's employer)"
+  ],
+  "checked": false
+ },
+ {
+  "id": "rendi",
+  "type": "person",
+  "name": "Rendi",
+  "forms": [
+   "Rendi"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "French vice-consul at Chios, chosen and appointed by the consul at Smyrna. He takes Galland to Nea Moni with a friend who knows the abbot, goes round the church with him, and believes there are more manuscripts in the treasury tower. The reading of the name is doubtful at its first occurrence. Not identified.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "basile-capuchin",
+  "type": "person",
+  "name": "Père Basile",
+  "forms": [
+   "Pere Basile",
+   "Pere Superieur",
+   "P[ere]. Superieure"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Superior of the French Capuchins at Chios, a native of Noyon, who lodges Galland in the convent. He preaches twice in vernacular Greek at the processions for rain; his sermons are unpolished but moving. Not identified.",
+  "sources": [],
+  "checked": false,
+  "leaves": [
+   [
+    261,
+    261
+   ],
+   [
+    285,
+    286
+   ]
+  ]
+ },
+ {
+  "id": "irene-of-athens",
+  "type": "person",
+  "name": "Empress Irene",
+  "forms": [
+   "Irene"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Empress to whom Galland attributes the foundation of Nea Moni, calling her mother of Constantine son of Leo. Irene (c. 752–803) was wife of Leo IV and mother of Constantine VI. The monastery was in fact founded in the 1040s under Constantine IX Monomachos.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "constantine-vi",
+  "type": "person",
+  "name": "Constantine VI",
+  "forms": [
+   "Constantin"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Emperor, son of the empress Irene, named in Galland's account of the foundation of Nea Moni. Constantine VI reigned 780–797. His father was Leo IV, not Leo Copronymus as Galland writes.",
+  "sources": [],
+  "checked": false,
+  "leaves": [
+   [
+    262,
+    262
+   ]
+  ]
+ },
+ {
+  "id": "leo-iv",
+  "type": "person",
+  "name": "Léon Copronyme",
+  "forms": [
+   "Léon Copronyme"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Named as father of the Constantine whose mother was Irene. The husband of Irene was Leo IV the Khazar (reigned 775–780). Copronymus was the nickname of his father Constantine V; Galland runs the two together.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "john-chrysostom",
+  "type": "person",
+  "name": "John Chrysostom",
+  "forms": [
+   "saint Chrysostome",
+   "Chrysostome"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "His homilies were among the Greek manuscripts in the church of Nea Moni, and manuscripts of his works among the books of another monastery. John Chrysostom (c. 347–407), archbishop of Constantinople.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "ephrem-the-syrian",
+  "type": "person",
+  "name": "Ephrem the Syrian",
+  "forms": [
+   "sainct Ephrem",
+   "saint Ephrem"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Homilies of his were at Nea Moni, and a volume of his works without beginning or end was shown at the monastery of Saint Minas on Chios. Ephrem (c. 306–373), deacon of Nisibis and Edessa; many Greek homilies circulated under his name.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "gregory-of-nyssa",
+  "type": "person",
+  "name": "Gregory of Nyssa",
+  "forms": [
+   "goire de Nysse"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Homilies of his were among the manuscripts in the church of Nea Moni. Gregory (c. 335 – c. 395), bishop of Nyssa in Cappadocia, brother of Basil of Caesarea.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "germanus-i-of-constantinople",
+  "type": "person",
+  "name": "Germanus of Constantinople",
+  "forms": [
+   "S[ain]t. Germain"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Homilies of his were among the manuscripts in the church of Nea Moni. Germanus I, patriarch of Constantinople 715–730.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "john-the-faster",
+  "type": "person",
+  "name": "John the Faster",
+  "forms": [
+   "saint Jean le Jeusneur"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Homilies of his were among the manuscripts in the church of Nea Moni. John IV Nesteutes, patriarch of Constantinople 582–595.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "justinian-i",
+  "type": "person",
+  "name": "Justinian",
+  "forms": [
+   "Justinien"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "His Novels stand in the volume of the councils in the abbot's room at Nea Moni. Justinian I, emperor 527–565.",
+  "sources": [],
+  "checked": false,
+  "leaves": [
+   [
+    266,
+    266
+   ]
+  ]
+ },
+ {
+  "id": "heraclius",
+  "type": "person",
+  "name": "Heraclius",
+  "forms": [
+   "raclius"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "His Novels stand in the volume of the councils in the abbot's room at Nea Moni. Heraclius, emperor 610–641.",
+  "sources": [],
+  "checked": false,
+  "leaves": [
+   [
+    266,
+    266
+   ]
+  ]
+ },
+ {
+  "id": "epiphanius-of-salamis",
+  "type": "person",
+  "name": "Epiphanius of Salamis",
+  "forms": [
+   "saint Epiphane"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "His treatise on heresies closes the volume of the councils at Nea Moni. Epiphanius (c. 315–403), bishop of Salamis in Cyprus, author of the <i>Panarion</i>.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "john-climacus",
+  "type": "person",
+  "name": "John Climacus",
+  "forms": [
+   "saint Jean Clima"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Galland found a fairly well written manuscript of him at Nea Moni. John Climacus, monk of Sinai in the seventh century, author of the <i>Ladder of Divine Ascent</i>.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "lumaca",
+  "type": "person",
+  "name": "Père Lumaca",
+  "forms": [
+   "Pere Lumaca"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Jesuit of Chios, a native Greek speaker, who preached in vernacular Greek at the processions for rain. Galland had heard him preach in Italian at Naxos before Nointel, and found him learned, obliging and good company. The reading of the name is doubtful. Not identified.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "isidore-of-chios",
+  "type": "person",
+  "name": "Saint Isidore of Chios",
+  "forms": [
+   "S[ain]t. Isidore"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Patron of the town of Chios, where the place of his martyrdom was shown. Rain fell on his feast, eight days after the processions. Galland dates his martyrdom under Numerian, citing the Roman Martyrology. He is usually said to have died in 251 under Decius; his feast is 14 May.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Isidore_of_Chios"
+  ],
+  "checked": true
+ },
+ {
+  "id": "ballarino-giovanni-battista",
+  "type": "person",
+  "name": "Giovanni Battista Ballarino",
+  "forms": [
+   "Ballarini"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Venetian representative at the Porte during the war of Candia, who had the order revoked that put the Latin bishop of Chios under the Greek metropolitan. Giovanni Battista Ballarino (1603–1666) was secretary to the ambassador Cappello from 1653, then ran the embassy alone; he was named grand chancellor of Venice in 1660.",
+  "sources": [
+   "\"Ballarino, Giovanni Battista\", <i>Dizionario Biografico degli Italiani</i>, https://www.treccani.it/enciclopedia/giovanni-battista-ballarino_(Dizionario-Biografico)/"
+  ],
+  "checked": true
+ },
+ {
+  "id": "giustiniani-vincenzo",
+  "type": "person",
+  "name": "Vincenzo Giustiniani",
+  "forms": [
+   "Vincenzo Jus",
+   "Vincenzo"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Author of an Italian manuscript history of Chios that Galland saw; he held office in France under Charles IX. Galland thinks the quarto history of Chios printed in France was made from it. That book is Jérôme Justinian's <i>Description et histoire de l'isle de Scios</i>, from Hieronimo Giustiniani's <i>Istoria di Scio</i> (1586), perhaps the same work. Vincenzo is not identified.",
+  "sources": [
+   "https://frankika.efa.gr/en/node/9907"
+  ],
+  "checked": false
+ },
+ {
+  "id": "charles-ix",
+  "type": "person",
+  "name": "Charles IX",
+  "forms": [
+   "Charles 9e"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "King of France in whose time Vincenzo Giustiniani held office in France. Charles IX reigned from 1560 to 1574.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "piyale-pasha",
+  "type": "person",
+  "name": "Piyale Pasha",
+  "forms": [
+   "Piali Bacha"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Commander of the galley fleet, who surprised the town of Chios in 1566 and ended the rule of the Giustiniani after they had withheld the tribute. Piyale Pasha (c. 1515–1578) was Kapudan Pasha from about 1553 to 1567 and later vizier.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Piali_Pasha"
+  ],
+  "checked": true
+ },
+ {
+  "id": "suleiman-i",
+  "type": "person",
+  "name": "Suleiman I",
+  "forms": [
+   "Sultan Soliman",
+   "grand Soliman"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Sultan under whom Chios was taken in 1566; named again as father of Selim in a Greek universal history seen on Chios. Suleiman the Magnificent reigned from 1520 to September 1566.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "isis",
+  "type": "person",
+  "name": "Isis",
+  "forms": [
+   "Isis"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Egyptian goddess named with Serapis and Harpocrates in a Greek inscription on a small column in the Capuchins' garden at Chios, a vow for a whole family.",
+  "sources": [],
+  "checked": false,
+  "leaves": [
+   [
+    312,
+    312
+   ]
+  ]
+ },
+ {
+  "id": "serapis",
+  "type": "person",
+  "name": "Serapis",
+  "forms": [
+   "Serapis"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Graeco-Egyptian god. A woman holds his head on the reverse of a coin of Philip struck in Egypt, and he is named with Isis and Harpocrates in a votive inscription in the Capuchins' garden at Chios.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "harpocrates",
+  "type": "person",
+  "name": "Harpocrates",
+  "forms": [
+   "Harpocrates"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The child Horus in his Greek form, named with Isis and Serapis in a votive inscription in the Capuchins' garden at Chios.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "lucius-verus",
+  "type": "person",
+  "name": "Lucius Verus",
+  "forms": [
+   "Lucius Verus"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Honoured in an inscription built into the wall of a private house at Chios, set up by the people. Co-emperor with Marcus Aurelius from 161 to 169.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "pompeius-latrius",
+  "type": "person",
+  "name": "Pompeius Latrius",
+  "forms": [
+   "Pompeius",
+   "Latrius"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Had the inscription in honour of Lucius Verus set up for the people of Chios; he held the rank of first strategos, which Galland renders first praetor or first judge. Not identified.",
+  "sources": [],
+  "checked": false,
+  "leaves": [
+   [
+    312,
+    312
+   ]
+  ]
+ }
+]

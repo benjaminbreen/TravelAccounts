@@ -1,0 +1,16 @@
+[
+ {
+  "first": "chappeau",
+  "second": "chasteau",
+  "correct": "chasteau",
+  "verdict": "second",
+  "note": "long s + t, one descender only"
+ },
+ {
+  "first": "effacée",
+  "second": "effacées",
+  "correct": "effacées",
+  "verdict": "second",
+  "note": "a final s follows the two e"
+ }
+]

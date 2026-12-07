@@ -1,0 +1,16 @@
+[
+  {
+    "first": "=nople",
+    "second": "nople",
+    "correct": "=nople",
+    "verdict": "first",
+    "note": "A small = stands before nople at the head of the line."
+  },
+  {
+    "first": "",
+    "second": "a",
+    "correct": "a",
+    "verdict": "second",
+    "note": "The stroke begins at laquelle; the a before it is not struck."
+  }
+]

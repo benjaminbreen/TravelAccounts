@@ -1,0 +1,30 @@
+[
+  {
+    "first": "Manus= =cripts",
+    "second": "Manus scripts",
+    "correct": "Manus-\n=cripts",
+    "verdict": "neither",
+    "note": "A single stroke joined to Manus at the line end; the next line begins with a small = and then cripts."
+  },
+  {
+    "first": "differens",
+    "second": "diferens",
+    "correct": "diferens",
+    "verdict": "second",
+    "note": "One f only."
+  },
+  {
+    "first": "quel=",
+    "second": "quel",
+    "correct": "quel-",
+    "verdict": "neither",
+    "note": "Single stroke, not double."
+  },
+  {
+    "first": "trou=",
+    "second": "trou",
+    "correct": "trou-",
+    "verdict": "neither",
+    "note": "Single stroke joined to the u, not double."
+  }
+]

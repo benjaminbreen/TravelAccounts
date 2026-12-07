@@ -1,0 +1,20 @@
+{
+  "leaf": 10,
+  "kind": "journal",
+  "running_head": "8",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "",
+      "date_iso": null,
+      "place_ms": "",
+      "margin": "Sur tout\nl'incom[m]odité",
+      "text": "^Cagliari a ce que je pus remarquer de la Rade comprend^\ndeux villes, ~~l'vne~~ ^la^ vieille, et l'~~autre[?]~~ nouuelle.\nLa vieille est beaucoup eleuée au dessus de la\nderniere, ~~qui~~ ^et^ vient border la Marine ~~[illegible]~~ par\ndes bastions qui la deffendent. Il y a vn petit\nport fermé pour les Galeres, ou estoient les deux\nque l'Isle entretient ~~pour~~ ^au^ ~~le~~ Seruice du Roy\nd'Espagne. L'air de ~~cette ville~~ ^Cagliari^ est mal sain\n^Sur tout^ ~~pendant~~ ^en^ ~~l'~~Esté, ~~et~~ il y a vne incommodité consi=\nderable, ^c'est^ qu'il faut aller chercher l'eau ^assez[?]^ loing\nhors de la ville, et l'apporter dans des charrettes\net par d'autres voitures. La situation n'en\nest pourtant point desagreable; ~~estant~~ ^elle est^ presque\nau fond d'vn Golfe qui s'enfonce bien auant\nentre le Cap Carbonnaire et le Cap de\nPoule, ~~dont~~ celuy ci ~~est~~ au Ponent et le\npremier au Leuant. Mais ~~ce ne [illegible] si on~~ ^comme^\n~~peut dire qu'elle soit auantageuse, parce qu~~\nelle regarde le Midy d'vn bout a l'autre, elle a\n^l'incom[m]odité^ ^d'estre^ ~~qu'elle est [illegible]~~ exposée aux plus grandes\nardeurs du Soleil, ~~[illegible] partie qui [illegible]~~\n~~[illegible]~~\nIl y a quatre langues en vsage dans\n~~cette ville~~ ^Cagliari^ et dans toute l'Isle. On se sert de\nla Catala[n]ne dans les actes publics, ~~de~~ ^de[?]^ l'Espagnole",
+      "translation": "Cagliari, as far as I could observe from the roadstead, comprises two towns, the old and the new. The old town stands much higher than the latter, which runs down to the shore with bastions that defend it. There is a small enclosed harbour for the galleys, where the two that the island maintains for the service of the King of Spain were lying. The air of Cagliari is unhealthy, above all in summer, and there is a considerable inconvenience, namely that water has to be fetched from rather far outside the town and brought in carts and by other conveyances. Its situation is nonetheless not unpleasant; it lies almost at the head of a gulf which runs well inland between Cap Carbonnaire [Capo Carbonara] and Cap de Poule [Capo di Pula], the latter to the west and the former to the east. But as it faces south from one end to the other, it has the inconvenience of being exposed to the fiercest heat of the sun.\n\nFour languages are in use in Cagliari and throughout the island. Catalan is used in public deeds, Spanish",
+      "lat_ms": "",
+      "lon_ms": ""
+    }
+  ],
+  "uncertain": "Heavily revised page. The first line, written around the page number, and the insertions 'Cagliari' (twice), 'Sur tout' in the margin, 'l'incom[m]odité' in the margin and 'comme' are in a lighter, more cursive hand than the body text, probably a later hand. The struck word after 'l'' in line 2 read as 'autre' with doubt; the struck word after 'Marine' is illegible. 'le' before 'Seruice' is blotted out, and the l' before 'Esté' is overwritten and read as cancelled. The insertion above 'l'eau' read as 'assez' with doubt; small figures ('8', '1.0') stand above 'loing' and 'charrettes' and were not transcribed. In 'charrettes' the ending is written over. The struck passages after 'Mais' and after 'Soleil' are largely illegible. 'Catalañe' has a tilde over the n. The word before 'l'Espagnole' is a struck 'de' with 'de' written above, doubtful.",
+  "summary": "Galland describes Cagliari: its old and new towns, bastions, the small harbour for the two galleys kept for the King of Spain, the unhealthy air and lack of water, and its position on the gulf between Cap Carbonnaire and Cap de Poule. He begins on the four languages used in Sardinia: Catalan in public deeds, then Spanish."
+}

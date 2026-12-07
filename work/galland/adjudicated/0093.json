@@ -1,0 +1,16 @@
+[
+  {
+    "first": "",
+    "second": "quatre",
+    "correct": "quatre",
+    "verdict": "second",
+    "note": "quatre is not struck; the small word after it is"
+  },
+  {
+    "first": "empescher trouués",
+    "second": "ois trouvés en pareille rencontre on ne peut Eviter Lesclavage Lorsquon est pris",
+    "correct": "~~euiter[?]~~ ... ~~ois~~ ... trouvés ... en pareille rencontre on ne peut Eviter Lesclavage Lorsquon est pris.",
+    "verdict": "second",
+    "note": "the word above rien ne is struck; ois above pouuans (also struck through); trouvés with v; the marginal sentence is a replacement and goes in the text"
+  }
+]

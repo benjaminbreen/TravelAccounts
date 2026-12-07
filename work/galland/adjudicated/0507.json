@@ -1,0 +1,34 @@
+[
+  {
+    "first": "Neantmoins",
+    "second": "Neanmoins",
+    "correct": "Neantmoins",
+    "verdict": "first"
+  },
+  {
+    "first": "Schoglans",
+    "second": "Ichoglans",
+    "correct": "Ichoglans",
+    "verdict": "second",
+    "note": "The capital is the I/J form with a top bar, not S."
+  },
+  {
+    "first": "Schoglans",
+    "second": "Ichoglans",
+    "correct": "Ichoglans",
+    "verdict": "second"
+  },
+  {
+    "first": "le",
+    "second": "les",
+    "correct": "les",
+    "verdict": "second",
+    "note": "A small s after the e at the line end."
+  },
+  {
+    "first": "Schoglans",
+    "second": "Ichoglans",
+    "correct": "Ichoglans",
+    "verdict": "second"
+  }
+]

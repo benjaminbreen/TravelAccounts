@@ -1,0 +1,16 @@
+[
+ {
+  "first": "",
+  "second": "qui",
+  "correct": "qui",
+  "verdict": "second",
+  "note": "Written in thinner ink but not struck."
+ },
+ {
+  "first": "resoruoir",
+  "second": "reseruoir",
+  "correct": "resoruoir",
+  "verdict": "first",
+  "note": "The letter after the long s is a closed round o."
+ }
+]

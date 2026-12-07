@@ -1,0 +1,23 @@
+[
+ {
+  "first": "",
+  "second": "=",
+  "correct": "n'=",
+  "verdict": "second",
+  "note": "a short double stroke (=) stands after the divided word at the line end"
+ },
+ {
+  "first": "τ",
+  "second": "τȣ",
+  "correct": "του",
+  "verdict": "equivalent",
+  "note": "the ου ligature; written out as του per the brief"
+ },
+ {
+  "first": "Eoliens",
+  "second": "Æoliens",
+  "correct": "Æoliens",
+  "verdict": "second",
+  "note": "Æ ligature"
+ }
+]

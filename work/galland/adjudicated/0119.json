@@ -1,0 +1,37 @@
+[
+  {
+    "first": "",
+    "second": "pour reuenir aux magistrats de la Canée Apres le Pacha il y a vn Chef pour les Janissaires qui sont en garnison dans la place qu on y nomme improprement Janissaire Aga parce qu il n y a pas d autre Janissaire Aga dans l Empire Ottoman que celuy qui demeure",
+    "correct": "",
+    "verdict": "equivalent",
+    "note": "Order only: the first reader gives the later hand's marginal rewriting before the last paragraph, the second after it. Within the words compared, 'revenir' has a pointed v (first reader)."
+  },
+  {
+    "first": "envelopper",
+    "second": "Enveloper",
+    "correct": "Enveloper",
+    "verdict": "second",
+    "note": "Single p; the initial is the later hand's large E."
+  },
+  {
+    "first": "remarquai",
+    "second": "remarquay",
+    "correct": "remarquay",
+    "verdict": "second",
+    "note": "Final letter has a descender."
+  },
+  {
+    "first": "la",
+    "second": "sa",
+    "correct": "sa",
+    "verdict": "second",
+    "note": "Long s, as in 'ses coups' below."
+  },
+  {
+    "first": "pour revenir aux magistrats de la Canée Apres le Pacha il y a vn Chef pour les Janissaires qui sont en garnison dans la place qu on y nomme improprement Janissaire Aga parce qu il n y a pas d autre Janissaire Aga dans l Empire Ottoman que celuy qui demeure",
+    "second": "",
+    "correct": "",
+    "verdict": "equivalent",
+    "note": "Order only: the first reader gives the later hand's marginal rewriting before the last paragraph, the second after it. Within the words compared, 'revenir' has a pointed v (first reader)."
+  }
+]

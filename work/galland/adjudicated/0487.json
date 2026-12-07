@@ -1,0 +1,9 @@
+[
+  {
+    "first": "bien",
+    "second": "bien=",
+    "correct": "bien",
+    "verdict": "equivalent",
+    "note": "A '=' stands after 'bien' at the line end; the word is not divided, so it is a line-end mark."
+  }
+]

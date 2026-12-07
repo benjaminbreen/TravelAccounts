@@ -1,0 +1,29 @@
+[
+ {
+  "first": "composée",
+  "second": "composé",
+  "correct": "composé",
+  "verdict": "second",
+  "note": "one e, with a mark after it that may be the accent or an apostrophe"
+ },
+ {
+  "first": "sçai",
+  "second": "sçais",
+  "correct": "sçais",
+  "verdict": "second",
+  "note": "final s as in Mais on the same line"
+ },
+ {
+  "first": "u COSSVRA",
+  "second": "COSSura",
+  "correct": "^u^ ... ^COSSura^",
+  "verdict": "neither",
+  "note": "the small u above the y of the struck Cossyra is there; the word in the margin is COSSura, capitals then small letters"
+ },
+ {
+  "first": "peuvent",
+  "second": "peuuent",
+  "correct": "peuvent",
+  "verdict": "first"
+ }
+]

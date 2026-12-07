@@ -1,0 +1,1160 @@
+[
+ {
+  "type": "person",
+  "key": "herod-the-great",
+  "forms": [
+   "Grand Herode"
+  ],
+  "leaves": [
+   313
+  ],
+  "what": [
+   "Paid for the repair of the harbour of Chio when he passed, Galland thinks on his return from Rome (313)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "selim-ii",
+  "forms": [
+   "Sultan Selim"
+  ],
+  "leaves": [
+   320
+  ],
+  "what": [
+   "Sultan, son of Soliman and predecessor of Murad (320)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "murad-iii",
+  "forms": [
+   "Murad"
+  ],
+  "leaves": [
+   320
+  ],
+  "what": [
+   "Sultan, successor of Selim; the universal history in vulgar Greek that Galland bought runs to his time (320)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "john-of-damascus",
+  "forms": [
+   "Damascene"
+  ],
+  "leaves": [
+   320,
+   321
+  ],
+  "what": [
+   "Hymns of his are commented in the third manuscript bought at Chio (320-321). The name is divided 'Saint Jean / Damascene' across the two leaves."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "cosmas-the-melodist",
+  "forms": [
+   "Cosmas"
+  ],
+  "leaves": [
+   321,
+   325
+  ],
+  "what": [
+   "Monk; hymns of his commented in the same manuscript (321); a hymn of his for Maundy Thursday and its commentary affirm transubstantiation (325)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "theophanes",
+  "forms": [
+   "Theophanes"
+  ],
+  "leaves": [
+   321,
+   436
+  ],
+  "what": [
+   "Hymns of his commented in the same manuscript (321).",
+   "Theophanes of Mytilene, historian and favourite of Pompey, named by Strabo (436)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "arnauld",
+  "forms": [
+   "Arnaud"
+  ],
+  "leaves": [
+   321
+  ],
+  "what": [
+   "His dispute with the minister Claude over transubstantiation; the profession of faith in Galland's manuscript bears on it (321)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "claude",
+  "forms": [
+   "Claude"
+  ],
+  "leaves": [
+   321
+  ],
+  "what": [
+   "Protestant minister, opponent of Arnaud; had attributed to the Greek Church a denial of transubstantiation (321)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "john-the-monk",
+  "forms": [
+   "moine nommé Jean"
+  ],
+  "leaves": [
+   324
+  ],
+  "what": [
+   "Author of a hymn in praise of the Holy Spirit in the same manuscript, holding the Greek doctrine of the procession (324)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "cyril-lucaris",
+  "forms": [
+   "Cyrille Lucar"
+  ],
+  "leaves": [
+   331,
+   332
+  ],
+  "what": [
+   "Patriarch in whose time some Greeks were taken in by the articles of Calvin's profession of faith, which a Dutch minister tried to have the Greek Church approve (331-332)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "calvin",
+  "forms": [
+   "Caluin"
+  ],
+  "leaves": [
+   331
+  ],
+  "what": [
+   "His profession of faith, pressed on the Greek Church in the time of Cyrille Lucar (331)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "leon-hagiographer",
+  "forms": [
+   "Leon"
+  ],
+  "leaves": [
+   332
+  ],
+  "what": [
+   "Author of Lives of the Saints, much esteemed among the Greeks; Galland buys the first part at Smyrne (332)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "secretary-of-dutch-resident",
+  "forms": [
+   "Secretaire du Resident"
+  ],
+  "leaves": [
+   333
+  ],
+  "what": [
+   "Not named. Given eighty blows on the soles of the feet by order of the Grand Vizir for speaking too freely when summoned by a Greek; treated as a subject because married at Constantinople (333)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "english-ambassador",
+  "forms": [
+   "bassadeur d'Angleterre"
+  ],
+  "leaves": [
+   334,
+   335
+  ],
+  "what": [
+   "Not named. Presents the capitulations to the Grand Vizir, who keeps them (334-335). Written 'l'Am / bassadeur'."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "philogenes",
+  "forms": [
+   "Philogenes"
+  ],
+  "leaves": [
+   350
+  ],
+  "what": [
+   "Athenian, one of the two leaders of the colony that founded Phocæa (350)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "damon",
+  "forms": [
+   "Damon"
+  ],
+  "leaves": [
+   350
+  ],
+  "what": [
+   "Athenian, with Philogenes leader of the colony that founded Phocæa (350)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "harpagus",
+  "forms": [
+   "Harpagus"
+  ],
+  "leaves": [
+   351
+  ],
+  "what": [
+   "Commander of the army of the Medes that burnt the temple of Minerva at Phocæa (351)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "minerva",
+  "forms": [
+   "Minerue"
+  ],
+  "leaves": [
+   351
+  ],
+  "what": [
+   "The goddess; the Phocæans built her a temple that was still admired after Harpagus's army burnt it (351)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "marchant",
+  "forms": [
+   "Marchant"
+  ],
+  "leaves": [
+   355
+  ],
+  "what": [
+   "The late M. Marchant, director of the Jardin Royal des Plantes, who had described the adrachne to Galland (355)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "st-george",
+  "forms": [
+   "George"
+  ],
+  "leaves": [
+   355,
+   360
+  ],
+  "what": [
+   "St George: a half-ruined chapel on a deserted shore of Metelin (355) and a roofless chapel on a small island in the gulf of Kaloni (360), at both of which the Karauokyri offered incense and a candle."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "maximo",
+  "forms": [
+   "Maximo"
+  ],
+  "leaves": [
+   377,
+   383,
+   384,
+   390,
+   392,
+   399,
+   402
+  ],
+  "what": [
+   "Greek monk (Caloier, Papa) of the monastery tou Leimonos on Metelin, who brought Galland from Smyrna to see its Greek manuscripts. Named at 377; before that 'nostre Caloier' (355, 361, 363, 365, 372, 374-377). Lodges Galland in his rooms (377), is on bad terms with the Ecclesiarque (378), shares his biscuit (383), shows the mills (390), argues about the holy fire (399), sees Galland back to Parakila (384, 402)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "symeon-metaphrastes",
+  "forms": [
+   "Metaphraste"
+  ],
+  "leaves": [
+   379
+  ],
+  "what": [
+   "Symeon Metaphrastes; his Lives of the Saints were among the monastery's manuscripts (379)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "gabriel-of-philadelphia",
+  "forms": [
+   "Gabriel",
+   "Philadelphie"
+  ],
+  "leaves": [
+   380
+  ],
+  "what": [
+   "Gabriel [Severus], metropolitan of Philadelphia, bishop of the Greeks at Venice. Galland bought at the monastery the autograph, full of erasures and corrections, of his book in defence of the Greek church against the Latin (380)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "capitan-pascha",
+  "forms": [
+   "Capitan Pascha"
+  ],
+  "leaves": [
+   381
+  ],
+  "what": [
+   "The Ottoman admiral. Passing Metelin five or six weeks earlier he demanded 500 écus of the monastery and carried the superior on his galley to Chio, where the money was borrowed (381)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "ignace-of-methymna",
+  "forms": [
+   "Ignace"
+  ],
+  "leaves": [
+   385
+  ],
+  "what": [
+   "Metropolitan of Methymne, founder of the monastery about 150 years before; his portrait hangs in the church with a lamp burning before it (385)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "st-michael",
+  "forms": [
+   "Michel"
+  ],
+  "leaves": [
+   386
+  ],
+  "what": [
+   "St Michael, to whom the monastery is dedicated; the Greeks call him Taxiarkhis (386)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "patriarch-of-jerusalem",
+  "forms": [
+   "Patriarche"
+  ],
+  "leaves": [
+   397,
+   398,
+   399
+  ],
+  "what": [
+   "The Greek patriarch of Jerusalem, on whose word alone the descent of the holy fire rests; Galland says he admitted to Turks that it was a device to draw pilgrims (397-399)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "alcaeus",
+  "forms": [
+   "Alcée"
+  ],
+  "leaves": [
+   408
+  ],
+  "what": [
+   "The poet Alcaeus of Metelin, who described the seditions of the island (408)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "pittacus",
+  "forms": [
+   "Pittacus"
+  ],
+  "leaves": [
+   409
+  ],
+  "what": [
+   "Party leader who freed Metelin from would-be tyrants; one of the Seven Sages (409)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "sappho",
+  "forms": [
+   "Sapho"
+  ],
+  "leaves": [
+   409
+  ],
+  "what": [
+   "Sappho of Lesbos; the little that survives of her poems shows her above all other women (409)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "bostangi-baschi-of-parakila",
+  "forms": [
+   "Bostangi Baschi",
+   "Bostangi"
+  ],
+  "leaves": [
+   413,
+   422
+  ],
+  "what": [
+   "A Bostangi Baschi born at Parakyla, owner of its finest tower; dismissed, he retired there and had lately been recalled to another post (413). The boat Galland sailed in belonged to him (422)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "aga-of-erisso",
+  "forms": [
+   "Aga d'Erisso"
+  ],
+  "leaves": [
+   416,
+   417
+  ],
+  "what": [
+   "The Aga of Erisso, a well-made young Turk, who visits the Marseille bark, is given dinner, rossoli and sweetmeats, and drinks wine out of sight in the captain's cabin (416-417)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "theophrastus",
+  "forms": [
+   "Theophraste",
+   "Tyrtame"
+  ],
+  "leaves": [
+   418
+  ],
+  "what": [
+   "Theophrastus of Eressus, first named Tyrtame by his parents; Aristotle made him change the name (418)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "aristotle",
+  "forms": [
+   "Aristote"
+  ],
+  "leaves": [
+   418,
+   460,
+   516
+  ],
+  "what": [
+   "Aristotle, master of Theophrastus and of Phanias (418).",
+   "Aristotle: his book on the Republic of Tenedos, cited through the epitome of Stephanus, for the king who had his own son executed under his law against adulterers (460); and his fear that the silt of the great rivers would fill the Black Sea, which the counter-current answers (516)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "phanias",
+  "forms": [
+   "Phanias"
+  ],
+  "leaves": [
+   418
+  ],
+  "what": [
+   "Phanias of Eressus, another disciple of Aristotle (418)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "st-john-baptist",
+  "forms": [
+   "Jean"
+  ],
+  "leaves": [
+   419,
+   420
+  ],
+  "what": [
+   "St John [the Baptist]; on his feast, 24 June by the Greek reckoning, islanders bathe in the sea in memory of his baptism (419-420)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "st-nicholas",
+  "forms": [
+   "Nicolas"
+  ],
+  "leaves": [
+   434
+  ],
+  "what": [
+   "St Nicholas, to whom the metropolitan church of Metelin is dedicated (434)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "potamon",
+  "forms": [
+   "Potamon",
+   "ΠΟΤΑΜΩΝΟΣ"
+  ],
+  "leaves": [
+   436
+  ],
+  "what": [
+   "Potamon son of Lesbonax, orator of Mytilene; his marble seat of honour with the inscription stands in the court of the metropolitan church (435-436). Galland identifies him with the Potamon of Strabo."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "lesbonax",
+  "forms": [
+   "Lesbonax",
+   "ΛΕΣΒΩΝΑΚΤΟΣ"
+  ],
+  "leaves": [
+   436
+  ],
+  "what": [
+   "Father of Potamon, named in the inscription on the marble seat at Mytilene (436)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "diophanes",
+  "forms": [
+   "Diophanes"
+  ],
+  "leaves": [
+   436
+  ],
+  "what": [
+   "Orator of Mytilene named by Strabo as earlier than Potamon (436)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "lesbocles",
+  "forms": [
+   "Lesbocles"
+  ],
+  "leaves": [
+   436
+  ],
+  "what": [
+   "Orator of Mytilene named by Strabo with Potamon (436)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "crinagoras",
+  "forms": [],
+  "leaves": [
+   436
+  ],
+  "what": [
+   "Crinagoras of Mytilene, named by Strabo with Potamon (436). The name is divided at the line end in the text ('Crinago / ras')."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "pompey",
+  "forms": [
+   "Pompée"
+  ],
+  "leaves": [
+   436
+  ],
+  "what": [
+   "Pompey; Theophanes the historian was his great favourite (436)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "simeon-stylites",
+  "forms": [
+   "Simeon Stylite"
+  ],
+  "leaves": [
+   437
+  ],
+  "what": [
+   "Saint to whom a Greek church at Mytilene is dedicated; Galland finds it no finer than the metropolitan church, with ancient column shafts and capitals in its cemetery (437-438)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "apollo",
+  "forms": [
+   "Apollon",
+   "Hecatos",
+   "Smintheus",
+   "Cilleus",
+   "Grynæus"
+  ],
+  "leaves": [
+   445
+  ],
+  "what": [
+   "Apollo, also called Hecatos, from which Galland derives Hecatonnesi; worshipped in these islands and the mainland opposite as Smintheus, Cilleus and Grynæus (last reading doubtful) (445)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "reis-of-the-chember",
+  "forms": [
+   "Reis"
+  ],
+  "leaves": [
+   446,
+   450,
+   457,
+   465,
+   475,
+   479,
+   482,
+   483
+  ],
+  "what": [
+   "The master (Turkish Reis, never glossed) of the chember on which Galland travels from Smyrna, not named. Arms crew and Turkish passengers against corsairs (446-447); will not pass nights at sea (450); hurries under the fort of Tenedos (457); lands goods at Gallipoli and Rodosto (465, 479); announces Ramazan with a swivel-gun shot (475); has the vessel towed along the seraglio walls and answers the black eunuchs (482-483). On 446 the word is also used of the master of a captured chember."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "gyllius-petrus",
+  "forms": [
+   "Petrus Gyllius",
+   "P. Gyllius"
+  ],
+  "leaves": [
+   453,
+   512
+  ],
+  "what": [
+   "Pierre Gilles, treatise on the Thracian Bosphorus (De Bosporo Thracio): praised for exactness; some thought Belon took his best material from Gyllius's memoirs (453). Fishermen told him their nets were carried upstream, from which he inferred a counter-current towards the Black Sea 'nearly 140 years ago' (512-513)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "tennes",
+  "forms": [
+   "Tennés",
+   "Tennes",
+   "Tenne"
+  ],
+  "leaves": [
+   458,
+   461,
+   462
+  ],
+  "what": [
+   "Tennes son of Cycnus, from whom Tenedos is named; the story of his stepmother's false accusation, the chest thrown into the sea, and his cutting the cable of his father's vessel with an axe (458, 461-462). Written 'Tenne' once on 461."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "cycnus",
+  "forms": [
+   "Cycnus"
+  ],
+  "leaves": [
+   458,
+   461,
+   462
+  ],
+  "what": [
+   "King at Colonae in the Troad, of Thracian origin, father of Tennes and Hemithea (458, 461-462). One of the two heads on the coin of Tenedos would be his (462); the name is divided 'Cyc- / nus' there."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "janus",
+  "forms": [
+   "Janus"
+  ],
+  "leaves": [
+   460
+  ],
+  "what": [
+   "The two joined heads on the coin of Tenedos are compared to the two heads of Janus (460)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "proclea",
+  "forms": [
+   "Proclée"
+  ],
+  "leaves": [
+   461
+  ],
+  "what": [
+   "First wife of Cycnus, mother of Tennes and Hemithea (461)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "hemithea",
+  "forms": [
+   "Hemithée"
+  ],
+  "leaves": [
+   461
+  ],
+  "what": [
+   "Daughter of Cycnus, thrown into the sea in a chest with her brother Tennes (461)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "philonome",
+  "forms": [
+   "Philonomé"
+  ],
+  "leaves": [
+   461
+  ],
+  "what": [
+   "Second wife of Cycnus, who fell in love with Tennes and accused him falsely (461)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "hippolytus",
+  "forms": [
+   "Hippolyte"
+  ],
+  "leaves": [
+   461
+  ],
+  "what": [
+   "Hippolytus, to whose coldness that of Tennes is compared (461)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "phaedra",
+  "forms": [
+   "Phedre"
+  ],
+  "leaves": [
+   461
+  ],
+  "what": [
+   "Phaedra, to whose malice that of Philonome is compared (461)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "facteur",
+  "forms": [
+   "facteur"
+  ],
+  "leaves": [
+   470,
+   471,
+   473,
+   474
+  ],
+  "what": [
+   "Agent of a French merchant of Galata, not named, who arrives at Gallipoli the same day as Galland with a Jew of Megri after loading a saique with alum for Venice; shows Galland the shelly rock, eats with him daily, crosses to Camarais in an onion caique and shares provisions there (470-474)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "mehmed-iv",
+  "forms": [
+   "Grand Seigneur",
+   "G[rand]. S[eigneur].",
+   "Gr[and]. Seigneur",
+   "S[a]. H[autesse].",
+   "sa Hautesse",
+   "Sa Hautesse",
+   "sa H[autesse].",
+   "grand Seigneur"
+  ],
+  "leaves": [
+   473,
+   478,
+   480,
+   484,
+   487,
+   490,
+   491,
+   493,
+   494,
+   495,
+   496,
+   497,
+   498,
+   502,
+   505,
+   506,
+   507,
+   508,
+   509
+  ],
+  "what": [
+   "The sultan (Mehmed IV), never named. Onions carried for his seraglio (473); timber for his galleys (478); encamped at Daout Pascha on Galland's arrival (484); admits the late Vizir's brother among the viziers (490); goes to St Sophia for the Bairam, his dress described (493-497); his public departure for Adrianople on 28 October, with a description of his person, dress and the 94-carat diamond (497-509)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "ptolemy",
+  "forms": [
+   "Ptolomee"
+  ],
+  "leaves": [
+   479
+  ],
+  "what": [
+   "Ptolemy, whose 'Redeston' Galland identifies with Rodosto (479)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "hekimbaschi",
+  "forms": [
+   "Hekimbaschi",
+   "Medecin du Grand Seigneur"
+  ],
+  "leaves": [
+   480,
+   494
+  ],
+  "what": [
+   "The sultan's chief physician ('L'Hekimbaschi ou 1.er medecin'), not named. Described as a Jewish renegade who enjoys the revenue of the office of cadi of Rodosto, exercised by a deputy (480); first of the grandees seen leaving the seraglio at the Bairam (494). Taken here as one man; the text does not say so."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "turhan-sultan",
+  "forms": [
+   "Sultane Mere",
+   "Reine mere"
+  ],
+  "leaves": [
+   483,
+   490,
+   509
+  ],
+  "what": [
+   "The sultan's mother, not named; enemy of the grand vizier, said to be paying from her own money the levy the sultan was to raise for the campaign (490-491). The new mosque by the great custom house is called 'de la Reine mere' (483). She left Constantinople two days after the sultan, escorted by the late Vizir's brother (509)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "kara-mustafa-pasha",
+  "forms": [
+   "Cara Mustapha",
+   "Grand Vizir",
+   "grand Vizir",
+   "G[rand]. Vizir",
+   "le Vizir",
+   "Le Vizir",
+   "du Vizir"
+  ],
+  "leaves": [
+   484,
+   485,
+   486,
+   487,
+   488,
+   489,
+   490,
+   491,
+   492,
+   496,
+   500,
+   501,
+   502,
+   509
+  ],
+  "what": [
+   "The grand vizier, named once as Cara Mustapha (490). His exactions on the English and Dutch over their capitulations (484-486); more restraint towards the French, but refuses the audience on the sofa (486-487); holds the Hungarian count for Abaffi's 30,000 ecus (488-489); generally hated, denounced to the sultan by Vanli Efendi and the queen mother (489-491); formerly Capitan Pascha, patron of Hassan Aga to whom he gave his own wife (492-493); in the Bairam and departure processions (496, 500-502); returns from the camp to Constantinople (509)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "finch-john",
+  "forms": [
+   "M[onsieu]r. Finch"
+  ],
+  "leaves": [
+   485
+  ],
+  "what": [
+   "Ambassador of the king of England at the Porte. The Vizir took 40,000-50,000 ecus to return the English capitulations and then demanded 400 purses more; Finch stood firm and was given six months to write home (485)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "cherubin-pere",
+  "forms": [
+   "P[ère]. Cherubin"
+  ],
+  "leaves": [
+   487
+  ],
+  "what": [
+   "Père Cherubin (Chérubin d'Orléans), maker of the binocular telescope ('binocle') that Guilleragues gave the Vizir, mounted so richly that it was valued at 200 louis d'or (487)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "hungarian-count",
+  "forms": [
+   "Comte d'Hongrie"
+  ],
+  "leaves": [
+   488,
+   489
+  ],
+  "what": [
+   "An unnamed Hungarian count of old nobility who came to the Porte to ask to be made prince of Transylvania in place of Michel Abaffi; held nineteen months in the Seven Towers, now in a poor house near the Patriarchate, kept by the Vizir until Abaffi pays 30,000 ecus for his head (488-489). Written 'Compte' on 489. Another Hungarian gentleman with him, a former ambassador to the Porte, was imprisoned too (489)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "apafi-mihaly",
+  "forms": [
+   "Michel Abaffi"
+  ],
+  "leaves": [
+   488,
+   489
+  ],
+  "what": [
+   "Prince of Transylvania, called 'grec[?]' and a foreigner; by his intrigues the Hungarian count was imprisoned, and he has promised the Vizir 30,000 ecus to have him beheaded (488-489)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "koprulu-fazil-ahmed-pasha",
+  "forms": [
+   "Akmed Pacha",
+   "Cuprulï"
+  ],
+  "leaves": [
+   490
+  ],
+  "what": [
+   "The late grand vizier Akmed Pacha, with 'Cuprulï' added above the line (490). Mentioned only as brother of the newly made vizier."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "koprulu-fazil-mustafa-pasha",
+  "forms": [
+   "frere du feu Vizir"
+  ],
+  "leaves": [
+   490,
+   502,
+   509
+  ],
+  "what": [
+   "Brother of the late Vizir Akmed Pacha Cuprulï, not named. The sultan admitted him among the seven viziers without consulting the grand vizier, and is said to have offered him the grand vizierate, which he declined (490); rides among the four viziers of the Divan (502); escorts the queen mother out of Constantinople (509)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "vani-efendi",
+  "forms": [
+   "Vanli Efendi"
+  ],
+  "leaves": [
+   490
+  ],
+  "what": [
+   "The sultan's preceptor, who represented to him that the empire groaned under Cara Mustapha's exactions and prompted the elevation of the late Vizir's brother (490)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "hussein-aga",
+  "forms": [
+   "Hussein Aga",
+   "grand Doannier"
+  ],
+  "leaves": [
+   491,
+   509
+  ],
+  "what": [
+   "The chief customs officer (grand Doannier), as hated as the Vizir; nearly dismissed in August but kept for his skill in squeezing those who deal with him (491). The queen mother was entertained at his expense at her first halt (509)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "hassan-aga",
+  "forms": [
+   "Hassan Aga"
+  ],
+  "leaves": [
+   491,
+   493
+  ],
+  "what": [
+   "Renegade from Toulon, taken as a ship's boy at about ten by the Vizir when Capitan Pascha; made Khaznadar (grand treasurer), well disposed to the French; removed on the complaints of the envious after rendering exact accounts; the Vizir, chosen to marry a princess, gave him his own wife (491-493)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "calabrian-renegade",
+  "forms": [
+   "Renegat de Calabre"
+  ],
+  "leaves": [
+   493
+  ],
+  "what": [
+   "Unnamed renegade from Calabria who succeeded Hassan Aga as grand treasurer; generally disliked for his haughty manners (493)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "dhermange",
+  "forms": [
+   "hermange",
+   "Medecin de M[onsieu]r. de Guilleragues",
+   "medecin de M[onsieu]r. De Guilleragues"
+  ],
+  "leaves": [
+   494,
+   514,
+   517
+  ],
+  "what": [
+   "M. Dhermange, physician to the ambassador. Points out the Hekimbaschi, whom he had visited (494); went to Brousse with Père Benier and made observations on the mineral waters there, which Galland expects him to publish (514); prescribed three doses of quinquina for Galland's quartan fever (517). The name is divided 'D- / hermange' at the line end."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "tartar-prince",
+  "forms": [
+   "de Tartarie"
+  ],
+  "leaves": [
+   495
+  ],
+  "what": [
+   "The prince of Tartary who lives at the Porte as a kind of hostage; rides out of the seraglio at the Bairam followed by Tartars wearing the calpak (494-495)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "juvenal",
+  "forms": [
+   "Juuenal",
+   "Lectica Mathonis"
+  ],
+  "leaves": [
+   495
+  ],
+  "what": [
+   "Juvenal (Satires 1.32-33), 'Lectica Mathonis plena ipso', recalled at the sight of the fat Muphti filling his coach (495)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "muphti",
+  "forms": [
+   "Muphti"
+  ],
+  "leaves": [
+   495,
+   502
+  ],
+  "what": [
+   "The Muphti, head of the religion, not named; very stout, in a coach at the Bairam (495); rides beside the grand vizier at the sultan's departure (502)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "mussahib",
+  "forms": [
+   "Mussahib"
+  ],
+  "leaves": [
+   498,
+   499,
+   500,
+   502
+  ],
+  "what": [
+   "The sultan's favourite ('Mussahib ou fauori du G. Seigneur'), not named. His household, all mounted, opens the march of 28 October: delis, agas, ichoglans, officers, his kiaia and a band (498-500); he rides among the viziers (502, as 'le fauori de S. H.')."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "constantine-the-great",
+  "forms": [
+   "Gr[and]. Constantin",
+   "de Constantin."
+  ],
+  "leaves": [
+   498,
+   506
+  ],
+  "what": [
+   "Constantine the Great, who raised the porphyry column now called the burnt column (498); the ruins popularly taken for his palace, where the sultan's 94-carat diamond was found this year (506-507)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "muhammad",
+  "forms": [
+   "de Mahomet"
+  ],
+  "leaves": [
+   501,
+   504
+  ],
+  "what": [
+   "The Prophet: the Emirs with green turbans claim descent from him (501); supposed relics of his, garments and shirts, carried in a chest on a camel (504)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "sultane-reine",
+  "forms": [
+   "Sultane Reine"
+  ],
+  "leaves": [
+   510
+  ],
+  "what": [
+   "The sultan's consort, not named; a French craftsman was making a jewel for an aigrette for her, with two large emeralds, valued at 15,000-20,000 livres (510)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "chigi-nephew",
+  "forms": [
+   "Cardinal Chigi",
+   "Gentilhomme Italien"
+  ],
+  "leaves": [
+   511,
+   513,
+   514
+  ],
+  "what": [
+   "A nephew of Cardinal Chigi, not named, called 'ce Gentilhomme' and 'le Gentilhomme Italien'; made the Bosphorus observations and the journey to Brousse with Père Benier and has returned to Italy (511, 513, 514)."
+  ]
+ }
+]

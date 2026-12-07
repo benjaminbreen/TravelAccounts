@@ -1,0 +1,34 @@
+[
+ {
+  "first": "moins fauourable",
+  "second": "estoit fauorable",
+  "correct": "etoit[?] favorable",
+  "verdict": "neither",
+  "note": "first word is not moins (no m); e then t, as in n'etoit below; favorable with pointed v"
+ },
+ {
+  "first": "nuit",
+  "second": "nuict",
+  "correct": "nuict",
+  "verdict": "second"
+ },
+ {
+  "first": "leuer",
+  "second": "lever",
+  "correct": "lever",
+  "verdict": "second"
+ },
+ {
+  "first": "estoit",
+  "second": "etoit",
+  "correct": "etoit",
+  "verdict": "second"
+ },
+ {
+  "first": "fust",
+  "second": "fut",
+  "correct": "fut",
+  "verdict": "second",
+  "note": "no long s"
+ }
+]

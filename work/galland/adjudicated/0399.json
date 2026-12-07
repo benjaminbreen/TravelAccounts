@@ -1,0 +1,23 @@
+[
+ {
+  "first": "Religieuse",
+  "second": "Religieux",
+  "correct": "Religieux",
+  "verdict": "second",
+  "note": "final x in the form this hand uses in \"eux\", \"lieux\""
+ },
+ {
+  "first": "in=",
+  "second": "in",
+  "correct": "in-",
+  "verdict": "second",
+  "note": "one short stroke joined to the divided word"
+ },
+ {
+  "first": "Im=",
+  "second": "Im",
+  "correct": "Im-",
+  "verdict": "second",
+  "note": "one stroke after the divided word, not a double hyphen"
+ }
+]

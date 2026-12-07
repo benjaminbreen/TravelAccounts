@@ -1,0 +1,58 @@
+[
+ {
+  "first": "jours",
+  "second": "iours",
+  "correct": "jours",
+  "verdict": "first",
+  "note": "long j"
+ },
+ {
+  "first": "sujet puisque l",
+  "second": "suiet puisqu il",
+  "correct": "sujet puisqu'il[?]",
+  "verdict": "neither",
+  "note": "\"Sujet\" has a long j; \"puisque\" is altered with a mark over the e and a tall l added"
+ },
+ {
+  "first": "qui",
+  "second": "Il",
+  "correct": "Il",
+  "verdict": "second",
+  "note": "\"qui\" at the line end is struck and \"Il\" written after it"
+ },
+ {
+  "first": "auions",
+  "second": "avions",
+  "correct": "avions",
+  "verdict": "second",
+  "note": "later hand"
+ },
+ {
+  "first": "quelques",
+  "second": "quelque",
+  "correct": "quelques",
+  "verdict": "first",
+  "note": "a final s follows the e"
+ },
+ {
+  "first": "auparauant",
+  "second": "auparavant",
+  "correct": "auparavant",
+  "verdict": "second",
+  "note": "later hand; very small"
+ },
+ {
+  "first": "auois été",
+  "second": "avois eté",
+  "correct": "avois eté",
+  "verdict": "second",
+  "note": "later hand; capital J"
+ },
+ {
+  "first": "qu vn vaisseau",
+  "second": "",
+  "correct": "",
+  "verdict": "second",
+  "note": "the strike through the line runs on through \"qu'vn vaisseau\""
+ }
+]

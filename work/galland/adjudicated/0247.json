@@ -1,0 +1,15 @@
+[
+ {
+  "first": "de",
+  "second": "Le",
+  "correct": "de",
+  "verdict": "first",
+  "note": "Marginal replacement; first letter is a d with its ascender looped back to the left. Faint."
+ },
+ {
+  "first": "rencontra",
+  "second": "rencontre",
+  "correct": "rencontra",
+  "verdict": "first"
+ }
+]

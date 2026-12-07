@@ -1,0 +1,16 @@
+[
+ {
+  "first": "A mon",
+  "second": "",
+  "correct": "",
+  "verdict": "second",
+  "note": "the interlined 'A mon' is itself struck"
+ },
+ {
+  "first": "trouua auoir",
+  "second": "auoit trouués",
+  "correct": "auoit trouués",
+  "verdict": "second",
+  "note": "'trouua' altered to 'trouués'; the last letter of the interlined word is faint (t or r)"
+ }
+]

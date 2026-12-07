@@ -1,0 +1,18 @@
+{
+  "leaf": 295,
+  "kind": "journal",
+  "running_head": "80",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "",
+      "date_iso": null,
+      "place_ms": "",
+      "margin": "",
+      "text": "tant hommes que femmes ~~la pr~~ qui\nvont habillés de long, la portent de mesme\nMais on ne la void pas comme celle des\npaisans du Mastic.\nJusques a cette année la Douanne\nde Chio auoit esté vnie a celle de ~~Chio~~\nSmyrne dont le Douanier y enuoioit\nvn Commis. Mais depuis peu vn Turc\nl'a prise sur ~~soy~~ ^son compte^ pour la somme de soixante\nbourses qui font trente mille ecus. Il\nn'y a personne qui ne croie qu'il a fait\nvn tres méchant marché et qu'il\naura bien de la peine a tirer son Capital.\nEt cela parcequ'il y a fort peu de com\nmerce dans l'Isle, estant deuenu com\nme à rien dans ces derniers temps, au\nlieu que toutes sortes de marchandises\ny estoient apportées en abondance du\ntemps des Justiniani, sous lesquels\nil se faisoit vne bonne partie du\nCommerce qui se fait aujourd'huy",
+      "translation": "men as well as women, who wear long garments, wear it in the same way; but it is not seen, as is that of the peasants of the mastic villages.\n\nUntil this year the customs of Chio [Chios] had been joined to that of Smyrne [Izmir], whose customs officer sent a clerk there. But lately a Turk has taken it on his own account for the sum of sixty purses, which make thirty thousand ecus. There is no one who does not believe that he has made a very bad bargain and that he will have great difficulty recovering his capital. And this is because there is very little trade on the island, which has become almost nothing in recent times, whereas all sorts of goods were brought there in abundance in the time of the Justiniani, under whom a good part of the trade that is done today"
+    }
+  ],
+  "uncertain": "Line 1: 'la pr' struck before 'qui'. Line 6: 'Chio' struck at the end of the line (a slip for Smyrne). Line 9: 'soy' struck, 'son compte' written above. A short horizontal line after 'Mastic.' at the end of line 4 is a line filler. Paraph at foot not transcribed.",
+  "summary": "Galland notes that the customs of Chios, formerly joined to that of Smyrna, has lately been farmed by a Turk for sixty purses (thirty thousand ecus), a bad bargain because trade on the island has declined greatly since the time of the Genoese Justiniani."
+}

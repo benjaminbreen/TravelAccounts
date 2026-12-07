@@ -1,0 +1,22 @@
+{
+  "leaf": 48,
+  "kind": "journal",
+  "running_head": "42",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "",
+      "date_iso": null,
+      "place_ms": "",
+      "margin": "",
+      "text": "ne peut pas emploier tous a la fois, particulierem[en]t\nen temps de paix. Je fus voir cet Officier auec le\nPere Nau ~~Jesuite qui a fait paroistre auec auantage~~[?] ^deuant le public^\n~~la relation du voyage de la terre sainte qu'il a~~[?]\n~~fait auec M[onsieu]r. de Nointel~~[?], et ~~auec~~[?] le P. Benier. Il\nnous receut tres bien et nous regala splendide-\nment, ^en^ nous temoignant le deplaisir qu'il auoit\nde n'auoir pu obtenir du General des Galeres, la\npermission d'aller saluer M[onsieu]r. ~~L'Ambassadeur~~ ^de Guilleragues^\nLes habitans de Cephalonie sont mechans\net vindicatifs. Ils sont mesme diuisés en trois\npartis opposés les vns aux autres, a sçauoir, les\nThibaldi, ceux de la Seta, et les Metaxas, qui\nsont les noms des chefs ^de faction^. ~~Jusques la qu'~~a Lixouri,\nil y a vne fontaine qui sert de borne entre les\nThibaldi, et ceux de la Seta, que les vns et\nles autres n'oseroient passer sans se mettre en\ndanger de renouueller leurs anciennes querelles.\nLes Metaxas, qui sont les plus puissans se mirent\nvne fois en Campagne auec de l'Artillerie pour\nassieger la forteresse. Le chef qui porte ce nom\net qui est vn des plus riches de toute l'Isle a vn\nfils refugié a Toulon, ~~estant~~ ^comme^ banni de son pays",
+      "translation": "cannot employ all at once, particularly in time of peace. I went to see this officer with Father Nau and Father Benier. He received us very well and entertained us splendidly, telling us how sorry he was not to have been able to obtain from the General of the Galleys permission to go and greet Monsieur de Guilleragues.\n\nThe inhabitants of Cephalonie [Kefalonia] are wicked and vindictive. They are even divided into three parties opposed to one another, namely the Thibaldi, those of the Seta, and the Metaxas, which are the names of the faction leaders. At Lixouri there is a fountain that serves as a boundary between the Thibaldi and those of the Seta, which neither side would dare pass without running the risk of reviving their old quarrels. The Metaxas, who are the most powerful, once took the field with artillery to besiege the fortress. The chief who bears this name, and who is one of the richest men in the whole island, has a son who took refuge at Toulon, having been banished from his country",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "'particulierem[en]t' ends in a flourish read as the abbreviation of '-ment'. After 'Pere Nau' two and a half lines are struck through heavily and boxed; the reading 'Jesuite qui a fait paroistre auec auantage la relation du voyage de la terre sainte qu'il a fait auec M. de Nointel' is doubtful in many words, especially 'Nointel'. 'deuant le public' is written above the struck passage and has no place in the final text once the passage is struck; it is given where it stands. A struck word after 'et' (perhaps 'auec') before 'le P. Benier'. 'en' is inserted with a caret before 'nous temoignant'. 'de Guilleragues' is above the struck 'L'Ambassadeur'; no full stop follows. 'de faction' is written above 'chefs'. The struck words before 'Lixouri' read 'Jusques la qu'a', with a blot on the last letter; it is not clear whether an 'a' was meant to stand before 'Lixouri'. 'comme' is above the struck 'estant'.",
+  "summary": "Galland visits the Venetian governor of arms with Father Nau and Father Benier and is well entertained; the governor regrets not being allowed to greet Guilleragues. He describes the feuding factions of Cephalonia (the Thibaldi, the Seta and the Metaxas), the boundary fountain at Lixouri, and a Metaxas attack on the fortress, the chief's son being an exile at Toulon."
+}

@@ -1,0 +1,22 @@
+[
+  {
+    "first": "par",
+    "second": "",
+    "correct": "~~de par~~[?]",
+    "verdict": "neither",
+    "note": "A word beginning with a slashed d and ending 'ar' is cancelled by a heavy blot; read 'de par' with doubt."
+  },
+  {
+    "first": "mules",
+    "second": "mulets",
+    "correct": "mulets",
+    "verdict": "second"
+  },
+  {
+    "first": "auec",
+    "second": "",
+    "correct": "~~auec~~",
+    "verdict": "second",
+    "note": "A stroke runs through the first 'auec'."
+  }
+]

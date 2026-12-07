@@ -1,0 +1,15 @@
+[
+ {
+  "first": "Liuourne",
+  "second": "Ligourne",
+  "correct": "Ligourne",
+  "verdict": "second",
+  "note": "third letter has a looped descender"
+ },
+ {
+  "first": "plusport",
+  "second": "pluspart",
+  "correct": "pluspart",
+  "verdict": "second"
+ }
+]

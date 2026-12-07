@@ -1,0 +1,23 @@
+[
+  {
+    "first": "Peignes",
+    "second": "Peiques",
+    "correct": "Peiques",
+    "verdict": "second",
+    "note": "Straight descender of q, then u."
+  },
+  {
+    "first": "Solacques",
+    "second": "Solarques",
+    "correct": "Solarques[?]",
+    "verdict": "second",
+    "note": "The letter after 'Sola' has the form of r; doubt kept."
+  },
+  {
+    "first": "Solacs",
+    "second": "Solars",
+    "correct": "Solars[?]",
+    "verdict": "second",
+    "note": "Same letter as in the word above; doubt kept."
+  }
+]

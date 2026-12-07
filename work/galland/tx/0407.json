@@ -1,0 +1,18 @@
+{
+  "leaf": 407,
+  "kind": "journal",
+  "running_head": "192",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "",
+      "date_iso": null,
+      "place_ms": "",
+      "margin": "",
+      "text": "ecrits de ces Autheurs soit iuste. Les Prin\ncipales villes de l'ancienne Lesbos estoient\nMitylene, auiourd'huy Metelin, ou Mitylini\ncomme le prononcent les grecs. Je n'en dis\nrien presentement, deuant auoir occasion\nd'en parler amplement auant que de finir\ncette lettre. Methymna qui ne subsiste\nplus que par le nom qu'en porte le Metropo\nlite qui fait sa residence a Akherona,\ncomme i'ay desia dit. Antissa, qui ~~est~~ ^pourroit^\n~~selon mon opinion~~ ^auoir esté^ ce que l'on appelle\nauiourd'huy Molyuo. Pyrrha qui ne\nlaisse point de retenir encor son nom\ndans le Golfe de Kaloni malgré les tremble\nmens de terre qui l'ont autrefois ruinée\net renuersée. Le Golfe en portoit le nom\ndu temps des anciens, sous l'appellation\nde l'Euripe de Pyrrha. Cependant il retient\ncelle de Kaloni quoyque cette ville ne subsiste\nplus, par vn effet de l'Inconstance ordinaire\ndes choses du monde qui ne ~~demeurent~~ ^restent^",
+      "translation": "writings of these authors is correct.\n\nThe principal towns of ancient Lesbos were Mitylene, today Metelin, or Mitylini as the Greeks pronounce it. I say nothing of it at present, since I shall have occasion to speak of it at length before ending this letter. Methymna, which survives only in the name borne by the Metropolitan who resides at Akherona, as I have already said. Antissa, which might have been what is called today Molyuo [Molyvos]. Pyrrha, which still keeps its name in the Gulf of Kaloni [Kalloni] despite the earthquakes that once ruined and overthrew it. The gulf bore its name in the time of the ancients, under the designation of the Euripus of Pyrrha. Yet it keeps that of Kaloni, although that town no longer exists, by an effect of the ordinary inconstancy of the things of the world, which do not remain"
+    }
+  ],
+  "uncertain": "Line 10: 'est' struck, 'pourroit' above. Line 11: 'selon mon opinion' struck, 'auoir esté' above. Last line: 'demeurent' struck, 'restent' written small above. 'Molyuo' and 'Akherona' read letter by letter; 'Antissa' could be read 'Antilla' from the letter shapes. No catchword.",
+  "summary": "Galland lists the principal ancient towns of Lesbos: Mitylene (Metelin), Methymna (surviving only in the title of the Metropolitan at Akherona), Antissa (perhaps modern Molyuo), and Pyrrha on the Gulf of Kaloni, anciently the Euripus of Pyrrha."
+}

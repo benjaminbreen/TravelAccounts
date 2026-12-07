@@ -1,0 +1,18 @@
+{
+  "leaf": 199,
+  "kind": "journal",
+  "running_head": "193",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "",
+      "date_iso": null,
+      "place_ms": "",
+      "margin": "",
+      "text": "qu'apres auoir fait quelque voiage ~~en~~ ^au^\nLeuant. C'est ce qui fait qu'il est si souuent\nincertain et dans le doute, lorsqu'il s'agit\nde designer les veritables plantes de son autheur.\nJe voi mesme qu'il s'attache quelquefois\na critiquer Belon qui luy ~~auroit~~ ^eut^ beaucoup\nserui par les obseruations qu'il auoit faites\ndans ses voiages, s'il ~~auoit~~ ^eust^ esté d'humeur a le\ncroire.\n    Presentement que les Grecs sont\ndans leur Caresme et qu'ils ne mangent\npas de poisson, les paisans vont chercher\ndans les champs et sur les montagnes plu=\nsieurs sortes d'herbes bonnes a manger qu'\nils vendent. Ils cueillent la Roquette sau=\nuage à laquelle ils ne donnent point d'autre\nnom que celuy de χορτὸν[?] lequel est com-\nmun a toute sortes d'herbes. vne sorte d'=\nherbe acide aiant les feüilles ressemblantes\nau fenoüil qu'ils nomment λ[?]αγοχόρτον[?].\nDe la chicorée sauuage dont les feüilles\nsont naturellement blanches vers la\nracine ~~estans cueillies dans~~ ^quand on la cueille en^ des lieux",
+      "translation": "until after making some journey to the Levant. That is why he is so often uncertain and in doubt when it comes to identifying the true plants of his author. I even see that he sometimes sets about criticising Belon, who would have been of great use to him through the observations he had made on his travels, had he been disposed to believe him.\n\nNow that the Greeks are in their Lent and do not eat fish, the peasants go into the fields and onto the mountains to look for several sorts of herbs good to eat, which they sell. They gather wild rocket, to which they give no other name than χορτὸν [?] [chorton, 'herb'], which is common to all sorts of herbs; a sort of sour herb with leaves like fennel, which they call λ[?]αγοχόρτον [?]; wild chicory, whose leaves are naturally white towards the root when it is gathered in places"
+    }
+  ],
+  "uncertain": "The two Greek words are hard to read. The first is written with an initial looped letter followed by 'ορ', a letter like 'χ' or 'κ', and 'ον', with a grave accent above the end; read doubtfully as 'χορτὸν'. The second begins with a long-tailed letter (like ʃ or ξ) followed by 'αγο', then the same ending with an acute accent; the opening letters are uncertain. Later hand (smaller cursive): 'au' over struck 'en', 'eut' over struck 'auroit', 'eust' over struck 'auoit', and 'quand on la cueille en' over the struck 'estans cueillies dans' ('des lieux' after it is not struck); the struck words in the last line are partly hard to read. 'toute sortes' as written.",
+  "summary": "Galland ends his criticism of Mattioli, who also criticised Belon, then describes the wild herbs the Greek peasants gather and sell during Lent: wild rocket, a sour fennel-leaved herb, and wild chicory, with their Greek names."
+}

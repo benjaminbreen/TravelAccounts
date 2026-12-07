@@ -1,0 +1,28 @@
+[
+ {
+  "first": "nuit",
+  "second": "nuict",
+  "correct": "nuict",
+  "verdict": "second"
+ },
+ {
+  "first": "sans chien",
+  "second": "",
+  "correct": "~~sans chien~~",
+  "verdict": "second",
+  "note": "the line runs through the letters; a point follows \"chasse\""
+ },
+ {
+  "first": "vn",
+  "second": "en",
+  "correct": "en",
+  "verdict": "second"
+ },
+ {
+  "first": "i",
+  "second": "j",
+  "correct": "j",
+  "verdict": "second",
+  "note": "descends below the line"
+ }
+]

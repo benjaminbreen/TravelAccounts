@@ -1,0 +1,20 @@
+{
+  "leaf": 89,
+  "kind": "journal",
+  "running_head": "81",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "",
+      "date_iso": null,
+      "place_ms": "",
+      "margin": "",
+      "text": "^ils ont l'injustice^ ~~Je trouue au reste qu'ils sont iniustes, et~~\n~~ridicules~~, de pretendre que tout l'vniuers\nsoit conforme au petit coin de terre, qui\nleur est tombé en partage, ~~en venant au~~\n~~monde~~. C'est assés de la description d'vn\nanimal qu'ils n'ont iamais veu, d'vne\ncoustume inconnüe chez eux, de quel-\nque action extraordinaire et de ^quelqu'^ ~~toute~~ autre\nchose, qui n'est ^~~point~~^ ^pas selon leurs preventions^ ~~iamais venüe a leur connois-~~\n~~sance~~, pour leur faire ^regarder^ ~~publier hautement~~\n~~et impunément qu'~~vn voiageur ^comme un menteur^ ~~est menteur~~.\n~~Et ie dirai qu'il y a quantité de bons liures~~ ^~~en effet vn grand nombre de bonnes Relations de voiages~~^\n~~qui n'ont esté decriés, qu'a cause de l'humeur~~\n~~chagrine, ou plustost de l'ignorance de ces~~\n~~Messieurs, qui donnent vogue a d'autres~~ ^quelques unes^\n~~ouurages, qui deuroient n'auoir iamais~~\n~~veu le iour.~~\n~~Quoy qu'il en soit i'escris sans crainte~~\n~~et sans ombrage de leur critique. Et~~\n~~auec le repos d'esprit que la pureté~~ ^~~sincerité~~^ ~~de mes~~\n~~intentions me donne ie ne demande~~\n~~point d'autre recompense de mon trauail,~~\n~~que de meriter vostre approbation, puis~~",
+      "translation": "...they are unjust in claiming that the whole universe should conform to the little corner of earth that fell to their lot. The description of an animal they have never seen, of a custom unknown among them, of some extraordinary action, or of anything else that does not agree with their prejudices, is enough to make them regard a traveller as a liar. [The following passage is crossed through: ...which have been decried only because of the peevish temper, or rather the ignorance, of these gentlemen, who give vogue to other works that ought never to have seen the light of day.]\n\n[Struck through: Be that as it may, I write without fear or suspicion of their criticism, and with the peace of mind that the purity of my intentions gives me; I ask no other reward for my labour than to deserve your approval, since]",
+      "lat_ms": "",
+      "lon_ms": ""
+    }
+  ],
+  "uncertain": "Page number '81' at top followed by the later-hand insertion 'ils ont l'injustice' replacing the struck first line. Other later-hand insertions: 'quelqu'', 'pas selon leurs preventions', 'regarder', 'comme un menteur', 'quelques unes'. The interlinear 'en effet vn grand nombre de bonnes Relations de voiages' appears itself struck [?]. The lines from 'Et ie dirai' to 'veu le iour' are crossed by a long diagonal line (marked for deletion), and each line is also struck by a horizontal stroke that rises to the right ('veu le iour.' only lightly). The last paragraph ('Quoy qu'il en soit ... puis') is struck line by line and crossed with several diagonal lines; above 'pureté' a struck word read as 'sincerité' [?]. The reader's paraph stands in the middle of the page after 'veu le iour', not at the foot.",
+  "summary": "Galland criticises readers who expect the world to match their own corner of it and call a traveller a liar for describing unfamiliar animals or customs. A struck passage says good travel books have been decried through such critics' ignorance, and that he writes without fear of them."
+}

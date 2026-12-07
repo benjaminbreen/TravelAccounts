@@ -1,0 +1,2578 @@
+[
+ {
+  "type": "person",
+  "key": "la-chambre",
+  "forms": [
+   "Vous sçaués, Monsieur"
+  ],
+  "leaves": [
+   351,
+   405
+  ],
+  "what": "The addressee of the letter, spoken to directly as 'Monsieur' when Galland turns to the history of Phocæa (351) and of Lesbos (405)."
+ },
+ {
+  "type": "person",
+  "key": "strabo",
+  "forms": [
+   "Strabon"
+  ],
+  "leaves": [
+   349,
+   405,
+   406,
+   409,
+   418
+  ],
+  "what": "Strabo, Geography. Cited for the site of Phocæa after Leucæ in the gulf of Smyrna (349), the circuit of Lesbos, which Galland thinks corrupt in the copies (406), the learned men of Lesbos (409) and the hill of Eressus (418). Galland carried the book with him (405)."
+ },
+ {
+  "type": "person",
+  "key": "pausanias",
+  "forms": [
+   "Pausanias"
+  ],
+  "leaves": [
+   350,
+   405
+  ],
+  "what": "Pausanias, Description of Greece. Cited for Phocæa taking its name from the settlers from Phocis (350); one of the three authors Galland had with him at Parakila (405)."
+ },
+ {
+  "type": "person",
+  "key": "stephanus-of-byzantium",
+  "forms": [
+   "Stephanus"
+  ],
+  "leaves": [
+   350
+  ],
+  "what": "Stephanus of Byzantium, Ethnica. Cited for the derivation of Phocæa from the seals (phoca) that followed the colony (350)."
+ },
+ {
+  "type": "person",
+  "key": "pliny",
+  "forms": [
+   "Pline"
+  ],
+  "leaves": [
+   405,
+   406,
+   408,
+   410
+  ],
+  "what": "Pliny, Natural History. Cited for the earlier names of Lesbos (405), its circuit (406), its eight towns (408) and its mountains (410). Galland carried the book with him (405)."
+ },
+ {
+  "type": "person",
+  "key": "philogenes",
+  "forms": [
+   "Philogenes"
+  ],
+  "leaves": [
+   350
+  ],
+  "what": "Athenian, one of the two leaders of the colony that founded Phocæa (350)."
+ },
+ {
+  "type": "person",
+  "key": "damon",
+  "forms": [
+   "Damon"
+  ],
+  "leaves": [
+   350
+  ],
+  "what": "Athenian, with Philogenes leader of the colony that founded Phocæa (350)."
+ },
+ {
+  "type": "person",
+  "key": "harpagus",
+  "forms": [
+   "Harpagus"
+  ],
+  "leaves": [
+   351
+  ],
+  "what": "Commander of the army of the Medes that burnt the temple of Minerva at Phocæa (351)."
+ },
+ {
+  "type": "person",
+  "key": "minerva",
+  "forms": [
+   "Minerue"
+  ],
+  "leaves": [
+   351
+  ],
+  "what": "The goddess; the Phocæans built her a temple that was still admired after Harpagus's army burnt it (351)."
+ },
+ {
+  "type": "person",
+  "key": "marchant",
+  "forms": [
+   "Marchant"
+  ],
+  "leaves": [
+   355
+  ],
+  "what": "The late M. Marchant, director of the Jardin Royal des Plantes, who had described the adrachne to Galland (355)."
+ },
+ {
+  "type": "person",
+  "key": "maximo",
+  "forms": [
+   "Maximo"
+  ],
+  "leaves": [
+   377,
+   383,
+   384,
+   390,
+   392,
+   399,
+   402
+  ],
+  "what": "Greek monk (Caloier, Papa) of the monastery tou Leimonos on Metelin, who brought Galland from Smyrna to see its Greek manuscripts. Named at 377; before that 'nostre Caloier' (355, 361, 363, 365, 372, 374-377). Lodges Galland in his rooms (377), is on bad terms with the Ecclesiarque (378), shares his biscuit (383), shows the mills (390), argues about the holy fire (399), sees Galland back to Parakila (384, 402)."
+ },
+ {
+  "type": "person",
+  "key": "john-chrysostom",
+  "forms": [
+   "Chrysostome"
+  ],
+  "leaves": [
+   379
+  ],
+  "what": "St John Chrysostom; manuscripts of his works were among the books of the monastery (379)."
+ },
+ {
+  "type": "person",
+  "key": "symeon-metaphrastes",
+  "forms": [
+   "Metaphraste"
+  ],
+  "leaves": [
+   379
+  ],
+  "what": "Symeon Metaphrastes; his Lives of the Saints were among the monastery's manuscripts (379)."
+ },
+ {
+  "type": "person",
+  "key": "gabriel-of-philadelphia",
+  "forms": [
+   "Gabriel",
+   "Philadelphie"
+  ],
+  "leaves": [
+   380
+  ],
+  "what": "Gabriel [Severus], metropolitan of Philadelphia, bishop of the Greeks at Venice. Galland bought at the monastery the autograph, full of erasures and corrections, of his book in defence of the Greek church against the Latin (380)."
+ },
+ {
+  "type": "person",
+  "key": "capitan-pascha",
+  "forms": [
+   "Capitan Pascha"
+  ],
+  "leaves": [
+   381
+  ],
+  "what": "The Ottoman admiral. Passing Metelin five or six weeks earlier he demanded 500 écus of the monastery and carried the superior on his galley to Chio, where the money was borrowed (381)."
+ },
+ {
+  "type": "person",
+  "key": "ignace-of-methymna",
+  "forms": [
+   "Ignace"
+  ],
+  "leaves": [
+   385
+  ],
+  "what": "Metropolitan of Methymne, founder of the monastery about 150 years before; his portrait hangs in the church with a lamp burning before it (385)."
+ },
+ {
+  "type": "person",
+  "key": "st-michael",
+  "forms": [
+   "Michel"
+  ],
+  "leaves": [
+   386
+  ],
+  "what": "St Michael, to whom the monastery is dedicated; the Greeks call him Taxiarkhis (386)."
+ },
+ {
+  "type": "person",
+  "key": "st-george",
+  "forms": [
+   "George"
+  ],
+  "leaves": [
+   355,
+   360
+  ],
+  "what": "St George: a half-ruined chapel on a deserted shore of Metelin (355) and a roofless chapel on a small island in the gulf of Kaloni (360), at both of which the Karauokyri offered incense and a candle."
+ },
+ {
+  "type": "person",
+  "key": "st-john-baptist",
+  "forms": [
+   "Jean"
+  ],
+  "leaves": [
+   419,
+   420
+  ],
+  "what": "St John [the Baptist]; on his feast, 24 June by the Greek reckoning, islanders bathe in the sea in memory of his baptism (419-420)."
+ },
+ {
+  "type": "person",
+  "key": "st-nicholas",
+  "forms": [
+   "Nicolas"
+  ],
+  "leaves": [
+   434
+  ],
+  "what": "St Nicholas, to whom the metropolitan church of Metelin is dedicated (434)."
+ },
+ {
+  "type": "person",
+  "key": "patriarch-of-jerusalem",
+  "forms": [
+   "Patriarche"
+  ],
+  "leaves": [
+   397,
+   398,
+   399
+  ],
+  "what": "The Greek patriarch of Jerusalem, on whose word alone the descent of the holy fire rests; Galland says he admitted to Turks that it was a device to draw pilgrims (397-399)."
+ },
+ {
+  "type": "person",
+  "key": "nointel",
+  "forms": [
+   "Nointel"
+  ],
+  "leaves": [
+   399,
+   434
+  ],
+  "what": "The marquis de Nointel, French ambassador at the Porte. Galland was in his suite at Jerusalem (399) and passed through Metelin with him six years earlier, in September (434)."
+ },
+ {
+  "type": "person",
+  "key": "guillet",
+  "forms": [
+   "Guillet"
+  ],
+  "leaves": [
+   406
+  ],
+  "what": "Georges Guillet [de Saint-George], author of books on Athens and Sparta. Galland asks him 'and his geographers' whether he wrongs Strabo and Pliny in doubting their figures for the circuit of Lesbos (406)."
+ },
+ {
+  "type": "person",
+  "key": "alcaeus",
+  "forms": [
+   "Alcée"
+  ],
+  "leaves": [
+   408
+  ],
+  "what": "The poet Alcaeus of Metelin, who described the seditions of the island (408)."
+ },
+ {
+  "type": "person",
+  "key": "pittacus",
+  "forms": [
+   "Pittacus"
+  ],
+  "leaves": [
+   409
+  ],
+  "what": "Party leader who freed Metelin from would-be tyrants; one of the Seven Sages (409)."
+ },
+ {
+  "type": "person",
+  "key": "sappho",
+  "forms": [
+   "Sapho"
+  ],
+  "leaves": [
+   409
+  ],
+  "what": "Sappho of Lesbos; the little that survives of her poems shows her above all other women (409)."
+ },
+ {
+  "type": "person",
+  "key": "theophrastus",
+  "forms": [
+   "Theophraste",
+   "Tyrtame"
+  ],
+  "leaves": [
+   418
+  ],
+  "what": "Theophrastus of Eressus, first named Tyrtame by his parents; Aristotle made him change the name (418)."
+ },
+ {
+  "type": "person",
+  "key": "aristotle",
+  "forms": [
+   "Aristote"
+  ],
+  "leaves": [
+   418
+  ],
+  "what": "Aristotle, master of Theophrastus and of Phanias (418)."
+ },
+ {
+  "type": "person",
+  "key": "phanias",
+  "forms": [
+   "Phanias"
+  ],
+  "leaves": [
+   418
+  ],
+  "what": "Phanias of Eressus, another disciple of Aristotle (418)."
+ },
+ {
+  "type": "person",
+  "key": "bostangi-baschi-of-parakila",
+  "forms": [
+   "Bostangi Baschi",
+   "Bostangi"
+  ],
+  "leaves": [
+   413,
+   422
+  ],
+  "what": "A Bostangi Baschi born at Parakyla, owner of its finest tower; dismissed, he retired there and had lately been recalled to another post (413). The boat Galland sailed in belonged to him (422)."
+ },
+ {
+  "type": "person",
+  "key": "aga-of-erisso",
+  "forms": [
+   "Aga d'Erisso"
+  ],
+  "leaves": [
+   416,
+   417
+  ],
+  "what": "The Aga of Erisso, a well-made young Turk, who visits the Marseille bark, is given dinner, rossoli and sweetmeats, and drinks wine out of sight in the captain's cabin (416-417)."
+ },
+ {
+  "type": "person",
+  "key": "grand-seigneur",
+  "forms": [
+   "Grand Seigneur",
+   "G[rand]. S[eigneur].",
+   "G[rand]. Seigneur"
+  ],
+  "leaves": [
+   388,
+   389,
+   426
+  ],
+  "what": "The sultan. The monastery owes his Serrail 100 quintals of oil a year, carried at its own cost wherever he is (388-389); the French are free to travel in his lands (426)."
+ },
+ {
+  "type": "place",
+  "key": "foca",
+  "forms": [
+   "Foggia",
+   "Fogliari",
+   "Phocæa",
+   "Φωκαῖς",
+   "φωκᾶια"
+  ],
+  "leaves": [
+   348,
+   349,
+   350,
+   351,
+   354,
+   422,
+   423,
+   424,
+   426,
+   427,
+   428,
+   431
+  ],
+  "what": "Foggia [Foça], on the gulf of Smyrna, so called by Turks and Franks, Fogliari by some, Φωκαῖς by the Greeks; Galland argues it stands on the site of ancient Phocæa, though a place outside the gulf is shown as 'old Foggia' (349-350). History (350-352); description of the town, its two harbours, walls, Aga and Cadi, and the Tripoli corsairs married there (352-354). He calls again on the way back and hides from the corsairs (422-427) and on the voyage to Constantinople (431-432)."
+ },
+ {
+  "type": "place",
+  "key": "eglen",
+  "forms": [
+   "Eglen"
+  ],
+  "leaves": [
+   348
+  ],
+  "what": "Island towards which the party was steering before changing boats (348)."
+ },
+ {
+  "type": "place",
+  "key": "gulf-of-smyrna",
+  "forms": [
+   "Golfe de Smyrne"
+  ],
+  "leaves": [
+   349,
+   432
+  ],
+  "what": "The gulf of Smyrna, in which Leucæ and Phocæa lay according to Strabo (349); the embat is its ordinary summer wind (432)."
+ },
+ {
+  "type": "place",
+  "key": "smyrna",
+  "forms": [
+   "Smyrne"
+  ],
+  "leaves": [
+   349,
+   363,
+   372,
+   378,
+   383,
+   401,
+   403,
+   414,
+   415,
+   426,
+   427,
+   428,
+   429,
+   430,
+   432
+  ],
+  "what": "Smyrna. Galland's base for the journey to Metelin; he returns on 7 July (427), waits there while Tripoli and Algiers corsairs are about, has a quartan fever, ships his manuscripts and medals and leaves for Constantinople (427-430)."
+ },
+ {
+  "type": "place",
+  "key": "leucae",
+  "forms": [
+   "Leucæ"
+  ],
+  "leaves": [
+   349
+  ],
+  "what": "Ancient town in the gulf of Smyrna, named by Strabo before Phocæa (349)."
+ },
+ {
+  "type": "place",
+  "key": "ionia",
+  "forms": [
+   "d'Ionie",
+   "l'Ionie"
+  ],
+  "leaves": [
+   350
+  ],
+  "what": "Ionia; Phocæa is as old as its other cities and stood at its edge (350)."
+ },
+ {
+  "type": "place",
+  "key": "attica",
+  "forms": [
+   "Attique"
+  ],
+  "leaves": [
+   350
+  ],
+  "what": "Attica, from which the founders of the Ionian cities crossed to Asia (350)."
+ },
+ {
+  "type": "place",
+  "key": "asia",
+  "forms": [
+   "d'Asie"
+  ],
+  "leaves": [
+   350
+  ],
+  "what": "Asia [Minor], where the colonists from Attica settled (350)."
+ },
+ {
+  "type": "place",
+  "key": "phocis",
+  "forms": [
+   "Phocide"
+  ],
+  "leaves": [
+   350
+  ],
+  "what": "Phocis; most of the founders of Phocæa came from it, according to Pausanias (350)."
+ },
+ {
+  "type": "place",
+  "key": "aeolis",
+  "forms": [
+   "Æolide"
+  ],
+  "leaves": [
+   350,
+   406
+  ],
+  "what": "Aeolis, also called Mysia, bordering Phocæa (350); the mainland opposite Lesbos held by the Aeolians (406)."
+ },
+ {
+  "type": "place",
+  "key": "mysia",
+  "forms": [
+   "Mysie"
+  ],
+  "leaves": [
+   350
+  ],
+  "what": "Mysia, given as another name of Aeolis (350)."
+ },
+ {
+  "type": "place",
+  "key": "corsica",
+  "forms": [
+   "Corse"
+  ],
+  "leaves": [
+   351
+  ],
+  "what": "Corsica, where the Phocæans landed and fought the Carthaginians (351)."
+ },
+ {
+  "type": "place",
+  "key": "marseille",
+  "forms": [
+   "Marseille"
+  ],
+  "leaves": [
+   351,
+   415,
+   428
+  ],
+  "what": "Marseille, the Phocæan colony (351). A bark fifteen days out of Marseille, bound for Constantinople with four Capuchins, is met at Erizzo (415-416); a Marseille merchantman is kept at Smyrna until 24 August (428)."
+ },
+ {
+  "type": "place",
+  "key": "tripoli",
+  "forms": [
+   "Tripoli"
+  ],
+  "leaves": [
+   353,
+   415,
+   423,
+   426,
+   427,
+   431
+  ],
+  "what": "Tripoli [of Barbary]. Its corsairs use Foggia, where many are married (353); their ships at Chio and Foggia frighten Galland and delay his departure (415, 423, 426, 427, 431)."
+ },
+ {
+  "type": "place",
+  "key": "mytilene",
+  "forms": [
+   "Metelin",
+   "Mételin",
+   "Lesbos",
+   "Mitylini",
+   "Mitylene"
+  ],
+  "leaves": [
+   354,
+   359,
+   381,
+   405,
+   407,
+   408,
+   409,
+   432,
+   433,
+   434
+  ],
+  "what": "Metelin, both the island (ancient Lesbos) and its capital, Mitylini to the Greeks. Galland coasts the island (354-361), stays at the monastery and at Parakila, and describes its size, ancient towns, mountains, produce, game and people (405-412). He lands at the port of Metelin on the way to Constantinople and sees the metropolitan church (432-434)."
+ },
+ {
+  "type": "place",
+  "key": "lesbos-old-names",
+  "forms": [
+   "Hemerte",
+   "Lasia",
+   "Pelasgia",
+   "Ægira",
+   "Æthiope",
+   "Macaria"
+  ],
+  "leaves": [
+   405
+  ],
+  "what": "Earlier names of Lesbos, from Pliny (405)."
+ },
+ {
+  "type": "place",
+  "key": "karaburun",
+  "forms": [
+   "bourniotes"
+  ],
+  "leaves": [
+   356
+  ],
+  "what": "'Port des Carabourniotes' (the word is divided at the line end, Cara/bourniotes): the harbour, presumably of Karaburun, from which a Turk had fetched the party out of their difficulty (356)."
+ },
+ {
+  "type": "place",
+  "key": "chios",
+  "forms": [
+   "Chio"
+  ],
+  "leaves": [
+   358,
+   381,
+   384,
+   403,
+   423,
+   424,
+   427,
+   428
+  ],
+  "what": "Chio. Home of the false Caloier (358, 403); the Capitan Pascha took the superior there to borrow 500 écus (381, 384); Tripoli and Algiers corsair ships lie there (423, 424, 427, 428)."
+ },
+ {
+  "type": "place",
+  "key": "provence",
+  "forms": [
+   "Prouence"
+  ],
+  "leaves": [
+   357
+  ],
+  "what": "Provence, where land snails are prized (357)."
+ },
+ {
+  "type": "place",
+  "key": "parakila",
+  "forms": [
+   "Parakylas",
+   "Parakila",
+   "Parakyla"
+  ],
+  "leaves": [
+   361,
+   401,
+   413,
+   414
+  ],
+  "what": "Village on the gulf of Kaloni, a mile from the shore, home of the Karauokyri. Galland lands there (361), returns and lodges nine days in a garden arbour (401-405, 412), describes the village with its two parishes and Turkish towers (413) and sails from it on 1 July (413-414)."
+ },
+ {
+  "type": "place",
+  "key": "leimonos-monastery",
+  "forms": [
+   "τοῦ λειμῶνος",
+   "του Λειμῶνος",
+   "Monastere de la prairie"
+  ],
+  "leaves": [
+   386,
+   434
+  ],
+  "what": "The monastery 'of the meadow' on Metelin, dedicated to St Michael, founded about 150 years earlier by Ignace of Methymne. Galland stays four days, buys seven Greek manuscripts and describes its buildings, gardens, revenues, oil tribute, farms (metochi), more than a hundred monks and their way of life (375-401). The name is given at 386; a monk from it meets him at Metelin (434). A dependent convent of more than forty nuns is described at 366-370 and seen from a hill at 393."
+ },
+ {
+  "type": "place",
+  "key": "jardin-royal",
+  "forms": [
+   "Jardin Royal"
+  ],
+  "leaves": [
+   355
+  ],
+  "what": "The Jardin Royal des Plantes at Paris, of which Marchant was director (355)."
+ },
+ {
+  "type": "place",
+  "key": "paris",
+  "forms": [
+   "Paris"
+  ],
+  "leaves": [
+   368
+  ],
+  "what": "Paris; the nuns' outer veil is compared to that of certain Sisters of Charity there (368)."
+ },
+ {
+  "type": "place",
+  "key": "venice",
+  "forms": [
+   "Venise"
+  ],
+  "leaves": [
+   380,
+   429
+  ],
+  "what": "Venice. Gabriel of Philadelphia was bishop of the Greeks there (380). Two Venetian warships lie at the castle of Smyrna, and the Venetian consul is asked for a letter to their commander (429)."
+ },
+ {
+  "type": "place",
+  "key": "constantinople",
+  "forms": [
+   "Constantinople",
+   "Constinople"
+  ],
+  "leaves": [
+   389,
+   415,
+   427,
+   429
+  ],
+  "what": "Constantinople. The oil tribute goes to the Serrail there (389); the Marseille bark is bound for it (415, written 'Constinople'); Galland's own destination (427, 429)."
+ },
+ {
+  "type": "place",
+  "key": "methymna",
+  "forms": [
+   "Methymne",
+   "Methymna"
+  ],
+  "leaves": [
+   385,
+   392,
+   407
+  ],
+  "what": "Ancient Methymna, abandoned and ruined for centuries; it survives only in the title of the metropolitan, who lives at Akheronas (385, 392, 407)."
+ },
+ {
+  "type": "place",
+  "key": "jerusalem",
+  "forms": [
+   "Hierusalem"
+  ],
+  "leaves": [
+   397,
+   398,
+   399
+  ],
+  "what": "Jerusalem; the dispute over the holy fire of Holy Saturday (397-399). Galland had been there with Nointel (399)."
+ },
+ {
+  "type": "place",
+  "key": "holy-sepulchre",
+  "forms": [
+   "Sepulchre"
+  ],
+  "leaves": [
+   397,
+   398
+  ],
+  "what": "The Holy Sepulchre at Jerusalem, where the holy fire is said to come down, or to issue from a crack in the marble slab (397-398)."
+ },
+ {
+  "type": "place",
+  "key": "papianas",
+  "forms": [
+   "Papianas"
+  ],
+  "leaves": [
+   392
+  ],
+  "what": "Village in the plain at the head of the gulf of Kaloni, shown from a hill near the mills (392)."
+ },
+ {
+  "type": "place",
+  "key": "kerami",
+  "forms": [
+   "Kerami"
+  ],
+  "leaves": [
+   392
+  ],
+  "what": "Village in the plain at the head of the gulf of Kaloni (392)."
+ },
+ {
+  "type": "place",
+  "key": "arianas",
+  "forms": [
+   "Arianas"
+  ],
+  "leaves": [
+   392
+  ],
+  "what": "Village in the plain at the head of the gulf of Kaloni (392)."
+ },
+ {
+  "type": "place",
+  "key": "ampeliotti",
+  "forms": [
+   "Ampeliotti"
+  ],
+  "leaves": [
+   392
+  ],
+  "what": "Village in the plain at the head of the gulf of Kaloni (392)."
+ },
+ {
+  "type": "place",
+  "key": "akheronas",
+  "forms": [
+   "Akheronas",
+   "Akherona"
+  ],
+  "leaves": [
+   392,
+   407
+  ],
+  "what": "Village in the plain of Kaloni where the metropolitan of Methymne resides (392, 407)."
+ },
+ {
+  "type": "place",
+  "key": "edaphia",
+  "forms": [
+   "Edaphia"
+  ],
+  "leaves": [
+   392
+  ],
+  "what": "Village in the plain at the head of the gulf of Kaloni (392)."
+ },
+ {
+  "type": "place",
+  "key": "esomeria",
+  "forms": [
+   "Esomeria"
+  ],
+  "leaves": [
+   392
+  ],
+  "what": "Village in the plain at the head of the gulf of Kaloni (392)."
+ },
+ {
+  "type": "place",
+  "key": "pharangas",
+  "forms": [
+   "Pharangas"
+  ],
+  "leaves": [
+   392
+  ],
+  "what": "Village in the plain at the head of the gulf of Kaloni (392)."
+ },
+ {
+  "type": "place",
+  "key": "aios-kosmas",
+  "forms": [
+   "Kosmas"
+  ],
+  "leaves": [
+   392,
+   393
+  ],
+  "what": "Aios Kosmas (divided between two pages), last of the villages named in the plain of Kaloni (392-393)."
+ },
+ {
+  "type": "place",
+  "key": "kalloni",
+  "forms": [
+   "Kaloni",
+   "Caloni"
+  ],
+  "leaves": [
+   393,
+   407,
+   410,
+   419,
+   420
+  ],
+  "what": "Kaloni, a destroyed and uninhabited place on the shore that gives its name to the gulf (393, 407). The gulf, anciently the Euripus of Pyrrha, is where Galland lands and re-embarks (358-361, 419-420); the wheat of its far side is prized (410)."
+ },
+ {
+  "type": "place",
+  "key": "antissa",
+  "forms": [
+   "Antissa"
+  ],
+  "leaves": [
+   407
+  ],
+  "what": "Ancient town of Lesbos, which Galland thinks may be the present Molyuo (407)."
+ },
+ {
+  "type": "place",
+  "key": "molyvos",
+  "forms": [
+   "Molyuo"
+  ],
+  "leaves": [
+   407
+  ],
+  "what": "Molyuo, perhaps the ancient Antissa in Galland's opinion (407)."
+ },
+ {
+  "type": "place",
+  "key": "pyrrha",
+  "forms": [
+   "Pyrrha"
+  ],
+  "leaves": [
+   407,
+   414,
+   425
+  ],
+  "what": "Ancient town on the gulf of Kaloni, ruined by earthquakes but keeping its name; the gulf was the Euripus of Pyrrha (407). The Karauokyri loads planks there for a Turkish merchant of the place (414, 425)."
+ },
+ {
+  "type": "place",
+  "key": "eresos",
+  "forms": [
+   "Eressus",
+   "Erisso",
+   "Erizzo"
+  ],
+  "leaves": [
+   408,
+   414,
+   416,
+   418,
+   419
+  ],
+  "what": "Ancient Eressus, now Erisso, home of Theophrastus and Phanias (408, 418). At its beach Galland meets the Marseille bark and the Aga, wool is loaded from a ruined church, and he climbs a steep hill to ancient ruins and a worn inscription; the village lies two or three miles inland (414-419)."
+ },
+ {
+  "type": "place",
+  "key": "lepetymnos",
+  "forms": [
+   "Lepethymus"
+  ],
+  "leaves": [
+   410
+  ],
+  "what": "Mountain of Lesbos named by Pliny (410)."
+ },
+ {
+  "type": "place",
+  "key": "ordymnos",
+  "forms": [
+   "Ordymnus"
+  ],
+  "leaves": [
+   410
+  ],
+  "what": "Mountain of Lesbos named by Pliny (410)."
+ },
+ {
+  "type": "place",
+  "key": "macistus",
+  "forms": [
+   "Macistus"
+  ],
+  "leaves": [
+   410
+  ],
+  "what": "Mountain of Lesbos named by Pliny (410)."
+ },
+ {
+  "type": "place",
+  "key": "creon-mount",
+  "forms": [
+   "Creon"
+  ],
+  "leaves": [
+   410
+  ],
+  "what": "Mountain of Lesbos named by Pliny (410)."
+ },
+ {
+  "type": "place",
+  "key": "olympus-lesbos",
+  "forms": [
+   "Olympus",
+   "l'Olympe",
+   "mont S[ain]t. Elie"
+  ],
+  "leaves": [
+   410
+  ],
+  "what": "Mount Olympus of Lesbos, the highest, towards the south-east, with a bare summit; the islanders call it Mount St Elias and climb it once a year in devotion (410)."
+ },
+ {
+  "type": "place",
+  "key": "vasilika",
+  "forms": [
+   "Vasilika"
+  ],
+  "leaves": [
+   410
+  ],
+  "what": "The wheat country on the side of the gulf of Kaloni opposite the monastery's lands, called Vasilika, 'the royal or imperial country' (410)."
+ },
+ {
+  "type": "place",
+  "key": "athens",
+  "forms": [
+   "Athenes"
+  ],
+  "leaves": [
+   412
+  ],
+  "what": "Athens; like Metelin it has no Jews, because they cannot outwit the inhabitants (412)."
+ },
+ {
+  "type": "place",
+  "key": "greece",
+  "forms": [
+   "Grece"
+  ],
+  "leaves": [
+   409,
+   416
+  ],
+  "what": "Greece: the Seven Sages (409); the mission of Greece for which four Capuchins are bound (416)."
+ },
+ {
+  "type": "place",
+  "key": "archipelago",
+  "forms": [
+   "Archipel"
+  ],
+  "leaves": [
+   406
+  ],
+  "what": "The Archipelago; Metelin is one of its largest islands (406)."
+ },
+ {
+  "type": "place",
+  "key": "vrisia",
+  "forms": [
+   "Vrisia"
+  ],
+  "leaves": [
+   420,
+   421
+  ],
+  "what": "Village on the south coast of Metelin from which a sailor brings bread, wine, brandy and eggs, and where he was nearly held as a corsairs' spy (420-422)."
+ },
+ {
+  "type": "place",
+  "key": "cyprus",
+  "forms": [
+   "Chypre"
+  ],
+  "leaves": [
+   421
+  ],
+  "what": "Cyprus, source of the pebbles made into 'Cyprus diamonds' (421)."
+ },
+ {
+  "type": "place",
+  "key": "rhodes",
+  "forms": [
+   "Rhode"
+  ],
+  "leaves": [
+   428
+  ],
+  "what": "Rhodes, for which the Tripoli ships left (428)."
+ },
+ {
+  "type": "place",
+  "key": "algiers",
+  "forms": [
+   "Alger"
+  ],
+  "leaves": [
+   428,
+   429
+  ],
+  "what": "Algiers; soldiers from Algiers ships at Chio stab a Venetian trumpeter at Smyrna and two of them are killed by Venetian sailors (428-429)."
+ },
+ {
+  "type": "place",
+  "key": "cape-st-mary",
+  "forms": [
+   "Cap de S[ain]te Marie"
+  ],
+  "leaves": [
+   432
+  ],
+  "what": "Cape eighteen miles from the town of Metelin, towards which the embat carried the Chember (432)."
+ },
+ {
+  "type": "place",
+  "key": "gulf-of-edremit",
+  "forms": [
+   "Golfe de Trenuti"
+  ],
+  "leaves": [
+   432,
+   433
+  ],
+  "what": "Gulf (reading of the name doubtful; the gulf of Adramyttium) towards which they tacked, bounded by Cape Cana on the east and Cape Lectos on the west (432-433)."
+ },
+ {
+  "type": "place",
+  "key": "cape-cana",
+  "forms": [
+   "Cana,"
+  ],
+  "leaves": [
+   432
+  ],
+  "what": "Ancient name of the cape that closes the gulf on the east (432)."
+ },
+ {
+  "type": "place",
+  "key": "baba-burnu",
+  "forms": [
+   "Cap Lectos",
+   "Baba Bouroun"
+  ],
+  "leaves": [
+   433
+  ],
+  "what": "Cape Lectos (reading doubtful), now Baba Bouroun, closing the gulf on the west (433)."
+ },
+ {
+  "type": "people",
+  "key": "turks",
+  "forms": [
+   "Turcs",
+   "Turc",
+   "Turque"
+  ],
+  "leaves": [
+   348,
+   352,
+   353,
+   356,
+   359,
+   361,
+   368,
+   385,
+   396,
+   398,
+   408,
+   413,
+   414,
+   416,
+   420,
+   425,
+   426,
+   429,
+   430,
+   431
+  ],
+  "what": "Turks: masters of Foggia and Metelin (352-353, 385, 396, 408); the Turk who fetched the party from Karaburun (356); Turks dig up a corsair's grave (361); the timber merchant of Pyrrha (414, 420, 425); the merchant who demands ten écus (426-427); passengers and master of the Chember (430)."
+ },
+ {
+  "type": "people",
+  "key": "greeks",
+  "forms": [
+   "Grecs",
+   "Grec",
+   "Grecque",
+   "Grecques",
+   "grecs",
+   "grec"
+  ],
+  "leaves": [
+   349,
+   353,
+   355,
+   356,
+   357,
+   359,
+   363,
+   367,
+   373,
+   376,
+   377,
+   378,
+   380,
+   384,
+   386,
+   388,
+   394,
+   400,
+   402,
+   403,
+   405,
+   407,
+   419,
+   421,
+   423,
+   424,
+   430
+  ],
+  "what": "Greeks, ancient and modern: their names for places, plants and shellfish; the few Greeks of Foggia (353); Galland's young Greek servant ('mon Grec'); Greek monks and nuns; the Greek church and its differences with the Latin (380, 400); Greek sailors (430)."
+ },
+ {
+  "type": "people",
+  "key": "franks",
+  "forms": [
+   "Frangs",
+   "Francs",
+   "Franc"
+  ],
+  "leaves": [
+   349,
+   405,
+   415,
+   428,
+   430,
+   432
+  ],
+  "what": "Franks, western Europeans in the Levant: their names for Foggia and Metelin (349, 405); the bark manned by Franks (415); at peace with the Tripoli soldiers at Smyrna (428); Galland the only Frank on the Chember (430); Foggia unfriendly to them (432)."
+ },
+ {
+  "type": "people",
+  "key": "french",
+  "forms": [
+   "François",
+   "françois"
+  ],
+  "leaves": [
+   416,
+   421,
+   426
+  ],
+  "what": "Frenchmen: the Capuchins glad to meet one (416); a French lapidary at Constantinople (421); Galland declares himself French to the Turkish merchant (426)."
+ },
+ {
+  "type": "people",
+  "key": "jews",
+  "forms": [
+   "Juifs",
+   "Juifues"
+  ],
+  "leaves": [
+   353,
+   412,
+   430
+  ],
+  "what": "Jews: three families at Foggia (353); none at Metelin or Athens (412); passengers on the Chember (430)."
+ },
+ {
+  "type": "people",
+  "key": "medes",
+  "forms": [
+   "Medes"
+  ],
+  "leaves": [
+   351
+  ],
+  "what": "The Medes under Harpagus, who burnt the temple at Phocæa (351)."
+ },
+ {
+  "type": "people",
+  "key": "persians",
+  "forms": [
+   "Persans"
+  ],
+  "leaves": [
+   352
+  ],
+  "what": "The Persians, whose harm to Phocæa led to the oath not to return (352)."
+ },
+ {
+  "type": "people",
+  "key": "phocaeans",
+  "forms": [
+   "Phocæens"
+  ],
+  "leaves": [
+   351
+  ],
+  "what": "The people of Phocæa, who left their city, fought the Carthaginians in Corsica and founded Marseille (351)."
+ },
+ {
+  "type": "people",
+  "key": "carthaginians",
+  "forms": [
+   "Carthaginois"
+  ],
+  "leaves": [
+   351
+  ],
+  "what": "Fought the Phocæans in Corsica (351)."
+ },
+ {
+  "type": "people",
+  "key": "romans",
+  "forms": [
+   "Romains"
+  ],
+  "leaves": [
+   352,
+   403
+  ],
+  "what": "Romans: Phocæa lasted to their rule (352); they used vitex for baskets (403)."
+ },
+ {
+  "type": "people",
+  "key": "latins",
+  "forms": [
+   "latins",
+   "rit latin",
+   "Eglise Latine",
+   "l'Eglise latine"
+  ],
+  "leaves": [
+   363,
+   373,
+   380,
+   381,
+   400
+  ],
+  "what": "The ancient Latins and their word pecten (363); the Latin rite and church, to which Galland and the Chio creditor belong and against which Gabriel of Philadelphia wrote (380, 381, 400)."
+ },
+ {
+  "type": "people",
+  "key": "provencals",
+  "forms": [
+   "Prouençaux"
+  ],
+  "leaves": [
+   357
+  ],
+  "what": "The Provençals, who call limpets alapedes (357)."
+ },
+ {
+  "type": "people",
+  "key": "athenians",
+  "forms": [
+   "Atheniens",
+   "Athéniens"
+  ],
+  "leaves": [
+   350,
+   411,
+   412
+  ],
+  "what": "Athenians: the founders of Phocæa (350); coupled with the Mityleniens in a proverb on bad faith (411-412)."
+ },
+ {
+  "type": "people",
+  "key": "mytilenians",
+  "forms": [
+   "Mityleniens",
+   "Insulaires"
+  ],
+  "leaves": [
+   385,
+   408,
+   410,
+   411,
+   412,
+   420
+  ],
+  "what": "The islanders of Metelin: freer under the Turks 150 years ago (385); their count of 365 villages (408); their name for Olympus (410); proverbially untrustworthy (411-412); bathe in the sea on St John's day (420)."
+ },
+ {
+  "type": "people",
+  "key": "aeolians",
+  "forms": [
+   "Æoliens"
+  ],
+  "leaves": [
+   405
+  ],
+  "what": "The Aeolians, whose chief seat was Lesbos (405)."
+ },
+ {
+  "type": "people",
+  "key": "venetians",
+  "forms": [
+   "Venitiens",
+   "venitien"
+  ],
+  "leaves": [
+   382,
+   428,
+   429
+  ],
+  "what": "Venetian sailors at Smyrna who avenge their trumpeter on the Algiers soldiers (428-429); also 'Sekins Venitiens' (382)."
+ },
+ {
+  "type": "people",
+  "key": "corsairs",
+  "forms": [
+   "Corsaires",
+   "Corsaire"
+  ],
+  "leaves": [
+   353,
+   356,
+   361,
+   414,
+   421,
+   423,
+   424,
+   425,
+   426,
+   427,
+   431
+  ],
+  "what": "Corsairs. Those of Tripoli use Foggia and are feared by Galland, who hides from them in the boat (353, 415, 421-427, 431). Christian corsairs in galiots raid the coast of Metelin; one was buried on an islet and dug up by the Turks (356, 361, 414)."
+ },
+ {
+  "type": "people",
+  "key": "capuchins",
+  "forms": [
+   "Capucins"
+  ],
+  "leaves": [
+   377,
+   416
+  ],
+  "what": "Capuchins: their cells as a measure of the monks' (377); four of them on the Marseille bark, bound for the mission of Greece (416)."
+ },
+ {
+  "type": "people",
+  "key": "jesuits",
+  "forms": [
+   "Jesuites"
+  ],
+  "leaves": [
+   430
+  ],
+  "what": "The Jesuit fathers at Smyrna, through whom Galland obtained quinquina (430)."
+ },
+ {
+  "type": "word",
+  "key": "karavokyri",
+  "forms": [
+   "Karauokyri"
+  ],
+  "leaves": [
+   348,
+   355,
+   358,
+   359,
+   360,
+   361,
+   401,
+   414,
+   415,
+   419,
+   420,
+   421,
+   422,
+   425
+  ],
+  "what": "Greek, the master of a boat. Throughout it means the Greek master, a man of Parakila, of the boat that takes Galland from Foggia to Metelin and back: his obstinacy (348), his devotions at two chapels of St George (355, 360), loading timber and wool (414-422), getting clear of the corsairs at Foggia (425). Written 'Karau[?]okyri' at 358."
+ },
+ {
+  "type": "word",
+  "key": "embat",
+  "forms": [
+   "embat",
+   "Embat"
+  ],
+  "leaves": [
+   348,
+   355,
+   357,
+   423,
+   432
+  ],
+  "what": "The sea breeze that rises about midday; 'the ordinary wind of the gulf of Smyrna in summer' (432)."
+ },
+ {
+  "type": "word",
+  "key": "tramontane",
+  "forms": [
+   "Tramontane"
+  ],
+  "leaves": [
+   353,
+   431,
+   432,
+   433
+  ],
+  "what": "Italian: north, the north wind (353, 431-433)."
+ },
+ {
+  "type": "word",
+  "key": "labesche",
+  "forms": [
+   "labesche"
+  ],
+  "leaves": [
+   358
+  ],
+  "what": "South-west wind and quarter (Italian libeccio); the gulf of Kaloni runs from labesche to Grec (358)."
+ },
+ {
+  "type": "word",
+  "key": "grec-wind",
+  "forms": [
+   "au Grec"
+  ],
+  "leaves": [
+   358
+  ],
+  "what": "The north-east (Italian greco), as a compass point (358)."
+ },
+ {
+  "type": "word",
+  "key": "siroc",
+  "forms": [
+   "Siroc"
+  ],
+  "leaves": [
+   410
+  ],
+  "what": "South-east (Italian scirocco); Olympus lies towards it (410)."
+ },
+ {
+  "type": "word",
+  "key": "bonnasse",
+  "forms": [
+   "bonnasse"
+  ],
+  "leaves": [
+   355,
+   356,
+   357,
+   420,
+   422
+  ],
+  "what": "Calm (Italian bonaccia) (355-357, 420, 422)."
+ },
+ {
+  "type": "word",
+  "key": "orse",
+  "forms": [
+   "l'orse"
+  ],
+  "leaves": [
+   434
+  ],
+  "what": "'Aller a l'orse' (Italian orza): to luff, to sail close to the wind (434)."
+ },
+ {
+  "type": "word",
+  "key": "serpasmes",
+  "forms": [
+   "serpasmes"
+  ],
+  "leaves": [
+   360
+  ],
+  "what": "'Nous serpasmes': we weighed anchor (Italian salpare) (360)."
+ },
+ {
+  "type": "word",
+  "key": "chember",
+  "forms": [
+   "Chember"
+  ],
+  "leaves": [
+   430,
+   433
+  ],
+  "what": "The kind of vessel, commanded by a Turk with Greek sailors, in which Galland leaves Smyrna; it ships water when close-hauled (430, 433)."
+ },
+ {
+  "type": "word",
+  "key": "saique",
+  "forms": [
+   "Saïque"
+  ],
+  "leaves": [
+   412
+  ],
+  "what": "A saic, a Levant trading vessel; the priest of Parakila goes to say mass on one anchored in the gulf (412)."
+ },
+ {
+  "type": "word",
+  "key": "caique",
+  "forms": [
+   "Caïque"
+  ],
+  "leaves": [
+   415,
+   423
+  ],
+  "what": "A small boat: the boat's skiff (415); a caique of leventes (423)."
+ },
+ {
+  "type": "word",
+  "key": "galiote",
+  "forms": [
+   "Galiotes",
+   "Galiote",
+   "Galiotte"
+  ],
+  "leaves": [
+   356,
+   361,
+   414,
+   421
+  ],
+  "what": "Galiot, the oared vessel of the Christian corsairs (356, 361, 414, 421)."
+ },
+ {
+  "type": "word",
+  "key": "caloyer",
+  "forms": [
+   "Caloier",
+   "Caloiers",
+   "Caloïers",
+   "Caloger",
+   "καλογερος",
+   "Caloieres"
+  ],
+  "leaves": [
+   355,
+   358,
+   361,
+   363,
+   364,
+   365,
+   366,
+   368,
+   369,
+   370,
+   372,
+   374,
+   375,
+   377,
+   383,
+   384,
+   387,
+   389,
+   390,
+   391,
+   393,
+   394,
+   395,
+   403,
+   410,
+   434
+  ],
+  "what": "Greek monk. Galland explains that Caloier or Caloger, from καλογερος, 'good old man', is properly the lay brother, the priests being Ieromonakhi (394). Caloieres are nuns (366, 387, 393)."
+ },
+ {
+  "type": "word",
+  "key": "ieromonakhi",
+  "forms": [
+   "nakhi"
+  ],
+  "leaves": [
+   394
+  ],
+  "what": "'Ieromonakhi' (divided at the line end, Ieromo/nakhi): the monks who say mass, 'Religieux Sacrés' (394)."
+ },
+ {
+  "type": "word",
+  "key": "papas",
+  "forms": [
+   "Papas",
+   "Papa Maximo"
+  ],
+  "leaves": [
+   392,
+   394,
+   399,
+   402,
+   412,
+   413
+  ],
+  "what": "Papas, the title given to priest-monks and parish priests, in speaking of or to them (394, 412-413); 'le Papa Maximo' (392, 399, 402)."
+ },
+ {
+  "type": "word",
+  "key": "carache",
+  "forms": [
+   "Carache"
+  ],
+  "leaves": [
+   359,
+   394
+  ],
+  "what": "The poll-tax (kharaj) paid by Christians to the Turks; a monk's cap exempts from it (359, 394)."
+ },
+ {
+  "type": "word",
+  "key": "papouches",
+  "forms": [
+   "pouches"
+  ],
+  "leaves": [
+   368
+  ],
+  "what": "'Papouches à la Turque' (divided at the line end, Pa-/pouches): Turkish slippers, all the nuns wear on their feet (368)."
+ },
+ {
+  "type": "word",
+  "key": "metochi",
+  "forms": [
+   "metochi"
+  ],
+  "leaves": [
+   374
+  ],
+  "what": "Greek: a farm belonging to a monastery (374)."
+ },
+ {
+  "type": "word",
+  "key": "oeconome",
+  "forms": [
+   "Oeconome",
+   "oeconome"
+  ],
+  "leaves": [
+   362,
+   365
+  ],
+  "what": "The Oeconome or procurator of the monastery, who oversees the harvest (362, 365)."
+ },
+ {
+  "type": "word",
+  "key": "ecclesiarque",
+  "forms": [
+   "Ecclesiarque"
+  ],
+  "leaves": [
+   377,
+   378,
+   379,
+   380
+  ],
+  "what": "The Ecclesiarque, 'that is, the sacristan', who keeps the key of the books; jaundiced, he is won over by the promise of rhubarb (377-381)."
+ },
+ {
+  "type": "word",
+  "key": "taxiarkhis",
+  "forms": [
+   "Taxiarkhis"
+  ],
+  "leaves": [
+   386
+  ],
+  "what": "Greek name for St Michael, 'prince and chief of the hierarchy of angels' (386)."
+ },
+ {
+  "type": "word",
+  "key": "metania",
+  "forms": [
+   "Metania"
+  ],
+  "leaves": [
+   401
+  ],
+  "what": "Greek, 'penitence': the monks' only word of greeting (401)."
+ },
+ {
+  "type": "word",
+  "key": "euloghison-patere",
+  "forms": [
+   "euloghison",
+   "patere"
+  ],
+  "leaves": [
+   401
+  ],
+  "what": "Greek, 'bless, father': said in drinking to another monk's health (401)."
+ },
+ {
+  "type": "word",
+  "key": "o-khristos",
+  "forms": [
+   "o Khristos"
+  ],
+  "leaves": [
+   401
+  ],
+  "what": "Greek, the reply to the toast: 'may Christ bless' (401)."
+ },
+ {
+  "type": "word",
+  "key": "athenians-proverb",
+  "forms": [
+   "Αθηναῖοι κακοὶ καὶ Μιτυληναῖοι",
+   "τὸ βραδὺ, καὶ ἄλλα κάμνουν τὸ"
+  ],
+  "leaves": [
+   411,
+   412
+  ],
+  "what": "Greek proverb: the Athenians are bad and so are the Mityleniens; they say one thing in the evening and do another in the morning (411-412)."
+ },
+ {
+  "type": "word",
+  "key": "phoca",
+  "forms": [
+   "Phoca"
+  ],
+  "leaves": [
+   350
+  ],
+  "what": "The seal; Stephanus derives the name Phocæa from it (350)."
+ },
+ {
+  "type": "word",
+  "key": "patelides",
+  "forms": [
+   "Patelidés"
+  ],
+  "leaves": [
+   357
+  ],
+  "what": "Modern Greek name of limpets (357)."
+ },
+ {
+  "type": "word",
+  "key": "alapedes",
+  "forms": [
+   "Alapedes"
+  ],
+  "leaves": [
+   357
+  ],
+  "what": "Provençal name of limpets (357)."
+ },
+ {
+  "type": "word",
+  "key": "ligaries",
+  "forms": [
+   "Ligariés"
+  ],
+  "leaves": [
+   359
+  ],
+  "what": "Modern Greek name of the agnus castus (359)."
+ },
+ {
+  "type": "word",
+  "key": "ktenia",
+  "forms": [
+   "κτενια",
+   "κτηνες",
+   "pecten"
+  ],
+  "leaves": [
+   363
+  ],
+  "what": "Scallops: κτηνες (reading doubtful) in ancient Greek, pecten in Latin, κτενια in modern Greek (363)."
+ },
+ {
+  "type": "word",
+  "key": "aspougla",
+  "forms": [
+   "Aspougla"
+  ],
+  "leaves": [
+   392
+  ],
+  "what": "Name the miller monk gave for the asphodel (reading doubtful) (392)."
+ },
+ {
+  "type": "word",
+  "key": "picrouotano",
+  "forms": [
+   "Picrouotano"
+  ],
+  "leaves": [
+   392
+  ],
+  "what": "Name the miller monk gave for the heliotrope, good against scorpion stings (reading doubtful) (392)."
+ },
+ {
+  "type": "word",
+  "key": "glystrida",
+  "forms": [
+   "glystrida"
+  ],
+  "leaves": [
+   392
+  ],
+  "what": "Modern Greek name of purslane (392)."
+ },
+ {
+  "type": "word",
+  "key": "aga",
+  "forms": [
+   "vn Aga"
+  ],
+  "leaves": [
+   354
+  ],
+  "what": "Turkish commander; Foggia has one as a fortress (354). See also the Aga of Erisso."
+ },
+ {
+  "type": "word",
+  "key": "cadi",
+  "forms": [
+   "Cadi"
+  ],
+  "leaves": [
+   354
+  ],
+  "what": "Turkish judge; Foggia has one (354)."
+ },
+ {
+  "type": "word",
+  "key": "reis",
+  "forms": [
+   "Reis"
+  ],
+  "leaves": [
+   431
+  ],
+  "what": "The master of the Chember, who advises Galland not to go into Foggia (431)."
+ },
+ {
+  "type": "word",
+  "key": "drogman",
+  "forms": [
+   "Drogman"
+  ],
+  "leaves": [
+   417
+  ],
+  "what": "Interpreter; the Aga of Erisso's dragoman speaks Italian (417)."
+ },
+ {
+  "type": "word",
+  "key": "leventes",
+  "forms": [
+   "leuentes"
+  ],
+  "leaves": [
+   423
+  ],
+  "what": "'Leuentes ou soldats': the soldiers of the Tripoli corsair ships, some married at Foggia (423)."
+ },
+ {
+  "type": "word",
+  "key": "serrail",
+  "forms": [
+   "Serrail",
+   "serrail"
+  ],
+  "leaves": [
+   388,
+   389
+  ],
+  "what": "The sultan's palace, to which the monastery's oil tribute is owed (388-389)."
+ },
+ {
+  "type": "word",
+  "key": "echelle",
+  "forms": [
+   "echelle"
+  ],
+  "leaves": [
+   415
+  ],
+  "what": "A trading port of the Levant, here Smyrna (415)."
+ },
+ {
+  "type": "goods",
+  "key": "adrachne",
+  "forms": [
+   "Adrachné"
+  ],
+  "leaves": [
+   355
+  ],
+  "what": "The adrachne [Arbutus andrachne], called Adrachni by the Caloier; like the arbutus with smaller leaves. Galland sees it for the first time on Metelin (355)."
+ },
+ {
+  "type": "goods",
+  "key": "arbutus",
+  "forms": [
+   "arbousier"
+  ],
+  "leaves": [
+   355
+  ],
+  "what": "The arbutus, to which the adrachne is compared (355)."
+ },
+ {
+  "type": "goods",
+  "key": "agnus-castus",
+  "forms": [
+   "Agnus Castus",
+   "agnus castus",
+   "Agnus castus",
+   "gnus Castus",
+   "Vitex"
+  ],
+  "leaves": [
+   359,
+   386,
+   390,
+   391,
+   403,
+   422
+  ],
+  "what": "Agnus castus, the Vitex of the Romans, Ligariés in modern Greek. The false Caloier of Chio makes baskets of its shoots (359, 403); on Metelin it grows to the size of a tree, as at the monastery mill (390-391); with oleander along the streams (386, 422)."
+ },
+ {
+  "type": "goods",
+  "key": "incense",
+  "forms": [
+   "encens"
+  ],
+  "leaves": [
+   355,
+   360
+  ],
+  "what": "Incense, offered with a candle by the Karauokyri at the chapels of St George (355, 360)."
+ },
+ {
+  "type": "goods",
+  "key": "olives",
+  "forms": [
+   "oliuiers",
+   "oliuier",
+   "Oliuiers",
+   "oliues",
+   "huile",
+   "huiles"
+  ],
+  "leaves": [
+   356,
+   362,
+   376,
+   383,
+   388,
+   389,
+   390,
+   395,
+   409,
+   422
+  ],
+  "what": "Olives: wild olives on the mountains (356, 409); the monastery's groves and oil, of which 100 quintals a year, valued at five écus the quintal, go to the Serrail (388-389); black olives in oil, the monks' fare (362, 383, 395)."
+ },
+ {
+  "type": "goods",
+  "key": "firs-pines-planes",
+  "forms": [
+   "Sapins",
+   "sapins",
+   "platanes",
+   "Platane",
+   "de pins"
+  ],
+  "leaves": [
+   356,
+   409,
+   422
+  ],
+  "what": "Firs, pines and plane trees covering the mountains of Metelin (356, 409, 422)."
+ },
+ {
+  "type": "goods",
+  "key": "limpets",
+  "forms": [
+   "coquillages"
+  ],
+  "leaves": [
+   357
+  ],
+  "what": "Limpets, shellfish that cling to rocks, eaten raw like oysters (357)."
+ },
+ {
+  "type": "goods",
+  "key": "sea-snails",
+  "forms": [
+   "limaces"
+  ],
+  "leaves": [
+   357,
+   359
+  ],
+  "what": "Sea snails, boiled in sea water by the sailors and better than land snails (357, 359)."
+ },
+ {
+  "type": "goods",
+  "key": "oysters",
+  "forms": [
+   "huistres"
+  ],
+  "leaves": [
+   357,
+   362
+  ],
+  "what": "Oysters, as a comparison for limpets and pickled scallops (357, 362)."
+ },
+ {
+  "type": "goods",
+  "key": "wood-pigeons",
+  "forms": [
+   "pigeons ramiers",
+   "pigeon ramier"
+  ],
+  "leaves": [
+   359,
+   360,
+   373
+  ],
+  "what": "Young wood pigeons taken from nests on an islet; the sailor, keeping the fast of the Apostles, sells them cheap (359-360, 373)."
+ },
+ {
+  "type": "goods",
+  "key": "scallops",
+  "forms": [
+   "peignes"
+  ],
+  "leaves": [
+   362,
+   363
+  ],
+  "what": "Scallops ('coquilles de Saint Jacques') pickled in vinegar, served by the monks (362-363)."
+ },
+ {
+  "type": "goods",
+  "key": "fish",
+  "forms": [
+   "poisson"
+  ],
+  "leaves": [
+   363,
+   383,
+   395
+  ],
+  "what": "Fish: marinated with rosemary and herbs, brought from Smyrna (363); the bad salt fish of the monastery (383, 395)."
+ },
+ {
+  "type": "goods",
+  "key": "rosemary",
+  "forms": [
+   "Rosmarin"
+  ],
+  "leaves": [
+   363
+  ],
+  "what": "Rosemary, in the marinade of the fish (363)."
+ },
+ {
+  "type": "goods",
+  "key": "marjoram-brandy",
+  "forms": [
+   "Mariolaine",
+   "eau de vie"
+  ],
+  "leaves": [
+   363,
+   421
+  ],
+  "what": "Brandy distilled with marjoram, a cordial Maximo shares with the monks (363); brandy bought at Vrisia (421)."
+ },
+ {
+  "type": "goods",
+  "key": "cucumbers",
+  "forms": [
+   "concombres",
+   "Concombres",
+   "Concombre"
+  ],
+  "leaves": [
+   373,
+   403
+  ],
+  "what": "Cucumbers eaten raw and green, as a salad with pounded garlic in water or with salt alone; Galland eats them like the Greeks and suffers for it at Smyrna (373, 403)."
+ },
+ {
+  "type": "goods",
+  "key": "fruit-trees",
+  "forms": [
+   "pommes",
+   "poiriers",
+   "pommiers",
+   "peschers",
+   "Abricotiers",
+   "pruniers",
+   "noiers",
+   "noix"
+  ],
+  "leaves": [
+   374,
+   387,
+   388,
+   390
+  ],
+  "what": "Fruit and fruit trees of the monastery: nuts, apricots and apples at dessert (374); pears, apples, peaches and apricots in the gardens, with apple trees grafted to bear five or six kinds (387-388); pears, plums and walnuts by the mills (390)."
+ },
+ {
+  "type": "goods",
+  "key": "wine",
+  "forms": [
+   "Vin",
+   "leur vin",
+   "de vin",
+   "du vin",
+   "excellent vin",
+   "excellens vins"
+  ],
+  "leaves": [
+   374,
+   383,
+   384,
+   395,
+   402,
+   411,
+   416,
+   420
+  ],
+  "what": "Wine: not issued at the farm or sold by the monks (374, 383-384, 395); strong, drunk neat by the fathers (374); good at Parakila and Vrisia (402, 420); excellent on the island (411); the Aga drinks it in private (416)."
+ },
+ {
+  "type": "goods",
+  "key": "wheat",
+  "forms": [
+   "bled"
+  ],
+  "leaves": [
+   368,
+   370,
+   371,
+   390,
+   410
+  ],
+  "what": "Wheat: threshed by the nuns with sticks and by ten horses driven round on the sheaves (368, 370-371); ground at the monastery mills (390); the island's good wheat, the best from Vasilika (410)."
+ },
+ {
+  "type": "goods",
+  "key": "bread",
+  "forms": [
+   "du pain",
+   "le pain",
+   "leur pain",
+   "cent pains",
+   "ces pains",
+   "mechant pain",
+   "bon pain",
+   "biscuit"
+  ],
+  "leaves": [
+   358,
+   365,
+   370,
+   371,
+   372,
+   383,
+   388,
+   395,
+   402,
+   420
+  ],
+  "what": "Bread: the monastery bakes 600 black loaves every three days, with bran and straw in them, which Galland cannot eat; he lives on Maximo's biscuit from Smyrna (371-372, 383, 395). Better bread at Parakila and Vrisia (402, 420). Sesame is strewn on bread (388)."
+ },
+ {
+  "type": "goods",
+  "key": "rhubarb",
+  "forms": [
+   "Rheubarbe"
+  ],
+  "leaves": [
+   378
+  ],
+  "what": "Rhubarb, which Galland prescribes for the jaundiced Ecclesiarque and promises to send from Smyrna (378)."
+ },
+ {
+  "type": "goods",
+  "key": "manuscripts",
+  "forms": [
+   "Manuscrits",
+   "manuscrits",
+   "Mss."
+  ],
+  "leaves": [
+   377,
+   378,
+   379,
+   380,
+   381,
+   382,
+   430
+  ],
+  "what": "Greek manuscripts of the monastery: mostly modern copies of Chrysostom, homilies and Metaphrastes, kept for reading in church; Galland buys seven neglected volumes, among them the autograph of Gabriel of Philadelphia, for 8 sequins and a Hungarian ducat (377-382). He ships his manuscripts from Smyrna (430)."
+ },
+ {
+  "type": "goods",
+  "key": "coins-sequins",
+  "forms": [
+   "Sekins",
+   "Hongre"
+  ],
+  "leaves": [
+   382
+  ],
+  "what": "Venetian sequins and a Hungarian ducat ('vn Hongre'): 8 sequins and one Hongre, making 22 1/4 écus, the price of the manuscripts (382)."
+ },
+ {
+  "type": "goods",
+  "key": "medals",
+  "forms": [
+   "medailles",
+   "Medailles"
+  ],
+  "leaves": [
+   352,
+   430
+  ],
+  "what": "Ancient coins: fine ones struck at Phocæa under the emperors (352); those Galland ships from Smyrna (430)."
+ },
+ {
+  "type": "goods",
+  "key": "foggia-antiquities",
+  "forms": [
+   "Colonnes rompües",
+   "teste de marbre"
+  ],
+  "leaves": [
+   354
+  ],
+  "what": "The only antiquities seen at Foggia: broken and overturned columns and a marble head set high on a tower (354)."
+ },
+ {
+  "type": "goods",
+  "key": "eresos-inscription",
+  "forms": [
+   "Inscription"
+  ],
+  "leaves": [
+   417,
+   418
+  ],
+  "what": "Ruins of very ancient buildings and an almost effaced inscription on white marble on the hill above the beach of Erisso (417-418)."
+ },
+ {
+  "type": "goods",
+  "key": "anemones",
+  "forms": [
+   "mones"
+  ],
+  "leaves": [
+   386
+  ],
+  "what": "Anemones ('ane-/mones', divided at the line end), flowering with asphodels all winter and spring in the monastery plain (386)."
+ },
+ {
+  "type": "goods",
+  "key": "asphodel",
+  "forms": [
+   "Asphodels"
+  ],
+  "leaves": [
+   386,
+   392
+  ],
+  "what": "Asphodels in the monastery plain (386); the miller monk calls the plant Aspougla (392)."
+ },
+ {
+  "type": "goods",
+  "key": "oleander",
+  "forms": [
+   "Lauriers",
+   "Laurier rose"
+  ],
+  "leaves": [
+   386,
+   390,
+   422
+  ],
+  "what": "Oleander, flowering in summer and autumn round the monastery and arching over the mill stream (386, 390, 422)."
+ },
+ {
+  "type": "goods",
+  "key": "sesame",
+  "forms": [
+   "Sesame"
+  ],
+  "leaves": [
+   388
+  ],
+  "what": "Sesame, seen growing for the first time in the monastery gardens; the Greeks strew the seed on bread and cakes (388)."
+ },
+ {
+  "type": "goods",
+  "key": "cheese",
+  "forms": [
+   "fromages",
+   "fromage"
+  ],
+  "leaves": [
+   389,
+   411
+  ],
+  "what": "Cheese of goats' and ewes' milk, made in quantity (389, 411)."
+ },
+ {
+  "type": "goods",
+  "key": "livestock",
+  "forms": [
+   "vaches",
+   "moutons",
+   "cheures",
+   "brebis",
+   "boeufs"
+  ],
+  "leaves": [
+   375,
+   389,
+   411
+  ],
+  "what": "Cattle, sheep and goats kept by the monastery and on the island's mountains (375, 389, 411)."
+ },
+ {
+  "type": "goods",
+  "key": "freshwater-crabs",
+  "forms": [
+   "Cancres"
+  ],
+  "leaves": [
+   390
+  ],
+  "what": "Crabs in the mill stream, which Maximo catches under stones and eats raw (390)."
+ },
+ {
+  "type": "goods",
+  "key": "heliotrope",
+  "forms": [
+   "Heliotrope",
+   "Scorpions"
+  ],
+  "leaves": [
+   392
+  ],
+  "what": "Heliotrope, said to be good against the sting of scorpions (392)."
+ },
+ {
+  "type": "goods",
+  "key": "purslane",
+  "forms": [
+   "pourpier"
+  ],
+  "leaves": [
+   392
+  ],
+  "what": "Purslane, glystrida in Greek (392)."
+ },
+ {
+  "type": "goods",
+  "key": "salt-pans",
+  "forms": [
+   "Salines"
+  ],
+  "leaves": [
+   393
+  ],
+  "what": "Salt pans beyond the villages at the head of the gulf of Kaloni (393)."
+ },
+ {
+  "type": "goods",
+  "key": "game",
+  "forms": [
+   "Cerfs",
+   "Sangliers",
+   "cheuaux sauuages",
+   "Renards",
+   "perdrix"
+  ],
+  "leaves": [
+   409,
+   411,
+   417
+  ],
+  "what": "Wild animals of Metelin: deer, boar and small wild horses (409); foxes the only harmful beast; partridges in greater number than anywhere, tame because not hunted (411); four partridges shot by a sailor of the Marseille bark (417)."
+ },
+ {
+  "type": "goods",
+  "key": "wool",
+  "forms": [
+   "de laine",
+   "la laine"
+  ],
+  "leaves": [
+   369,
+   414,
+   415,
+   417,
+   419
+  ],
+  "what": "Wool: fine woollen serge for the monks' shirts (369); 25 quintals loaded at Erizzo from a ruined church used as a store (414-419)."
+ },
+ {
+  "type": "goods",
+  "key": "timber",
+  "forms": [
+   "planches"
+  ],
+  "leaves": [
+   414,
+   420,
+   422,
+   425
+  ],
+  "what": "Planks and other timber loaded at Pyrrha and along the coast for a Turkish merchant, to be sold at Smyrna; the corsairs at Foggia bargain for it (414, 420, 422, 425)."
+ },
+ {
+  "type": "goods",
+  "key": "rossoli",
+  "forms": [
+   "Rossoli",
+   "confitures"
+  ],
+  "leaves": [
+   416
+  ],
+  "what": "Rossoli (a liqueur) and sweetmeats, with which the captain of the Marseille bark treats the Aga of Erisso (416)."
+ },
+ {
+  "type": "goods",
+  "key": "cyprus-diamonds",
+  "forms": [
+   "diamans de Chypre",
+   "cailloux"
+  ],
+  "leaves": [
+   421
+  ],
+  "what": "Transparent pebbles found on a beach of Metelin, like those of Cyprus made into 'Cyprus diamonds'; a French lapidary has promised to polish a large one (421)."
+ },
+ {
+  "type": "goods",
+  "key": "eggs",
+  "forms": [
+   "oeufs",
+   "œufs"
+  ],
+  "leaves": [
+   403,
+   421
+  ],
+  "what": "Eggs, with raw cucumbers almost Galland's only food during the Greek fast of the Apostles (403); bought at Vrisia (421)."
+ },
+ {
+  "type": "goods",
+  "key": "quinquina",
+  "forms": [
+   "Kinkina"
+  ],
+  "leaves": [
+   430
+  ],
+  "what": "Quinquina [Peruvian bark], one dose of which, got through the Jesuits, stops Galland's quartan fever at the fifth fit (430)."
+ },
+ {
+  "type": "goods",
+  "key": "coffee",
+  "forms": [
+   "Cahué"
+  ],
+  "leaves": [
+   434
+  ],
+  "what": "Coffee, drunk at Metelin in a place where Galland had drunk it six years before with Nointel (434)."
+ }
+]

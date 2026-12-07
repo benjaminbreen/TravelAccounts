@@ -1,0 +1,22 @@
+[
+ {
+  "first": "paroit",
+  "second": "parut",
+  "correct": "parut",
+  "verdict": "second"
+ },
+ {
+  "first": "t",
+  "second": "ent",
+  "correct": "ent",
+  "verdict": "second",
+  "note": "three small letters above the blotted ending, read 'ent' with doubt"
+ },
+ {
+  "first": "battiment",
+  "second": "bastiment",
+  "correct": "bastiment",
+  "verdict": "second",
+  "note": "long s + t"
+ }
+]

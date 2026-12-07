@@ -1,0 +1,48 @@
+[
+ {
+  "first": "",
+  "second": "r",
+  "correct": "M.",
+  "verdict": "first",
+  "note": "M with a point, no superscript r visible"
+ },
+ {
+  "first": "vn ouurage",
+  "second": "un ouvrage",
+  "correct": "un ouvrage",
+  "verdict": "second"
+ },
+ {
+  "first": "prouuer",
+  "second": "prouver",
+  "correct": "prouver",
+  "verdict": "second"
+ },
+ {
+  "first": "trouuent",
+  "second": "trouvent",
+  "correct": "trouvent",
+  "verdict": "second"
+ },
+ {
+  "first": "ou",
+  "second": "",
+  "correct": "et",
+  "verdict": "neither",
+  "note": "the word is et in the later hand's form with a long cross-stroke (as in \"Malte et les autres\" above); not struck"
+ },
+ {
+  "first": "les",
+  "second": "la",
+  "correct": "la",
+  "verdict": "second",
+  "note": "la, followed by two struck words (mer?, terre)"
+ },
+ {
+  "first": "& o",
+  "second": "",
+  "correct": "& o",
+  "verdict": "first",
+  "note": "& above the struck est is not struck; the o of occasion stands outside the stroke"
+ }
+]

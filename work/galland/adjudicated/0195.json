@@ -1,0 +1,37 @@
+[
+ {
+  "first": "",
+  "second": "au dessous",
+  "correct": "au dessous",
+  "verdict": "second",
+  "note": "the strike begins at vn peu a; au dessous stands"
+ },
+ {
+  "first": "penetre jus",
+  "second": "pénétre ius",
+  "correct": "pénétre ius",
+  "verdict": "second",
+  "note": "two acutes; i without descender"
+ },
+ {
+  "first": "",
+  "second": "tant",
+  "correct": "~~tant~~",
+  "verdict": "first",
+  "note": "the strike runs through tant point, leaving pour"
+ },
+ {
+  "first": "parois",
+  "second": "paroit",
+  "correct": "paroit",
+  "verdict": "second",
+  "note": "final letter has a crossbar"
+ },
+ {
+  "first": "embouchures",
+  "second": "emboucheures",
+  "correct": "emboucheures",
+  "verdict": "second",
+  "note": "e before u"
+ }
+]

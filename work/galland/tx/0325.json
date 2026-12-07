@@ -1,0 +1,22 @@
+{
+  "leaf": 325,
+  "kind": "journal",
+  "running_head": "110",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "",
+      "date_iso": null,
+      "place_ms": "",
+      "margin": "",
+      "text": "hymne de Cosmas et dans le com\nmentaire du mesme hymne fait\npour estre recité dans l'office du\nJeudy Saint. les curieux pourront\nse conuaincre de toutes ces choses s'ils\nveulent se donner la peine de consul\nter le manuscrit qui est destiné pour la\nBibliotheque de Mons[ieu]r. Colbert.\nMais puisque le discours m'a\nporté a parler des Grecs latinisés,\nsans doute que vous sçauez que ce\nsont des Grecs ainsi nommés par quel\nques vns de nos Mess[ieu]rs. de la Religion\npretendüe reformée, ^&^ qu'ils croient\nne plus conseruer ni leur anciennes\ncoustumes ni la pureté de leur ~~com~~\n~~m~~ croiance à cause du commerce\nqu'ils ont auec les Latins. Mais\nestant venu dans leur pais et les\naiant ~~suffisamment~~ ^assez^ frequentés sans\nauoir remarqué qu'il y eut de ces",
+      "translation": "hymn of Cosmas, and in the commentary on the same hymn, made to be recited in the office of Maundy Thursday. The curious may convince themselves of all these things, if they will take the trouble to consult the manuscript, which is destined for the library of Monsieur Colbert.\n\nBut since the discussion has led me to speak of the Latinised Greeks, you doubtless know that these are Greeks so named by some of our gentlemen of the so-called Reformed Religion, and that they [the Protestants] believe these Greeks no longer keep either their old customs or the purity of their belief, because of the dealings they have with the Latins. But having come into their country, and having frequented them enough without having noticed that there were any of these",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "'conuaincre' could be read 'connaincre'. Above the comma after 'reformée' is a small inserted sign read as '&'. 'com' at a line end and 'm' at the start of the next are struck (a false start of 'commerce' before 'croiance'). 'suffisamment' struck and 'assez' written above. 'leur anciennes' as written. 'Mess[ieu]rs.' and 'Mons[ieu]r.' have superscript letters.",
+  "summary": "Galland notes that the hymn of Cosmas for Maundy Thursday and its commentary also support transubstantiation, and that the manuscript is destined for Colbert's library. He turns to the 'Latinised Greeks' of the Protestant controversialists, saying he found none in the country itself."
+}

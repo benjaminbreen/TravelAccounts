@@ -1,0 +1,2784 @@
+[
+ {
+  "type": "person",
+  "key": "galland",
+  "forms": [
+   "Galland",
+   "Antoine Galand"
+  ],
+  "leaves": [
+   204,
+   205,
+   209
+  ],
+  "what": "Writer of the letters; signs the second letter (204). The censor's approbation of 1715 calls him a learned and curious traveller (205); a later biographical note gives his birth in Picardy in 1646, his mission for Colbert, his chair of Arabic and the Mille et une nuits (209)."
+ },
+ {
+  "type": "person",
+  "key": "la-chambre",
+  "forms": [
+   "L'Abbé de la chambre"
+  ],
+  "leaves": [
+   216
+  ],
+  "what": "Addressee of the letters; the third letter is headed to him from Constantinople, 1 November 1680 (216)."
+ },
+ {
+  "type": "person",
+  "key": "guilleragues",
+  "forms": [
+   "Guilleragues"
+  ],
+  "leaves": [
+   185,
+   187,
+   190,
+   249
+  ],
+  "what": "French ambassador, carried to Constantinople by the king's ship (185); had not yet had audience of the Grand Seigneur or the Grand Vizier (187); his complaint to the Capitan Pacha led to the bastinado of a Maltese renegade galley captain (190). In a struck passage Magy is said to have come out with him (249)."
+ },
+ {
+  "type": "person",
+  "key": "la-porte",
+  "forms": [
+   "Marquis de la Porte",
+   "de la Porte"
+  ],
+  "leaves": [
+   186,
+   188,
+   189,
+   202
+  ],
+  "what": "Commander of the king's ship that carried Guilleragues; takes on fourteen Turkish slaves at Milo for the king's galleys (185-186, 202); declared at Constantinople that he would perish sooner than give up a slave who took refuge on board, and carries about fifty to France (188-189)."
+ },
+ {
+  "type": "person",
+  "key": "nointel",
+  "forms": [
+   "Nointel"
+  ],
+  "leaves": [
+   186,
+   249
+  ],
+  "what": "Former ambassador, returning to France on the king's ship; Galland goes to greet him at the anchorage between Argentiere and Milo and hears of the curiosities he has acquired (186). A struck passage mentions his debts to Turkish and Jewish creditors, settled by Magy (249)."
+ },
+ {
+  "type": "person",
+  "key": "ciurani",
+  "forms": [
+   "Ciurani"
+  ],
+  "leaves": [
+   187
+  ],
+  "what": "Venetian ambassador brought to Constantinople by Venetian warships, which were in trouble for sheltering slaves (187)."
+ },
+ {
+  "type": "person",
+  "key": "capitan-pacha",
+  "forms": [
+   "Capitan Pacha"
+  ],
+  "leaves": [
+   189,
+   190
+  ],
+  "what": "Ottoman admiral; on Guilleragues's complaint had a Maltese renegade, captain of a galley, given three hundred blows, of which he died (190)."
+ },
+ {
+  "type": "person",
+  "key": "grand-seigneur",
+  "forms": [
+   "Gr[and]. Seigneur",
+   "Grand Seigneur",
+   "G[rand] S[eigneur]",
+   "grand Seigneur",
+   "sa Hautesse"
+  ],
+  "leaves": [
+   187,
+   188,
+   190,
+   203,
+   212,
+   247
+  ],
+  "what": "The Ottoman sultan, not named. Guilleragues has not yet had audience of him (187); his galleys (188, 190, 203); the islands pay him the carach (203); a paper cut-out of his Seraglio (247); his march to the mosque and journey to Adrianople listed in the contents (212)."
+ },
+ {
+  "type": "person",
+  "key": "grand-vizir",
+  "forms": [
+   "Grand vizir",
+   "Grand Visir"
+  ],
+  "leaves": [
+   187,
+   212
+  ],
+  "what": "The Grand Vizier, not named; Guilleragues had seen him only incognito (187). The contents list speaks of his greed (212)."
+ },
+ {
+  "type": "person",
+  "key": "louis-xiv",
+  "forms": [
+   "ordre du Roy",
+   "Galeres du Roy",
+   "du Roi",
+   "sa Majesté",
+   "Sa Majesté"
+  ],
+  "leaves": [
+   185,
+   186,
+   187,
+   188,
+   190,
+   202,
+   231,
+   242
+  ],
+  "what": "The king of France, not named: his ship and galleys (185-188, 202, 231); insolent words about him punished at Constantinople (190); the volume of rare plants published by his magnificence (242)."
+ },
+ {
+  "type": "person",
+  "key": "charles-ii",
+  "forms": [
+   "Roy d'Angleterre"
+  ],
+  "leaves": [
+   228
+  ],
+  "what": "King of England, not named; the English captain had commanded one of his ships in war (228)."
+ },
+ {
+  "type": "person",
+  "key": "charetis",
+  "forms": [
+   "charetis"
+  ],
+  "leaves": [
+   180,
+   181,
+   182,
+   183,
+   184
+  ],
+  "what": "Caloyer who preached the funeral oration at Milo (180-182, not named there); Galland visits him and hears him lament the ignorance of the Greek clergy; he is from Candia and studied at Zante (183-184). The reading of the name is doubtful."
+ },
+ {
+  "type": "person",
+  "key": "guillet",
+  "forms": [
+   "Guillet"
+  ],
+  "leaves": [
+   183,
+   219
+  ],
+  "what": "Georges Guillet, author of Athenes ancienne et nouvelle, written in the name of a supposed brother; Galland alludes to the conversation there with the Damaskinos of Athens (183) and to his quarrel with Spon over Syra (219)."
+ },
+ {
+  "type": "person",
+  "key": "damaskinos",
+  "forms": [
+   "Damaskinos Jeromonachos"
+  ],
+  "leaves": [
+   183
+  ],
+  "what": "Hieromonk of Athens, interlocutor of the 'false brother' in Guillet's book (183)."
+ },
+ {
+  "type": "person",
+  "key": "platon",
+  "forms": [
+   "Platon"
+  ],
+  "leaves": [
+   181
+  ],
+  "what": "Plato, quoted by the Caloyer in his funeral oration among profane authors (181)."
+ },
+ {
+  "type": "person",
+  "key": "matthiole",
+  "forms": [
+   "Matthiole"
+  ],
+  "leaves": [
+   198,
+   199
+  ],
+  "what": "Mattioli, commentator on Dioscorides; Galland corrects him on the anemone (number of petals, month of flowering) and says he had not travelled beyond parts of Germany; he criticises Belon (198-199)."
+ },
+ {
+  "type": "person",
+  "key": "dioscoride",
+  "forms": [
+   "Dioscoride"
+  ],
+  "leaves": [
+   198,
+   199,
+   241
+  ],
+  "what": "Dioscorides, of Anazarbus in Cilicia, who treats the plants of his own country and the Levant (198); his description of the Leontopetalon confirmed (241)."
+ },
+ {
+  "type": "person",
+  "key": "belon",
+  "forms": [
+   "Belon",
+   "Bélon"
+  ],
+  "leaves": [
+   199,
+   211
+  ],
+  "what": "Pierre Belon, whose travel observations Mattioli criticises (199); the contents list announces a refutation of him as a better naturalist than geographer (211)."
+ },
+ {
+  "type": "person",
+  "key": "pline",
+  "forms": [
+   "Pline"
+  ],
+  "leaves": [
+   241,
+   248
+  ],
+  "what": "Pliny, Natural History: his marks of the Leontopetalon (241); the word Pagurus (248)."
+ },
+ {
+  "type": "person",
+  "key": "spon",
+  "forms": [
+   "Spon"
+  ],
+  "leaves": [
+   219,
+   233
+  ],
+  "what": "Jacob Spon: his quarrel with Guillet over Syra (219); Galland sends him copies of the Smyrna inscriptions for his collection (233)."
+ },
+ {
+  "type": "person",
+  "key": "strabon",
+  "forms": [
+   "Strabon"
+  ],
+  "leaves": [
+   211
+  ],
+  "what": "Strabo; an error of his is announced in the contents list (211)."
+ },
+ {
+  "type": "person",
+  "key": "philippe-le-pere",
+  "forms": [
+   "Philippe le Pere"
+  ],
+  "leaves": [
+   200
+  ],
+  "what": "Emperor Philip the elder; large bronze coin struck in Egypt, reverse a woman holding a head of Serapis (200)."
+ },
+ {
+  "type": "person",
+  "key": "numerien",
+  "forms": [
+   "Numerion"
+  ],
+  "leaves": [
+   200,
+   201
+  ],
+  "what": "Emperor Numerian (written Numerion on 200, Numerien across a line break on 201); small Egyptian coin with an eagle and the letters LB (200); another with the word for legion in full (201)."
+ },
+ {
+  "type": "person",
+  "key": "marc-aurele",
+  "forms": [
+   "M[arc]. Aurele"
+  ],
+  "leaves": [
+   232
+  ],
+  "what": "Marcus Aurelius; a letter of his as Caesar to the mystae of Bacchus Briseus, thanking them for congratulations on the birth of a son, on the marble at Smyrna (232)."
+ },
+ {
+  "type": "person",
+  "key": "domitien",
+  "forms": [
+   "Domitien"
+  ],
+  "leaves": [
+   232,
+   233
+  ],
+  "what": "Emperor Domitian; his name deliberately erased in the oldest of the Smyrna inscriptions (232-233)."
+ },
+ {
+  "type": "person",
+  "key": "oenomaus",
+  "forms": [
+   "Oenomaus"
+  ],
+  "leaves": [
+   233
+  ],
+  "what": "Dedicator of a base to Bacchus Briseus at Smyrna, inscribed on two sides (233)."
+ },
+ {
+  "type": "person",
+  "key": "antonin",
+  "forms": [
+   "Antonin"
+  ],
+  "leaves": [
+   239
+  ],
+  "what": "Name in a Greek Christian inscription in the church dug up below the castle at Smyrna: Lord, have mercy on your servant Antonin (239)."
+ },
+ {
+  "type": "person",
+  "key": "saint-basile",
+  "forms": [
+   "Basile"
+  ],
+  "leaves": [
+   240
+  ],
+  "what": "St Basil; his canonical letters in a Greek manuscript of councils bought at Smyrna (240)."
+ },
+ {
+  "type": "person",
+  "key": "pierre-d-alexandrie",
+  "forms": [
+   "De Pierre"
+  ],
+  "leaves": [
+   240
+  ],
+  "what": "Peter, patriarch of Alexandria; canonical letters in the same manuscript (240)."
+ },
+ {
+  "type": "person",
+  "key": "denys-d-alexandrie",
+  "forms": [
+   "Denis"
+  ],
+  "leaves": [
+   240
+  ],
+  "what": "Dionysius, patriarch of Alexandria; canonical letters in the same manuscript (240)."
+ },
+ {
+  "type": "person",
+  "key": "le-duc",
+  "forms": [
+   "Le Duc",
+   "le Duc"
+  ],
+  "leaves": [
+   241,
+   242,
+   243,
+   244,
+   245,
+   246
+  ],
+  "what": "Learned physician at Smyrna, physician to the Dutch merchants (struck text calls him of Normandy); shows Galland the Leontopetalon and other plants (241-243), tells of his plague cures (244) and of the ladies who swallow quicksilver (244-245); introduces him to the Dutch consul (245-246)."
+ },
+ {
+  "type": "person",
+  "key": "vandam",
+  "forms": [
+   "Vandam",
+   "Consul d'Hollande"
+  ],
+  "leaves": [
+   246,
+   247,
+   248
+  ],
+  "what": "Dutch consul at Smyrna; shows a cabinet of shells from the gulf, dried hermit crabs and sea spiders, and a paper cut-out of the Seraglio (246-248)."
+ },
+ {
+  "type": "person",
+  "key": "bourgeon",
+  "forms": [
+   "Bourgeon"
+  ],
+  "leaves": [
+   210,
+   247
+  ],
+  "what": "Maker of paper cut-outs admired at Paris, to which the Dutch consul's cut-out is compared (247; contents 210). The name is an insertion over a struck word."
+ },
+ {
+  "type": "person",
+  "key": "magy",
+  "forms": [
+   "Magy"
+  ],
+  "leaves": [
+   249
+  ],
+  "what": "Director and shareholder of the Levant Company, who maintains Galland on this journey; came with Guilleragues, sent by Colbert to pay Nointel's debts; approved the trip to Chio. The whole passage is struck (249)."
+ },
+ {
+  "type": "person",
+  "key": "colbert",
+  "forms": [
+   "Colbert"
+  ],
+  "leaves": [
+   209,
+   249
+  ],
+  "what": "Minister; sent Magy to settle Nointel's debts (249, struck); said in the later note to have sent Galland to the East (209)."
+ },
+ {
+  "type": "person",
+  "key": "moreau-de-mautour",
+  "forms": [
+   "Moreau de Mautour"
+  ],
+  "leaves": [
+   204,
+   205
+  ],
+  "what": "Censor; signs 'Lû & examiné' at the end of the second letter (204) and the approbation of 5 June 1715 for printing (205)."
+ },
+ {
+  "type": "person",
+  "key": "chancelier",
+  "forms": [
+   "le Chancelier"
+  ],
+  "leaves": [
+   205
+  ],
+  "what": "The Chancellor of France in 1715, not named, by whose order the manuscripts were examined (205)."
+ },
+ {
+  "type": "person",
+  "key": "ladvocat",
+  "forms": [
+   "Ladvocat"
+  ],
+  "leaves": [
+   209
+  ],
+  "what": "Author of the Dictionnaire historique, whose supplement attributes the fables of Pilpai to Galland (209, later note)."
+ },
+ {
+  "type": "person",
+  "key": "pilpai",
+  "forms": [
+   "Pilpai"
+  ],
+  "leaves": [
+   209
+  ],
+  "what": "Pilpay, named for the fables (1714, 2 vols) attributed to Galland (209, later note)."
+ },
+ {
+  "type": "person",
+  "key": "benier",
+  "forms": [
+   "Bénier"
+  ],
+  "leaves": [
+   212
+  ],
+  "what": "Jesuit father whose observations on the channel of the Black Sea are listed in the contents (212). Spelling Bénier or Besnier."
+ },
+ {
+  "type": "person",
+  "key": "academie-des-sciences",
+  "forms": [
+   "de l'Academie"
+  ],
+  "leaves": [
+   242
+  ],
+  "what": "The Académie des Sciences, cited for the first volume of rare plants published under the king, where the Leontopetalon is engraved (242)."
+ },
+ {
+  "type": "person",
+  "key": "jesus-christ",
+  "forms": [
+   "Jesus Christ",
+   "Jesus christ"
+  ],
+  "leaves": [
+   180,
+   259
+  ],
+  "what": "In the funeral oration (180) and in the talk with the Papas about the Lord's Prayer (259)."
+ },
+ {
+  "type": "ship",
+  "key": "vaisseau-du-roi",
+  "forms": [
+   "Le vaisseau du Roy",
+   "le vaisseau du Roy"
+  ],
+  "leaves": [
+   185,
+   186,
+   187,
+   188,
+   189,
+   231
+  ],
+  "what": "The king's ship, not named, commanded by the Marquis de la Porte; returning from Constantinople with Nointel it anchors between Argentiere and Milo for half a day and embarks fourteen Turkish slaves (185-186); escorts a flute with 300 bales of silk, a ship and a bark from Smyrna (187); carries off about fifty escaped slaves (188-189); escorts the ship carrying the Apollo statue (231)."
+ },
+ {
+  "type": "ship",
+  "key": "flute",
+  "forms": [
+   "la flute",
+   "la Flute"
+  ],
+  "leaves": [
+   186,
+   187
+  ],
+  "what": "Flute, not named, under the king's ship's escort, laden with 300 bales of silk; its captain lands Galland on the Argentiere side (186-187)."
+ },
+ {
+  "type": "ship",
+  "key": "english-merchantman",
+  "forms": [
+   "vaisseau Anglois",
+   "seau marchand Anglois"
+  ],
+  "leaves": [
+   204,
+   216,
+   217,
+   218,
+   219,
+   220,
+   221,
+   222,
+   223,
+   224,
+   225,
+   226,
+   227,
+   228
+  ],
+  "what": "English merchant ship, not named, bound from Venice to Smyrna, pierced for 45 guns but carrying 24 and twenty men; puts in at Milo (204, where the word vaisseau is divided at the line end), takes Galland for six sequins (216-218), is stopped off Chio by a Turkish galley and a Tunis corsair, whose soldiers plunder it (221-228)."
+ },
+ {
+  "type": "ship",
+  "key": "tartane",
+  "forms": [
+   "Tartane",
+   "tartane"
+  ],
+  "leaves": [
+   176,
+   218,
+   229
+  ],
+  "what": "The tartane, not named, that brought Galland from Canea to Milo (176 struck, 229); three English sailors desert to go privateering in it (218)."
+ },
+ {
+  "type": "ship",
+  "key": "pinco-anglois",
+  "forms": [
+   "Pinco"
+  ],
+  "leaves": [
+   229,
+   230
+  ],
+  "what": "English pink laden with oil, on which Galland nearly sailed for Smyrna; found waterlogged near Siphanto, two sailors saved from the top (229-230)."
+ },
+ {
+  "type": "ship",
+  "key": "tunis-corsair",
+  "forms": [
+   "vaisseau de Tunis",
+   "vaisseau Corsaire"
+  ],
+  "leaves": [
+   220,
+   221,
+   222,
+   223,
+   224,
+   225,
+   226,
+   227,
+   228
+  ],
+  "what": "Corsair ship of Tunis, not named, one of two that chase the English ship; comes out of Chio towed by a galley, and its men question the pilot and plunder the ship while Galland hides in a chest (220-228)."
+ },
+ {
+  "type": "place",
+  "key": "milos",
+  "forms": [
+   "Milo"
+  ],
+  "leaves": [
+   177,
+   185,
+   186,
+   187,
+   193,
+   197,
+   202,
+   216,
+   217,
+   218,
+   229,
+   230,
+   238
+  ],
+  "what": "Island where the second letter is written: carnival and a funeral (177-183), earthquake (191-193), the hot sulphurous ground (194-197), plants (197-200), corsairs' market (203). Galland leaves on 21 March 1680 (218). Wreckage of oil skins on its shores (230)."
+ },
+ {
+  "type": "place",
+  "key": "chapelle-saint-nicolas",
+  "forms": [
+   "Nicolas"
+  ],
+  "leaves": [
+   175,
+   176
+  ],
+  "what": "Chapel of St Nicolas at the anchorage where bad weather held Galland seven or eight days before reaching Milo; a Papas says mass there for a quarter écu (175-176). The island is named on an earlier leaf."
+ },
+ {
+  "type": "place",
+  "key": "canea",
+  "forms": [
+   "Canée"
+  ],
+  "leaves": [
+   177,
+   187,
+   218,
+   229
+  ],
+  "what": "Canea in Crete, where Galland embarked on the tartane for Milo (177, 218, 229); slaves given back there (187)."
+ },
+ {
+  "type": "place",
+  "key": "thessalonica",
+  "forms": [
+   "Thessalonique"
+  ],
+  "leaves": [
+   177
+  ],
+  "what": "Relatives of the late consul of Thessalonica lodge Galland at Milo (177)."
+ },
+ {
+  "type": "place",
+  "key": "paris",
+  "forms": [
+   "Paris"
+  ],
+  "leaves": [
+   177,
+   247,
+   259
+  ],
+  "what": "Compared for its balls (177), Bourgeon's cut-outs (247), olives eaten there (259)."
+ },
+ {
+  "type": "place",
+  "key": "candia",
+  "forms": [
+   "Candie"
+  ],
+  "leaves": [
+   184,
+   257
+  ],
+  "what": "Crete: the Caloyer preacher is from there (184), and the learned Papas in the caique; the Greeks there are more studious (257)."
+ },
+ {
+  "type": "place",
+  "key": "zante",
+  "forms": [
+   "Zante"
+  ],
+  "leaves": [
+   184
+  ],
+  "what": "Where the Caloyer studied; some application to letters remains among the Greeks there (184)."
+ },
+ {
+  "type": "place",
+  "key": "constantinople",
+  "forms": [
+   "Constantinople"
+  ],
+  "leaves": [
+   185,
+   187,
+   188,
+   189,
+   190,
+   194,
+   210,
+   212,
+   216,
+   249
+  ],
+  "what": "Guilleragues carried there (185); news of slaves, fires and the bastinado (187-190); the third letter is dated there 1 November 1680 (216); contents entries (210, 212)."
+ },
+ {
+  "type": "place",
+  "key": "kimolos",
+  "forms": [
+   "Argentiere"
+  ],
+  "leaves": [
+   185,
+   186,
+   202
+  ],
+  "what": "L'Argentiere; the king's ship anchors between it and Milo, and Galland is landed on its side (185-186); a privateer lies at the same anchorage (202)."
+ },
+ {
+  "type": "place",
+  "key": "smyrna",
+  "forms": [
+   "Smyrne"
+  ],
+  "leaves": [
+   187,
+   194,
+   204,
+   210,
+   214,
+   217,
+   218,
+   223,
+   227,
+   229,
+   238,
+   244,
+   245,
+   246,
+   247,
+   249,
+   250,
+   251,
+   252,
+   254
+  ],
+  "what": "Silk taken on there (187); Galland seeks a passage (194, 204, 217), arrives 26 March 1680 (229); statues, inscriptions and an ancient painting (231-237); earthquakes (238); church dug up (239); manuscripts, plants, plague, the Dutch consul's cabinet (240-248); leaves for Chio 29 April (250)."
+ },
+ {
+  "type": "place",
+  "key": "gulf-of-smyrna",
+  "forms": [
+   "Golfe de Smyrne",
+   "golfe de Smyrne"
+  ],
+  "leaves": [
+   218,
+   247,
+   251,
+   252
+  ],
+  "what": "Entrance at Cape Carabouroun (218); its shells (247); the imbat blows into it (251); irregular rise and fall of the water (252)."
+ },
+ {
+  "type": "place",
+  "key": "venice",
+  "forms": [
+   "Venise"
+  ],
+  "leaves": [
+   187,
+   218,
+   226
+  ],
+  "what": "Venetian warships at Constantinople (187); the English ship comes from Venice (218, 226)."
+ },
+ {
+  "type": "place",
+  "key": "france",
+  "forms": [
+   "France",
+   "france"
+  ],
+  "leaves": [
+   188,
+   210,
+   217,
+   224,
+   231,
+   242,
+   258
+  ],
+  "what": "Slaves carried there (188); money of (217); at peace with Tunis (224); statue sent there (231); plant not common there (242); parish preaching (258)."
+ },
+ {
+  "type": "place",
+  "key": "bosphorus",
+  "forms": [
+   "Canal de la Mer Noire",
+   "Canal de la Mer noire"
+  ],
+  "leaves": [
+   189,
+   212
+  ],
+  "what": "Channel of the Black Sea, where Turks entertain the French officers (189); Father Bénier's observations on it (212)."
+ },
+ {
+  "type": "place",
+  "key": "phanar",
+  "forms": [
+   "Phanari",
+   "Fanal"
+  ],
+  "leaves": [
+   189
+  ],
+  "what": "Greek quarter of Constantinople where fire consumed more than 800 houses (189)."
+ },
+ {
+  "type": "place",
+  "key": "archipelago",
+  "forms": [
+   "Archipel"
+  ],
+  "leaves": [
+   193
+  ],
+  "what": "Galland thinks most of its islands owe their origin to earthquakes (193)."
+ },
+ {
+  "type": "place",
+  "key": "germany",
+  "forms": [
+   "Allemagne"
+  ],
+  "leaves": [
+   198
+  ],
+  "what": "Mattioli had travelled no further than parts of it (198)."
+ },
+ {
+  "type": "place",
+  "key": "anazarbus",
+  "forms": [
+   "Anazarbe"
+  ],
+  "leaves": [
+   198
+  ],
+  "what": "City of Cilicia, home of Dioscorides (198)."
+ },
+ {
+  "type": "place",
+  "key": "cilicia",
+  "forms": [
+   "Cilicie"
+  ],
+  "leaves": [
+   198
+  ],
+  "what": "(198) Country of Anazarbus."
+ },
+ {
+  "type": "place",
+  "key": "syria",
+  "forms": [
+   "Syrie"
+  ],
+  "leaves": [
+   198
+  ],
+  "what": "Among the countries whose plants Dioscorides describes (198)."
+ },
+ {
+  "type": "place",
+  "key": "egypt",
+  "forms": [
+   "Egypte"
+  ],
+  "leaves": [
+   198,
+   200,
+   201
+  ],
+  "what": "Plants of (198); coins of Philip and Numerian struck there (200-201)."
+ },
+ {
+  "type": "place",
+  "key": "lycia",
+  "forms": [
+   "Lycie"
+  ],
+  "leaves": [
+   198
+  ],
+  "what": "Among the countries whose plants Dioscorides describes (198)."
+ },
+ {
+  "type": "place",
+  "key": "pamphylia",
+  "forms": [
+   "Pamphilie"
+  ],
+  "leaves": [
+   198
+  ],
+  "what": "Among the countries whose plants Dioscorides describes (198)."
+ },
+ {
+  "type": "place",
+  "key": "cappadocia",
+  "forms": [
+   "Cappadoce"
+  ],
+  "leaves": [
+   198
+  ],
+  "what": "Among the countries whose plants Dioscorides describes (198)."
+ },
+ {
+  "type": "place",
+  "key": "greece",
+  "forms": [
+   "Grece"
+  ],
+  "leaves": [
+   198,
+   257
+  ],
+  "what": "Plants of (198); places Galland has frequented there (257)."
+ },
+ {
+  "type": "place",
+  "key": "levant",
+  "forms": [
+   "Leuant"
+  ],
+  "leaves": [
+   199,
+   205,
+   217,
+   249
+  ],
+  "what": "A commentator on Dioscorides should have travelled there (199); passage from Marseille (217); the Levant Company (249, struck); title of the work (205)."
+ },
+ {
+  "type": "place",
+  "key": "alexandria",
+  "forms": [
+   "Alexandrie"
+  ],
+  "leaves": [
+   201,
+   240
+  ],
+  "what": "Legions in garrison there (201); its patriarchs Peter and Dionysius (240)."
+ },
+ {
+  "type": "place",
+  "key": "antiparos",
+  "forms": [
+   "Antiparos"
+  ],
+  "leaves": [
+   201
+  ],
+  "what": "A Papas of the island gave the privateer captain an agate cameo (201)."
+ },
+ {
+  "type": "place",
+  "key": "rhodes",
+  "forms": [
+   "Rhodes"
+  ],
+  "leaves": [
+   202
+  ],
+  "what": "Its ancient coins show the head of the Sun or Apollo, like the cameo (202)."
+ },
+ {
+  "type": "place",
+  "key": "tinos",
+  "forms": [
+   "de Tino"
+  ],
+  "leaves": [
+   202,
+   219
+  ],
+  "what": "The only island not subject to the Grand Seigneur (202); the ship passes at night between Tino and Mycono (219)."
+ },
+ {
+  "type": "place",
+  "key": "mykonos",
+  "forms": [
+   "Mycono"
+  ],
+  "leaves": [
+   219
+  ],
+  "what": "Strait between Tino and Mycono passed at night (219)."
+ },
+ {
+  "type": "place",
+  "key": "syros",
+  "forms": [
+   "Syra",
+   "Syros"
+  ],
+  "leaves": [
+   219
+  ],
+  "what": "Island near which the ship lies in the evening; subject of the quarrel between Guillet and Spon; inhabitants nearly all Latins, with a bishop and two or three French Capuchins (219)."
+ },
+ {
+  "type": "place",
+  "key": "kea",
+  "forms": [
+   "Zia"
+  ],
+  "leaves": [
+   218
+  ],
+  "what": "Island where the English ship had put in before Milo (218)."
+ },
+ {
+  "type": "place",
+  "key": "cape-karaburun",
+  "forms": [
+   "Cap Carabouroun",
+   "Cap Cara bouroun"
+  ],
+  "leaves": [
+   218,
+   252,
+   253,
+   254,
+   255
+  ],
+  "what": "Cape at the entrance of the gulf of Smyrna (218); the caique reaches it, lands a Turk, and rows along it; villages of unruly Turks who drink wine; springs, raisins and honey (252-255)."
+ },
+ {
+  "type": "place",
+  "key": "marseille",
+  "forms": [
+   "Marseille"
+  ],
+  "leaves": [
+   217,
+   229,
+   231
+  ],
+  "what": "Passage money from there (217); a Marseille merchant captain reports the wreck of the pink (229); a ship carrying the Apollo statue sails for it (231)."
+ },
+ {
+  "type": "place",
+  "key": "venetico",
+  "forms": [
+   "Venetico"
+  ],
+  "leaves": [
+   219,
+   220
+  ],
+  "what": "Rock at the southern point of Chio (219-220)."
+ },
+ {
+  "type": "place",
+  "key": "chios",
+  "forms": [
+   "Chio"
+  ],
+  "leaves": [
+   210,
+   220,
+   221,
+   226,
+   228,
+   249,
+   250,
+   255,
+   257,
+   260
+  ],
+  "what": "Southern point and channel (220); before the town a galley and a corsair come out to the English ship (221-228); Galland goes there by caique for Neamoni (249-256); wine cheap there (260); contents entries (210, 214)."
+ },
+ {
+  "type": "place",
+  "key": "asia-minor",
+  "forms": [
+   "Asie"
+  ],
+  "leaves": [
+   220,
+   221
+  ],
+  "what": "The mainland forming the channel of Chio, the ancient Ionia (220-221)."
+ },
+ {
+  "type": "place",
+  "key": "ionia",
+  "forms": [
+   "Ionie"
+  ],
+  "leaves": [
+   220
+  ],
+  "what": "Ancient name of the mainland opposite Chio (220)."
+ },
+ {
+  "type": "place",
+  "key": "algiers",
+  "forms": [
+   "Alger"
+  ],
+  "leaves": [
+   224
+  ],
+  "what": "Its corsairs are at war with the English (224)."
+ },
+ {
+  "type": "place",
+  "key": "tunis",
+  "forms": [
+   "Tunis"
+  ],
+  "leaves": [
+   224,
+   225,
+   226,
+   227,
+   228
+  ],
+  "what": "The corsair ship is of Tunis, with which France and England are at peace (224-228)."
+ },
+ {
+  "type": "place",
+  "key": "tripoli",
+  "forms": [
+   "Tripoli"
+  ],
+  "leaves": [
+   224,
+   225
+  ],
+  "what": "Corsairs of Tripoli, with which France is not at peace (224-225)."
+ },
+ {
+  "type": "place",
+  "key": "england",
+  "forms": [
+   "Angleterre"
+  ],
+  "leaves": [
+   228
+  ],
+  "what": "(228) In 'Roy d'Angleterre'."
+ },
+ {
+  "type": "place",
+  "key": "sifnos",
+  "forms": [
+   "Siphanto"
+  ],
+  "leaves": [
+   229,
+   230
+  ],
+  "what": "Island near Milo off which the English pink was found waterlogged (229-230)."
+ },
+ {
+  "type": "place",
+  "key": "versailles",
+  "forms": [
+   "Versailles"
+  ],
+  "leaves": [
+   231
+  ],
+  "what": "Later marginal note: the Apollo statue is now in the gallery there (231)."
+ },
+ {
+  "type": "place",
+  "key": "stadium-smyrna",
+  "forms": [
+   "Stadium"
+  ],
+  "leaves": [
+   233
+  ],
+  "what": "At Smyrna; the statues and inscriptions were found in a vineyard a little below it, where Galland sees the ancient painting (233)."
+ },
+ {
+  "type": "place",
+  "key": "florence",
+  "forms": [
+   "Concile de Florence"
+  ],
+  "leaves": [
+   241
+  ],
+  "what": "Council at which the Greeks agreed to the procession of the Holy Spirit through the Son (241)."
+ },
+ {
+  "type": "place",
+  "key": "jardin-du-roi",
+  "forms": [
+   "Jardin du Roy"
+  ],
+  "leaves": [
+   242
+  ],
+  "what": "At Paris; Galland does not remember seeing the Leontopetalon there (242)."
+ },
+ {
+  "type": "place",
+  "key": "holland",
+  "forms": [
+   "Hollande"
+  ],
+  "leaves": [
+   247
+  ],
+  "what": "(247) In 'Consul d'Hollande'."
+ },
+ {
+  "type": "place",
+  "key": "nea-moni",
+  "forms": [
+   "Neamoni",
+   "neamoni"
+  ],
+  "leaves": [
+   214,
+   249
+  ],
+  "what": "Famous monastery on Chio, which Galland sets out to visit for Greek manuscripts (249); in the later list of pages (214)."
+ },
+ {
+  "type": "place",
+  "key": "phocaea",
+  "forms": [
+   "Foggia",
+   "Fogliari",
+   "Phocæa"
+  ],
+  "leaves": [
+   211,
+   214,
+   251
+  ],
+  "what": "Foggia; the caique lands six or seven miles below it (251). Contents: Foggia or Fogliari, the ancient Phocaea (211, 214)."
+ },
+ {
+  "type": "place",
+  "key": "saip",
+  "forms": [
+   "Saip"
+  ],
+  "leaves": [
+   255
+  ],
+  "what": "Village nearest the sea at Cape Carabouroun, with mills and an anchorage (255)."
+ },
+ {
+  "type": "place",
+  "key": "mont-saint-elie",
+  "forms": [
+   "mont S[ain]t. Elie"
+  ],
+  "leaves": [
+   255
+  ],
+  "what": "Mountain on the east coast of Chio below which the caique makes the land (255)."
+ },
+ {
+  "type": "place",
+  "key": "oinousses",
+  "forms": [
+   "agnousès",
+   "Spalmador"
+  ],
+  "leaves": [
+   255,
+   256
+  ],
+  "what": "Islands across the channel of Chio, called agnousès by the Greeks (reading doubtful) and Spalmador on the charts; passages on either side (255-256)."
+ },
+ {
+  "type": "place",
+  "key": "port-dauphin",
+  "forms": [
+   "port Dauphin",
+   "Delphini-"
+  ],
+  "leaves": [
+   256
+  ],
+  "what": "Harbour on Chio, anciently Delphinium (the Latin name is divided at the line end), where the caique is becalmed (256)."
+ },
+ {
+  "type": "place",
+  "key": "seraglio",
+  "forms": [
+   "Serrail"
+  ],
+  "leaves": [
+   212,
+   247
+  ],
+  "what": "The Grand Seigneur's palace, shown in the Dutch consul's paper cut-out (247); its intrigues in the contents (212)."
+ },
+ {
+  "type": "place",
+  "key": "picardy",
+  "forms": [
+   "Picardie"
+  ],
+  "leaves": [
+   209
+  ],
+  "what": "Galland's birthplace in the later note (209)."
+ },
+ {
+  "type": "place",
+  "key": "caen",
+  "forms": [
+   "Caen"
+  ],
+  "leaves": [
+   209
+  ],
+  "what": "Place of the 1786 edition of the Dictionnaire historique (209)."
+ },
+ {
+  "type": "place",
+  "key": "mytilene",
+  "forms": [
+   "Mételin",
+   "Metelin",
+   "metelin"
+  ],
+  "leaves": [
+   211,
+   214
+  ],
+  "what": "Named only in the later contents lists (211, 214)."
+ },
+ {
+  "type": "place",
+  "key": "cyprus",
+  "forms": [
+   "Chypre"
+  ],
+  "leaves": [
+   211
+  ],
+  "what": "Contents: transparent pebbles like the diamonds of Cyprus (211)."
+ },
+ {
+  "type": "place",
+  "key": "mount-ida",
+  "forms": [
+   "mont Ida"
+  ],
+  "leaves": [
+   211
+  ],
+  "what": "Contents list (211)."
+ },
+ {
+  "type": "place",
+  "key": "molyno",
+  "forms": [
+   "Molyno"
+  ],
+  "leaves": [
+   211
+  ],
+  "what": "Village on a mountain, contents list (211)."
+ },
+ {
+  "type": "place",
+  "key": "tenedos",
+  "forms": [
+   "Tenedos"
+  ],
+  "leaves": [
+   211,
+   214
+  ],
+  "what": "Contents: its excellent muscat wine and an ancient medal (211); list of pages (214, reading doubtful)."
+ },
+ {
+  "type": "place",
+  "key": "gallipoli",
+  "forms": [
+   "Gallipoli"
+  ],
+  "leaves": [
+   211,
+   214
+  ],
+  "what": "Contents lists (211, 214)."
+ },
+ {
+  "type": "place",
+  "key": "camarais",
+  "forms": [
+   "Camarais"
+  ],
+  "leaves": [
+   211
+  ],
+  "what": "Contents: some inscriptions there (211)."
+ },
+ {
+  "type": "place",
+  "key": "rodosto",
+  "forms": [
+   "Rodostone"
+  ],
+  "leaves": [
+   211
+  ],
+  "what": "Contents list (211)."
+ },
+ {
+  "type": "place",
+  "key": "adrianople",
+  "forms": [
+   "Andrinople"
+  ],
+  "leaves": [
+   212
+  ],
+  "what": "Contents: the Grand Seigneur's journey there (212)."
+ },
+ {
+  "type": "place",
+  "key": "corinth",
+  "forms": [
+   "Corinthe"
+  ],
+  "leaves": [
+   206
+  ],
+  "what": "(206) In 'Raisin de Corinthe'."
+ },
+ {
+  "type": "place",
+  "key": "sainte-cyriaque",
+  "forms": [
+   "Sainte Cyriaque",
+   "Santa Kiriaki"
+  ],
+  "leaves": [
+   194,
+   195
+  ],
+  "what": "Chapel on the south side of Milo, called Agia or Santa Kiriaki, which gives its name to the anchorage below; the hot ground is near it (194-195)."
+ },
+ {
+  "type": "people",
+  "key": "grecs",
+  "forms": [
+   "Grecs"
+  ],
+  "leaves": [
+   177,
+   181,
+   182,
+   183,
+   184,
+   185,
+   189,
+   199,
+   203,
+   210,
+   240,
+   241,
+   248,
+   249,
+   250,
+   255,
+   257,
+   260
+  ],
+  "what": "Greeks: their dances and funeral at Milo (177-183), carnival and Lent (182, 184-185, 199), ignorance of clergy and people (184, 257-259), tolerance of corsairs (203), names for plants and crabs (199-200, 248), sailors need no wine (260)."
+ },
+ {
+  "type": "people",
+  "key": "turcs",
+  "forms": [
+   "Turcs",
+   "Turc"
+  ],
+  "leaves": [
+   185,
+   187,
+   188,
+   189,
+   202,
+   204,
+   210,
+   211,
+   239,
+   242,
+   249,
+   250,
+   253,
+   254,
+   259
+  ],
+  "what": "Turks: fourteen Turkish slaves (185, 202); they ill-treat those who yield and caress those who resist (189); a Turk directs the diggers at Smyrna (239) and one sells roots (242); the wine-drinking Turks of Carabouroun (253-254); passengers (250, 259)."
+ },
+ {
+  "type": "people",
+  "key": "venitiens",
+  "forms": [
+   "Venitiens",
+   "Venitien"
+  ],
+  "leaves": [
+   187,
+   189,
+   217,
+   226
+  ],
+  "what": "Venetians: persecuted at Constantinople for sheltering slaves (187-189); a Venetian passenger disguised as a sailor (226)."
+ },
+ {
+  "type": "people",
+  "key": "francais",
+  "forms": [
+   "François"
+  ],
+  "leaves": [
+   186,
+   190,
+   203,
+   219,
+   226,
+   227
+  ],
+  "what": "French: consul and merchants at Milo (186, 203), Capuchins at Syra (219), three French passengers hide from the Tunis corsair (226-227)."
+ },
+ {
+  "type": "people",
+  "key": "anglais",
+  "forms": [
+   "Anglois"
+  ],
+  "leaves": [
+   204,
+   216,
+   217,
+   224,
+   228,
+   229
+  ],
+  "what": "English: more expensive for passage (217); at war with Algiers, at peace with Tunis and Tripoli (224, 228)."
+ },
+ {
+  "type": "people",
+  "key": "hollandais",
+  "forms": [
+   "Hollandois"
+  ],
+  "leaves": [
+   231,
+   245
+  ],
+  "what": "Dutch merchants of Smyrna: one owns the statues and inscriptions (231); Le Duc is their physician (245)."
+ },
+ {
+  "type": "people",
+  "key": "latins",
+  "forms": [
+   "Latins",
+   "Latin de Chio",
+   "latin de Chio"
+  ],
+  "leaves": [
+   219,
+   240,
+   250,
+   257,
+   260
+  ],
+  "what": "Latins (Roman Catholics): nearly all the people of Syra (219); the Greek tract 'on the Franks or Latins' (240); a Latin of Chio travels in the caique (250, 257, 260)."
+ },
+ {
+  "type": "people",
+  "key": "francs",
+  "forms": [
+   "Francs"
+  ],
+  "leaves": [
+   240,
+   250
+  ],
+  "what": "Franks: in the title of a Greek tract (240); among the caique's passengers (250)."
+ },
+ {
+  "type": "people",
+  "key": "albanais",
+  "forms": [
+   "Albanois"
+  ],
+  "leaves": [
+   250
+  ],
+  "what": "Among the passengers in the caique (250)."
+ },
+ {
+  "type": "people",
+  "key": "juifs",
+  "forms": [
+   "Juifs"
+  ],
+  "leaves": [
+   249
+  ],
+  "what": "Jewish creditors of Nointel (249, struck)."
+ },
+ {
+  "type": "people",
+  "key": "maronites",
+  "forms": [
+   "Maronite"
+  ],
+  "leaves": [
+   226
+  ],
+  "what": "A Maronite passenger threatened with the stick by the Tunis captain (226)."
+ },
+ {
+  "type": "people",
+  "key": "capucins",
+  "forms": [
+   "Capucins"
+  ],
+  "leaves": [
+   191,
+   219,
+   256
+  ],
+  "what": "Capuchins: ring the alarm at Milo in the earthquake (191); two or three French ones at Syra (219); their convent at Chio where Galland means to lodge (256, divided at line end)."
+ },
+ {
+  "type": "people",
+  "key": "corsaires",
+  "forms": [
+   "Corsaires",
+   "Armateurs chrestiens",
+   "Armateur chrestien"
+  ],
+  "leaves": [
+   203,
+   220,
+   221,
+   224,
+   225,
+   228,
+   254
+  ],
+  "what": "Christian privateers use the undefended islands in winter, sell prizes and slaves to French merchants at Milo, and are tolerated by Greeks and Turks (203-204); they do not land at Carabouroun (254). Also the Barbary corsairs of Algiers, Tunis and Tripoli (220, 224-228)."
+ },
+ {
+  "type": "word",
+  "key": "papas",
+  "forms": [
+   "Papas"
+  ],
+  "leaves": [
+   175,
+   176,
+   178,
+   180,
+   184,
+   191,
+   201,
+   202,
+   250,
+   257,
+   258,
+   259,
+   260
+  ],
+  "what": "Greek priest. One says mass at St Nicolas (175-176); at the funeral (178, 180); ignorant ones (184); one of Antiparos (201-202); a learned one from Candia in the caique (250, 257-260)."
+ },
+ {
+  "type": "word",
+  "key": "caloier",
+  "forms": [
+   "Caloier",
+   "Caloiers",
+   "Caloyers",
+   "Caloyeres"
+  ],
+  "leaves": [
+   178,
+   180,
+   183,
+   211
+  ],
+  "what": "Greek monk; they walk in the funeral in coloured stoles and one preaches (178, 180, 183). Caloyers and Caloyeres of Mytilene in the contents (211)."
+ },
+ {
+  "type": "word",
+  "key": "sambogna",
+  "forms": [
+   "Sambogna",
+   "chambogna",
+   "Sampogna"
+  ],
+  "leaves": [
+   177
+  ],
+  "what": "The bagpipe to which the Greeks of Milo dance, called Sambogna and chambogna by corruption of the Italian Sampogna (177)."
+ },
+ {
+  "type": "word",
+  "key": "lyre",
+  "forms": [
+   "lyre"
+  ],
+  "leaves": [
+   177
+  ],
+  "what": "A kind of six-stringed mandore that the Greeks call a lyre and others a lute, used when bagpipe and drum are wanting (177)."
+ },
+ {
+  "type": "word",
+  "key": "pouttanes",
+  "forms": [
+   "poutta"
+  ],
+  "leaves": [
+   181
+  ],
+  "what": "Vulgar Greek word for loose women used by the preacher, written pouttanès across a line break with a doubtful letter (181)."
+ },
+ {
+  "type": "word",
+  "key": "amorozes",
+  "forms": [
+   "amorozés"
+  ],
+  "leaves": [
+   181
+  ],
+  "what": "Vulgar word used by the preacher with pouttanès, for loose women or lovers (181)."
+ },
+ {
+  "type": "word",
+  "key": "pornai",
+  "forms": [
+   "πόρναι",
+   "πόρνος",
+   "πορνία"
+  ],
+  "leaves": [
+   182
+  ],
+  "what": "Literary Greek words for harlots, fornicator and fornication, used by the preacher to the men and not understood by the women (182)."
+ },
+ {
+  "type": "word",
+  "key": "o-theos-synchorese",
+  "forms": [
+   "ὁ θεὸς συγχωρέση"
+  ],
+  "leaves": [
+   182
+  ],
+  "what": "Wish said for the soul on kissing the body: 'that God have mercy on her' (182)."
+ },
+ {
+  "type": "word",
+  "key": "agia",
+  "forms": [
+   "Agia"
+  ],
+  "leaves": [
+   194
+  ],
+  "what": "Greek for 'saint' in the islanders' name of the chapel, Agia or Santa Kiriaki (194)."
+ },
+ {
+  "type": "word",
+  "key": "caraches",
+  "forms": [
+   "raches et autres"
+  ],
+  "leaves": [
+   203
+  ],
+  "what": "The carach, the tribute the islands pay the Grand Seigneur; written Ca=raches across a line break (203)."
+ },
+ {
+  "type": "word",
+  "key": "chorton",
+  "forms": [
+   "χορτὸν"
+  ],
+  "leaves": [
+   199
+  ],
+  "what": "Name the Greeks give wild rocket, common to all kinds of herbs (199). Reading doubtful."
+ },
+ {
+  "type": "word",
+  "key": "lagochorton",
+  "forms": [
+   "αγοχόρτον"
+  ],
+  "leaves": [
+   199
+  ],
+  "what": "λαγοχόρτον (first letter doubtful): an acid herb with leaves like fennel, gathered in Lent (199)."
+ },
+ {
+  "type": "word",
+  "key": "ascolymbros",
+  "forms": [
+   "Ascolymbros"
+  ],
+  "leaves": [
+   200
+  ],
+  "what": "Greek name of the thistles eaten in Lent (200)."
+ },
+ {
+  "type": "word",
+  "key": "asparagi",
+  "forms": [
+   "Asparagi"
+  ],
+  "leaves": [
+   200
+  ],
+  "what": "Name given at Milo to wild asparagus, the cultivated kind being unknown (200)."
+ },
+ {
+  "type": "word",
+  "key": "legeon",
+  "forms": [
+   "λεγεων"
+  ],
+  "leaves": [
+   201
+  ],
+  "what": "Greek for legion, read in full on a coin of Numerian; Galland first took the L on Egyptian coins for this (201)."
+ },
+ {
+  "type": "word",
+  "key": "lb",
+  "forms": [
+   "LB:"
+  ],
+  "leaves": [
+   200
+  ],
+  "what": "Letters on the coin of Numerian; first explained as the twelfth legion, corrected to the second year of the reign (200)."
+ },
+ {
+  "type": "word",
+  "key": "beg",
+  "forms": [
+   "Beg"
+  ],
+  "leaves": [
+   223,
+   224
+  ],
+  "what": "Turkish title of the commander of the galley from Chio (223-224)."
+ },
+ {
+  "type": "word",
+  "key": "sequins",
+  "forms": [
+   "sequins"
+  ],
+  "leaves": [
+   217
+  ],
+  "what": "Venetian sequins: five make twelve and a half écus of France; the English captain asks six for the passage with his table (217)."
+ },
+ {
+  "type": "word",
+  "key": "tessellatum-opus",
+  "forms": [
+   "tessellatum opus",
+   "Mosaique"
+  ],
+  "leaves": [
+   235,
+   236
+  ],
+  "what": "Latin name for mosaic, from the small coloured stones; the vault of the building at Smyrna was so decorated (235-236)."
+ },
+ {
+  "type": "word",
+  "key": "iselysiens",
+  "forms": [
+   "Iselysiens"
+  ],
+  "leaves": [
+   232,
+   236
+  ],
+  "what": "Games (Ieux Iselysiens) held in honour of Bacchus Briseus, named in the Smyrna inscriptions (232, 236)."
+ },
+ {
+  "type": "word",
+  "key": "mystes",
+  "forms": [
+   "mystes"
+  ],
+  "leaves": [
+   232
+  ],
+  "what": "The initiates of Bacchus Briseus to whom Marcus Aurelius writes; inserted over 'Confreres' (232)."
+ },
+ {
+  "type": "word",
+  "key": "peri-phrangon",
+  "forms": [
+   "περὶ φράγγων"
+  ],
+  "leaves": [
+   240
+  ],
+  "what": "Title of a short Greek tract 'concerning the Franks or Latins', some twenty reproaches against the Roman church (240)."
+ },
+ {
+  "type": "word",
+  "key": "deuenik",
+  "forms": [
+   "Deuenik"
+  ],
+  "leaves": [
+   242
+  ],
+  "what": "Turkish name the seller gave to angelica root (242)."
+ },
+ {
+  "type": "word",
+  "key": "ier-soumon",
+  "forms": [
+   "Ier Soumon"
+  ],
+  "leaves": [
+   242
+  ],
+  "what": "Turkish name of the Leontopetalon root, glossed 'bread of the earth' from its shape (242)."
+ },
+ {
+  "type": "word",
+  "key": "cancelli",
+  "forms": [
+   "Cancelli"
+  ],
+  "leaves": [
+   246
+  ],
+  "what": "Name given by writers on fishes to the small crabs that live in empty shells (246)."
+ },
+ {
+  "type": "word",
+  "key": "pagouria",
+  "forms": [
+   "Pagouria",
+   "Pagouros",
+   "Pagurus"
+  ],
+  "leaves": [
+   248
+  ],
+  "what": "Greek name of the large-clawed crabs, from ancient Pagouros, Latin Pagurus in Pliny; glossed 'with a tight tail' (248)."
+ },
+ {
+  "type": "word",
+  "key": "carauokyri",
+  "forms": [
+   "Carauokyri"
+  ],
+  "leaves": [
+   250,
+   260
+  ],
+  "what": "Master of the caique (250); written Cara/uokyri across a line break on 260."
+ },
+ {
+  "type": "word",
+  "key": "caique",
+  "forms": [
+   "Caiques",
+   "Caïque"
+  ],
+  "leaves": [
+   250,
+   252,
+   257
+  ],
+  "what": "The boats that ply between Chio and Smyrna, here with six rowers and ten or twelve passengers (250-252, 257)."
+ },
+ {
+  "type": "word",
+  "key": "embat",
+  "forms": [
+   "Embat",
+   "imbat",
+   "embat",
+   "ἐμβάτης",
+   "βαίνειν"
+  ],
+  "leaves": [
+   250,
+   251,
+   255
+  ],
+  "what": "West wind that blows at Smyrna all summer from ten or eleven in the morning till evening, named from Greek ἐμβάτης, from ἐμβαίνειν 'to enter', because it enters the gulf (250-251, 255)."
+ },
+ {
+  "type": "word",
+  "key": "kyrie-eleison",
+  "forms": [
+   "Kyrie elei-"
+  ],
+  "leaves": [
+   259
+  ],
+  "what": "The people's whole devotion is signs of the cross and Kyrie eleison (divided at the line end) (259)."
+ },
+ {
+  "type": "word",
+  "key": "ramasan",
+  "forms": [
+   "Ramasan"
+  ],
+  "leaves": [
+   211,
+   212
+  ],
+  "what": "The Turkish fast, in the contents list (211-212)."
+ },
+ {
+  "type": "word",
+  "key": "pinco",
+  "forms": [
+   "Pinco"
+  ],
+  "leaves": [
+   229,
+   230
+  ],
+  "what": "Italian name for the kind of vessel (pink) that was wrecked (229-230)."
+ },
+ {
+  "type": "goods",
+  "key": "vases-antiques",
+  "forms": [
+   "vases vernissés de noir"
+  ],
+  "leaves": [
+   175
+  ],
+  "what": "Pieces of black-glazed ancient vases found among the ruins of the castle, showing its age (175)."
+ },
+ {
+  "type": "goods",
+  "key": "vin",
+  "forms": [
+   "vin qu'il auoit",
+   "le vin aussi",
+   "point de vin",
+   "de mon vin",
+   "le vin n'est",
+   "du vin,",
+   "vin muscat"
+  ],
+  "leaves": [
+   176,
+   211,
+   253,
+   254,
+   260
+  ],
+  "what": "Wine: the Papas's own in a gourd (176); drunk by the Turks of Carabouroun (253-254); Galland's provision shared in the caique, cheap at Chio (260); muscat of Tenedos (211)."
+ },
+ {
+  "type": "goods",
+  "key": "eau-de-vie",
+  "forms": [
+   "eau de vie"
+  ],
+  "leaves": [
+   260
+  ],
+  "what": "Galland's provision, shared with the Papas and the master of the caique (260)."
+ },
+ {
+  "type": "goods",
+  "key": "tapis",
+  "forms": [
+   "tapis de Turquie"
+  ],
+  "leaves": [
+   179
+  ],
+  "what": "Turkey carpets on which the body is laid at the funeral (179)."
+ },
+ {
+  "type": "goods",
+  "key": "soie",
+  "forms": [
+   "Soie"
+  ],
+  "leaves": [
+   187
+  ],
+  "what": "Silk: 300 bales on the flute, and more on a ship and a bark, loaded at Smyrna (187)."
+ },
+ {
+  "type": "goods",
+  "key": "esclaves",
+  "forms": [
+   "Esclaues",
+   "esclaues"
+  ],
+  "leaves": [
+   185,
+   187,
+   188,
+   202,
+   203
+  ],
+  "what": "Slaves: fourteen Turks embarked at Milo for the king's galleys (185, 202); slaves sheltered by the Venetians and by the king's ship (187-188); sold by privateers to French merchants at Milo (203)."
+ },
+ {
+  "type": "goods",
+  "key": "soufre",
+  "forms": [
+   "Souffre",
+   "souffre en poudre",
+   "de souffre",
+   "souffre, comme"
+  ],
+  "leaves": [
+   194,
+   195,
+   196,
+   197
+  ],
+  "what": "Sulphur mines under the hot ground of Milo; powder and flowers of sulphur at the vent holes and in caves by the sea (194-197)."
+ },
+ {
+  "type": "goods",
+  "key": "pierre-ponce",
+  "forms": [
+   "Pierres de Ponce"
+  ],
+  "leaves": [
+   192
+  ],
+  "what": "A small hill at the entrance of the gulf of Milo almost wholly of pumice (192)."
+ },
+ {
+  "type": "goods",
+  "key": "coquilles-fossiles",
+  "forms": [
+   "Coquilles"
+  ],
+  "leaves": [
+   192
+  ],
+  "what": "Shells mixed in the rock high on the mountains of Milo, taken as proof of upheavals (192)."
+ },
+ {
+  "type": "goods",
+  "key": "terre-grasse",
+  "forms": [
+   "terre grasse"
+  ],
+  "leaves": [
+   196
+  ],
+  "what": "Fat earth found at the hot ground, described in the first letter (196)."
+ },
+ {
+  "type": "goods",
+  "key": "bole-d-armenie",
+  "forms": [
+   "bole d'Armenie",
+   "terre rouge"
+  ],
+  "leaves": [
+   196
+  ],
+  "what": "Red earth at the hot ground, thought the same as Armenian bole (196)."
+ },
+ {
+  "type": "goods",
+  "key": "pierres-de-moulin",
+  "forms": [
+   "pierres de moulins"
+  ],
+  "leaves": [
+   196
+  ],
+  "what": "Millstone; earth hardening towards it at the hot ground, which Galland attributes to great heat (196)."
+ },
+ {
+  "type": "goods",
+  "key": "orge",
+  "forms": [
+   "d'orge"
+  ],
+  "leaves": [
+   196
+  ],
+  "what": "Barley round the hot ground, scorched nearest it and already in ear further off on 10 March (196-197)."
+ },
+ {
+  "type": "goods",
+  "key": "cyclamen",
+  "forms": [
+   "Cyclam"
+  ],
+  "leaves": [
+   197
+  ],
+  "what": "Cyclamen (written Cyclamines, corrected to Cyclamen): flowers in autumn, leaves in spring (197)."
+ },
+ {
+  "type": "goods",
+  "key": "safran",
+  "forms": [
+   "Saffran"
+  ],
+  "leaves": [
+   197
+  ],
+  "what": "Saffron flowers carpeting Milo at the end of autumn (197)."
+ },
+ {
+  "type": "goods",
+  "key": "anemone",
+  "forms": [
+   "anémone"
+  ],
+  "leaves": [
+   197,
+   198
+  ],
+  "what": "Anemones of several colours along the paths; up to eleven petals and flowering December to March, against Mattioli (197-198)."
+ },
+ {
+  "type": "goods",
+  "key": "camomille",
+  "forms": [
+   "Camomille"
+  ],
+  "leaves": [
+   197
+  ],
+  "what": "In the fields of Milo (197)."
+ },
+ {
+  "type": "goods",
+  "key": "marguerite",
+  "forms": [
+   "Marguerite",
+   "Bellis"
+  ],
+  "leaves": [
+   197
+  ],
+  "what": "Daisy, the herbalists' Bellis (197)."
+ },
+ {
+  "type": "goods",
+  "key": "senecon",
+  "forms": [
+   "Seneçon"
+  ],
+  "leaves": [
+   197
+  ],
+  "what": "Groundsel (197)."
+ },
+ {
+  "type": "goods",
+  "key": "roquette",
+  "forms": [
+   "Roquette"
+  ],
+  "leaves": [
+   197,
+   199
+  ],
+  "what": "Rocket (197); wild rocket gathered to eat in Lent, called only χορτὸν (199)."
+ },
+ {
+  "type": "goods",
+  "key": "orvale",
+  "forms": [
+   "Oruale",
+   "Horminum"
+  ],
+  "leaves": [
+   197,
+   198
+  ],
+  "what": "Clary, or Horminum (197-198)."
+ },
+ {
+  "type": "goods",
+  "key": "caryophyllus",
+  "forms": [
+   "Caryophyllus"
+  ],
+  "leaves": [
+   198
+  ],
+  "what": "Red flowers of a small kind of pink (198)."
+ },
+ {
+  "type": "goods",
+  "key": "chicoree",
+  "forms": [
+   "chicorée sauuage"
+  ],
+  "leaves": [
+   199
+  ],
+  "what": "Wild chicory, white towards the root when gathered in sandy places; Lenten food (199)."
+ },
+ {
+  "type": "goods",
+  "key": "chardons",
+  "forms": [
+   "chardons"
+  ],
+  "leaves": [
+   200
+  ],
+  "what": "Thistles called Ascolymbros, eaten in Lent (200)."
+ },
+ {
+  "type": "goods",
+  "key": "asperges",
+  "forms": [
+   "asperges sauuages",
+   "Corruda"
+  ],
+  "leaves": [
+   200
+  ],
+  "what": "Wild asparagus, the herbalists' Corruda, called Asparagi at Milo (200)."
+ },
+ {
+  "type": "goods",
+  "key": "medailles",
+  "forms": [
+   "medailles",
+   "Medaille",
+   "Medailles",
+   "médaille"
+  ],
+  "leaves": [
+   200,
+   201,
+   202,
+   211,
+   240
+  ],
+  "what": "Ancient coins: a large bronze of Philip and a small one of Numerian, both struck in Egypt, bought from a privateer captain (200-201); coins of Rhodes (202); several bought at Smyrna (240); one of Tenedos in the contents (211)."
+ },
+ {
+  "type": "goods",
+  "key": "agathe",
+  "forms": [
+   "Agathe"
+  ],
+  "leaves": [
+   201,
+   202
+  ],
+  "what": "Agate cameo the size of a fifteen-sol piece, a white head of the Sun or Apollo on grey, given by a Papas of Antiparos who took it for a flint; damaged by soldiers with a hammer (201-202)."
+ },
+ {
+  "type": "goods",
+  "key": "statues",
+  "forms": [
+   "Statües",
+   "Statüe",
+   "Iupiter",
+   "Apollon",
+   "Python"
+  ],
+  "leaves": [
+   202,
+   231,
+   233,
+   237
+  ],
+  "what": "Marble statues at a Dutch merchant's at Smyrna: a Jupiter, a headless draped woman, another draped woman, antique heads, and an Apollo Pythius leaning on a trunk with the serpent Python, already sent to France (231, 233, 237); a later note says the Apollo is at Versailles (231). Apollo also on the cameo (202)."
+ },
+ {
+  "type": "goods",
+  "key": "inscriptions-smyrne",
+  "forms": [
+   "Bacchus Briséen",
+   "Bacchus Briseen",
+   "Inscriptions",
+   "Inscription",
+   "inscriptions",
+   "inscription"
+  ],
+  "leaves": [
+   211,
+   232,
+   233,
+   236,
+   237,
+   239
+  ],
+  "what": "Greek inscriptions at Smyrna: a marble with four texts on Bacchus Briseus and the Iselysian games, a letter of Marcus Aurelius, Domitian's name erased, a base of Oenomaus; copied and sent to Spon (232-233); fragments (236); a Christian and a pagan inscription in the church (239). Inscriptions at Camarais in the contents (211)."
+ },
+ {
+  "type": "goods",
+  "key": "peinture-antique",
+  "forms": [
+   "vne peinture",
+   "la peinture que",
+   "cette peinture"
+  ],
+  "leaves": [
+   234,
+   235,
+   236,
+   237
+  ],
+  "what": "Ancient painting at Smyrna on three superposed coats of plaster, said to be in oil: a horseman, a naked man about to be beheaded, three old men; perhaps a martyrdom (234-237)."
+ },
+ {
+  "type": "goods",
+  "key": "manuscrits-grecs",
+  "forms": [
+   "Manuscrits",
+   "Manuscrit",
+   "manuscripts",
+   "Manuscripts"
+  ],
+  "leaves": [
+   205,
+   210,
+   240,
+   241,
+   249
+  ],
+  "what": "Greek manuscripts: two bought at Smyrna, a collection of councils with canonical letters and a catechism (240-241); sought at Neamoni (249); contents (210). Also Galland's own manuscripts examined in 1715 (205)."
+ },
+ {
+  "type": "goods",
+  "key": "leontopetalon",
+  "forms": [
+   "Leontopetalon"
+  ],
+  "leaves": [
+   241,
+   242
+  ],
+  "what": "Plant covering the wheat fields at Smyrna before Easter, yellow flowers like cabbage, large round root sold by a Turk as Ier Soumon; engraved in the Académie's volume of rare plants (241-242)."
+ },
+ {
+  "type": "goods",
+  "key": "angelique",
+  "forms": [
+   "racine d'Angélique"
+  ],
+  "leaves": [
+   242
+  ],
+  "what": "Angelica root sold by a Turk, who calls it Deuenik (242)."
+ },
+ {
+  "type": "goods",
+  "key": "cynosorchis",
+  "forms": [
+   "Cynosorchis"
+  ],
+  "leaves": [
+   243
+  ],
+  "what": "Seen on the walk at Smyrna (243)."
+ },
+ {
+  "type": "goods",
+  "key": "satyrion",
+  "forms": [
+   "Satyrion"
+  ],
+  "leaves": [
+   243
+  ],
+  "what": "Seen on the walk at Smyrna (243)."
+ },
+ {
+  "type": "goods",
+  "key": "anagyris",
+  "forms": [
+   "Anagyris"
+  ],
+  "leaves": [
+   243
+  ],
+  "what": "Anagyris foetida in flower (243)."
+ },
+ {
+  "type": "goods",
+  "key": "serpentaire",
+  "forms": [
+   "grande Serpentaire"
+  ],
+  "leaves": [
+   243
+  ],
+  "what": "Great dragon arum; Le Duc says one may handle a snake safely after handling its leaves (243)."
+ },
+ {
+  "type": "goods",
+  "key": "serpent",
+  "forms": [
+   "Serpent ou",
+   "gros serpent",
+   "vipere"
+  ],
+  "leaves": [
+   243
+  ],
+  "what": "A large snake lately killed, taken by Le Duc to make a remedy (243)."
+ },
+ {
+  "type": "goods",
+  "key": "ornithogalum",
+  "forms": [
+   "ornithogalum"
+  ],
+  "leaves": [
+   243,
+   244
+  ],
+  "what": "Its white flowers close at sunset (243-244)."
+ },
+ {
+  "type": "goods",
+  "key": "vif-argent",
+  "forms": [
+   "vif argent"
+  ],
+  "leaves": [
+   210,
+   245
+  ],
+  "what": "Quicksilver: ladies of Smyrna swallow one or two ounces to grow fat; harmless if pure, as miners swallow pounds of it to steal (245; contents 210)."
+ },
+ {
+  "type": "goods",
+  "key": "coquillages",
+  "forms": [
+   "coquillages",
+   "coquil-",
+   "Coquillages"
+  ],
+  "leaves": [
+   210,
+   246,
+   247,
+   248
+  ],
+  "what": "Shells of the gulf of Smyrna in the Dutch consul's cabinet, built into pyramids; different kinds grown together into small rockeries (246-248; contents 210)."
+ },
+ {
+  "type": "goods",
+  "key": "cancres",
+  "forms": [
+   "Cancres"
+  ],
+  "leaves": [
+   246,
+   247,
+   248
+  ],
+  "what": "Crabs: dried hermit crabs (Cancelli) in shells, sea spiders, shell-covered crabs with large black claws (Pagouria) (246-248)."
+ },
+ {
+  "type": "goods",
+  "key": "decoupures",
+  "forms": [
+   "decoupure",
+   "decoupures",
+   "découpures"
+  ],
+  "leaves": [
+   210,
+   247
+  ],
+  "what": "Paper cut-outs: the Dutch consul's of the Seraglio in colours, less fine than Bourgeon's (247; contents 210)."
+ },
+ {
+  "type": "goods",
+  "key": "huile",
+  "forms": [
+   "d'huile"
+  ],
+  "leaves": [
+   229
+  ],
+  "what": "Oil: cargo of the wrecked English pink; skins of oil washed up on Milo (229)."
+ },
+ {
+  "type": "goods",
+  "key": "raisins-secs",
+  "forms": [
+   "raisins secs",
+   "Raisin de Corinthe"
+  ],
+  "leaves": [
+   206,
+   254
+  ],
+  "what": "Raisins made by the Turks of Carabouroun and sold at Smyrna (254); currants in a later index note (206)."
+ },
+ {
+  "type": "goods",
+  "key": "miel",
+  "forms": [
+   "miel"
+  ],
+  "leaves": [
+   254
+  ],
+  "what": "Excellent honey of Carabouroun (254)."
+ },
+ {
+  "type": "goods",
+  "key": "bled",
+  "forms": [
+   "de bled"
+  ],
+  "leaves": [
+   241
+  ],
+  "what": "Wheat fields at Smyrna covered with Leontopetalon (241)."
+ },
+ {
+  "type": "goods",
+  "key": "provisions-du-caique",
+  "forms": [
+   "laittües",
+   "oliues",
+   "fromage",
+   "biscuit"
+  ],
+  "leaves": [
+   184,
+   259,
+   260
+  ],
+  "what": "Food of the passengers in the caique: bread, raw spring onions and lettuces, black oily olives, cheese, biscuit (259-260). Cheese and eggs allowed in the week before Greek Lent (184)."
+ },
+ {
+  "type": "goods",
+  "key": "instruments-de-navigation",
+  "forms": [
+   "boussole",
+   "compas",
+   "Astrolabe",
+   "poudre à Canon"
+  ],
+  "leaves": [
+   228
+  ],
+  "what": "Carried off from the English ship by the Tunis soldiers: a hanging compass, dividers, an astrolabe, gunpowder, linen and a brass musketoon (228)."
+ },
+ {
+  "type": "goods",
+  "key": "fuzil",
+  "forms": [
+   "fuzil"
+  ],
+  "leaves": [
+   224
+  ],
+  "what": "A fine gun given by the English captain to the Beg of the galley (224)."
+ },
+ {
+  "type": "goods",
+  "key": "pierre-a-blanchir",
+  "forms": [
+   "Pierre pour blanchir le linge"
+  ],
+  "leaves": [
+   206
+  ],
+  "what": "Stone for whitening linen in place of soap; later index note to page 67 (206)."
+ },
+ {
+  "type": "goods",
+  "key": "lentisques",
+  "forms": [
+   "Lentisques"
+  ],
+  "leaves": [
+   210
+  ],
+  "what": "Mastic trees of Chio, taxed; contents list (210)."
+ },
+ {
+  "type": "goods",
+  "key": "concombres",
+  "forms": [
+   "Concombres"
+  ],
+  "leaves": [
+   211
+  ],
+  "what": "Cucumbers eaten raw; contents list (211)."
+ },
+ {
+  "type": "goods",
+  "key": "cailloux-transparens",
+  "forms": [
+   "Cailloux transparens"
+  ],
+  "leaves": [
+   211
+  ],
+  "what": "Transparent pebbles like Cyprus diamonds; contents list (211)."
+ }
+]

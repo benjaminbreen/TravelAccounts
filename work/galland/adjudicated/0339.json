@@ -1,0 +1,22 @@
+[
+  {
+    "first": "huit",
+    "second": "huict",
+    "correct": "huit",
+    "verdict": "first"
+  },
+  {
+    "first": "pouuans",
+    "second": "pouuant",
+    "correct": "pouuant",
+    "verdict": "second",
+    "note": "Final letter is a crossed t."
+  },
+  {
+    "first": "estans",
+    "second": "estant",
+    "correct": "estant",
+    "verdict": "second",
+    "note": "Final letter is a crossed t."
+  }
+]

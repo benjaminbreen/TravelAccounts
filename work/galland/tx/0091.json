@@ -1,0 +1,22 @@
+{
+  "leaf": 91,
+  "kind": "journal",
+  "running_head": "83",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "",
+      "date_iso": null,
+      "place_ms": "",
+      "margin": "[later hand] Je restai donc\ndans L'isle de\nMilo dou je vous\necris cette seconde\nlettre jusqu'au\n8. de novembre\njour que j'avois\npris pour m'embarquer\net passer en candie\nnous allames gagner\nle mouillage de\nL'Argentiere avec\nle ~~nouveau~~ Consul\nde Thessalonique etabli\nnouvellement par M[onsieu]r\nde guillerague qui\navoit quelques affaires\na terminer dans ces\nCartiers avant de\nse rendre a son\nconsulat",
+      "text": "auoit esté auparauant Consul de ^l'Isle^ Candie, et\nestoit obligé de passer a la Canée, auant que\nde se rendre au lieu de la residence de son\nnouueau Consulat, ou ie deuois l'accompagner,\npour terminer plusieurs affaires qui le regar-\ndoient. Nous passasmes au trauers de la\nplaine au milieu de laquelle le village\nde Milo est situé. Les champs ~~d'vn chascun~~\nqui rapportent du bled, de l'orge et autres\ngrains, y sont fermés de murailles, de trois\na quatre pieds de hauteur, pour empescher\nen partie que les animaux n'y puissent entrer,\net pour oster suiuant mon opinion toute occa-\nsion de procès au suiet des ~~b[blot]es~~ limites.\nLes chemins estoient bordeés de lauriers\nroses, et les montagnes par ou nous conti\nnuasmes nostre chemin, tapissées de\nfleurs de Saffran, mais particulierement de\nfleurs de Cyclamine, qu'il y auoit plaisir\nde voir sortir d'entre les fentes des rochers.\nLors que nous fusmes arriués a la Po\nlacre qui estoit, comme i'ay dit dans vne\nCalanque de l'Isle bruslée auec le vaisseau",
+      "translation": "had previously been consul of the island of Candie [Crete], and was obliged to go to La Canée [Chania] before going to the place of residence of his new consulate, where I was to accompany him, to settle several matters that concerned him. We crossed the plain in the middle of which the village of Milo is situated. The fields, which yield wheat, barley and other grains, are enclosed there with walls three to four feet high, partly to prevent animals from getting in, and, in my opinion, to remove any occasion for lawsuits over the boundaries.\n\nThe paths were bordered with oleanders, and the mountains over which we continued our way were carpeted with saffron flowers, but especially with cyclamen flowers, which it was a pleasure to see coming out from between the cracks in the rocks.\n\nWhen we had arrived at the polacre, which was, as I said, in a cove of the Burnt Island with the ship",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "The whole text column is marked with long vertical and diagonal lines, apparently for deletion; the words are clear. The right margin holds a replacement passage in a different, later-looking hand (using j and v) summarising the revised opening of the letter; given in margin. 'l'Isle' above 'Candie' may be in the same later hand. An ink blot covers the word after 'des' in 'des b[blot] limites'; the visible start suggests 'bornes', which is ringed round as a cancellation. 'bordeés' as written. 'conti nuasmes' divided with no mark.",
+  "summary": "The consul of Thessaloniki, formerly consul of Crete, had to go to Chania first and Galland was to go with him. They crossed the plain of Milos, whose fields are walled, along paths lined with oleanders and hills covered with saffron and cyclamen, to the polacre in a cove of the Burnt Island."
+}

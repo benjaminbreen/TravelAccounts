@@ -1,0 +1,9 @@
+[
+ {
+  "first": "Phocea",
+  "second": "Phocæa",
+  "correct": "Phocæa",
+  "verdict": "second",
+  "note": "a ligature stands between c and a; æ or œ"
+ }
+]

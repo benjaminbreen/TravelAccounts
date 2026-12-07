@@ -1,0 +1,30 @@
+[
+  {
+    "first": "suiet",
+    "second": "sujet",
+    "correct": "suiet",
+    "verdict": "first",
+    "note": "Short i."
+  },
+  {
+    "first": "soureté",
+    "second": "seureté",
+    "correct": "seureté",
+    "verdict": "second",
+    "note": "Second letter is an e with a closed eye."
+  },
+  {
+    "first": "mettre dessous nous",
+    "second": "",
+    "correct": "_mettre dessous nous_",
+    "verdict": "first",
+    "note": "The line runs under the words, not through them; it marks them for deletion."
+  },
+  {
+    "first": "appercew",
+    "second": "apperceus",
+    "correct": "apperceus",
+    "verdict": "second",
+    "note": "u followed by a small final s."
+  }
+]

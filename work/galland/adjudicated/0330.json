@@ -1,0 +1,29 @@
+[
+ {
+  "first": "tibles",
+  "second": "=tibles",
+  "correct": "=tibles",
+  "verdict": "second",
+  "note": "= at the start of the line"
+ },
+ {
+  "first": "soustiennent",
+  "second": "soutiennent",
+  "correct": "soustiennent",
+  "verdict": "first",
+  "note": "st ligature after sou"
+ },
+ {
+  "first": "meme",
+  "second": "mesme",
+  "correct": "mesme",
+  "verdict": "second",
+  "note": "long s visible"
+ },
+ {
+  "first": "roider",
+  "second": "roidir",
+  "correct": "roidir",
+  "verdict": "second"
+ }
+]

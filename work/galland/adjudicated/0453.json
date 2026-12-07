@@ -1,0 +1,9 @@
+[
+ {
+  "first": "",
+  "second": "c",
+  "correct": "^c'^est",
+  "verdict": "second",
+  "note": "small c with apostrophe above the line before 'est'"
+ }
+]

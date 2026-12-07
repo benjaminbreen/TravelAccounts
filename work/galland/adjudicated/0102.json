@@ -1,0 +1,29 @@
+[
+ {
+  "first": "vn",
+  "second": "un",
+  "correct": "un",
+  "verdict": "second",
+  "note": "Doubtful; the letter is rounded."
+ },
+ {
+  "first": "",
+  "second": "ensem ble",
+  "correct": "ensem- ble",
+  "verdict": "second",
+  "note": "Not struck; the strike begins at \"les freres\"."
+ },
+ {
+  "first": "",
+  "second": "Les terrassées et la terre est estendüe sur des nattes soustenües de soliues",
+  "correct": "Les terrassées et la terre est estendüe sur des nattes soustenües de soliues",
+  "verdict": "second",
+  "note": "These words are not struck, except \"chambres sont\", \"nattes\" and \"auxquelles la\"."
+ },
+ {
+  "first": "Oeconomos",
+  "second": "Oeconome",
+  "correct": "Oeconomos",
+  "verdict": "first"
+ }
+]

@@ -1,0 +1,9 @@
+[
+ {
+  "first": "du",
+  "second": "",
+  "correct": "~~du~~ ^Le^",
+  "verdict": "second",
+  "note": "a short stroke crosses the u of 'du'; 'Le' written above it"
+ }
+]

@@ -1,0 +1,27 @@
+[
+ {
+  "first": "estoient",
+  "second": "etoient",
+  "correct": "etoient",
+  "verdict": "second"
+ },
+ {
+  "first": "auoient",
+  "second": "avoient",
+  "correct": "avoient",
+  "verdict": "second"
+ },
+ {
+  "first": "Prouediteur",
+  "second": "provediteur",
+  "correct": "provediteur",
+  "verdict": "second"
+ },
+ {
+  "first": "enuoia",
+  "second": "envoia enuoiés",
+  "correct": "envoia enuoiés",
+  "verdict": "second",
+  "note": "\"envoia\" above; a struck word before \"enuoiés\", which itself is not struck"
+ }
+]

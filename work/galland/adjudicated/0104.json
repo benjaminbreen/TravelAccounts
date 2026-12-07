@@ -1,0 +1,16 @@
+[
+ {
+  "first": "en",
+  "second": "",
+  "correct": "",
+  "verdict": "second",
+  "note": "en is struck, with ils above; somewhat doubtful."
+ },
+ {
+  "first": "",
+  "second": "contr",
+  "correct": "contr",
+  "verdict": "second",
+  "note": "contr is written small above the struck les and contre again in the margin."
+ }
+]

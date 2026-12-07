@@ -1,0 +1,36 @@
+[
+  {
+    "first": "ecueils",
+    "second": "ecueills",
+    "correct": "ecueills",
+    "verdict": "second",
+    "note": "Two tall letters before the s."
+  },
+  {
+    "first": "Il",
+    "second": "Jl",
+    "correct": "Il",
+    "verdict": "equivalent",
+    "note": "Convention only: this hand has one capital form for I and J; the first reading's I is kept."
+  },
+  {
+    "first": "",
+    "second": "y",
+    "correct": "y",
+    "verdict": "second"
+  },
+  {
+    "first": "Il",
+    "second": "Jl",
+    "correct": "Il",
+    "verdict": "equivalent",
+    "note": "Convention only: this hand has one capital form for I and J; the first reading's I is kept."
+  },
+  {
+    "first": "Il",
+    "second": "Jl",
+    "correct": "Il",
+    "verdict": "equivalent",
+    "note": "Convention only: this hand has one capital form for I and J; the first reading's I is kept."
+  }
+]

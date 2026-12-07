@@ -1,0 +1,20 @@
+{
+  "leaf": 418,
+  "kind": "journal",
+  "running_head": "203",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "",
+      "date_iso": null,
+      "place_ms": "",
+      "margin": "",
+      "text": "effacée écrite sur vn marbre blanc dont\nie ne pus lire que deux ou trois mots qui\nne m'apprirent rien de considerable.\nJe decouuris de là le gros village d'\nErisso au pied d'vne montagne. ~~lequel~~ ^Il^ me\nparut éloigné de deux à trois milles de\nla marine. C'est ce qui reste de l'an-\ncienne Eressus patrie de Theophraste ~~qui~~ ^où ses parens^\n^lui auoient donné^ ~~en auoit emporté~~ le nom de Tyrtame\nqu'Aristote son Maistre voulut qu'il\nchangeast ~~à~~ ^en^ celui de Theophraste sous ~~le=\nquel~~ ^qui^ il deuint depuis si illustre, aiant\ntrouué que son nom auoit quelque chose\nde bas et de ~~paisan~~ ^commun^. Ce grand Philosophe\neut vne autre disciple de la mesme ville\nnommé Phanias. Bien que Strabon\nécriue qu'Eressus estoit situé~~s~~ sur vne\ncolline, ie ne crois pourtant pas qu'il en-\ntende parler ~~de celle~~ ^Du lieu[?]^ que ie viens ~~de dire~~ ^de nommer^,\nqui n'a de l'espace que pour vne citadelle\nou forteresse, où il ne se retire personne pré\n[catchword] sentement",
+      "translation": "...effaced, written on a white marble, of which I could read only two or three words, which taught me nothing of importance.\n\nFrom there I made out the large village of Erisso at the foot of a mountain. It seemed to me two to three miles from the shore. It is what remains of the ancient Eressus, the birthplace of Theophraste [Theophrastus], to whom his parents had given the name of Tyrtame [Tyrtamus], which Aristote [Aristotle] his master wished him to change for that of Theophraste, under which he afterwards became so famous, having found that his name had something low and common about it. This great philosopher had another disciple from the same town, named Phanias. Although Strabon [Strabo] writes that Eressus was situated on a hill, I do not however believe that he means the place [?] which I have just named, which has room only for a citadel or fortress, where no one lives at present.",
+      "lat_ms": "",
+      "lon_ms": ""
+    }
+  ],
+  "uncertain": "\"qu'il en=tende\" etc. read with confidence; the superscript word above struck \"de celle\" (line 19) is small and read \"Du lieu\" with doubt. \"où ses parens\" is written in the right margin beside struck \"qui\", continuing above the next line as \"lui auoient donné\" over struck \"en auoit emporté\". In \"changeast ~~à~~ ^en^\" the struck word and the form \"changeast\" are uncertain. \"situé~~s~~\": a final s appears struck. At the foot, \"pré\" ends the last line and \"sentement\" is written below it to the right as a catchword (page 204 opens with it). \"eut vne autre disciple\" as written. \"paisan\" under the strike read with some doubt.",
+  "summary": "Galland describes an effaced inscription on white marble and the village of Eresso on Lesbos, site of ancient Eressus, birthplace of Theophrastus (originally Tyrtamus, renamed by Aristotle) and of Phanias; he doubts that Strabo's hill-top Eressus is the fortress site he has just mentioned."
+}

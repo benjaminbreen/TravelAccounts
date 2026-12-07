@@ -1,0 +1,21 @@
+[
+ {
+  "first": "s y",
+  "second": "se",
+  "correct": "s y",
+  "verdict": "first",
+  "note": "y with descender"
+ },
+ {
+  "first": "vne",
+  "second": "une",
+  "correct": "une",
+  "verdict": "second"
+ },
+ {
+  "first": "cette",
+  "second": "ceste",
+  "correct": "cette",
+  "verdict": "first"
+ }
+]

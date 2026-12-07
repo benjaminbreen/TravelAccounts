@@ -1,0 +1,23 @@
+[
+ {
+  "first": "aujourd",
+  "second": "auiourd",
+  "correct": "auiourd",
+  "verdict": "second",
+  "note": "i, dotted, no descender"
+ },
+ {
+  "first": "demeura",
+  "second": "demeurast",
+  "correct": "demeurast[?]",
+  "verdict": "second",
+  "note": "a tall stroke (st) is cramped against point"
+ },
+ {
+  "first": "pourueoir",
+  "second": "pouruoir",
+  "correct": "pouruoir",
+  "verdict": "second",
+  "note": "no e"
+ }
+]

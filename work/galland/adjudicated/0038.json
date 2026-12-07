@@ -1,0 +1,51 @@
+[
+ {
+  "first": "",
+  "second": "ne",
+  "correct": "",
+  "verdict": "first",
+  "note": "ne is blotted out"
+ },
+ {
+  "first": "",
+  "second": "que",
+  "correct": "",
+  "verdict": "first",
+  "note": "que is struck"
+ },
+ {
+  "first": "",
+  "second": "Mais",
+  "correct": "Ne[?]",
+  "verdict": "unreadable",
+  "note": "a short word of two letters squeezed in after the struck ligés, heavily inked; not Mais"
+ },
+ {
+  "first": "e",
+  "second": "",
+  "correct": "e",
+  "verdict": "first",
+  "note": "e written above with a caret below"
+ },
+ {
+  "first": "Ce Calme",
+  "second": "",
+  "correct": "Ce",
+  "verdict": "neither",
+  "note": "Ce stands; the stroke runs through grand and Calme"
+ },
+ {
+  "first": "iusques",
+  "second": "",
+  "correct": "iusques",
+  "verdict": "first",
+  "note": "only the last letters are blotted; no stroke through the word"
+ },
+ {
+  "first": "",
+  "second": "M r",
+  "correct": "",
+  "verdict": "first",
+  "note": "M.r is blotted out; a stroke may also run through l'Ambassadeur"
+ }
+]

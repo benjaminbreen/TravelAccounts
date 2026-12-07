@@ -1,0 +1,36 @@
+[
+ {
+  "first": "Nov re",
+  "second": "de Nou",
+  "correct": "^de^ Nou[embre]",
+  "verdict": "second",
+  "note": "'de' is written above the line between '1.' and 'Nou'; the month is 'Nou' with a small mark after it; 1679 is underlined"
+ },
+ {
+  "first": "arrivé",
+  "second": "arriué",
+  "correct": "arriué",
+  "verdict": "second"
+ },
+ {
+  "first": "ques",
+  "second": "gues",
+  "correct": "gues",
+  "verdict": "second",
+  "note": "first letter has the looped descender of g"
+ },
+ {
+  "first": "receües",
+  "second": "",
+  "correct": "~~receües[?]~~",
+  "verdict": "second",
+  "note": "the interlinear word is struck through"
+ },
+ {
+  "first": "ecrire d excuser",
+  "second": "eu",
+  "correct": "~~redire[?]~~ ... ~~d'en auoir[?]~~ eu[?]",
+  "verdict": "second",
+  "note": "both interlinear words are struck; the second phrase ends in an unstruck eu; readings doubtful"
+ }
+]

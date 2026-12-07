@@ -1,0 +1,23 @@
+[
+  {
+    "first": "nuit",
+    "second": "nuict",
+    "correct": "nuict",
+    "verdict": "second",
+    "note": "A c stands between the i and the t."
+  },
+  {
+    "first": "auoient",
+    "second": "avoient",
+    "correct": "avoient",
+    "verdict": "second",
+    "note": "Later hand; pointed v."
+  },
+  {
+    "first": "auoient donnér",
+    "second": "avoient donné",
+    "correct": "avoient donnér",
+    "verdict": "neither",
+    "note": "'avoient' with v (later hand); in 'donnér~~ent~~' the r stands clear of the cancelling strokes."
+  }
+]

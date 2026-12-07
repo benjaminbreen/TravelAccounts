@@ -1,0 +1,16 @@
+[
+  {
+    "first": "plantées",
+    "second": "plantés",
+    "correct": "plantes",
+    "verdict": "neither",
+    "note": "one e only, and no accent can be seen on it"
+  },
+  {
+    "first": "mur",
+    "second": "murs",
+    "correct": "murs",
+    "verdict": "second",
+    "note": "a long s stands after 'mur', before the struck 'ailles'"
+  }
+]

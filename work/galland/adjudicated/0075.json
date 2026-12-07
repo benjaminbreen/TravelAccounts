@@ -1,0 +1,36 @@
+[
+ {
+  "first": "J",
+  "second": "I",
+  "correct": "J",
+  "verdict": "first",
+  "note": "The capital descends below the line."
+ },
+ {
+  "first": "cette",
+  "second": "ceste",
+  "correct": "ceste",
+  "verdict": "second"
+ },
+ {
+  "first": "",
+  "second": "elle",
+  "correct": "elle",
+  "verdict": "equivalent",
+  "note": "The struck revision in the right margin, which the first reading gives under margin; its first word 'elle' is not struck. Margin field corrected."
+ },
+ {
+  "first": "sitost qu elle",
+  "second": "sitôt quelle",
+  "correct": "sitôt quelle",
+  "verdict": "second",
+  "note": "Interlinear revision in the lighter hand."
+ },
+ {
+  "first": "blanchastre",
+  "second": "blanchâtre",
+  "correct": "blanchâtre",
+  "verdict": "second",
+  "note": "Interlinear revision in the lighter hand."
+ }
+]

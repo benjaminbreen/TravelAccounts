@@ -1,0 +1,23 @@
+[
+  {
+    "first": "auoir",
+    "second": "avoir",
+    "correct": "avoir",
+    "verdict": "second",
+    "note": "In the small insertion; pointed v."
+  },
+  {
+    "first": "Je",
+    "second": "ie",
+    "correct": "Je",
+    "verdict": "first",
+    "note": "Capital with a descender."
+  },
+  {
+    "first": "Conuents",
+    "second": "Couvents",
+    "correct": "Couvents",
+    "verdict": "second",
+    "note": "In the small insertion above the line: C o u v e n t s, with a pointed v."
+  }
+]

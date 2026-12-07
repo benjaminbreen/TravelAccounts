@@ -1,0 +1,9 @@
+[
+ {
+  "first": "vaißeau",
+  "second": "vaisseau",
+  "correct": "vaisseau",
+  "verdict": "second",
+  "note": "long s + s, written out as ss under the brief"
+ }
+]

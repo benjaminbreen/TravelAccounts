@@ -1,0 +1,22 @@
+[
+  {
+    "first": "monte",
+    "second": "mont",
+    "correct": "mont~~[illegible]~~^e^",
+    "verdict": "neither",
+    "note": "after 'mont' the ending is blotted out and a small e is written above the blot"
+  },
+  {
+    "first": "d",
+    "second": "d=",
+    "correct": "d'=",
+    "verdict": "second",
+    "note": "a double stroke follows the d at the line end"
+  },
+  {
+    "first": "embouchure",
+    "second": "emboucheure",
+    "correct": "embouchure",
+    "verdict": "first"
+  }
+]

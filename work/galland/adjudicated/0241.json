@@ -1,0 +1,16 @@
+[
+ {
+  "first": "iour",
+  "second": "jour",
+  "correct": "jour",
+  "verdict": "second",
+  "note": "the letter has a descender"
+ },
+ {
+  "first": "I",
+  "second": "J",
+  "correct": "J",
+  "verdict": "second",
+  "note": "the capital has the J form"
+ }
+]

@@ -1,0 +1,1410 @@
+[
+ {
+  "type": "person",
+  "key": "galland",
+  "forms": [
+   "Antoine Galland",
+   "ANTOINE GALLAND",
+   "Galland",
+   "Antoine Galand"
+  ],
+  "leaves": [
+   1,
+   3,
+   86,
+   204,
+   205,
+   209,
+   517
+  ],
+  "what": [
+   "Author of the letters. Later-hand notes give his life: born at Rollo in Picardy 1646, died 1715, professor of Arabic, member of the Académie des Inscriptions (1, 3). Signs the first letter (86).",
+   "Writer of the letters; signs the second letter (204). The censor's approbation of 1715 calls him a learned and curious traveller (205); a later biographical note gives his birth in Picardy in 1646, his mission for Colbert, his chair of Arabic and the Mille et une nuits (209).",
+   "Antoine Galland, the writer; signs the letter at Constantinople, 1 November 1680 (517)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "delatour",
+  "forms": [
+   "Delatour"
+  ],
+  "leaves": [
+   1
+  ],
+  "what": [
+   "Louis François Delatour, secrétaire du Roy, named in a later ownership note as owner of the manuscript (1)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "colbert",
+  "forms": [
+   "Colbert"
+  ],
+  "leaves": [
+   1,
+   209,
+   249,
+   325
+  ],
+  "what": [
+   "Later-hand note: 'le grand Colbert' sent Galland to the East (1).",
+   "Minister; sent Magy to settle Nointel's debts (249, struck); said in the later note to have sent Galland to the East (209).",
+   "The manuscript with the profession of faith is intended for his library (325)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "boze",
+  "forms": [
+   "de Boze"
+  ],
+  "leaves": [
+   1
+  ],
+  "what": [
+   "Later-hand note cites Galland's éloge in the collection of M. de Boze, and the Nouveau Dictionnaire historique of Caen (1)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "la-chambre",
+  "forms": [
+   "L'Abbé de la",
+   "Monsieur",
+   "Au mesme",
+   "L'Abbé de la chambre",
+   "vostre celebre Academie",
+   "Vous sçaués, Monsieur"
+  ],
+  "leaves": [
+   3,
+   87,
+   126,
+   130,
+   136,
+   165,
+   216,
+   301,
+   351,
+   405,
+   517
+  ],
+  "what": [
+   "The abbé de La Chambre, to whom the first letter is addressed (3).",
+   "The abbé de La Chambre, to whom the second letter is addressed from Milo, 16 March 1680 (87). Galland says he writes only on his orders and that his correspondent has no taste for fictions (87-88); addressed again at 130 and 136 (and in struck passages at 126 and 165).",
+   "Addressee of the letters; the third letter is headed to him from Constantinople, 1 November 1680 (216).",
+   "The addressee, not named in these leaves. Galland asks him, as one who helps settle the rulings of the Académie, whether 'Chiot' and like words may be used in French (300-301).",
+   "The addressee of the letter, spoken to directly as 'Monsieur' when Galland turns to the history of Phocæa (351) and of Lesbos (405).",
+   "The abbé de La Chambre, addressee of the letter; not named, only addressed as 'Monsieur' in the closing formula (517)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "guilleragues",
+  "forms": [
+   "Guilleragues",
+   "guilleragues",
+   "l'Ambassadeur",
+   "L'Ambassadeur",
+   "l'ambassadeur",
+   "guillerague",
+   "M[onsieu]r. l'Ambassadeur",
+   "M[onsieu]r. de Guilleragues",
+   "M[onsieu]r. De Guilleragues",
+   "l'amb[assadeu]r. de France"
+  ],
+  "leaves": [
+   3,
+   6,
+   7,
+   11,
+   15,
+   16,
+   17,
+   18,
+   20,
+   21,
+   22,
+   36,
+   37,
+   38,
+   42,
+   43,
+   48,
+   55,
+   59,
+   90,
+   91,
+   185,
+   187,
+   190,
+   249,
+   484,
+   486,
+   487,
+   494,
+   514,
+   517
+  ],
+  "what": [
+   "French ambassador to Constantinople. Embarks at Toulon on the Hardi, 11 September (6); saluted at Cagliari (8-9, 11); received and entertained for eight days by the Grand Master at Malta (3, 15-21, 36-37); not complimented by the Venetian general at Cephalonia (42-43); gives consular commissions for Sainte Maure and Salonica (55, 59); sails on from Milo (59).",
+   "French ambassador at Constantinople; had newly appointed the Consul of Thessalonica with whom Galland travels (90, later-hand margin 91).",
+   "French ambassador, carried to Constantinople by the king's ship (185); had not yet had audience of the Grand Seigneur or the Grand Vizier (187); his complaint to the Capitan Pacha led to the bastinado of a Maltese renegade galley captain (190). In a struck passage Magy is said to have come out with him (249).",
+   "French ambassador at the Porte. Galland pays his respects at Pera on arrival (484); the Vizir still refuses him the audience on the sofa a year after his arrival but grants what he asks for the merchants (486); his presents to the Vizir, including a binocular telescope by Père Cherubin, and at the Bairam (487); his household watches the Bairam procession (494); his physician (494, 514, 517)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "cotoner",
+  "forms": [
+   "Cotonero",
+   "Grand Maistre",
+   "grand Maistre",
+   "grand maitre",
+   "son Eminence"
+  ],
+  "leaves": [
+   3,
+   15,
+   16,
+   17,
+   18,
+   20,
+   21,
+   35,
+   36
+  ],
+  "what": [
+   "Grand Master of Malta (Nicolas Cotoner). Receives Guilleragues in bed because of gout, visits the ambassadress carried in a chair, lodges and feeds the embassy for eight days (3, 15-20). Knights complain of his long reign and say his arms, the cotton plant, are on buildings he did not pay for (35-36)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "madame-de-guilleragues",
+  "forms": [
+   "l'Ambassadrice",
+   "L'Ambassadrice",
+   "l'ambassadrice",
+   "L'ambassadrice"
+  ],
+  "leaves": [
+   6,
+   15,
+   16,
+   17,
+   18,
+   20
+  ],
+  "what": [
+   "Wife of the ambassador. Embarks with him at Toulon (6); visited at Malta by the Grand Master, he speaking Italian and she French (16-18)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "mademoiselle-de-guilleragues",
+  "forms": [
+   "mademoiselle de Guilleragues",
+   "Madamoiselle de Guilleragues"
+  ],
+  "leaves": [
+   6,
+   17,
+   20
+  ],
+  "what": [
+   "Daughter of the ambassador; embarks at Toulon (6); visited by the Grand Master at Malta (17, 20)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "nau",
+  "forms": [
+   "Pere Nau"
+  ],
+  "leaves": [
+   6,
+   48
+  ],
+  "what": [
+   "Jesuit, superior of the Aleppo mission, returning there on the flute. Author of a printed relation of Galilee and a full Relation of the voyage to the Holy Land made with Galland and Nointel (6). Visits the French major at Argostoli with Galland (48)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "besnier",
+  "forms": [
+   "Benier",
+   "Besnier",
+   "Beinier",
+   "Pere Benier",
+   "P[ere]. Benier"
+  ],
+  "leaves": [
+   6,
+   34,
+   48,
+   510,
+   511,
+   512,
+   513,
+   514,
+   515
+  ],
+  "what": [
+   "Jesuit on the flute, learned in the history of languages; a later note says he published a 'projet sur les Langues' (6). Could not find a Virgil in the Jesuit house at Malta (34). Visits the major at Argostoli (48). Spelled Benier, Besnier and (struck) Beinier; one man.",
+   "Père Benier (reading doubtful, perhaps Besnier), from whom Galland parted at Milo over a year before; found again at Constantinople. With a nephew of Cardinal Chigi he observed the under-current of the Bosphorus with a sounding lead and a knotted line, drew water from the bottom and weighed it, and carried a tube of quicksilver up Mount Olympus of Bithynia (510-515)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "nointel",
+  "forms": [
+   "De pointel",
+   "de Nointel",
+   "De Nointel",
+   "Nointel"
+  ],
+  "leaves": [
+   6,
+   48,
+   68,
+   186,
+   249,
+   262,
+   277,
+   286,
+   327,
+   399,
+   434
+  ],
+  "what": [
+   "Former ambassador, with whom Galland and Father Nau travelled to the Holy Land (6, 48); a captain of his suite to Jerusalem was enslaved at Milo (68). The form 'De pointel' on leaf 6 is doubtful and is taken to be Nointel.",
+   "Former ambassador, returning to France on the king's ship; Galland goes to greet him at the anchorage between Argentiere and Milo and hears of the curiosities he has acquired (186). A struck passage mentions his debts to Turkish and Jewish creditors, settled by Magy (249).",
+   "French ambassador before Guilleragues. Had a copy made of the golden bulls of Neamoni on his way to Hierusalem, Galland with him (262); let into the castle of Chio in 1675 to shelter him from soldiers of the Tripoli corsairs (277); heard Father Lumaca preach at Naxie (286); obtained the attestations of the Greek patriarchs, metropolitans and monasteries on the Eucharist (327).",
+   "The marquis de Nointel, French ambassador at the Porte. Galland was in his suite at Jerusalem (399) and passed through Metelin with him six years earlier, in September (434)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "la-porte",
+  "forms": [
+   "de La Porte",
+   "de la porte",
+   "De la Porte",
+   "de la Porte",
+   "Marquis de la Porte"
+  ],
+  "leaves": [
+   6,
+   8,
+   9,
+   15,
+   37,
+   58,
+   60,
+   63,
+   186,
+   188,
+   189,
+   202
+  ],
+  "what": [
+   "Marquis de La Porte, commander of the king's ship le Hardi (6). Demands the salute at Cagliari and forbids landing (8-9); salutes at Malta (15); leaves Malta 6 October (37); returns the salute at Cerigo (58); takes a Milo pilot for the Archipelago (60, 63).",
+   "Commander of the king's ship that carried Guilleragues; takes on fourteen Turkish slaves at Milo for the king's galleys (185-186, 202); declared at Constantinople that he would perish sooner than give up a slave who took refuge on board, and carries about fifty to France (188-189)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "vignancour",
+  "forms": [
+   "Vignancour"
+  ],
+  "leaves": [
+   7,
+   21,
+   36
+  ],
+  "what": [
+   "Knight of Malta who takes passage from Toulon to Malta (7); entertains Guilleragues (21); expected to stand for Grand Master, though a later note says a French knight caused his rejection (36)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "faur",
+  "forms": [
+   "Marquis de Faur"
+  ],
+  "leaves": [
+   9
+  ],
+  "what": [
+   "One of two French officers detained at Cagliari in reprisal, for not re-embarking quickly enough when the French fugitive was carried off (9)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "seppeville",
+  "forms": [
+   "euille qui les Commandoit"
+  ],
+  "leaves": [
+   11
+  ],
+  "what": [
+   "Commander of four king's ships come from Tripoli, asked by Guilleragues to thank the President of Cagliari (11). The name is written 'Setteuille' corrected to 'Seppeuille' over a line break, so only its ending can be given as a form."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "pliny",
+  "forms": [
+   "Pline"
+  ],
+  "leaves": [
+   12,
+   44,
+   70,
+   74,
+   96,
+   104,
+   163,
+   405,
+   406,
+   408,
+   410,
+   450,
+   453,
+   454
+  ],
+  "what": [
+   "Pliny the Naturalist, Natural History. Cited for Ægimori (12), the circuit of Cephalonia, 91 miles (44), Milo as the roundest island (70), and the sulphur of Melos, 'Sed Nobilissimum ... in Melo insulâ', margin 'L. 35. ch. 15.' (74).",
+   "Pliny, Natural History: cited for Terra Cimolia (96), for lentisk oil in books 15 and 24 (104), and for the name Porphyris of Cerigo (163).",
+   "Pliny, Natural History. Cited for the earlier names of Lesbos (405), its circuit (406), its eight towns (408) and its mountains (410). Galland carried the book with him (405).",
+   "Pliny, Natural History: describes the Troad coast confusedly compared with Strabo (450); book 4 ch. 12 and book 5 ch. 32 cited for the extent of the Hellespont as far as Priapus, which Galland prefers to Strabo's view (453-454)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "mattia-preti",
+  "forms": [
+   "Caualier Matthias",
+   "Matthias"
+  ],
+  "leaves": [
+   15,
+   22,
+   23,
+   32
+  ],
+  "what": [
+   "Painter at Malta (Mattia Preti), still living and very old. Painted the vault of St John's in three years (15, 32), the Philosophy consoling Boethius in the Grand Prior's cabinet (22-23), pictures in the Jesuit church, the Family of Darius and an Apelles (33). Galland faults his 'Costumé'."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "gattola",
+  "forms": [
+   "D. Carlo",
+   "Gattola"
+  ],
+  "leaves": [
+   21
+  ],
+  "what": [
+   "D. Carlo Gattola, Neapolitan knight at Malta with rooms full of curiosities; gives Guilleragues a painting of the school of Raphael (21)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "michelangelo",
+  "forms": [
+   "Michel Ange"
+  ],
+  "leaves": [
+   21
+  ],
+  "what": [
+   "An ivory crucifix said to be his work, in Gattola's cabinet (21)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "raphael",
+  "forms": [
+   "Raphaël"
+  ],
+  "leaves": [
+   21
+  ],
+  "what": [
+   "A painting of his school given to Guilleragues by Gattola (21)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "humieres",
+  "forms": [
+   "Humieres"
+  ],
+  "leaves": [
+   21
+  ],
+  "what": [
+   "M. d'Humieres, knight at Malta who entertains Guilleragues (21)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "spon",
+  "forms": [
+   "Spon",
+   "r. spon",
+   "spon fut",
+   "r spon"
+  ],
+  "leaves": [
+   22,
+   23,
+   25,
+   27,
+   29,
+   60,
+   63,
+   219,
+   233
+  ],
+  "what": [
+   "Jacob Spon of Lyon. His friend Chaillou shows Galland collections at Malta (22-23, 25). Galland sent him his French translation of Scilla to print; later notes say Spon died in 1685 or 1686 and the translation was lost when he left Lyon (27, 29). His Voyage is cited for Antoine Chastaignier (60, 63).",
+   "Jacob Spon: his quarrel with Guillet over Syra (219); Galland sends him copies of the Smyrna inscriptions for his collection (233)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "chaillou",
+  "forms": [
+   "Chaillou"
+  ],
+  "leaves": [
+   22,
+   23,
+   26,
+   28
+  ],
+  "what": [
+   "Friend of Spon at Malta, collector of imperial and Sicilian coins; takes Galland to the Grand Prior's pictures, a Maltese physician's cabinet and to Buonamico (22-23, 26, 28)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "boethius",
+  "forms": [
+   "Boece"
+  ],
+  "leaves": [
+   22
+  ],
+  "what": [
+   "Subject of Mattia Preti's painting of Philosophy consoling Boethius, in the Grand Prior's cabinet at Malta (22)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "buonamico",
+  "forms": [
+   "Buonamico",
+   "Bonamy",
+   "Bonami"
+  ],
+  "leaves": [
+   26,
+   27,
+   28,
+   30
+  ],
+  "what": [
+   "Maltese physician of the hospital, called M. Bonamy by the French; travelled in France, Holland and Germany. His writing prompted Scilla's book, to whose view he has come round (26-28). In the last plague he appealed to the Paris faculty; is writing a dissertation on the medals of St Helena; introduces Galland to the Inquisitor (27, 30)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "scilla",
+  "forms": [
+   "Scilla",
+   "scilla"
+  ],
+  "leaves": [
+   26,
+   27,
+   28,
+   29
+  ],
+  "what": [
+   "Agostino Scilla, painter of Messina. Author of a work in Italian, printed at Naples in 1670, proving that the 'tongues of serpents' of Malta and other petrified bodies were formed in the sea (26, 28). Gave Galland a copy at Messina eighteen months earlier; Galland translated it into French (27, 29)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "cantelmi",
+  "forms": [
+   "Cantelmi",
+   "L'inqui=siteur"
+  ],
+  "leaves": [
+   30,
+   31
+  ],
+  "what": [
+   "Monsignor Cantelmi of Naples, Inquisitor at Malta for six months, with a cabinet of medals; knows Greek; expects the nunciature to the Swiss Catholic cantons. A later note says he became cardinal and archbishop of Naples (30-31)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "alexander",
+  "forms": [
+   "Alexandre"
+  ],
+  "leaves": [
+   33
+  ],
+  "what": [
+   "Subject of paintings by Mattia Preti: the Family of Darius before Alexander, shown too old, and Apelles painting Alexander's mistress (33)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "darius",
+  "forms": [
+   "Darius"
+  ],
+  "leaves": [
+   33
+  ],
+  "what": [
+   "His mother, wife and daughter are dressed in modern fashion in Preti's painting (33)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "hephaestion",
+  "forms": [
+   "Ephestion"
+  ],
+  "leaves": [
+   33
+  ],
+  "what": [
+   "Left out of Preti's Family of Darius (33)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "apelles",
+  "forms": [
+   "Apelle"
+  ],
+  "leaves": [
+   33
+  ],
+  "what": [
+   "Shown in Spanish dress in a painting by Preti (33)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "virgil",
+  "forms": [
+   "Virgile",
+   "Est in conspectu Tenedos notissima fama"
+  ],
+  "leaves": [
+   34,
+   458
+  ],
+  "what": [
+   "Father Besnier could not find a Virgil in the Jesuit house at Malta (34).",
+   "Virgil, Aeneid 2.21-22, quoted without the author's name on Tenedos in sight of Troy (458)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "caraffa",
+  "forms": [
+   "Caraffa"
+  ],
+  "leaves": [
+   36
+  ],
+  "what": [
+   "Later-hand note: the commander Caraffa was elected Grand Master in place of Vignancour (36)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "cornaro",
+  "forms": [
+   "Cornaro"
+  ],
+  "leaves": [
+   42,
+   43,
+   48
+  ],
+  "what": [
+   "General of the galleys of Venice, at Cephalonia with four galleys; sends no civility to Guilleragues and leaves by night for Corfu (42-43, 48)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "major-of-cephalonia",
+  "forms": [
+   "de la Fleur",
+   "de la fleur"
+  ],
+  "leaves": [
+   42,
+   47,
+   48,
+   54
+  ],
+  "what": [
+   "French major (Gouernator delle armi) of Cephalonia, from Pierrelatte, long in Venetian service; lost a leg at the Dardanelles. Entertains Galland, Nau and Besnier and gives him Corinth-grape wine (42, 47-48, 54). The name 'de la Fleur' is struck out both times it was written."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "strabo",
+  "forms": [
+   "Strabon"
+  ],
+  "leaves": [
+   43,
+   44,
+   45,
+   46,
+   349,
+   405,
+   406,
+   409,
+   418,
+   436,
+   440,
+   441,
+   442,
+   445,
+   448,
+   449,
+   453,
+   454,
+   458,
+   477,
+   479
+  ],
+  "what": [
+   "Cited on the name of Cephalonia in Homer's time (43), its circuit of three hundred stades (44), its four cities (45) and the site of the city of the Cranians on the gulf (46). Galland disagrees with him on the name.",
+   "Strabo, Geography. Cited for the site of Phocæa after Leucæ in the gulf of Smyrna (349), the circuit of Lesbos, which Galland thinks corrupt in the copies (406), the learned men of Lesbos (409) and the hill of Eressus (418). Galland carried the book with him (405).",
+   "Strabo, Geography, cited throughout: on Potamon and the famous men of Mytilene (436); the two harbours of Mytilene, quoted (440-441); the gulf of Pyrrha called Euripus (442); the Hecatonnesi (445); Cape Lectos and Ida (448-449); book 13 on the limits of the Hellespont, where Galland thinks him wrong (453-454); circuit of Tenedos (458); book 13 on Paesus between Lampsacus and Parium (477); 'Resiston' for Rodosto (479)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "ulysses",
+  "forms": [
+   "Vlisse"
+  ],
+  "leaves": [
+   43
+  ],
+  "what": [
+   "Thiaki is the ancient Ithaca, his country (43)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "homer",
+  "forms": [
+   "Homere"
+  ],
+  "leaves": [
+   44,
+   307,
+   319,
+   449,
+   477
+  ],
+  "what": [
+   "Galland holds that Cephalonia already had that name in Homer's time, the word being left out of his poems for the metre (44).",
+   "Said by authors to have worked on his poems at Volisso (307). Galland buys at Chio a folio Iliad on paper finished in 1486, with an interlinear gloss in ancient Greek in red; regrets not finding a matching Odyssey (319).",
+   "Homer: his poems made the country of Troy famous (449); the Iliad mentions Paesus (477)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "la-guilletiere",
+  "forms": [
+   "De la Guilletiere",
+   "De la guilletiere"
+  ],
+  "leaves": [
+   44,
+   57
+  ],
+  "what": [
+   "Author of Athenes Ancienne et Moderne. Named as a type of carping critic (44); has already written of Modon, Coron and Cape Matapan (57)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "c-antonius",
+  "forms": [
+   "C. Antonius"
+  ],
+  "leaves": [
+   45
+  ],
+  "what": [
+   "Cicero's colleague in the consulship, who began to build a town in Cephalonia during his exile, after Strabo (45)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "cicero",
+  "forms": [
+   "Ciceron"
+  ],
+  "leaves": [
+   45
+  ],
+  "what": [
+   "Named as colleague of C. Antonius (45)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "grand-seigneur",
+  "forms": [
+   "grand Seigneur",
+   "Grand Seigneur",
+   "Gr[and]. Seigneur",
+   "grand seigneur",
+   "Sa Hautesse",
+   "G[rand]. S[eigneur].",
+   "Gr[and] Seigneur",
+   "sa Hautesse",
+   "G[rand] S[eigneur]",
+   "Grand Seig[neu]r.",
+   "G[rand]. Seigneur"
+  ],
+  "leaves": [
+   46,
+   47,
+   50,
+   60,
+   63,
+   68,
+   83,
+   102,
+   103,
+   117,
+   120,
+   121,
+   122,
+   145,
+   187,
+   188,
+   190,
+   203,
+   212,
+   247,
+   282,
+   288,
+   293,
+   298,
+   316,
+   330,
+   333,
+   388,
+   389,
+   426
+  ],
+  "what": [
+   "The Ottoman sultan. Peace with Venice forbids fortifying Cephalonia and Zante (46); his galleys defeated at the Dardanelles (47); his galleys at Thermia and Milo (60, 63, 68, 83).",
+   "The Ottoman sultan: his galleys (102, 145); orders to a vizier come from him alone (117); the Janissaire Aga at the Porte (120); claims a sum from Venice for a ship wrecked at the Garbuges (121); the Beg of one of his galleys (122).",
+   "The Ottoman sultan, not named. Guilleragues has not yet had audience of him (187); his galleys (188, 190, 203); the islands pay him the carach (203); a paper cut-out of his Seraglio (247); his march to the mosque and journey to Adrianople listed in the contents (212).",
+   "The sultan, not named. Privileges of the Christians of Chio in his empire (282); at war with Venice over Candie (288); taxes (293); Chio made subject to him (298); Greeks under his rule (330); his galleys in the port of Chio (316); the Dutch resident's secretary counted his subject (333).",
+   "The sultan. The monastery owes his Serrail 100 quintals of oil a year, carried at its own cost wherever he is (388-389); the French are free to travel in his lands (426)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "marcello-morasini",
+  "forms": [
+   "Marcello Morasini"
+  ],
+  "leaves": [
+   47
+  ],
+  "what": [
+   "Venetian general under whom the Grand Seigneur's galleys were defeated at the Dardanelles (47). Written as one name; possibly a conflation of Marcello and Morosini."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "metaxas-the-younger",
+  "forms": [
+   "Jeune Metaxas",
+   "jeune Metaxas",
+   "Metaxa agissoit",
+   "metaxas"
+  ],
+  "leaves": [
+   48,
+   49,
+   50
+  ],
+  "what": [
+   "Son of the chief of the Metaxas, now a refugee at Toulon. Insulted by the Vaivode of Clarence, he armed a brigantine at Corfu, ambushed him near Clarence, mutilated and beheaded him; the Venetians sent him away for some years (48-50)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "vaivode-of-clarence",
+  "forms": [
+   "Vaiuode du Lieu"
+  ],
+  "leaves": [
+   49,
+   50
+  ],
+  "what": [
+   "Turkish governor of Clarence, who received the young Metaxas and affronted him; killed by him at sea on his return from Zante (49-50)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "arvieux",
+  "forms": [
+   "Daruieux"
+  ],
+  "leaves": [
+   58,
+   59
+  ],
+  "what": [
+   "The chevalier d'Arvieux, going as consul to Aleppo on a merchant ship; takes leave at Cerigo for Alexandretta (58-59)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "piquet",
+  "forms": [
+   "Piquet"
+  ],
+  "leaves": [
+   58
+  ],
+  "what": [
+   "Bishop of Cesarople, formerly the abbé Piquet and consul at Aleppo, going on mission to Bagdad (58-59)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "bonnet",
+  "forms": [
+   "Iean Bonnet",
+   "Bonnets"
+  ],
+  "leaves": [
+   59,
+   123
+  ],
+  "what": [
+   "Jean Bonnet of Cassis, given the consulate of Salonica by Guilleragues; Galland lands at Milo to travel with him to Candia and Salonica (59). The surname is marked doubtful.",
+   "'Messieurs Bonnets', whom the Dizdar of la Canée helped to keep the French consulate, which they held with distinction (123). Probably the family of the Consul of Thessalonica and his son."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "chastaignier-francois",
+  "forms": [
+   "chastaigner",
+   "francois chastaignier",
+   "castaignier"
+  ],
+  "leaves": [
+   60,
+   63
+  ],
+  "what": [
+   "French consul at Athens. Landed at Patras from Marseille, was taken by bandits of Thermia at Kaki Scala, held for a ransom of a thousand écus and murdered when the Grand Seigneur's galleys arrived (60, 63)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "chastaignier-antoine",
+  "forms": [
+   "Chastaignier"
+  ],
+  "leaves": [
+   60,
+   63
+  ],
+  "what": [
+   "Brother of the consul François, mentioned by Spon in his Voyage (60, 63)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "crevilier",
+  "forms": [
+   "Creuilier",
+   "crevilier"
+  ],
+  "leaves": [
+   61,
+   62,
+   63,
+   64,
+   65,
+   66
+  ],
+  "what": [
+   "Captain, of La Ciotat, the most famous of the Christian corsairs in the Levant. His ship of 36 guns and 260 men was blown up at Stampalia in September by a sailor he had struck; he died with two brothers (61, 63). Stories of his strength and rages (61-66); took over two millions from the Turks; flew the flags of Spain and Villefranche (66-67)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "beaufort",
+  "forms": [
+   "de Beaufort"
+  ],
+  "leaves": [
+   61,
+   64
+  ],
+  "what": [
+   "Crevilier jumped from a ship's stern gallery into a boat before him during the war of Candia (61, 64)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "massamam-beg",
+  "forms": [
+   "Massamam",
+   "Beg de Rhodes"
+  ],
+  "leaves": [
+   68,
+   69
+  ],
+  "what": [
+   "Beg of Rhodes, the Serdar commanding the Grand Seigneur's galleys that came to Milo; took 8,000 écus of carache and a present of 1,000 (68-69). The name is a doubtful reading."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "barozzi",
+  "forms": [
+   "Barozzi"
+  ],
+  "leaves": [
+   69
+  ],
+  "what": [
+   "Greek of Candia who betrayed Venice and caused the loss of Candia; with the Serdar at Milo, blamed for the harshness of his orders (69)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "stephanus-byzantinus",
+  "forms": [
+   "Estienne de Byzance",
+   "Stephanus"
+  ],
+  "leaves": [
+   69,
+   460
+  ],
+  "what": [
+   "Cited for the first settlement of Milo by Phoenicians from Byblus, who called it Byblis (69).",
+   "Stephanus of Byzantium; the maker of the abridgement of his work kept the passage from Aristotle on the republic of Tenedos that explains the coin with the double axe (460)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "capisi",
+  "forms": [
+   "Capisi"
+  ],
+  "leaves": [
+   83
+  ],
+  "what": [
+   "Led a rising at Milo two or three years before, styled himself Protector, wore a gold chain and put the Primates in irons; taken by the galleys and hanged at Constantinople (83)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "consul-of-thessalonica",
+  "forms": [
+   "Consul de Thessalonique",
+   "consul de Tessal",
+   "de Thessalonique etabli",
+   "auparauant Consul de"
+  ],
+  "leaves": [
+   90,
+   91,
+   106,
+   110,
+   112,
+   113
+  ],
+  "what": [
+   "Newly appointed French consul of Thessalonica, formerly consul of Candie, not named. Travels with Galland from Milo to the Argentiere and la Canée to settle affairs (90-92, 106); held at la Sude by a storm (112); falls ill and dies at la Canée, which ends the planned journey to Thessalonica (113). His son had acted as consul of Candie in his place (112); possibly one of the 'Messieurs Bonnets' of 123."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "grand-duke-of-tuscany",
+  "forms": [
+   "Grand Duc"
+  ],
+  "leaves": [
+   92
+  ],
+  "what": [
+   "A Christian privateer at Milo held a commission from the Grand Duke (92); reading marked doubtful."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "pre-georgi",
+  "forms": [
+   "Prè Georgi",
+   "Pré-Georgi",
+   "Prestre Latin",
+   "pretre Latin"
+  ],
+  "leaves": [
+   94,
+   95,
+   105,
+   107
+  ],
+  "what": [
+   "Latin priest of the Argentiere under the Latin bishop of Milo. Shows Galland the silver mine and herborises with him (94-95); names the tragacanth 'Aliphonos' (105); said the All Saints mass in a struck reading (107)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "sakellario-of-argentiere",
+  "forms": [
+   "Sakellario"
+  ],
+  "leaves": [
+   94,
+   95
+  ],
+  "what": [
+   "Greek priest of some distinction at the Argentiere holding the office of Sakellario, second after the Oeconomos; goes with Galland and Prè Georgi to the mine (94-95). Not named."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "oeconomos-of-argentiere",
+  "forms": [
+   "Oeconomos",
+   "Oeco",
+   "oeconome",
+   "Oeconome",
+   "Loeconome"
+  ],
+  "leaves": [
+   94,
+   95,
+   102
+  ],
+  "what": [
+   "The Oeconomos, vicar of the bishop at the Argentiere (94-95). He built a fairly large church and had to pay 600 écus to a commander of the Grand Seigneur's galleys for building without leave of the Porte (102-103)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "genoese-miner-of-argentiere",
+  "forms": [
+   "Genois"
+  ],
+  "leaves": [
+   94,
+   98,
+   99
+  ],
+  "what": [
+   "A powerful Genoese who, having read of a silver mine in the Argentiere, came with galleys and worked it (94); a tower on a rock in the sea and a ruined castle on the heights are attributed to him (98, 99)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "jesus-christ",
+  "forms": [
+   "Jesus christ",
+   "Jesus Christ",
+   "Jesus"
+  ],
+  "leaves": [
+   100,
+   134,
+   135,
+   136,
+   180,
+   259
+  ],
+  "what": [
+   "In pictures in the houses of the Argentiere (100); the Eucharist in Acacius's commentary (134); childhood miracles in the chapter titles of Cartanus's book (135-136).",
+   "In the funeral oration (180) and in the talk with the Papas about the Lord's Prayer (259)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "virgin-mary",
+  "forms": [
+   "S[ainte]. vierge",
+   "la Vierge"
+  ],
+  "leaves": [
+   100
+  ],
+  "what": [
+   "Pictures of the Virgin in the houses of the Argentiere (100)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "saint-george",
+  "forms": [
+   "St george",
+   "St. George"
+  ],
+  "leaves": [
+   100
+  ],
+  "what": [
+   "Pictures of St George on horseback in the houses of the Argentiere (100)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "dioscorides",
+  "forms": [
+   "Dioscoride"
+  ],
+  "leaves": [
+   104
+  ],
+  "what": [
+   "Dioscorides, 'ouvrage des plantes' (De materia medica): cited for the virtues of lentisk oil (104)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "seignelay",
+  "forms": [
+   "Seignelai"
+  ],
+  "leaves": [
+   107
+  ],
+  "what": [
+   "M. de Seignelai: news reaches Milo of his arrival at Marseille, where a galley was put to sea before him in ten hours (107)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "consul-of-thessalonica-son",
+  "forms": [
+   "fils du Consul de Thessalonique"
+  ],
+  "leaves": [
+   110,
+   112
+  ],
+  "what": [
+   "Son of the Consul of Thessalonica; had exercised the consulate of Candie at la Canée until a new consul came six or seven months before. Galland lodges in his house on the port (112). A struck passage has the son or nephew coming to la Sude to meet his father (110)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "governor-of-la-sude",
+  "forms": [
+   "vn Gouuerneur",
+   "et le Gouuerneur"
+  ],
+  "leaves": [
+   110
+  ],
+  "what": [
+   "Venetian governor of la Sude, who shows Galland medals he collects for his patron at Venice, all Latin and common (110). The garrison also has a Proveditor and a General."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "french-consul-canea",
+  "forms": [
+   "Consul de France",
+   "nouueau qui estoit venu",
+   "vn Consul et des Marchands",
+   "m'a fait le Consul"
+  ],
+  "leaves": [
+   112,
+   116,
+   127,
+   150
+  ],
+  "what": [
+   "The new French consul at la Canée, arrived six or seven months earlier, not named. Galland delivers a packet of letters to him (112); he and the French merchants occupy the best houses on the port (116); he gives Galland a stone in the shape of a crab (150). His Capuchin chaplain is at 112."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "capuchin-chaplain-canea",
+  "forms": [
+   "Capucin Aumosnier"
+  ],
+  "leaves": [
+   112
+  ],
+  "what": [
+   "Capuchin father, almoner or chaplain of the French consul at la Canée; Galland enters the town with him and merchants coming back from a burial (112)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "surgeon-canea",
+  "forms": [
+   "Chirurgien"
+  ],
+  "leaves": [
+   112
+  ],
+  "what": [
+   "A surgeon just buried at la Canée, whom Galland had known on his voyage to Jerusalem; not named (112)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "pacha-of-canea",
+  "forms": [
+   "le Pacha",
+   "du Pacha",
+   "Bacha",
+   "celuy qui y commande",
+   "Pacha"
+  ],
+  "leaves": [
+   114,
+   117,
+   118,
+   119,
+   124
+  ],
+  "what": [
+   "The Pacha commanding at la Canée, who lives in the castle (114) and as a vizier takes orders only from the Grand Seigneur (117). The man of about sixty, bedridden, who brought a physician from Constantinople and had a woman strangled and exposed for bewitching his limbs, her son being arrested with her (118-119), over the Cadi's refusal (124), is either he or Scheitan Pacha; the text is ambiguous."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "scheitan-pacha",
+  "forms": [
+   "Scheitan Pacha",
+   "Scheitan"
+  ],
+  "leaves": [
+   117
+  ],
+  "what": [
+   "The 'famous Scheitan Pacha', Pacha of Candie, recovering there from his war expenses; a Portuguese renegade who distinguished himself at the siege of Candie (117). The first text and the later rewrite differ on whether the renegade, vizier and sick man of 117-118 is Scheitan or the commander at la Canée; see pacha-of-canea."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "venier",
+  "forms": [
+   "Venier"
+  ],
+  "leaves": [
+   122
+  ],
+  "what": [
+   "General Venier, Venetian general at la Sude, who enrolled in the garrison eight slaves escaped from a galley at Chio by way of Tino; they were given back to the Beg at la Canée in December 1679 by the Major of la Sude (122)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "bailo-of-venice",
+  "forms": [
+   "Bail de Venise"
+  ],
+  "leaves": [
+   122
+  ],
+  "what": [
+   "The Venetian bailo at Constantinople, pressed by the Beg of the galley, has the Proveditor of the Gulf ordered to return the eight slaves (122)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "dizdar-of-canea",
+  "forms": [
+   "Dizdar"
+  ],
+  "leaves": [
+   123
+  ],
+  "what": [
+   "The Dizdar, governor of the place at la Canée: an old man who speaks a mixture of Spanish and Italian, likes the French and served the Bonnets (123)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "cadi-of-canea",
+  "forms": [
+   "Cadis"
+  ],
+  "leaves": [
+   123,
+   124
+  ],
+  "what": [
+   "The Cadi of la Canée has little authority; he refused to subscribe to the sentence on the woman accused of magic (123-124)."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "cureau-de-la-chambre-marin",
+  "forms": [
+   "Pere vn des plus fameux Medecins"
+  ],
+  "leaves": [
+   130
+  ],
+  "what": [
+   "The addressee's father, called one of the most famous physicians of the age; not named (130). Presumably Marin Cureau de La Chambre."
+  ]
+ },
+ {
+  "type": "person",
+  "key": "acacius-of-saint-sabas",
+  "forms": [
+   "Acacius"
+  ],
+  "leaves": [
+   134
+  ],
+  "what": [
+   "Acacius, abbot and monk of Saint Sabba in Palestine, author of a commentary on the Canon of André de Crete. Galland buys a manuscript of it at la Canée and believes it unprinted; it bears on the change of the bread and wine (134)."
+  ]
+ }
+]

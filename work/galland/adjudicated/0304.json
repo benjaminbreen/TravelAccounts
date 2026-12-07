@@ -1,0 +1,16 @@
+[
+ {
+  "first": "drap",
+  "second": "draps",
+  "correct": "draps",
+  "verdict": "second",
+  "note": "final s after p"
+ },
+ {
+  "first": "quatreuingt",
+  "second": "quatrevingt",
+  "correct": "quatrevingt",
+  "verdict": "second",
+  "note": "pointed v"
+ }
+]

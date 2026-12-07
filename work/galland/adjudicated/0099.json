@@ -1,0 +1,22 @@
+[
+ {
+  "first": "d",
+  "second": "",
+  "correct": "d'",
+  "verdict": "first",
+  "note": "A small d' stands under D'antiquité with no clear strike; it is superseded by D'antiquité."
+ },
+ {
+  "first": "vrai",
+  "second": "",
+  "correct": "vrai[?]",
+  "verdict": "unreadable",
+  "note": "A short interlinear word, not legible; whether it is struck is not clear."
+ },
+ {
+  "first": "",
+  "second": "y",
+  "correct": "y",
+  "verdict": "second"
+ }
+]

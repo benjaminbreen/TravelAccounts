@@ -1,0 +1,53 @@
+[
+ {
+  "first": "cette",
+  "second": "ceste",
+  "correct": "ceste",
+  "verdict": "second"
+ },
+ {
+  "first": "en portasse",
+  "second": "emportasse",
+  "correct": "emportasse",
+  "verdict": "second"
+ },
+ {
+  "first": "Gala",
+  "second": "Gala=",
+  "correct": "Gala=",
+  "verdict": "second"
+ },
+ {
+  "first": "trouvois",
+  "second": "trouuais",
+  "correct": "trouvais",
+  "verdict": "neither",
+  "note": "Later hand: v, and the ending is -ais."
+ },
+ {
+  "first": "et de",
+  "second": "",
+  "correct": "",
+  "verdict": "second",
+  "note": "Both the 'et' and the short word before 'd'une' are blotted out. The struck word is two letters ('de'), not 'de la'."
+ },
+ {
+  "first": "espineuse",
+  "second": "epineuse",
+  "correct": "epineuse",
+  "verdict": "second"
+ },
+ {
+  "first": "toujour",
+  "second": "toujours",
+  "correct": "toujours",
+  "verdict": "second"
+ },
+ {
+  "first": "inelle",
+  "second": "nelle",
+  "correct": "Pimp^re^inelle",
+  "verdict": "first",
+  "note": "The base word is 'Pimpinelle' with 're' written above after 'Pimp'; the i is not struck."
+ }
+]

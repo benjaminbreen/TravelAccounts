@@ -1,0 +1,16 @@
+[
+  {
+    "first": "objectai",
+    "second": "obiectai",
+    "correct": "objectai",
+    "verdict": "first",
+    "note": "j with a descender."
+  },
+  {
+    "first": "iouir",
+    "second": "joüir",
+    "correct": "joüir",
+    "verdict": "second",
+    "note": "j with a descender; diaeresis over the u."
+  }
+]

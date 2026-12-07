@@ -1,0 +1,16 @@
+[
+ {
+  "first": "",
+  "second": "+++",
+  "correct": "^+++^",
+  "verdict": "second",
+  "note": "sign of three crosses above the line before \"nous\", the same as on the page before; no struck \"et\""
+ },
+ {
+  "first": "τ",
+  "second": "τȣ",
+  "correct": "του",
+  "verdict": "equivalent",
+  "note": "the ου ligature; written out as του per the brief"
+ }
+]

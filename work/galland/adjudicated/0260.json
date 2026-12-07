@@ -1,0 +1,21 @@
+[
+ {
+  "first": "",
+  "second": "de",
+  "correct": "^de^",
+  "verdict": "second",
+  "note": "de written above the struck du at the line end, with a caret after viande,."
+ },
+ {
+  "first": "Neanmoins",
+  "second": "Neantmoins",
+  "correct": "Neantmoins",
+  "verdict": "second"
+ },
+ {
+  "first": "user",
+  "second": "vser",
+  "correct": "vser",
+  "verdict": "second"
+ }
+]

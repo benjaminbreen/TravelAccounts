@@ -1,0 +1,20 @@
+{
+  "leaf": 14,
+  "kind": "journal",
+  "running_head": "12",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "",
+      "date_iso": null,
+      "place_ms": "Malthe.",
+      "margin": "Malthe.\n=de ses Legumes",
+      "text": "~~habitées par les Sarazins, qui n'auoient[?] penetré~~\n~~plus auant iusques dans la Sicile, dont ils s'~~\n~~estoient rendus les Maistres~~. La Mer des enui\nrons de cette Isle est sujette a de grandes tempestes.\n^~~C'est de la que [illegible]~~^\n~~Ce qui fait que~~ les Matelots de Prouence l'\nappellent, La _Patoüillerie_, pour signifier l'em=\nbarras qu'ils y trouuent.\nEnfin nous arriuasmes a Malte aprés\nauoir passé deuant le Goze, ~~qui est vne~~ petite\nIsle d'ou elle tire la plus grande partie de ses fruits ^et^ ^de ses Legumes^\n^~~[illegible]~~^\n~~prouisions de bouche~~. Elle n'en est separée\nque par vn tres petit trajet. Les anciens l'ont\nappellée _Gaulos_, et i'ay veu vne medaille anti=\nque qui ~~a~~ y a esté frappée auec le mot ΓΑΥΛΙΤΩΝ.\nEntre cette Isle et l'Isle de Malte, il y en\na vne autre petite qui n'a pas vne lieüe de\nCirconference, qu'on appelle L'Isle de Cumin,\na cause qu'elle produit en tres grande quantité\nLa plante de mesme nom, dont les Maltois re\ncüeillent la graine pour ~~en~~ faire trafic en\ndifferens endroits.\nLe Vaisseau du Roy entra ~~donc~~ dans le\nport de Malte, et moüilla deuant la nouuelle",
+      "translation": "The sea around this island is subject to great storms. The sailors of Prouence [Provence] call it La Patoüillerie, to express the trouble they meet with there.\n\nAt last we arrived at Malte [Malta] after passing the Goze [Gozo], a small island from which it draws the greater part of its fruit and vegetables. It is separated from it only by a very short crossing. The ancients called it Gaulos, and I have seen an ancient medal struck there with the word ΓΑΥΛΙΤΩΝ [of the Gaulitans]. Between this island and the island of Malta there is another small one, less than a league in circumference, called the Isle de Cumin [Comino], because it produces in very great quantity the plant of the same name, whose seed the Maltese gather to trade in various places.\n\nThe King's ship then entered the port of Malta and anchored in front of the new",
+      "lat_ms": "",
+      "lon_ms": ""
+    }
+  ],
+  "uncertain": "The first three lines are struck through and bracketed on the right; 'n'auoient' is a doubtful reading. A struck insertion above 'Ce qui fait que' (beginning 'C'est de la que') and a struck insertion above 'prouisions de bouche' are illegible. The margin addition '=de ses Legumes' and the 'et' after 'fruits' appear to be in a later hand, as does the margin heading 'Malthe.' A few dots stand before 'Entre cette Isle'. 'Patoüillerie' and 'Gaulos' are underlined. The Greek word is read as ΓΑΥΛΙΤΩΝ.",
+  "summary": "Galland notes the storms round Pantelleria, which Provençal sailors call 'la Patoüillerie'. The ship passes Gozo (ancient Gaulos, with a coin inscribed ΓΑΥΛΙΤΩΝ) and Comino, named for its cumin, and enters the port of Malta."
+}

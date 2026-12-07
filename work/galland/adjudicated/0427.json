@@ -1,0 +1,36 @@
+[
+ {
+  "first": "imprudence",
+  "second": "impudence",
+  "correct": "impudence",
+  "verdict": "second",
+  "note": "no r after p"
+ },
+ {
+  "first": "soufferts",
+  "second": "souffertes",
+  "correct": "souffertes",
+  "verdict": "second"
+ },
+ {
+  "first": "sejour",
+  "second": "seiour",
+  "correct": "sejour",
+  "verdict": "first",
+  "note": "j with descender"
+ },
+ {
+  "first": "em=",
+  "second": "em",
+  "correct": "em",
+  "verdict": "second",
+  "note": "line-end stroke is a long filler dash, not a hyphen"
+ },
+ {
+  "first": "quitterent",
+  "second": "quiterent",
+  "correct": "quiterent",
+  "verdict": "second",
+  "note": "one t"
+ }
+]

@@ -1,0 +1,16 @@
+[
+ {
+  "first": "ca",
+  "second": "Ca=",
+  "correct": "Ca=",
+  "verdict": "second",
+  "note": "large C; double stroke at the line end"
+ },
+ {
+  "first": "four",
+  "second": "four=",
+  "correct": "four=",
+  "verdict": "second",
+  "note": "double stroke = divides the word at the line end"
+ }
+]

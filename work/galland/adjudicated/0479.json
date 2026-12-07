@@ -1,0 +1,15 @@
+[
+  {
+    "first": "qu",
+    "second": "",
+    "correct": "~~qu'~~",
+    "verdict": "second",
+    "note": "the stroke through 'signifient' runs on through qu'"
+  },
+  {
+    "first": "costeaux",
+    "second": "costaux",
+    "correct": "costaux",
+    "verdict": "second"
+  }
+]

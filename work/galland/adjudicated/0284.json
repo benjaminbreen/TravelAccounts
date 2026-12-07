@@ -1,0 +1,16 @@
+[
+ {
+  "first": "",
+  "second": "et a pousser",
+  "correct": "et ~~tant~~ ^a pousser[?]^",
+  "verdict": "second",
+  "note": "the stroke begins after et; small faint words above tant, a pousser probable"
+ },
+ {
+  "first": "coeurs",
+  "second": "cœurs",
+  "correct": "coeurs",
+  "verdict": "equivalent",
+  "note": "oe written as a ligature; spelling out is a convention"
+ }
+]

@@ -1,0 +1,16 @@
+[
+  {
+    "first": "Vsage",
+    "second": "Usage",
+    "correct": "Vsage[?]",
+    "verdict": "first",
+    "note": "The capital is pointed; doubt kept."
+  },
+  {
+    "first": "V",
+    "second": "Vif",
+    "correct": "Vif[?]",
+    "verdict": "second",
+    "note": "V, a point, and f with a long descender before 'argent'."
+  }
+]

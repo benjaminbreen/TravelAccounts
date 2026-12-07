@@ -1,0 +1,63 @@
+[
+  {
+    "first": "",
+    "second": "Nous fismes voile",
+    "correct": "Nous fismes voile ^au coucher du Soleil^",
+    "verdict": "second",
+    "note": "Placement of the insertion: it is written above the struck 'sans atten-' at the end of line 2, after 'voile', so it follows 'Nous fismes voile'."
+  },
+  {
+    "first": "Nous fismes voile",
+    "second": "",
+    "correct": "Nous fismes voile ^au coucher du Soleil^",
+    "verdict": "second",
+    "note": "Same difference of placement as the record before."
+  },
+  {
+    "first": "pas",
+    "second": "",
+    "correct": "~~pas~~",
+    "verdict": "second",
+    "note": "'pas' in the interlinear 'eussions pas pû' has a stroke through it."
+  },
+  {
+    "first": "differ",
+    "second": "differé",
+    "correct": "differ~~é~~^rent^",
+    "verdict": "first",
+    "note": "The stroke that cancels 'iusques' begins over the end of 'differé'; 'rent' is written above."
+  },
+  {
+    "first": "minuit",
+    "second": "minuict",
+    "correct": "minuict",
+    "verdict": "second"
+  },
+  {
+    "first": "obligez",
+    "second": "obliges",
+    "correct": "obligez",
+    "verdict": "first",
+    "note": "Final letter is the later hand's z, not its round s."
+  },
+  {
+    "first": "",
+    "second": "et",
+    "correct": "et",
+    "verdict": "second",
+    "note": "The 'et' that opens the line 'et se mit au Leuant' is not reached by the stroke."
+  },
+  {
+    "first": "souflé",
+    "second": "soufflé",
+    "correct": "soufflé",
+    "verdict": "second"
+  },
+  {
+    "first": "de crainte",
+    "second": "craintt",
+    "correct": "de ~~peur~~ ^crainte^",
+    "verdict": "first",
+    "note": "'de' is not struck; the last letter of the cramped insertion is taken as e."
+  }
+]

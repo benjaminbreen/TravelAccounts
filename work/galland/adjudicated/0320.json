@@ -1,0 +1,9 @@
+[
+ {
+  "first": "mon=",
+  "second": "mon",
+  "correct": "mon",
+  "verdict": "second",
+  "note": "line-end mark is the single long filler stroke, not a hyphen or =; left out; the = stands at the start of the next line (=de)"
+ }
+]

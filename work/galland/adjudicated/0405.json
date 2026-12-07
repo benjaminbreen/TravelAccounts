@@ -1,0 +1,36 @@
+[
+ {
+  "first": "Cabanne",
+  "second": "Cabane",
+  "correct": "Cabanne",
+  "verdict": "first"
+ },
+ {
+  "first": "an=",
+  "second": "an",
+  "correct": "an-",
+  "verdict": "neither",
+  "note": "one faint short stroke after the divided word"
+ },
+ {
+  "first": "tes=",
+  "second": "tes",
+  "correct": "tes-",
+  "verdict": "neither",
+  "note": "one faint short stroke after the divided word"
+ },
+ {
+  "first": "de=",
+  "second": "de",
+  "correct": "de-",
+  "verdict": "neither",
+  "note": "one faint short stroke after the divided word"
+ },
+ {
+  "first": "sejour",
+  "second": "seiour",
+  "correct": "sejour",
+  "verdict": "first",
+  "note": "j descends below the line"
+ }
+]

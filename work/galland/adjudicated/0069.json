@@ -1,0 +1,37 @@
+[
+ {
+  "first": "",
+  "second": "tant",
+  "correct": "tant",
+  "verdict": "second",
+  "note": "The word is slightly smudged, not struck."
+ },
+ {
+  "first": "Massaman",
+  "second": "Massamam",
+  "correct": "Massamam[?]",
+  "verdict": "second",
+  "note": "Three minims after the last a; the final letter could still be an n with a trailing stroke."
+ },
+ {
+  "first": "mé",
+  "second": "=mé",
+  "correct": "=mé",
+  "verdict": "second",
+  "note": "A double hyphen stands at the start of the line."
+ },
+ {
+  "first": "Estienne",
+  "second": "Etienne",
+  "correct": "Estienne",
+  "verdict": "first",
+  "note": "Long s before the t."
+ },
+ {
+  "first": "Mylos",
+  "second": "Μηλος",
+  "correct": "Μῆλος",
+  "verdict": "second",
+  "note": "Greek letters: eta with a circumflex, lambda."
+ }
+]

@@ -1,0 +1,21 @@
+[
+ {
+  "first": "chure",
+  "second": "cheure",
+  "correct": "cheure",
+  "verdict": "second"
+ },
+ {
+  "first": "milles",
+  "second": "mille",
+  "correct": "mille~~s~~",
+  "verdict": "second",
+  "note": "final s cancelled by a heavy vertical stroke, as the second reading gives it"
+ },
+ {
+  "first": "excellens vins",
+  "second": "excellent vin",
+  "correct": "excellens vins",
+  "verdict": "first"
+ }
+]

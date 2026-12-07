@@ -1,0 +1,16 @@
+[
+  {
+    "first": "Ve=",
+    "second": "Ve",
+    "correct": "Ve=",
+    "verdict": "first",
+    "note": "A clear double stroke after Ve."
+  },
+  {
+    "first": "ra=",
+    "second": "ra",
+    "correct": "ra-",
+    "verdict": "neither",
+    "note": "Single stroke, not double."
+  }
+]

@@ -1,0 +1,21 @@
+[
+  {
+    "first": "Serden ghetchti",
+    "second": "Serdenghetchti",
+    "correct": "Serden ghetchti",
+    "verdict": "equivalent",
+    "note": "Minor difference in a foreign word: word division only; a small gap stands before 'gh'."
+  },
+  {
+    "first": "calotte",
+    "second": "calote",
+    "correct": "calotte",
+    "verdict": "first"
+  },
+  {
+    "first": "arc",
+    "second": "arcs",
+    "correct": "arcs",
+    "verdict": "second"
+  }
+]

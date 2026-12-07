@@ -1,0 +1,16 @@
+[
+ {
+  "first": "Jesuites",
+  "second": "Jésuites",
+  "correct": "Jésuites",
+  "verdict": "second",
+  "note": "accent over e"
+ },
+ {
+  "first": "choeur",
+  "second": "chœur",
+  "correct": "choeur",
+  "verdict": "equivalent",
+  "note": "oe written as a ligature; spelling out is a convention"
+ }
+]

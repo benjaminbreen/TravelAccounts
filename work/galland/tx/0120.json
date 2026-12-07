@@ -1,0 +1,22 @@
+{
+ "leaf": 120,
+ "kind": "journal",
+ "running_head": "112",
+ "entries": [
+  {
+   "continued": true,
+   "date_ms": "",
+   "date_iso": null,
+   "place_ms": "La Canée",
+   "margin": "[later hand] [illegible]\n[later hand] #",
+   "text": "a la Porte aupres du Gr[and] Seigneur et le\nJanissaire Aga de la Milice du Caire.\nLes gens ^du reuenu[?]^ sont dispersés en differens postes\npour garder la place, et il y en a toujours\nvn nombre a la Porte auec des Sorbagio[?]\nleurs Capitaines, dans vn corps de garde\n~~garni~~ ^muny^ de Sabres, de piques, ~~de Spontons~~, de\nmasses d'armes, et de gros bastons en forme\nde massües.\n^La garnison de la Canée^ ~~Cette garnison~~ n'est pas ~~extremement~~ ^fort^\nnombreuse ~~quoyque i'aye veu arriuer~~ ^il ~~[illegible]~~ y arriva pendant mon sejour^ vn\nrenfort de Janissaires que les Galeres ap-\nporterent ~~&~~ si l'on en veut croire les\ngens du païs, il n'y a pas plus de dix mille\nTurcs dans toute l'Isle. Je ne veux\n~~point~~ ^pas^ faire ~~[illegible]~~ ^icy^ le Politique, ni ^me^\n~~parler des~~ ^repandre en lieux communs sur les^ moiens faciles de la reconquerir,\npuisque dans l'Estat où sont les choses, on\nne voit pas que ~~personne~~ ^l'on^ prenne grand\ninterest à entreprendre cette expedition.\n~~Cest pourquoy~~ les Venitiens ^qui^ gardent encore\nles ecueils des Garbuges, de la Sude, et de\nSpina longa le long de la Coste Septentrionale",
+   "translation": "at the Porte with the Grand Seigneur, and the Janissary Aga of the militia of Cairo.\n\nThe men of the revenue [?] are spread among different posts to guard the place, and there are always a number of them at the gate with the Sorbagio [?], their captains, in a guardhouse furnished with sabres, pikes, maces and great staves in the form of clubs.\n\nThe garrison of La Canée [Chania] is not very numerous; a reinforcement of Janissaries arrived there during my stay, which the galleys brought, and if one is to believe the people of the country, there are not more than ten thousand Turks in the whole island. I do not wish to play the politician here, nor to spread myself in commonplaces on the easy means of reconquering it, since in the present state of things one does not see that anyone takes great interest in undertaking that expedition. The Venetians, who still hold the rocks of the Garbuges [Gramvousa], of la Sude [Souda] and of Spina longa [Spinalonga] along the northern coast",
+   "lat_ms": "",
+   "lon_ms": "",
+   "lat": null,
+   "lon": null
+  }
+ ],
+ "uncertain": "Page number at top looks like '112' followed by a stroke. The word inserted above 'gens' (read 'du reuenu') is unclear; 'sont' after it may be lightly struck. The left-margin note opposite that line, followed by a dash, is in a later hand and illegible ('on fera que'?). 'Sorbagio' (Turkish corbaci) has a doubtful ending. The interlinear insertion over 'quoyque i'aye veu arriuer' reads approximately 'il en arriua pendant mon seiour'; 'en' is doubtful. The word struck after 'faire' cannot be read. The marginal 'repandre en lieux communs sur les' is marked for insertion in place of struck 'parler des'; it is in a smaller hand, possibly later. 'Cest pourquoy' at the start of the last paragraph is struck and 'qui' inserted. A crossed-lines sign in the left margin is in a later hand. Several words in the first two lines ('Seigneur et le', 'Janissaire Aga') have a line under or through them; treated as underscoring. Adjudicated: the insertion above 'gens' stays doubtful ('du reuenu' or 'du premier'); 'Sorbagio' or 'Sorbagis' cannot be decided; the marginal 'La garnison de la Canée' replaces struck 'Cette garnison'; the interlinear reads 'il [struck word] y arriva pendant mon sejour'.",
+ "summary": "Galland describes the Janissary garrison of La Canée (Chania) in Crete, its guardhouse and arms, and the small number of Turks on the island, then turns to the Venetian-held fortresses of Gramvousa, Souda and Spinalonga."
+}

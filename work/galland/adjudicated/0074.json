@@ -1,0 +1,74 @@
+[
+ {
+  "first": "quarri",
+  "second": "quarri=",
+  "correct": "quarri=",
+  "verdict": "second"
+ },
+ {
+  "first": "ie",
+  "second": "je",
+  "correct": "je",
+  "verdict": "second",
+  "note": "Interlinear revision, j with a descender."
+ },
+ {
+  "first": "trous",
+  "second": "troux",
+  "correct": "troux",
+  "verdict": "second"
+ },
+ {
+  "first": "souffre",
+  "second": "soufre",
+  "correct": "soufre",
+  "verdict": "second",
+  "note": "One f here."
+ },
+ {
+  "first": "J",
+  "second": "I",
+  "correct": "J",
+  "verdict": "first",
+  "note": "The capital descends below the line with a hook."
+ },
+ {
+  "first": "cette",
+  "second": "ceste",
+  "correct": "ceste",
+  "verdict": "second"
+ },
+ {
+  "first": "ie trouuai",
+  "second": "je trouvai",
+  "correct": "je trouvai",
+  "verdict": "second",
+  "note": "Interlinear revision in the lighter hand: je, trouvai."
+ },
+ {
+  "first": "souffres",
+  "second": "soufres",
+  "correct": "soufres",
+  "verdict": "second"
+ },
+ {
+  "first": "Nobi",
+  "second": "Nobi=",
+  "correct": "Nobi=",
+  "verdict": "second",
+  "note": "Two short strokes at the line end."
+ },
+ {
+  "first": "faict",
+  "second": "fait",
+  "correct": "faict",
+  "verdict": "first",
+  "note": "Doubtful; a letter stands between i and t."
+ },
+ {
+  "first": "quarriere",
+  "second": "quarrierre",
+  "correct": "quarrierre",
+  "verdict": "second"
+ }
+]

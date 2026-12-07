@@ -1,0 +1,30 @@
+[
+  {
+    "first": "",
+    "second": "la Place Roiale",
+    "correct": "la Place Roiale ^y compris les edifices qui l'enuironnent^",
+    "verdict": "second",
+    "note": "Placement: the insertion begins above the stop after 'Roiale' and runs into the right margin, so it follows 'la Place Roiale'."
+  },
+  {
+    "first": "fortifications",
+    "second": "edifices",
+    "correct": "edifices",
+    "verdict": "second",
+    "note": "The word is short: e-d-i-f-i-c-e-s."
+  },
+  {
+    "first": "environnent la Place Roiale",
+    "second": "enuironnent",
+    "correct": "enuironnent",
+    "verdict": "second",
+    "note": "Rounded u; the placement is the same difference as the first record."
+  },
+  {
+    "first": "",
+    "second": "tant",
+    "correct": "~~tant~~",
+    "verdict": "first",
+    "note": "A stroke runs from the comma through 'tant' to the q of 'que', longer than this hand's t-bar."
+  }
+]

@@ -1,0 +1,143 @@
+[
+ {
+  "first": "",
+  "second": "auoit",
+  "correct": "auoit (above 'Comme il estoit', not after 'Corsaires')",
+  "verdict": "first",
+  "note": "Placement of the insertion: 'auoit' stands above 'Comme il estoit' in the interlinear addition; 'estoit' there looks struck."
+ },
+ {
+  "first": "les mers du",
+  "second": "la mer de",
+  "correct": "les mers de",
+  "verdict": "neither",
+  "note": "The last word is 'de', before the struck 'le' of the line."
+ },
+ {
+  "first": "auoit",
+  "second": "",
+  "correct": "auoit",
+  "verdict": "first",
+  "note": "Same insertion as the first record."
+ },
+ {
+  "first": "qui",
+  "second": "qu il",
+  "correct": "qu'il",
+  "verdict": "second"
+ },
+ {
+  "first": "acorda",
+  "second": "accorda",
+  "correct": "accorda",
+  "verdict": "second"
+ },
+ {
+  "first": "on",
+  "second": "en",
+  "correct": "en",
+  "verdict": "second"
+ },
+ {
+  "first": "donna",
+  "second": "donnant",
+  "correct": "donnant",
+  "verdict": "second"
+ },
+ {
+  "first": "on",
+  "second": "en",
+  "correct": "en",
+  "verdict": "second",
+  "note": "'Va t'en'."
+ },
+ {
+  "first": "mesche",
+  "second": "meche",
+  "correct": "mesche",
+  "verdict": "first"
+ },
+ {
+  "first": "qui",
+  "second": "pas",
+  "correct": "pas",
+  "verdict": "second"
+ },
+ {
+  "first": "longtemps",
+  "second": "long",
+  "correct": "long",
+  "verdict": "second"
+ },
+ {
+  "first": "temps",
+  "second": "tems",
+  "correct": "tems",
+  "verdict": "second",
+  "note": "No descender for a p."
+ },
+ {
+  "first": "fut",
+  "second": "seroit",
+  "correct": "seroit",
+  "verdict": "second"
+ },
+ {
+  "first": "eut",
+  "second": "auoit",
+  "correct": "auoit",
+  "verdict": "second"
+ },
+ {
+  "first": "mens",
+  "second": "memens",
+  "correct": "memens",
+  "verdict": "second",
+  "note": "Written 'arme-' / 'memens', a slip for 'armemens'."
+ },
+ {
+  "first": "les mers",
+  "second": "mer",
+  "correct": "les mers",
+  "verdict": "first"
+ },
+ {
+  "first": "meme",
+  "second": "mesme",
+  "correct": "meme",
+  "verdict": "first"
+ },
+ {
+  "first": "vn",
+  "second": "un",
+  "correct": "vn",
+  "verdict": "first",
+  "note": "Small interlinear cursive; the letter is rounded and not decisive; old form kept as usual in Galland's hand."
+ },
+ {
+  "first": "grosse",
+  "second": "petite",
+  "correct": "grosse",
+  "verdict": "first"
+ },
+ {
+  "first": "estre estonnantes",
+  "second": "etre etonnant",
+  "correct": "estre estonnantes",
+  "verdict": "first",
+  "note": "Long s visible in both words."
+ },
+ {
+  "first": "temps",
+  "second": "tems",
+  "correct": "tems",
+  "verdict": "second"
+ },
+ {
+  "first": "sautter",
+  "second": "sauter",
+  "correct": "sauter",
+  "verdict": "second",
+  "note": "One crossed t."
+ }
+]

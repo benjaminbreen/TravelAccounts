@@ -1,0 +1,27 @@
+[
+  {
+    "first": "entiere=",
+    "second": "entiere",
+    "correct": "entiere",
+    "verdict": "second",
+    "note": "No dividing mark; the final e ends in a flourish."
+  },
+  {
+    "first": "fimes",
+    "second": "fismes",
+    "correct": "fimes",
+    "verdict": "first"
+  },
+  {
+    "first": "pouuoit",
+    "second": "pourroit",
+    "correct": "pouuoit",
+    "verdict": "first"
+  },
+  {
+    "first": "rendimes",
+    "second": "rendismes",
+    "correct": "rendimes",
+    "verdict": "first"
+  }
+]

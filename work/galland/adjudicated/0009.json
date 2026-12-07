@@ -1,0 +1,94 @@
+[
+ {
+  "first": "le retour de l officier",
+  "second": "",
+  "correct": "~~le retour de l'officier~~",
+  "verdict": "second",
+  "note": "struck through"
+ },
+ {
+  "first": "etoit arriué",
+  "second": "arrivé",
+  "correct": "etoit ~~[illegible]~~ arrivé",
+  "verdict": "neither",
+  "note": "one etoit, underlined rather than struck, with a small struck word beneath it; arrivé with v"
+ },
+ {
+  "first": "auoir",
+  "second": "avoir",
+  "correct": "avoir",
+  "verdict": "second"
+ },
+ {
+  "first": "assés",
+  "second": "assez",
+  "correct": "assez",
+  "verdict": "second"
+ },
+ {
+  "first": "enleuement",
+  "second": "enlevement",
+  "correct": "enlevement",
+  "verdict": "second"
+ },
+ {
+  "first": "pris la fuite",
+  "second": "auoit esté fui",
+  "correct": "~~pris la fuite.~~",
+  "verdict": "second",
+  "note": "the stroke runs through pris la fuite as well"
+ },
+ {
+  "first": "",
+  "second": "et",
+  "correct": "et",
+  "verdict": "second",
+  "note": "et stands before cela"
+ },
+ {
+  "first": "auoient enuie",
+  "second": "avoient envie",
+  "correct": "avoient envie",
+  "verdict": "second"
+ },
+ {
+  "first": "voir",
+  "second": "a",
+  "correct": "~~voir~~ la",
+  "verdict": "neither",
+  "note": "voir is struck; what follows reads la, with no separate a"
+ },
+ {
+  "first": "",
+  "second": "le",
+  "correct": "le",
+  "verdict": "second",
+  "note": "le at the line end is not struck"
+ },
+ {
+  "first": "deuint fauorable",
+  "second": "devint favorable",
+  "correct": "devint favorable",
+  "verdict": "second"
+ },
+ {
+  "first": "###",
+  "second": "# changé a #",
+  "correct": "",
+  "verdict": "equivalent",
+  "note": "keying sign; the foot note placed at the sign by the first reader, at the foot by the second"
+ },
+ {
+  "first": "leuer",
+  "second": "Lever",
+  "correct": "Lever",
+  "verdict": "second"
+ },
+ {
+  "first": "changé a",
+  "second": "",
+  "correct": "changé a",
+  "verdict": "equivalent",
+  "note": "same words; difference of placement among the struck lines"
+ }
+]

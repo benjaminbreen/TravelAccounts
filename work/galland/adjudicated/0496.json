@@ -1,0 +1,56 @@
+[
+  {
+    "first": "",
+    "second": "grand",
+    "correct": "G. ^grand^",
+    "verdict": "equivalent",
+    "note": "'grand' is written directly above 'G.'; the readers placed the insertion before or after it."
+  },
+  {
+    "first": "grand",
+    "second": "",
+    "correct": "G. ^grand^",
+    "verdict": "equivalent",
+    "note": "Same insertion as the previous record."
+  },
+  {
+    "first": "Sorbagis",
+    "second": "Soruagis",
+    "correct": "Soruagis",
+    "verdict": "second",
+    "note": "No ascender; the fourth letter is u or n."
+  },
+  {
+    "first": "chacun",
+    "second": "chascun",
+    "correct": "chascun",
+    "verdict": "second"
+  },
+  {
+    "first": "Majestueux",
+    "second": "Maiestueux",
+    "correct": "Majestueux",
+    "verdict": "first",
+    "note": "The third letter descends below the line."
+  },
+  {
+    "first": "chacune",
+    "second": "chascune",
+    "correct": "chascune",
+    "verdict": "second"
+  },
+  {
+    "first": "des enseignes",
+    "second": "enseigne",
+    "correct": "des enseigne~~s~~",
+    "verdict": "neither",
+    "note": "'vne' is written above 'des', which shows no strike; the final s of 'enseignes' is blotted out."
+  },
+  {
+    "first": "sornée",
+    "second": "semée",
+    "correct": "semée",
+    "verdict": "second",
+    "note": "'parse' is struck at the end of the line above and 'Se' added in the margin before 'mée'."
+  }
+]

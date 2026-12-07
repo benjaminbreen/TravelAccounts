@@ -1,0 +1,9 @@
+[
+ {
+  "first": "Ca",
+  "second": "Ca=",
+  "correct": "Ca=",
+  "verdict": "second",
+  "note": "Double stroke at the line end."
+ }
+]

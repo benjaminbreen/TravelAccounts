@@ -1,0 +1,22 @@
+[
+ {
+  "first": "differentes",
+  "second": "diferentes",
+  "correct": "diferentes",
+  "verdict": "second"
+ },
+ {
+  "first": "",
+  "second": "toutes les",
+  "correct": "",
+  "verdict": "equivalent",
+  "note": "both have \"toutes les\" as a struck interlinear; difference of nesting"
+ },
+ {
+  "first": "Or",
+  "second": "",
+  "correct": "",
+  "verdict": "second",
+  "note": "interlinear \"or\" is blotted out"
+ }
+]

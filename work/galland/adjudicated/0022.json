@@ -1,0 +1,60 @@
+[
+ {
+  "first": "encore",
+  "second": "",
+  "correct": "",
+  "verdict": "second",
+  "note": "encore is struck, as is the word above it"
+ },
+ {
+  "first": "Je trouuai",
+  "second": "J trouvai",
+  "correct": "J'~~y rencontrai~~ ^trouvai a malte^",
+  "verdict": "second"
+ },
+ {
+  "first": "achetent",
+  "second": "acheptent",
+  "correct": "acheptent",
+  "verdict": "second"
+ },
+ {
+  "first": "la",
+  "second": "=la",
+  "correct": "",
+  "verdict": "equivalent",
+  "note": "the = is the key sign of the marginal insertion"
+ },
+ {
+  "first": "autre vn",
+  "second": "autres un",
+  "correct": "autres un",
+  "verdict": "second"
+ },
+ {
+  "first": "",
+  "second": "Il",
+  "correct": "Il",
+  "verdict": "second",
+  "note": "written after a struck or blotted word"
+ },
+ {
+  "first": "vn",
+  "second": "un",
+  "correct": "un",
+  "verdict": "second"
+ },
+ {
+  "first": "mettent",
+  "second": "mette",
+  "correct": "mette",
+  "verdict": "second"
+ },
+ {
+  "first": "ie m attachai",
+  "second": "",
+  "correct": "",
+  "verdict": "second",
+  "note": "the interlined ie m'attachai is struck"
+ }
+]

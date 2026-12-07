@@ -1,0 +1,1920 @@
+[
+ {
+  "type": "goods",
+  "key": "sard-horses",
+  "forms": [
+   "Cheuaux Sardes"
+  ],
+  "leaves": [
+   11
+  ],
+  "what": [
+   "Much esteemed (11)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "wood",
+  "forms": [
+   "du bois, dont on porte"
+  ],
+  "leaves": [
+   13
+  ],
+  "what": [
+   "Wood carried from Pantelleria to Malta, which has none (13)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "wine",
+  "forms": [
+   "le vin qui",
+   "vin rouge",
+   "muscat",
+   "vin d'Espagne",
+   "prouision de vin",
+   "et du vin suffisamment",
+   "achepter du vin",
+   "vin muscat",
+   "maluoisie",
+   "au vin de",
+   "vin",
+   "Vin",
+   "leur vin",
+   "de vin",
+   "du vin",
+   "excellent vin",
+   "excellens vins",
+   "le vin",
+   "vin de Mételin",
+   "en vin"
+  ],
+  "leaves": [
+   13,
+   52,
+   54,
+   70,
+   103,
+   154,
+   155,
+   168,
+   169,
+   170,
+   269,
+   272,
+   309,
+   343,
+   344,
+   347,
+   374,
+   383,
+   384,
+   395,
+   402,
+   411,
+   416,
+   420,
+   438,
+   439,
+   459,
+   471,
+   474
+  ],
+  "what": [
+   "Wine of Pantelleria and Sicily sent to Malta (13); red wine and excellent muscat of Cephalonia (52); wine of Corinth grapes better than Spanish or Canary (54); vines of Milo (70).",
+   "Enough at the Argentiere (103); good lighter wine at the Cisternes, no more malmsey made in Candie, an excellent muscat at forty sols the barrel (154-155); ancient Cythera (168); dear at Cerigo (169-170).",
+   "Grown by the monks of Neamoni (269); given at saint Minas (272); Chio has enough (309); the monk's wine drunk by the Karabourniote (343-344, 347).",
+   "Wine: not issued at the farm or sold by the monks (374, 383-384, 395); strong, drunk neat by the fathers (374); good at Parakila and Vrisia (402, 420); excellent on the island (411); the Aga drinks it in private (416).",
+   "Wine: seawater in the wine at a tavern in Mytilene, though the wine of Metelin keeps its ancient reputation (438-440); muscat wine of Tenedos, excellent (459); a Jew's wine-shop at Gallipoli (471); none at Camarais, where Galland has some left from Smyrna (474)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "medal-cossura",
+  "forms": [
+   "medailles où le mot COSSVRA"
+  ],
+  "leaves": [
+   13
+  ],
+  "what": [
+   "Ancient coins of Pantelleria with COSSVRA in a laurel wreath on the reverse (13)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "medal-gaulos",
+  "forms": [
+   "medaille anti="
+  ],
+  "leaves": [
+   14
+  ],
+  "what": [
+   "Ancient coin struck at Gozo with the word ΓΑΥΛΙΤΩΝ (14)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "cumin",
+  "forms": [
+   "Cumin"
+  ],
+  "leaves": [
+   14
+  ],
+  "what": [
+   "Plant grown in quantity on the Isle de Cumin; the Maltese trade in its seed (14)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "paintings",
+  "forms": [
+   "Tableaux",
+   "tableaux"
+  ],
+  "leaves": [
+   15,
+   21,
+   22,
+   32,
+   33
+  ],
+  "what": [
+   "Pictures at Malta: in the ambassador's palace (15), Gattola's rooms (21), the Grand Prior's cabinet (22), St John's and the Jesuit church (32-33)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "iced-liqueurs",
+  "forms": [
+   "liqueurs glacées",
+   "Liqueurs glacées"
+  ],
+  "leaves": [
+   16,
+   18
+  ],
+  "what": [
+   "Served at all hours by Turkish slaves at Malta (16, 18)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "coffee-tea-chocolate",
+  "forms": [
+   "caffé",
+   "café",
+   "chocolat"
+  ],
+  "leaves": [
+   16,
+   18
+  ],
+  "what": [
+   "Offered in the morning by the slaves at Malta (16 margin, 18)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "ivory-crucifix",
+  "forms": [
+   "Crucifix d'yuoire"
+  ],
+  "leaves": [
+   21
+  ],
+  "what": [
+   "Said to be the work of Michelangelo, in Gattola's cabinet (21)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "imperial-medals",
+  "forms": [
+   "Medailles Imperiales"
+  ],
+  "leaves": [
+   22
+  ],
+  "what": [
+   "Chaillou's collection of imperial and some Sicilian coins, bought from peasants and goldsmiths at Malta (22)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "petrifications",
+  "forms": [
+   "petrifications",
+   "petrification",
+   "Corps petrifiés",
+   "corps petrifiés"
+  ],
+  "leaves": [
+   23,
+   24,
+   25,
+   26,
+   28
+  ],
+  "what": [
+   "Petrified marine bodies from the grotto of St Paul and elsewhere in Malta, in a physician's cabinet; held by him to be sports of nature, by Galland and Scilla to be marine (23-28)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "whale-vertebrae",
+  "forms": [
+   "vertebres de balaines"
+  ],
+  "leaves": [
+   24
+  ],
+  "what": [
+   "Two very large petrified vertebrae (24)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "echinus",
+  "forms": [
+   "Echinus",
+   "Vrsins",
+   "Chastaignes de Mer"
+  ],
+  "leaves": [
+   24
+  ],
+  "what": [
+   "Petrified sea urchins, 'Echinus, ou Vrsins qu'on appelle aussi Chastaignes de Mer' (24)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "serpent-stone",
+  "forms": [
+   "Serpent petrifié",
+   "pretendu Serpent"
+  ],
+  "leaves": [
+   24,
+   25
+  ],
+  "what": [
+   "Stone shown as a petrified serpent; head and tail made by hand (24-25)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "stuffed-birds",
+  "forms": [
+   "Onocrotale",
+   "Phenicoptere",
+   "Heron",
+   "Spatule",
+   "Canards Sauuages"
+  ],
+  "leaves": [
+   25
+  ],
+  "what": [
+   "Dried skins of river birds in the Maltese physician's cabinet: pelican, flamingo, heron, spoonbill, wild ducks (25)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "basil",
+  "forms": [
+   "Basilic"
+  ],
+  "leaves": [
+   25
+  ],
+  "what": [
+   "Malta has nearly fifteen kinds, one with very large, milder leaves (25)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "dried-plants",
+  "forms": [
+   "plantes desseichées"
+  ],
+  "leaves": [
+   25
+  ],
+  "what": [
+   "Herbarium from Italy, Sicily and Malta (25)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "glossopetrae",
+  "forms": [
+   "langues de Serpens de Malte",
+   "de Malte et les autres corps petrifiés"
+  ],
+  "leaves": [
+   26,
+   28
+  ],
+  "what": [
+   "The 'tongues of serpents' of Malta, subject of Scilla's book (26, 28)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "medals-of-st-helena",
+  "forms": [
+   "Medailles de Sainte Helene",
+   "Medailles"
+  ],
+  "leaves": [
+   30
+  ],
+  "what": [
+   "Believed to cure epilepsy; Buonamico argues they are coins of the last Greek emperors, not of Constantine's mother (30)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "medallion-of-faustina",
+  "forms": [
+   "Faustine la Mere"
+  ],
+  "leaves": [
+   30
+  ],
+  "what": [
+   "Latin medallion in the Inquisitor's cabinet: a woman seated on a galley's prow with three or four figures facing (30)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "medals-of-malta",
+  "forms": [
+   "Medailles"
+  ],
+  "leaves": [
+   35
+  ],
+  "what": [
+   "Ancient coins with ΜΕΛΙΤΑΙΩΝ, a veiled woman's head, and on the reverse a four-winged figure or a tripod (35)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "cotton",
+  "forms": [
+   "Coton",
+   "cotonier",
+   "coton"
+  ],
+  "leaves": [
+   36,
+   52,
+   78,
+   309
+  ],
+  "what": [
+   "The cotton plant of the Grand Master's arms (36); cotton grown in Cephalonia (52); cotton stockings at Milo (78).",
+   "Product of Chio (309)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "myrtle",
+  "forms": [
+   "Myrte"
+  ],
+  "leaves": [
+   51
+  ],
+  "what": [
+   "Grows from the rock in Cephalonia (51)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "lentisk",
+  "forms": [
+   "Lentisque",
+   "lentisque",
+   "Lentisques"
+  ],
+  "leaves": [
+   51,
+   55,
+   70,
+   103,
+   104,
+   152,
+   293,
+   294,
+   339
+  ],
+  "what": [
+   "In Cephalonia (51); its seed fattens turkeys and kids (55); on Milo (70).",
+   "Lentisk grows in bushes at the Argentiere; its seed feeds women, children, hens and pigs and gives an oil for eating, burning and medicine (stomach, indigestion; Pliny, Dioscorides), sold at twice the price of olive oil; how it is pressed (103-104). Also on Cap Meleque (152).",
+   "The shrub that bears mastic (293-294); Galland shelters under one on the Isle d'Eglen (339)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "cyclamen",
+  "forms": [
+   "le Cyclami",
+   "le cyclam",
+   "Cyclamine",
+   "cyclamen",
+   "cyclam",
+   "Cyclam"
+  ],
+  "leaves": [
+   51,
+   70,
+   91,
+   105,
+   171,
+   197
+  ],
+  "what": [
+   "In Cephalonia (51) and on Milo (70). Written 'Cyclamine' corrected to 'Cyclamen'.",
+   "Flowering in the rocks at Milo (91) and the Argentiere (105); in leaf at Cerigo (171).",
+   "Cyclamen (written Cyclamines, corrected to Cyclamen): flowers in autumn, leaves in spring (197)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "grain",
+  "forms": [
+   "bled",
+   "orge",
+   "grains",
+   "grains ca"
+  ],
+  "leaves": [
+   52,
+   271,
+   275,
+   309,
+   446,
+   459
+  ],
+  "what": [
+   "Hardly any grows in Cephalonia; brought from the mainland (52).",
+   "Fields sown with grain (271, 275); Chio lacks wheat and brings it from Asia, but grows barley (309).",
+   "Several sorts of grain on the Hecatonnesi (446); Tenedos fertile in wheat (459)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "oil",
+  "forms": [
+   "l'huile"
+  ],
+  "leaves": [
+   52
+  ],
+  "what": [
+   "Produced in Cephalonia (52)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "currants",
+  "forms": [
+   "raisin de Corinthe",
+   "raisin de"
+  ],
+  "leaves": [
+   52,
+   53,
+   54,
+   55
+  ],
+  "what": [
+   "Chief trade of Cephalonia, with the English: duty 15 écus the thousandweight, bought at 20, sold in England at 100 or 120; this year 2,200,000 lb, the record 15 million; how it is dried; wine made of it forbidden (52-55)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "oranges-pomegranates",
+  "forms": [
+   "oranges",
+   "Grenades",
+   "Orangers"
+  ],
+  "leaves": [
+   55,
+   70
+  ],
+  "what": [
+   "Very large in Cephalonia (55); orange trees on Milo (70)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "turkeys",
+  "forms": [
+   "Dindons"
+  ],
+  "leaves": [
+   55
+  ],
+  "what": [
+   "Tender in Cephalonia, fed on olives and lentisk seed (55)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "kids",
+  "forms": [
+   "cheureaux"
+  ],
+  "leaves": [
+   55
+  ],
+  "what": [
+   "Excellent in Cephalonia (55)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "fish",
+  "forms": [
+   "Muges",
+   "loups",
+   "poisson"
+  ],
+  "leaves": [
+   56,
+   270,
+   363,
+   383,
+   395
+  ],
+  "what": [
+   "Mullet and sea bass from the reserved fishery at the end of the port of Cephalonia, as long as the arm (56).",
+   "Fresh fish and milk dishes at the abbot's table (270).",
+   "Fish: marinated with rosemary and herbs, brought from Smyrna (363); the bad salt fish of the monastery (383, 395)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "millstones",
+  "forms": [
+   "meules de moulins",
+   "meules de"
+  ],
+  "leaves": [
+   69,
+   73,
+   74
+  ],
+  "what": [
+   "Milo supplies them to the other islands; quarried hot, made of several pieces bound with iron (69, 73-74)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "milo-plants",
+  "forms": [
+   "Oliuiers",
+   "Palmiers",
+   "laurier rose",
+   "Caprier",
+   "l'Halimus",
+   "Thym",
+   "Tragacanthe",
+   "l'Asphodele"
+  ],
+  "leaves": [
+   70
+  ],
+  "what": [
+   "Trees and shrubs of Milo: olive, palm, oleander, caper, halimus, thyme, tragacanth, asphodel (70)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "kali",
+  "forms": [
+   "le kali",
+   "kali",
+   "la soude",
+   "Crambons"
+  ],
+  "leaves": [
+   71
+  ],
+  "what": [
+   "Salt herbs grazed by cattle on the plain of Milo: kali, prickly kali; 'la soude' and 'Crambons' struck (71)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "salt",
+  "forms": [
+   "Saline",
+   "sel"
+  ],
+  "leaves": [
+   71
+  ],
+  "what": [
+   "Salt works near the port of Milo supply very white salt to much of the Archipelago (71)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "hot-springs",
+  "forms": [
+   "bain d'eau tiede",
+   "eau sallée et vitriolée",
+   "eau vitriolée",
+   "estuue seiche"
+  ],
+  "leaves": [
+   71,
+   72,
+   75
+  ],
+  "what": [
+   "Milo: warm salt bath in a cave, scalding vitriolic spring by the sea used against paralysis, another under the castle, a dry sweating cave (71-72); warm sulphurous water drunk for difficulty of urine (75)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "sulphur",
+  "forms": [
+   "souffre",
+   "soufre",
+   "soufres"
+  ],
+  "leaves": [
+   72,
+   73,
+   74
+  ],
+  "what": [
+   "Sulphur mines of Milo (72-73); the vent near the village held to keep off plague (73); veins of pure greenish transparent sulphur in the millstone quarry, Pliny's best (74)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "pumice",
+  "forms": [
+   "pierres de Ponce"
+  ],
+  "leaves": [
+   74
+  ],
+  "what": [
+   "Compared to the stone of the Milo quarry (74)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "vitriol",
+  "forms": [
+   "le vitriol"
+  ],
+  "leaves": [
+   75
+  ],
+  "what": [
+   "Found in a cave on Milo, mixed with other matter (75)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "washing-earth",
+  "forms": [
+   "pierre onctueuse"
+  ],
+  "leaves": [
+   75
+  ],
+  "what": [
+   "Greasy earth or stone of Milo used by women instead of soap; yellowish wet, whitish dry, removes oil stains (75)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "ladanum",
+  "forms": [
+   "danum",
+   "Cistus Ledon"
+  ],
+  "leaves": [
+   84
+  ],
+  "what": [
+   "'Laudanum' yielded by the Cistus Ledon on Antimilo (84). The word is divided 'Lau=danum' at the line end."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "wild-goats",
+  "forms": [
+   "cheures sauua",
+   "cheures sauuages"
+  ],
+  "leaves": [
+   84,
+   455
+  ],
+  "what": [
+   "Small wild goats of Antimilo with the coat of a deer, easily tamed (84).",
+   "A band of seven wild goats seen above Cape Baba; three Turks go after them with guns and cannot get a shot (455-456)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "wheat",
+  "forms": [
+   "bled"
+  ],
+  "leaves": [
+   91,
+   92,
+   103,
+   128,
+   142,
+   169,
+   368,
+   370,
+   371,
+   390,
+   410
+  ],
+  "what": [
+   "Grown at Milo (91) and the Argentiere (103); bought in Candie by French merchants and sent to Malta and France (128-129); cargo of a Tripoli ship (142); promised by the Proveditor of Cerigo (169). Also a struck cargo from Syria (92).",
+   "Wheat: threshed by the nuns with sticks and by ten horses driven round on the sheaves (368, 370-371); ground at the monastery mills (390); the island's good wheat, the best from Vasilika (410)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "barley",
+  "forms": [
+   "l'orge"
+  ],
+  "leaves": [
+   91,
+   103,
+   169,
+   170
+  ],
+  "what": [
+   "Grown at Milo (91) and the Argentiere (103); cargo of the tartane, coveted by the Proveditor of Cerigo (169-170)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "oleander",
+  "forms": [
+   "lauriers",
+   "Lauriers",
+   "Laurier rose"
+  ],
+  "leaves": [
+   91,
+   386,
+   390,
+   422
+  ],
+  "what": [
+   "Rose-laurels along the roads of Milo (91).",
+   "Oleander, flowering in summer and autumn round the monastery and arching over the mill stream (386, 390, 422)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "saffron",
+  "forms": [
+   "Saffran"
+  ],
+  "leaves": [
+   91,
+   105
+  ],
+  "what": [
+   "Saffron flowers on the hills of Milo (91) and the Argentiere (105)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "slaves",
+  "forms": [
+   "Esclaues",
+   "esclaues"
+  ],
+  "leaves": [
+   93,
+   122,
+   123
+  ],
+  "what": [
+   "Fear of being made slaves by Tripoli ships (93); eight slaves escaped from Chio and returned by the Venetians (122-123)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "silver-ore",
+  "forms": [
+   "mine d'argent",
+   "Mine d'Argent",
+   "terre noire"
+  ],
+  "leaves": [
+   94,
+   96,
+   97,
+   98,
+   99
+  ],
+  "what": [
+   "The silver mine of the Argentiere on the south-east shore; Galland takes pieces of a heavy black ore; abandoned for cost and want of wood (94-98)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "terra-cimolia",
+  "forms": [
+   "terre Cimolienne",
+   "Terra Cimolia"
+  ],
+  "leaves": [
+   96
+  ],
+  "what": [
+   "Pliny's Cimolian earth, recalled by the yellow vitriolic earth of the Argentiere; Galland cannot say it is the same (96)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "caraboa-earth",
+  "forms": [
+   "Caraboa",
+   "caraboa",
+   "terre iaune"
+  ],
+  "leaves": [
+   96,
+   97
+  ],
+  "what": [
+   "Yellow earth, vitriolic to the taste, used to blacken leather (96); takes red clay off the hands (97)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "fullers-earth",
+  "forms": [
+   "semblable a celle de Milo"
+  ],
+  "leaves": [
+   96,
+   97
+  ],
+  "what": [
+   "Earth like that of Milo used by the women of the Argentiere to wash linen in sea water and to clean the hair (96-97)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "red-earth",
+  "forms": [
+   "terre Rouge",
+   "terre rouge"
+  ],
+  "leaves": [
+   97
+  ],
+  "what": [
+   "A vein of sticky red earth at the Argentiere (97)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "marcasite",
+  "forms": [
+   "Marcassites",
+   "Pyritæ"
+  ],
+  "leaves": [
+   97
+  ],
+  "what": [
+   "Fine marcasites gathered in the sea at the Argentiere; the ancients' Pyritæ (97)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "antiquities-of-kimolos",
+  "forms": [
+   "vestiges d'anciens",
+   "petits vases de",
+   "des tombeaux, et des"
+  ],
+  "leaves": [
+   99
+  ],
+  "what": [
+   "On the west and north-west of the Argentiere: remains of buildings, tombs, rock-cut sepulchres; Galland buys small clay vases painted black and red with two handles and festoons (99)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "maize",
+  "forms": [
+   "bled de Turquie",
+   "kechri"
+  ],
+  "leaves": [
+   103
+  ],
+  "what": [
+   "'bled de Turquie qu'on appelle kechri', grown at the Argentiere (103)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "sesame",
+  "forms": [
+   "Sesame"
+  ],
+  "leaves": [
+   103,
+   388,
+   446
+  ],
+  "what": [
+   "Grown at the Argentiere; seed put on bread and cakes in the struck text (103).",
+   "Sesame, seen growing for the first time in the monastery gardens; the Greeks strew the seed on bread and cakes (388).",
+   "Being harvested on the Hecatonnesi (446)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "olive-oil",
+  "forms": [
+   "l'huile",
+   "huile d'oliue",
+   "Oliuiers",
+   "oliuiers"
+  ],
+  "leaves": [
+   103,
+   104,
+   125,
+   127,
+   128
+  ],
+  "what": [
+   "The Argentiere lost its olives in the war of Candie (103). Chief trade of la Canée: a full crop every second year; prices now too high to ship to France (125, 127-128)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "figs",
+  "forms": [
+   "figuiers",
+   "figues"
+  ],
+  "leaves": [
+   103,
+   168,
+   269,
+   271
+  ],
+  "what": [
+   "Fig trees at the Argentiere (103); figs of ancient Cythera (168).",
+   "Grown by the monks (269); fig trees in great number, the fruit sent to neighbouring countries and Constantinople (271)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "palm",
+  "forms": [
+   "Palmier"
+  ],
+  "leaves": [
+   103
+  ],
+  "what": [
+   "Grows at the Argentiere (103)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "wax",
+  "forms": [
+   "de la cire",
+   "Cire"
+  ],
+  "leaves": [
+   104,
+   128
+  ],
+  "what": [
+   "Bought at la Canée (128); mixed with lentisk oil in Pliny (104)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "narcissus",
+  "forms": [
+   "Narcisse"
+  ],
+  "leaves": [
+   105
+  ],
+  "what": [
+   "A small single narcissus at the Argentiere (105)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "cheese",
+  "forms": [
+   "fromage",
+   "fromages"
+  ],
+  "leaves": [
+   105,
+   106,
+   128,
+   129,
+   168,
+   389,
+   411
+  ],
+  "what": [
+   "Fresh cheeses of the Argentiere, better than those of Milo (105-106); goat cheese of Candie in rounds of ten to twenty pounds, the best from la Sphachie (128-129); cooked cheese of Cythera (168).",
+   "Cheese of goats' and ewes' milk, made in quantity (389, 411)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "alectryolophos",
+  "forms": [
+   "Alectryolophos",
+   "Crista galli"
+  ],
+  "leaves": [
+   105
+  ],
+  "what": [
+   "Plant seen at the Argentiere (105)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "tragacanth",
+  "forms": [
+   "Tragacanthe",
+   "Tragacantha"
+  ],
+  "leaves": [
+   105,
+   171
+  ],
+  "what": [
+   "A kind at the Argentiere called Aliphonos (105); two kinds at Cerigo (171)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "medals",
+  "forms": [
+   "Medailles",
+   "médailles",
+   "dailles",
+   "medailles"
+  ],
+  "leaves": [
+   110,
+   133,
+   352,
+   430
+  ],
+  "what": [
+   "Latin, common medals shown by the governor of la Sude (110); at la Canée only medals of Gnossus, Cydonia and other Cretan towns in the hands of two Jews (133).",
+   "Ancient coins: fine ones struck at Phocæa under the emperors (352); those Galland ships from Smyrna (430)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "quince",
+  "forms": [
+   "mala Cydonia",
+   "les coins"
+  ],
+  "leaves": [
+   125
+  ],
+  "what": [
+   "Quince trees in the gardens of la Canée; Latin 'mala Cydonia' from the place (125)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "orange",
+  "forms": [
+   "orangers",
+   "oranges"
+  ],
+  "leaves": [
+   125,
+   127
+  ],
+  "what": [
+   "Gardens of la Canée (125); traded to the islands and mainland (127)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "lemon",
+  "forms": [
+   "citronniers",
+   "limoniers",
+   "Limons"
+  ],
+  "leaves": [
+   125,
+   127
+  ],
+  "what": [
+   "Gardens of la Canée (125); traded (127)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "pomegranate",
+  "forms": [
+   "Grenadiers",
+   "Grena"
+  ],
+  "leaves": [
+   125,
+   271
+  ],
+  "what": [
+   "Gardens of la Canée (125).",
+   "Pomegranate trees on the way to saint Minas (271). Written 'Grena / diers'."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "chestnut",
+  "forms": [
+   "chastaignes,"
+  ],
+  "leaves": [
+   127
+  ],
+  "what": [
+   "Abundant in Candie with oranges (127)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "walnut",
+  "forms": [
+   "de noix"
+  ],
+  "leaves": [
+   127
+  ],
+  "what": [
+   "Abundant in Candie with lemons (127)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "silk",
+  "forms": [
+   "de la soie",
+   "soie"
+  ],
+  "leaves": [
+   128,
+   291,
+   293,
+   305,
+   309,
+   318
+  ],
+  "what": [
+   "Bought by French merchants at la Canée (128).",
+   "Nuns' needlework and girdles (291); tithe of silk about four thousand écus (293); silk stockings (305); product of Chio (309); damask, silk buckrams and long-pile coverlets (318)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "dittany",
+  "forms": [
+   "dictame"
+  ],
+  "leaves": [
+   129
+  ],
+  "what": [
+   "The famous dittany, peculiar to Candie, sent to Christendom; grows far in the mountains and Galland did not see it (129)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "epithymum",
+  "forms": [
+   "Epithymum",
+   "Epithy-"
+  ],
+  "leaves": [
+   129,
+   130
+  ],
+  "what": [
+   "Plant traded from Candie, also seen in Provence; a kind of thyme with filaments, 'Surthym' (129-130)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "epithymbra",
+  "forms": [
+   "Epithymbra",
+   "Sarriette"
+  ],
+  "leaves": [
+   130
+  ],
+  "what": [
+   "Savory with the same filaments (130)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "thyme",
+  "forms": [
+   "Thym"
+  ],
+  "leaves": [
+   130,
+   153,
+   171
+  ],
+  "what": [
+   "Commonest plant of Cap Meleque, burnt to heat ovens; makes the honey good (153); at Cerigo (171). See epithymum (130)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "greek-manuscripts",
+  "forms": [
+   "Manuscrit",
+   "Manuscrits",
+   "manuscrit"
+  ],
+  "leaves": [
+   133,
+   135,
+   265,
+   266,
+   267,
+   272,
+   273,
+   319,
+   320,
+   321,
+   322,
+   323,
+   324,
+   325,
+   332,
+   337
+  ],
+  "what": [
+   "The Venetians long ago stripped the monasteries; Galland buys the commentary of Acacius (133-135).",
+   "Fathers of the Church and a volume of councils at Neamoni (265-266); the tower said to hold only two Gospels (267); common paper manuscripts at saint Minas (272-273); three bought at Chio: Iliad of 1486, universal history in vulgar Greek, commentary on hymns with a profession of faith (319-325); councils and Leon's Lives of Saints bought at Smyrne (332); a monk promises many at Metelin (337)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "fossil-shells",
+  "forms": [
+   "coquilles marines",
+   "coquillages petrifiés",
+   "coquillages"
+  ],
+  "leaves": [
+   147,
+   148,
+   149,
+   150,
+   171,
+   172
+  ],
+  "what": [
+   "Petrified sea shells in the rocks of Cap Meleque up to the summit, and in the rock and bastions of la Sude (147-149); Galland holds they were bred in the sea (149); at Cerigo large oysters, scallops and urchins in a grey gravelly rock (171-172)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "sea-urchin",
+  "forms": [
+   "Vrsins",
+   "vrsins"
+  ],
+  "leaves": [
+   148,
+   149,
+   172
+  ],
+  "what": [
+   "Fossil shells of a kind of urchin no longer found in that sea; two living kinds fished at la Sude; unpetrified shells seen only in Paris cabinets and at Messina (148-149); other large fossil urchins or 'chastaignes de Mer' at Cerigo (172)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "petrified-crab",
+  "forms": [
+   "Cancre"
+  ],
+  "leaves": [
+   150,
+   151
+  ],
+  "what": [
+   "Stone in the exact form of a crab, given by the French consul at la Canée and said to be found in Candie; Galland judges it an internal cast (150-151)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "sow-thistle",
+  "forms": [
+   "laiterons"
+  ],
+  "leaves": [
+   151
+  ],
+  "what": [
+   "Kind of sow-thistle eaten as salad, Greek Galatsides, Provençal coste conighiere (151)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "chicory",
+  "forms": [
+   "chicorée"
+  ],
+  "leaves": [
+   151,
+   171
+  ],
+  "what": [
+   "Wild chicory, and a spiny chicory near the sea (151); spiny wild chicory at Cerigo (171)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "burnet",
+  "forms": [
+   "Pimp"
+  ],
+  "leaves": [
+   151
+  ],
+  "what": [
+   "Burnet ('Pimpinelle' corrected to 'Pimprenelle') added to salads (151)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "golden-thistle",
+  "forms": [
+   "Ascolymbros",
+   "chardon"
+  ],
+  "leaves": [
+   151,
+   152
+  ],
+  "what": [
+   "Thistle eaten boiled; root eaten raw; Belon (151-152)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "carob",
+  "forms": [
+   "Caroubiers"
+  ],
+  "leaves": [
+   152
+  ],
+  "what": [
+   "Bushes on Cap Meleque (152)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "anagyris",
+  "forms": [
+   "Anagyris foetida",
+   "Anagyris"
+  ],
+  "leaves": [
+   152,
+   243
+  ],
+  "what": [
+   "Bushes on Cap Meleque (152).",
+   "Anagyris foetida in flower (243)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "squill",
+  "forms": [
+   "Squille"
+  ],
+  "leaves": [
+   152,
+   171
+  ],
+  "what": [
+   "Everywhere on Cap Meleque; root used on the sores of asses (152); at Cerigo (171)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "ferula",
+  "forms": [
+   "ferule"
+  ],
+  "leaves": [
+   152,
+   153
+  ],
+  "what": [
+   "Just sprouting; fire made by rubbing two dry peeled stalks (152-153)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "honey",
+  "forms": [
+   "miel"
+  ],
+  "leaves": [
+   153,
+   154,
+   168
+  ],
+  "what": [
+   "Thyme honey of the Cisternes and Cap Meleque, the best of Candie, equal to that of Narbonne (153-154); ancient Cythera (168)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "purple",
+  "forms": [
+   "pourpre"
+  ],
+  "leaves": [
+   163
+  ],
+  "what": [
+   "The purple dye from shells fished on the shores of Cerigo, whence Porphyris (163)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "temple-of-venus-cythera",
+  "forms": [
+   "temple de Venus",
+   "Venus"
+  ],
+  "leaves": [
+   167
+  ],
+  "what": [
+   "Ancient temple of Venus 'la Celeste' in the town of Cythera, where the goddess was shown armed (167)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "sage",
+  "forms": [
+   "grande sauge"
+  ],
+  "leaves": [
+   171
+  ],
+  "what": [
+   "At Cerigo (171)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "mandrake",
+  "forms": [
+   "Mandragore"
+  ],
+  "leaves": [
+   171
+  ],
+  "what": [
+   "In flower at Cerigo (171)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "aspalathus",
+  "forms": [
+   "Aspalathus"
+  ],
+  "leaves": [
+   171
+  ],
+  "what": [
+   "At Cerigo (171)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "hyacinth",
+  "forms": [
+   "hyacinthe"
+  ],
+  "leaves": [
+   171
+  ],
+  "what": [
+   "A kind in flower at Cerigo (171)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "spiny-broom",
+  "forms": [
+   "Genest épineux"
+  ],
+  "leaves": [
+   171
+  ],
+  "what": [
+   "At Cerigo (171)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "oyster",
+  "forms": [
+   "huistres"
+  ],
+  "leaves": [
+   171,
+   172
+  ],
+  "what": [
+   "Fossil oyster shells of extraordinary size at Cerigo; a living kind with one red spiny shell fished there (171-172)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "scallop",
+  "forms": [
+   "quilles de S[ain]t. Jacques"
+  ],
+  "leaves": [
+   172
+  ],
+  "what": [
+   "Large fossil scallop shells at Cerigo (172)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "rock-tombs-of-kythera",
+  "forms": [
+   "caueaux"
+  ],
+  "leaves": [
+   172,
+   173
+  ],
+  "what": [
+   "Near the ruined castle by the Cale de St Nicolas: rock worked with the chisel and a cliff cut into low wide vaults with troughs for bodies, some overturned by earthquakes (172-173)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "vases-antiques",
+  "forms": [
+   "vases vernissés de noir"
+  ],
+  "leaves": [
+   175
+  ],
+  "what": [
+   "Pieces of black-glazed ancient vases found among the ruins of the castle, showing its age (175)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "vin",
+  "forms": [
+   "vin qu'il auoit",
+   "le vin aussi",
+   "point de vin",
+   "de mon vin",
+   "le vin n'est",
+   "du vin,",
+   "vin muscat"
+  ],
+  "leaves": [
+   176,
+   211,
+   253,
+   254,
+   260
+  ],
+  "what": [
+   "Wine: the Papas's own in a gourd (176); drunk by the Turks of Carabouroun (253-254); Galland's provision shared in the caique, cheap at Chio (260); muscat of Tenedos (211)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "tapis",
+  "forms": [
+   "tapis de Turquie"
+  ],
+  "leaves": [
+   179
+  ],
+  "what": [
+   "Turkey carpets on which the body is laid at the funeral (179)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "provisions-du-caique",
+  "forms": [
+   "laittües",
+   "oliues",
+   "fromage",
+   "biscuit"
+  ],
+  "leaves": [
+   184,
+   259,
+   260
+  ],
+  "what": [
+   "Food of the passengers in the caique: bread, raw spring onions and lettuces, black oily olives, cheese, biscuit (259-260). Cheese and eggs allowed in the week before Greek Lent (184)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "esclaves",
+  "forms": [
+   "Esclaues",
+   "esclaues"
+  ],
+  "leaves": [
+   185,
+   187,
+   188,
+   202,
+   203
+  ],
+  "what": [
+   "Slaves: fourteen Turks embarked at Milo for the king's galleys (185, 202); slaves sheltered by the Venetians and by the king's ship (187-188); sold by privateers to French merchants at Milo (203)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "soie",
+  "forms": [
+   "Soie"
+  ],
+  "leaves": [
+   187
+  ],
+  "what": [
+   "Silk: 300 bales on the flute, and more on a ship and a bark, loaded at Smyrna (187)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "pierre-ponce",
+  "forms": [
+   "Pierres de Ponce"
+  ],
+  "leaves": [
+   192
+  ],
+  "what": [
+   "A small hill at the entrance of the gulf of Milo almost wholly of pumice (192)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "coquilles-fossiles",
+  "forms": [
+   "Coquilles"
+  ],
+  "leaves": [
+   192
+  ],
+  "what": [
+   "Shells mixed in the rock high on the mountains of Milo, taken as proof of upheavals (192)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "soufre",
+  "forms": [
+   "Souffre",
+   "souffre en poudre",
+   "de souffre",
+   "souffre, comme"
+  ],
+  "leaves": [
+   194,
+   195,
+   196,
+   197
+  ],
+  "what": [
+   "Sulphur mines under the hot ground of Milo; powder and flowers of sulphur at the vent holes and in caves by the sea (194-197)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "terre-grasse",
+  "forms": [
+   "terre grasse"
+  ],
+  "leaves": [
+   196
+  ],
+  "what": [
+   "Fat earth found at the hot ground, described in the first letter (196)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "bole-d-armenie",
+  "forms": [
+   "bole d'Armenie",
+   "terre rouge"
+  ],
+  "leaves": [
+   196
+  ],
+  "what": [
+   "Red earth at the hot ground, thought the same as Armenian bole (196)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "pierres-de-moulin",
+  "forms": [
+   "pierres de moulins"
+  ],
+  "leaves": [
+   196
+  ],
+  "what": [
+   "Millstone; earth hardening towards it at the hot ground, which Galland attributes to great heat (196)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "orge",
+  "forms": [
+   "d'orge"
+  ],
+  "leaves": [
+   196
+  ],
+  "what": [
+   "Barley round the hot ground, scorched nearest it and already in ear further off on 10 March (196-197)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "safran",
+  "forms": [
+   "Saffran"
+  ],
+  "leaves": [
+   197
+  ],
+  "what": [
+   "Saffron flowers carpeting Milo at the end of autumn (197)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "anemone",
+  "forms": [
+   "anémone"
+  ],
+  "leaves": [
+   197,
+   198
+  ],
+  "what": [
+   "Anemones of several colours along the paths; up to eleven petals and flowering December to March, against Mattioli (197-198)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "camomille",
+  "forms": [
+   "Camomille"
+  ],
+  "leaves": [
+   197
+  ],
+  "what": [
+   "In the fields of Milo (197)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "marguerite",
+  "forms": [
+   "Marguerite",
+   "Bellis"
+  ],
+  "leaves": [
+   197
+  ],
+  "what": [
+   "Daisy, the herbalists' Bellis (197)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "senecon",
+  "forms": [
+   "Seneçon"
+  ],
+  "leaves": [
+   197
+  ],
+  "what": [
+   "Groundsel (197)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "roquette",
+  "forms": [
+   "Roquette"
+  ],
+  "leaves": [
+   197,
+   199
+  ],
+  "what": [
+   "Rocket (197); wild rocket gathered to eat in Lent, called only χορτὸν (199)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "orvale",
+  "forms": [
+   "Oruale",
+   "Horminum"
+  ],
+  "leaves": [
+   197,
+   198
+  ],
+  "what": [
+   "Clary, or Horminum (197-198)."
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "caryophyllus",
+  "forms": [
+   "Caryophyllus"
+  ],
+  "leaves": [
+   198
+  ],
+  "what": [
+   "Red flowers of a small kind of pink (198)."
+  ]
+ }
+]

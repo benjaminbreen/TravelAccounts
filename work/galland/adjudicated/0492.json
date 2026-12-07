@@ -1,0 +1,15 @@
+[
+  {
+    "first": "aujourd",
+    "second": "auiourd",
+    "correct": "aujourd",
+    "verdict": "first",
+    "note": "The letter has a descender."
+  },
+  {
+    "first": "Pacha",
+    "second": "Pascha",
+    "correct": "Pascha",
+    "verdict": "second"
+  }
+]

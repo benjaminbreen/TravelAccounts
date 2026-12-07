@@ -1,0 +1,37 @@
+[
+ {
+  "first": "iniuste",
+  "second": "injuste",
+  "correct": "injuste",
+  "verdict": "second",
+  "note": "the letter descends below the line"
+ },
+ {
+  "first": "de",
+  "second": "l au",
+  "correct": "l'au[illegible] de",
+  "verdict": "neither",
+  "note": "the stroke through les largesses stops before de; the smeared word above begins l'au"
+ },
+ {
+  "first": "auoient",
+  "second": "et auoint",
+  "correct": "et ^auoint[?]^",
+  "verdict": "second",
+  "note": "et is not struck: the line is its own cross-stroke; insertion has no e"
+ },
+ {
+  "first": "dans",
+  "second": "",
+  "correct": "~~dans~~",
+  "verdict": "second",
+  "note": "dans is smeared out"
+ },
+ {
+  "first": "",
+  "second": "tousiours",
+  "correct": "tousiours",
+  "verdict": "second",
+  "note": "not struck; its ending is retouched"
+ }
+]

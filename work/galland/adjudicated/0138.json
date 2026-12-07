@@ -1,0 +1,30 @@
+[
+ {
+  "first": "auancés",
+  "second": "auancéz",
+  "correct": "auancéz",
+  "verdict": "second",
+  "note": "final letter has the tail of z"
+ },
+ {
+  "first": "ioint",
+  "second": "joint",
+  "correct": "joint",
+  "verdict": "second",
+  "note": "long j"
+ },
+ {
+  "first": "= ++",
+  "second": "",
+  "correct": "+++",
+  "verdict": "equivalent",
+  "note": "the same reference sign in the right margin, three crossed strokes; the = belongs to the struck \"crain=\""
+ },
+ {
+  "first": "",
+  "second": "#",
+  "correct": "+++",
+  "verdict": "equivalent",
+  "note": "same sign, rendered # by the second reader"
+ }
+]

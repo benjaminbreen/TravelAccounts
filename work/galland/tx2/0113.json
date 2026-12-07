@@ -1,0 +1,16 @@
+{
+  "leaf": 113,
+  "kind": "journal",
+  "running_head": "~~150~~ 105",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "le douzieme de Januier 1680. [margin:] 12. ianu. 1680.",
+      "date_iso": "1680-01-12",
+      "place_ms": "La Canée",
+      "margin": "12. ianu. 1680.\nLa Canée",
+      "text": "^mais il tomba^\nmalade au bout de quinze iours, ~~il rompit~~[?] ^et sa mort^\n~~en mourant~~ ^qui ~~arriua~~ suruint^ huict Jours apres, ^rompit^ le voiage\nque ie deuois faire ^a Thessalonique^ auec luy; ~~et me laissa~~ ^Ainsi, ie fus^\ndans la necessité de songer a ~~partir au plus~~ ^prendre d'autres mesures.^\n~~tost de cette Isle, ce que~~ ^mais^ les pluies continuelles\net les vents Contraires m'empecherent de\n~~faire auant~~ ^m'embarquer auant^ le douzieme ^de^ Januier ~~premier~~ ^de l'^[?]\n~~mois de l'année~~ 1680.\nJ'auois ~~vne forte~~ ^beaucoup^ d'enuie de voir la\nfameuse ville de Candie, qui contrebalança\nsi longtemps la puissance des Ottomans et des\nVenitiens, mais la mesme raison des pluies et\ndes neiges qui estoient tombées sur les monta=\ngnes fi~~rent~~^t^ que ie ne pus satisfaire ma\ncuriosité. Il falut me contenter de ~~contempler~~ ^voir de tout ce Royaume^\nla seule ville de la Canée, ~~de tout le Royaume~~\n~~de Candie~~.\n~~La Canée~~ ^elle^ est au mesme endroit ou\nestoit autrefois vne des principales villes\ndu Royaume de Crete appellée _Cydonia_,\nqui auoit eu auparauant le nom d'Apollo=\nnia. Mais ie ne sçai par quelle corrup=\ntion les Grecs d'aujour d'huy l'appellent"
+    }
+  ],
+  "uncertain": "The page number is written '105' after a struck number (looks like '150'). 'mais il tomba' is written at the top left, before the first line. Line 1: the struck words at the end are doubtful ('il rompit' or 'et rompit'); 'et sa mort' above. Line 2: struck first words read 'en mourant' with doubt. Lines 7-8: above struck 'premier' is a short insertion read 'de l'' (doubtful); on the next line the strike seems to cover 'mois de l'année', which would leave 'de l'' without its noun, so the strike may stop before 'année'. 'fit': the ending of 'firent' is struck and a 't' written above. In the left margin 'La Canée' is underlined, followed by a blotted or struck word. 'Cydonia' is underlined. A small mark (like '2' or a tick) stands in the right margin beside the Cydonia line. The interlinear corrections are in a lighter, smaller cursive than the text; I cannot say whose."
+}

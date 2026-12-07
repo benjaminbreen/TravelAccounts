@@ -1,0 +1,76 @@
+[
+ {
+  "first": "de",
+  "second": "",
+  "correct": "",
+  "verdict": "second",
+  "note": "\"de beaucoup\" above the line is struck; \"beaucoup\" in the margin replaces it."
+ },
+ {
+  "first": "de quoi viure",
+  "second": "dequoi vivre",
+  "correct": "dequoi viure",
+  "verdict": "first",
+  "note": "Third letter is u; written as one word dequoi."
+ },
+ {
+  "first": "pas",
+  "second": "parce qu il",
+  "correct": "~~parce~~ qu'il",
+  "verdict": "neither",
+  "note": "parce appears struck, qu'il stands; pas is not here."
+ },
+ {
+  "first": "",
+  "second": "pas",
+  "correct": "pas",
+  "verdict": "second",
+  "note": "pas stands above, between peut and auoir."
+ },
+ {
+  "first": "marquée",
+  "second": "marqué et",
+  "correct": "marqué et",
+  "verdict": "second",
+  "note": "The final e of marquée is struck through; et stands, with il above."
+ },
+ {
+  "first": "tesmoigna",
+  "second": "temoigna",
+  "correct": "tesmoigna",
+  "verdict": "first"
+ },
+ {
+  "first": "depuis trois ans",
+  "second": "",
+  "correct": "depuis trois ans",
+  "verdict": "first",
+  "note": "Order of line and insertion."
+ },
+ {
+  "first": "",
+  "second": "depuis trois ans",
+  "correct": "",
+  "verdict": "first",
+  "note": "Same point of order."
+ },
+ {
+  "first": "sejournasmes",
+  "second": "seiournasmes",
+  "correct": "seiournasmes",
+  "verdict": "second"
+ },
+ {
+  "first": "que",
+  "second": "",
+  "correct": "que",
+  "verdict": "first",
+  "note": "The stroke passes above que."
+ },
+ {
+  "first": "connai",
+  "second": "trouuai",
+  "correct": "trouuai",
+  "verdict": "second"
+ }
+]

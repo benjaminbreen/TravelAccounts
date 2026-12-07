@@ -1,0 +1,23 @@
+[
+ {
+  "first": "Jesuite",
+  "second": "Jésuite",
+  "correct": "Jésuite",
+  "verdict": "second",
+  "note": "accent over e"
+ },
+ {
+  "first": "Lamaca",
+  "second": "Lumaca",
+  "correct": "Lumaca[?]",
+  "verdict": "second",
+  "note": "second letter cancelled and a small u written above it"
+ },
+ {
+  "first": "leurs",
+  "second": "leur",
+  "correct": "leur",
+  "verdict": "second",
+  "note": "retouched in dark ink; the mark after r is a comma-like stroke, not s"
+ }
+]

@@ -1,0 +1,142 @@
+[
+ {
+  "first": "lui",
+  "second": "luy",
+  "correct": "lui",
+  "verdict": "first"
+ },
+ {
+  "first": "",
+  "second": "ce",
+  "correct": "ce",
+  "verdict": "second",
+  "note": "'ce qu'il' is written small at the head of the upper layer of this addition"
+ },
+ {
+  "first": "l eust pour seruiteur",
+  "second": "desiroit sçauoir",
+  "correct": "",
+  "verdict": "unreadable",
+  "note": "two layers of small writing overlap under the deletion lines; 'qu'il l'eust pour' can be made out in the lower, the rest cannot be settled"
+ },
+ {
+  "first": "",
+  "second": "qu",
+  "correct": "il",
+  "verdict": "first",
+  "note": "a blot, then 'il'"
+ },
+ {
+  "first": "",
+  "second": "les",
+  "correct": "les",
+  "verdict": "second",
+  "note": "the strokes end at 'et'; 'les' after it stands"
+ },
+ {
+  "first": "lesdites et",
+  "second": "les",
+  "correct": "",
+  "verdict": "unreadable",
+  "note": "the marginal word has eight letters and could be 'lesdites' or 'sordides'; a small sign follows"
+ },
+ {
+  "first": "la",
+  "second": "",
+  "correct": "la",
+  "verdict": "first",
+  "note": "only 'a' is struck; 'la' is crossed by the long deletion line alone"
+ },
+ {
+  "first": "fust",
+  "second": "fut",
+  "correct": "fut",
+  "verdict": "second"
+ },
+ {
+  "first": "",
+  "second": "pas",
+  "correct": "",
+  "verdict": "first",
+  "note": "the short word above the struck word is itself struck"
+ },
+ {
+  "first": "sujet",
+  "second": "Suiet",
+  "correct": "suiet",
+  "verdict": "neither",
+  "note": "the third letter is a short i"
+ },
+ {
+  "first": "de",
+  "second": "",
+  "correct": "~~de~~",
+  "verdict": "second",
+  "note": "the stroke through 'l'irriter contre' begins at 'de'"
+ },
+ {
+  "first": "On tant",
+  "second": "",
+  "correct": "On tant",
+  "verdict": "first",
+  "note": "the strokes begin at the n of 'On'; 'tant' is not struck"
+ },
+ {
+  "first": "donner des les matin pour Reuenir",
+  "second": "Revenir",
+  "correct": "donner des les pour Revenir",
+  "verdict": "neither",
+  "note": "'pour donner des' and 'les' are not struck; the word below the last line is the paraph and is not transcribed; 'Revenir' with v"
+ },
+ {
+  "first": "diuisent",
+  "second": "divisent",
+  "correct": "divisent",
+  "verdict": "second"
+ },
+ {
+  "first": "rauages jusques",
+  "second": "ravages puisques",
+  "correct": "ravages jusques",
+  "verdict": "neither"
+ },
+ {
+  "first": "qu une",
+  "second": "quine",
+  "correct": "qu'une",
+  "verdict": "first"
+ },
+ {
+  "first": "caffé",
+  "second": "cassée",
+  "correct": "cassée",
+  "verdict": "second",
+  "note": "two long s without cross-strokes, and -ée; the same word in the struck line of the text"
+ },
+ {
+  "first": "souuent",
+  "second": "souvent",
+  "correct": "souvent",
+  "verdict": "second"
+ },
+ {
+  "first": "contre",
+  "second": "contres",
+  "correct": "contre",
+  "verdict": "first",
+  "note": "the final stroke is a flourish"
+ },
+ {
+  "first": "deuoirs",
+  "second": "devoirs",
+  "correct": "devoirs",
+  "verdict": "second"
+ },
+ {
+  "first": "",
+  "second": "de Cephalonie pas main",
+  "correct": "pas",
+  "verdict": "neither",
+  "note": "'de Cephalonie' is struck with 'insulaires'; 'pas' above 'point' is not struck; 'main' is the paraph"
+ }
+]

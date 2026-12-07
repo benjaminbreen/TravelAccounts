@@ -1,0 +1,51 @@
+[
+  {
+    "first": "auions ietté",
+    "second": "",
+    "correct": "auions[?] ietté",
+    "verdict": "first",
+    "note": "The first word is overwritten and blotted, not clearly cancelled; the line through 'ietté' is the bar of its two t's. The second reader took both words as struck."
+  },
+  {
+    "first": "tien",
+    "second": "tien=",
+    "correct": "tien-",
+    "verdict": "first",
+    "note": "A single stroke at the line end."
+  },
+  {
+    "first": "aujourdhui avec",
+    "second": "auiourdhui auec",
+    "correct": "auiourdhui avec",
+    "verdict": "neither",
+    "note": "Dotted i without descender in 'auiourdhui'; pointed v in 'avec' (later hand)."
+  },
+  {
+    "first": "qui",
+    "second": "cy",
+    "correct": "cy",
+    "verdict": "second",
+    "note": "Margin insertion reads 'celuy cy me montra des médailles'."
+  },
+  {
+    "first": "n",
+    "second": "",
+    "correct": "~~ce n~~",
+    "verdict": "second",
+    "note": "The stroke through 'ce' runs on through 'n'."
+  },
+  {
+    "first": "que Medailles",
+    "second": "",
+    "correct": "~~que des Medailles~~",
+    "verdict": "second",
+    "note": "The stroke through 'des' runs into 'Medailles'; over 'que' it is faint."
+  },
+  {
+    "first": "Sudde",
+    "second": "Sude",
+    "correct": "Sudde",
+    "verdict": "first",
+    "note": "Two ascenders after 'Su'."
+  }
+]

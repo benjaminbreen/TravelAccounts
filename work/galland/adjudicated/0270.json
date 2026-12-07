@@ -1,0 +1,16 @@
+[
+ {
+  "first": "",
+  "second": "traitté",
+  "correct": "traitté",
+  "verdict": "second",
+  "note": "The line over the word is the joined cross-stroke of the t of aiant and the three t of traitté, at the height of the cross-bars; not a deletion."
+ },
+ {
+  "first": "De là",
+  "second": "Dela aiant",
+  "correct": "De là aiant",
+  "verdict": "second",
+  "note": "aiant is not struck: its first two letters are retraced in heavier ink. Written Delà in one word with a grave accent; the first reading's division is kept."
+ }
+]

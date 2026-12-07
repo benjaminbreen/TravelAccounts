@@ -1,0 +1,20 @@
+{
+  "leaf": 458,
+  "kind": "journal",
+  "running_head": "243",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "",
+      "date_iso": null,
+      "place_ms": "",
+      "margin": "",
+      "text": "quils auoient[?] pu et enleué vn Turc\nauec sa famille. Il n'y auoit ^de Franc^ que celuy\nqui commandoit, ~~de France~~, les autres\nestoient des Grecs des Isles mesmes qui\nchoisissent ce genre de vie pour s'affranchir\nde la domination des Turcs de qui ils sont\ntrop maltraittés.\nTenedos que les Turcs appellent Bo~~k~~^z^[?]ché\nadasi, et les Grecs du nom qu'elle auoit\nanciennement de Tennés fils de Cycnus\noriginaire de Thrace, n'est pas vne grande\nIsle, et si elle a fait tant de bruit, ca esté\nplustost a cause qu'elle est voisine de\nTroie,\nEst in conspectu Tenedos notissima fama\nInsula.\nque pour quelque chose de plus particulier\nqui la distinguast des autres. Strabon luy\ndonne quatreuingt stades de circuit qui\nne font que dix mille. Elle n'en a pas\nbeaucoup dauantage. Mais quoyque",
+      "translation": "...that they had been able [to seize] and had carried off a Turk with his family. There was no Frank except the one who commanded; the others were Greeks of the islands themselves, who choose this way of life to free themselves from the rule of the Turks, by whom they are too badly treated.\n\nTenedos, which the Turks call Bozché adasi [Bozcaada], and the Greeks by the name it had of old from Tennes son of Cycnus, a native of Thrace, is not a large island; and if it has made so much noise, it has been rather because it is close to Troy,\n\nEst in conspectu Tenedos notissima fama / Insula [Within sight lies Tenedos, an island most well known to fame]\n\nthan for anything more particular that distinguished it from the others. Strabo gives it eighty stades in circumference, which make only ten miles. It has not much more. But although",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "Line 1: 'auoient' looks like 'auient'; read as auoient. 'de Franc' is written above 'que celuy' with a caret after 'auoit'; 'de France' after 'commandoit' is struck out. In the Turkish name the letter after 'Bo' appears to be a 'k' with a 'z' (or '2') written above it; reading as a correction to 'Bozché' is doubtful. 'ca esté': no clear apostrophe. 'Grecs' is written with a looped ending that could be read 'Greis'.",
+  "summary": "End of an account of corsairs who carried off a Turk and his family; their commander was the only Frank, the rest being island Greeks escaping Turkish rule. Beginning of the description of Tenedos, its Turkish and Greek names, Virgil's line on it, and Strabo's figure for its circuit."
+}

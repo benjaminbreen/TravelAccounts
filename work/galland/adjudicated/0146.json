@@ -1,0 +1,28 @@
+[
+ {
+  "first": "qui",
+  "second": "mesme les quels",
+  "correct": "~~mesme, qui sont des vents lesquels~~ ^qui^ ~~regnent ...~~",
+  "verdict": "neither",
+  "note": "'mesme' is under the strike of the first line. The struck word under the interlinear 'qui' is 'lesquels', not 'les plus'. 'qui' is not separately struck, but the clause it belongs to is cancelled."
+ },
+ {
+  "first": "bouffées",
+  "second": "boufées",
+  "correct": "boufées",
+  "verdict": "second"
+ },
+ {
+  "first": "assurement",
+  "second": "asseurement",
+  "correct": "assurement",
+  "verdict": "first",
+  "note": "Here without e (ss-u-r); the second occurrence lower on the page has eu."
+ },
+ {
+  "first": "assurément",
+  "second": "asseurément",
+  "correct": "asseurément",
+  "verdict": "second"
+ }
+]

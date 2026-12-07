@@ -1,0 +1,23 @@
+[
+ {
+  "first": "assés vistes",
+  "second": "asses viste",
+  "correct": "assés viste",
+  "verdict": "neither",
+  "note": "accent on assés; no final s on viste"
+ },
+ {
+  "first": "",
+  "second": "=",
+  "correct": "",
+  "verdict": "first",
+  "note": "a single faint stroke after n', taken as a line-end filler"
+ },
+ {
+  "first": "Maraille",
+  "second": "Muraille",
+  "correct": "Maraille",
+  "verdict": "first",
+  "note": "second letter is a closed a; slip of the pen"
+ }
+]

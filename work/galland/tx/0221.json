@@ -1,0 +1,22 @@
+{
+ "leaf": 221,
+ "kind": "journal",
+ "running_head": "6",
+ "entries": [
+  {
+   "continued": true,
+   "date_ms": "le lendemain dimanche vingt quatrieme",
+   "date_iso": "1680-03-24",
+   "place_ms": "Chio",
+   "margin": "24. mar[s]",
+   "text": "les deux ou trois heures apres midy\ndans le temps que nous estions telle=\n=ment auancés et hors de danger d'en\npouuoir estre ioints auant la nuict, que\nl'vn et l'autre prit le parti de cesser\nde nous poursuiure.\nLa nuict vint auec vn grand\ncalme qui fit que nous nous trouuas=\nmes le lendemain dimanche vingt\nquatrieme, seulement deuant la ville\nde Chio. Nostre Capitaine arbora son\npauillon, mais comme il ne faisoit\npas assés de vent pour ~~le faire battre~~,\n~~et~~ donner lieu de le reconnoistre de là,\nparceque nous estions plus près de la\ncoste d'Asie, nous vismes bientost sortir\ndu port vne Galere et vn vaisseau qui\nvinrent sur nous. Ils le firent dans la\ncroiance que nostre vaisseau estoit de\nquelque Armateur chrestien que les\ndeux vaisseaux qui nous auoient\n[catchword] donné",
+   "translation": "about two or three in the afternoon, at a time when we were so far ahead and so out of danger of being caught by them before nightfall that both of them decided to give up the chase.\n\nNight came with a great calm, so that the next day, Sunday the twenty-fourth, we found ourselves only off the town of Chio [Chios]. Our captain hoisted his flag, but as there was not wind enough to allow it to be recognised from there, because we were nearer the coast of Asia, we soon saw a galley and a ship come out of the port and bear down on us. They did so in the belief that our ship belonged to some Christian privateer, whom the two ships that had given",
+   "lat_ms": "",
+   "lon_ms": "",
+   "lat": null,
+   "lon": null
+  }
+ ],
+ "uncertain": "In the left margin, \"24. mar\" beside the line \"mes le lendemain dimanche vingt\" and \"Chio\" beside \"de Chio\"; the abbreviation is read as mars. A line runs through \"faire battre\" and the following \"et\" at the start of the next line also has a stroke through it; \"faire battre\" is given as struck, but the stroke may be a slip, since the sentence needs these words, and \"et\" is left unstruck. \"telle=\" / \"=ment\" divided with a mark at the end of one line and the start of the next. The year 1680 is supplied from the brief; 24 March 1680 was a Sunday. Catchword \"donné\" at the foot on the right. Adjudicated: the stroke takes in 'le faire battre' and the 'et' of the next line.",
+ "summary": "The two corsairs give up the chase in the afternoon; becalmed, the ship lies off the town of Chios on Sunday the 24th, and a galley and a ship come out of the harbour toward it, taking it for a Christian privateer."
+}

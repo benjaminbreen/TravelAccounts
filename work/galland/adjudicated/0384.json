@@ -1,0 +1,23 @@
+[
+  {
+    "first": "ame=",
+    "second": "ame",
+    "correct": "ame=",
+    "verdict": "first",
+    "note": "Two strokes after ame."
+  },
+  {
+    "first": "demi=",
+    "second": "demi",
+    "correct": "demi",
+    "verdict": "second",
+    "note": "The stroke is detached and the same as the fillers at the ends of the lines above."
+  },
+  {
+    "first": "quoy",
+    "second": "quoi",
+    "correct": "quoi",
+    "verdict": "second",
+    "note": "The small word ends in an upright i with no descender."
+  }
+]

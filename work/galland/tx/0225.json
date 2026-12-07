@@ -1,0 +1,22 @@
+{
+  "leaf": 225,
+  "kind": "journal",
+  "running_head": "10",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "",
+      "date_iso": null,
+      "place_ms": "",
+      "margin": "",
+      "text": "m'assuroit que ni les Corsaires de Tripoli\nni ceux de Tunis auec qui ils auoient ~~la~~\npaix ^par les capitulations contractées auec les vns et les autres,^ ne pouuoient enleuer les estrangers\nqui estoient de passage sur leurs vaisseaux,\n~~par les capitulations contractées auec eux.~~\nJe crus qu'il valoit mieux me cacher et\nne pas m'exposer à la foy de ces Corsaires\nqui font profession de n'en point auoir,\nquand mesme i'aurois esté certain que\nce vaisseau estoit des Corsaires de Tunis\nauec qui nous estions en paix. Dans\ncette resolution le chirurgien du vaisseau\nconnoissant le dessein que i'auois, ne crut\npoint que ie pusse estre mieux caché que\ndans vne caisse, de sorte qu'en aiant trouué\nvne d'vn matelot qui estoit asses grande,\nie suiuis le conseil qu'il me donna de m'y\nlaisser enfermer. J'y demeurai plus de\ndeux heures pendant plusieurs allées d'vn\nvaisseau a l'autre auec vne chaleur et\nvne difficulté de respirer, qu'il est",
+      "translation": "assured me that neither the corsairs of Tripoli nor those of Tunis, with whom they were at peace by the capitulations concluded with both, could carry off foreigners who were travelling as passengers on their ships. I thought it better to hide and not trust myself to the good faith of these corsairs, who make a profession of having none, even if I had been certain that this ship belonged to the corsairs of Tunis, with whom we were at peace. Seeing this resolve, the ship's surgeon, who knew what I intended, did not think I could be better hidden than in a chest, so that, having found one belonging to a sailor that was large enough, I followed the advice he gave me to let myself be shut up in it. I stayed there more than two hours, during several comings and goings from one ship to the other, with a heat and a difficulty in breathing that it is",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "\"la\" struck at the end of line 2. Later hand (faint): \"par les capitulations contractées auec les vns et les autres,\" written above line 3 with a caret after \"paix\"; Galland's own line \"par les capitulations contractées auec eux.\" (line 5) is struck through. \"ils\" in line 2 refers to the captain's nation. No catchword visible.",
+  "summary": "The captain assures Galland that the Tripoli and Tunis corsairs, bound by treaties, cannot seize passengers, but Galland distrusts them; on the surgeon's advice he hides in a sailor's chest for over two hours in great heat while boats go back and forth between the ships."
+}

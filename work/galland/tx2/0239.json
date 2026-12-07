@@ -1,0 +1,16 @@
+{
+  "leaf": 239,
+  "kind": "journal",
+  "running_head": "24",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "",
+      "date_iso": null,
+      "place_ms": "",
+      "margin": "",
+      "text": "dessous du chasteau vers l'orient où\nL'on trauailloit à quatre moulins à\neau, que l'on vouloit faire tourner\npar le moien d'vne source qui auoit\nsailli depuis peu de temps hors de\nterre pres de cet endroit. Les tremble\nmens de terre y ~~auront~~ ^auoient^ sans doute con-\ntribüé. On remarquoit tres bien l'en\ndroit où estoit l'autel et i'y lus sur vn\nmarbre, vne Inscription Grecque qui\nsignifioit: _Seigneur, faites misericorde_\n_a vostre seruiteur Antonin_. Les cha\nracteres bien formés et le nom d'Anto\nnin me persuadent qu'il faut que cette\nEglise soit très ancienne. Le Turc qui\nConduisoit et faisoit trauailler les ouu\nriers me fit voir vne autre Inscription\nplus ample, mais paienne que ie ne\npus lire parce qu'elle estoit rompüe et\nque les lettres estoient si effacées qu'on\nne pouuoit en tirer vn sens de suite."
+    }
+  ],
+  "uncertain": "Line 1 'chasteau': the middle letters are cramped (could be mistaken for 'chapeau'); read as long s + t. Line 7: struck word read as 'auront', replaced above by 'auoient'. The stroke after 'con' at the end of line 7 is taken as a hyphen; the long strokes after 'l'en' and 'ouu' as line fillers. A small vertical tick stands below the line between 'marbre,' and 'vne' (line 10), meaning unclear. Faint show-through of a marginal note from the other side of the leaf at left, not transcribed."
+}

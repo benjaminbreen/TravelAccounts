@@ -1,0 +1,83 @@
+[
+  {
+    "first": "restai",
+    "second": "",
+    "correct": "Je restai",
+    "verdict": "equivalent",
+    "note": "marginal replacement, keyed by a caret; first gives it in the text, second in margin"
+  },
+  {
+    "first": "",
+    "second": "lettre",
+    "correct": "lettre",
+    "verdict": "equivalent",
+    "note": "order of the interlinear line and the base line"
+  },
+  {
+    "first": "",
+    "second": "la",
+    "correct": "~~la~~",
+    "verdict": "first",
+    "note": "dark la with a bar through it"
+  },
+  {
+    "first": "lettre",
+    "second": "",
+    "correct": "lettre",
+    "verdict": "equivalent",
+    "note": "as the second record"
+  },
+  {
+    "first": "ce",
+    "second": "",
+    "correct": "a",
+    "verdict": "second",
+    "note": "no ce at the line end; the word after au mouillage is under the stroke"
+  },
+  {
+    "first": "",
+    "second": "la",
+    "correct": "~~la~~",
+    "verdict": "first",
+    "note": "barred"
+  },
+  {
+    "first": "estably",
+    "second": "establi",
+    "correct": "establi",
+    "verdict": "second"
+  },
+  {
+    "first": "",
+    "second": "la",
+    "correct": "~~la~~",
+    "verdict": "first",
+    "note": "barred"
+  },
+  {
+    "first": "en",
+    "second": "",
+    "correct": "en[?]",
+    "verdict": "unreadable",
+    "note": "the word before son consulat above the line cannot be settled"
+  },
+  {
+    "first": "resid",
+    "second": "resider",
+    "correct": "resider",
+    "verdict": "second"
+  },
+  {
+    "first": "Guillerague",
+    "second": "Guilleragues",
+    "correct": "Guilleragues",
+    "verdict": "second",
+    "note": "final s clear in the main text"
+  },
+  {
+    "first": "une",
+    "second": "vne",
+    "correct": "d'vne",
+    "verdict": "second"
+  }
+]

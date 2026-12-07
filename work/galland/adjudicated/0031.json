@@ -1,0 +1,44 @@
+[
+ {
+  "first": "arrivé",
+  "second": "arriué",
+  "correct": "arrivé",
+  "verdict": "first",
+  "note": "small; pointed letter"
+ },
+ {
+  "first": "une",
+  "second": "vne",
+  "correct": "une",
+  "verdict": "first",
+  "note": "first letter indistinct; could be v"
+ },
+ {
+  "first": "repentant",
+  "second": "repent ent",
+  "correct": "repentent",
+  "verdict": "neither",
+  "note": "the a is blotted over in place, apparently altered to e; no ent above the line"
+ },
+ {
+  "first": "",
+  "second": "vne",
+  "correct": "",
+  "verdict": "first",
+  "note": "vne is struck"
+ },
+ {
+  "first": "de fort",
+  "second": "",
+  "correct": "",
+  "verdict": "second",
+  "note": "the interlinear words are struck through; reading de sorte qu'aiant doubtful"
+ },
+ {
+  "first": "porter",
+  "second": "",
+  "correct": "",
+  "verdict": "second",
+  "note": "porter in the left margin is struck; leurs stands"
+ }
+]

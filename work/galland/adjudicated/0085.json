@@ -1,0 +1,30 @@
+[
+  {
+    "first": "Hyppolineo",
+    "second": "Hyppoliuo",
+    "correct": "Hyppolineo[?]",
+    "verdict": "first",
+    "note": "three minims, then e, then o after \"pol\"; first letters blotted"
+  },
+  {
+    "first": "adiouster auant qui ne",
+    "second": "",
+    "correct": "adiouster auant ... qui ne",
+    "verdict": "first",
+    "note": "stroke under adiouster is at the baseline; qui ne above the line is not itself struck"
+  },
+  {
+    "first": "a",
+    "second": "",
+    "correct": "a",
+    "verdict": "first",
+    "note": "the strokes stop before and start after this a"
+  },
+  {
+    "first": "",
+    "second": "laquelle =",
+    "correct": "laquelle =",
+    "verdict": "second",
+    "note": "stroke ends at Conuoi; laquelle and the line-end = are not struck"
+  }
+]

@@ -1,0 +1,24 @@
+{
+  "leaf": 86,
+  "kind": "journal",
+  "running_head": "78",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "du premier de Nouembre",
+      "date_iso": "1679-11-01",
+      "place_ms": "",
+      "margin": "",
+      "text": "~~ment, Mais comme elle ne va qu'a Ligourne~~\n~~ou ie n'ay point de connoissance pour~~\nre~~commander mon pacquet, ie trouue plus~~\n~~a propos d'attendre quelque bastiment qui~~\n~~aille a Marseille~~ a droiture.\n~~Bien~~ ^Quoi^ que ie datte ma ^cette premiere^ lettre du premier\nde Nouembre, ~~Je ne fais~~ ^on ne celebre^ pourtant ~~point~~ ^pas icy^ au-\niourd'huy la feste de tous les saints. ~~Je ne dois~~ ^Elle n'arriuera^\n~~la celebrer~~ que dans dix iours, parceque\nnostre Eglise Latine, suit icy le vieux Calen-\ndrier, pour s'accommoder auec les Grecs."
+    },
+    {
+      "continued": false,
+      "date_ms": "",
+      "date_iso": null,
+      "place_ms": "",
+      "margin": "",
+      "text": "Je suis\nMonsieur\nVostre tres humble et\ntres obeissant seruiteur\nGalland"
+    }
+  ],
+  "uncertain": "The first five lines are cancelled by horizontal strokes, continuing the cancelled passage of the page before; the words remain readable. The strokes do not clearly reach 're' at the start of line 3 or 'a droiture.' at the end of line 5. 'ma' in line 6 does not look struck although 'cette premiere' is written above it. The year of the date is not written on this page; 1679 is taken from the letter. The interlinear replacements (Quoi, cette premiere, on ne celebre, pas icy, Elle n'arriuera) are in a smaller cursive, probably later hand. A small mark like 'm' stands between 'Je suis' and 'Monsieur'; the signature has a flourish beneath it. The lower half of the page is otherwise empty apart from the reader's paraph."
+}

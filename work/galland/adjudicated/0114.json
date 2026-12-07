@@ -1,0 +1,22 @@
+[
+  {
+    "first": "τάχάνια",
+    "second": "τὰ χάνια",
+    "correct": "τάχάνια",
+    "verdict": "first",
+    "note": "Written as one run with an upright accent on each alpha; no space and no grave can be seen."
+  },
+  {
+    "first": "pluriel",
+    "second": "plurier",
+    "correct": "plurier",
+    "verdict": "second"
+  },
+  {
+    "first": "",
+    "second": "les",
+    "correct": "les",
+    "verdict": "second",
+    "note": "'les' is written a little heavily but has no stroke through it."
+  }
+]

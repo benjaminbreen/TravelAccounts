@@ -1,0 +1,23 @@
+[
+ {
+  "first": "vne",
+  "second": "une",
+  "correct": "une",
+  "verdict": "second",
+  "note": "later hand"
+ },
+ {
+  "first": "Mais quoy qu",
+  "second": "",
+  "correct": "",
+  "verdict": "second",
+  "note": "a thin line runs through \"Mais quoy qu'il y eut\"; \"il y eut\" kept as the sense needs it"
+ },
+ {
+  "first": "sujet",
+  "second": "suiet",
+  "correct": "Suiet",
+  "verdict": "second",
+  "note": "short i with dot"
+ }
+]

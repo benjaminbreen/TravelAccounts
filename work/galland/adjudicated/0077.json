@@ -1,0 +1,43 @@
+[
+ {
+  "first": "le chapeau",
+  "second": "De chapeaux",
+  "correct": "De chapeaux",
+  "verdict": "second",
+  "note": "'Le' is struck over and 'De' written above; the noun ends in x."
+ },
+ {
+  "first": "ha",
+  "second": "ha=",
+  "correct": "ha",
+  "verdict": "first",
+  "note": "A single stroke after 'ha' at the line end."
+ },
+ {
+  "first": "",
+  "second": "pas tomber sur leur visage",
+  "correct": "pas tomber sur leur visage",
+  "verdict": "second",
+  "note": "'pas tomber' and 'sur' are not struck; a line runs under 'leur visage' and may be meant to cancel it."
+ },
+ {
+  "first": "sont Elles",
+  "second": "",
+  "correct": "",
+  "verdict": "second",
+  "note": "The interlinear words have a stroke through them; reading doubtful."
+ },
+ {
+  "first": "",
+  "second": "et vn",
+  "correct": "et vn",
+  "verdict": "second",
+  "note": "'et' and 'vn' are left unstruck between the struck words."
+ },
+ {
+  "first": "dessus",
+  "second": "dessous",
+  "correct": "dessous",
+  "verdict": "second"
+ }
+]

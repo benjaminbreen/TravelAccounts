@@ -1,0 +1,37 @@
+[
+ {
+  "first": "en",
+  "second": "",
+  "correct": "eñe",
+  "verdict": "equivalent",
+  "note": "the raised ending is e, n with a tilde, e; the readers differ only in where the supplied n is put"
+ },
+ {
+  "first": "",
+  "second": "ne",
+  "correct": "eñe",
+  "verdict": "equivalent",
+  "note": "as above"
+ },
+ {
+  "first": "cette",
+  "second": "ceste",
+  "correct": "ceste",
+  "verdict": "second",
+  "note": "long s and t"
+ },
+ {
+  "first": "",
+  "second": "sur eux",
+  "correct": "sur eux",
+  "verdict": "second",
+  "note": "sur eux; stands on the line after sortir; the insertion is written above the struck words that follow"
+ },
+ {
+  "first": "sur eux",
+  "second": "",
+  "correct": "",
+  "verdict": "second",
+  "note": "as above"
+ }
+]

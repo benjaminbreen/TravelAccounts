@@ -1,0 +1,36 @@
+[
+  {
+    "first": "iniustice",
+    "second": "injustice",
+    "correct": "injustice",
+    "verdict": "second",
+    "note": "j with descender, later hand"
+  },
+  {
+    "first": "assez",
+    "second": "assés",
+    "correct": "assés",
+    "verdict": "second"
+  },
+  {
+    "first": "vn",
+    "second": "un",
+    "correct": "un",
+    "verdict": "second",
+    "note": "later hand"
+  },
+  {
+    "first": "qui qu a cause de l humeur chagrine ou plustost de l ignorance de ces Messieurs",
+    "second": "",
+    "correct": "",
+    "verdict": "second",
+    "note": "these lines are struck by strokes that rise to the right"
+  },
+  {
+    "first": "vnes qui deuroient n auoir iamais veu le iour",
+    "second": "unes",
+    "correct": "unes",
+    "verdict": "second",
+    "note": "unes in the later hand; the rest of the line and veu le iour are struck"
+  }
+]

@@ -1,0 +1,9 @@
+[
+  {
+    "first": "enui",
+    "second": "enui=",
+    "correct": "enui=",
+    "verdict": "second",
+    "note": "Two short strokes after the word at the line end."
+  }
+]

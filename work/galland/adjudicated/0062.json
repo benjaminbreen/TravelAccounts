@@ -1,0 +1,91 @@
+[
+ {
+  "first": "vne",
+  "second": "une",
+  "correct": "vne",
+  "verdict": "first",
+  "note": "Small interlinear cursive, letter not decisive; old form kept."
+ },
+ {
+  "first": "dans",
+  "second": "",
+  "correct": "~~dans[?]~~ (struck insertion)",
+  "verdict": "neither",
+  "note": "A word is written above the line after 'donna' with a caret, and is struck through; read 'dans' with doubt."
+ },
+ {
+  "first": "vn",
+  "second": "un",
+  "correct": "vn",
+  "verdict": "first",
+  "note": "Not decisive; old form kept."
+ },
+ {
+  "first": "frappé",
+  "second": "frappés",
+  "correct": "frappé",
+  "verdict": "first",
+  "note": "Followed by a comma-like mark, not an s."
+ },
+ {
+  "first": "escoutille",
+  "second": "ecoutille",
+  "correct": "escoutille",
+  "verdict": "first"
+ },
+ {
+  "first": "vn",
+  "second": "un",
+  "correct": "vn",
+  "verdict": "first",
+  "note": "Not decisive; old form kept."
+ },
+ {
+  "first": "vne",
+  "second": "une",
+  "correct": "vne",
+  "verdict": "first",
+  "note": "Not decisive; old form kept."
+ },
+ {
+  "first": "perçast",
+  "second": "perçat",
+  "correct": "perçast",
+  "verdict": "first",
+  "note": "Long s and t."
+ },
+ {
+  "first": "iugerez",
+  "second": "voiez",
+  "correct": "iugerez",
+  "verdict": "first"
+ },
+ {
+  "first": "vn",
+  "second": "un",
+  "correct": "vn",
+  "verdict": "first",
+  "note": "Not decisive; old form kept."
+ },
+ {
+  "first": "vn",
+  "second": "un",
+  "correct": "vn",
+  "verdict": "first",
+  "note": "Not decisive; old form kept."
+ },
+ {
+  "first": "",
+  "second": "tout",
+  "correct": "tout tout",
+  "verdict": "second",
+  "note": "The word is written twice before 'l'equipage', with a small mark above the second; the first may be struck by its long cross-stroke."
+ },
+ {
+  "first": "vn",
+  "second": "un",
+  "correct": "vn",
+  "verdict": "first",
+  "note": "Not decisive; old form kept."
+ }
+]

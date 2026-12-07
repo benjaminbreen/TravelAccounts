@@ -1,0 +1,9 @@
+[
+ {
+  "first": "oeufs",
+  "second": "œufs",
+  "correct": "oeufs",
+  "verdict": "equivalent",
+  "note": "oe written as a ligature"
+ }
+]

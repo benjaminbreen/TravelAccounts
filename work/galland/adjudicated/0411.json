@@ -1,0 +1,44 @@
+[
+ {
+  "first": "fromages",
+  "second": "s fromage s",
+  "correct": "du^s^ fromage^s^",
+  "verdict": "second",
+  "note": "both s are squeezed in as additions, not struck"
+ },
+ {
+  "first": "seulement",
+  "second": "",
+  "correct": "seulement[?]",
+  "verdict": "first",
+  "note": "a cramped word stands in the left margin above a struck one; it may be spelled \"seullement\""
+ },
+ {
+  "first": "boeufs",
+  "second": "bœufs",
+  "correct": "bœufs",
+  "verdict": "equivalent",
+  "note": "o and e are joined; ligature written out or not"
+ },
+ {
+  "first": "",
+  "second": "de perdrix",
+  "correct": "de perdrix",
+  "verdict": "second",
+  "note": "a caret before \"on\" puts the interlinear words after \"de perdrix,\""
+ },
+ {
+  "first": "de perdrix",
+  "second": "",
+  "correct": "",
+  "verdict": "second",
+  "note": "same insertion; see previous record"
+ },
+ {
+  "first": "Μιτυληναῖοι",
+  "second": "Μιτυλιναῖοι",
+  "correct": "Μιτυληναῖοι",
+  "verdict": "first",
+  "note": "the letter after λ is the tall h-shaped eta"
+ }
+]

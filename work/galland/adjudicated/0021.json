@@ -1,0 +1,36 @@
+[
+ {
+  "first": "",
+  "second": "entres",
+  "correct": "",
+  "verdict": "first",
+  "note": "a stroke runs through entres"
+ },
+ {
+  "first": "l ambassadeur de Guilleragues",
+  "second": "Lambassadeur",
+  "correct": "Lambassadeur",
+  "verdict": "second",
+  "note": "the interlined de Guilleragues is struck"
+ },
+ {
+  "first": "r",
+  "second": "",
+  "correct": "Mons.",
+  "verdict": "second",
+  "note": "no superscript r here"
+ },
+ {
+  "first": "n court",
+  "second": "cour",
+  "correct": "Vigna~~[illegible]~~^n[?]^cour",
+  "verdict": "neither",
+  "note": "no final t; blotted letters after Vigna with two small strokes above, n or a diaeresis"
+ },
+ {
+  "first": "auoir",
+  "second": "avoir",
+  "correct": "avoir",
+  "verdict": "second"
+ }
+]

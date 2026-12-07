@@ -1,0 +1,1167 @@
+[
+ {
+  "id": "chicory",
+  "type": "goods",
+  "name": "Wild chicory",
+  "forms": [
+   "chicorée sauuage"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "One of the herbs the peasants of Milos gather and sell during the Greek Lent, when fish is not eaten. Galland says its leaves are white towards the root when it grows in sand. Wild chicory, <i>Cichorium intybus</i> or the related <i>Cichorium spinosum</i> of the Aegean islands.",
+  "sources": [],
+  "checked": false,
+  "leaves": [
+   [
+    199,
+    199
+   ]
+  ]
+ },
+ {
+  "id": "golden-thistle",
+  "type": "goods",
+  "name": "Ascolymbros thistles",
+  "forms": [
+   "chardons"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Thistles eaten as a Lenten herb on Milos, called Ascolymbros by the islanders. The Greek name askolymbros belongs to the golden thistle, <i>Scolymus hispanicus</i>, whose young leaf ribs and roots are eaten around the Mediterranean.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Scolymus_hispanicus"
+  ],
+  "checked": true,
+  "leaves": [
+   [
+    200,
+    200
+   ]
+  ]
+ },
+ {
+  "id": "wild-asparagus",
+  "type": "goods",
+  "name": "Wild asparagus (Corruda)",
+  "forms": [
+   "asperges sauuages",
+   "Corruda"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Gathered on Milos in Lent; a little more bitter than garden asparagus and as tender. The herbalists call it Corruda and the islanders Asparagi, since they know no cultivated kind. Corruda is the old name of <i>Asparagus acutifolius</i>.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "alexandrian-coins",
+  "type": "goods",
+  "name": "Coins of Philip and Numerian struck in Egypt",
+  "forms": [
+   "medailles",
+   "Medaille",
+   "medaille"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Two bronze coins bought at Milos from a privateer captain: a large one of Philip the Arab with a woman holding a head of Serapis, and a small one of Numerian with an eagle between two standards and the letters LB. Both are issues of the mint of Alexandria. Galland reads L as 'legion'; it is the Egyptian sign for the regnal year.",
+  "sources": [],
+  "checked": false,
+  "leaves": [
+   [
+    200,
+    201
+   ]
+  ]
+ },
+ {
+  "id": "agate-cameo",
+  "type": "goods",
+  "name": "Agate cameo of Apollo",
+  "forms": [
+   "Agathe"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "An agate the size of a fifteen-sol piece shown to Galland by the privateer captain, who had it from a priest of Antiparos. It bore in white relief on a grey ground a head of the Sun or Apollo like that on the coins of Rhodes. Soldiers had damaged it with a hammer. A two-layered cameo; its later history is not known.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "statues-of-smyrna",
+  "type": "goods",
+  "name": "Marble statues found at Smyrna",
+  "forms": [
+   "Statües",
+   "Statüe"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Dug up in a vineyard below the stadium of Smyrna and seen at a Dutch merchant's: a Jupiter, two headless draped women, and a Pythian Apollo leaning on a trunk with the serpent, already shipped to France. A later hand notes that the Apollo is in the gallery at Versailles. The Louvre's 'Junon de Smyrne' (MR 250), at Versailles since 1686–87, is perhaps one of the draped women.",
+  "sources": [
+   "Musée du Louvre, collections database, MR 250, https://collections.louvre.fr/en/ark:/53355/cl010365852"
+  ],
+  "checked": true,
+  "leaves": [
+   [
+    231,
+    237
+   ]
+  ]
+ },
+ {
+  "id": "greek-manuscripts",
+  "type": "goods",
+  "name": "Greek manuscripts",
+  "forms": [
+   "Manuscrits",
+   "Manuscrit",
+   "manuscrits",
+   "manuscrit"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Galland looked for Greek manuscripts wherever he stopped. At Smyrna he bought a collection of councils with canonical letters and a catechism; at Nea Moni on Chios he examined the library; at the monastery of Leimonos on Lesbos he bought seven neglected volumes for eight sequins and a Hungarian ducat. He shipped them to France from Smyrna.",
+  "sources": [],
+  "checked": false,
+  "leaves": [
+   [
+    199,
+    520
+   ]
+  ]
+ },
+ {
+  "id": "raisins",
+  "type": "goods",
+  "name": "Raisins of Karaburun",
+  "forms": [
+   "raisins secs"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The Turks of Carabouroun, who drink no wine, dry their grapes and sell the raisins at Smyrna. Carabouroun is the Karaburun peninsula, on the north side of the entrance to the Gulf of Smyrna.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "washing-earth",
+  "type": "goods",
+  "name": "Stone for whitening linen",
+  "forms": [
+   "Pierre pour blanchir le linge"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Entry in a later reader's index. It points to Galland's account of the soft, oily, whitish stone that the women of Milos and Kimolos use in place of soap, and which takes out oil stains. This is the Cimolian earth of the ancients, a fuller's earth of the clay cimolite, named from Kimolos.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "quicksilver",
+  "type": "goods",
+  "name": "Quicksilver",
+  "forms": [
+   "vif argent"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Ladies of Smyrna swallow an ounce or two of quicksilver to grow plump; Galland thinks pure mercury harmless, since miners swallow pounds to steal it. Besnier and his companion carry mercury in a glass tube up Mount Olympus above Bursa (Uludağ) and find its level changed from that at the shore: a barometer experiment of the kind first made on the Puy de Dôme in 1648.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "shells-of-smyrna",
+  "type": "goods",
+  "name": "Shells of the Gulf of Smyrna",
+  "forms": [
+   "coquillages",
+   "Coquillages"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The Dutch consul at Smyrna kept a cabinet of shells gathered on the neighbouring shores and had built a pyramid of them. Galland notes that in this gulf shells of different kinds grow fastened together into small rockeries, and that crabs are found covered with them.",
+  "sources": [],
+  "checked": false,
+  "leaves": [
+   [
+    210,
+    210
+   ],
+   [
+    246,
+    248
+   ]
+  ]
+ },
+ {
+  "id": "paper-cut-outs",
+  "type": "goods",
+  "name": "Paper cut-outs",
+  "forms": [
+   "decoupures",
+   "decoupure",
+   "découpures"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The Dutch consul at Smyrna showed Galland a coloured paper cut-out of the Sultan's Seraglio. Galland found it fine but far below the cut-outs of Monsieur de Bourgeon, admired in Paris. Cut paper work was a recognised art in both Ottoman Turkey and France at this date. Bourgeon is not identified.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "mastic",
+  "type": "goods",
+  "name": "Mastic",
+  "forms": [
+   "Mastic"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The gum of the lentisk, got only in part of Chios. The peasants of twenty-two villages owe the customs farmer a fixed weight each year, according to their trees, and make up any shortfall at two écus the oque; the revenue is about twenty thousand écus. The resin of <i>Pistacia lentiscus</i>, still produced in the mastic villages of southern Chios.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mastic_(plant_resin)"
+  ],
+  "checked": true
+ },
+ {
+  "id": "bacchus-briseus-inscription",
+  "type": "goods",
+  "name": "Inscriptions of Bacchus Briseus",
+  "forms": [
+   "Bacchus Briséen",
+   "Bacchus Briseen"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "A marble found at Smyrna with four inscriptions, among them a letter of Marcus Aurelius as Caesar thanking the initiates of Bacchus Briseus for their good wishes on the birth of a son. Galland copied them for Spon. The letter, written in 158 to the synod of Dionysos Breiseus, is <i>I.Smyrna</i> 600.",
+  "sources": [
+   "Harland, <i>Associations in the Greco-Roman World</i>, no. 192, https://philipharland.com/greco-roman-associations/192-letter-of-emperor-marcus-aurelius-to-the-synod-of-dionysos-breiseus/"
+  ],
+  "checked": true
+ },
+ {
+  "id": "cucumbers",
+  "type": "goods",
+  "name": "Cucumbers",
+  "forms": [
+   "Concombres",
+   "concombres",
+   "Concombre"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The Greeks of Lesbos eat cucumbers raw and green, with salt or with garlic pounded in water, and in the fast of the Apostles they have little else. Galland ate them the same way with eggs and was ill for it on his return to Smyrna. Ripe ones are kept only for seed.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "cyprus-diamonds",
+  "type": "goods",
+  "name": "Transparent pebbles like Cyprus diamonds",
+  "forms": [
+   "diamans de Chypre",
+   "Cailloux transparens"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Clear pebbles that Galland picked up on a beach of Lesbos, like those of Cyprus that are cut and sold as Cyprus diamonds. A French lapidary at Constantinople promised to polish the largest. 'Cyprus diamonds' or Paphos diamonds are rock crystal, a clear quartz.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "olive-oil",
+  "type": "goods",
+  "name": "Olives and olive oil",
+  "forms": [
+   "oliuiers",
+   "Oliuiers",
+   "oliues",
+   "huiles",
+   "huile"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Skins of oil from a wrecked English pink were washed up on Milos. The monks of Nea Moni grow olives. On Lesbos the monastery of Leimonos must send a hundred quintals of oil a year to the Seraglio, and black olives in oil are the monks' daily fare. Olive groves cover the south side of the island for eighteen miles.",
+  "sources": [],
+  "checked": false,
+  "leaves": [
+   [
+    229,
+    229
+   ],
+   [
+    269,
+    271
+   ],
+   [
+    356,
+    444
+   ]
+  ]
+ },
+ {
+  "id": "ancient-painting-of-smyrna",
+  "type": "goods",
+  "name": "Ancient painting at Smyrna",
+  "forms": [
+   "peinture"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "A wall painting found with the statues below the stadium of Smyrna, on three coats of plaster: an armed horseman, a naked man about to be beheaded, and three old men in long robes. Galland admired the drawing and thought it either pagan or a martyrdom from the first Christian centuries. Nothing further is known of it.",
+  "sources": [],
+  "checked": false,
+  "leaves": [
+   [
+    234,
+    237
+   ]
+  ]
+ },
+ {
+  "id": "leontopetalon",
+  "type": "goods",
+  "name": "Leontopetalon",
+  "forms": [
+   "Leontopetalon"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "A plant that covered the wheat fields of Smyrna before Easter, with yellow flowers and a large round root that a Turk sold in the market as 'earth bread'. Galland checked it against Pliny and Dioscorides. It is <i>Leontice leontopetalum</i>, a weed of ploughed land with a deep tuber. The Académie des Sciences had engraved it in its <i>Mémoires pour servir à l'histoire des plantes</i> (1676).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Leontice_leontopetalum"
+  ],
+  "checked": true
+ },
+ {
+  "id": "angelica",
+  "type": "goods",
+  "name": "Angelica root",
+  "forms": [
+   "racine d'Angélique"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Sold in the market of Smyrna by a Turk, together with the root of the Leontopetalon. Galland records the Turkish names Deuenik and Ier Soumon for the two roots. Angelica root was a common drug of European pharmacy; which plant the Turk sold under that name is not known.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "orchids",
+  "type": "goods",
+  "name": "Cynosorchis and Satyrion",
+  "forms": [
+   "Cynosorchis",
+   "Satyrion"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Plants seen on a walk outside Smyrna with the physician Le Duc before Easter. Both are names used by the herbalists of the time for wild orchids with paired tubers, now placed mostly in <i>Orchis</i>, <i>Anacamptis</i> and related genera.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "dragon-arum",
+  "type": "goods",
+  "name": "Great Serpentaire",
+  "forms": [
+   "grande Serpentaire"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Seen near Smyrna. Le Duc told Galland that after handling its leaves one may take hold of a snake or viper without being bitten, a belief that goes back to Dioscorides and Pliny. The dragon arum, <i>Dracunculus vulgaris</i>, native to the Aegean and south-western Anatolia.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Dracunculus_vulgaris"
+  ],
+  "checked": true
+ },
+ {
+  "id": "ornithogalum",
+  "type": "goods",
+  "name": "Ornithogalum",
+  "forms": [
+   "ornithogalum"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Galland and Le Duc crossed a place white with its flowers and found them closed on their return at sunset. Star-of-Bethlehem, genus <i>Ornithogalum</i>, whose flowers open in sunshine and close in the evening.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "crabs",
+  "type": "goods",
+  "name": "Crabs",
+  "forms": [
+   "Cancres"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "In the Dutch consul's cabinet at Smyrna: dried hermit crabs in borrowed shells, long-legged spider crabs, and crabs with large black claws overgrown with shells. On Lesbos the monk Maximo caught crabs under the stones of the mill stream and ate them raw; these are the freshwater crab of the Aegean, <i>Potamon</i>.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "eau-de-vie",
+  "type": "goods",
+  "name": "Eau de vie",
+  "forms": [
+   "eau de vie",
+   "Mariolaine"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Brandy was part of Galland's provisions, shared with boatmen and priests and bought again at Vrisia on Lesbos. The monk Maximo brought from Smyrna a cordial brandy distilled with marjoram and gave it to the monks of Leimonos. The spirit of the Greek islands and Smyrna was distilled from grape pressings and often flavoured with herbs or aniseed.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "mosaics-of-nea-moni",
+  "type": "goods",
+  "name": "Mosaics of Nea Moni",
+  "forms": [
+   "Mosaïque"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The dome and vault of the church of Nea Moni on Chios are covered with mosaic pictures. They are eleventh-century work, among the chief surviving mosaics of the middle Byzantine period. The dome Galland saw fell in the earthquake of 1881.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Nea_Moni_of_Chios"
+  ],
+  "checked": true
+ },
+ {
+  "id": "golden-bulls",
+  "type": "goods",
+  "name": "Golden bulls of Nea Moni",
+  "forms": [
+   "Bulles d'or"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Imperial charters with gold seals in the archives of Nea Moni, which Galland had read six or seven years before and of which Nointel had a copy made. Galland took them to prove a foundation by the empress Irene. The monastery was founded by Constantine IX Monomachos from 1042, and his chrysobull of 1049 is among its privileges.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Nea_Moni_of_Chios"
+  ],
+  "checked": true
+ },
+ {
+  "id": "censer",
+  "type": "goods",
+  "name": "Censer from Muscovy",
+  "forms": [
+   "encensoir"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "A silver-gilt censer at Nea Moni in the form of a box with three small steeples, made in Muscovy as its engraved lettering showed. Russian church plate reached Greek monasteries as gifts and through the alms-collecting journeys of their monks.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "rosemary",
+  "type": "goods",
+  "name": "Rosemary",
+  "forms": [
+   "Rosmarin"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "On Chios the roads to the monasteries are bordered with rosemary bushes taller than any grown near Paris. On Lesbos it flavours the pickled fish that Maximo brought from Smyrna.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "silk-girdles",
+  "type": "goods",
+  "name": "Silk girdles of Chios",
+  "forms": [
+   "ceintures",
+   "Ceintures"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The Greek nuns of Chios live by silk work: netted girdles, gloves and purses. Galland had orders to observe how the girdles were made so that the manufacture could be set up in France. He reports that it is a sleight of hand taught to small girls by practice, and could be learned only from a woman brought from Chios.",
+  "sources": [],
+  "checked": false,
+  "leaves": [
+   [
+    291,
+    292
+   ]
+  ]
+ },
+ {
+  "id": "velvet",
+  "type": "goods",
+  "name": "Velvet",
+  "forms": [
+   "velours"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Worn at Chios in boys' caps and in the women's cloaks and shoes. In the Sultan's procession of October 1680 the Grand Vizier's footmen wear red velvet.",
+  "sources": [],
+  "checked": false,
+  "leaves": [
+   [
+    199,
+    520
+   ]
+  ]
+ },
+ {
+  "id": "satin",
+  "type": "goods",
+  "name": "Satin",
+  "forms": [
+   "satin"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "In the procession of 28 October 1680 the footmen and pages wear satin robes of different colours, and the Sultan's litter has cushions of red satin.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "brocade",
+  "type": "goods",
+  "name": "Brocade",
+  "forms": [
+   "brocard"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Gold and silver brocade is everywhere in the two processions Galland saw at Constantinople in October 1680: the robes of the gatekeepers and of the Sultan, the sashes of the pages, and the housings of the camels, hounds and hunting leopards.",
+  "sources": [],
+  "checked": false,
+  "leaves": [
+   [
+    199,
+    520
+   ]
+  ]
+ },
+ {
+  "id": "damask",
+  "type": "goods",
+  "name": "Damask",
+  "forms": [
+   "damas"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Silk damask is made at Chios, with silk boucassins and long-piled silk coverlets. Chios was one of the chief silk-weaving places of the Aegean until the massacre of 1822.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "boucassin",
+  "type": "goods",
+  "name": "Boucassins",
+  "forms": [
+   "boucassins"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Galland lists silk boucassins among the manufactures of Chios. Boucassin (from Turkish <i>boğası</i>) was ordinarily a glazed cotton or linen cloth used for linings; the Chios kind was woven of silk.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "citrus-of-chios",
+  "type": "goods",
+  "name": "Lemon, citron and orange trees of Chios",
+  "forms": [
+   "limoniers",
+   "citroniers",
+   "orangers"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The gardens of Chios are planted with lemons, citrons and oranges of several kinds. The Capuchins have a tree that bears one lemon inside another. The citrus gardens are those of the Kampos, south of the town; a fruit enclosing a second fruit is a known malformation of citrus.",
+  "sources": [],
+  "checked": false,
+  "leaves": [
+   [
+    310,
+    310
+   ]
+  ]
+ },
+ {
+  "id": "solomon-tree",
+  "type": "goods",
+  "name": "Solomon's trees",
+  "forms": [
+   "arbres de Salomon",
+   "agadgi"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Three trees in the Capuchins' garden at Chios, with leaves like elder, scented pale violet flowers, and clustered fruit whose hard ribbed stones make rosary beads; the Turks call it the rosary tree. This is the bead tree, <i>Melia azedarach</i>, in Turkish <i>tespih ağacı</i>.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Melia_azedarach"
+  ],
+  "checked": true
+ },
+ {
+  "id": "adrachne",
+  "type": "goods",
+  "name": "Adrachné",
+  "forms": [
+   "Adrachné",
+   "arbousier"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "A shrub Galland saw for the first time on the coast of Lesbos, known to him from Marchant of the Jardin du Roi and from the ancient authors; the monk with him called it Adrachni. He compares it to the arbutus, with smaller leaves. The Greek strawberry tree, <i>Arbutus andrachne</i>.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Arbutus_andrachne"
+  ],
+  "checked": true
+ },
+ {
+  "id": "scallop",
+  "type": "goods",
+  "name": "Pickled scallops",
+  "forms": [
+   "peignes"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The monks of Leimonos served a dish Galland took for pickled oysters; it was the flesh of scallops in vinegar. He gives the ancient Greek, Latin and modern Greek names. The scallop of the Aegean is <i>Pecten jacobaeus</i>; the Gulf of Kalloni near the monastery is still known for its shellfish.",
+  "sources": [],
+  "checked": false,
+  "leaves": [
+   [
+    362,
+    362
+   ]
+  ]
+ },
+ {
+  "id": "agnus-castus",
+  "type": "goods",
+  "name": "Agnus castus",
+  "forms": [
+   "Agnus Castus",
+   "Agnus castus",
+   "agnus castus",
+   "gnus Castus",
+   "Vitex"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "A shrub the Greeks call Ligariés and the Romans called Vitex. A basket-maker from Chios comes to Lesbos for its shoots. Galland had known it only as a bush and is astonished by one the size of a tree at the mill of Leimonos. The chaste tree, <i>Vitex agnus-castus</i>, used for basketry since antiquity.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Vitex_agnus-castus"
+  ],
+  "checked": true
+ },
+ {
+  "id": "wool",
+  "type": "goods",
+  "name": "Wool",
+  "forms": [
+   "de laine"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Galland's boat goes to Eressos on Lesbos to load twenty-five quintals of wool, stored in a ruined church by the beach, for sale at Smyrna. The women of the island also weave a fine woollen serge for the monks' shirts.",
+  "sources": [],
+  "checked": false,
+  "leaves": [
+   [
+    369,
+    369
+   ],
+   [
+    414,
+    419
+   ]
+  ]
+ },
+ {
+  "id": "rhubarb",
+  "type": "goods",
+  "name": "Rhubarb",
+  "forms": [
+   "Rheubarbe"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Galland, passed off as a physician, advises the jaundiced Ecclesiarch of Leimonos to take rhubarb and promises to send some from Smyrna. The dried root of Asian <i>Rheum</i>, a standard purge of the time, reached Europe through the Levant ports.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "sequins",
+  "type": "goods",
+  "name": "Sequins and a Hongre",
+  "forms": [
+   "Sekins",
+   "Hongre"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Galland paid the monks of Leimonos eight Venetian sequins and one Hongre for seven manuscripts, and reckons the sum at twenty-two and a quarter écus. The sequin is the Venetian gold zecchino; the Hongre is the Hungarian gold ducat, or a ducat of that standard, current in the Ottoman Empire.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "asphodel",
+  "type": "goods",
+  "name": "Asphodels",
+  "forms": [
+   "Asphodels"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Asphodels and anemones flower all winter and spring in the small plain of the monastery of Leimonos on Lesbos. The miller monk gives Galland the local name of the plant. Asphodel, <i>Asphodelus</i>.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "heliotrope",
+  "type": "goods",
+  "name": "Heliotrope",
+  "forms": [
+   "Heliotrope"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The miller monk of Leimonos names it to Galland and says it is good against the sting of scorpions. The old herbals say the same of the plant they call <i>Heliotropium</i> or scorpion's tail, the European heliotrope, <i>Heliotropium europaeum</i>.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "purslane",
+  "type": "goods",
+  "name": "Purslane",
+  "forms": [
+   "pourpier"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "One of the plants the miller monk of Leimonos names for Galland in modern Greek. Purslane, <i>Portulaca oleracea</i>, a common salad herb in Greece.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "salt-pans-of-kalloni",
+  "type": "goods",
+  "name": "Salt pans of Kalloni",
+  "forms": [
+   "Salines"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Seen from a hill above the mill of Leimonos, beyond the villages at the head of the Gulf of Kalloni on Lesbos. Salt is still made in the pans on the north shore of the gulf.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "timber",
+  "type": "goods",
+  "name": "Timber",
+  "forms": [
+   "planches",
+   "bois propre"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Galland's boat loads planks and other wood at Pyrrha and along the coast of Lesbos for a Turkish merchant of Smyrna; corsairs at Phocaea try to buy it. At Camarais on the Sea of Marmara, timber for the Sultan's galleys comes down from the forests on carts drawn by buffaloes and is shipped to Constantinople.",
+  "sources": [],
+  "checked": false,
+  "leaves": [
+   [
+    414,
+    478
+   ]
+  ]
+ },
+ {
+  "id": "rossoli",
+  "type": "goods",
+  "name": "Rossoli",
+  "forms": [
+   "Rossoli"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The captain of a Marseille bark at Eressos treats the Aga of the place to rossoli and sweetmeats. Rossolis was a sweet cordial of brandy, sugar and spices or flowers, much drunk in France and Italy at this date.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "quinquina",
+  "type": "goods",
+  "name": "Kinkina",
+  "forms": [
+   "Kinkina",
+   "Kina"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "A single dose, obtained through the Jesuits of Smyrna, stops Galland's quartan fever at the fifth fit; at Constantinople three doses ordered by the ambassador's physician drive it off again. Quinquina or Jesuits' bark, the bark of the South American <i>Cinchona</i>, which the Jesuits had spread through Europe as a remedy for intermittent fevers.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jesuit%27s_bark"
+  ],
+  "checked": true
+ },
+ {
+  "id": "coffee",
+  "type": "goods",
+  "name": "Coffee",
+  "forms": [
+   "Cahué",
+   "Café",
+   "caffé"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Galland drinks coffee at Mytilene in a place where he had drunk it six years before, and spends hours in the coffee houses of Gallipoli. At Camarais it could be had only until Ramadan began. Cahué is his rendering of Turkish <i>kahve</i>.",
+  "sources": [],
+  "checked": false,
+  "leaves": [
+   [
+    434,
+    475
+   ]
+  ]
+ },
+ {
+  "id": "seat-of-potamon",
+  "type": "goods",
+  "name": "Marble seat of Potamon",
+  "forms": [
+   "siege de marbre",
+   "Sphinx"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "A seat of one block of marble in the court of the metropolitan church of Mytilene, with lion's legs, two sphinxes as arms and tripods entwined by serpents, inscribed as the seat of honour of Potamon son of Lesbonax. Galland identifies the orator named by Strabo. The inscription is <i>IG</i> XII 2, 272; the seat is in the Archaeological Museum of Mytilene.",
+  "sources": [
+   "Dimopoulou-Piliouni, 'Communiquer avec le pouvoir romain: les lettres de Jules César publiées par la cité de Mytilène', https://orbi.uliege.be/bitstream/2268/132712/6/04.Dimopoulou.pdf",
+   "https://en.wikipedia.org/wiki/Potamon_of_Mytilene"
+  ],
+  "checked": true
+ },
+ {
+  "id": "terracottas-of-molyvos",
+  "type": "goods",
+  "name": "Terracottas of Molyvos",
+  "forms": [
+   "teste de femme de terre"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The point at Molyvos on Lesbos is strewn with broken ancient pottery. Galland picked up there a half-broken head of a woman in black terracotta wearing the modius. The site is that of ancient Methymna.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "coin-of-tenedos",
+  "type": "goods",
+  "name": "Coin of Tenedos",
+  "forms": [
+   "Medaille"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "A coin bought at Smyrna: two joined heads, one bearded and one not, and on the reverse a double axe with a bunch of grapes, an owl and ΤΕΝΕΔΙΩΝ in a wreath. Galland explains the axe from Aristotle and Pausanias. The type is that of the silver tetradrachms of Tenedos of the second century BC.",
+  "sources": [],
+  "checked": false,
+  "leaves": [
+   [
+    459,
+    462
+   ]
+  ]
+ },
+ {
+  "id": "shelly-stone-of-gallipoli",
+  "type": "goods",
+  "name": "Shelly stone of Gallipoli",
+  "forms": [
+   "coquillages"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The houses and gravestones of Gallipoli are built of a hard stone full of petrified shells, pebbles and gravel, quarried at the point of the town. A French merchant's agent thought it a relic of the Flood; Galland answers that such shells are found almost everywhere. A shelly marine limestone of the Dardanelles shore.",
+  "sources": [],
+  "checked": false,
+  "leaves": [
+   [
+    469,
+    471
+   ]
+  ]
+ },
+ {
+  "id": "alum",
+  "type": "goods",
+  "name": "Alum",
+  "forms": [
+   "Alun"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "A French merchant's agent had loaded a saique with alum for Venice at Megri, opposite Imbros. Megri is probably Makri on the Thracian coast; alum from the mines inland of that coast was a regular Ottoman export to Venice.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "binocle",
+  "type": "goods",
+  "name": "Binocle of Père Chérubin",
+  "forms": [
+   "binocle"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Guilleragues gave the Grand Vizier a binocle by Père Chérubin, mounted so richly that it was valued at two hundred louis d'or. Chérubin d'Orléans (1614–1697), a Capuchin, devised the binocular telescope and described it in <i>La vision parfaite</i> (1677).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ch%C3%A9rubin_d%27Orl%C3%A9ans"
+  ],
+  "checked": true
+ },
+ {
+  "id": "louis-d-or",
+  "type": "goods",
+  "name": "Louis d'or",
+  "forms": [
+   "loüis d'or"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Galland values the binocle given to the Grand Vizier at two hundred louis d'or. The louis was the French gold coin, struck from 1640.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "diamonds",
+  "type": "goods",
+  "name": "Diamonds",
+  "forms": [
+   "diamant",
+   "diamans",
+   "Diamans"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Diamonds cover the Sultan's aigrettes, sabre and bridle. On his finger Galland saw a diamond of 94 carats, valued at 150,000 écus, found that year in the ruins called the palace of Constantine. The chronicler Sarı Mehmed Paşa records a large diamond found in the rubbish at Constantinople in 1679. It is identified with the Spoonmaker's Diamond in Topkapı Palace.",
+  "sources": [
+   "Daily Sabah, 5 October 2019, https://www.dailysabah.com/istanbul/2019/10/05/topkapis-treasures-including-historic-diamond-back-on-display",
+   "https://en.wikipedia.org/wiki/Spoonmaker%27s_Diamond"
+  ],
+  "checked": true,
+  "leaves": [
+   [
+    496,
+    510
+   ]
+  ]
+ },
+ {
+  "id": "precious-stones",
+  "type": "goods",
+  "name": "Pearls and coloured stones",
+  "forms": [
+   "perles",
+   "rubis",
+   "emeraudes",
+   "saphirs",
+   "pierreries"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Pearls, rubies, emeralds and sapphires are set on the Sultan's robes and on the harness of his led horses. A French craftsman at Constantinople showed Galland an aigrette for the Sultana, of two large emeralds set with diamonds and rubies, valued at fifteen to twenty thousand livres.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "horse-tails",
+  "type": "goods",
+  "name": "Horse-tails",
+  "forms": [
+   "queües de cheual"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Horse-tails fixed to the top of a painted staff are carried in the Sultan's procession: two before the officers of the Mussahib's household and four before the camels. The <i>tuğ</i>, the Ottoman standard of rank; the number of tails marked the dignity of the pasha or sovereign before whom they were borne.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tug_(banner)"
+  ],
+  "checked": true
+ },
+ {
+  "id": "hunting-leopards",
+  "type": "goods",
+  "name": "Hunting leopards",
+  "forms": [
+   "Leopard"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Four horsemen in the Sultan's procession each carry on the crupper a leopard of a small kind, covered with a brocade housing and used to course hare and deer. Galland says the kind is found in Poland. Carrying the animal behind the rider was the practice with trained cheetahs; a Polish animal would be a lynx.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "relics-of-muhammad",
+  "type": "goods",
+  "name": "Relics of Mahomet",
+  "forms": [
+   "reliques de Mahomet"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "A camel in the Sultan's procession carries a chest said to hold garments of the Prophet; a second carries the Koran in a silver-gilt coffer. The Ottoman sultans took the mantle and standard of the Prophet with them on campaign; the relics are kept in Topkapı Palace.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "mineral-waters-of-bursa",
+  "type": "goods",
+  "name": "Mineral waters of Bursa",
+  "forms": [
+   "eaux minerales"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The ambassador's physician made observations on the mineral waters of Brousse during the journey to Mount Olympus. They are the hot springs of Çekirge, on the western side of Bursa, with baths in use since Byzantine times.",
+  "sources": [],
+  "checked": false
+ }
+]

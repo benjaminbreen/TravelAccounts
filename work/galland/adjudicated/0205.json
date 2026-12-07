@@ -1,0 +1,44 @@
+[
+ {
+  "first": "vn",
+  "second": "un",
+  "correct": "un",
+  "verdict": "second",
+  "note": "u form in this later hand"
+ },
+ {
+  "first": "touiours",
+  "second": "toujours",
+  "correct": "touiours",
+  "verdict": "first",
+  "note": "i without descender"
+ },
+ {
+  "first": "i ay",
+  "second": "jay",
+  "correct": "iay",
+  "verdict": "neither",
+  "note": "dotted i without descender; no apostrophe"
+ },
+ {
+  "first": "",
+  "second": "Manuscripts",
+  "correct": "Manuscripts",
+  "verdict": "second",
+  "note": "capital M; a line runs along the foot of the word, read as an underline, and the sense needs the word"
+ },
+ {
+  "first": "vne",
+  "second": "une",
+  "correct": "une",
+  "verdict": "second",
+  "note": "u form"
+ },
+ {
+  "first": "5e juin",
+  "second": "5 e iuin",
+  "correct": "5.e iuin",
+  "verdict": "second",
+  "note": "point after 5; iuin above the struck word, dotted i without descender"
+ }
+]

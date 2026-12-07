@@ -1,0 +1,37 @@
+[
+  {
+    "first": "Il est agé d enuirons soixante ans cassé beaucoup plus par ses exces et par ses debauches que par le nombre des années",
+    "second": "",
+    "correct": "",
+    "verdict": "equivalent",
+    "note": "Order only: the first reader gives the later hand's marginal rewriting before the main text, the second after it. The wording of that rewriting is settled in the last record."
+  },
+  {
+    "first": "longtemps et ne par gne rien pour retablir ses forces Il a fait venir un medecin celebre de Constan tinople qui a tenté inutilement de le soulager J appris pendant mon sejour a la de Canée la mort d une malheureuse femme accusée d auoir contribué par des sorcelleries a le rendre perclus de tous les membres il ne se contenta pas de l auoir fait etrangler il fit exposer son corps dans la place publique attaché a un poteau ensu itte de quoy il le fit jetter dans la mer a quelque distance du port Le fils de cette femme fut arresté dans le meme",
+    "second": "long",
+    "correct": "",
+    "verdict": "equivalent",
+    "note": "Order only: the first reader gives the later hand's marginal rewriting before the main text, the second after it. The wording of that rewriting is settled in the last record. In the main text 'long temps' / 'longtemps' is word division."
+  },
+  {
+    "first": "Il garde le lict depuis longtemps et",
+    "second": "",
+    "correct": "",
+    "verdict": "equivalent",
+    "note": "Order only: the first reader gives the later hand's marginal rewriting before the main text, the second after it. The wording of that rewriting is settled in the last record."
+  },
+  {
+    "first": "cette",
+    "second": "ceste",
+    "correct": "ceste",
+    "verdict": "second",
+    "note": "Long s before t in the main text: 'de ceste miserable'."
+  },
+  {
+    "first": "",
+    "second": "il est agé d Environs soixante ans cassé beaucoup plus par ses exces et par ses debauches que par le nombre des années il garde Le Lit depuis Long temps et n epar= gne rien pour retablir ses forces Il a fait venir un medecin Celebre de constan= tinople qui a tenté inutillement de le soulager J appris pendant mon sejour a la Canée La mort d une malhureuse femme accusées d avoir contribué par des sorcelleries a le rendre perclus de tous les membres il ne se contenta pas de l avoir fait Etrangler il fit exposer son corps dans la place publique attaché a un poteau ens= uitte de quoy il le fit jetter dans La mer a quelque distance du port Le fils de cette femme fut arreste dans le meme temps",
+    "correct": "il est agé d'Environs soixante ans. ~~est cassé et~~ ~~a~~ ~~par ses excess et par ses debauches~~\ncassé beaucoup plus\n~~puis qu'il n'a que~~\npar ses exces et\npar ses debauches\nque par le nombre\ndes années ~~il g~~ il\ngarde Le Lit depuis\nLong temps et n'epar=\ngne rien pour retablir\nses forces. ~~mais~~ Il a\nfait venir un medecin\nCelebre de constan=\ntinople qui a tenté\ninutillement de le\nsoulager. J'appris\npendant mon sejour\na la ~~cannée~~ ~~[illegible] de~~\ncanée ~~[illegible]~~\n~~[illegible]~~ La mort d'une\nmalhureuse femme\naccusées d'avoir\ncontribué par des\nsorcelleries a le\nrendre perclus de\ntous les membres.\nil ne se contenta\npas de l'avoir fait\nEtrangler il fit\nexposer son corps\ndans la place\npublique attaché\na un poteau ens=\nuitte de quoy il\nle fit jetter dans\nLa ~~mere~~ mer a quelque distance\ndu port. Le fils de cette ~~mal~~ femme ~~que~~ ~~qui~~ fut arresté dans le\nmeme temps",
+    "verdict": "neither",
+    "note": "Marginal rewriting, later hand. From the image: 'il est agé d'Environs', 'Le Lit', 'Long temps et n'epar= / gne', 'Celebre de constan= / tinople', 'inutillement', 'a la' followed by struck 'cannée' and a struck line ending 'de', then 'canée', 'La mort', 'malhureuse', 'accusées d'avoir', 'l'avoir', 'Etrangler', 'ens= / uitte', 'La ... mer' (second reader right in all these); but 'arresté' has its accent (first reader right)."
+  }
+]

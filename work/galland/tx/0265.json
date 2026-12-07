@@ -1,0 +1,18 @@
+{
+  "leaf": 265,
+  "kind": "journal",
+  "running_head": "50",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "",
+      "date_iso": null,
+      "place_ms": "",
+      "margin": "",
+      "text": "derer et de feuilleter, vn nombre de\nManuscrits Grecs qui estoient la dans\nvne niche l'vn sur l'autre. Ils estoient\nbeaux, bien ecrits, bien conseruès, et\nassés anciens la pluspart. Mais ce n'\nestoient que des ouurages des Peres\nde l'Eglise, et l'on y voioit des Homé=\nlies de saint Chrysostome, de saint\nBasile, de sainct Ephrem, de S[ain]t. Gre-\ngoire de Nysse, d'André de Crete, de\nS[ain]t. Germain et saint Jean le Jeusneur\nPatriarches de Constantinople. J'en\nvis d'autres dans la chambre de\nl'Abbé, mais presque tous ouurages\ndes mesmes Peres, excepté vn gros\nvolume contenant les canons des\nConciles de Nicée Ancyre, NeoCesarée,\nSardis, Gangre, Antioche, Laodicée de\nPhrygie, Constantinople, Ephese et\nChalcedoine reduits sous cinquante\ntitres en maniere de Code. Ce volume",
+      "translation": "and leaf through a number of Greek Manuscripts which were there in a niche, one on top of another. They were handsome, well written, well preserved, and most of them fairly old. But they were only works of the Fathers of the Church, and one saw among them Homilies of Saint Chrysostom, of Saint Basil, of Saint Ephrem, of Saint Gregory of Nyssa, of Andrew of Crete, of Saint Germanus and Saint John the Faster, Patriarchs of Constantinople. I saw others in the Abbot's room, but almost all works of the same Fathers, except a large volume containing the canons of the Councils of Nicaea, Ancyra, NeoCesarée [Neocaesarea], Sardis [Sardica?], Gangra, Antioch, Laodicea in Phrygia, Constantinople, Ephesus and Chalcedon, arranged under fifty titles in the manner of a Code. This volume"
+    }
+  ],
+  "uncertain": "'Homé=lies': the vowel before the line-end mark may be 'i'. 'conseruès' accent as it appears. 'Sardis' as written (the council of Sardica is meant, but the manuscript reads Sardis). 'NeoCesarée' written as one word with a capital C. Paraph at foot not transcribed.",
+  "summary": "Galland examines Greek manuscripts at Nea Moni, mostly works of the Church Fathers (Chrysostom, Basil, Ephrem, Gregory of Nyssa, Andrew of Crete, Germanus, John the Faster), and in the abbot's room a large volume of conciliar canons arranged under fifty titles."
+}

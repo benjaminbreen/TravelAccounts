@@ -1,0 +1,50 @@
+[
+ {
+  "first": "de",
+  "second": "",
+  "correct": "",
+  "verdict": "unreadable",
+  "note": "small word above the struck word, crossed by a cancelling line; perhaps \"euiter\""
+ },
+ {
+  "first": "jour",
+  "second": "iour",
+  "correct": "jour",
+  "verdict": "first",
+  "note": "long j"
+ },
+ {
+  "first": "croiaient",
+  "second": "croioient",
+  "correct": "croioient",
+  "verdict": "second"
+ },
+ {
+  "first": "contrarié",
+  "second": "continué",
+  "correct": "continué",
+  "verdict": "second",
+  "note": "cont-i-n-u-é, with the dot of i"
+ },
+ {
+  "first": "pens é a",
+  "second": "pensé",
+  "correct": "pensé",
+  "verdict": "equivalent",
+  "note": "\"pensa\" altered to \"pensé\" by an é above; the readers mark the alteration differently"
+ },
+ {
+  "first": "",
+  "second": "de seureté",
+  "correct": "",
+  "verdict": "first",
+  "note": "the strike runs from \"de seureté\" to \"estre\""
+ },
+ {
+  "first": "obligé",
+  "second": "obligés",
+  "correct": "obligés",
+  "verdict": "second",
+  "note": "a letter follows é under the cancelling line; doubtful"
+ }
+]

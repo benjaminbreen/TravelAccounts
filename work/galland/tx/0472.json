@@ -1,0 +1,18 @@
+{
+ "leaf": 472,
+ "kind": "journal",
+ "running_head": "257",
+ "entries": [
+  {
+   "continued": true,
+   "date_ms": "lundi 23.",
+   "date_iso": "1680-09-23",
+   "place_ms": "",
+   "margin": "23. oct.",
+   "text": "rencontrions aussi ~~souuent~~ dans les lieux\nou l'on vendoit le Cahué, ^fort souuent^ et nous y de-\nmeurions autant que bon nous sem\nbloit pour vn aspre que nous en beu\nuions.\nApres que le temps se fut suffisam\nment dechargé par de grandes pluies.\nil parut le dimanche au matin qu'il\nvouloit nous fauoriser estant deuenu\nSerain auec vn vent du Ponent. ~~Aussi~~\nnous mismes d'abord a la voile, mais\nnous ne pusmes faire ^pendant^ toute la journée\nplus de trente milles ~~en costoiant~~ en-\ncostoiant la coste d'Europe, ^et^ aiant esté\nobligé, a cause de la bonnasse de moüiller\na ceste distance de Gallipoli. Le lende-\nmain lundi 23. le iour parut auec vn\nvent de Grec Tramontane, ~~lequel~~ ^qui^ ne per\nmettant point que nous continuassions\nnostre chemin vers Constantinople nous\ncontraignit de passer du costé d'Asie vis",
+   "translation": "[Passage marked for deletion:] also met very often in the places where coffee was sold, and we stayed there as long as we liked for one asper, which we drank of it.\n\nAfter the weather had sufficiently discharged itself in heavy rains, it seemed on the Sunday morning that it meant to favour us, having become clear with a west wind. We set sail at once, but during the whole day we could make no more than thirty miles, coasting along the shore of Europe, and having been obliged, because of the calm, to anchor at that distance from Gallipoli. The next day, Monday the 23rd, the day broke with a north-east wind (Grec Tramontane), which, not allowing us to continue our way towards Constantinople, forced us to cross to the Asian side, opposite"
+  }
+ ],
+ "uncertain": "Lines 1-5 ('rencontrions ... beuuions') carry on the passage marked for deletion on the previous page: two diagonal lines run through them and a long horizontal line is drawn beneath 'uions.' across the page. 'fort souuent' is written above 'Cahué, et', replacing 'souuent' struck in line 1; its exact place is uncertain. 'vn' before 'aspre' looks overwritten. Line 12: 'pendant' written above 'toute'. Line 14: 'et' with a point is inserted above before 'aiant'. Line 15: 'moüiller' read with the diaeresis. Line 18: 'lequel' struck, 'qui' above. The margin date '23. oct.' may be in a different hand. Year not stated on the page: 23 October fell on a Monday in 1679, not in 1680, so date_iso is left null. Paraph in the right margin and at the foot not transcribed.",
+ "summary": "The deleted passage ends with Galland and the factor drinking coffee at an asper a cup. After the rains the ship left Gallipoli on Sunday with a west wind but made only thirty miles along the European shore; on Monday the 23rd a north-east wind forced it to cross to the Asian side."
+}

@@ -1,0 +1,29 @@
+[
+ {
+  "first": "a=",
+  "second": "a",
+  "correct": "a",
+  "verdict": "second",
+  "note": "not a divided word; line-end mark is the single long filler stroke, not a hyphen or =; left out"
+ },
+ {
+  "first": "croist",
+  "second": "croit",
+  "correct": "croit",
+  "verdict": "second"
+ },
+ {
+  "first": "pro=",
+  "second": "pro",
+  "correct": "pro",
+  "verdict": "second",
+  "note": "line-end mark is the single long filler stroke, not a hyphen or =; left out"
+ },
+ {
+  "first": "pro=",
+  "second": "pro",
+  "correct": "pro",
+  "verdict": "second",
+  "note": "line-end mark is the single long filler stroke, not a hyphen or =; left out"
+ }
+]

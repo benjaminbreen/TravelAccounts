@@ -1,0 +1,16 @@
+[
+  {
+    "first": "maltraittez",
+    "second": "maltraittés",
+    "correct": "maltraittés",
+    "verdict": "second",
+    "note": "final s, with an accent on the e"
+  },
+  {
+    "first": "Tennes",
+    "second": "Tennés",
+    "correct": "Tennés",
+    "verdict": "second",
+    "note": "accent written on the second e"
+  }
+]

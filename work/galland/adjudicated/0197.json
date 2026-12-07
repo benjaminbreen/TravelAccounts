@@ -1,0 +1,30 @@
+[
+ {
+  "first": "epics",
+  "second": "epis",
+  "correct": "epics",
+  "verdict": "first",
+  "note": "a letter stands between i and s"
+ },
+ {
+  "first": "recueillir",
+  "second": "receuillir",
+  "correct": "receuillir",
+  "verdict": "second",
+  "note": "e follows c directly"
+ },
+ {
+  "first": "plu",
+  "second": "plu=",
+  "correct": "plu=",
+  "verdict": "second",
+  "note": "double stroke = divides the word at the line end"
+ },
+ {
+  "first": "sorte",
+  "second": "sortes",
+  "correct": "sortes",
+  "verdict": "second",
+  "note": "ending as in differentes before it"
+ }
+]

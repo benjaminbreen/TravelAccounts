@@ -1,0 +1,37 @@
+[
+  {
+    "first": "ouuerture",
+    "second": "cheure",
+    "correct": "~~embou~~^~~ouuerte~~[?]^cheure",
+    "verdict": "second",
+    "note": "Only 'embou' is struck and 'cheure' stands; the short word above it has a stroke through its whole length and is cancelled."
+  },
+  {
+    "first": "vn",
+    "second": "un",
+    "correct": "un",
+    "verdict": "second",
+    "note": "'par un' in the right margin, later hand, rounded u."
+  },
+  {
+    "first": "",
+    "second": "de",
+    "correct": "~~de~~",
+    "verdict": "first",
+    "note": "The stroke through 'bastimens' begins over 'de'."
+  },
+  {
+    "first": "les",
+    "second": "le",
+    "correct": "le",
+    "verdict": "second",
+    "note": "'destinees a le' at the edge of the page; no s."
+  },
+  {
+    "first": "auoir étés",
+    "second": "avoir etées",
+    "correct": "avoir etées",
+    "verdict": "second",
+    "note": "Pointed v; e-t-é-e-s."
+  }
+]

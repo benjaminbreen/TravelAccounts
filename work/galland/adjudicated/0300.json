@@ -1,0 +1,30 @@
+[
+ {
+  "first": "Patimot",
+  "second": "Patiniot",
+  "correct": "Patimot[?]",
+  "verdict": "unreadable",
+  "note": "four minims and one dot between t and o: im or ini"
+ },
+ {
+  "first": "Timot",
+  "second": "Tiniot",
+  "correct": "Tiniot[?]",
+  "verdict": "second",
+  "note": "four minims, the dot stands over the fourth; doubtful"
+ },
+ {
+  "first": "Patimotis",
+  "second": "Patiniotis",
+  "correct": "Patiniotis",
+  "verdict": "second",
+  "note": "two dots, over the first and fourth minims"
+ },
+ {
+  "first": "Timite",
+  "second": "Tiniote",
+  "correct": "Timite[?]",
+  "verdict": "unreadable",
+  "note": "the letter before te is a heavy blot, i or o"
+ }
+]

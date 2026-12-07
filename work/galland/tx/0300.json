@@ -1,0 +1,20 @@
+{
+  "leaf": 300,
+  "kind": "journal",
+  "running_head": "85",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "",
+      "date_iso": null,
+      "place_ms": "",
+      "margin": "",
+      "text": "est tres familier dont ie n'oserois me\nseruir sans vous en demander la per-\nmission. c'est le mot de, Chiot, dont\nils prononcent la premiere syllabe\nà la Francoise, et la derniere auec le\nt ferme et comme s'il estoit suiui\nd'vn e. Ils disent de mesme Patimot[?],\nNaxiot, Miliot, Tiniot[?], et plusieurs\nautres, pour dire les habitans de Pa-\ntino, Naxie, Milo et Tino. Mais ce\nn'est point par vn caprice qu'ils se ser-\nuent de ces mots, Ils se fondent sur ce\nqu'ils entendent continuellement les\ngrecs qui prononcent les mots de\nChiotis, Patiniotis, Naxiotis, Miliotis\net Tiniotis[?]. D'où vient que parlant des\nfemmes de ces Isles, ils disent, Chiote,\nPatiniote[?], Naxiote, Miliote et Timite[?].\nIl est vrai que ie crois que les mots\nde Candiot, et Candiote sont vsités dans\nnostre langue, Mais ie ne suis pas assuré",
+      "translation": "is very familiar, which I would not dare to use without asking your permission. It is the word Chiot, of which they pronounce the first syllable in the French way, and the last with the t firm, as if it were followed by an e. In the same way they say Patimot [?], Naxiot, Miliot, Tiniot [?] and several others, to mean the inhabitants of Patino [Patmos], Naxie [Naxos], Milo [Milos] and Tino [Tinos]. But it is not out of caprice that they use these words: they base themselves on what they constantly hear from the Greeks, who pronounce the words Chiotis, Patiniotis, Naxiotis, Miliotis and Tiniotis [?]. Hence, speaking of the women of these islands, they say Chiote, Patiniote [?], Naxiote, Miliote and Timite [?].\n\nIt is true that I believe the words Candiot and Candiote are in use in our language, but I am not sure",
+      "lat_ms": "",
+      "lon_ms": ""
+    }
+  ],
+  "uncertain": "The forms for the people of Patmos and Tinos are hard to read because m, n and i run together in this hand: read 'Patimot', 'Timot', 'Patimotis', 'Tiniotis', 'Patiniote', 'Timite' letter by letter as they appear, each doubtful. The Greek-form list writes 'Naxiotis' with what may be 'Naxiozis'. 'grecs' is written with a c that looks like r ('grers'). 'Francoise' has no cedilla. The 't' of 't ferme' resembles a '4' but is a letter t. Adjudicated: 'Patiniotis' shows two dots; 'Tiniot' is read from a dot over the fourth minim, doubtful; 'Patimot' and 'Timite' cannot be settled.",
+  "summary": "Galland explains that the French of the Levant call the people of Chios 'Chiot', and similarly name the people of Patmos, Naxos, Milos and Tinos, following the Greek forms Chiotis, Naxiotis and so on, with feminine forms in -ote; he notes that Candiot and Candiote are already used in French."
+}

@@ -1,0 +1,16 @@
+[
+ {
+  "first": "cette",
+  "second": "ceste",
+  "correct": "ceste",
+  "verdict": "second",
+  "note": "long s and t"
+ },
+ {
+  "first": "ie",
+  "second": "je",
+  "correct": "je",
+  "verdict": "second",
+  "note": "the letter descends below the line"
+ }
+]

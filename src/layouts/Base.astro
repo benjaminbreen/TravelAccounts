@@ -2,6 +2,9 @@
 import "../styles/global.css";
 import { SITE_NAME, SITE_TAGLINE } from "../config";
 import { meta, vocabulary, hasMap, acctStyle } from "../lib/texts";
+import { inject } from "@vercel/analytics";
+
+inject();
 
 interface Props { title?: string; description?: string; nav?: string; slug?: string; sub?: string; image?: string }
 const { title, description = SITE_TAGLINE, nav = "", slug, sub = "", image } = Astro.props;

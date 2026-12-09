@@ -1,0 +1,23 @@
+{
+  "leaf": 86,
+  "kind": "journal",
+  "running_head": "Callao.",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "Sept",
+      "date_iso": null,
+      "place_ms": "Callao",
+      "courses": [],
+      "winds": [],
+      "margin": "",
+      "text": "fair faces and sparkling eyes of the\ndaughters of Peru. Three bands of music\nwere present. one in the seats front of\nthe Presidents box. one with a regiment-\nof curaissers who occupied seats in the\ncircle. and the othe with the new regiment.\nThe young followers of Mars gave the\naudience a display of their drill in\nthe arena after it was cleared, and executed\nsome manœuvres[?] very beautifully. I was\nvery much pleased with this part of\nthe performances. for I never saw so large\na number of men drill with such\nprecision. The orders were all given by the\nsound of the drum. the band in the\nmeantime. playing a slow march. after\nthey had concluded. they marched out\nand took seats in the circle. A few\nminutes after. three or four horsemen\nentred by the arched gate followed by\nthe Matadors. dressed in breeches and\nflesh colored tights. and a richly embroid-\nered round about or jumper; a sort of\nrose or bow made of ribbon fastened on the\nback of the head completed their attire.\nAfter a dignified length of time had\nelapsed. a rocket[?] was fired from the\ncentre of the arena. and instantly a small\nopend when in came the hero of the day.\nat a furious gallop. and instantly made\na fierce charge at one of the horsemen\nwho avoided it with the most consumate\nskill. by a long scarf which he shook in\nthe bulls face who vainly attempted to toss\nthat instead of the horse. after a few",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "Continues the bullfight account from leaf 0085 without a new day mark; margin shows only 'Sept' with a dash, so date_iso is null. Pencilled [81] at top right is a later page number. Doubtful: 'manœuvres', 'rocket', 'consumate'. 'a small' is followed by 'opened' with no noun between them, as written. 'seats front of' is as written. The entry runs off the foot of the leaf at 'after a few' and continues on the next leaf. Overlap with the bottom half was transcribed once.",
+  "summary": "Callao, September, continued. The bullfight at the Plaza de Acho: three bands, the cuirassiers and the new regiment drill in the arena with fine precision, then the matadors enter on horseback in costume. A rocket signals the bull, which is faced by a matador with a scarf who avoids a charge. The entry ends mid-fight."
+}

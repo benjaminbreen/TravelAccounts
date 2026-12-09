@@ -1,0 +1,42 @@
+{
+  "leaf": 116,
+  "kind": "journal",
+  "running_head": "Panama",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "Nov \u2014",
+      "date_iso": null,
+      "place_ms": "",
+      "text": "for the duties. He is very young. and\nhas an air of superior breeding and manners not\nseen among seamen generally. Rumor says that\nhe has considerable property. and came into the\nservice to see how he would like going to sea. The\nposition he now occupies will afford him better\nopportunities to acquire a knowledge of the countries\nwe visit. and also the position is much better on\nboard of ship: for a man however so well educated\nis a man after all. and no partiality can be shown\nwithout making ill feeling among the others.\nI hope he will succeed in his new proffession, and\ngive satisfaction to the old nervous Paymaster. who\nis as fidgetty as an old maid of fifty winters.",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Sund[ay] 4.",
+      "date_iso": "1860-11-04",
+      "place_ms": "",
+      "text": "I went on board the flagship this\nforenoon. with the Captain and Surgeon. to hear the\nservice which is performed every Sabbath. The Episcopal\nservice is used. and they have a fine little melodeon\nand some singers for the musical part of the service.\nI was much pleased with my call. and the kind\nmanner which the Asst[ant]- Engineers treated me. I have\nnever passed a short- time more pleasantly. and I\nthink. I shall go aboard often while we remain.\nThe Guatimala arrived this afternoon from\nSan Francisco with the mails and passengers.\nA large merchantman has been in the offing\nall day trying to beat- in. She is probably a\ncoal ship.",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Mond[ay] 5th.",
+      "date_iso": "1860-11-05",
+      "place_ms": "",
+      "text": "I made a mistake in the name of\nthe steamer which arrived yest[erday] Sunday. It was\nthe Cortez that came from San Francisco and\nthe Gautamala from the Mexican Coast.\nNothing of interest occurred today.",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "The first entry continues the 3 Nov entry from leaf 0115 ('fully competent'). 'Guatimala' and 'Gautamala' are the writer's two spellings of one steamer's name. 'proffession', 'fidgetty' and 'melodeon' are as written. 'yest[erday]' is expanded. Page number in the top-right box reads [111].",
+  "summary": "Panama, 3 to 5 November 1860. The continued entry gives the writer's opinion of Evans, the new Paymaster's clerk, a well-bred young man, and says the old nervous Paymaster is as fidgety as an old maid. On Sunday 4 November he attends the Episcopal service on the flagship with the Captain and Surgeon and enjoys the welcome of the Assistant Engineers. The Guatimala arrives from San Francisco with mails and passengers. On Monday 5th he corrects himself: the Cortez came from San Francisco and the Gautamala from the Mexican Coast."
+}

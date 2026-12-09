@@ -1,0 +1,49 @@
+[
+ {
+  "first": "Pannama",
+  "second": "Pannaman",
+  "correct": "Pannama",
+  "verdict": "first",
+  "note": "The final stroke is a flourish and stop, not an n."
+ },
+ {
+  "first": "monolony",
+  "second": "monotony",
+  "correct": "monotony",
+  "verdict": "second",
+  "note": "Uncrossed t."
+ },
+ {
+  "first": "Bayonaise",
+  "second": "B a yonaise",
+  "correct": "Bayonaise",
+  "verdict": "equivalent",
+  "note": "The a is written above the line after B (B^a^yonaise); superscript convention only."
+ },
+ {
+  "first": "Crapaud",
+  "second": "Trapau",
+  "correct": "Frapau",
+  "verdict": "neither",
+  "note": "The capital has the same form as the F of \"French\" two lines above; no final d."
+ },
+ {
+  "first": "government",
+  "second": "goverment",
+  "correct": "goverment",
+  "verdict": "second"
+ },
+ {
+  "first": "queer",
+  "second": "geer",
+  "correct": "geer",
+  "verdict": "second",
+  "note": "No u written; the first letter may be the writer's q, which has the same form. Marked [?] in tx."
+ },
+ {
+  "first": "Castillia",
+  "second": "Castellia",
+  "correct": "Castillia",
+  "verdict": "first"
+ }
+]

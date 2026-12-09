@@ -1,0 +1,27 @@
+[
+ {
+  "first": "March",
+  "second": "",
+  "correct": "March.",
+  "verdict": "equivalent",
+  "note": "first reader repeats the margin date in the text; the second keeps it only in date_ms"
+ },
+ {
+  "first": "shaves",
+  "second": "shaved",
+  "correct": "shaved",
+  "verdict": "second"
+ },
+ {
+  "first": "quarantined",
+  "second": "quarintined",
+  "correct": "quarintined",
+  "verdict": "second"
+ },
+ {
+  "first": "Sat",
+  "second": "Fri",
+  "correct": "Fri",
+  "verdict": "second"
+ }
+]

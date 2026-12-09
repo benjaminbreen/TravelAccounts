@@ -1,0 +1,67 @@
+{
+  "leaf": 46,
+  "kind": "journal",
+  "running_head": "Atlantic Ocean.",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "July.",
+      "date_iso": "1860-07-03",
+      "place_ms": "",
+      "text": "logged. but we are not doing so well tonight\nmaking but 7 1/2. I have no reason to growl\nfor this time. for two more days of this\nwind will carry us in to the Straits of\nMagellan. and then we shall have a\nshort turn of steaming.\nLat. 44°. 06' S\nLong. 61°. 23' W",
+      "lat_ms": "Lat. 44°. 06' S",
+      "lon_ms": "Long. 61°. 23' W",
+      "lat": -44.1,
+      "lon": -61.38
+    },
+    {
+      "continued": false,
+      "date_ms": "Wednes[day] 4th,",
+      "date_iso": "1860-07-04",
+      "place_ms": "Atlantic Ocean",
+      "text": "Fourth of July - what\na booming of cannon. banging of guns\nsnapping of crackers is taking place\nat home to day. Then the usual\nstereotyped procession, military and civic.\nthe _orator_ of the day. the corporation\ndinner. and the grand display of fireworks\nin the evening. How I would like to\nstep ashore and spend a few hours and\nthen return again: wishing is a useless\noccupation and rarely rewards its devotees.\nunless an effort is made to achieve the\ndesired end or object. By of contrast\nwe are almost becalmed off the coast of\nPantigonia[?] rough sea cold raw weather, and\nno fires to keep comfortable by. The\n\"main _brace_\" was spliced at 4 o'clock\nthis afternoon. which pleased Jack very\nmuch as it is the first extra \"_tot_\" of\ngrog they have received since the ship\nhas been in commission. The Ward Room\nMess had an extra dinner ~~for~~ in honor\nof the day and invited Cipher to join them\nwhich was accepted of course. Our own mess\nhowever could not celebrate in that way. for\nalthough we had a good variety of stores.",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "5th",
+      "date_iso": "1860-07-05",
+      "place_ms": "Atlantic Ocean",
+      "margin": "written slanting up the left margin",
+      "text": "Lat. 47° 06' S\nLong 64° 02' W",
+      "lat_ms": "Lat. 47° 06' S",
+      "lon_ms": "Long 64° 02' W",
+      "lat": -47.1,
+      "lon": -64.03
+    },
+    {
+      "continued": false,
+      "date_ms": "6th,",
+      "date_iso": "1860-07-06",
+      "place_ms": "Atlantic Ocean",
+      "margin": "written slanting up the left margin",
+      "text": "Lat. 49° 5 0' S\nLong 65° 29' W",
+      "lat_ms": "Lat. 49° 5 0' S",
+      "lon_ms": "Long 65° 29' W",
+      "lat": null,
+      "lon": -65.48
+    },
+    {
+      "continued": false,
+      "date_ms": "7th,",
+      "date_iso": "1860-07-07",
+      "place_ms": "Atlantic Ocean",
+      "margin": "written slanting up the left margin",
+      "text": "Lat. 51° 04' S\nLong 64° 41' W",
+      "lat_ms": "Lat. 51° 04' S",
+      "lon_ms": "Long 64° 41' W",
+      "lat": -51.07,
+      "lon": -64.68
+    }
+  ],
+  "uncertain": "Pencil [41] top right. The positions for the 5th, 6th and 7th are written slanting up the left margin in lighter ink beside the entry for the 4th (the 5th at the foot of the first half image, the 6th and 7th at the head and foot of the second half). The minutes of the 6th latitude are unclear ('49° 5 0' S' with odd spacing); lat left null. 'growl' ends in an unclear letter. 'Pantigonia' is written with i as the second vowel to the eye; the brief says the writer uses Pantagonia, so the vowel is uncertain. 'By of contrast' has a stroke running through it, possibly a deletion of 'By'. 'for' before 'in honor' struck. 'orator' written over or underlined. The entry for the 4th continues on the next leaf from 'stores.'",
+  "summary": "End of 3 July with the ship expecting to reach the Straits of Magellan in two days; on the 4th Fitch thinks of the celebrations at home while becalmed off the coast of Patagonia, the main brace is spliced, the Ward Room Mess invites Cipher to dinner; positions for 5 to 7 July are in the margin."
+}

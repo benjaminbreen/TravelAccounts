@@ -1,0 +1,42 @@
+{
+ "leaf": 26,
+ "kind": "journal",
+ "running_head": "Atlantic Ocean.",
+ "entries": [
+  {
+   "continued": false,
+   "date_ms": "May. Sat[urday] 19th",
+   "date_iso": "1860-05-19",
+   "place_ms": "",
+   "text": "Passed a French bark this\nforenoon, steering N. She was light, and\nhad painted ports.\nLat 15° 05 S\nLong 34° 01' W",
+   "lat_ms": "Lat 15° 05 S",
+   "lon_ms": "Long 34° 01' W",
+   "lat": -15.08,
+   "lon": -34.02
+  },
+  {
+   "continued": false,
+   "date_ms": "Sund[ay] 20th",
+   "date_iso": "1860-05-20",
+   "place_ms": "",
+   "text": "Fine day with a good wind\nall day, but tonight it is calm again.\nExchanged signals with a Brazillian\nherm brig, this afternoon, which had\nbeen in sight all and steering very near\nthe same course as we were; but at sunset\nshe was only a mile distant. A barque\nwas also in sight at the same time,\non the lee beam, and another on the lee\nquarter.\nLat 16° 46' S\nLong 34. 49. W.",
+   "lat_ms": "Lat 16° 46' S",
+   "lon_ms": "Long 34. 49. W.",
+   "lat": -16.77,
+   "lon": -34.82
+  },
+  {
+   "continued": false,
+   "date_ms": "Mond[ay] 21st",
+   "date_iso": "1860-05-21",
+   "place_ms": "",
+   "text": "We were beat to General\nQuarters this afternoon, for the first time\nsince leaving Norfolk. The decks were cleared\nup, hatches battened down, pumps rigged,\nguns cast loose, and the men had each a pistol\nand a cutlass served out to them, while the Marines\nwere drawn up on the quarter deck armed and\nequiped as the law directs ready to deal\ndeath to the enemy when they appeared. The\nmen were first exercised with the great guns,\nand then the \"order\" was passed to repel boarders\nin the Starboard gangway; all the men immediately\nrushed for that part of the ship. The boarders with\ncutlass and pistol in hand crouching behind the\nbulwarks; the pikemen with their long pikes forming a\nline behind the boarders, while the marines stood up\nbehind the pikemen. At a given word, the boarders",
+   "lat_ms": "",
+   "lon_ms": "",
+   "lat": null,
+   "lon": null
+  }
+ ],
+ "uncertain": "Page number [21] top right is a foliation mark and is not in the text. The leaf opens with a second entry dated Saturday 19 May, after the Saturday 19 May entry on leaf 0025; both are kept as written. 'Brazillian' is copied as written. The entry for Monday 21 May runs off the foot of the lower image at 'the boarders'; the next leaf should continue it. 'equiped' is copied as written. 'Long 34. 49. W.' has full stops as written. Lat and long converted from degrees and minutes as written.",
+ "summary": "Atlantic Ocean, 19 to 21 May. A French barque passed on the 19th, light, with painted ports. On the 20th a Brazilian brig is signalled and kept in sight, and a barque and another sail are seen. On the 21st the crew were beaten to General Quarters for the first time since Norfolk, with boarding drill, pistols, cutlasses, and pikemen. The drill is still going on at the foot of the leaf. Positions 15 05 S, 34 01 W (19 May) and 16 46 S, 34 49 W (20 May)."
+}

@@ -1,0 +1,44 @@
+[
+  {
+    "first": "June",
+    "second": "",
+    "correct": "June",
+    "verdict": "equivalent",
+    "note": "margin month; the first reader copied it into the text, the second put it in date_ms"
+  },
+  {
+    "first": "received",
+    "second": "recieved",
+    "correct": "recieved",
+    "verdict": "second",
+    "note": "writer's spelling"
+  },
+  {
+    "first": "Ritchie",
+    "second": "Reitche",
+    "correct": "Reitche",
+    "verdict": "second",
+    "note": "R-e-i-t-c-h-e letter by letter; on leaf 0178 he writes 'Riche'"
+  },
+  {
+    "first": "government",
+    "second": "goverment",
+    "correct": "goverment",
+    "verdict": "second",
+    "note": "writer's spelling"
+  },
+  {
+    "first": "Ouizibo",
+    "second": "Orizibo",
+    "correct": "Orizibo",
+    "verdict": "second",
+    "note": "the writer's r has the u-like form; the steamer Orizaba (so spelled on leaf 0176)"
+  },
+  {
+    "first": "land",
+    "second": "",
+    "correct": "~~land~~",
+    "verdict": "equivalent",
+    "note": "struck out in the manuscript ('to land leave'); first reader gave it without the strike, second omitted it"
+  }
+]

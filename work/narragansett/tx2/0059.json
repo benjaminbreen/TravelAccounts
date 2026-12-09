@@ -1,0 +1,31 @@
+{
+ "leaf": 59,
+ "kind": "journal",
+ "running_head": "Straits of Magellan.",
+ "entries": [
+  {
+   "continued": true,
+   "date_ms": "July —",
+   "date_iso": "1860-07-19",
+   "place_ms": "Straits of Magellan.",
+   "text": "covered with ice. the first I ever saw\nand they were most beautiful to behold.\nAnchored at 12 M. and expect to go to\nsea once more tomorrow. A boat went ashore\nwith some of the officers on a sort of an\nexploring expedition to. sound and visit the\nshore. Some traces of an American man of war\nwere found where they had been surveying. and som[?]\ncuriosities and gealogical specimens brought away\nTwo ducks were shot of a very singular species.\nThe land about here is very rocky and but\nlittle vegitation exists. a little evergreen and\na few scrub brush comprise the whole.",
+   "lat_ms": "",
+   "lon_ms": "",
+   "lat": null,
+   "lon": null
+  },
+  {
+   "continued": false,
+   "date_ms": "Fri 20th,",
+   "date_iso": "1860-07-20",
+   "place_ms": "Point Tamar.",
+   "text": "Point Tamar.\nA very stormy windy day. sleet. rain.\nsnow and hail. with wind enough to make a\ndown east lumberman heave too. and some\nto spare. We started again this morning.\nabout 6 o'clock and anchored in a very good\nbay but in very deep water. We did not\nmake much progress against the strong wind\nwhich was right in our teeth. The engines\nworked well and made the screw run right\nmerrily. The mountains near the waters edge\nwhich we passed today are huge masses of\nrock and are dreary and desolate enough.\nThe shore at this end of the straits is\nquite the opposite of the eastern end where\nthe shores are quite low land. This evening\nwe are being favored with some choice squalls\nof rain and hail accompanied by violent\ngusts of wind which sweep down the mount-\nain. We are well protected from the fury of\nthe elements and can afford to wait for\nbetter weather.",
+   "lat_ms": "",
+   "lon_ms": "",
+   "lat": null,
+   "lon": null
+  }
+ ],
+ "uncertain": "No page number visible. 'Point Tamar.' is a heading above the Fri 20th line. The first entry continues Thurs 19th (the 'mountains covered with ice' sentence runs on from the last line of the previous leaf, 'We passed some large mountains'). 'and som' at the end of a line is cut by the margin ('som[?]' for some). 'gealogical', 'vegitation' as written. 'to. sound' has a full stop between 'to' and 'sound'. 'which' in the 'which we passed today' line has an overwritten first letter. 'waters edge' without apostrophe. 'heave too' as written. Page ends at 'better weather.'",
+ "summary": "19 July: the ship anchors at noon; a boat party goes ashore and finds traces of an American man of war; ducks shot. 20 July at Point Tamar: a stormy day, anchored in a good bay at about 6 o'clock after little progress against the wind."
+}

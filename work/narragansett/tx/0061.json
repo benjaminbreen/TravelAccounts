@@ -1,0 +1,27 @@
+{
+  "leaf": 61,
+  "kind": "journal",
+  "running_head": "Straits of Magellan.",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "Mond. 23d",
+      "date_iso": "1860-07-23",
+      "place_ms": "Straits of Magellan",
+      "text": "propellar or side wheel duck, from its\nmanner of flying or rather skimming along\nthe water, using its wings like a side\nwheel steamer its paddles. It presents a\na very singular looking appearance as it\ngoes off paddling over the water, but it\ngoes too fast for our boat to catch them,\nso we had to get as near as possible and\nthen bang away. A goose was also shot but\nhe belonged to Pharaoh's lean kine and was\nreserved to be skinned and stuffed. We\nlanded in a small inlet at the mouth of\na small brook, and discovered traces of a\nparty of men who had been wrecked some tim\npreviously, and had brought what articles they could\nover here and made some rude tents to shelter\nthem from the rude weather. The men made a\nraft of the fragments of spars and towed them\nalongside to use for firewood to boil their \"_skouse_\",\nas our stock of firewood has grown beautifully\nless. The country is barren and desolate in\nthe most extreme degree, affording no specimens[?]\nor vegetation of any account. The rock is a very\ninferior variety of slate, with now and then a\nsmall vein of quartz mixed with it. This\nafternoon the boat visited the wreck but obtaind\nnothing as she was full of water, and had been\nstripped of everything portable."
+    },
+    {
+      "continued": false,
+      "date_ms": "Tues[?] 24th",
+      "date_iso": "1860-07-24",
+      "place_ms": "Straits of Magellan",
+      "text": ". The monotony of this day was\nvaried by the Carpenter visiting the wreck\nand stripping off some sheets of yellow metal\nwhich were out of water. He informed me\nthat she was a Chilean vessel and hailed from\nValparaiso. The wind hauled to the southw[?]\nlast night, to the great satisfaction of all",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "The leaf opens with the heading 'Straits of Magellan.' above the continued 23d entry; the place for that continuation is taken from this heading. The day word before '24th' is hard to read ('Tues' is likely, since 24 July 1860 was a Tuesday). 'specimens' and 'southw' (the end of the line) are marked [?]. The 'Sund' abbreviation style is as written. The 24th entry runs to the foot of the lower half and probably continues on leaf 0062. Folio number at top left is faint and not transcribed. The quotation marks around skouse are as written and the word is underlined. Line breaks are approximate.",
+  "summary": "Fitch continues his 23 July entry: a shooting party at the Straits of Magellan brings back ducks, one goose is kept for stuffing, and the party lands and finds traces of a wrecked crew who had built rude tents. A raft of spars is towed for firewood. On 24 July the carpenter strips yellow metal sheets from the wreck, which the writer says was a Chilean vessel from Valparaiso, and the wind hauls south."
+}

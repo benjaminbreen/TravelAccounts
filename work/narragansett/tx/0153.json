@@ -1,0 +1,31 @@
+{
+ "leaf": 153,
+ "kind": "journal",
+ "running_head": "Callao",
+ "entries": [
+  {
+   "continued": true,
+   "date_ms": "March—April",
+   "date_iso": null,
+   "place_ms": "Callao",
+   "text": "March—April, male and female, soldier and civillian,\nwith their best clothes and best looks to grace the\nscene. Various incidents in the life and death of our\nSavior were represented with much effect and taste, and\nthe people appeared to appreciate the solemn character of the\nscene, and conducted themselves with perfect order, decorum and\nreverence. A vast number of candles were used on the occasion,\nand much skill and taste evinced in arranging them for\ngood effect. In the Cathedral, one of the holy fathers\nwas delivering a discourse, but I did not understand Spanish\nand it was lost to me. His hearers seemed very much interested\nin his remarks, and gave him their undivided attention.\nSt[?] Mercedes was not open, on account of some difficulty\nthat occurred a week previous, as they were performing mass.\nA young man attempted the life of a priest during the\nservice, and inflicted a blow upon his arm: before he could\nrepeat the blow, he was secured.\nI heard some very fine music near the bridge, but\nit did not last as long as usual. The crowd began to\nleave about nine o'clock, and by ten there were comparitively\nfew people in the streets, and I went to my hotel and retired.\nDuring Thurs[day] and Fri[day] many of the ships in the\nharbour had their yards cockbilled, gaffs dropped, colors half\nmast. At nine o'clock Fri[day] morn. the castle fired a salute\nof fifteen guns, and all the flags mast-headed once more.\nI saw no signs of hanging Judas, which is generally\ndone in these countries. Everything appears quiet ashore.\nCastilla went over to the island in the Tombez last eve.\nand returned this morning. It is reported that we\ngo the Chinchas on Tues[day] to try the new brasses, but it is\nnot decided yet.",
+   "lat_ms": "",
+   "lon_ms": "",
+   "lat": null,
+   "lon": null
+  },
+  {
+   "continued": false,
+   "date_ms": "April. Sund 7th",
+   "date_iso": "1861-04-07",
+   "place_ms": "Callao",
+   "text": "Another dull tiresome week\nhas just passed, and no prospect of our getting\naway from here for some time. We received a mail",
+   "lat_ms": "",
+   "lon_ms": "",
+   "lat": null,
+   "lon": null
+  }
+ ],
+ "uncertain": "The first entry continues 'old and young,' from leaf 0152, so continued is true. Foliation [148] faint at top left, not text. 'St[?] Mercedes' (the church) is doubtful. 'civillian', 'comparitively', 'cockbilled' and 'harbour' are read as written. Holy Week dates in the first entry are not given; Thurs and Fri are as written. 7 April 1861 is a Sunday. The second entry ends with 'We received a mail' and continues on leaf 0154. Halves overlap by one line; counted once.",
+ "summary": "Callao, Holy Week and Easter 1861: crowds at the church services, a priest attacked during a service, and ships in the harbour with yards cockbilled and colours at half mast on Thursday and Friday. On 7 April the writer notes a dull week with no sign of leaving, and that a mail has arrived. Named: Castilla (went over to the island in the Tombez and came back) and the Chinchas (a report that the ship will go there on Tuesday)."
+}

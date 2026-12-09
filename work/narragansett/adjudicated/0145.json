@@ -1,0 +1,16 @@
+[
+ {
+  "first": "Feb",
+  "second": "",
+  "correct": "Feb.",
+  "verdict": "equivalent",
+  "note": "first reader repeats the margin date in the text; the second keeps it only in date_ms"
+ },
+ {
+  "first": "sealing",
+  "second": "scaling",
+  "correct": "scaling",
+  "verdict": "second",
+  "note": "c and e are formed alike in this hand (compare 'second' on the line above); read as scaling"
+ }
+]

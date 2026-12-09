@@ -1,0 +1,41 @@
+[
+ {
+  "first": "Castilla",
+  "second": "Castilia",
+  "correct": "Castilia",
+  "verdict": "second",
+  "note": "One l only."
+ },
+ {
+  "first": "barque",
+  "second": "bargue",
+  "correct": "bargue",
+  "verdict": "second",
+  "note": "Writer's q and g share one form; letters as written."
+ },
+ {
+  "first": "before",
+  "second": "befor",
+  "correct": "befor",
+  "verdict": "second"
+ },
+ {
+  "first": "much",
+  "second": "not",
+  "correct": "much",
+  "verdict": "first",
+  "note": "Cramped at the line end but begins with m and ends with h."
+ },
+ {
+  "first": "arrival",
+  "second": "arrivall",
+  "correct": "arrivall",
+  "verdict": "second"
+ },
+ {
+  "first": "Tiger",
+  "second": "Vixen",
+  "correct": "Vixen",
+  "verdict": "second"
+ }
+]

@@ -1,0 +1,51 @@
+[
+ {
+  "first": "between",
+  "second": "betwen",
+  "correct": "between",
+  "verdict": "first",
+  "note": "'betwee' visible; final n clipped at the right edge"
+ },
+ {
+  "first": "relizin",
+  "second": "return",
+  "correct": "relizin[?]",
+  "verdict": "unreadable",
+  "note": "letters look like r-e-l-c/i-i-z/g-n; not 'return'"
+ },
+ {
+  "first": "straight",
+  "second": "straught",
+  "correct": "straught",
+  "verdict": "second",
+  "note": "a followed by u, no dot; writer's spelling"
+ },
+ {
+  "first": "comparatively",
+  "second": "comparitively",
+  "correct": "comparitively",
+  "verdict": "second",
+  "note": "writer's spelling"
+ },
+ {
+  "first": "privateers",
+  "second": "priviteers",
+  "correct": "privateers",
+  "verdict": "first",
+  "note": "undotted a with a descending tail, not i"
+ },
+ {
+  "first": "",
+  "second": "J",
+  "correct": "J",
+  "verdict": "second",
+  "note": "'J Cyrus' (initial before the name)"
+ },
+ {
+  "first": "crews",
+  "second": "crew",
+  "correct": "crews[?]",
+  "verdict": "unreadable",
+  "note": "word looks like 'creuise' with letters written over; neither reading can be confirmed"
+ }
+]

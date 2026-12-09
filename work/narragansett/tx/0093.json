@@ -1,0 +1,37 @@
+{
+  "leaf": 93,
+  "kind": "journal",
+  "running_head": "Callao.",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "",
+      "date_iso": "1860-09-16",
+      "place_ms": "Callao",
+      "courses": [],
+      "winds": [],
+      "margin": "",
+      "text": "and Mr Delius, came on board and\npassed the afternoon and evening with\nus, and we had a very pleasant time.\nThis evening there has been several distinct\nshocks of an earthquake have been felt\nand a rumbling sound heard. The last\nof this month is the anniversary of the\ndestruction of old Callao and the reason\nmay be peculiar to them",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Mond 17th",
+      "date_iso": "1860-09-17",
+      "place_ms": "Callao",
+      "courses": [],
+      "winds": [],
+      "margin": "",
+      "text": "Inspection day by the Flag\nofficer! Everybody has been scouring and\ncleaning the past few days in anticipation\nof this visit. in order to make it pass\noff to the credit of the ship. Commodore\nMontgomery was accompanied by Mr Temple\nFlag Lieut[enant], and his son as private secretary\nin full dress with swords, and memorandum\nbooks to take notes and time of the\nperformances. All of our officers were dressed\nin undress uniform, side arms and pistols.\nAfter he had been aboard a few minutes,\nthe drum beat to general quarters,\n~~quarters~~. and the round of inspection\nwas commened, first- exercise with the\nlarge guns. the pivot. fire quarters. boarders,\npikemen, small arms and rifles, and lastly\nth[e] boats were manned. and some exercising with\nthe howitzer was displayed. The most of\nthe drilling was tolerable. but one division\nof small arms was a miserable failure.\nand they failed to pivot the large gun\nafter spending an hour ~~t~~ in the attempt.\nSome other little deficiencies were noted,\nbut the Commodore is very much of a",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "The first entry continues from leaf 0092 (Sunday 16th) with no day mark, so date_ms is empty; date_iso 1860-09-16 is carried over. 'Mond 17th' is as written; date_iso is inferred from the weekday (17 September 1860 was a Monday). Doubtful: 'th[e] boats' (the 'e' is supplied), 'first- exercise' (the word after 'first-' may be struck), and 'quarters' struck at the start of a line. The second entry ends at the foot of the leaf with 'a' and continues on the next leaf. Overlap with the bottom half was transcribed once.",
+  "summary": "Callao, September 16 to 17. Mr Delius spends an afternoon and evening aboard; there are several earthquake shocks that evening. On Monday the 17th the Flag officer Commodore Montgomery inspects the ship with his party. The ship drills at general quarters, the large guns, boarders, small arms and boats. The drilling is tolerable except for a small-arms division and a failed attempt to pivot the large gun."
+}

@@ -1,0 +1,23 @@
+{
+  "leaf": 90,
+  "kind": "journal",
+  "running_head": "Callao.",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "Sept",
+      "date_iso": null,
+      "place_ms": "Callao",
+      "courses": [],
+      "winds": [],
+      "margin": "",
+      "text": "One of the attendants then liberated\nthe cats and such a scampering as poor\npuss made has not been seen for many\na ~~[illegible]~~ long day. All things have an\nend. and bullfights are no exception\nto this rule. and the affair closed\nwith a man riding on a bull's back\nbut he was quickly unseated and before\nhe could make his escape. he got a\nslight lift on a horn, but was not\nmuch injured as he walked away, after\nthe accident. I felt very much satisfied\nwith the performances. but it is rather\ntoo brutal for our American tastes. but\nit is very popular with these people\nand especially the ladies who enter into\nthe spirit of the struggle with the warmest\nadmiration, and when anything transpires\nto excite their feelings. they cry[?] _bravo_\n_bravo_ with the greatest animation. The\nscene was indeed brilliant and dazzling;\nthe gay bright uniforms of the soldiers;\nthe beautiful music by the bands, and the\nlovely faces of the ladies combined made\nan impression on my ~~fancy~~^memory^ that I shall\nnever forget. After leaving the building\nwe went down and had a good lunch\nand after walking around in the evening\nand seeing a very poor opera very poorly performed\nWe _turned in_ and had a good nights rest.\nIn the morning we visited the great cathedral\nof Lima, and was shown the vault wher\nPizzaro's remains are laying. a ghastly mouldering\nskeleton laying on a shelf with a curtain.",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "Continues from leaf 0089 with no new day mark, so date_iso is null. Pencilled [85] at top right is a later page number. The day mark is 'Sept' with a dash only. One struck word in 'a ... long day' is illegible. Interlineation 'memory' above struck 'fancy' transcribed as written. 'laying' and 'bullfights' are as written. Overlap with the bottom half was transcribed once. The entry is in Lima-visit mode by the end of the page; the page may be a new entry carried over.",
+  "summary": "Callao, September, continued. The writer reports the end of the bullfight: a man riding a bull is thrown and walks away lightly hurt; he finds the sport brutal for American tastes but popular with Peruvians, and the ladies cry bravo. After the bullfight he has lunch, sees a poor opera, and next morning visits the cathedral in Lima, where he is shown the vault with Pizarro's remains and a skeleton on a shelf."
+}

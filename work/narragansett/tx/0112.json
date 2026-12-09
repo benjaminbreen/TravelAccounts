@@ -1,0 +1,31 @@
+{
+  "leaf": 112,
+  "kind": "journal",
+  "running_head": "Guayaquil",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "Oct \u2014",
+      "date_iso": null,
+      "place_ms": "",
+      "text": "is solemn convention in a tree. Half way\ndown the river. we passed a guard brig. and\na fort with a crowd of ragmuffin soldiers\nwho assembled on the top of a hill to see\nus pass by. At- Puna we made a signal, and\na canoe came off with one man to take the\npilot when he left. We made slow progress as\nwe had wind and tide against us. and the\nengines did not- work up to their average\nspeed. However we got out- far enough to\ndischarge the pilot just before sunset. and\nhe departed in his little craft, with the best-\nwishes of all. Probably he will not entertain\nvery exalted ideas of American hospitality, for he\nleft without- anything given him to eat during his\nreturn. I learn the fee for piloting is",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Tues[day] 23d.",
+      "date_iso": "1860-10-23",
+      "place_ms": "",
+      "text": "Screw up this morning and a\nfine 6 knot- breeze on our port quarter. The\nfresh water distiller was started to fill up\nthe empty tanks. Mr B[?]. one of the Asst[ant] Enginer\nwas suspended by the Captain this morning for\nallowing water to get- into the ship during\nhis watch. The Chief Engineer acted very shabby\nin the matter, throwing the blame entirely on\nMr B[?], after he had given an order to use the\nhose on the bearings. It will probably not last-\na very long time. as the services of all the Engr[ineer]s\nare requird when steaming. In the afternoon,\nthe Pursers Clerk and one of the masters mates\nindulged in a rough and tumble fight- on some\npetty affair, and were both soundly reprimanded\nby the venerable skipper. The clerk appeared to have\nthe disadvantage. for his face was badly marked up.\nLat 2\u00b0 31' S     Long 81\u00b0 22' W",
+      "lat_ms": "Lat 2\u00b0 31' S",
+      "lon_ms": "Long 81\u00b0 22' W",
+      "lat": -2.52,
+      "lon": -81.37
+    }
+  ],
+  "uncertain": "The first entry continues from leaf 0111 ('turkey buzzards') and begins 'is solemn convention in a tree'; the beginning of that sentence is not on this leaf. The sentence 'I learn the fee for piloting is' breaks off with no figure and the next entry begins. 'Mr B' (the suspended assistant engineer) is a doubtful initial. 'Enginer' is as written. Latitude and longitude are as written, with decimal values from the degrees and minutes. Page number [107] in the top-right box.",
+  "summary": "Guayaquil, 22 to 23 October 1860. On the way down the river the ship passes a guard brig and a fort with ragged soldiers, signals for a canoe at Puna to take the pilot back, and discharges him before sunset. On Tuesday 23 the fresh water distiller is started. An assistant engineer is suspended by the Captain for letting water into the ship, and the Chief Engineer puts the blame on him. A purser's clerk and a master's mate fight and are reprimanded. Position lat 2 31 S, long 81 22 W."
+}

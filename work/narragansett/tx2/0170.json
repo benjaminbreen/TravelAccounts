@@ -1,0 +1,49 @@
+{
+ "leaf": 170,
+ "kind": "journal",
+ "running_head": "Pacific Ocean.",
+ "entries": [
+  {
+   "continued": false,
+   "date_ms": "June, Sat 8th,",
+   "date_iso": "1861-06-08",
+   "place_ms": "Pacific Ocean.",
+   "text": "We passed near Plata Island\nthis afternoon, but not near enough to observe it very\nclosely. An American whaling barque passed us steering\nS. The engines work very well after their rest, although\nthey made some noise when first started. The weather\nis very fine, and is getting uncomfortably warm.\nLat. 1° 54' S\nLong. 81° 20' W",
+   "lat_ms": "Lat. 1° 54' S",
+   "lon_ms": "Long. 81° 20' W",
+   "lat": -1.9,
+   "lon": -81.333
+  },
+  {
+   "continued": false,
+   "date_ms": "Sund. 9th,",
+   "date_iso": "1861-06-09",
+   "place_ms": "Pacific Ocean.",
+   "text": "Steaming all day with a fresh breeze\non port quarter, all sail set, making 8-4 to 10 knots the\nmost of the time. Several turtle were seen during the day\nprobably on a sea excursion for their health.\nLat. 1° 25' N, Long. 80° 56' W",
+   "lat_ms": "Lat. 1° 25' N",
+   "lon_ms": "Long. 80° 56' W",
+   "lat": 1.417,
+   "lon": -80.933
+  },
+  {
+   "continued": false,
+   "date_ms": "Mond 10th,",
+   "date_iso": "1861-06-10",
+   "place_ms": "Pacific Ocean.",
+   "text": "Nothing of any importance oc-\ncured to day; engines working well.\nLat 5° 01' N\nLong. 80° 24' W",
+   "lat_ms": "Lat 5° 01' N",
+   "lon_ms": "Long. 80° 24' W",
+   "lat": 5.017,
+   "lon": -80.4
+  },
+  {
+   "continued": false,
+   "date_ms": "Tues 11th,",
+   "date_iso": "1861-06-11",
+   "place_ms": "Panama Bay.",
+   "text": "We arrived here this evening at\n7 o'clock, and anchored near the coal station and\nstore ship Warren. A boat from the Saranac\nboarded us before we anchored, and gave us some\nvery startling rumours in regard to the troubles at\nhome, and the destination of our ship. We were\nto leave in twelve hours work night and day to\nget stores and coal on board and other rumours\nof the same stamp. We are going to Acapulco\nto protect the steamers while coaling. Anything\nfor a change, after our seven months cruise in\nCallao. I think we shall have a pleasant\ntime for a few months. We recieved news of very\nlate dates from home, where the war feeling is now\nat its pitch. The next mail will no doubt\nbring news of an engagement between the hostile"
+  }
+ ],
+ "uncertain": "Running head changes to Panama Bay. on 11 June. 'oc-/cured' as written (single c). Sunday latitude digit '1' of '1° 25' N' read from a short stroke; could be 7. 'Saranac' and 'Acapulco' spellings read as written. 'coaling' read 'coaling' (scribe's form). Text ends mid-sentence at foot of page.",
+ "summary": "Passage north past Plata Island; arrival at Panama Bay on 11 June, anchored near the store ship Warren, rumours of war news and orders for Acapulco."
+}

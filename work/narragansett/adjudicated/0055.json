@@ -1,0 +1,49 @@
+[
+ {
+  "first": "Pantegonian",
+  "second": "Pantigonian",
+  "correct": "Pantigonian",
+  "verdict": "second"
+ },
+ {
+  "first": "These",
+  "second": "Their",
+  "correct": "Their",
+  "verdict": "second"
+ },
+ {
+  "first": "sticks",
+  "second": "stakes",
+  "correct": "st[?]ks",
+  "verdict": "unreadable",
+  "note": "middle letters overwritten; ends -ks"
+ },
+ {
+  "first": "Lloyds",
+  "second": "Loyds",
+  "correct": "Loyds",
+  "verdict": "second",
+  "note": "single L; apostrophe after s"
+ },
+ {
+  "first": "muscles",
+  "second": "musels",
+  "correct": "muscles",
+  "verdict": "first",
+  "note": "c and e both visible after s"
+ },
+ {
+  "first": "son",
+  "second": "som",
+  "correct": "son",
+  "verdict": "first",
+  "note": "line end; two minims then a dash"
+ },
+ {
+  "first": "scantly",
+  "second": "scantily",
+  "correct": "scantily",
+  "verdict": "second",
+  "note": "t overwritten"
+ }
+]

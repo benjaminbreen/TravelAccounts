@@ -1,0 +1,45 @@
+{
+  "leaf": 104,
+  "kind": "journal",
+  "running_head": "Callaos.",
+  "entries": [
+    {
+      "continued": true,
+      "place_ms": "Callaos.",
+      "margin": "Oct",
+      "lat_ms": "Lat 10° 22 S",
+      "lon_ms": "Long 78° 50' W",
+      "lat": -10.3667,
+      "lon": -78.8333,
+      "date_ms": "Oct",
+      "date_iso": "1860-10-09",
+      "text": "wide of the mark. The American Consul\nshowed the white feather. this morning. the gentle\nrocking in cradle of the deep affected his stomach\nto such an extent that he had to give up and lie\ndown. Old Neptune is no respecter of rank\nor persons. and all travellers on his domain\nmust pay the penalty.\nLat 10° 22 S Long 78° 50' W"
+    },
+    {
+      "continued": false,
+      "place_ms": "Callaos.",
+      "margin": "",
+      "lat_ms": "Lat. 9° 13 S",
+      "lon_ms": "Long. 79° 45' W",
+      "lat": -9.2167,
+      "lon": -79.75,
+      "date_ms": "Wednes 10th.",
+      "date_iso": "1860-10-10",
+      "text": "Nothing to write today. A\nlight breeze from S E with a smooth\nsea. Every one seems to have the most sublime\nindifference in regard to the time of our\narrival. or anything else which pertains to our\ncruise. Since we received our letters. and heard\nfrom the States. there has been a better state\nof feeling aboard. and the little petty quarrels\nand differences have been smoothed over. and\na more harmonious feelings will prevail in\nfuture.\nLat. 9° 13 S\nLong. 79° 45' W"
+    },
+    {
+      "continued": false,
+      "place_ms": "Callaos.",
+      "margin": "",
+      "lat_ms": "Lat. 7° 47 S",
+      "lon_ms": "Long. 80° 36' W",
+      "lat": -7.7833,
+      "lon": -80.6,
+      "date_ms": "Thurs 11.",
+      "date_iso": "1860-10-11",
+      "text": "The scraping mania attacked\nthe 1st Lieut again this morning. and the\ngun carriages were thoroughly scraped of the\nprevious coats of paint with which they had\nbeen honored. and a coat of stain applied\ninstead. This with some other treatment in\nfuture. will doubtless restore them to their\nprevious glory. This evening the Doctor treated\nthe Consul to some choice pieces of music.\non the ffute. which pleased the small audience\nvery much.\nLat. 7° 47 S\nLong. 80° 36' W"
+    }
+  ],
+  "uncertain": "Running head reads 'Callaos' (the l-l-a letters look like 'Calfaos' in places). First Lat/Long is written at right, between the Tues 9 entry and the Wednes 10th line, and is attached to the continued (9 Oct) entry. 'stomach' ends with a hyphen-like stroke at the margin ('stom-h'). 'ffute' as written. Seconds/minutes marks in Long readings are tick marks, shown as '. Pencil page number [99] at top right.",
+  "summary": "At sea for Guayaquil; the American Consul is seasick; light breeze and smooth sea on 10 Oct with better feeling aboard since the mail; gun carriages scraped and stained on 11 Oct, the Doctor plays the flute for the Consul."
+}

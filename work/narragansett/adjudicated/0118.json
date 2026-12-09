@@ -1,0 +1,22 @@
+[
+  {
+    "first": "Nov",
+    "second": "",
+    "correct": "Nov —",
+    "verdict": "first",
+    "note": "margin month; second reading omits it, first has it at the start of the text (now moved to date_ms)"
+  },
+  {
+    "first": "“bus”",
+    "second": "bus",
+    "correct": "“bus”",
+    "verdict": "first",
+    "note": "quotation marks are written"
+  },
+  {
+    "first": "prison",
+    "second": "prision",
+    "correct": "prision",
+    "verdict": "second"
+  }
+]

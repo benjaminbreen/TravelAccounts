@@ -1,0 +1,645 @@
+{
+ "stops": [
+  {
+   "id": "norfolk",
+   "region": "coast-minor",
+   "leaf": 9,
+   "est": false
+  },
+  {
+   "id": "santa-catarina-island",
+   "region": "coast-minor",
+   "leaf": 33,
+   "est": true
+  },
+  {
+   "id": "possession-bay",
+   "region": "coast-minor",
+   "leaf": 49,
+   "est": false
+  },
+  {
+   "id": "gregory-bay",
+   "region": "coast-minor",
+   "leaf": 51,
+   "est": true
+  },
+  {
+   "id": "st-nicholas-bay",
+   "region": "coast-minor",
+   "leaf": 55,
+   "est": true
+  },
+  {
+   "id": "borja-bay",
+   "region": "coast-minor",
+   "leaf": 58,
+   "est": true
+  },
+  {
+   "id": "playa-parda",
+   "region": "coast-minor",
+   "leaf": 59,
+   "est": true
+  },
+  {
+   "id": "harbour-of-mercy",
+   "region": "coast-minor",
+   "leaf": 60,
+   "est": true
+  },
+  {
+   "id": "paita",
+   "region": "coast-minor",
+   "leaf": 124,
+   "est": false
+  },
+  {
+   "id": "pisco",
+   "region": "coast-minor",
+   "leaf": 130,
+   "est": false
+  },
+  {
+   "id": "chincha-islands",
+   "region": "coast-minor",
+   "leaf": 159,
+   "est": false
+  },
+  {
+   "id": "boston",
+   "region": "coast",
+   "leaf": 6,
+   "est": false
+  },
+  {
+   "id": "rio-de-janeiro",
+   "region": "coast",
+   "leaf": 28,
+   "est": false
+  },
+  {
+   "id": "sandy-point",
+   "region": "coast",
+   "leaf": 52,
+   "est": false
+  },
+  {
+   "id": "valparaiso",
+   "region": "coast",
+   "leaf": 66,
+   "est": false
+  },
+  {
+   "id": "callao",
+   "region": "coast",
+   "leaf": 74,
+   "est": false
+  },
+  {
+   "id": "guayaquil",
+   "region": "coast",
+   "leaf": 106,
+   "est": false
+  },
+  {
+   "id": "panama-city",
+   "region": "coast",
+   "leaf": 114,
+   "est": false
+  },
+  {
+   "id": "acapulco",
+   "region": "coast",
+   "leaf": 174,
+   "est": false
+  }
+ ],
+ "anchors": [],
+ "drop": [
+  "1860-07-08",
+  "1861-06-09"
+ ],
+ "itinerary": [
+  {
+   "d": "1859-11-14",
+   "to": "1859-11-15",
+   "stop": "boston",
+   "leaf": 6,
+   "vessel": "narragansett",
+   "text": "Leaves the dock at Boston for the trial trip to Norfolk."
+  },
+  {
+   "d": "1860-04-01",
+   "to": "1860-04-01",
+   "stop": "norfolk",
+   "leaf": 9,
+   "vessel": "narragansett",
+   "text": "After three months at the Gosport yard for a new screw, at sea from Hampton Roads for the Pacific."
+  },
+  {
+   "d": "1860-05-26",
+   "to": "1860-06-02",
+   "stop": "rio-de-janeiro",
+   "leaf": 28,
+   "vessel": "narragansett",
+   "text": "At anchor at Rio; one day ashore; yellow fever in the city."
+  },
+  {
+   "d": "1860-06-05",
+   "to": "1860-06-17",
+   "stop": "santa-catarina-island",
+   "leaf": 33,
+   "vessel": "narragansett",
+   "text": "Thirteen days waiting for coal; the consul Cathcart; the graves of two American women."
+  },
+  {
+   "d": "1860-07-13",
+   "to": "1860-07-13",
+   "stop": "possession-bay",
+   "leaf": 49,
+   "vessel": "narragansett",
+   "text": "Makes the land and enters the Straits of Magellan in snow and hail."
+  },
+  {
+   "d": "1860-07-14",
+   "to": "1860-07-14",
+   "stop": "gregory-bay",
+   "leaf": 51,
+   "vessel": "narragansett",
+   "text": "At anchor; through the Narrows with a hot crank pin."
+  },
+  {
+   "d": "1860-07-15",
+   "to": "1860-07-16",
+   "stop": "sandy-point",
+   "leaf": 52,
+   "vessel": "narragansett",
+   "text": "Sandy Point, the Chilean penal colony; the Governor comes off."
+  },
+  {
+   "d": "1860-07-17",
+   "to": "1860-07-17",
+   "stop": "st-nicholas-bay",
+   "leaf": 55,
+   "vessel": "narragansett",
+   "text": "Two canoes of people come alongside and trade for tobacco and bread."
+  },
+  {
+   "d": "1860-07-18",
+   "to": "1860-07-18",
+   "stop": "borja-bay",
+   "leaf": 58,
+   "vessel": "narragansett",
+   "text": "Leaves Borja Bay against the tide."
+  },
+  {
+   "d": "1860-07-19",
+   "to": "1860-07-21",
+   "stop": "playa-parda",
+   "leaf": 59,
+   "vessel": "narragansett",
+   "text": "At anchor among ice-covered mountains; boats survey and shoot."
+  },
+  {
+   "d": "1860-07-22",
+   "to": "1860-07-25",
+   "stop": "harbour-of-mercy",
+   "leaf": 60,
+   "vessel": "narragansett",
+   "text": "Held by gales, hail and snow at the western mouth; to sea on the 25th."
+  },
+  {
+   "d": "1860-08-04",
+   "to": "1860-08-20",
+   "stop": "valparaiso",
+   "leaf": 66,
+   "vessel": "narragansett",
+   "text": "Anchors in some disorder; the city, the Bourse and the railroad."
+  },
+  {
+   "d": "1860-08-28",
+   "to": "1860-10-08",
+   "stop": "callao",
+   "leaf": 74,
+   "vessel": "narragansett",
+   "text": "Joins the squadron; an earthquake; Lima, the bullfight and the cathedral; repairs to the engines."
+  },
+  {
+   "d": "1860-10-14",
+   "to": "1860-10-22",
+   "stop": "guayaquil",
+   "leaf": 106,
+   "vessel": "narragansett",
+   "text": "Up the river by night; General Flores visits the ship; hats bought."
+  },
+  {
+   "d": "1860-10-28",
+   "to": "1860-11-13",
+   "stop": "panama-city",
+   "leaf": 114,
+   "vessel": "narragansett",
+   "text": "The station headquarters; coaling; the town, the walls and the cemetery."
+  },
+  {
+   "d": "1860-11-17",
+   "to": "1860-11-20",
+   "stop": "paita",
+   "leaf": 124,
+   "vessel": "narragansett",
+   "text": "A desolate town; a New Bedford whaling master three years out."
+  },
+  {
+   "d": "1860-11-23",
+   "to": "1860-12-06",
+   "stop": "callao",
+   "leaf": 126,
+   "vessel": "narragansett",
+   "text": "An attempt on President Castilla; news of Lincoln's election."
+  },
+  {
+   "d": "1860-12-07",
+   "to": "1860-12-09",
+   "stop": "pisco",
+   "leaf": 130,
+   "vessel": "narragansett",
+   "text": "Target practice on the way; a regatta and a hop among the guano ships at the Chinchas; ashore at Pisco."
+  },
+  {
+   "d": "1860-12-10",
+   "to": "1861-05-06",
+   "stop": "callao",
+   "leaf": 132,
+   "vessel": "narragansett",
+   "text": "Five months in port: Christmas at Lima, the British frigate Bachanta, Carnival, Holy Week, the news of secession."
+  },
+  {
+   "d": "1861-05-07",
+   "to": "1861-05-09",
+   "stop": "chincha-islands",
+   "leaf": 159,
+   "vessel": "narragansett",
+   "text": "Pisco and the Chincha Islands; the guano works and the Chinese labourers."
+  },
+  {
+   "d": "1861-05-10",
+   "to": "1861-06-04",
+   "stop": "callao",
+   "leaf": 164,
+   "vessel": "narragansett",
+   "text": "A field exercise on the sand hills; the fall of Fort Sumter; sails for Panama on 4 June."
+  },
+  {
+   "d": "1861-06-11",
+   "to": "1861-06-15",
+   "stop": "panama-city",
+   "leaf": 170,
+   "vessel": "narragansett",
+   "text": "Coal and stores from the store ship Warren; the ship's company take the new oath."
+  },
+  {
+   "d": "1861-06-24",
+   "to": "1861-08-11",
+   "stop": "acapulco",
+   "leaf": 174,
+   "vessel": "narragansett",
+   "text": "Guarding the mail steamers while they coal; San Juan's day, the Fourth of July, officers ordered home. The journal ends here."
+  }
+ ],
+ "extra": [
+  {
+   "d": "1859-11-14",
+   "lat": 42.36,
+   "lon": -71.06,
+   "leaf": 6,
+   "vessel": "narragansett",
+   "label": "Boston, 1859-11-14"
+  },
+  {
+   "d": "1859-11-15",
+   "lat": 42.36,
+   "lon": -71.06,
+   "leaf": 6,
+   "vessel": "narragansett",
+   "label": "Boston, 1859-11-15"
+  },
+  {
+   "d": "1860-04-01",
+   "lat": 36.8469,
+   "lon": -76.2853,
+   "leaf": 9,
+   "vessel": "narragansett",
+   "label": "Norfolk, 1860-04-01"
+  },
+  {
+   "d": "1860-05-26",
+   "lat": -22.9,
+   "lon": -43.17,
+   "leaf": 28,
+   "vessel": "narragansett",
+   "label": "Rio de Janeiro, 1860-05-26"
+  },
+  {
+   "d": "1860-06-02",
+   "lat": -22.9,
+   "lon": -43.17,
+   "leaf": 28,
+   "vessel": "narragansett",
+   "label": "Rio de Janeiro, 1860-06-02"
+  },
+  {
+   "d": "1860-06-05",
+   "lat": -27.6,
+   "lon": -48.5,
+   "leaf": 33,
+   "vessel": "narragansett",
+   "label": "St Catherina, 1860-06-05"
+  },
+  {
+   "d": "1860-06-17",
+   "lat": -27.6,
+   "lon": -48.5,
+   "leaf": 33,
+   "vessel": "narragansett",
+   "label": "St Catherina, 1860-06-17"
+  },
+  {
+   "d": "1860-07-13",
+   "lat": -52.235,
+   "lon": -69.18,
+   "leaf": 49,
+   "vessel": "narragansett",
+   "label": "Possession Bay, 1860-07-13"
+  },
+  {
+   "d": "1860-07-14",
+   "lat": -52.589,
+   "lon": -70.065,
+   "leaf": 51,
+   "vessel": "narragansett",
+   "label": "Gregory Bay, 1860-07-14"
+  },
+  {
+   "d": "1860-07-15",
+   "lat": -53.1625,
+   "lon": -70.9081,
+   "leaf": 52,
+   "vessel": "narragansett",
+   "label": "Sandy Point, 1860-07-15"
+  },
+  {
+   "d": "1860-07-16",
+   "lat": -53.1625,
+   "lon": -70.9081,
+   "leaf": 52,
+   "vessel": "narragansett",
+   "label": "Sandy Point, 1860-07-16"
+  },
+  {
+   "d": "1860-07-17",
+   "lat": -53.8,
+   "lon": -71.25,
+   "leaf": 55,
+   "vessel": "narragansett",
+   "label": "St Nicholas Bay, 1860-07-17"
+  },
+  {
+   "d": "1860-07-18",
+   "lat": -53.6,
+   "lon": -72.2,
+   "leaf": 58,
+   "vessel": "narragansett",
+   "label": "Borja Bay, 1860-07-18"
+  },
+  {
+   "d": "1860-07-19",
+   "lat": -53.3,
+   "lon": -73.05,
+   "leaf": 59,
+   "vessel": "narragansett",
+   "label": "Playa Parda, 1860-07-19"
+  },
+  {
+   "d": "1860-07-21",
+   "lat": -53.3,
+   "lon": -73.05,
+   "leaf": 59,
+   "vessel": "narragansett",
+   "label": "Playa Parda, 1860-07-21"
+  },
+  {
+   "d": "1860-07-22",
+   "lat": -52.765,
+   "lon": -74.624,
+   "leaf": 60,
+   "vessel": "narragansett",
+   "label": "Harbour of Mercy, 1860-07-22"
+  },
+  {
+   "d": "1860-07-25",
+   "lat": -52.765,
+   "lon": -74.624,
+   "leaf": 60,
+   "vessel": "narragansett",
+   "label": "Harbour of Mercy, 1860-07-25"
+  },
+  {
+   "d": "1860-08-04",
+   "lat": -33.0461,
+   "lon": -71.6197,
+   "leaf": 66,
+   "vessel": "narragansett",
+   "label": "Valparaiso, 1860-08-04"
+  },
+  {
+   "d": "1860-08-20",
+   "lat": -33.0461,
+   "lon": -71.6197,
+   "leaf": 66,
+   "vessel": "narragansett",
+   "label": "Valparaiso, 1860-08-20"
+  },
+  {
+   "d": "1860-08-28",
+   "lat": -12.0522,
+   "lon": -77.1392,
+   "leaf": 74,
+   "vessel": "narragansett",
+   "label": "Callao, 1860-08-28"
+  },
+  {
+   "d": "1860-10-08",
+   "lat": -12.0522,
+   "lon": -77.1392,
+   "leaf": 74,
+   "vessel": "narragansett",
+   "label": "Callao, 1860-10-08"
+  },
+  {
+   "d": "1860-10-14",
+   "lat": -2.19,
+   "lon": -79.8875,
+   "leaf": 106,
+   "vessel": "narragansett",
+   "label": "Guayaquil, 1860-10-14"
+  },
+  {
+   "d": "1860-10-22",
+   "lat": -2.19,
+   "lon": -79.8875,
+   "leaf": 106,
+   "vessel": "narragansett",
+   "label": "Guayaquil, 1860-10-22"
+  },
+  {
+   "d": "1860-10-28",
+   "lat": 8.9711,
+   "lon": -79.5347,
+   "leaf": 114,
+   "vessel": "narragansett",
+   "label": "Panama, 1860-10-28"
+  },
+  {
+   "d": "1860-11-13",
+   "lat": 8.9711,
+   "lon": -79.5347,
+   "leaf": 114,
+   "vessel": "narragansett",
+   "label": "Panama, 1860-11-13"
+  },
+  {
+   "d": "1860-11-17",
+   "lat": -5.0911,
+   "lon": -81.1064,
+   "leaf": 124,
+   "vessel": "narragansett",
+   "label": "Paita, 1860-11-17"
+  },
+  {
+   "d": "1860-11-20",
+   "lat": -5.0911,
+   "lon": -81.1064,
+   "leaf": 124,
+   "vessel": "narragansett",
+   "label": "Paita, 1860-11-20"
+  },
+  {
+   "d": "1860-11-23",
+   "lat": -12.0522,
+   "lon": -77.1392,
+   "leaf": 126,
+   "vessel": "narragansett",
+   "label": "Callao, 1860-11-23"
+  },
+  {
+   "d": "1860-12-06",
+   "lat": -12.0522,
+   "lon": -77.1392,
+   "leaf": 126,
+   "vessel": "narragansett",
+   "label": "Callao, 1860-12-06"
+  },
+  {
+   "d": "1860-12-07",
+   "lat": -13.71,
+   "lon": -76.2,
+   "leaf": 130,
+   "vessel": "narragansett",
+   "label": "Pisco, 1860-12-07"
+  },
+  {
+   "d": "1860-12-09",
+   "lat": -13.71,
+   "lon": -76.2,
+   "leaf": 130,
+   "vessel": "narragansett",
+   "label": "Pisco, 1860-12-09"
+  },
+  {
+   "d": "1860-12-10",
+   "lat": -12.0522,
+   "lon": -77.1392,
+   "leaf": 132,
+   "vessel": "narragansett",
+   "label": "Callao, 1860-12-10"
+  },
+  {
+   "d": "1861-05-06",
+   "lat": -12.0522,
+   "lon": -77.1392,
+   "leaf": 132,
+   "vessel": "narragansett",
+   "label": "Callao, 1861-05-06"
+  },
+  {
+   "d": "1861-05-07",
+   "lat": -13.64,
+   "lon": -76.4,
+   "leaf": 159,
+   "vessel": "narragansett",
+   "label": "Chincha Islands, 1861-05-07"
+  },
+  {
+   "d": "1861-05-09",
+   "lat": -13.64,
+   "lon": -76.4,
+   "leaf": 159,
+   "vessel": "narragansett",
+   "label": "Chincha Islands, 1861-05-09"
+  },
+  {
+   "d": "1861-05-10",
+   "lat": -12.0522,
+   "lon": -77.1392,
+   "leaf": 164,
+   "vessel": "narragansett",
+   "label": "Callao, 1861-05-10"
+  },
+  {
+   "d": "1861-06-04",
+   "lat": -12.0522,
+   "lon": -77.1392,
+   "leaf": 164,
+   "vessel": "narragansett",
+   "label": "Callao, 1861-06-04"
+  },
+  {
+   "d": "1861-06-11",
+   "lat": 8.9711,
+   "lon": -79.5347,
+   "leaf": 170,
+   "vessel": "narragansett",
+   "label": "Panama, 1861-06-11"
+  },
+  {
+   "d": "1861-06-15",
+   "lat": 8.9711,
+   "lon": -79.5347,
+   "leaf": 170,
+   "vessel": "narragansett",
+   "label": "Panama, 1861-06-15"
+  },
+  {
+   "d": "1861-06-24",
+   "lat": 16.8636,
+   "lon": -99.8825,
+   "leaf": 174,
+   "vessel": "narragansett",
+   "label": "Acapulco, 1861-06-24"
+  },
+  {
+   "d": "1861-08-11",
+   "lat": 16.8636,
+   "lon": -99.8825,
+   "leaf": 174,
+   "vessel": "narragansett",
+   "label": "Acapulco, 1861-08-11"
+  }
+ ],
+ "fix": {
+  "1860-11-17": {
+   "lat": -5.8,
+   "lon": -81.3
+  }
+ }
+}

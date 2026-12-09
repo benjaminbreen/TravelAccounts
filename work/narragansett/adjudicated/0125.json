@@ -1,0 +1,22 @@
+[
+ {
+  "first": "600",
+  "second": "two",
+  "correct": "600",
+  "verdict": "first",
+  "note": "'600 bbls'; the 6 has this writer's looped form, as in '60' elsewhere."
+ },
+ {
+  "first": "",
+  "second": "early",
+  "correct": "~~early~~",
+  "verdict": "equivalent",
+  "note": "'early' is struck through; the first reading keeps it as struck text."
+ },
+ {
+  "first": "24 hrs",
+  "second": "Thurs",
+  "correct": "Thurs",
+  "verdict": "second"
+ }
+]

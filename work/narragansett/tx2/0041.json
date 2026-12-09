@@ -1,0 +1,42 @@
+{
+  "leaf": 41,
+  "kind": "journal",
+  "running_head": "Atlantic Ocean.",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "June.",
+      "date_iso": "1860-06-22",
+      "place_ms": "",
+      "text": "everything fore and aft. The hatches\nwere all battened down. and the ship\nmade as comfortable as possible. so we\nshall have to wait untill it blows out.\nThe dingy was taken on deck. as it\nmanifested a strong inclination to try a\nvoyage on its own account. which was not\nto be entertained for a moment. as it has\nbeen a very faithful servant. and could\nhardly be spared at the present time.\nSleep in the berths is almost out of\nthe question. as the ship labors very heavy.\nand now and then indulges in a _roll_ that\nwould do credit to best log afloat.\nSome ludicrous falls and tumbles naturally\nensue from this state of affairs. but nothing\nserious has occurred yet. No observation\ntaken today, so we rely on dead reckoning.\nLat. 32° 30' S\nLong. 49° 30 W",
+      "lat_ms": "Lat. 32° 30' S",
+      "lon_ms": "Long. 49° 30 W",
+      "lat": -32.5,
+      "lon": -49.5
+    },
+    {
+      "continued": false,
+      "date_ms": "Sat[urday] 23d.",
+      "date_iso": "1860-06-23",
+      "place_ms": "Atlantic Ocean",
+      "text": "A heavy gale of wind all day.\nthe ship rolling heavily. as the old farmer\nis afraid to carry sail enough to keep\nher easy.\nLat. 33° 41 S\nLong. 49° 31 W",
+      "lat_ms": "Lat. 33° 41 S",
+      "lon_ms": "Long. 49° 31 W",
+      "lat": -33.68,
+      "lon": -49.52
+    },
+    {
+      "continued": false,
+      "date_ms": "Sund[ay] 24th,",
+      "date_iso": "1860-06-24",
+      "place_ms": "Atlantic Ocean",
+      "text": "The wind died away in the\nnight. and left us almost totally becalmed.\nand a long heavy swell which made the\nship roll and thrash about as bad as in\nthe gale of yesterday. What little wind\nthere is is right ahead. The fires were\nlighted during the forenoon. and the screw set\nto work again after a few turns. the wind",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "'farmer' in 'old farmer' (a nickname, apparently for the captain) is written 'farner' or 'farmer'; read farmer. 'heavy' for 'heavily' as written. 'dingy' as written. Lat/lon on the 22nd are dead reckoning (no observation). Entry for the 24th continues on next leaf, ending 'the wind'. Day numbers: 'Sat 23d' and '22d' have the d underlined/written low.",
+  "summary": "The gale of the 22nd continues: hatches battened down, dingy taken on deck, the ship rolling; dead-reckoning position given. The 23rd is a heavy gale; on the 24th the wind dies away leaving a heavy swell, and the fires are lighted."
+}

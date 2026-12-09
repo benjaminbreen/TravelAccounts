@@ -1,0 +1,37 @@
+[
+ {
+  "first": "",
+  "second": "U",
+  "correct": "U",
+  "verdict": "second",
+  "note": "\"the U States\""
+ },
+ {
+  "first": "run",
+  "second": "reen",
+  "correct": "run",
+  "verdict": "first",
+  "note": "u written with looped minims, as in \"run\" on leaf 32"
+ },
+ {
+  "first": "untill",
+  "second": "untell",
+  "correct": "untell",
+  "verdict": "second",
+  "note": ""
+ },
+ {
+  "first": "examine",
+  "second": "examin",
+  "correct": "examin",
+  "verdict": "second",
+  "note": ""
+ },
+ {
+  "first": "pass",
+  "second": "have",
+  "correct": "pase",
+  "verdict": "neither",
+  "note": "letters p-a-s-e; not have"
+ }
+]

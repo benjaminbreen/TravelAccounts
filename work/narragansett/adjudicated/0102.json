@@ -1,0 +1,33 @@
+[
+ {
+  "first": "infantry",
+  "second": "ifantry",
+  "correct": "ifantry",
+  "verdict": "second"
+ },
+ {
+  "first": "ablutions",
+  "second": "abbutions",
+  "correct": "ablutions",
+  "verdict": "first"
+ },
+ {
+  "first": "formed",
+  "second": "famed",
+  "correct": "formed",
+  "verdict": "first"
+ },
+ {
+  "first": "tune",
+  "second": "piece",
+  "correct": "piece",
+  "verdict": "second"
+ },
+ {
+  "first": "and",
+  "second": "as",
+  "correct": "and",
+  "verdict": "first",
+  "note": "Small cramped \"and\" between \"one\" and \"if\"."
+ }
+]

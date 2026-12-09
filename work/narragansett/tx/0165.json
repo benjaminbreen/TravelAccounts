@@ -1,0 +1,31 @@
+{
+ "leaf": 165,
+ "kind": "journal",
+ "running_head": "Callao",
+ "entries": [
+  {
+   "continued": true,
+   "date_ms": "May —",
+   "date_iso": null,
+   "place_ms": "",
+   "text": "with the 8000 against him. He re-\nfused to surrender at first, but was finally pre-\nvailed to do so. He was then allowed to evacuate\nwith his force[?] bag and baggage in the steamer Baltic\nhaving been conveyed there from the fort in the steamer\nIsabel, and sailed for New York. None were killed\non either side a most remarkable fact in modern\nwarfare. The whole North are aroused to support\nthe goverment and avenge the insult. Jef Davis has\noffered letters of marque for privateering, but it will\nbe rather dubious business for any one to embark in.\n\nVirginia has seceeded and other states are preparing\nto follow. There will be exciting times this summer\nbut _Old Abe_ must stand up manfully. he will have\nmen and money to support him in any quantity.\n\nI did not recieve a letter, but one of my cor-\nspondants very thoughtfully send me a paper with the\nlatest news. Next mail will, probably bring us exciting\nnews of a collision between the hostile forces, and com-\nmencement of civil war in good earnest. The most\nhumane policy will be to crush it out by an over-\nwhelming force, and end the struggle at once.\n\nThe Calypso came in this afternoon and\nanchored near us, also a French sloop of war\ncame in yesterday. Several merchant ships came in\nand sailed during the week.",
+   "lat_ms": "",
+   "lon_ms": "",
+   "lat": null,
+   "lon": null
+  },
+  {
+   "continued": false,
+   "date_ms": "Sund[ay] 26th,",
+   "date_iso": "1861-05-26",
+   "place_ms": "",
+   "text": "There has been very little excitement\nthe past week, but the usual tenor of our way has been\nsomewhat varied by caulking the outside of the ship, which\nwas an absolute necessity, the oakum being entirely exposed\nin some of the seams. It is a very expensive job out-\nhere, and Uncle Sam will shrug his shoulders when he\npays the bill. The men have had a dirty job scraping\nthe seams, and no doubt will rejoice when it is finished.",
+   "lat_ms": "",
+   "lon_ms": "",
+   "lat": null,
+   "lon": null
+  }
+ ],
+ "uncertain": "Pencil foliation at top left, faint and not read. The top line continues the sentence that ends leaf 0164 ('to cope'), so the entry is marked continued. The margin month 'May —' has no day, so date_iso is null for the first entry. 'force[?]' is doubtful; the word may be 'fore' or another. 'seceeded' is as written. 'Old Abe' is underlined. The leaf ends at the bottom with a complete entry; the lower part is blank.",
+ "summary": "Callao, late May 1861. Major Anderson's garrison at Fort Sumter, with the 8000 against it, surrendered and was taken to New York in steamers; the writer notes that none were killed on either side. The writer expects civil war, Jeff Davis has offered letters of marque, and Virginia has seceded with other states to follow. The Calypso and a French sloop of war came into Callao. On Sunday 26 May the crew caulked the outside of the ship, which was badly needed; the writer says it is expensive and that the men were scraping the seams."
+}

@@ -1,0 +1,76 @@
+{
+  "leaf": 44,
+  "kind": "journal",
+  "running_head": "Atlantic Ocean.",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "June.",
+      "date_iso": "1860-06-29",
+      "place_ms": "",
+      "text": "shoulder strap. tomorrow morning.\nWe saw considerable kelp floating by\nand also a large number of birds.\nI saw the first school of porpoises\nto day I have seen since we left the\nstates.",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "26th",
+      "date_iso": "1860-06-26",
+      "place_ms": "Atlantic Ocean",
+      "text": "Lat. 36° 08\nLong. 50° 37 W",
+      "lat_ms": "Lat. 36° 08",
+      "lon_ms": "Long. 50° 37 W",
+      "lat": -36.13,
+      "lon": -50.62
+    },
+    {
+      "continued": false,
+      "date_ms": "27th",
+      "date_iso": "1860-06-27",
+      "place_ms": "Atlantic Ocean",
+      "text": "Lat. 36° 38\nLong. 50° 26 W",
+      "lat_ms": "Lat. 36° 38",
+      "lon_ms": "Long. 50° 26 W",
+      "lat": -36.63,
+      "lon": -50.43
+    },
+    {
+      "continued": false,
+      "date_ms": "28th,",
+      "date_iso": "1860-06-28",
+      "place_ms": "Atlantic Ocean",
+      "margin": "28th, Lat. 37°. 29' S Long 51°. 07' W (written slanting up the left margin, lighter ink)",
+      "text": "Lat. 37°. 29' S\nLong 51°. 07' W",
+      "lat_ms": "Lat. 37°. 29' S",
+      "lon_ms": "Long 51°. 07' W",
+      "lat": -37.48,
+      "lon": -51.12
+    },
+    {
+      "continued": false,
+      "date_ms": "",
+      "date_iso": "1860-06-29",
+      "place_ms": "Atlantic Ocean",
+      "text": "Lat. 38° 38' S\nLong. 54° 14' W",
+      "lat_ms": "Lat. 38° 38' S",
+      "lon_ms": "Long. 54° 14' W",
+      "lat": -38.63,
+      "lon": -54.23
+    },
+    {
+      "continued": false,
+      "date_ms": "Sat 30th,",
+      "date_iso": "1860-06-30",
+      "place_ms": "Atlantic Ocean",
+      "text": "Cool weather and a fine breeze\ntoday. We did not make so good ^a^ _run_\nas we might have done. as yesterday\nafternoon and evening was quite calm\nand we did not make much progress\nWhales were seen today. and several large\nAlbratoss; The water was much discolored\nand several attempts were made to sound.\nbut without success however. 45 fathoms\nwas the longest line used. Our course was\naltered to S S W two points more to the\nS than we have been steering.\nThe little affair of etiquette\nthat occurred yesterday. was amicably settled\nto day after some diplomacy by the Capt[ain].\nand ~~a~~ some explanation by each of the\nprincipal parties; and thus ended this\nmomentuous affair. which threatened to\nassume ~~a~~ more formidable proportions\nand end in a court-martial to one\nof thes~~e~~ parties. The Engineer who was\none of the parties was much elated at\nthe termination of the dispute. and thought\nhe had gained a point. ridiculing the idea\nof a court martial &c. Court martials are",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "Pencil [39] top right. Position lines in the left/upper area are arranged as three columns: the margin carries '26th' with Lat/Long 36° 08 / 50° 37 W; then '27th' Lat 36° 38 / Long 50° 26 W; then a third pair 38° 38' S / 54° 14' W with no date written (assigned to the 29th by sequence). The 28th position is written slanting up the left margin in lighter ink. Margin day numbers are placed beside, not before, these lines. 'shoulder strap' continues the sentence from leaf 43. 'amicably' has unclear letters ('amieably'). 'momentuous' as written. 'Albratoss' as written. Struck or smudged letters at 'and a some', 'assume a more' and 'thes[e]' are read as shown and are uncertain. 'run' is underlined; the 'a' is above the line.",
+  "summary": "End of 29 June: kelp, birds and the first porpoises since leaving the States. Daily positions for 26 to 29 June are given. On Saturday 30 June there is cool weather, whales and albatross, soundings find no bottom at 45 fathoms, the course is altered to SSW, and the quarrel between the Engineer and the Lieutenant is settled by the captain."
+}

@@ -1,0 +1,40 @@
+[
+ {
+  "first": "",
+  "second": "Captain that",
+  "correct": "Captain ~~that~~",
+  "verdict": "neither",
+  "note": "\"Captain\" begins the page; the first reading omitted it. \"that\" has a stroke through it, kept as struck as in the first reading."
+ },
+ {
+  "first": "immediately",
+  "second": "immediatly",
+  "correct": "immediatly",
+  "verdict": "second"
+ },
+ {
+  "first": "crocodiles",
+  "second": "crockidiles",
+  "correct": "crockidiles",
+  "verdict": "second"
+ },
+ {
+  "first": "Neptune s",
+  "second": "Neptunes",
+  "correct": "Neptunes",
+  "verdict": "equivalent",
+  "note": "The s is raised above the line with no apostrophe; superscript convention."
+ },
+ {
+  "first": "runs",
+  "second": "was",
+  "correct": "runs",
+  "verdict": "first"
+ },
+ {
+  "first": "thought",
+  "second": "tonight",
+  "correct": "tonight",
+  "verdict": "second"
+ }
+]

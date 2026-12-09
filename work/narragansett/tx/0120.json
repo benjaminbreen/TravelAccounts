@@ -1,0 +1,31 @@
+{
+  "leaf": 120,
+  "kind": "journal",
+  "running_head": "Panama.",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "",
+      "date_iso": null,
+      "place_ms": "Panama.",
+      "text": "Noo \u2014 to have gone up into the bushes and\nand seen their domicil. but the island has\na number of pleasant[?] residents in the way of\nsnakes. and as I have no partiality for such company\nI did not push my investigations very far.\nA beautiful roe came down to the shore to see\nthe strange visitors. but it was very timid, and\nnot disposed to cultivate a close acquaintance.\nWe saw some sheep also. After a short row around\nthe island, we returned to the ship. the most of\nus satisfied with our exercise.",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Sat 10th,",
+      "date_iso": "1860-11-10",
+      "place_ms": "Panama.",
+      "text": "Sat 10th, The mail arrived from the States\nto day but it was very scanty. Our mess were\nquite unfortunate; only one member got a letter,\nI do not understand why I do not receive any,\nfor it is quite time. I heard something from home.\nI hope the next mail will send something down\nto Callao for me.\nWe were informed today that we should\nsail for Callao on Monday, via Paita. and remain\nsome months. It was also rumored that we shall\ngo down to Valparaiso again. but there is nothing\nauthentic about it. The Cyane came in this\nforenoon from Realejo. where she has been stationed\nsome time. She has been nine days in the bay,\nsailing sixty miles. The winds are very light and\nbaffling. which makes it very difficult for sailing\nvessels to accomplish much. She has come down to be\nrelieved. and the officers and men will probably be\nhere shortly. Cunningham made us a short call\nfrom the Lancaster",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "The leaf opens with 'Noo \u2014' in place of a day, and continues the entry from leaf 0119. 'pleasant[?]' is doubtful. 'and and' at the line break is as written. The 'Sat 10th' entry has no month in the margin; the month is taken from the later entries. Running head 'Panama.' is a centred heading. Pencilled folio [115] at the top right is not transcribed.",
+  "summary": "Panama, 9 and 10 November 1860. The continued entry tells of an island where the writer does not explore for fear of snakes, and where a roe and some sheep are seen. On Saturday 10th the mail arrives but is scanty, and the writer gets no letter. The ship is to sail for Callao on Monday via Paita, and may go on to Valparaiso. The Cyane comes in from Realejo to be relieved. Cunningham calls from the Lancaster."
+}

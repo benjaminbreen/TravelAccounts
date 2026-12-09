@@ -1,0 +1,43 @@
+[
+  {
+    "first": "I",
+    "second": "S",
+    "correct": "S",
+    "verdict": "second",
+    "note": "the writer's capital S, as in 'to the S' below"
+  },
+  {
+    "first": "kns",
+    "second": "knots",
+    "correct": "knots",
+    "verdict": "second",
+    "note": "written out in full"
+  },
+  {
+    "first": "kns",
+    "second": "kts",
+    "correct": "kts",
+    "verdict": "second"
+  },
+  {
+    "first": "Engin",
+    "second": "Engineer",
+    "correct": "Enginr",
+    "verdict": "neither",
+    "note": "abbreviated Enginr; transcribed Engin[ee]r"
+  },
+  {
+    "first": "nonsensical",
+    "second": "monsensical",
+    "correct": "nonsensical",
+    "verdict": "first",
+    "note": "initial n with the writer's entry stroke, as in 'number' and 'Nothing'"
+  },
+  {
+    "first": "I",
+    "second": "F",
+    "correct": "F",
+    "verdict": "second",
+    "note": "capital F with crossbar"
+  }
+]

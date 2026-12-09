@@ -1,0 +1,30 @@
+[
+  {
+    "first": "stormy",
+    "second": "storming",
+    "correct": "stormy",
+    "verdict": "first",
+    "note": ""
+  },
+  {
+    "first": "squals",
+    "second": "squalls",
+    "correct": "squals",
+    "verdict": "first",
+    "note": "writer's spelling"
+  },
+  {
+    "first": "guese",
+    "second": "geese",
+    "correct": "guese",
+    "verdict": "first",
+    "note": "writer's spelling"
+  },
+  {
+    "first": "Harbour of Mercy",
+    "second": "A wind",
+    "correct": "Mercy",
+    "verdict": "neither",
+    "note": "'Port. Mercy': 'Mercy' written heavily over earlier letters (an 'A' and probably 'wind' beneath); 'Harbour of Mercy' is the place heading above, not on this line"
+  }
+]

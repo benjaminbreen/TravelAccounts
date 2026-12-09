@@ -1,0 +1,33 @@
+{
+  "leaf": 99,
+  "kind": "journal",
+  "running_head": "Callao.",
+  "entries": [
+    {
+      "continued": true,
+      "place_ms": "Callao.",
+      "margin": "Oct",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null,
+      "date_ms": "Oct",
+      "date_iso": null,
+      "text": "the little groups around the deck\nverify it. as they stand with gaping mouths\nand open ears listening to the disgusting\ndetails as they are read by some worthy\ntar who has received a little eddication\nand elected orator by common consent.\nThe order was passed by the 1st Lieut.\nthat we shall sail for Pannama on Sat\nmorning 6th if the engines are ready. so we\nshall have to make our adieus to the fair\nsenoritas and seens of Lima and prepare\nto do pennance at some Bolany Bay port\non the Mexican Coast."
+    },
+    {
+      "continued": false,
+      "place_ms": "Callao.",
+      "margin": "",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null,
+      "date_ms": "Thurs 4th.",
+      "date_iso": "1860-10-04",
+      "text": "Our repairs are rapidly progressing\nand we shall probably be ready for sea\nin two or three days. The best brisk\nis that we are going to Guayaquil first\nand afterwards proceed to Pannama.\nThe Lancaster sails on Mond for\nPannama direct. and the Wyoming\nwill remain untill the pleasure of\nthe American minister is known. when\nshe will make a short cruise somewhere\nfor variety sake if nothing else. A\nnumber of merchant vessels arrived to\nday. some of them are very fine clipper\nships. This evening a French frigate was\nseen in the offing. and the bunting was\nkept flying after sunset. The Mutinee\nsailed this afternoon for Pannama\nvia the intermediate ports. She is a very\npretty ship and sails and steams very\nwell. I visited her Engineers while in\nValparaiso. but I have not had an opportunity"
+    }
+  ],
+  "uncertain": "'Guayaquil' spelling uncertain (looks like Guayoquil); read as 'Guayaquil'. 'The best brisk' (best/last?) uncertain: 'The bast brisk' on the page, read 'best brisk'[?]. 'senoritas' has a tilde-like mark not clearly over n. 'seens' as written. 'Mond' abbreviation left unexpanded. Pencil page number [93]/[94] not visible on this leaf.",
+  "summary": "At Callao; sailing order for Panama on Saturday 6th; on 4 Oct repairs progress, the Lancaster to sail Monday, the Mutinee sails for Panama, a French frigate is seen offshore."
+}

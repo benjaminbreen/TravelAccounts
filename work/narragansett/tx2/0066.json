@@ -1,0 +1,33 @@
+{
+ "leaf": 66,
+ "kind": "journal",
+ "running_head": "Pacific Ocean.",
+ "entries": [
+  {
+   "continued": false,
+   "date_ms": "Fri ~~4th~~ 3d",
+   "date_iso": "1860-08-03",
+   "place_ms": "Pacific Ocean.",
+   "margin": "Aug.",
+   "text": "Started the fires last evening.\nas the wind died away to a calm. and\nthe Capt[ain] was anxious to get in. The\nengines made a good log. so far as _no_ of\nturns. but the ship logged but 8 knots at\n60 and 65 turns. We made land about\nnoon as it was so foggy that we could\nsee more than a few ships length ahead.\nthe steam whistle was used for the first\ntime since we left. and made a most villanous[?]\nnoise. All at once the fog _lifted_ and we could\nsee the breakers very distinctly. We ran in\nall day. but the fog came on again and we\nhad to stand off again to the great disappoint-\nment of all hands and detriment of hungry\nstomachs. However if we have good success we\nshall get in tomorrow. and have a fresh bite[?]\nand hear any quantity of news.\nThe masters' mates broke all the tumblers\nin their mess this morning out of spite to each\nother. a most singular mode of gratifying\nspite and malice. Boys will be boys however.\nand these youngsters are no exception to the\ngeneral rule.\nLat. 33° 32' S\nLong. 72° 11' W.",
+   "lat_ms": "Lat. 33° 32' S",
+   "lon_ms": "Long. 72° 11' W.",
+   "lat": -33.5333,
+   "lon": -72.1833
+  },
+  {
+   "continued": false,
+   "date_ms": "Sat ~~4th~~ 4th",
+   "date_iso": "1860-08-04",
+   "place_ms": "Pacific Ocean.",
+   "margin": "",
+   "text": "We stood off and on all\nnight acting the sentry over Valparaiso.\nbut we might have stood on much longer\nthan we did and not have had so far\nto run in the morning. We had a ~~[illegible]~~ good\nbreeze however and a plenty of steam,\nand soon rounded the point which makes\nthe harbor. and came to an anchor about\n9 o'clock. Our entrance into the port did",
+   "lat_ms": "",
+   "lon_ms": "",
+   "lat": null,
+   "lon": null
+  }
+ ],
+ "uncertain": "Page number [61] top right (archive). Day numbers: 'Fri' has a struck figure before '3d' (looks like 4th); 'Sat' has a figure written over (4th over an earlier figure); read as 4th. 'villanous' ends in a flourish. 'bite[?]' could be 'lite'. 'ran' (We ran in all day) as written. Last entry breaks off mid-sentence and continues on the next leaf. 'ship's length' written 'ships length'.",
+ "summary": "Fog off Valparaiso on 3 August; the ship makes land at noon, the steam whistle is used for the first time, and she stands off for the night. The masters' mates break their mess tumblers. On the 4th she rounds the point and anchors about 9 o'clock."
+}

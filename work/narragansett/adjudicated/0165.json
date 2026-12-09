@@ -1,0 +1,35 @@
+[
+ {
+  "first": "Baltic",
+  "second": "Baltie",
+  "correct": "Baltic",
+  "verdict": "first",
+  "note": "writer's c resembles e"
+ },
+ {
+  "first": "government",
+  "second": "goverment",
+  "correct": "goverment",
+  "verdict": "second",
+  "note": "writer's spelling"
+ },
+ {
+  "first": "Jeff",
+  "second": "Jef",
+  "correct": "Jef",
+  "verdict": "second"
+ },
+ {
+  "first": "receive",
+  "second": "recieve",
+  "correct": "recieve",
+  "verdict": "second"
+ },
+ {
+  "first": "respondents",
+  "second": "spondants",
+  "correct": "spondants",
+  "verdict": "second",
+  "note": "cor- / spondants across the line break"
+ }
+]

@@ -1,0 +1,16 @@
+[
+  {
+    "first": "",
+    "second": "Nov Thurs 8 th",
+    "correct": "Nov Thurs 8th",
+    "verdict": "equivalent",
+    "note": "margin date; first reading has it in date_ms"
+  },
+  {
+    "first": "",
+    "second": "Fri 9 th",
+    "correct": "Fri 9th",
+    "verdict": "second",
+    "note": "margin date; first reading's date_ms had Sept[?] 9th, corrected to Fri 9th"
+  }
+]

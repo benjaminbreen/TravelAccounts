@@ -1,0 +1,45 @@
+{
+ "leaf": 73,
+ "kind": "journal",
+ "running_head": "Pacific Ocean.",
+ "entries": [
+  {
+   "continued": false,
+   "date_ms": "Sund 25th,",
+   "date_iso": "1860-08-25",
+   "place_ms": "Pacific Ocean.",
+   "margin": "Aug -",
+   "text": "The same lighty breeze\nall day, sea so smooth that there is no\nperceptable motion, There seems to be\na general apathy and indifference ~~both~~\nfore and aft, to anything about the ship,\nor her future destination. The pleasant\nweather fresh provisions and liberty at\nValparaiso has ~~probly~~ probably effected\nthis change, but whatever has been\nthe cause, it is a much more agreable\nstate of affairs than existed on the passage\nout, and more especially while off the Horn.\nI hope there will be a better state of\nfeeling than has prevailed, for there has\nbeen ill feeling enough to set up half\na dozen Candle families.\nLat.\nLong.",
+   "lat_ms": "Lat.",
+   "lon_ms": "Long.",
+   "lat": null,
+   "lon": null
+  },
+  {
+   "continued": false,
+   "date_ms": "Mond 26th,",
+   "date_iso": "1860-08-26",
+   "place_ms": "Pacific Ocean.",
+   "margin": "",
+   "text": "Lat. 18° 47' S\nLong, 75° 52' W",
+   "lat_ms": "Lat. 18° 47' S",
+   "lon_ms": "Long, 75° 52' W",
+   "lat": -18.7833,
+   "lon": -75.8667
+  },
+  {
+   "continued": false,
+   "date_ms": "Tues. 27th,",
+   "date_iso": "1860-08-27",
+   "place_ms": "Pacific Ocean.",
+   "margin": "",
+   "text": "One of the most beautiful\ndays we have had since we left V.\nLand has been in sight all day,\nand the old covey has been in complete\nstate of wretchedness in consequence.\nThis evening sail has been for fear we\nmight sail too fast and make the\nland before daybreak, which might be\nmost disastrous to this little floating\ncommunity, especially as the harbour is\nopen and perfectly safe to enter, and",
+   "lat_ms": "",
+   "lon_ms": "",
+   "lat": null,
+   "lon": null
+  }
+ ],
+ "uncertain": "Dates as written: Sunday is numbered 25th, the same number as the Saturday on the previous leaf; date_iso follows the numerals. Mond 26th has only lat and long (Sunday's Lat. and Long. left blank). Tues 27th entry runs on to the next leaf. 'left V.' read as written, V presumably Valparaiso. 'sail has been for fear' as written; 'sail' may be 'sail kept short' omitted, not filled in. 'The' of Sunday opens with a small superscript n-like mark above T.",
+ "summary": "Pacific Ocean, 25-27 August. Smooth sea and light breeze; the writer notes apathy and ill feeling aboard compared with the passage out. Land is in sight on the 27th and the ship shortens sail for fear of making the land before daybreak."
+}

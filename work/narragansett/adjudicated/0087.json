@@ -1,0 +1,44 @@
+[
+ {
+  "first": "",
+  "second": "Taurus",
+  "correct": "Taurus",
+  "verdict": "second",
+  "note": "written at the right edge with a heavy T; not struck out"
+ },
+ {
+  "first": "success",
+  "second": "succes",
+  "correct": "succes",
+  "verdict": "second",
+  "note": "first occurrence, 'no better succes;'"
+ },
+ {
+  "first": "skillfully",
+  "second": "skillfuly",
+  "correct": "skillfuly",
+  "verdict": "second",
+  "note": ""
+ },
+ {
+  "first": "plush",
+  "second": "pluck",
+  "correct": "pluch",
+  "verdict": "neither",
+  "note": "written 'pluch'"
+ },
+ {
+  "first": "until",
+  "second": "untill",
+  "correct": "untill",
+  "verdict": "second",
+  "note": ""
+ },
+ {
+  "first": "minutes",
+  "second": "minuts",
+  "correct": "minuts",
+  "verdict": "second",
+  "note": ""
+ }
+]

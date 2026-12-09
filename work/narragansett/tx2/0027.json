@@ -1,0 +1,33 @@
+{
+ "leaf": 27,
+ "kind": "journal",
+ "running_head": "Atlantic Ocean",
+ "entries": [
+  {
+   "continued": true,
+   "date_ms": "May- Mond 21st",
+   "date_iso": "1860-05-21",
+   "place_ms": "",
+   "margin": "",
+   "text": "started up and brandishing their\ncutlasses attacked the imaginary enemy, snapping\ntheir pistols in the mean time. while the pikemen\nmade teriffic thrusts with the long pikes over\ntheir heads. and the marines. firing rapidly or\nsnapping their locks in imitation. After this\nsham fight had been carried on to the entire\nsatisfaction of the Capt. they were recalled to\ntheir quarters again. and the alarm of fire\nwas given by striking the ships bell very rapidly.\nThe hose was rapidly coupled and led to the\nplace designated. and the hand force pump\nput in operation. and worked to the satisfaction\nof _all concerned_; then the order was given to\nrun ~~out~~[?] the guns and secure, and then piped\nbelow. Two barks an (English and French)\nwere but a short distance from our ship\nduring the performance, and probably witnessd\nthem. The English Capt was onboard of the\nFrenchman. and remained untill dark when\nhe returned to his own ship. They were both\nsteering the same course as our ship. but as\nthe wind was light and spread more canvass\nthey outsailed us. Our Brazilian friend was\nin sight _astern_. so we had some satisfaction\nin beating him.\nLat 17° 50' S\nLong 36° 02' W",
+   "lat_ms": "Lat 17° 50' S",
+   "lon_ms": "Long 36° 02' W",
+   "lat": -17.833,
+   "lon": -36.033
+  },
+  {
+   "continued": false,
+   "date_ms": "Tues 22d",
+   "date_iso": "1860-05-22",
+   "place_ms": "",
+   "margin": "",
+   "text": "Nothing of any importance today.\nthe names of the bargues we saw yesterday\nwas the        of London, and French bargue\nLat, 19° 00' S\nLong, 36° 37 W",
+   "lat_ms": "Lat, 19° 00' S",
+   "lon_ms": "Long, 36° 37 W",
+   "lat": -19.0,
+   "lon": -36.617
+  }
+ ],
+ "uncertain": "'run out the guns': 'out' appears written over an earlier word; reading doubtful. Word before 'of London' left blank by the writer (gap in line), spaces kept. 'Two barks an (English and French)' 'an' as written. 'witnessd' as written (final e missing). Last word of 22d line 'bargue' runs to the edge; read 'bargue'. Long 36° 37 W has no minute mark.",
+ "summary": "Atlantic Ocean, 21-22 May 1860: the quarters drill continues with a mock boarding fight and fire alarm; an English and a French bark outsail the ship while the Brazilian brig is astern. On the 22nd nothing of importance; the names of the barks left blank. Lat 17 50 S and 19 00 S."
+}

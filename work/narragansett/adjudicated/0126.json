@@ -1,0 +1,30 @@
+[
+ {
+  "first": "schools",
+  "second": "shools",
+  "correct": "shools",
+  "verdict": "second",
+  "note": "Writer's spelling."
+ },
+ {
+  "first": "",
+  "second": "Lat 8 16 S Long 79 55 W",
+  "correct": "Lat 8° 16' S Long 79° 55' W",
+  "verdict": "second",
+  "note": "Written at the end of the entry's last line; omitted from the first reading's text."
+ },
+ {
+  "first": "drizzly",
+  "second": "drizzily",
+  "correct": "drizzily",
+  "verdict": "second",
+  "note": "Writer's spelling."
+ },
+ {
+  "first": "Callao",
+  "second": "Lat 10 09 S Long 78 46 W",
+  "correct": "Lat. 10° 09 S Long. 78 46 W Callao",
+  "verdict": "neither",
+  "note": "The page has both: the Lat/Long lines (left out of the first reading's text) and 'Callao' at the head of the 23rd's entry (left out of the second)."
+ }
+]

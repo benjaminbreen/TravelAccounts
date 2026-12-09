@@ -1,0 +1,53 @@
+{
+  "leaf": 48,
+  "kind": "journal",
+  "running_head": "Atlantic Ocean.",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "July —",
+      "date_iso": null,
+      "place_ms": "Atlantic Ocean.",
+      "text": "slowly as the Capt was afraid we should\nmake a lee shore on the Falkland Islands.\nWe did not make much progress against\nthe heavy sea. but this morning when the\nwind lulled a little they were let out- to be\nturns when the forward link motion broke\ndown. and completely disabled the Engines.\nThe fires were banked. and all hands were\nturned too to repair the damage.\nLat. 50° 11' S\nLong. 64° 48' W",
+      "lat_ms": "Lat. 50° 11' S",
+      "lon_ms": "Long. 64° 48' W",
+      "lat": -50.18,
+      "lon": -64.8
+    },
+    {
+      "continued": false,
+      "date_ms": "Tues 10th,",
+      "date_iso": "1860-07-10",
+      "place_ms": "Atlantic Ocean.",
+      "text": "All hands at work repairing break.\nWind blowing strong from S and W, and a\nvery heavy sea running. which caused the ship\nto roll very much. and retarded the work.\nin a great measure. as the men had to stop\nand hold on to keep themselves on their feet\nLat 49° 19' S\nLong 65° 53' W",
+      "lat_ms": "Lat 49° 19' S",
+      "lon_ms": "Long 65° 53' W",
+      "lat": -49.32,
+      "lon": -65.88
+    },
+    {
+      "continued": false,
+      "date_ms": "Wednes 11th,",
+      "date_iso": "1860-07-11",
+      "place_ms": "Atlantic Ocean.",
+      "text": "Finished the repairs yesterday afternoon\nand started fires last night. wind blowing\nstrong from S. steering S S W. Engines making\nabout 40 turns ship making 2 and 3 knots.\nThe wind lulled this forenoon. and we have\nbeen making 4 or 5 knots. The Engines are\nnot doing their best. as the link motion is\nrather shaky. and the Capt does not want\nto drive it too hard. The weather is very\nfine but quite cool. although no ice yet.\nLat. 49° 38' S\nLong. 66° 18' W",
+      "lat_ms": "Lat. 49° 38' S",
+      "lon_ms": "Long. 66° 18' W",
+      "lat": -49.63,
+      "lon": -66.3
+    },
+    {
+      "continued": false,
+      "date_ms": "Thurs 12th,",
+      "date_iso": "1860-07-12",
+      "place_ms": "Atlantic Ocean.",
+      "text": "Steaming all day. and making very\ngood time. 6 to 7 knots. and this evening about\n8 and 9. The wind was right ahead this",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "Page number [43] top right. First entry opens 'July —' with no day number; text begins mid-sentence 'slowly'. 'to be turns' is as read (possibly 'to be turns'). 'ice' in 'no ice yet' doubtful; 'repairs' 'ships' small readings. Thurs entry continues on next leaf. Some words in the cursive (e.g. 'Finished', 'are') were hard.",
+  "summary": "Atlantic, off the Falkland Islands. The forward link motion of the engines breaks down and is repaired by 11 July; steaming resumes at 6 to 7 knots by 12 July."
+}

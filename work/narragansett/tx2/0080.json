@@ -1,0 +1,33 @@
+{
+ "leaf": 80,
+ "kind": "journal",
+ "running_head": "Callao.",
+ "entries": [
+  {
+   "continued": true,
+   "date_ms": "",
+   "date_iso": "1860-09-04",
+   "place_ms": "Callao.",
+   "margin": "Sept -",
+   "text": ", see the ruins of old Callao. which are\nfast being filled up and obliterated.\nSome bones of the garrison who perished here when\nthe castle was besieged by Bolivar. are\nscattered around and in the arches of the\nruins. whitened and bleached by the long\nexposure to the weather. The bigoted and\nnarrow religious prejudices of the people\nprevent any one from digging among the\nruins for the treasure which lies buried.\nbeneath. and there it will remain untill\nsome radical change is made in the country\nSome papers of late dates interested\nme at Crosby & Co's who were very kind\nand obliging in their civilities.\nA very exciting scene was witnessed\nby the ships company this morning. a large\nwhale was attacked by two large thrashers\nwhich fastened themselves to his body. and\nwhen he came to the surface of the water\nthey lashed his body with the most terrific\nblows. They finally all disappeared, leaving\nus in doubt as to the result of the struggl[clipped]\nThe thrashers are generally victorious, and\nkill the whale. eating only his tongue.\nand leaving his huge carcass to drift about\nthe ocean a prey to the numerous birds of\nprey. or perhaps some fortunate whaler may\npick it up. and make a better prize.",
+   "lat_ms": "",
+   "lon_ms": "",
+   "lat": null,
+   "lon": null
+  },
+  {
+   "continued": false,
+   "date_ms": "Wednes 5th,",
+   "date_iso": "1860-09-05",
+   "place_ms": "Callao.",
+   "margin": "",
+   "text": "The Lancaster arrived this\nmorning to the great satisfaction of\nall hands, but to the general disappointmen[clipped]\nof all hands, brought no letter bag, but\nconsidering the facts in their proper light",
+   "lat_ms": "",
+   "lon_ms": "",
+   "lat": null,
+   "lon": null
+  }
+ ],
+ "uncertain": "Page number [75] top right. The first line begins with a comma after 'Sept -', continuing the sentence 'I went down on the point to' from the previous leaf. Right-edge words clipped: 'struggl', 'disappointmen' (read as disappointment), 'country' lacks end punctuation. 'ocean' spelled with a looped first letter, read as ocean. 'better' written as 'bottler'-like, read as better. 'Wednes 5th' follows the whale passage on the same page. Entry continues next leaf.",
+ "summary": "Callao, 4-5 September. The writer visits the ruins of old Callao, notes bones of the garrison besieged by Bolivar, and visits Crosby & Co's for papers. A large whale is attacked by two thrashers. On Wednesday 5th the Lancaster arrives but brings no letter bag."
+}

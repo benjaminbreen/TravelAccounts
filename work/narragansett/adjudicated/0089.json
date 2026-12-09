@@ -1,0 +1,30 @@
+[
+ {
+  "first": "signally",
+  "second": "ignobly",
+  "correct": "ignobly",
+  "verdict": "second",
+  "note": ""
+ },
+ {
+  "first": "bull",
+  "second": "belt",
+  "correct": "belt",
+  "verdict": "second",
+  "note": ""
+ },
+ {
+  "first": "gratified",
+  "second": "gratifies",
+  "correct": "",
+  "verdict": "unreadable",
+  "note": "final letter covered by an ink blot; d or s"
+ },
+ {
+  "first": "securely",
+  "second": "securly",
+  "correct": "securly",
+  "verdict": "second",
+  "note": ""
+ }
+]

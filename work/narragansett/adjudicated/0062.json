@@ -1,0 +1,44 @@
+[
+  {
+    "first": "Antartic",
+    "second": "Antarctic",
+    "correct": "Antartic",
+    "verdict": "first",
+    "note": "writer's spelling"
+  },
+  {
+    "first": "this",
+    "second": "his",
+    "correct": "his",
+    "verdict": "second",
+    "note": ""
+  },
+  {
+    "first": "clock",
+    "second": "clk",
+    "correct": "clk",
+    "verdict": "second",
+    "note": "written 7 o'clk."
+  },
+  {
+    "first": "53",
+    "second": "55",
+    "correct": "53",
+    "verdict": "first",
+    "note": ""
+  },
+  {
+    "first": "northard",
+    "second": "northward",
+    "correct": "northard",
+    "verdict": "first",
+    "note": "writer's spelling"
+  },
+  {
+    "first": "[illegible]",
+    "second": "",
+    "correct": "",
+    "verdict": "second",
+    "note": "not in compare.json (bracketed); the writer left a blank before 'days', nothing is written there"
+  }
+]

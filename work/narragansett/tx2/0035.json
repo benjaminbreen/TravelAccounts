@@ -1,0 +1,33 @@
+{
+ "leaf": 35,
+ "kind": "journal",
+ "running_head": "St Catherina.",
+ "entries": [
+  {
+   "continued": true,
+   "date_ms": "June,",
+   "date_iso": "1860-06-07",
+   "place_ms": "",
+   "margin": "",
+   "text": "that belong to Goverment. the aggregate\namounting to some 3000 tons. The men engaged\nto fill the lighter. were waiting around. indifferent\nwhether she came or not. as their pay was going\non the same. $1,50 per day. which seems a large\nsum for this country. where one would genally suppo[?]\nlabor to be very cheap; no one could begrudge\nthem the sum. for they are miserably poor here\nand require everything they can get to keep body\nand soul together",
+   "lat_ms": "",
+   "lon_ms": "",
+   "lat": null,
+   "lon": null
+  },
+  {
+   "continued": false,
+   "date_ms": "Fri 15th",
+   "date_iso": "1860-06-15",
+   "place_ms": "",
+   "margin": "",
+   "text": "Finished \"coaling ship\" yesterday.\nand the order was given to light the fires\nif the wind was fair in the morning. but old\nBoreas was in one of his contrary moods. and\nfavored us with a southerly wind which was\ndirectly ahead after we get outside. and\nit is not advisable to waste fuel steaming\nagainst a strong wind and sea. we shall\nprobably wait untill a fair wind. Perhaps\nthe old superstition that some men have of\nsailing on Friday. may have something to do\nwith the delay. for the feeling among seamen\nof all grades is much stronger than a lands-\nman would credit without some proof. Our\nCarpenter mentioned a fact to me that would\nseem to disprove the common assertion of it\nbeing an unlucky day; the greater part of\nthe time the ship he was in sailed from port\non Friday: whether by accident or design I do\nnot know. but no reverses occurred to them\nin con^se^quence[?].\nI have had several rambles around\nthe country but not to any distance. and",
+   "lat_ms": "",
+   "lon_ms": "",
+   "lat": null,
+   "lon": null
+  }
+ ],
+ "uncertain": "The June, in the left margin at the top is the month heading; the first entry continues the entry of Thurs 7th (the coal heaps, 'heaps of coal / that belong to Goverment') with no day written, so date_iso is inferred and the entry may cover later days. 'suppo[?]' the word at the right edge ends in a trailing stroke, read as 'suppose' but not certain. '$1,50' has a small raised mark after the 50, read as written. 'which was' has a smudged word before 'was'; reading uncertain. 'con^se^quence[?]': two letters written above the word. Quotation marks around 'coaling ship' as written. The last entry ends mid-sentence ('and'). 'Goverment' as written.",
+ "summary": "St Catherina, June 1860: the end of the 7th: coal heaps belonging to Government (about 3000 tons), the men paid $1,50 a day. Fri 15th: coaling finished, wind southerly and foul so sailing delayed; remarks on the Friday sailing superstition and the writer's rambles around the country."
+}

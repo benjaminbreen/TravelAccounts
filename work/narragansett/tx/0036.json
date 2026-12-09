@@ -1,0 +1,20 @@
+{
+  "leaf": 36,
+  "kind": "journal",
+  "running_head": "St Catherina.",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "June,",
+      "date_iso": null,
+      "place_ms": "St Catherina",
+      "text": "June, the first impression I first formed of\nthe people remains unchanged. their poverty\ncould hardly be greater, but they appear to\nenjoy themselves in their humble way. and have\na very correct appreciation of the value of money\nif their desire to acquire it may be considered\nany illustration. The presence of the\nBrazilian squadron here is the chief cause of\nthe high prices asked for produce. Fowls\n$6.00 per dozen. eggs .20 and other things in\nproportion. The Consul sent a messenger into\nthe country and obtained some fowls for 3.00. and\neggs for .16. these were for the ward room\nhowever and the other messes in the ship\nhave got to trust to their wits and luck\nto obtain any. The course of the Grand\nViszier[?] in regard to \"bum-boats\" which come\noff to the ship with fruit &c to sell. has\nbeen most contemptable, and entirely unworthy\nof an officer in his position. All the boats\nare reported to the officer of the deck by\nthe corporal of the guard, and then the\nmaster-at-arms is ordered to search the\nboats to see if any liquor is aboard. If\nthere are any eggs, which is often the case\nthe Grand Viszier[?] is immediately sent for and if\nthe price suits him he sends for the ward\nroom steward and takes the whole. if the\nunfortunate Dago asks too much, he is\nordered away instanter, and no one else\nallowed to buy anything at any price.\nNoble conduct for an American Naval\nofficer. Little minds always seek that which\nis best adapted them and the aforesaid person",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "Year not on the page, so date_iso is null. Month read from the margin as 'June,'; no day written. 'Viszier' (lines 17 and 26): the letter before z is doubtful. 'unworthy' and 'contemptable' read with some doubt. Line 34 reads 'adapted them' as written (no 'to'). Pencil foliation [31] top right and a pen '6' top left are not transcribed. Entry runs on to leaf 0037.",
+  "summary": "At St Catherina in June the writer finds the people poor but cheerful. The Brazilian squadron keeps produce prices high. He complains that the Grand Viszier takes the eggs and fowls brought off by bum-boats, and that the boats are searched for liquor."
+}

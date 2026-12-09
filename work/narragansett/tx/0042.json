@@ -1,0 +1,31 @@
+{
+  "leaf": 42,
+  "kind": "journal",
+  "running_head": "Atlantic Ocean.",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "June,",
+      "date_iso": null,
+      "place_ms": "Atlantic Ocean",
+      "text": "hauled on the port quarter and blew\nquite a fresh breeze, but wind or no\nwind when the screw starts it has got\nto work a stated time before it comes\nup again. The condenser works all\nright again to the great satisfaction\nof all concerned. The difficulty appeared\nto be in the outboard discharge of the\nfresh water hot-well, which took in salt\nwater when the ship rolled; after the\nvalve was overhauled and repacked, the\ncondenser gave no trouble whatever.\nLat. 33° 28' S\nLong. 47° 37' W",
+      "lat_ms": "Lat. 33° 28' S",
+      "lon_ms": "Long. 47° 37' W",
+      "lat": -33.4667,
+      "lon": -47.6167
+    },
+    {
+      "continued": false,
+      "date_ms": "Mond 25th,",
+      "date_iso": "1860-06-25",
+      "place_ms": "Atlantic Ocean",
+      "text": "Fine breeze last night\nand the greater part of the day,\nbut it has been rather baffling. We\nkept our course however. An experiment\nwas tried with the screw this morning\nto satisfy the Capt. The engines were\nstopped and the blades of the screw placed\nupright to see how much it would retard\nthe spied of the ship under sail. A few\nminutes trial sufficed him, and we went\nahead again. What the result was I\nhave not learned. The wind hauling\nahead all sail was taken in and we\nwent on under steam; engine making about\n50 turns. ship making about 6 knots.\nWind abeam with all sail set, strong breeze\nscrew making 50 turns, \"8-6\" knots. A\nFrenck barque and another ship passed us this\nafternoon\nLat. 35° 00' S\nLong. 50° 00' W",
+      "lat_ms": "Lat. 35° 00' S",
+      "lon_ms": "Long. 50° 00' W",
+      "lat": -35.0,
+      "lon": -50.0
+    }
+  ],
+  "uncertain": "Pencil foliation [37] top right is not transcribed. The first entry continues from leaf 0041 (Sunday 24 June). 'spied' (speed) and 'Frenck' (French) are copied as written. The quotation marks around '8-6' are the writer's own. The Lat and Long lines after 'afternoon' are read as belonging to Monday 25 June. The 'Mond 25th' entry ends at the foot of the leaf, so it may carry on to leaf 0043.",
+  "summary": "Continuing from Sunday: the wind hauls to the port quarter, the screw is started, and the condenser, after a valve is repacked, works again. Position lat 33 28 S, long 47 37 W. On Monday 25 June the wind is light and baffling. The captain tests the screw by stopping the engine with the blades upright, then all sail is taken in and the ship steams at about 6 knots. A French barque and another ship pass the ship that afternoon. Position lat 35 S, long 50 W."
+}

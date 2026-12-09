@@ -1,0 +1,42 @@
+{
+  "leaf": 10,
+  "kind": "journal",
+  "running_head": "Atlantic Ocean",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "Mond 9",
+      "date_iso": "1860-04-09",
+      "place_ms": "",
+      "text": "Weather very fine with light, with some swell ship rolling heavily. At 11 30 A M shook reefs out of topsails and set topgallant sails which eased the ship very much. A large ship showing English Colors passed us some 3 miles to windard steering to the Northerd starboard tacks aboard. Saw a sail right astern but soon sunk her. At 5 P M wore ship wind light from E. Nothing of any importance occurred today; some of the hands working on the engines and boilers.",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Sund 8th",
+      "date_iso": "1860-04-08",
+      "place_ms": "",
+      "text": "Lat 33° 40' N    Lat 32° 1' N\nLong 58° 51' W    Long [blank]",
+      "lat_ms": "Lat 33° 40' N",
+      "lon_ms": "Long 58° 51' W",
+      "lat": 33.67,
+      "lon": -58.85
+    },
+    {
+      "continued": false,
+      "date_ms": "Tues 10th",
+      "date_iso": "1860-04-10",
+      "place_ms": "",
+      "text": "Started fires this morning and started the Engines about noon. wind very light from the South. saw a sail on the Starboard quarter, and another astern; we soon left them after we commenced steaming.\nA finback whale and a blackfish sported around the ship this morning, and a albicore was seen once or twice.\nWe have had a very good opportunity to try our steaming powers today as the sea has been very smooth and very little wind, but the log shows no improvement in speed, and she rolls like a log while under steam. 8½ knots. 60 turns of the Screw is the best time we have made the greater part we have been running 7, 7, 5 &c Engine making from 48 to 50 turns. The Cap[tain] has restricted the amount of coal to 40 buckets a watch which of course cuts down the steam.\nFools and nincompoops are not all dead yet and some of them go to sea.",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "Pencil page number '[5]' at top right; 'April' written in the top left as the month. The 'Sund 8th' lat/long block is written after the Mond 9 entry, so the order on the page is kept; the entry carries its own date. Two columns of lat appear on the 8th: 'Lat 33° 40' N, Long 58° 51' W' (left) and 'Lat 32° 1' N, Long' (right, longitude missing). The left pair is taken as the entry's position; the right one is not converted. '7, 7, 5 &c Engine' is unclear, possibly revolutions or speeds. 'albicore' and 'finback' as written. The Tues 10th entry ends at the foot of the page, with no continuation seen on this leaf.",
+  "summary": "Atlantic Ocean, April 1860. On Monday 9 April the ship sets topgallant sails, a large English ship passes to windward, and some hands work on the engines. A position is given for Sunday 8 April (Lat 33° 40' N, Long 58° 51' W). On Tuesday 10 April the engines are started at noon with light southerly wind, whales and a blackfish are seen, and the writer complains that the ship makes 8½ knots under steam, with the coal allowance cut to 40 buckets a watch by the captain."
+}

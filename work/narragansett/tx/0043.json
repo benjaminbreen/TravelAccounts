@@ -1,0 +1,20 @@
+{
+  "leaf": 43,
+  "kind": "journal",
+  "running_head": "Atlantic Ocean.",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "Fri[?] 29th,",
+      "date_iso": "1860-06-29",
+      "place_ms": "Atlantic Ocean",
+      "text": "A pleasant day with a fine\nbreeze on our port quarter. smooth\nsea. and the ship going along some\n8 knots or more. We made the best\ntime last night of any since we left\nthe states. The average log of the mid-\nwatch was 11/4 knots, and the other watches\nshowed very good time. I am glad to\nsee some disposition manifested by the luffs\nto get along faster than we have done.\nfor our progress thus far is more worthy of\nthe age of Rip Van Winkle than of the\nfast age of 1860. Perhaps the part of\nthe ocean we are in, has more to do with\nthis desire than any ambition of these\ngentlemen. Yesterday we had to contend with\na 2½ knot current caused by the river\nLa Plata. The atmosphere has changed much\nfor a few days past, and overcoats are in\ndemand. The change is very agreeable to me\nas it is quite bracing after the hot weather\nwe have had so long.\nA little affair occurred of rather\na spicy nature today. One of the Asst\nEngineers accosted a Lieut who had the\ndeck and omitted the usual salute. The\nofficer, reminded him of his ommission,\nand some words of a warm nature passed\nbetween them, and it was reported to the\nCapt by the Luff. The offending Engr\nwas sent for by the Capt. and some very\nfatherly advice and admonition administered\nto him; and also a request that he would\nmake some explanation to the aggrieved",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "Pencil foliation top right not transcribed; no page number on this leaf. No month written in the margin. The day is read as 'Apri 29th' in the image, which may be 'Fri' (29 June 1860 was a Friday); the weekday is marked [?] and date_iso is inferred from it. Days 26 to 28 June have no entry here; their position lines appear later, on leaf 0044, as a catch-up. '11/4' and '2½' are copied as written. 'Lieut' and 'Engr' are abbreviations left as written. The entry runs on to leaf 0044.",
+  "summary": "Off the River Plate in late June, the ship makes good time and the writer welcomes cooler weather. A quarrel between an assistant engineer and a lieutenant who had the deck is reported to the captain; the engineer is advised and asked to apologise."
+}

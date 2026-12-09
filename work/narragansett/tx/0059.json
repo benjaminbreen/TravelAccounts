@@ -1,0 +1,31 @@
+{
+  "leaf": 59,
+  "kind": "journal",
+  "running_head": "Straits of Magellan.",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "",
+      "date_iso": "1860-07-19",
+      "place_ms": "",
+      "text": "covered with ice. the first I ever saw\nand they were most beautiful to behold.\nAnchored at 12 M. and expect to go to\nsea once more tomorrow. A boat went ashore\nwith some of the officers on a sort of an\nexploring expedition to sound and visit the\nshore. Some traces of an American man of war\nwere found where they had been surveying, and som\ncuriosities and gealogical[?] specimens brought away.\nTwo ducks were shot of a very singular species.\nThe land about here is very rocky and but\nlittle vegitation exists; a little evergreen and\na few scrub brush comprise the whole.",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Fri[day] 20th",
+      "date_iso": "1860-07-20",
+      "place_ms": "Point Tamar.",
+      "text": "Point Tamar.\nA very stormy windy day. sleet, rain,\nsnow and hail, with wind enough to make a\ndown east lumberman heave too, and some\nto spare. We started again this morning,\nabout 6 o'clock and anchored in a very good\nbay but in very deep water. We did not\nmake much progress against the strong wind\nwhich was right in our teeth. The engines\nworked well and made the screw run right\nmerrily. The mountains near the waters edge\nwhich we passed today are huge masses of\nrock and are dreary and desolate enough.\nThe shore at this end of the straits is\nquite the opposite of the eastern end, where\nthe shores are quite low land. This evening\nwe are being favored with some choice squalls\nof rain and hail accompanied by violent\ngusts of wind which sweep down the mountain.\nWe are well protected from the fury of\nthe elements and can afford to wait for\nbetter weather.",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "Pencil folio not visible on this leaf. The leaf opens with the rest of the 19 July 1860 entry from leaf 0058 ('We passed some large mountains'), so its date is inferred. 'gealogical' is doubtful (marked [?]). 'Point Tamar.' is read from the page as the place for the 20 July entry; the spelling is uncertain. The sentence 'covered with ice' completes the sentence at the foot of leaf 0058. No latitude or longitude is written on this leaf.",
+  "summary": "On 19 July 1860 the ship passes mountains covered with ice and anchors at noon, and a boat party goes ashore to survey. Traces of an American survey are found, and two unusual ducks are shot. On Friday 20 July, at Point Tamar, a storm of sleet, rain and hail blows, and the ship makes little progress against a strong wind. The writer describes the rocky land and waits for better weather."
+}

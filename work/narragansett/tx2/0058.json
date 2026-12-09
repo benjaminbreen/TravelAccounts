@@ -1,0 +1,31 @@
+{
+  "leaf": 58,
+  "kind": "journal",
+  "running_head": "Borja Bay.",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "July 18th.",
+      "date_iso": "1860-07-18",
+      "place_ms": "Borja Bay.",
+      "text": "Off again this morning at 4 A M.\nto the great regret of our savage friends\nwho set up a terrific howling as we left.\nWe steamed with only boiler and did not accomplish[?]\na great deal to day. the tide being against us\nall day. Several canoes were seen in shore. but\nwe so far out that they did not seem to notice\nus. The land ~~has~~ was very high and in some\nplaces the channel quite narrow. The water is\ndeep however. and no rocks and reefs to endanger\nnavigation. We anchored in a snug little bay\nabout 2 P M in very deep water. fifteen fathom\nforward and thirty aft. a very steep descent\nTwo high montains look down upon us. while\nthe smaller ones with which we are surrounded.\ncompletely protect us from any gales or high\nwinds. One of Asst Engineers shot twice at a\nloon. but he sustained the renowened agility of\nhis species and dodged the flash like a flash.\nA great many ducks have been seen. since we\nleft Sandy Point. but we could not stop to\nhunt them.",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Thurs 19th,",
+      "date_iso": "1860-07-19",
+      "place_ms": "Playa Parda",
+      "text": "Playa Parda\nThe one boiler experiment did\nnot please the gallant skipper. so we steamd\nup with two again this morning. and madea\nvery fine run today. Passed a Chilian bargue\nthis forenoon. the [blank] of Valvaraiso[?]. 35 days\nout bound for Sandy Point to relieve the colony.\nno doubt her arrival will be most joyfully\ngreeted by every one. She reported southerly winds\nand very light outside. which is just what\nwe want. Came into the Straits. on Tues. and\nis getting along as well as an old tub could\nbe expected. We passed some large mountains",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "Page number [53] top right. Heading at the top is 'Borja Bay.' (the j has a dot above it, i.e. Borja or Borïa). 'Playa Parda' is a heading above the Thurs 19th line (the second word could be Parda or Pardo). 'accomplish[?]' is cut at the right edge. 'has' before 'was' is partly struck or overwritten. 'montains', 'renowened', 'steamd', 'madea' (run together), 'bargue' as written. There is a blank gap between 'the' and 'of Valvaraiso' where the barque's name would be; the place name reads 'Valvaraiso' with a v. 'fathom' as written. The Thurs entry continues past the foot of the page.",
+  "summary": "18 July: leaves St Nicholas at 4 A M, anchors in Borja Bay at 2 P M; an assistant engineer shoots at a loon. 19 July at Playa Parda: back to two boilers, passes a Chilian barque bound for Sandy Point with relief for the colony."
+}

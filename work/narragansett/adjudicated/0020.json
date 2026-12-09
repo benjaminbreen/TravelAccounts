@@ -1,0 +1,23 @@
+[
+  {
+    "first": "",
+    "second": "{",
+    "correct": "{",
+    "verdict": "equivalent",
+    "note": "brace joining the Lat and Long lines to the marginal 'Thurs 3d'; a layout sign"
+  },
+  {
+    "first": "",
+    "second": "{",
+    "correct": "{",
+    "verdict": "equivalent",
+    "note": "same brace"
+  },
+  {
+    "first": "1/2",
+    "second": "½",
+    "correct": "½",
+    "verdict": "equivalent",
+    "note": "notation of the fraction only"
+  }
+]

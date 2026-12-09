@@ -1,0 +1,29 @@
+[
+ {
+  "first": "23",
+  "second": "25",
+  "correct": "23",
+  "verdict": "first",
+  "note": "Lat 6° 23'."
+ },
+ {
+  "first": "and",
+  "second": "an",
+  "correct": "an",
+  "verdict": "second",
+  "note": "\"passed an spoke\"."
+ },
+ {
+  "first": "an",
+  "second": "?an",
+  "correct": "an",
+  "verdict": "first"
+ },
+ {
+  "first": "last",
+  "second": "bast",
+  "correct": "last",
+  "verdict": "first",
+  "note": "The writer's l closes like b here, as in \"learned\" on the same page."
+ }
+]

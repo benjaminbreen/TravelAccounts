@@ -1,0 +1,15 @@
+[
+ {
+  "first": "feeling",
+  "second": "feelings",
+  "correct": "feelings",
+  "verdict": "second"
+ },
+ {
+  "first": "flute",
+  "second": "ffute",
+  "correct": "flute",
+  "verdict": "first",
+  "note": "The lead-in stroke of the f is not a second f; the l is clear."
+ }
+]

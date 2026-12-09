@@ -1,0 +1,31 @@
+{
+  "leaf": 106,
+  "kind": "journal",
+  "running_head": "Callao.",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "Oct",
+      "date_iso": "1860-10-13",
+      "place_ms": "",
+      "text": "to furnish the black diamonds. so we\nmust submit with the best possible grace.\nLat 4° 30' S\nLong 81° 25' W",
+      "lat_ms": "Lat 4° 30' S",
+      "lon_ms": "Long 81° 25' W",
+      "lat": -4.5,
+      "lon": -81.42
+    },
+    {
+      "continued": false,
+      "date_ms": "Sund[ay] 14",
+      "date_iso": "1860-10-14",
+      "place_ms": "Guayaquill. Ecaudor",
+      "text": "We arrived this evening\nabout 9.30 P.M. and after a most bungaling[?]\nand unseamenlike attempt we moored ship with\ntwo anchors. _hauled_ the fires and _blew out_\nthe boilers. We ought to have been up before\nsunset in the common course of human events\nbut, Aunt Betty conceived a notion last night\nthat we should run ashore before morning, if\nhe did not shorten sail. consequently every thing\nwas furled. and we drifted lazily along under\nbare poles. and had to steam all day to make\nup for it. A more thorough old _granny_ never\nhad command of a vessel, for he has not\nthe least particle of confidence in himself or\nany one else; and if we are ever so unfortunate\nas to get on a lee shore. good bye to the old\n_Narragansett._\nWe had a most beautiful day. but\nvery little wind. and most excessively hot.\nWe ran along in sight of land the greater\npart of the day. and passed close to the\nIsland Santa Clara, a large barren rock. and\na few hours after anchored off the island\nPuna, opposite a small village. hoisted our colors\nand fired a gun for a pilot. The American\nConsul. and the Carpenter went ashore in the\nSpray, and soon returned with that important\npersonage. A middle aged man dressed in a\nscrupulously clean pants and jacket. He informed",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "The first entry completes the Sat[urday] 13 entry from leaf 0105 ('to furnish the black diamonds'); dated 13 October by inference. The latitude is read as 4° 30' S; the first digit is not clear and may be 14. The Sund[ay] 14 entry ends at the foot of the page ('He informed'). 'bungaling[?]' is doubtful. 'Sund[ay] 14' is expanded; the weekday fits 1860. The pencilled page number in the corner reads [101]. Underlining is marked as _x_.",
+  "summary": "At sea and at Guayaquill, 13 and 14 October 1860. The writer grumbles that the ship has to furnish the black diamonds (coal) with good grace, and gives a position. The Narragansett reaches Guayaquill in the evening of the 14th after a clumsy mooring; the sails were furled and the ship drifted, so the engines had to steam all day to make up for it. Off Puna the ship fires a gun for a pilot, and the American consul and the carpenter go ashore to fetch him."
+}

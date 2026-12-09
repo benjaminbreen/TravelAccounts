@@ -1,0 +1,29 @@
+[
+ {
+  "first": "Now I",
+  "second": "Noo to",
+  "correct": "Noo — to",
+  "verdict": "second",
+  "note": "The page reads 'Noo —' (end of 'no' carried over?) followed by 'to'; no 'I'."
+ },
+ {
+  "first": "pleasant",
+  "second": "pleasants",
+  "correct": "pleasant[?]",
+  "verdict": "unreadable",
+  "note": "The word ends in a heavy overwritten t; cannot tell whether an s stands under or after it."
+ },
+ {
+  "first": "tour",
+  "second": "row",
+  "correct": "row",
+  "verdict": "second"
+ },
+ {
+  "first": "Sat 10th",
+  "second": "",
+  "correct": "Sat 10th,",
+  "verdict": "equivalent",
+  "note": "Margin date; the first reader repeated it at the head of the text, the second kept it only in date_ms."
+ }
+]

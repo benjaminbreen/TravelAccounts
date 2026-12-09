@@ -1,0 +1,42 @@
+{
+  "leaf": 73,
+  "kind": "journal",
+  "running_head": "Pacific Ocean.",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "Aug - Sund 25th",
+      "date_iso": "1860-08-26",
+      "place_ms": "",
+      "text": "The same lighty breeze,\nall day. sea so smooth that there is no\nperceptable motion. There seems to be\na general apathy and indifference both\nfore and aft, to anything about the ship.\nor her future destination. The pleasant\nweather fresh provisions and liberty at-\nValparaiso. has ~~pretty~~ probably effected\nthis change. but whatever has been\nthe cause, it is a much more agreable\nstate of affairs than existed on the passage\nout, and more especially while off the Horn.\nI hope there will be a better state of\nfeeling than has prevailed, for there has\nbeen ill feeling enough to set up half\na dozen Caudle families.\nLat.\nLong.",
+      "lat_ms": "Lat.",
+      "lon_ms": "Long.",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Mond 26th",
+      "date_iso": "1860-08-27",
+      "place_ms": "",
+      "text": "Lat. 18° 47' S\nLong. 75° 52' W",
+      "lat_ms": "Lat. 18° 47' S",
+      "lon_ms": "Long. 75° 52' W",
+      "lat": -18.7833,
+      "lon": -75.8667
+    },
+    {
+      "continued": false,
+      "date_ms": "Tues. 27th",
+      "date_iso": "1860-08-28",
+      "place_ms": "",
+      "text": "One of the most beautiful\ndays we have had since we left V.[?]\nLand has been in sight all day,\nand the old covey has been in complete\nstate of wretchedness in consequence.\nThis evening sail has been for fear we\nmight sail too fast and make the\nland before daybreak, which might be\nmost disastrous to this little floating\ncommunity, especially as the harbour is\nopen and perfectly safe to enter. and",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "Running head 'Pacific Ocean.' applies to the whole page. Day numbers clash with the weekdays: the previous leaf (0072) has Sat 25th, so 'Sund 25th' should be Sunday 26 August 1860 and 'Mond 26th' should be 27 August. date_iso follows the weekdays; date_ms is as written. The Sund 25th Lat. and Long. lines have no figures after them, so lat and lon are null. The Mond 26th lat and long are written to the right of that entry and are assigned to it. The Tues 27th entry ends with 'and' at the foot of the page and continues on the next leaf. Doubtful: 'covey' (possibly the 'old cow' of 0072); 'V.' after 'left' is not expanded.",
+  "summary": "Pacific Ocean, 25 to 27 August 1860. Light breeze and a calm sea. The writer notes apathy among the crew and hopes for a better state of feeling. The ship is at 18 47 S, 75 52 W on the 26th. On the 27th land is in sight, and the writer fears making the land before daybreak."
+}

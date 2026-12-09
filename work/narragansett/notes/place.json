@@ -1,0 +1,1758 @@
+[
+ {
+  "id": "acapulco",
+  "type": "place",
+  "name": "Acapulco",
+  "forms": [
+   "Acapulco"
+  ],
+  "modern": "Acapulco, Guerrero, Mexico",
+  "lat": 16.8636,
+  "lon": -99.8825,
+  "approx": false,
+  "note": "Mexican Pacific port. The ship arrived on 24 June 1861 and stayed until August.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Acapulco"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q81398"
+ },
+ {
+  "id": "andes",
+  "type": "place",
+  "name": "Andes",
+  "forms": [
+   "Andes"
+  ],
+  "modern": "Andes, Chile and Argentina",
+  "lat": -32,
+  "lon": -70,
+  "approx": true,
+  "note": "Mountain range seen snow-covered from the hills above Valparaiso.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Andes"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q5456"
+ },
+ {
+  "id": "colon",
+  "type": "place",
+  "name": "Aspinwall",
+  "forms": [
+   "Aspinwall"
+  ],
+  "modern": "Colón, Panama",
+  "lat": 9.3572,
+  "lon": -79.8986,
+  "approx": false,
+  "note": "Atlantic terminus of the Panama railroad, where the steamer Brooklyn lay. Aspinwall was the American name for the town now called Colón.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Colón,_Panama"
+  ],
+  "checked": false,
+  "ref": "wikidata:Q12825018"
+ },
+ {
+  "id": "balle-de-oro-hotel",
+  "type": "place",
+  "name": "Balle de Oro Hotel",
+  "forms": [
+   "Balle de Oro Hotel"
+  ],
+  "modern": "Lima, Peru",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Hotel in Lima where Fitch took a room at Christmas 1860. The first word of the name is doubtful. Not identified.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "bella-vista",
+  "type": "place",
+  "name": "Bella Vista",
+  "forms": [
+   "Bella Vista"
+  ],
+  "modern": "Bellavista, Callao, Peru",
+  "lat": -12.0624,
+  "lon": -77.1286,
+  "approx": true,
+  "note": "Place near Callao where Fitch went to see processions in Holy Week 1861. Probably Bellavista, the district between Callao and Lima.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bellavista_District"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q2456975"
+ },
+ {
+  "id": "borja-bay",
+  "type": "place",
+  "name": "Borja Bay",
+  "forms": [
+   "Borja Bay"
+  ],
+  "modern": "Bahía Borja, Strait of Magellan, Chile",
+  "lat": -53.6,
+  "lon": -72.2,
+  "approx": true,
+  "note": "Anchorage in the Straits of Magellan on 18 July 1860, in very deep water between two high mountains, where the ship lay after leaving the canoe people. Position inferred from the day's run only.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "boston",
+  "type": "place",
+  "name": "Boston",
+  "forms": [
+   "Boston Bay",
+   "Boston"
+  ],
+  "modern": "Boston, Massachusetts",
+  "lat": 42.36,
+  "lon": -71.06,
+  "approx": false,
+  "note": "Port from which the Narragansett sailed on 14 November 1859. Also the home port of the ship Cromwell, which Fitch calls his Boston friend, and where a correspondent lived.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Boston"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q100"
+ },
+ {
+  "id": "bourse",
+  "type": "place",
+  "name": "Bourse",
+  "forms": [
+   "Bourse"
+  ],
+  "modern": "Valparaiso, Chile",
+  "lat": -33.04,
+  "lon": -71.627,
+  "approx": true,
+  "note": "New building at the head of the mole at Valparaiso, used as a reading room and telegraph station.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "brazil",
+  "type": "place",
+  "name": "Brazil",
+  "forms": [
+   "Brazil"
+  ],
+  "modern": "Brazil",
+  "lat": -10,
+  "lon": -52,
+  "approx": true,
+  "note": "Country of Rio and Santa Catarina. The American consul at Santa Catarina described its people and country in terms that matched what Fitch had heard.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Brazil"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q155"
+ },
+ {
+  "id": "cafe-de-bolsa",
+  "type": "place",
+  "name": "Cafe de Bolsa",
+  "forms": [
+   "Bolsa"
+  ],
+  "modern": "Valparaiso, Chile",
+  "lat": -33.04,
+  "lon": -71.62,
+  "approx": true,
+  "note": "Cafe at Valparaiso where Fitch ate a bountiful dinner.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "calcutta",
+  "type": "place",
+  "name": "Calcutta",
+  "forms": [
+   "Calcutta"
+  ],
+  "modern": "Kolkata, India",
+  "lat": 22.5675,
+  "lon": 88.37,
+  "approx": false,
+  "note": "Destination of the ship Cromwell of Boston, met at sea 46 days out.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kolkata"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q1348"
+ },
+ {
+  "id": "california",
+  "type": "place",
+  "name": "California",
+  "forms": [
+   "California"
+  ],
+  "modern": "California, United States",
+  "lat": 37,
+  "lon": -120,
+  "approx": true,
+  "note": "Where passengers were bound by mail steamer and from which a steamer was expected.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/California"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q99"
+ },
+ {
+  "id": "callao",
+  "type": "place",
+  "name": "Callao",
+  "forms": [
+   "Callao"
+  ],
+  "modern": "Callao, Peru",
+  "lat": -12.0522,
+  "lon": -77.1392,
+  "approx": false,
+  "note": "Chief port of Peru and the ship's base for most of 1860-61. The American consul asked the captain to come with speed. The ship anchored there on 28 August 1860 and again from 23 November 1860 to May 1861. Fitch describes old Callao in ruins, dance houses, Carnival, Lent and Holy Week.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Callao"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q105037"
+ },
+ {
+  "id": "canadas",
+  "type": "place",
+  "name": "Canadas",
+  "forms": [
+   "Canadas"
+  ],
+  "modern": "Canada",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Upper and Lower Canada, where Mr Harris had spent time.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "cape-cod",
+  "type": "place",
+  "name": "Cape Cod",
+  "forms": [
+   "Cape Cod"
+  ],
+  "modern": "Cape Cod, Massachusetts",
+  "lat": 41.68,
+  "lon": -70.2,
+  "approx": true,
+  "note": "Fitch compares the Lima railroad to the whortleberry train of the Cape Cod Railroad.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Cape_Cod"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q49152"
+ },
+ {
+  "id": "cape-frio",
+  "type": "place",
+  "name": "Cape Frio",
+  "forms": [
+   "Cape Frio"
+  ],
+  "modern": "Cabo Frio, Rio de Janeiro state, Brazil",
+  "lat": -22.99,
+  "lon": -42.0,
+  "approx": true,
+  "note": "Headland passed about 10 A.M. on 25 May 1860 on the run into Rio.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "cape-horn",
+  "type": "place",
+  "name": "Cape Horn",
+  "forms": [
+   "the Cape",
+   "the Horn"
+  ],
+  "modern": "Cape Horn, Chile",
+  "lat": -55.98,
+  "lon": -67.27,
+  "approx": true,
+  "note": "Southern tip of South America. Fitch speaks of an officer who had been this side of the Cape, of the passage around the Cape, and of the time off the Horn. The ship went by the Straits of Magellan.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Cape_Horn"
+  ],
+  "checked": false,
+  "ref": "wikidata:Q4078"
+ },
+ {
+  "id": "chesapeake-bay",
+  "type": "place",
+  "name": "Chesapeake Bay",
+  "forms": [
+   "Chesapeake Bay"
+  ],
+  "modern": "Chesapeake Bay, Virginia and Maryland",
+  "lat": 37.8,
+  "lon": -76.1,
+  "approx": true,
+  "note": "The ship cruised off and on its mouth in April 1860 to test her steaming.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Chesapeake_Bay"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q216868"
+ },
+ {
+  "id": "chincha-islands",
+  "type": "place",
+  "name": "Chincha Islands",
+  "forms": [
+   "Chincha Islands",
+   "Chincha",
+   "Chinchas"
+  ],
+  "modern": "Chincha Islands, Ica, Peru",
+  "lat": -13.64,
+  "lon": -76.4,
+  "approx": false,
+  "note": "Guano islands off the Peruvian coast, three in number, with a loading village on the north island. The ship called there on the way to Pisco, to try new brasses and for coaling. The Wyoming ran from them in nine hours.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Chincha_Islands"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q1073664"
+ },
+ {
+  "id": "north-chincha-island",
+  "type": "place",
+  "name": "North Island",
+  "forms": [
+   "North Island"
+  ],
+  "modern": "North Chincha Island, Peru",
+  "lat": -13.62,
+  "lon": -76.4,
+  "approx": true,
+  "note": "North island of the Chinchas, with the village, pier and railway built to load guano. Its guano was greatly reduced.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Chincha_Islands"
+  ],
+  "checked": false
+ },
+ {
+  "id": "middle-chincha-island",
+  "type": "place",
+  "name": "Middle Island",
+  "forms": [
+   "Middle Island"
+  ],
+  "modern": "Central Chincha Island, Peru",
+  "lat": -13.64,
+  "lon": -76.4,
+  "approx": true,
+  "note": "Middle island of the Chinchas, whose guano was reported exhausted.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Chincha_Islands"
+  ],
+  "checked": false
+ },
+ {
+  "id": "south-chincha-island",
+  "type": "place",
+  "name": "South Island",
+  "forms": [
+   "South Island"
+  ],
+  "modern": "South Chincha Island, Peru",
+  "lat": -13.66,
+  "lon": -76.41,
+  "approx": true,
+  "note": "South island of the Chinchas, not yet touched for guano when Fitch visited.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Chincha_Islands"
+  ],
+  "checked": false
+ },
+ {
+  "id": "chiriqui",
+  "type": "place",
+  "name": "Chiriqui",
+  "forms": [
+   "Chiriqui"
+  ],
+  "modern": "Chiriquí Province, Panama",
+  "lat": 8.5,
+  "lon": -82.3,
+  "approx": true,
+  "note": "Place of the Chiriqui surveying commission, from which an engineer returned to Panama.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Chiriquí_Province"
+  ],
+  "checked": false,
+  "ref": "wikidata:Q739651"
+ },
+ {
+  "id": "dismal-swamp",
+  "type": "place",
+  "name": "Dismal Swamp",
+  "forms": [
+   "Dismal Swamp"
+  ],
+  "modern": "Great Dismal Swamp, Virginia and North Carolina",
+  "lat": 36.64,
+  "lon": -76.45,
+  "approx": false,
+  "note": "Fitch compares the forest on the Guayaquil river with it as impenetrable.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Great_Dismal_Swamp"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q1544257"
+ },
+ {
+  "id": "england",
+  "type": "place",
+  "name": "England",
+  "forms": [
+   "England",
+   "Old Albions"
+  ],
+  "modern": "England",
+  "lat": 53.13,
+  "lon": -1.38,
+  "approx": true,
+  "note": "Where an English brig was bound after Rio and the Bachanta had come from. Fitch wishes a safe return to Old Albion's shores.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/England"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q21"
+ },
+ {
+  "id": "europe",
+  "type": "place",
+  "name": "Europe",
+  "forms": [
+   "Europe"
+  ],
+  "modern": "Europe",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Named for mails sent to Europe and for the cosmoramas of views in Europe shown at Lima.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Europe"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q46"
+ },
+ {
+  "id": "fairhaven",
+  "type": "place",
+  "name": "Fairhaven",
+  "forms": [
+   "Fairhaven",
+   "F. H."
+  ],
+  "modern": "Fairhaven, Massachusetts",
+  "lat": 41.6375,
+  "lon": -70.904,
+  "approx": false,
+  "note": "Fitch's home town in Massachusetts, which he abbreviates F. H.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Fairhaven,_Massachusetts"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q2309359"
+ },
+ {
+  "id": "falkland-islands",
+  "type": "place",
+  "name": "Falkland Islands",
+  "forms": [
+   "Falkland Islands"
+  ],
+  "modern": "Falkland Islands",
+  "lat": -51.73,
+  "lon": -59.22,
+  "approx": true,
+  "note": "The captain feared making a lee shore on them in the run south.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Falkland_Islands"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q9648"
+ },
+ {
+  "id": "falmouth",
+  "type": "place",
+  "name": "Falmouth",
+  "forms": [
+   "Falmouth"
+  ],
+  "modern": "Falmouth, Cornwall, England",
+  "lat": 50.15,
+  "lon": -5.07,
+  "approx": false,
+  "note": "Port in England for which an English brig was bound.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Falmouth,_Cornwall"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q478029"
+ },
+ {
+  "id": "famine-reach",
+  "type": "place",
+  "name": "Famine Reach",
+  "forms": [
+   "Famine Reach"
+  ],
+  "modern": "Paso Famine, Strait of Magellan, Chile",
+  "lat": -53.84,
+  "lon": -70.95,
+  "approx": true,
+  "note": "Running head and heading for the days at Sandy Point, 15-17 July 1860. The reach runs south from Sandy Point toward Cape Froward; the position given is that of the reach in the Chilean gazetteer list.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_fjords,_channels,_sounds_and_straits_of_Chile"
+  ],
+  "checked": true
+ },
+ {
+  "id": "fort-sumter",
+  "type": "place",
+  "name": "Fort Sumter",
+  "forms": [
+   "Fort Sumpter",
+   "Fort Sumter"
+  ],
+  "modern": "Fort Sumter, Charleston, South Carolina",
+  "lat": 32.7522,
+  "lon": -79.8747,
+  "approx": false,
+  "note": "Fort in Charleston harbour where Colonel Anderson fortified himself. Fitch reads of its bombardment, burning and surrender in April.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Fort_Sumter"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q737517"
+ },
+ {
+  "id": "france",
+  "type": "place",
+  "name": "France",
+  "forms": [
+   "France"
+  ],
+  "modern": "France",
+  "lat": 47,
+  "lon": 2,
+  "approx": true,
+  "note": "Where a French ship had come from on her passage out.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/France"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q142"
+ },
+ {
+  "id": "glasgow",
+  "type": "place",
+  "name": "Glasgow",
+  "forms": [
+   "Glasgow"
+  ],
+  "modern": "Glasgow, Scotland",
+  "lat": 55.8611,
+  "lon": -4.25,
+  "approx": false,
+  "note": "Where the engines of a French ship at Callao were made.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Glasgow"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q4093"
+ },
+ {
+  "id": "gosport",
+  "type": "place",
+  "name": "Gosport",
+  "forms": [
+   "Navy Yard",
+   "Gosport"
+  ],
+  "modern": "Norfolk Naval Shipyard, Portsmouth, Virginia",
+  "lat": 36.8153,
+  "lon": -76.297,
+  "approx": false,
+  "note": "Navy yard at Gosport, Virginia, where the ship was detained three months for a new screw and an addition to her keel. Fitch later notes the destruction there of ships, including the Merrimac, in April 1861.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Norfolk_Naval_Shipyard"
+  ],
+  "checked": false,
+  "ref": "wikidata:Q1999049"
+ },
+ {
+  "id": "grand-plaza-lima",
+  "type": "place",
+  "name": "Grand Plaza",
+  "forms": [
+   "Grand Plaza"
+  ],
+  "modern": "Plaza Mayor (Plaza de Armas), Lima, Peru",
+  "lat": -12.0453,
+  "lon": -77.0311,
+  "approx": true,
+  "note": "Main plaza and market of Lima, in front of the cathedral, where the Christmas festivities and a procession took place.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Plaza_Mayor,_Lima"
+  ],
+  "checked": false
+ },
+ {
+  "id": "gregory-bay",
+  "type": "place",
+  "name": "Gregory Bay",
+  "forms": [
+   "Gregory Bay"
+  ],
+  "modern": "Bahía San Gregorio, Strait of Magellan, Chile",
+  "lat": -52.589,
+  "lon": -70.065,
+  "approx": true,
+  "note": "Anchorage on the evening of 14 July 1860, in the eastern Straits after the Narrows. Perhaps the Bahía San Gregorio of the charts.",
+  "sources": [
+   "OpenStreetMap Nominatim search, accessed 8 Dec 2026 (position of the named feature)"
+  ],
+  "checked": false
+ },
+ {
+  "id": "guayaquil",
+  "type": "place",
+  "name": "Guayaquil",
+  "forms": [
+   "Guayaquil",
+   "Guayaquill"
+  ],
+  "modern": "Guayaquil, Ecuador",
+  "lat": -2.19,
+  "lon": -79.8875,
+  "approx": false,
+  "note": "Ecuadorian river port reached by night passage up the river in October 1860. Fitch finds it hot and wretched, with one principal street on the river bank. Hats were made there and hogs shipped.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Guayaquil"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q43509"
+ },
+ {
+  "id": "hampton-roads",
+  "type": "place",
+  "name": "Hampton Roads",
+  "forms": [
+   "Hampton Roads"
+  ],
+  "modern": "Hampton Roads, Virginia",
+  "lat": 36.95,
+  "lon": -76.4,
+  "approx": false,
+  "note": "Anchorage the first night after the ship left the navy yard in April 1860.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hampton_Roads"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q1011895"
+ },
+ {
+  "id": "harbour-of-mercy",
+  "type": "place",
+  "name": "Harbour of Mercy",
+  "forms": [
+   "Harbour of Mercy",
+   "Port. Mercy"
+  ],
+  "modern": "Puerto Misericordia, Strait of Magellan, Chile",
+  "lat": -52.765,
+  "lon": -74.624,
+  "approx": true,
+  "note": "Secure anchorage in the western Straits on 22-23 July 1860, in a gale. Fitch writes Port. Mercy on the 22d. Probably Puerto Misericordia.",
+  "sources": [
+   "OpenStreetMap Nominatim search, accessed 8 Dec 2026 (position of the named feature)"
+  ],
+  "checked": false
+ },
+ {
+  "id": "horse-latitudes",
+  "type": "place",
+  "name": "Horse Latitudes",
+  "forms": [
+   "Horse Latitudes"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Calm belt of the North Atlantic that the ship still had to cross, with the writer anxious about coal.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Horse_latitudes"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q972926"
+ },
+ {
+  "id": "indies",
+  "type": "place",
+  "name": "Indies",
+  "forms": [
+   "Indies"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Where the Boston ship was bound, while the Narragansett had a two years' cruise. East or West Indies not stated.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "juan-fernandez",
+  "type": "place",
+  "name": "Juan Fernandez",
+  "forms": [
+   "Juan Fernandez"
+  ],
+  "modern": "Juan Fernández Islands, Chile",
+  "lat": -33.64,
+  "lon": -78.85,
+  "approx": true,
+  "note": "Near it a volcanic island was reported.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Juan_Fernández_Islands"
+  ],
+  "checked": false,
+  "ref": "wikidata:Q156325"
+ },
+ {
+  "id": "lima",
+  "type": "place",
+  "name": "Lima",
+  "forms": [
+   "Lima"
+  ],
+  "modern": "Lima, Peru",
+  "lat": -12.06,
+  "lon": -77.0375,
+  "approx": false,
+  "note": "Capital of Peru, reached by railroad from Callao. Fitch describes the cathedral, Pizarro's remains, the Bolivar statue, the bullring and Holy Week, and spent Christmas 1860 there.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lima"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q2868"
+ },
+ {
+  "id": "lobos-islands",
+  "type": "place",
+  "name": "Lobos Islands",
+  "forms": [
+   "Lobos Islands"
+  ],
+  "modern": "Lobos de Afuera, Peru",
+  "lat": -6.96,
+  "lon": -80.7,
+  "approx": false,
+  "note": "Guano islands passed north of Callao with pelicans about them. Fitch notes that Peru's title to them was disputed in Webster's time. The Lobos de Afuera group.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lobos_de_Afuera"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q1571136"
+ },
+ {
+  "id": "london",
+  "type": "place",
+  "name": "London",
+  "forms": [
+   "London"
+  ],
+  "modern": "London, England",
+  "lat": 51.5072,
+  "lon": -0.1275,
+  "approx": false,
+  "note": "Seat of the firm that made the Bachanta's engines.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/London"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q84"
+ },
+ {
+  "id": "lynnhaven-bay",
+  "type": "place",
+  "name": "Lynnhaven Bay",
+  "forms": [
+   "Lynnhaven Bay"
+  ],
+  "modern": "Lynnhaven Bay, Virginia Beach, Virginia",
+  "lat": 36.9,
+  "lon": -76.08,
+  "approx": true,
+  "note": "Anchorage where the ship rode out a heavy gale in April 1860 before putting to sea.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "manassas",
+  "type": "place",
+  "name": "Manassas",
+  "forms": [
+   "Manassas"
+  ],
+  "modern": "Manassas, Virginia (Bull Run)",
+  "lat": 38.7514,
+  "lon": -77.4764,
+  "approx": true,
+  "note": "Battle reported in the papers in August 1861.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/First_Battle_of_Bull_Run"
+  ],
+  "checked": false,
+  "ref": "wikidata:Q511876"
+ },
+ {
+  "id": "merced-lima",
+  "type": "place",
+  "name": "St Mercedes",
+  "forms": [
+   "St Mercedes"
+  ],
+  "modern": "Iglesia de la Merced, Lima, Peru",
+  "lat": -12.0465,
+  "lon": -77.0314,
+  "approx": true,
+  "note": "Church in Lima that was not open during Holy Week because of an attack on a priest. Perhaps La Merced.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "mexican-coast",
+  "type": "place",
+  "name": "Mexican Coast",
+  "forms": [
+   "Mexican Coast"
+  ],
+  "modern": "Pacific coast of Mexico and Central America",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Where the ship expected to do penance at a Botany Bay port, and where the Gautamala came from.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "missouri",
+  "type": "place",
+  "name": "Missouri",
+  "forms": [
+   "Missouri"
+  ],
+  "modern": "Missouri, United States",
+  "lat": 38,
+  "lon": -92,
+  "approx": true,
+  "note": "Federal victory over the secessionists reported.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Missouri"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q1581"
+ },
+ {
+  "id": "nantucket",
+  "type": "place",
+  "name": "Nantucket",
+  "forms": [
+   "Nantucket"
+  ],
+  "modern": "Nantucket, Massachusetts",
+  "lat": 41.2828,
+  "lon": -70.0994,
+  "approx": false,
+  "note": "Birthplace of the consul Cathcart at Santa Catarina, whose mother still lived there. Also home of a captain Fitch names.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Nantucket"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q49149"
+ },
+ {
+  "id": "new-bedford",
+  "type": "place",
+  "name": "New Bedford",
+  "forms": [
+   "New Bedford",
+   "N.B."
+  ],
+  "modern": "New Bedford, Massachusetts",
+  "lat": 41.6361,
+  "lon": -70.9347,
+  "approx": false,
+  "note": "Home port of whalers. A whaler lay at Santa Catarina and the barque Clara Belle off Callao. Fitch writes N.B. and names it as home of the museum to which a later letter is addressed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/New_Bedford,_Massachusetts"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q49147"
+ },
+ {
+  "id": "new-york",
+  "type": "place",
+  "name": "New York",
+  "forms": [
+   "New York"
+  ],
+  "modern": "New York City",
+  "lat": 40.7128,
+  "lon": -74.0061,
+  "approx": false,
+  "note": "Its ferries were the model for boats a Rio company planned to buy.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/New_York_City"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q60"
+ },
+ {
+  "id": "norfolk",
+  "type": "place",
+  "name": "Norfolk",
+  "forms": [
+   "Norfolk"
+  ],
+  "modern": "Norfolk, Virginia",
+  "lat": 36.8469,
+  "lon": -76.2853,
+  "approx": false,
+  "note": "Virginia port reached on the trial trip from Boston in November 1859, where the ship waited for her engines. A nickname given to her there was Nary-a-go.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Norfolk,_Virginia"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q49231"
+ },
+ {
+  "id": "oregon",
+  "type": "place",
+  "name": "Oregon",
+  "forms": [
+   "Oregon"
+  ],
+  "modern": "Oregon, United States",
+  "lat": 44,
+  "lon": -121,
+  "approx": true,
+  "note": "Destination of Governor Gaines's family from Santa Catarina; named with Panama as the next destination in a good wish.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Oregon"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q824"
+ },
+ {
+  "id": "paita",
+  "type": "place",
+  "name": "Paita",
+  "forms": [
+   "Paita",
+   "Payta"
+  ],
+  "modern": "Paita, Peru",
+  "lat": -5.0911,
+  "lon": -81.1064,
+  "approx": false,
+  "note": "Peruvian port of call. Fitch finds a sterile town of bamboo and mud that supplies whalers. The Lancaster first heard there of the Narragansett's arrival.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Paita"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q1026270"
+ },
+ {
+  "id": "panama-city",
+  "type": "place",
+  "name": "Panama",
+  "forms": [
+   "Panama",
+   "Pannama"
+  ],
+  "modern": "Panama City, Panama",
+  "lat": 8.9711,
+  "lon": -79.5347,
+  "approx": false,
+  "note": "Station headquarters of the squadron and terminus of the railway. The ship arrived on 28 October 1860 and stayed to 12 November. Fitch describes the railway station and old town. Mails came from and went to it.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Panama_City"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q3306"
+ },
+ {
+  "id": "panama-bay",
+  "type": "place",
+  "name": "Panama Bay",
+  "forms": [
+   "Panama Bay"
+  ],
+  "modern": "Bay of Panama",
+  "lat": 8.83,
+  "lon": -79.25,
+  "approx": true,
+  "note": "Bay on which Panama lies. The ship anchored near the coal station there in June 1861 and steamed down it.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Panama_Bay"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q15265261"
+ },
+ {
+  "id": "patagonia",
+  "type": "place",
+  "name": "Patagonia",
+  "forms": [
+   "Pantigonia",
+   "Pantagonia"
+  ],
+  "modern": "Patagonia, Argentina and Chile",
+  "lat": -41,
+  "lon": -68,
+  "approx": true,
+  "note": "Region of southern South America whose canoe people the ship met in the Straits. Fitch writes the name Pantigonia and Pantagonia.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Patagonia"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q1507"
+ },
+ {
+  "id": "peru",
+  "type": "place",
+  "name": "Peru",
+  "forms": [
+   "Peru",
+   "Peruvian",
+   "Peruvians"
+  ],
+  "modern": "Peru",
+  "lat": -10,
+  "lon": -76,
+  "approx": true,
+  "note": "Country of Callao and Lima, whose navy and army Fitch criticises. War with Peru was thought imminent in October 1860.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Peru"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q419"
+ },
+ {
+  "id": "philadelphia",
+  "type": "place",
+  "name": "Philadelphia",
+  "forms": [
+   "Philada"
+  ],
+  "modern": "Philadelphia, Pennsylvania",
+  "lat": 39.9528,
+  "lon": -75.1636,
+  "approx": false,
+  "note": "Fitch writes Philad[elphi]a, where he met Mr Dukehart at the examination.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Philadelphia"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q1345"
+ },
+ {
+  "id": "pisco",
+  "type": "place",
+  "name": "Pisco",
+  "forms": [
+   "Pisco"
+  ],
+  "modern": "Pisco, Peru",
+  "lat": -13.71,
+  "lon": -76.2,
+  "approx": false,
+  "note": "Peruvian port reached on 7 December 1860 after the Chinchas, and again in May 1861. It has an iron pier and a guano trade, and Fitch had been there ten years before.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Pisco,_Peru"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q290504"
+ },
+ {
+  "id": "plaza-de-acho",
+  "type": "place",
+  "name": "Place de Acho",
+  "forms": [
+   "Place de Acho"
+  ],
+  "modern": "Plaza de Acho, Lima",
+  "lat": -12.0414,
+  "lon": -77.0233,
+  "approx": false,
+  "note": "Lima bullring where a circus drew 10,000 to 15,000 people.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Plaza_de_toros_de_Acho"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q2744878"
+ },
+ {
+  "id": "plata-island",
+  "type": "place",
+  "name": "Plata Island",
+  "forms": [
+   "Plata Island"
+  ],
+  "modern": "Isla de la Plata, Ecuador",
+  "lat": -1.2786,
+  "lon": -81.0686,
+  "approx": false,
+  "note": "Island passed on 8 June 1861 on the way from Panama.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Isla_de_la_Plata"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q1548043"
+ },
+ {
+  "id": "playa-parda",
+  "type": "place",
+  "name": "Playa Parda",
+  "forms": [
+   "Playa Parda"
+  ],
+  "modern": "Playa Parda, Strait of Magellan, Chile",
+  "lat": -53.3,
+  "lon": -73.05,
+  "approx": true,
+  "note": "Anchorage in the Straits on 19 July 1860, among mountains covered with ice. Fitch's men found traces of an American man of war's survey. The position given is that of the Playa Parda fjord in the Chilean gazetteer list.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_fjords,_channels,_sounds_and_straits_of_Chile"
+  ],
+  "checked": false
+ },
+ {
+  "id": "point-tamar",
+  "type": "place",
+  "name": "Point Tamar",
+  "forms": [
+   "Point Tamar"
+  ],
+  "modern": "Cape Tamar, Strait of Magellan, Chile",
+  "lat": -52.9,
+  "lon": -73.9,
+  "approx": true,
+  "note": "Anchorage on 20 July 1860 in a good bay in very deep water, in a day of sleet, rain and hail. Perhaps near Cape Tamar at the western end of the Straits. Position inferred only.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "port-famine",
+  "type": "place",
+  "name": "Port Famine",
+  "forms": [
+   "Port Famine"
+  ],
+  "modern": "Puerto del Hambre, Chile",
+  "lat": -53.611,
+  "lon": -70.928,
+  "approx": false,
+  "note": "Site of the starved Spanish settlement, passed on 17 July 1860. Fitch saw the remains of the houses and calls it a cold barren bluff without protection.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Puerto_del_Hambre"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q800201"
+ },
+ {
+  "id": "possession-bay",
+  "type": "place",
+  "name": "Possession Bay",
+  "forms": [
+   "Possession Bay"
+  ],
+  "modern": "Bahía Posesión, Chile",
+  "lat": -52.235,
+  "lon": -69.18,
+  "approx": false,
+  "note": "First anchorage place heading in the Straits, on 13 July 1860.",
+  "sources": [
+   "OpenStreetMap Nominatim search, accessed 8 Dec 2026 (position of the named feature)"
+  ],
+  "checked": true
+ },
+ {
+  "id": "puna",
+  "type": "place",
+  "name": "Puna",
+  "forms": [
+   "Puna"
+  ],
+  "modern": "Puná Island, Ecuador",
+  "lat": -2.8333,
+  "lon": -80.1333,
+  "approx": false,
+  "note": "Island at the mouth of the Guayaquil river, off which the ship anchored to take a pilot, and where a canoe took him off again.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Puná_Island"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q2117213"
+ },
+ {
+  "id": "realejo",
+  "type": "place",
+  "name": "Realejo",
+  "forms": [
+   "Realejo"
+  ],
+  "modern": "El Realejo, Nicaragua",
+  "lat": 12.5333,
+  "lon": -87.1667,
+  "approx": true,
+  "note": "Station from which the Cyane came. Probably El Realejo, Nicaragua.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/El_Realejo"
+  ],
+  "checked": false,
+  "ref": "wikidata:Q368227"
+ },
+ {
+  "id": "rio-de-janeiro",
+  "type": "place",
+  "name": "Rio de Janeiro",
+  "forms": [
+   "Rio Harbour",
+   "Rio"
+  ],
+  "modern": "Rio de Janeiro, Brazil",
+  "lat": -22.9,
+  "lon": -43.17,
+  "approx": false,
+  "note": "Reached at 8 o'clock on 25 May 1860. The ship anchored in 30 fathoms and coaled, with restrictions on shore leave. Fitch finds the city less fine than Valparaiso and remembers it as the old run to Rio.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Rio_de_Janeiro"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q8678"
+ },
+ {
+  "id": "river-plate",
+  "type": "place",
+  "name": "La Plata",
+  "forms": [
+   "La Plata"
+  ],
+  "modern": "Río de la Plata",
+  "lat": -35.6667,
+  "lon": -55.7833,
+  "approx": true,
+  "note": "The River Plate, whose current set the ship 2.5 knots against her.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Río_de_la_Plata"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q35827"
+ },
+ {
+  "id": "rua-do-ouvidor",
+  "type": "place",
+  "name": "Rue de Ovardo",
+  "forms": [
+   "Rue de Ovardo"
+  ],
+  "modern": "Rua do Ouvidor, Rio de Janeiro",
+  "lat": -22.9033,
+  "lon": -43.1764,
+  "approx": true,
+  "note": "The Broadway of Rio, narrow, with a single water course in the middle. Probably the Rua do Ouvidor.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Rua_do_Ouvidor"
+  ],
+  "checked": false,
+  "ref": "wikidata:Q10365032"
+ },
+ {
+  "id": "san-francisco",
+  "type": "place",
+  "name": "San Francisco",
+  "forms": [
+   "San Francisco"
+  ],
+  "modern": "San Francisco, California",
+  "lat": 37.7775,
+  "lon": -122.4164,
+  "approx": false,
+  "note": "California port from which mail steamers came, the Wyoming went, and American vessels sailed. Fitch also names the church of San Francisco in Lima, in front of which stands the Bolivar statue.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/San_Francisco"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q62",
+  "leaves": [
+   [
+    105,
+    182
+   ]
+  ]
+ },
+ {
+  "id": "san-jose",
+  "type": "place",
+  "name": "San Jose",
+  "forms": [
+   "San Jose"
+  ],
+  "modern": "San José, Guatemala",
+  "lat": 13.93,
+  "lon": -90.83,
+  "approx": true,
+  "note": "Port for which the Cyane was bound. Probably San José de Guatemala; not California's San Jose.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "san-lorenzo",
+  "type": "place",
+  "name": "San Lorenzo",
+  "forms": [
+   "San Lorenzo",
+   "Island San Lorenzo",
+   "Lorenzo"
+  ],
+  "modern": "San Lorenzo Island, Callao, Peru",
+  "lat": -12.0964,
+  "lon": -77.2208,
+  "approx": false,
+  "note": "Island off Callao, steered for by its north point, with a lighthouse. Fitch records seine fishing, target practice, French ships there and an attempt to raise a sunken frigate.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/San_Lorenzo_Island_(Peru)"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q926649"
+ },
+ {
+  "id": "sandwich-islands",
+  "type": "place",
+  "name": "Sandwich Islands",
+  "forms": [
+   "Sandwich Islands"
+  ],
+  "modern": "Hawaiian Islands",
+  "lat": 20.9,
+  "lon": -156.6,
+  "approx": true,
+  "note": "Where the Lancaster came from, 28 days out.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hawaiian_Islands"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q192626"
+ },
+ {
+  "id": "sandy-point",
+  "type": "place",
+  "name": "Sandy Point",
+  "forms": [
+   "Sandy Point"
+  ],
+  "modern": "Punta Arenas, Chile",
+  "lat": -53.1625,
+  "lon": -70.9081,
+  "approx": false,
+  "note": "Chilean penal colony in Famine Reach, visited 15-17 July 1860, where the governor sent the officers two deer. A Chilean barque was bound there to relieve the colony. Now Punta Arenas.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Punta_Arenas"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q51599"
+ },
+ {
+  "id": "santa-clara",
+  "type": "place",
+  "name": "Santa Clara",
+  "forms": [
+   "Santa Clara"
+  ],
+  "modern": "Isla Santa Clara, Ecuador",
+  "lat": -3.17,
+  "lon": -80.43,
+  "approx": true,
+  "note": "Large barren rock passed close on the way to the Guayaquil river. Probably the island of Santa Clara, or El Muerto, in the Gulf of Guayaquil.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "santiago",
+  "type": "place",
+  "name": "Santiago",
+  "forms": [
+   "Santiago"
+  ],
+  "modern": "Santiago, Chile",
+  "lat": -33.4375,
+  "lon": -70.65,
+  "approx": false,
+  "note": "A railroad had been begun from Valparaiso to Santiago.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Santiago"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q2887"
+ },
+ {
+  "id": "sicily",
+  "type": "place",
+  "name": "Sicily",
+  "forms": [
+   "Sicily"
+  ],
+  "modern": "Sicily, Italy",
+  "lat": 37.5,
+  "lon": 14,
+  "approx": true,
+  "note": "A revolution there was reported in American papers.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sicily"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q1460"
+ },
+ {
+  "id": "south-carolina",
+  "type": "place",
+  "name": "South Carolina",
+  "forms": [
+   "South Carolina"
+  ],
+  "modern": "South Carolina, United States",
+  "lat": 34,
+  "lon": -81,
+  "approx": true,
+  "note": "Voted itself out of the Union and was in a deplorable condition.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/South_Carolina"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q1456"
+ },
+ {
+  "id": "santa-catarina-island",
+  "type": "place",
+  "name": "St Catherina",
+  "forms": [
+   "St Catharines",
+   "St Catherines",
+   "St. Catherina",
+   "St Catherina",
+   "St. Catherine's",
+   "St Catherine"
+  ],
+  "modern": "Santa Catarina Island, Brazil",
+  "lat": -27.6,
+  "lon": -48.5,
+  "approx": true,
+  "note": "Island and harbour in southern Brazil where the ship coaled in June 1860. The town of St Catherines is eight or ten miles from the anchorage. Fitch visits the graves of Governor Gaines's daughters. Spelling varies.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Santa_Catarina_Island"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q1191273"
+ },
+ {
+  "id": "st-nicholas-bay",
+  "type": "place",
+  "name": "St Nicholas Bay",
+  "forms": [
+   "St-Nicholas"
+  ],
+  "modern": "Bahía San Nicolás, Strait of Magellan, Chile",
+  "lat": -53.8,
+  "lon": -71.25,
+  "approx": true,
+  "note": "Snug bay with very high land, the anchorage on 17 July 1860 where two canoes of Indians came alongside. Position inferred from the day's run only; not found in a source.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "strait-of-magellan",
+  "type": "place",
+  "name": "Straits of Magellan",
+  "forms": [
+   "Straits of Magellan",
+   "Straits of Maggellan",
+   "Straits"
+  ],
+  "modern": "Strait of Magellan, Chile",
+  "lat": -54,
+  "lon": -71,
+  "approx": true,
+  "note": "Passage entered on 13 July 1860 and left on 25 July, with twelve days of steaming, anchorages and meetings with canoe people.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Strait_of_Magellan"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q48365"
+ },
+ {
+  "id": "the-line",
+  "type": "place",
+  "name": "The Line",
+  "forms": [
+   "the Line"
+  ],
+  "modern": "Equator",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The Equator, crossed in the Atlantic in 1860 and again on the voyage north in 1860-61.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "the-narrows",
+  "type": "place",
+  "name": "The Narrows",
+  "forms": [
+   "Narrows"
+  ],
+  "modern": "Primera Angostura, Strait of Magellan, Chile",
+  "lat": -52.5,
+  "lon": -69.58,
+  "approx": true,
+  "note": "The First Narrows of the Straits, where the crank pin heated on 14 July 1860. The capital is doubtful in the reading.",
+  "sources": [
+   "OpenStreetMap Nominatim search, accessed 8 Dec 2026 (position of the named feature)"
+  ],
+  "checked": false
+ },
+ {
+  "id": "tierra-del-fuego",
+  "type": "place",
+  "name": "Terra Del Fuego",
+  "forms": [
+   "Terra Del Fuego"
+  ],
+  "modern": "Tierra del Fuego",
+  "lat": -54,
+  "lon": -70,
+  "approx": true,
+  "note": "Land that a crewman gave as the home of the canoe people.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tierra_del_Fuego"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q82601"
+ },
+ {
+  "id": "united-states",
+  "type": "place",
+  "name": "United States",
+  "forms": [
+   "U States",
+   "the States",
+   "the states"
+  ],
+  "modern": "United States",
+  "lat": 39.8,
+  "lon": -98.6,
+  "approx": true,
+  "note": "Fitch's home country. The states is his usual phrase for it; an agent was sent there from Rio to buy boats, and mails came from it.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/United_States"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q30",
+  "leaves": [
+   [
+    31,
+    31
+   ],
+   [
+    43,
+    43
+   ],
+   [
+    68,
+    68
+   ],
+   [
+    94,
+    94
+   ],
+   [
+    104,
+    104
+   ],
+   [
+    111,
+    111
+   ],
+   [
+    120,
+    120
+   ],
+   [
+    128,
+    128
+   ],
+   [
+    133,
+    133
+   ],
+   [
+    141,
+    141
+   ],
+   [
+    155,
+    155
+   ],
+   [
+    156,
+    156
+   ],
+   [
+    158,
+    158
+   ],
+   [
+    167,
+    167
+   ],
+   [
+    171,
+    171
+   ],
+   [
+    177,
+    177
+   ],
+   [
+    181,
+    181
+   ],
+   [
+    182,
+    182
+   ]
+  ]
+ },
+ {
+  "id": "valparaiso",
+  "type": "place",
+  "name": "Valparaiso",
+  "forms": [
+   "Valparaiso",
+   "Valvaraiso"
+  ],
+  "modern": "Valparaiso, Chile",
+  "lat": -33.0461,
+  "lon": -71.6197,
+  "approx": false,
+  "note": "Chilean port, entered on 4 August 1860 and left on 20 August. Fitch praises it above Rio. It supplied the crew's liberty and fresh provisions, and mail steamers came from it. Fitch also spells it Valvaraiso.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Valparaíso"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q33986"
+ },
+ {
+  "id": "vancouver-island",
+  "type": "place",
+  "name": "Vancouver's Island",
+  "forms": [
+   "Vancouver's"
+  ],
+  "modern": "Vancouver Island, British Columbia",
+  "lat": 49.6,
+  "lon": -125.5,
+  "approx": true,
+  "note": "Where an English frigate was bound.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Vancouver_Island"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q170479"
+ },
+ {
+  "id": "virgin-point",
+  "type": "place",
+  "name": "Virgin Point",
+  "forms": [
+   "Virgin Point"
+  ],
+  "modern": "Cabo Vírgenes, Santa Cruz, Argentina",
+  "lat": -52.3324,
+  "lon": -68.3576,
+  "approx": false,
+  "note": "Point passed five or six miles off on entering the Straits on 13 July 1860. Cabo Virgenes, the north-east entrance.",
+  "sources": [
+   "OpenStreetMap Nominatim search, accessed 8 Dec 2026 (position of the named feature)"
+  ],
+  "checked": true
+ },
+ {
+  "id": "virginia",
+  "type": "place",
+  "name": "Virginia",
+  "forms": [
+   "Virginia"
+  ],
+  "modern": "Virginia, United States",
+  "lat": 38,
+  "lon": -79,
+  "approx": true,
+  "note": "Reported to have seceded.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Virginia"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q1370"
+ },
+ {
+  "id": "washington",
+  "type": "place",
+  "name": "Washington",
+  "forms": [
+   "WASHINGTON",
+   "Washington"
+  ],
+  "modern": "Washington, D.C.",
+  "lat": 38.9047,
+  "lon": -77.0164,
+  "approx": false,
+  "note": "Navy Department seat, from which a 1925 letter came and where Fitch died in 1910; army forces gathered there in April 1861.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Washington,_D.C."
+  ],
+  "checked": true,
+  "ref": "wikidata:Q61",
+  "leaves": [
+   [
+    1,
+    1
+   ],
+   [
+    164,
+    167
+   ]
+  ]
+ }
+]

@@ -1,0 +1,33 @@
+{
+ "leaf": 76,
+ "kind": "journal",
+ "running_head": "Callao.",
+ "entries": [
+  {
+   "continued": true,
+   "date_ms": "",
+   "date_iso": "1860-08-28",
+   "place_ms": "Callao.",
+   "margin": "Aug -",
+   "text": "by not receiving any letters or papers,\nbut they are all safe at Panama, and\nwe shall have all the better time when we\nget them.",
+   "lat_ms": "",
+   "lon_ms": "",
+   "lat": null,
+   "lon": null
+  },
+  {
+   "continued": false,
+   "date_ms": "Thurs 29th,",
+   "date_iso": "1860-08-29",
+   "place_ms": "Callao.",
+   "margin": "",
+   "text": "We recieved a visit from the\nEngineers of the Wyoming today and\npassed a few hours very pleasantly. They\nare a very gentlemanly in their demeanor,\n&[?] left a very favorable impression on\nmy mind. Mr Dukehart. is an old\nacquaintance that I made while in\nPhilada. at the examination, and I\nfeel very proud of his friendship. They\nare very well pleased with their ship\nand officers, and call her the crack\nship of the Station, and well she\ndeserves the name if the reports of\nher performances are correct. One run\nfrom Panama to this port, a distance\nof 1400 miles she made in six days,\nagainst a strong trade wind, and another\nfrom the Chincha Islands a distance\nof 110 miles in 9 hours, a very quick\nrun for a propeller. Her sailing qualit[clipped]\nare rather inferior to our ship, and her\nappearance on the water is not so fine\neither, but her steaming qualities are\namply sufficient to cover these defects.\nA pleasant cruise to them and a safe\nreturn to their friends. Captain Mitche[clipped]\ndined with our Captain. this afternoon[clipped]\nHe is just the opposite of his entertain[clipped]\nand sustains a high reputation for firmnes[clipped]",
+   "lat_ms": "",
+   "lon_ms": "",
+   "lat": null,
+   "lon": null
+  }
+ ],
+ "uncertain": "Page number [71] top right (pencil). Several words at the right edge are cut off by the image edge: 'qualit', 'Mitche', 'afternoon', 'entertain', 'firmnes' written as visible with [clipped]. '&[?]' in 'left a very favorable' looks like an a or ampersand. 'Dukehart' spelling read letter by letter, fairly sure. 'gentlemanly' is read as gentlemanly with the letters 'gentl' very cursive; 'are a very gentlemanly in their demeanor' as written. Entry continues on next leaf.",
+ "summary": "Callao, 28-29 August. Letters and papers are waiting at Panama. On the 29th the engineers of the Wyoming visit; the writer mentions Mr Dukehart, an acquaintance from Philadelphia, and the Wyoming's speed on runs from Panama and from the Chincha Islands. Captain Mitchell dines with the Narragansett's Captain."
+}

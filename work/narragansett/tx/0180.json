@@ -1,0 +1,20 @@
+{
+ "leaf": 180,
+ "kind": "journal",
+ "running_head": "Acapulco.",
+ "entries": [
+  {
+   "continued": false,
+   "date_ms": "July",
+   "date_iso": null,
+   "place_ms": "",
+   "text": "July — Mr Montgomery to our ship. Mr Fithian's orders did not come up in the Wi so we have a spare\nEngineer for a few days untill the steamer arrives, when he will probably depart for home. The object of this\nmovement by the Department is to obtain the services of the Chief Engineers in constructing the engines of\nthe new gunboats and sloops of war ordered by Congress.\nThe 1st Asst[ant]'s on the Lancaster were in a great flatter, in consequence of this change, as they expected to take\ncharge of the gunboats. The Flag Officer however did not think it expedient to make any for the present, so they will have to enjoy the glory in perspective. The Wyoming\nis in charge of 1st Lieut[enant] Murray. Capt[ain] Mitchell having been dismissed at Panama. The Master two Middies\nand one Asst[ant]. Engr[ineer] resigned also at the same time, reducing the officers very much. She has only one Lieut[enant] now, but\nthe vacancies will probably be filled after she arrives at San Francisco. The Flag Officer inspected our ship\nand the Cyane, one day the past week. Our ship done much better than the first time, and pleased the Com[?] very much.\n\nA number of changes took place befor the L\nwent out. on account of officers invalided home. One Lieut[enant] and the Surgeon from the Cyane and the Carpenter from our ship. A Lieut[enant] and Asst[ant] Surgeon from the Lancaster were ordered to fill their places. The crew of the L cheered Mr Fitzhugh tremendously as he left the ship, and the two officers from the Cyane recieved the same compliment.\n\nThe oath was administered to the officers and men of the Cyane by the Flag Officer. The men at first refused to take it unless the 1st Lieut[enant] was sent out of the ship, but were induced finally by a short address from the Flag Officer. The Lieut[enant] is detested by the whole ships company for his brutality, and narrow-",
+   "lat_ms": "",
+   "lon_ms": "",
+   "lat": null,
+   "lon": null
+  }
+ ],
+ "uncertain": "Folio [175] in grey pencil at top right corner, not part of the text. Running head 'Acapulco.' is centred above the entry. 'W' + small i after 'in the' is a ship abbreviation (probably Wyoming); 'the L' (twice) is the abbreviation for the Lancaster: this writer's capital L has a closed loop at its base. 'Com' expansion is doubtful. July heading has no day and no year on the page, so date_iso is null. A small mark or word in the left margin beside 'the Flag Officer' near the bottom of the leaf is not read. The entry continues on leaf 0181 after 'narrow-'.",
+ "summary": "Acapulco, July. Mr Montgomery comes to the ship as a spare engineer until the steamer arrives; the Department wants Chief Engineers for new gunboats and sloops. Officer changes on the Lancaster, Wyoming and Cyane, with the Flag Officer inspecting the Narragansett and Cyane. Oath administered to the Cyane's men, who object to a lieutenant they detest for brutality. Mr Fithian's orders have not come; Mr Fitzhugh leaves the Lancaster."
+}

@@ -1,0 +1,9 @@
+[
+ {
+  "first": "northward",
+  "second": "nothward",
+  "correct": "nothward",
+  "verdict": "second",
+  "note": "Writer's spelling, no r after o."
+ }
+]

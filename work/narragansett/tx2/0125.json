@@ -1,0 +1,45 @@
+{
+ "leaf": 125,
+ "kind": "journal",
+ "running_head": "Paita.",
+ "entries": [
+  {
+   "continued": true,
+   "date_ms": "",
+   "date_iso": "1860-11-18",
+   "place_ms": "Paita",
+   "margin": "",
+   "text": "He is a veteran in this business having\nbeen to sea twenty seven years. His vessel has\nnot been fortunate this cruise. having only two bbls\nthree years out. He informed me _that_ he should\ncruise one year longer and see if fortune would not\nbe more liberal with him. I took a turn around\nthe beach. but saw nothing worthy of notice except\nthe senoritas bathing. They are not so modest as\nour American girls. for they bathe indiscriminately with\nthe men. with only a rude dress around their waists.\nwhile lords of creation forgot to wear anything. The fair\nnymphs were not the least abashed by the circumstance\nand floundered about as merrily as a party of mermaids\n    I returned aboard early in the afternoon perfectly\nsatisfied with my visit to Paita. and I wish never to\ncome here again unless to leave in one hour afterwards.",
+   "lat_ms": "",
+   "lon_ms": "",
+   "lat": null,
+   "lon": null
+  },
+  {
+   "continued": false,
+   "date_ms": "Mond 19,",
+   "date_iso": "1860-11-19",
+   "place_ms": "Paita",
+   "margin": "",
+   "text": "We have been overhauling the engines today\nto get ready for sea tomorrow. The Clarice went to\nsea this afternoon on another cruise. The weather is\nquite cool and comfortable contrasted with Panama.\nWe sail tomorrow for Callao. to remain some months.\nAn English barque that came in yesterday reported\nthe Wyoming on her way for Panama.",
+   "lat_ms": "",
+   "lon_ms": "",
+   "lat": null,
+   "lon": null
+  },
+  {
+   "continued": false,
+   "date_ms": "Tues 20.",
+   "date_iso": "1860-11-20",
+   "place_ms": "Paita",
+   "margin": "",
+   "text": "We left early[?] this morning. with a\nlight breeze ahead sea smooth. the engines working well.\n    We passed the Lobos Islands this afternoon. a large\nnumber of birds around them. mostly pelicans. A great\nnumber of smaller birds were seen. and also a number of\nfinbacks sporting about the ship. We have been making\n8 knots since we left. and if nothing happens to the\nmachinery. we shall be in Callao Thurs night.\n                    Lat.\n                    Long.",
+   "lat_ms": "Lat.",
+   "lon_ms": "Long.",
+   "lat": null,
+   "lon": null
+  }
+ ],
+ "uncertain": "Page opens mid-sentence about Capt Brown (previous leaf). 'bbls' read from 'bbls' with a looped first letter, reading fairly sure. Word after 'We left' on Nov 20 is smudged or overwritten, probably 'early'. Lat. and Long. left blank by the writer. Year inferred.",
+ "summary": "At Paita, Nov 18-20 1860. The Nantucket captain has been twenty-seven years at sea; the writer sees the women bathing on the beach. Nov 19 the engines are overhauled and the Clarice sails; Nov 20 the Narragansett leaves for Callao, passing the Lobos Islands, 8 knots."
+}

@@ -1,0 +1,20 @@
+{
+ "leaf": 183,
+ "kind": "journal",
+ "running_head": "Acapulco",
+ "entries": [
+  {
+   "continued": true,
+   "date_ms": "Aug",
+   "date_iso": "1861-08-11",
+   "place_ms": "",
+   "text": "has but little sentiment. and a rough way of expressing it.\nA party of ladies and gentlemen came off from the\nshore to & visit some of our young officers who had formed their acquaintance at some time previous. They were a singular looking company, but are supposed to be the elite of the town, as they are some connection of the Prefect of the town. They were highly pleased with the ship and the courtesys extended to them. A party in a boat serenaded us in the early part of the evening with some favorite Spanish tune accompanied with a harp. At the conclusion three cheers were offered by the crowd, in broken English.",
+   "lat_ms": "",
+   "lon_ms": "",
+   "lat": null,
+   "lon": null
+  }
+ ],
+ "uncertain": "Folio number faint at top left, not read. The entry continues from the foot of leaf 0182 ('Jack'), so 'Jack has but little sentiment' is one sentence across the two leaves. 'Aug.' is a margin label; the date 11 August is carried over from leaf 0182. The lower half of the leaf is ruled and blank, with only the show-through of ink from the other side of the leaf; no writing is legible there.",
+ "summary": "Acapulco, August 1861. A party of ladies and gentlemen from the shore visits some of the young officers; they are said to be the town's elite and connected to the Prefect. A boat party serenades the ship with a harp in the evening, and the crowd gives three cheers in broken English. The lower half of the page is blank."
+}

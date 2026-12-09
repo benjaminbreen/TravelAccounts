@@ -1,0 +1,36 @@
+[
+ {
+  "first": "Feb",
+  "second": "",
+  "correct": "Feb.",
+  "verdict": "equivalent",
+  "note": "first reader repeats the margin date in the text; the second keeps it only in date_ms"
+ },
+ {
+  "first": "balconies",
+  "second": "balconie",
+  "correct": "balconie[clipped]",
+  "verdict": "unreadable",
+  "note": "line end at the cut edge of the scan; the letters after 'balconie' are not in the image"
+ },
+ {
+  "first": "vigilant",
+  "second": "vigillant",
+  "correct": "vigillant",
+  "verdict": "second"
+ },
+ {
+  "first": "missile",
+  "second": "missle",
+  "correct": "missle",
+  "verdict": "second",
+  "note": "second occurrence; the first ('harmless missile') is spelled missile"
+ },
+ {
+  "first": "aquaintance",
+  "second": "acquaintance",
+  "correct": "acquaintance",
+  "verdict": "second",
+  "note": "the i-dot sits over the a"
+ }
+]

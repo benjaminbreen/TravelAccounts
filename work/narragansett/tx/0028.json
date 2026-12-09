@@ -1,0 +1,53 @@
+{
+  "leaf": 28,
+  "kind": "journal",
+  "running_head": "Atlantic Ocean & Rio",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "May— Wednes[day] 23d",
+      "date_iso": "1860-05-23",
+      "place_ms": "",
+      "text": "Fine breeze all day with\nstuddingsails set, making five and six\nknots. Sounded several times, and found\nbottom (hard rock) at 50 fathoms.\nSaw one or two sails.\nLat. 20° 34' S\nLong. 37° 39' W",
+      "lat_ms": "Lat. 20° 34' S",
+      "lon_ms": "Long. 37° 39' W",
+      "lat": -20.57,
+      "lon": -37.65
+    },
+    {
+      "continued": false,
+      "date_ms": "Thurs[day] 24th",
+      "date_iso": "1860-05-24",
+      "place_ms": "",
+      "text": "Fine breeze all sail set,\nLat. 21° 59' S\nLong. 39° 54' W",
+      "lat_ms": "Lat. 21° 59' S",
+      "lon_ms": "Long. 39° 54' W",
+      "lat": -21.98,
+      "lon": -39.9
+    },
+    {
+      "continued": false,
+      "date_ms": "Fri[day] 25th",
+      "date_iso": "1860-05-25",
+      "place_ms": "",
+      "text": "Started fires about 11 o'clock\nand the Engines about 1 P.M. Land\nwas discovered at daylight, and we passed\nCape Frio about 10 A.M. The Engines\nworked well and the ship made the best time\nshe has ever made under steam. 65 to 70 turns\nmade 9 and 9½ knots, sea smooth. Wind very\nlight and directly aft; the wind soon died\naway and left it entirely calm. We made\nvery good time however, and everything indicated\na fine run into Rio and the anchor down by\ntwilight, but unfortunately the forward crank pin\ngot hot, and stopped the engine, which delayed\nthe ship so that we did not arrive untill\n8 o'clock. The harbour and city looked very\nbeautiful when we came in; the lights shining very\nbrilliantly from the houses and streets lights.\nSome of the men of war had music on board\nwhich sounded sweetly after our long passage.",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Sat[urday] 26th",
+      "date_iso": "1860-05-26",
+      "place_ms": "",
+      "text": "The fires were banked all night, and\nearly in the morning, we started on a random\nexcursion around the harbour, for the ostensible\npurpose of finding an anchorage, but the real\nobject would be hard to determine; after a while",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "Page number [23] top right is a foliation mark and is not in the text. The Thursday 24 May latitude and longitude digits are doubtful ('21° 59' and '39° 54''); marked here as read, not checked. '9½' is copied as written. 'untill' and 'streets lights' are copied as written. The Saturday 26 May entry runs off the foot of the lower image at 'after a while' and should continue on leaf 0029. Dates are from weekdays (23 to 26 May 1860 were Wednesday to Saturday). Lat and long converted from degrees and minutes as written.",
+  "summary": "Atlantic Ocean and Rio, 23 to 26 May. On the 23rd the ship sounds at 50 fathoms over hard rock at 20 34 S, 37 39 W. On the 24th, a fine breeze with all sail set. On the 25th the fires are lit, Cape Frio is passed about 10 A.M., and the ship makes her best steaming time, but a hot crank pin stops the engine and the ship reaches Rio at 8 o'clock; the harbour lights and warships' band are noted. On the 26th the ship goes round the harbour looking for an anchorage, and the entry continues on the next leaf."
+}

@@ -1,0 +1,42 @@
+[
+ {
+  "first": "frigious",
+  "second": "pigions",
+  "correct": "pigions",
+  "verdict": "second",
+  "note": "writer's spelling"
+ },
+ {
+  "first": "black",
+  "second": "bleak",
+  "correct": "bleak",
+  "verdict": "second"
+ },
+ {
+  "first": "columns",
+  "second": "colums",
+  "correct": "colums",
+  "verdict": "second",
+  "note": "writer's spelling"
+ },
+ {
+  "first": "habitation",
+  "second": "habitations",
+  "correct": "habitations",
+  "verdict": "second"
+ },
+ {
+  "first": "distance",
+  "second": "dista",
+  "correct": "distance",
+  "verdict": "first",
+  "note": "end of word cramped at the margin but written"
+ },
+ {
+  "first": "",
+  "second": "anchored some three",
+  "correct": "anchored some three",
+  "verdict": "second",
+  "note": "not struck out; 'some' written over another letter"
+ }
+]

@@ -1,0 +1,33 @@
+{
+  "leaf": 100,
+  "kind": "journal",
+  "running_head": "Callao.",
+  "entries": [
+    {
+      "continued": true,
+      "place_ms": "Callao.",
+      "margin": "Oct",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null,
+      "date_ms": "Oct",
+      "date_iso": null,
+      "text": "to renew the acquaintance while here.\nWe shall probably have a chance to become\nbetter acquainted if we meet in Pannaman"
+    },
+    {
+      "continued": false,
+      "place_ms": "Callao.",
+      "margin": "",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null,
+      "date_ms": "Fri 5th.",
+      "date_iso": "1860-10-05",
+      "text": "Nothing but the same monotony\nof man of war life to day. The French\nman of war alluded to yesterday was the\nsloop of war B^a^yonaise. and this morning\nwith the usual promptness and spirit of\ncourtesy characteristic of Johnny Trapau[?].\nhe banged away the customary salutes to\nall the flags in port. which was returned\npromptly by all the flags but the\nPeruvians. who unfortunately happened to be\nout of powder. and had to send to Lima\nfor a supply. The Peruvian frigate laying\nhere is not allowed any powder on board\nfor fear of her running away. or using\nit for other purposes than those intended\nby goverment. It is rather a geer state\nof things when a government cannot trust\nthe navy in peace. for it certainly could\nbe little relied upon in war when the\ncountry most needed its aid. This is\nnot the only exception however. for the army\nis as fickle and unstable as any nation\nthat has a trace of Spanish blood in\nit. They have no cause for complaint. for\nthe country is not badly governed. but the\ndifficulty is everybody wants to be governor\nor President. Castellia the present President\nis not a pure blooded Castilian. hence the\nopposition and dislike of the upper classes.\nConsequently he has to look for support to"
+    }
+  ],
+  "uncertain": "'Pannaman' at the end of the first entry: final stroke looks like an extra n/m, copied as seen. 'Trapau[?]' (Johnny Crapaud?) first letter and last letters doubtful. 'geer' doubtful (queer?). 'Castellia' read as written. Pencil page number [95] at top right.",
+  "summary": "At Callao; the French sloop of war Bayonaise salutes the flags in port, the Peruvian ships are out of powder; the writer comments on the Peruvian navy, army and President Castilla."
+}

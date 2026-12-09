@@ -1,0 +1,31 @@
+{
+ "leaf": 49,
+ "kind": "journal",
+ "running_head": "Straits of Maggellan",
+ "entries": [
+  {
+   "continued": true,
+   "date_ms": "July.",
+   "date_iso": "1860-07-12",
+   "place_ms": "Straits of Maggellan",
+   "text": "morning. but hauled to E S E. and increased\nto a fresh gale this afternoon with squalls\nof snow and hail. Distance from the Straits\nat 12 o'clock 95[?] miles. and this evening we are\nonly 40[?] miles from land. If it should\nblow heavy and we should get caught on a\nlee shore and the Engines disabled (_three ifs_)\nthe officers would have to carry sail if they\nwish to keep afloat. I trust no such\nopportunity will occur. and if the wind does not\nincrease we shall get in and laugh at old\nNeptune. untill we reach the Pacific where I\nhope he will be more lenient with us than\nhe has been this side of the Cape.\nThe hatches are alled battened down\nagain, and everything made ready for the\nworst. The sea is rough and keeps the decks\nwet and sloppy.\nLat. 51° 03' S\nLong 67° 27' W",
+   "lat_ms": "Lat. 51° 03' S",
+   "lon_ms": "Long 67° 27' W",
+   "lat": -51.05,
+   "lon": -67.45
+  },
+  {
+   "continued": false,
+   "date_ms": "Fri 13th.",
+   "date_iso": "1860-07-13",
+   "place_ms": "Possession Bay. Straits of Magellan",
+   "text": "Possession Bay.\nStraits of Magellan\nMade land this morning at day-\nlight. after standing on and off all night.\nand steered for the Straits under easy steam.\nThe order was passed about 9 A M. to light\nthe fires in the port boiler. and like every thing\nelse aboard of the ship. like the cow^s^ narrative\nof world wide notoriety. away behind. The furnaces\nhad not been cleaned out. or wooded even.\nand after. a great push and bustle in which\nthe Capt manifested much impatience. steam\nwas reported at 1 P M. The long delay in\nmaking the fires burn was attributable chiefly",
+   "lat_ms": "",
+   "lon_ms": "",
+   "lat": null,
+   "lon": null
+  }
+ ],
+ "uncertain": "'alled battened' as written (the scribe may mean 'all battened'). 95 and 40 doubtful; the 40 looks overwritten. Second heading spelled 'Magellan' with a smudged letter in 'Straits'. 'cow^s^' superscript s brought down as cows' not shown: written 'cow's' with a superscript s. Fri 13th entry continues on the next leaf.",
+ "summary": "Still in the Atlantic, then the ship makes land at the Straits of Magellan on 13 July; the Captain is impatient over slow steam raising and the author is worried about a lee shore with the engines disabled."
+}

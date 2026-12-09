@@ -1,0 +1,31 @@
+{
+  "leaf": 142,
+  "kind": "journal",
+  "running_head": "Callao",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "Feb.",
+      "date_iso": "1861-02-03",
+      "place_ms": "Callao",
+      "text": "few papers. It appears the rebels at home\nare not prospering so well in their plots and acts\nas they wish, for several cabinet officers have resigned,\nand the President is taking a firm ground in main-\ntaining the integrity of the Union. Affairs in South\nCarolina are in a very deplorable condition, and\nacts of aggression on the Stars and Stripes have been\nmade. Col[one]l Anderson is in Fort Sumpter and is quietly\nfortifying himself. A telegraphic report had been\nrecieved just before the steamer sailed to the effect\nthat Anderson had recieved a reinforcement of\n250 men with an ample supply of provisions for\na siege. The steam sloop Brooklyn has also been\nordered to the seen of the disturbance, and the mob\nwill soon have a taste of practical war if they persist\nin their mad career much longer. I hope the excitement\nwill be allayed without bloodshed, but it looks very\nimprobable now. I had two letters full of news, and\nvery interesting indeed.\nYesterday Castilla went over to Lorenzo to\nsee the operations on the Callao frigate. She has been\nrighted on an even keel, and if she can be closed\nall around, it will not be a very difficult job\nto raise her. A few days since several guns were\nfired from the castle and from the island on the\noccasion.",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Sat 9th",
+      "date_iso": "1861-02-09",
+      "place_ms": "Callao",
+      "text": "A very dull week with us\nhere on ship board. Nothing to do but go to\nquarters in the morning, and lay around all\nday. The Saranac sailed for Valparaiso yesterday.\nHer manner of leaving port was the most lubberly\naffair of the kind I ever saw, and was a subject\nof remark by every one on board of our ship. There\nare more old Bettys[?] in the service than one, so",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "The first entry continues the 3 Feb entry from leaf 0141 ('and very' / 'few papers'). 'Bettys[?]' is doubtful. 'Sumpter', 'seen' (for scene) and 'recieved' are as written. Page number [137] in the top-right corner.",
+  "summary": "Callao, 3 to 9 February 1861. The continued entry gives news from the States: cabinet officers have resigned, Col Anderson is fortifying Fort Sumter and has been reinforced by 250 men, and the Brooklyn is ordered to the scene. The writer has two letters. Castilla went to Lorenzo to see the Callao frigate, which has been righted. On Saturday 9th it is a dull week, and the Saranac sailed for Valparaiso yesterday in a lubberly manner. The entry breaks off at 'so'."
+}

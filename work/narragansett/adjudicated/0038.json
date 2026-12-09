@@ -1,0 +1,23 @@
+[
+ {
+  "first": "great",
+  "second": "",
+  "correct": "great",
+  "verdict": "first",
+  "note": "The line through the word is the long cross-stroke of its t, not a deletion."
+ },
+ {
+  "first": "Catherina",
+  "second": "Catherine",
+  "correct": "Catherine",
+  "verdict": "second",
+  "note": "Written 'St. Catherine's'."
+ },
+ {
+  "first": "Cap",
+  "second": "Capt",
+  "correct": "Capt",
+  "verdict": "equivalent",
+  "note": "Abbreviation; first reader expanded it as Cap[tain]."
+ }
+]

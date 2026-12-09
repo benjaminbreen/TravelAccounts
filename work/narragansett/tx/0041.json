@@ -1,0 +1,42 @@
+{
+  "leaf": 41,
+  "kind": "journal",
+  "running_head": "Atlantic Ocean.",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "June,",
+      "date_iso": null,
+      "place_ms": "Atlantic Ocean",
+      "text": "everything fore and aft. The hatches\nwere all battened down and the ship\nmade as comfortable as possible, so we\nshall have to wait untill it blows out.\nThe dingy was taken on deck as it\nmanifested a strong inclination to try a\nvoyage on its own account, which was not\nto be entertained for a moment, as it has\nbeen a very faithful servant, and could\nhardly be spared at the present time.\nSleep in the berths is almost out of\nthe question, as the ship labors very heavy,\nand now and then indulges in a roll that\nwould do credit to best log afloat.\nSome ludicrous falls and tumbles naturally\nensue from this state of affairs, but nothing\nserious has occurred yet. No observation\ntaken today, so we rely on dead reckoning.\nLat. 32° 30' S\nLong. 49° 30 W",
+      "lat_ms": "Lat. 32° 30' S",
+      "lon_ms": "Long. 49° 30 W",
+      "lat": -32.5,
+      "lon": -49.5
+    },
+    {
+      "continued": false,
+      "date_ms": "Sat 23d,",
+      "date_iso": "1860-06-23",
+      "place_ms": "Atlantic Ocean",
+      "text": "A heavy gale of wind all day,\nthe ship rolling heavily, as the old farner\nis afraid to carry sail enough to keep\nher easy.\nLat. 33° 41 S\nLong. 49° 31 W",
+      "lat_ms": "Lat. 33° 41 S",
+      "lon_ms": "Long. 49° 31 W",
+      "lat": -33.6833,
+      "lon": -49.5167
+    },
+    {
+      "continued": false,
+      "date_ms": "Sund 24th,",
+      "date_iso": "1860-06-24",
+      "place_ms": "Atlantic Ocean",
+      "text": "The wind died away in the\nnight, and left us almost totally becalmed,\nand a long heavy swell which made the\nship roll and thrash about as bad as in\nthe gale of yesterday. What little wind\nthere is is right ahead. The fires were\nlighted during the forenoon, and the screw set\nto work again after a few turns. the wind",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "Pencil foliation top left is not transcribed. The first entry continues the Friday 22 June entry from leaf 0040; its Lat and Long lines sit after 'dead reckoning' and are read as belonging to that entry. 'farner' (Sat 23d entry) is doubtful: it may be 'farmer'. 'there is is' repeats 'is' as written. 'dingy' and 'untill' as written. The Sund 24th entry runs on to leaf 0042.",
+  "summary": "The ship labours in a gale in the Atlantic. The hatches are battened down, and the dinghy is hoisted on deck. On Saturday 23 June the gale continues all day, the captain carrying little sail, and the ship is at lat 33 41 S, long 49 31 W. On Sunday 24 June the wind dies away, leaving a heavy swell, and the engine is set to work again."
+}

@@ -1,0 +1,71 @@
+{
+ "leaf": 173,
+ "kind": "journal",
+ "running_head": "Pacific Ocean",
+ "entries": [
+  {
+   "continued": true,
+   "date_ms": "June,",
+   "date_iso": "1861-06-18",
+   "place_ms": "Pacific Ocean",
+   "text": "The Gopher recieved some severe knocks\nduring the rolling of the vessel, which was probably\na new sensation to him.\nLat 9° 9' N Long 85° 44' W",
+   "lat_ms": "Lat 9° 9' N",
+   "lon_ms": "Long 85° 44' W",
+   "lat": 9.15,
+   "lon": -85.733
+  },
+  {
+   "continued": false,
+   "date_ms": "Wednes 19th,",
+   "date_iso": "1861-06-19",
+   "place_ms": "Pacific Ocean",
+   "text": "A fine pleasant day with a fresh\nbreeze nearly ahead. The fore and aft sails have\nbeen set part of the time, but the wind has been\ntoo sharp to use them much. Engines not working\nvery well. Distance from Acapulco 770 miles, nearly\none half the distance (20th) _Lat_ 11° 38' N Long 90° 27' W",
+   "lat_ms": "(20th) Lat 11° 38' N",
+   "lon_ms": "Long 90° 27' W",
+   "lat": 11.633,
+   "lon": -90.45
+  },
+  {
+   "continued": false,
+   "date_ms": "Thurs 20th,",
+   "date_iso": "1861-06-20",
+   "place_ms": "Pacific Ocean",
+   "text": "A fine clear day, with heavy ground\nswell from the S. _which causes the ship to roll very_\n_deeply,_ (19th) _Lat. 10° 30' N Long. 84° 14' W_",
+   "lat_ms": "(19th) Lat. 10° 30' N",
+   "lon_ms": "Long. 84° 14' W",
+   "lat": 10.5,
+   "lon": -84.233
+  },
+  {
+   "continued": false,
+   "date_ms": "Fri 21st,",
+   "date_iso": "1861-06-21",
+   "place_ms": "Pacific Ocean",
+   "text": "A beautiful day heavy swell from\nthe S. Distant from Acapulco 460 miles. Very\ndully on board. Lat, 12° 45' N Long, 92° 54' W",
+   "lat_ms": "Lat, 12° 45' N",
+   "lon_ms": "Long, 92° 54' W",
+   "lat": 12.75,
+   "lon": -92.9
+  },
+  {
+   "continued": false,
+   "date_ms": "Sat 22d,",
+   "date_iso": "1861-06-22",
+   "place_ms": "Pacific Ocean",
+   "text": "A very fine pleasant day, Wind W,\nvery light. Heavy ground swell which makes the ship\nroll deeply. Saw large shoals of skipjacks\nLat, 13° 5[?]8' N Long, 95° 2[?]8' W",
+   "lat_ms": "Lat, 13° 58' N",
+   "lon_ms": "Long, 95° 28' W",
+   "lat": 13.967,
+   "lon": -95.467
+  },
+  {
+   "continued": false,
+   "date_ms": "Sund 23d,",
+   "date_iso": "1861-06-23",
+   "place_ms": "Pacific Ocean",
+   "text": "A rainy wet, no wind, and the sea al-\nmost as smooth as a mill pond. Land was seen on\nthe starboard beam this afternoon but very distant.\nOur distance from Acapulco was only 137 miles at\nnoon, so we shall be in tomorrow if nothing occurs\nto prevent. This afternoon the outboard valve of the\ncut off of the forward cylinder became detached from\nthe stem fell into the steam chest and stopped the\nengine instantly. The steam covers were removed from\nboth chests and the cut off valves taken out of the\nforward engine; only one could be removed from the after.\nThe steel stems were found to be very much corroded,\nso much so that it would be very unsafe to trust the"
+  }
+ ],
+ "uncertain": "The latitudes labelled (20th) in the Wednes 19th entry and (19th) in the Thurs 20th entry are given under the other day as written; lat/lon fields follow the written label. In the Sat 22d position line the digits of 58 and 28 are overwritten heavily; reading doubtful (could be 53, 23). First position line '9° 9'' uncertain. 'Gopher' is a capitalised name or nickname, as written. Underlining: line under 'Lat' in 19th and under 'which causes ... 84° 14' W' in 20th. Sund 23d ends mid-sentence at foot of page.",
+ "summary": "Pacific, 18 to 23 June, bound for Acapulco: heavy ground swell, calms, skipjacks; on 23 June a cut off valve stem breaks and stops the engine."
+}

@@ -1,0 +1,1527 @@
+[
+ {
+  "type": "person",
+  "key": "flores",
+  "forms": [
+   "General Flores",
+   "Flores"
+  ],
+  "leaves": [
+   109,
+   111
+  ],
+  "what": "General Flores, head of the Ecuadorian government, visits the ship officially at Guayaquil with his aids; the writer mocks his gold-laced dress (109); he is raising troops for war with Peru (110, 111)."
+ },
+ {
+  "type": "person",
+  "key": "henry-ships-boy",
+  "forms": [
+   "Henrys"
+  ],
+  "leaves": [
+   115
+  ],
+  "what": "Owner of the ship's dog Miss Fany, in whose hammock she had her puppies (115). Possibly the writer himself."
+ },
+ {
+  "type": "person",
+  "key": "miss-fany",
+  "forms": [
+   "Miss Fany"
+  ],
+  "leaves": [
+   115
+  ],
+  "what": "The ship's dog, who has a dozen puppies in Henry's hammock and will let no one but him handle them (115)."
+ },
+ {
+  "type": "person",
+  "key": "miss-nancy",
+  "forms": [
+   "Miss Nancy"
+  ],
+  "leaves": [
+   133
+  ],
+  "what": "Alarmed when three officers stay ashore overnight on a shooting trip (133). Probably a pet or a nickname for a shipmate; the text does not say."
+ },
+ {
+  "type": "person",
+  "key": "cunningham",
+  "forms": [
+   "Cunningham"
+  ],
+  "leaves": [
+   115,
+   120
+  ],
+  "what": "Calls on the ship from the Lancaster, the first call received from that ship (115); calls again at Panama (120)."
+ },
+ {
+  "type": "person",
+  "key": "upham",
+  "forms": [
+   "Upham"
+  ],
+  "leaves": [
+   115
+  ],
+  "what": "Paymaster's clerk, disgusted with the service, leaves the ship for home at Panama (115)."
+ },
+ {
+  "type": "person",
+  "key": "evans",
+  "forms": [
+   "Evans"
+  ],
+  "leaves": [
+   115
+  ],
+  "what": "Ordinary seaman appointed paymaster's clerk in place of Upham; young, well bred, rumoured to have property (115, 116)."
+ },
+ {
+  "type": "person",
+  "key": "moore-lieut",
+  "forms": [
+   "Moore"
+  ],
+  "leaves": [
+   117
+  ],
+  "what": "Lieutenant of the Lancaster who died after falling ill at Lima, left in the charge of Assistant Surgeon Bartelotte; flags at half mast at Panama (117)."
+ },
+ {
+  "type": "person",
+  "key": "bartelotte",
+  "forms": [
+   "Bartelotte"
+  ],
+  "leaves": [
+   117
+  ],
+  "what": "Assistant Surgeon of the Lancaster, in charge of Lieutenant Moore at Lima (117)."
+ },
+ {
+  "type": "person",
+  "key": "whittaker",
+  "forms": [
+   "Whittaker"
+  ],
+  "leaves": [
+   119
+  ],
+  "what": "Officer of the Brooklyn, met at Panama with Snyder; they invite the writer's party to visit their ship (119)."
+ },
+ {
+  "type": "person",
+  "key": "snyder",
+  "forms": [
+   "Snyder"
+  ],
+  "leaves": [
+   119
+  ],
+  "what": "Officer of the Brooklyn, met at Panama with Whittaker (119)."
+ },
+ {
+  "type": "person",
+  "key": "walters-wm",
+  "forms": [
+   "Wm Walters"
+  ],
+  "leaves": [
+   119
+  ],
+  "what": "Third assistant engineer who died on board the frigate Merrimac two years before; his tomb is on the island at Panama (119)."
+ },
+ {
+  "type": "person",
+  "key": "brown-capt",
+  "forms": [
+   "Capt Brown"
+  ],
+  "leaves": [
+   124
+  ],
+  "what": "Master of the whaler Clarice of Nantucket, twenty-seven years at sea, 600 barrels in three years out; met at Paita (124, 125)."
+ },
+ {
+  "type": "person",
+  "key": "clay-mr",
+  "forms": [
+   "Mr Clay"
+  ],
+  "leaves": [
+   127
+  ],
+  "what": "Sailed in the Wyoming with his family from Callao for Panama and home (127)."
+ },
+ {
+  "type": "person",
+  "key": "castilla",
+  "forms": [
+   "Castillia",
+   "Castilla"
+  ],
+  "leaves": [
+   126,
+   137,
+   142
+  ],
+  "what": "President of Peru. An attempt on his life is reported at Callao, in which he orders soldiers to shoot seven officers (126, 127); inspects the raising of the Callao frigate at Lorenzo (137, 142)."
+ },
+ {
+  "type": "person",
+  "key": "lincoln",
+  "forms": [
+   "Abraham Lincoln"
+  ],
+  "leaves": [
+   129
+  ],
+  "what": "News of his election as President brought by the mail steamer; the South threatens secession (129)."
+ },
+ {
+  "type": "person",
+  "key": "beuhler",
+  "forms": [
+   "Beuhler"
+  ],
+  "leaves": [
+   132
+  ],
+  "what": "Goes ashore at Callao (Pisco) with the writer and finds it a poor place (132)."
+ },
+ {
+  "type": "person",
+  "key": "badlam",
+  "forms": [
+   "Mr Badlam"
+  ],
+  "leaves": [
+   135
+  ],
+  "what": "Calls on the Captain to ask why the light was refused and meets a crusty reception (135)."
+ },
+ {
+  "type": "person",
+  "key": "pearson",
+  "forms": [
+   "Mr Pearson"
+  ],
+  "leaves": [
+   136
+  ],
+  "what": "Dines on board with a friend, then visits the Bachanta (136)."
+ },
+ {
+  "type": "person",
+  "key": "napier-charlie",
+  "forms": [
+   "Charlie Napier"
+  ],
+  "leaves": [
+   140
+  ],
+  "what": "Young descendant of the old hero Napier, a midshipman or cadet in the English frigate (140)."
+ },
+ {
+  "type": "person",
+  "key": "anderson",
+  "forms": [
+   "Anderson"
+  ],
+  "leaves": [
+   142
+  ],
+  "what": "Colonel Anderson, in Fort Sumter, reported reinforced by 250 men (142)."
+ },
+ {
+  "type": "person",
+  "key": "mr-b-engineer",
+  "forms": [
+   "Mr B.",
+   "Mr B,"
+  ],
+  "leaves": [
+   112
+  ],
+  "what": "Assistant engineer suspended by the Captain for letting water into the ship during his watch; the Chief Engineer throws the blame on him (112). Initial doubtful."
+ },
+ {
+  "type": "person",
+  "key": "mr-m-chaplain",
+  "forms": [
+   "Mr M the spiritual Luff"
+  ],
+  "leaves": [
+   114
+  ],
+  "what": "Comes aboard early at Panama, probably to apologise for his behaviour the day before; called the spiritual Luff (114). Initial and rank doubtful."
+ },
+ {
+  "type": "person",
+  "key": "mrs-grundy",
+  "forms": [
+   "Mrs Grundy"
+  ],
+  "leaves": [
+   111
+  ],
+  "what": "Proverbial arbiter of propriety; the visiting English lady's father makes the visit look respectable in her eyes (111)."
+ },
+ {
+  "type": "person",
+  "key": "falstaff",
+  "forms": [
+   "Falstaff"
+  ],
+  "leaves": [
+   110
+  ],
+  "what": "Invoked: even Falstaff would reject the ragged soldiers of Guayaquil (110)."
+ },
+ {
+  "type": "person",
+  "key": "santa-claus",
+  "forms": [
+   "Old Santa Claus"
+  ],
+  "leaves": [
+   134
+  ],
+  "what": "Christmas reflection on children at home (134)."
+ },
+ {
+  "type": "person",
+  "key": "maudsley",
+  "forms": [
+   "Maudsley Sons & Field"
+  ],
+  "leaves": [
+   136
+  ],
+  "what": "London engine makers of the Bachanta's engines (136)."
+ },
+ {
+  "type": "ship",
+  "key": "andes",
+  "forms": [
+   "Andes"
+  ],
+  "leaves": [
+   111
+  ],
+  "what": "English propeller steamer arrives at Guayaquil from Panama with no news (111)."
+ },
+ {
+  "type": "ship",
+  "key": "st-marys",
+  "forms": [
+   "St. Marys"
+  ],
+  "leaves": [
+   111,
+   114
+  ],
+  "what": "American ship at Panama with 50 cases of Panama fever (111, 114); one of her lieutenants is sent away drunk from the Ward Room (114)."
+ },
+ {
+  "type": "ship",
+  "key": "lancaster",
+  "forms": [
+   "Lancaster"
+  ],
+  "leaves": [
+   111,
+   114,
+   115,
+   117,
+   118,
+   120,
+   121
+  ],
+  "what": "American ship of the squadron, flagship at Panama; the writer visits her and attends service (111, 114, 116); Lieutenant Moore dies (117); her men quarrel ashore (118); Cunningham calls from her (115, 120)."
+ },
+ {
+  "type": "ship",
+  "key": "mutinee",
+  "forms": [
+   "Mutinee"
+  ],
+  "leaves": [
+   115,
+   121
+  ],
+  "what": "A vessel at Panama, 'sailed into port under canvass' (115); men visit her (121). Name doubtful."
+ },
+ {
+  "type": "ship",
+  "key": "guatimala",
+  "forms": [
+   "Guatimala",
+   "Gautamala"
+  ],
+  "leaves": [
+   116
+  ],
+  "what": "Steamer arrived from San Francisco with mails on 4 Nov (116); on 5 Nov the writer says he mistook the name: the Cortez came from San Francisco and the Gautamala from the Mexican Coast (116)."
+ },
+ {
+  "type": "ship",
+  "key": "cortez",
+  "forms": [
+   "Cortez"
+  ],
+  "leaves": [
+   116
+  ],
+  "what": "Steamer that arrived from San Francisco at Panama (116)."
+ },
+ {
+  "type": "ship",
+  "key": "brooklyn",
+  "forms": [
+   "Brooklyn"
+  ],
+  "leaves": [
+   117,
+   119,
+   142
+  ],
+  "what": "Steam sloop; her engineer visits (117); officers visit from Aspinwall (119); ordered to the scene of disturbance in South Carolina (142)."
+ },
+ {
+  "type": "ship",
+  "key": "merrimac",
+  "forms": [
+   "Merrimac"
+  ],
+  "leaves": [
+   119
+  ],
+  "what": "Frigate in which Wm Walters died two years earlier (119)."
+ },
+ {
+  "type": "ship",
+  "key": "cyane",
+  "forms": [
+   "Cyane"
+  ],
+  "leaves": [
+   120
+  ],
+  "what": "Sloop that came in to Panama from Realejo to be relieved after nine days sailing sixty miles in the bay (120)."
+ },
+ {
+  "type": "ship",
+  "key": "clarice",
+  "forms": [
+   "Clarice"
+  ],
+  "leaves": [
+   124,
+   125
+  ],
+  "what": "Whaler of Nantucket, Capt Brown, at Paita; sails on another cruise (124, 125)."
+ },
+ {
+  "type": "ship",
+  "key": "wyoming",
+  "forms": [
+   "Wyoming"
+  ],
+  "leaves": [
+   125,
+   127
+  ],
+  "what": "Reported on her way to Panama (125); sailed from Callao on the 16th with Mr Clay and family (127)."
+ },
+ {
+  "type": "ship",
+  "key": "peruana",
+  "forms": [
+   "Peruana"
+  ],
+  "leaves": [
+   127
+  ],
+  "what": "Steamer that comes in and sails at Callao (127)."
+ },
+ {
+  "type": "ship",
+  "key": "inca",
+  "forms": [
+   "Inca"
+  ],
+  "leaves": [
+   127,
+   141
+  ],
+  "what": "Steamer bringing hog boats from Guayaquil to Callao for lard oil (127, 141)."
+ },
+ {
+  "type": "ship",
+  "key": "archer",
+  "forms": [
+   "Archer"
+  ],
+  "leaves": [
+   128
+  ],
+  "what": "Whaler of New Bedford at Callao; the Captain gives the writer whales teeth and a jackanknife (128)."
+ },
+ {
+  "type": "ship",
+  "key": "calypso",
+  "forms": [
+   "Calypso",
+   "Clypso"
+  ],
+  "leaves": [
+   129,
+   133,
+   136,
+   138,
+   141
+  ],
+  "what": "English sloop of war, an old frigate razeed; salutes the Peruvian flag (129); goes to the Chinchas (133); the English Admiral inspects her (138); sails north (141)."
+ },
+ {
+  "type": "ship",
+  "key": "arizonia",
+  "forms": [
+   "Arizonia"
+  ],
+  "leaves": [
+   133
+  ],
+  "what": "Frigate that came over from Lorenzo and anchors inside the ship at Callao (133)."
+ },
+ {
+  "type": "ship",
+  "key": "thisbee",
+  "forms": [
+   "Thisbee"
+  ],
+  "leaves": [
+   133,
+   141
+  ],
+  "what": "French sloop of war; leaves (133) and sails for home after a cruise of three and a half years (141)."
+ },
+ {
+  "type": "ship",
+  "key": "bachanta",
+  "forms": [
+   "Bachanta"
+  ],
+  "leaves": [
+   135,
+   136,
+   137,
+   138,
+   139
+  ],
+  "what": "English steam frigate of 50 guns, flagship of the Rear Admiral, arrives at Callao (135); saluted and visited; the writer describes her engines (136, 139, 140)."
+ },
+ {
+  "type": "ship",
+  "key": "minnesota",
+  "forms": [
+   "Minnesota"
+  ],
+  "leaves": [
+   135
+  ],
+  "what": "American steam frigate, used as the class to which the Bachanta belongs, though smaller (135)."
+ },
+ {
+  "type": "ship",
+  "key": "saranac",
+  "forms": [
+   "Saranac"
+  ],
+  "leaves": [
+   138,
+   141,
+   142
+  ],
+  "what": "American ship back from a cruise to look for the Levant (138); her engineers dine and her officers visit (141); sails for Valparaiso (142)."
+ },
+ {
+  "type": "ship",
+  "key": "levant",
+  "forms": [
+   "Levant"
+  ],
+  "leaves": [
+   138
+  ],
+  "what": "Ship sought by the Saranac without news (138)."
+ },
+ {
+  "type": "ship",
+  "key": "callao-frigate",
+  "forms": [
+   "Callao frigate"
+  ],
+  "leaves": [
+   137,
+   142
+  ],
+  "what": "Peruvian frigate being raised at Lorenzo; Castilla goes to see it (137, 142)."
+ },
+ {
+  "type": "place",
+  "key": "guayaquil",
+  "forms": [
+   "Guayaquil"
+  ],
+  "leaves": [
+   110,
+   127,
+   141
+  ],
+  "what": "River port; hot, with one principal street on the river bank (108); the writer goes ashore and finds it wretched (109); hats made here (110); hogs shipped from here (127, 141)."
+ },
+ {
+  "type": "place",
+  "key": "atlantic",
+  "forms": [
+   "Atlantic"
+  ],
+  "leaves": [
+   108,
+   113
+  ],
+  "what": "The Atlantic tropics, a comparison for heat (108, 113)."
+ },
+ {
+  "type": "place",
+  "key": "peru",
+  "forms": [
+   "Peru"
+  ],
+  "leaves": [
+   110
+  ],
+  "what": "War with Peru is imminent (110); the writer is at Paita, Peru (124)."
+ },
+ {
+  "type": "place",
+  "key": "panama",
+  "forms": [
+   "Pannama",
+   "Panama"
+  ],
+  "leaves": [
+   111,
+   113,
+   114,
+   119,
+   121,
+   125,
+   127,
+   128,
+   133,
+   136,
+   140,
+   141,
+   143
+  ],
+  "what": "Station headquarters; the ship arrives 28 Oct (114) and stays to 12 Nov (114-120); railway station and old town described (117, 118)."
+ },
+ {
+  "type": "place",
+  "key": "panama-bay",
+  "forms": [
+   "Panama Bay"
+  ],
+  "leaves": [
+   121
+  ],
+  "what": "Heading of the position line on the way out (121)."
+ },
+ {
+  "type": "place",
+  "key": "san-francisco",
+  "forms": [
+   "San Francisco"
+  ],
+  "leaves": [
+   116,
+   129
+  ],
+  "what": "Port from which mail steamers come (111, 116, 129)."
+ },
+ {
+  "type": "place",
+  "key": "puna",
+  "forms": [
+   "Puna"
+  ],
+  "leaves": [
+   112
+  ],
+  "what": "Place on the river where a canoe takes off the pilot (112)."
+ },
+ {
+  "type": "place",
+  "key": "paita",
+  "forms": [
+   "Paita",
+   "Payta"
+  ],
+  "leaves": [
+   120,
+   121,
+   123,
+   125
+  ],
+  "what": "Peruvian port of call; sterile town of bamboo and mud, supplies whalers (123-125)."
+ },
+ {
+  "type": "place",
+  "key": "callao",
+  "forms": [
+   "Callao"
+  ],
+  "leaves": [
+   117,
+   119,
+   120,
+   125,
+   126,
+   132,
+   133,
+   137,
+   138,
+   142
+  ],
+  "what": "Chief Peruvian port, anchorage of the ship from 23 Nov 1860 (126-143)."
+ },
+ {
+  "type": "place",
+  "key": "lima",
+  "forms": [
+   "Lima"
+  ],
+  "leaves": [
+   117,
+   128,
+   133,
+   134
+  ],
+  "what": "Capital; Lieutenant Moore sickens there (117); writer visits it (128, 134)."
+ },
+ {
+  "type": "place",
+  "key": "valparaiso",
+  "forms": [
+   "Valparaiso"
+  ],
+  "leaves": [
+   120,
+   129,
+   133,
+   138,
+   142
+  ],
+  "what": "Mail steamer comes from there (133, 136); rumoured destination (120); the Saranac sails for it (142)."
+ },
+ {
+  "type": "place",
+  "key": "realejo",
+  "forms": [
+   "Realejo"
+  ],
+  "leaves": [
+   120
+  ],
+  "what": "Station from which the Cyane came (120)."
+ },
+ {
+  "type": "place",
+  "key": "aspinwall",
+  "forms": [
+   "Aspinwall"
+  ],
+  "leaves": [
+   119
+  ],
+  "what": "Atlantic terminus of the Panama railway, where the Brooklyn lies (119)."
+ },
+ {
+  "type": "place",
+  "key": "chiriqui",
+  "forms": [
+   "Chiriqui"
+  ],
+  "leaves": [
+   117
+  ],
+  "what": "Surveying commission from which an engineer returns (117)."
+ },
+ {
+  "type": "place",
+  "key": "lobos-islands",
+  "forms": [
+   "Lobos Islands"
+  ],
+  "leaves": [
+   125
+  ],
+  "what": "Passed north of Callao, with pelicans (125)."
+ },
+ {
+  "type": "place",
+  "key": "chincha-islands",
+  "forms": [
+   "Chincha",
+   "Chinchas"
+  ],
+  "leaves": [
+   127,
+   129,
+   130,
+   132,
+   133
+  ],
+  "what": "Guano islands; the ship stops there on the way to Pisco and back (127, 129, 131-133)."
+ },
+ {
+  "type": "place",
+  "key": "lorenzo",
+  "forms": [
+   "Lorenzo"
+  ],
+  "leaves": [
+   130,
+   133,
+   136,
+   137,
+   142
+  ],
+  "what": "San Lorenzo, island off Callao; seine fishing, raising of the Callao frigate, target practice (130, 133, 136, 137, 142)."
+ },
+ {
+  "type": "place",
+  "key": "pisco",
+  "forms": [
+   "Pisco"
+  ],
+  "leaves": [
+   130,
+   131
+  ],
+  "what": "Port reached 7 Dec after the Chinchas; iron pier, guano trade; the writer was there ten years before (130, 131)."
+ },
+ {
+  "type": "place",
+  "key": "nantucket",
+  "forms": [
+   "Nantucket"
+  ],
+  "leaves": [
+   124
+  ],
+  "what": "Home of Capt Brown of the Clarice (124)."
+ },
+ {
+  "type": "place",
+  "key": "new-bedford",
+  "forms": [
+   "New Bedford"
+  ],
+  "leaves": [
+   128
+  ],
+  "what": "Home port of the whaler Archer (128)."
+ },
+ {
+  "type": "place",
+  "key": "mexican-coast",
+  "forms": [
+   "Mexican Coast"
+  ],
+  "leaves": [
+   116
+  ],
+  "what": "Where the Gautamala came from (116)."
+ },
+ {
+  "type": "place",
+  "key": "south-carolina",
+  "forms": [
+   "South Carolina"
+  ],
+  "leaves": [
+   137
+  ],
+  "what": "Has voted itself out of the Union (137); in a deplorable condition (142)."
+ },
+ {
+  "type": "place",
+  "key": "fort-sumter",
+  "forms": [
+   "Fort Sumpter"
+  ],
+  "leaves": [
+   142
+  ],
+  "what": "Col Anderson fortifies himself there (142)."
+ },
+ {
+  "type": "place",
+  "key": "vancouvers-island",
+  "forms": [
+   "Vancouver's"
+  ],
+  "leaves": [
+   140
+  ],
+  "what": "Destination of the English frigate (140)."
+ },
+ {
+  "type": "place",
+  "key": "oregon",
+  "forms": [
+   "Oregon"
+  ],
+  "leaves": [
+   140
+  ],
+  "what": "Named with Panama as the next destination of the English frigate (140)."
+ },
+ {
+  "type": "place",
+  "key": "england",
+  "forms": [
+   "England"
+  ],
+  "leaves": [
+   139
+  ],
+  "what": "Bachanta steamed only eleven days since leaving England (139)."
+ },
+ {
+  "type": "place",
+  "key": "old-albion",
+  "forms": [
+   "Old Albions"
+  ],
+  "leaves": [
+   140
+  ],
+  "what": "England, in the writer's good wishes (140)."
+ },
+ {
+  "type": "place",
+  "key": "london",
+  "forms": [
+   "London"
+  ],
+  "leaves": [
+   136
+  ],
+  "what": "Seat of the firm that made the Bachanta's engines (136)."
+ },
+ {
+  "type": "place",
+  "key": "grand-plaza",
+  "forms": [
+   "Grand Plaza"
+  ],
+  "leaves": [
+   132,
+   134
+  ],
+  "what": "Main plaza and market of Lima (132; Christmas festivities 134)."
+ },
+ {
+  "type": "place",
+  "key": "balle-de-oro-hotel",
+  "forms": [
+   "Balle de Oro Hotel"
+  ],
+  "leaves": [
+   134
+  ],
+  "what": "Hotel in Lima where the writer takes a room at Christmas (134). First word doubtful."
+ },
+ {
+  "type": "people",
+  "key": "peruvians",
+  "forms": [
+   "Peruvian",
+   "Peruvians"
+  ],
+  "leaves": [
+   108,
+   128,
+   129,
+   131,
+   141
+  ],
+  "what": "Peruvian men of war at Guayaquil (108); Peruvian lead coin (128); Peruvian ladies visit the ship and speak no English (141)."
+ },
+ {
+  "type": "people",
+  "key": "english",
+  "forms": [
+   "English"
+  ],
+  "leaves": [
+   111,
+   113,
+   117,
+   125,
+   126,
+   127,
+   128,
+   129,
+   133,
+   136,
+   137,
+   139,
+   140,
+   141
+  ],
+  "what": "English ships and persons at Guayaquil and Callao: a steamer, a barque, a sloop of war, the Admiral (111, 123, 129, 136)."
+ },
+ {
+  "type": "people",
+  "key": "scotchmen",
+  "forms": [
+   "Scotchmen"
+  ],
+  "leaves": [
+   139
+  ],
+  "what": "Two of the Bachanta's engineers (139)."
+ },
+ {
+  "type": "people",
+  "key": "americans",
+  "forms": [
+   "Americans"
+  ],
+  "leaves": [
+   118,
+   139
+  ],
+  "what": "Americans at Panama (118); contrasted with the English (139)."
+ },
+ {
+  "type": "people",
+  "key": "spanish",
+  "forms": [
+   "Spanish"
+  ],
+  "leaves": [
+   118,
+   132,
+   137
+  ],
+  "what": "Spanish engineers built the ramparts at Panama (118); Spanish ladies visit (137)."
+ },
+ {
+  "type": "people",
+  "key": "bolivians",
+  "forms": [
+   "Bolivians"
+  ],
+  "leaves": [
+   135
+  ],
+  "what": "Peru is on bad terms with them (135)."
+ },
+ {
+  "type": "people",
+  "key": "french",
+  "forms": [
+   "French"
+  ],
+  "leaves": [
+   133
+  ],
+  "what": "The Thisbee is a French sloop of war (133)."
+ },
+ {
+  "type": "people",
+  "key": "negroes",
+  "forms": [
+   "negroes"
+  ],
+  "leaves": [
+   134
+  ],
+  "what": "With the natives, sold food at the Christmas festivities in Lima (134)."
+ },
+ {
+  "type": "people",
+  "key": "natives",
+  "forms": [
+   "natives"
+  ],
+  "leaves": [
+   134
+  ],
+  "what": "At the Lima Christmas festivities (134)."
+ },
+ {
+  "type": "people",
+  "key": "europeans",
+  "forms": [
+   "Europeans"
+  ],
+  "leaves": [
+   110
+  ],
+  "what": "In demand to join the Ecuadorian artillery (110)."
+ },
+ {
+  "type": "people",
+  "key": "trogans",
+  "forms": [
+   "Trogans"
+  ],
+  "leaves": [
+   123
+  ],
+  "what": "The engines work like Trogans (Trojans) against the head wind (123). Reading doubtful."
+ },
+ {
+  "type": "people",
+  "key": "tartar",
+  "forms": [
+   "Tartar"
+  ],
+  "leaves": [
+   114
+  ],
+  "what": "Panama is hot enough to satisfy a Tartar (114)."
+ },
+ {
+  "type": "word",
+  "key": "senoritas",
+  "forms": [
+   "senoritas"
+  ],
+  "leaves": [
+   121,
+   125
+  ],
+  "what": "Spanish, young women: 'the fair senoritas' (121); bathing at Paita (125)."
+ },
+ {
+  "type": "word",
+  "key": "sombreros",
+  "forms": [
+   "sombreros"
+  ],
+  "leaves": [
+   110
+  ],
+  "what": "Spanish, hats; the writer buys 5 Guayaquil hats (110)."
+ },
+ {
+  "type": "word",
+  "key": "capitan",
+  "forms": [
+   "Capitan"
+  ],
+  "leaves": [
+   135
+  ],
+  "what": "Spanish, captain; the writer calls his Captain 'the valiant Capitan' (135)."
+ },
+ {
+  "type": "word",
+  "key": "fonda",
+  "forms": [
+   "Fonda"
+  ],
+  "leaves": [
+   132
+  ],
+  "what": "Spanish, inn; a poor one at Pisco/Callao (132)."
+ },
+ {
+  "type": "word",
+  "key": "hombresse",
+  "forms": [
+   "hombresse"
+  ],
+  "leaves": [
+   132
+  ],
+  "what": "Spanish, men (132)."
+ },
+ {
+  "type": "word",
+  "key": "mayor-domo",
+  "forms": [
+   "mayor domo"
+  ],
+  "leaves": [
+   132
+  ],
+  "what": "Spanish, steward or manager; applied to an old cross-eyed woman in the Fonda (132)."
+ },
+ {
+  "type": "word",
+  "key": "pater-familas",
+  "forms": [
+   "Pater familas"
+  ],
+  "leaves": [
+   111
+  ],
+  "what": "Latin, father of the family; the English lady's father (111)."
+ },
+ {
+  "type": "word",
+  "key": "per-diem",
+  "forms": [
+   "per diem"
+  ],
+  "leaves": [
+   110
+  ],
+  "what": "Latin, per day; pay of $1.20 for recruits (110)."
+ },
+ {
+  "type": "word",
+  "key": "en-route",
+  "forms": [
+   "en route"
+  ],
+  "leaves": [
+   127
+  ],
+  "what": "French, on the way; the Wyoming goes en route for home (127)."
+ },
+ {
+  "type": "word",
+  "key": "instanter",
+  "forms": [
+   "instanter"
+  ],
+  "leaves": [
+   132
+  ],
+  "what": "Latin, at once (132)."
+ },
+ {
+  "type": "word",
+  "key": "chow-chow",
+  "forms": [
+   "chow chow"
+  ],
+  "leaves": [
+   134
+  ],
+  "what": "Slang for food, at the Lima Christmas booths (134)."
+ },
+ {
+  "type": "word",
+  "key": "carnival",
+  "forms": [
+   "Carnival"
+  ],
+  "leaves": [
+   143
+  ],
+  "what": "The three-day festival at Callao ending on Thursday night in a burial ceremony (143)."
+ },
+ {
+  "type": "word",
+  "key": "runners",
+  "forms": [
+   "runners"
+  ],
+  "leaves": [
+   126,
+   143
+  ],
+  "what": "Agents who come aboard at Callao (126); sailor runners attempt to board a merchant ship and the mate fires on them (143)."
+ },
+ {
+  "type": "word",
+  "key": "luff",
+  "forms": [
+   "Luff",
+   "Lufs"
+  ],
+  "leaves": [
+   111,
+   114,
+   121
+  ],
+  "what": "Slang for lieutenant: the first lieutenant is the 1st Luff (121); 'one of the Lufs' plays the guitar (111); 'the spiritual Luff' (114)."
+ },
+ {
+  "type": "word",
+  "key": "johnny-shark",
+  "forms": [
+   "Johnny"
+  ],
+  "leaves": [
+   122
+  ],
+  "what": "Nickname for a shark hooked from the poop, which escapes with the hook (122)."
+ },
+ {
+  "type": "word",
+  "key": "jack",
+  "forms": [
+   "Jack"
+  ],
+  "leaves": [
+   123
+  ],
+  "what": "Sailor's name for a seaman: Jack examines the hawk (123)."
+ },
+ {
+  "type": "word",
+  "key": "shoulder-straps",
+  "forms": [
+   "_shoulder_ _straps_"
+  ],
+  "leaves": [
+   111
+  ],
+  "what": "Slang for the officers, in their store clothes to receive the English lady (111)."
+ },
+ {
+  "type": "word",
+  "key": "valiant-commander",
+  "forms": [
+   "valiant commander",
+   "valiant"
+  ],
+  "leaves": [
+   135,
+   136,
+   137
+  ],
+  "what": "The writer's mocking term for the Captain (135-137)."
+ },
+ {
+  "type": "word",
+  "key": "venerable-skipper",
+  "forms": [
+   "venerable skipper"
+  ],
+  "leaves": [
+   112,
+   123
+  ],
+  "what": "The Captain (112, 123)."
+ },
+ {
+  "type": "word",
+  "key": "yankee",
+  "forms": [
+   "Yankee",
+   "Yankees"
+  ],
+  "leaves": [
+   118,
+   134,
+   139,
+   140
+  ],
+  "what": "Americans: the Panama railroad is Yankee in every feature (118); Yankees keep a higher polish than the English (139); Yankee doughnuts (134)."
+ },
+ {
+  "type": "word",
+  "key": "john-bull",
+  "forms": [
+   "John Bull",
+   "Johns"
+  ],
+  "leaves": [
+   140
+  ],
+  "what": "The English, for whom the Armstrong gun is made (140)."
+ },
+ {
+  "type": "word",
+  "key": "old-bettys",
+  "forms": [
+   "old Bettys"
+  ],
+  "leaves": [
+   142
+  ],
+  "what": "Slang for fussy old seamen or officers (142). Reading doubtful."
+ },
+ {
+  "type": "word",
+  "key": "barleycorn",
+  "forms": [
+   "Barleycorn"
+  ],
+  "leaves": [
+   143
+  ],
+  "what": "John Barleycorn, drink: the forward officers patronise him freely (143)."
+ },
+ {
+  "type": "word",
+  "key": "sloffendiser",
+  "forms": [
+   "Sloffendiser"
+  ],
+  "leaves": [
+   139
+  ],
+  "what": "Nickname given by his acquaintances to an Assistant Engineer who dines on board (139). Reading doubtful."
+ },
+ {
+  "type": "word",
+  "key": "paris-of-south-america",
+  "forms": [
+   "Paris of South America"
+  ],
+  "leaves": [
+   119
+  ],
+  "what": "The writer's name for the port to which he longs to return after Panama, probably Valparaiso (119)."
+ },
+ {
+  "type": "goods",
+  "key": "guayaquil-hats",
+  "forms": [
+   "Guayaquil hats",
+   "hats",
+   "hat-"
+  ],
+  "leaves": [
+   110
+  ],
+  "what": "Fine hats, $1 to $20, with a world reputation; almost everyone on the ship buys one (110)."
+ },
+ {
+  "type": "goods",
+  "key": "guano",
+  "forms": [
+   "guano"
+  ],
+  "leaves": [
+   131
+  ],
+  "what": "Taken from the Chincha Islands by track, dump cars and launches to the ships; a source of great revenue to Peru (131)."
+ },
+ {
+  "type": "goods",
+  "key": "coal",
+  "forms": [
+   "coal"
+  ],
+  "leaves": [
+   108,
+   114,
+   116,
+   117,
+   119,
+   122,
+   123,
+   124,
+   127,
+   136,
+   139
+  ],
+  "what": "Coaling ship at Panama and Callao, in lighters; the Captain is dismayed at consumption (114, 115, 117, 123, 127, 139)."
+ },
+ {
+  "type": "goods",
+  "key": "whale-oil",
+  "forms": [
+   "of oil",
+   "oil casks",
+   "made into oil"
+  ],
+  "leaves": [
+   127,
+   128,
+   130
+  ],
+  "what": "Two casks of oil obtained from the Archer (128); lard oil made from hogs (127)."
+ },
+ {
+  "type": "goods",
+  "key": "whales-teeth",
+  "forms": [
+   "whales teeth"
+  ],
+  "leaves": [
+   128
+  ],
+  "what": "Given to the writer by the master of the Archer (128)."
+ },
+ {
+  "type": "goods",
+  "key": "hogs",
+  "forms": [
+   "hog boat",
+   "hogs"
+  ],
+  "leaves": [
+   127,
+   141
+  ],
+  "what": "Brought from Guayaquil to Callao for lard oil (127, 141)."
+ },
+ {
+  "type": "goods",
+  "key": "whiskey",
+  "forms": [
+   "whiskey"
+  ],
+  "leaves": [
+   114,
+   135,
+   139
+  ],
+  "what": "Barrel brought aboard for the mess (135); officers fond of it (138, 139)."
+ },
+ {
+  "type": "goods",
+  "key": "gold-coin",
+  "forms": [
+   "yellow coin",
+   "American gold"
+  ],
+  "leaves": [
+   128,
+   141
+  ],
+  "what": "Crew paid in gold (128); American gold worth 28 per cent more (141)."
+ },
+ {
+  "type": "goods",
+  "key": "oranges",
+  "forms": [
+   "oranges"
+  ],
+  "leaves": [
+   132
+  ],
+  "what": "Bought at the pier (132)."
+ },
+ {
+  "type": "goods",
+  "key": "ale",
+  "forms": [
+   "ale"
+  ],
+  "leaves": [
+   132
+  ],
+  "what": "A bottle drunk at a shop (132)."
+ }
+]

@@ -1,0 +1,20 @@
+{
+  "leaf": 75,
+  "kind": "journal",
+  "running_head": "Callao.",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "",
+      "date_iso": "1860-08-29",
+      "place_ms": "",
+      "text": "given him, so as he could bring a\nship into port with some credit to\nhimself and to the country to which\nhe belongs. A boat from the Wyoming\ncame alongside as soon as the anchor\nwas down, with one of the Lieut[enant]s. and\na suggestion from Capt[ain] Mitchell that\nhe should anchor on their port quarter,\nbut the effort and anxiety of coming\ninto port was quite enough for the weak\nbrain of our Capt[ain]. and the order was\ngiven to draw the fires; so we shall be\nbe a permanency for some time, at least.\nA large number of ships are laying here,\nmostly guano men, but only one or two\nmen[?] of war. The Wyoming is stationed here\nand has ben here some three months. The\nPeruvians have two large screw frigates of\nEnglish build; but they are formidable in\nappearance only with the present owners. One\nis laying over to San Lorenzo for some miss-\ndemeanor not clearly understood. The Americ[an] [cut]\nflys at a large number of peaks. which\nis a very gratifying sight to ourselves.\nThe castle remains about the same as when\nI saw it ten years ago but we lay too\nfar out for me to recognise any of the\nold land marks which I saw then.\nModern improvements have been adopted\nto some extent, and they boast a lighthouse\non San Lorenzo, and a real railroad to\nLima, which is a great convenience to the\ncitizens of both places.\nMuch disappointment was felt.",
+      "lat_ms": "Lat 14° 09'[?] S",
+      "lon_ms": "Long 77° 09'[?] W",
+      "lat": -14.15,
+      "lon": -77.15
+    }
+  ],
+  "uncertain": "Running head 'Callao.'; the margin 'Aug -' at the top applies to the page. The entry begins mid-sentence and carries on from the foot of leaf 0074 (Wed 28th), so it is marked continued and gets no date_ms. date_iso follows the 28th-29th reading from 0074. The sideways margin figures at the foot of the page (Lat 14 09 S, Long 77 09 W) are hard to read; they are recorded as read with [?] and the numeric lat and lon rest on that reading. 'men of war' is doubtful at 'mens of war'; the first letters are hard to read. 'The Americ[an] [cut]': the word is cut at the edge of the top half and the next word is on the bottom half. 'miss-demeanor' is split across a line with a hyphen as written.",
+  "summary": "Callao, late August 1860. The ship has come into port with the help of a boat from the Wyoming and a suggestion from Captain Mitchell. The fires are drawn, and the ship will stay for some time. The writer describes the anchorage: guano ships, a Wyoming on station for three months, two Peruvian frigates, a gratifying number of American flags, and the castle, which he saw ten years before. The lighthouse on San Lorenzo and the railroad to Lima are new."
+}

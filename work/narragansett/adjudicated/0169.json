@@ -1,0 +1,16 @@
+[
+  {
+    "first": "Done",
+    "second": "",
+    "correct": "June",
+    "verdict": "second",
+    "note": "the word is the margin month June, not part of the text"
+  },
+  {
+    "first": "Leat",
+    "second": "Lat",
+    "correct": "Lat",
+    "verdict": "second",
+    "note": "the writer's capital L has a loop that looks like 'Le'; same form in the Lat lines on this page"
+  }
+]

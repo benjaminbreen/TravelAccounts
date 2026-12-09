@@ -1,0 +1,31 @@
+{
+ "leaf": 53,
+ "kind": "journal",
+ "running_head": "Straits of Magellan.",
+ "entries": [
+  {
+   "continued": true,
+   "date_ms": "July.",
+   "date_iso": "1860-07-15",
+   "place_ms": "Straits of Magellan.",
+   "text": "The whole number of people is about\n120. and their term of service is two years.\nThey are supplied with provisions every three\nmonths by a ship sent out by the Chilian\ngoverment. The vessel was expected in May.\nbut as she has not yet arrived the\nGovernor entertains fears of her safety. Some\nof the luxuries of life such as tea sugar\nand some other articles are very much in demand\nbut as we are not overburdened with stores.\nwe shall not be able to supply them.\nFish and game abound. and deer are found\nin the vicinity. but not in large numbers.\nFurs are obtained in small quantities from\nthe Indians. but I did not learn in\nwhat amount. Our young friend obtained\na number of books for which he seemed very\ngrateful. for Pantigonian literature is hardly up\nto the standard of American and English.\nBooks are indeed a great treat to any who\nare banished to such a dreary place. and no\none could begrudge them any. if they had it\nin their power to give them. There is a plenty\nof wood to be obtained, here but it is soft-\npine and hardly fit for ships use. The\nhills are all covered with snow. and look as\ncold as our own hills. in winter season. The\nweather has been very stormy today. but our\nanchoring ground is good and we lay very comf-\nortable. and have a good nights rest",
+   "lat_ms": "",
+   "lon_ms": "",
+   "lat": null,
+   "lon": null
+  },
+  {
+   "continued": false,
+   "date_ms": "Mond 16th,",
+   "date_iso": "1860-07-16",
+   "place_ms": "Straits of Magellan.",
+   "text": "We remained at our anchorage all\nday as the weather has been so stormy that\nthe Capt did not deem it prudent to\nstart. The Spray went ashore once or twice.",
+   "lat_ms": "",
+   "lon_ms": "",
+   "lat": null,
+   "lon": null
+  }
+ ],
+ "uncertain": "'Spray' at the foot is read as a name (a boat?). Entry for Mond 16th continues on the next leaf. 'ships use' and 'nights rest' have no apostrophes. 'goverment' is written with one m (as I read it). Final full stop after 'rest' absent.",
+ "summary": "15 July continued: the writer describes Sandy Point's population, supplies, books given to the young Englishman, and the weather; on 16 July the ship stays at anchor because of storms."
+}

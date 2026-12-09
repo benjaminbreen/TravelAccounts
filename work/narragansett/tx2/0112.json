@@ -1,0 +1,33 @@
+{
+ "leaf": 112,
+ "kind": "journal",
+ "running_head": "Guayaquil",
+ "entries": [
+  {
+   "continued": true,
+   "date_ms": "",
+   "date_iso": null,
+   "place_ms": "Guayaquil",
+   "margin": "",
+   "text": "is solemn convention in a tree. Half way\ndown the river. we passed a guard brig. and\na fort with a crowd of ragmuffin soldiers.\nwho assembled on the top of a hill to see\nus pass by. At Puna we made a signal. and\na canoe came off with one man to take the\npilot when he left. We made slow progress. as\nwe had wind and tide against us. and the\nengines did not work up to their average\nspeed. However we got out far enough to\ndischarge the pilot just before sunset. and\nhe departed in his little craft. with the best\nwishes of all. Probably he will not entertain\nvery exalted ideas of American hospitality. for he\nleft without any thing given him to eat during his\nreturn. I learn the fee for piloting is",
+   "lat_ms": "",
+   "lon_ms": "",
+   "lat": null,
+   "lon": null
+  },
+  {
+   "continued": false,
+   "date_ms": "Tues 23d.",
+   "date_iso": "1860-10-23",
+   "place_ms": "Guayaquil",
+   "margin": "",
+   "text": "Tues 23^d^. Screw up this morning and a\nfine 6 knot breeze on our port quarter. The\nfresh water distiller was started to fill up\nthe empty tanks. Mr B one of the Ass[istan]t Enginer\nwas suspended by the Captain this morning for\nallowing water to get into the ship during\nhis watch. The Chief Engineer acted very shabby\nin the matter. throwing the blame entirely on\nMr B. after he had given an order to use the\nhose on the bearings. It will probably not last\na very long time. as the services of all the Eng[inee]rs\nare required when steaming. In the afternoon.\nthe Pursers Clerk. and one of the masters mates\nindulged in a rough and tumble fight on some\npetty affair. and were both soundly reprimanded\nby the venerable skipper. The clerk appeared to have\nthe disadvantage. for his face was badly marked up.\nLat 2° 31' S Long 81° 22' W",
+   "lat_ms": "Lat 2° 31' S",
+   "lon_ms": "Long 81° 22' W",
+   "lat": -2.517,
+   "lon": -81.367
+  }
+ ],
+ "uncertain": "First line begins mid-sentence (continues from leaf 0111, 22 Oct); margin has 'Oct -'. 'is solemn convention in a tree' as written: first word may be 'is' or another short word. Sentence 'I learn the fee for piloting is' breaks off with no sum given. 'Mr B' is the writer's abbreviation with a flourish, may continue in a letter or two; 'Enginer' as written. 'Tues 23d' with d superscript underlined. 'discharge' first letters overwritten. 'ragmuffin' as written.",
+ "summary": "Guayaquil, end of 22 October and 23 October (1860). Going down the river the ship passes a guard brig and a fort, drops the pilot at Puna and heads out; on the 23rd an assistant engineer is suspended, and the pursers clerk and a masters mate fight. Lat 2 31 S, Long 81 22 W."
+}

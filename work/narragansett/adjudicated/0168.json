@@ -1,0 +1,29 @@
+[
+  {
+    "first": "June",
+    "second": "",
+    "correct": "June",
+    "verdict": "equivalent",
+    "note": "margin month; the first reader copied it into the text, the second put it in date_ms"
+  },
+  {
+    "first": "stayed",
+    "second": "staid",
+    "correct": "staid",
+    "verdict": "second"
+  },
+  {
+    "first": "valiant",
+    "second": "valaint",
+    "correct": "valaint",
+    "verdict": "second",
+    "note": "writer's spelling"
+  },
+  {
+    "first": "Louff",
+    "second": "Luff",
+    "correct": "Louff",
+    "verdict": "first",
+    "note": "writer's spelling; earlier on the page he writes 'luff'"
+  }
+]

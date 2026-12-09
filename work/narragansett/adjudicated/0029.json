@@ -1,0 +1,44 @@
+[
+ {
+  "first": "",
+  "second": "He",
+  "correct": "&c",
+  "verdict": "neither",
+  "note": "\"cocked hat &c and went\"; partly under a stain"
+ },
+ {
+  "first": "the",
+  "second": "this",
+  "correct": "this",
+  "verdict": "second",
+  "note": ""
+ },
+ {
+  "first": "onboard",
+  "second": "outboard",
+  "correct": "onboard",
+  "verdict": "first",
+  "note": "no t stroke"
+ },
+ {
+  "first": "wholesome",
+  "second": "wholsome",
+  "correct": "wholsome",
+  "verdict": "second",
+  "note": ""
+ },
+ {
+  "first": "I ll",
+  "second": "to",
+  "correct": "to",
+  "verdict": "second",
+  "note": "\"but to show\""
+ },
+ {
+  "first": "same",
+  "second": "sand",
+  "correct": "sand",
+  "verdict": "second",
+  "note": ""
+ }
+]

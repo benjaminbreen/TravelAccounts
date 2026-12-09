@@ -1,0 +1,36 @@
+[
+ {
+  "first": "Capts",
+  "second": "Capt n s",
+  "correct": "Capts",
+  "verdict": "first",
+  "note": "Capt with superscript s and a stroke under it."
+ },
+ {
+  "first": "dreught",
+  "second": "draught",
+  "correct": "dreught",
+  "verdict": "first",
+  "note": "Writer's spelling: d-r-e, then a blotted letter, then ght."
+ },
+ {
+  "first": "turns",
+  "second": "tuns",
+  "correct": "tuns",
+  "verdict": "second",
+  "note": "Writer's spelling; no r."
+ },
+ {
+  "first": "&",
+  "second": "8",
+  "correct": "8",
+  "verdict": "second",
+  "note": "A small figure 8 (two stacked loops): 'logging 8 knots'."
+ },
+ {
+  "first": "guilt",
+  "second": "quite",
+  "correct": "quite",
+  "verdict": "second"
+ }
+]

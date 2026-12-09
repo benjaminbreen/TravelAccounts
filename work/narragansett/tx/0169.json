@@ -1,0 +1,42 @@
+{
+ "leaf": 169,
+ "kind": "journal",
+ "running_head": "Pacific Ocean.",
+ "entries": [
+  {
+   "continued": true,
+   "date_ms": "June",
+   "date_iso": "1861-06-05",
+   "place_ms": "",
+   "text": "last night, and the former was sent below.\nHe was on duty this afternoon however, but his experience in the Navy is limited. The Gunner's mate has been filling the cartridge boxes with ball-cartridge and caps this afternoon, so we shall be prepared for a brush if anything occurs to occasion one.\nLat 10° 09' S\nLong 78° 52' W",
+   "lat_ms": "Lat 10° 09' S",
+   "lon_ms": "Long 78° 52' W",
+   "lat": -10.15,
+   "lon": -78.87
+  },
+  {
+   "continued": false,
+   "date_ms": "Thurs[day] 6th",
+   "date_iso": "1861-06-06",
+   "place_ms": "",
+   "text": "Steaming steadily all day, with a fine breeze from the southward, all sail set. We sighted the Lobos Islands and passed within a few miles of them. There was some dispute about the title of them when Webster was Secretary of State, but Peru proved a prior claim and retained possession of them.\nA sail was in sight about dusk but her character could not be made out. The engines have run re-\nmarkably well since leaving port, but the condenser acts very erratic in delivering fresh water. A little investigation by some of the senior Engineers might reveal the cause of its non delivery of fresh water.\nLat 7° 27' S Long 80° 33' W",
+   "lat_ms": "Lat 7° 27' S",
+   "lon_ms": "Long 80° 33' W",
+   "lat": -7.45,
+   "lon": -80.55
+  },
+  {
+   "continued": false,
+   "date_ms": "Fri[day] 7th",
+   "date_iso": "1861-06-07",
+   "place_ms": "",
+   "text": "The fires were hauled this afternoon, and the screw hoisted once more. We have a fine breeze this evening, and the _old boat_ is measuring off Lat in fine style. We like to run down a small craft last night, his light being hid under a bushel. He produced it after a while but doused it again after we passed him. The men were called to general quarters and exercised in applying preventer braces, stoppers and other rigging to the spars. A fine breeze and smooth sea, making 7 to 8 knots.\nLat 4° 16' S\nLong 81° 40' W",
+   "lat_ms": "Lat 4° 16' S",
+   "lon_ms": "Long 81° 40' W",
+   "lat": -4.27,
+   "lon": -81.67
+  }
+ ],
+ "uncertain": "Faint pencil page number at top left, not read. The text opens with 'last night, and the former was sent below', continuing the Wednesday 5th entry from leaf 0168. The 'old boat' phrase is underlined in the image, and the underline is kept as _old boat_. Lat/long values are converted from degrees and minutes as written.",
+ "summary": "The ship is in the Pacific Ocean. On Thursday 6th she steams past the Lobos Islands, which Peru holds, and has trouble with the condenser delivering fresh water. On Friday 7th the fires are hauled and the screw hoisted; a small craft's light is doused when the ship passes it. The men practise general quarters. Positions given are about 10 S 78 W (Wednesday), 7 27 S 80 33 W (Thursday) and 4 16 S 81 40 W (Friday)."
+}

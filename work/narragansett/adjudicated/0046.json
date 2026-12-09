@@ -1,0 +1,43 @@
+[
+ {
+  "first": "",
+  "second": "tonight",
+  "correct": "tonight",
+  "verdict": "second",
+  "note": "Cramped at the line end but legible."
+ },
+ {
+  "first": "7½",
+  "second": "7 1/2",
+  "correct": "7½",
+  "verdict": "equivalent",
+  "note": "Fraction notation."
+ },
+ {
+  "first": "groan",
+  "second": "growl",
+  "correct": "growl",
+  "verdict": "second"
+ },
+ {
+  "first": "devotee",
+  "second": "devotees",
+  "correct": "devotess",
+  "verdict": "neither",
+  "note": "Ends with the writer's double-s form, as in 'useless': 'devotess'."
+ },
+ {
+  "first": "Pantagonia",
+  "second": "Pantigonia",
+  "correct": "Pantigonia",
+  "verdict": "second",
+  "note": "Writer's spelling here has i after t."
+ },
+ {
+  "first": "Cypher",
+  "second": "Cipher",
+  "correct": "Cypher",
+  "verdict": "first",
+  "note": "Looped descender of y after C, then p."
+ }
+]

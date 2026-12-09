@@ -1,0 +1,31 @@
+{
+  "leaf": 51,
+  "kind": "journal",
+  "running_head": "Straits of Magellan.",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "",
+      "date_iso": "1860-07-13",
+      "place_ms": "",
+      "text": "from the shore in 17 fathoms of water.\nbanked the fires and lay almost as still\nas in a land locked harbour. Every precaution\nwas taken against a gale, and all hands had\na quiet night after our rough treatment from\nold Nep.",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Sat[urday] 14th",
+      "date_iso": "1860-07-14",
+      "place_ms": "Gregory Bay.",
+      "text": "Gregory Bay.\nUnderweigh at 8 o'clock this morning\nwith a strong wind right astern, and a\nstrong current against us varying from 4\nto 8 knots. The forward crank pin began\nto heat just as we entered the Narrows[?],\nand occasioned some delay but, we soon\ncooled it and had no more trouble with\nthe Engine during the day, and running it\nthe greater part of the time upwards of 60\nturns. In some parts of the Narrows[?] we did\nnot seem to go ahead at all although the\nlog showed 11 and 11½ knots. We set sail in\nthe forenoon, which materially assisted us.\nThe land presented the same desolate\nappearance as yesterday, covered with snow in\nmost places, without a tree or shrub to relieve\nthe dreary monotony of its view. One or two\nIndians were seen on a distant hill, by the\nPurser, who communicated his discovery to Ward\nRoom by a ludicrous attempt at a war whoop\nThe strong current against us prevented our\nmaking a a good run, and we made only about\nmiles of distance. Was anchored in Gregory Bay\nthis evening at 4.30 P M and banked fires",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "The first entry continues the sentence that ends leaf 0050, so its date is inferred. 'Narrows' is read with an N but could be 'Harrows'; marked [?]. 'war whoop' is read as written. The number of miles before 'miles of distance' is not written. 'Indians' is the writer's word for the people seen on the hill. Gregory Bay and the Sat 14 July date are read from the page.",
+  "summary": "The ship lies at anchor on 13 July 1860, then sails from Gregory Bay on 14 July in the Straits of Magellan. The forward crank pin overheats at the Narrows but is cooled. The current is strong against the ship and she makes slow progress. The purser sees two Indians on a hill. The ship anchors in Gregory Bay at 4.30 P M and banks the fires."
+}

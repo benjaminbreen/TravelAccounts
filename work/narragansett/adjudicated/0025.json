@@ -1,0 +1,30 @@
+[
+ {
+  "first": "or",
+  "second": "on",
+  "correct": "on",
+  "verdict": "second",
+  "note": ""
+ },
+ {
+  "first": "hill",
+  "second": "hail",
+  "correct": "hil",
+  "verdict": "neither",
+  "note": "ship name written (arthur hil), single l"
+ },
+ {
+  "first": "stering",
+  "second": "steering",
+  "correct": "stering",
+  "verdict": "first",
+  "note": "one e"
+ },
+ {
+  "first": "stering",
+  "second": "steering",
+  "correct": "stering",
+  "verdict": "first",
+  "note": "one e"
+ }
+]

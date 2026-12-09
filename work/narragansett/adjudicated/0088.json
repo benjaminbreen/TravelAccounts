@@ -1,0 +1,23 @@
+[
+ {
+  "first": "trimmed",
+  "second": "trimed",
+  "correct": "trimed",
+  "verdict": "second",
+  "note": ""
+ },
+ {
+  "first": "bull",
+  "second": "brute",
+  "correct": "brute",
+  "verdict": "second",
+  "note": ""
+ },
+ {
+  "first": "attention",
+  "second": "attent",
+  "correct": "attention",
+  "verdict": "first",
+  "note": "written 'atten-tio' at the right edge; the final letter is lost at the edge"
+ }
+]

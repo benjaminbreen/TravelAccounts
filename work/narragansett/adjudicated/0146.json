@@ -1,0 +1,44 @@
+[
+ {
+  "first": "Chicha",
+  "second": "Chiche",
+  "correct": "Cheche",
+  "verdict": "neither",
+  "note": "enlarged crop: C-h-e-c-h-e, underlined; no i-dot over either vowel, final letter a looped e, not a"
+ },
+ {
+  "first": "dance",
+  "second": "dancy",
+  "correct": "dancy",
+  "verdict": "second",
+  "note": "d-a-n-c-y; c looped like e, final letter has a y descender"
+ },
+ {
+  "first": "Nama Zuake",
+  "second": "Sama Quake",
+  "correct": "Hama Quake",
+  "verdict": "neither",
+  "note": "enlarged crop: first capital has two crossed stems like the writer's H (cf. 'He' on leaf 0147), not his S; second capital is his Q sitting on the line, no descender; letters H-a-m-a Q-u-a-k-e"
+ },
+ {
+  "first": "rehearsa",
+  "second": "rehesdsa",
+  "correct": "rehesta[?]",
+  "verdict": "unreadable",
+  "note": "'rehes' is clear; then a heavy tall stroke crossed by a long bar (t?), and one or two letters ending in a; neither reading fits"
+ },
+ {
+  "first": "",
+  "second": "„",
+  "correct": "„",
+  "verdict": "equivalent",
+  "note": "opening quotation mark written low before 'music'; first reader renders the pair as straight quotes"
+ },
+ {
+  "first": "",
+  "second": "“",
+  "correct": "\"",
+  "verdict": "equivalent",
+  "note": "closing quotation mark after 'music'; rendering only"
+ }
+]

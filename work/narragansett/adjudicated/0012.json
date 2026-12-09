@@ -1,0 +1,42 @@
+[
+  {
+    "first": "&",
+    "second": "",
+    "correct": "",
+    "verdict": "second",
+    "note": "course written E S E, no ampersand"
+  },
+  {
+    "first": "sleerage",
+    "second": "steerage",
+    "correct": "steerage",
+    "verdict": "second"
+  },
+  {
+    "first": "by",
+    "second": "",
+    "correct": "by",
+    "verdict": "first"
+  },
+  {
+    "first": "received",
+    "second": "recieved",
+    "correct": "received",
+    "verdict": "unreadable",
+    "note": "order of e and i cannot be told; no clear i-dot"
+  },
+  {
+    "first": "I",
+    "second": "S",
+    "correct": "S",
+    "verdict": "second",
+    "note": "same capital S as in S E by E on the next line"
+  },
+  {
+    "first": "hammocks",
+    "second": "hamocks",
+    "correct": "hammocks",
+    "verdict": "first",
+    "note": "a cramped second m stands between m and o"
+  }
+]

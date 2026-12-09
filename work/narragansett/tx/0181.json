@@ -1,0 +1,42 @@
+{
+ "leaf": 181,
+ "kind": "journal",
+ "running_head": "Acapulco",
+ "entries": [
+  {
+   "continued": true,
+   "date_ms": "July",
+   "date_iso": null,
+   "place_ms": "",
+   "text": "overbearing. disposition. but it ^would^ be\na very imprudent step for the Flag Officer to remove\nan officer instanter under such circumstances, for Jack\nwould become very arrogant, and there would be no\nlimit to his demands hereafter.\n\nThe Lancaster sailed last evening for Panama.\nand the Wyoming for San Francisco, where she will remain for the present, so we are Flag ship here once more.\nThe Cyane will go to sea next week, and then we shall be alone in our glory which is not very brilliant in this port.",
+   "lat_ms": "",
+   "lon_ms": "",
+   "lat": null,
+   "lon": null
+  },
+  {
+   "continued": false,
+   "date_ms": "Sund[ay] 28th",
+   "date_iso": "1861-07-28",
+   "place_ms": "",
+   "text": "Sund[ay] 28th, The steamer arrived Fri[day] from\nPanama with ten days later news from the states. There has been some fighting but no decisive action except one\nin Missouri where the secession movement has met with\na severe reverse at the hands of the Federal forces.\nFrom the present position of the armies, an engagement must take place soon. Success to the Stars and\nStripes. Mr Fithian's orders came, and he will left in the Golden Age yesterday morning at 3 o'clock. Mr Frick will assume charge untill further orders. An American barque arrived from San Francisco this week\nwith provisions and lumber. Everything is very quiet here\nand tomorrow when the Cyane leaves, we shall have everything to ourselves.",
+   "lat_ms": "",
+   "lon_ms": "",
+   "lat": null,
+   "lon": null
+  },
+  {
+   "continued": false,
+   "date_ms": "Aug Sund[ay] 4th",
+   "date_iso": "1861-08-04",
+   "place_ms": "",
+   "text": "The Cyane went to sea Mond[ay] morn[ing].\nbound to San Jose leaving us alone for a short time.\nThe week has passed very quietly with us. The divisions went ashore and exercised one forenoon, on some very rough ground. Probably they will try the parade ground next time they go. The sick list is very large for our ship. The climate does not agree with the men very well.\nA party of ladies and gentlemen came off and visited our ship the other day, which occasion was improved by some",
+   "lat_ms": "",
+   "lon_ms": "",
+   "lat": null,
+   "lon": null
+  }
+ ],
+ "uncertain": "The top entry continues from leaf 0180 ('narrow-' at the foot of 0180 and 'overbearing.' here). The July heading and 'Aug' are margin month labels. 'Frick': the initial has the F crossbar; 'and' and 'left' are written heavily, perhaps over other words. 'would' above the line after 'but it' is written small. The date 1861 is inferred from the weekday (28 July and 4 August 1861 were Sundays) and the Missouri news; the page gives no year. A few small marks in the left margin near the foot of the leaf are not read. The entry continues on leaf 0182 after 'by some'.",
+ "summary": "Acapulco, late July to early August 1861. The Lancaster sails for Panama and the Wyoming for San Francisco, so the Narragansett is flagship at Acapulco again; the Cyane goes to sea on 5 August. A steamer from Panama brings news of fighting in Missouri. Mr Fithian's orders come and he left in the Golden Age; Mr Frick takes charge. The sick list is large, and a party of ladies and gentlemen visits the ship."
+}

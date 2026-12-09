@@ -1,0 +1,33 @@
+{
+ "leaf": 122,
+ "kind": "journal",
+ "running_head": "Pacific Ocean.",
+ "entries": [
+  {
+   "continued": true,
+   "date_ms": "",
+   "date_iso": "1860-11-13",
+   "place_ms": "Pacific Ocean",
+   "margin": "",
+   "text": "weak one of the quartermasters attempted\nto slip a bowline over his head. which process\nthe shark disliked very much. and in the struggle\nthe line parted, and Johnny disappeared with the\nhook. Several of his bretheren were in sight;\nbut the propeller started and frightened them\naway. A large school of porpoises appeared at\nsome distance from the ship. but they did approach\nus.   We had two visitors of the feathered tribe,\none a large bird perched himself on the fortopgallant\nyard arm. and took a fine sail all the afternoon.\nThe other a little swallow flew around the ship\nand alighted on the wheel once. Probably the it\nhad been blown off from the shore. and was very much\nexhausted flying so long without rest.\n                    Lat. 5° 57' N\n                    Long. 80° 09' W",
+   "lat_ms": "Lat. 5° 57' N",
+   "lon_ms": "Long. 80° 09' W",
+   "lat": 5.95,
+   "lon": -80.15
+  },
+  {
+   "continued": false,
+   "date_ms": "Wednes 14",
+   "date_iso": "1860-11-14",
+   "place_ms": "Pacific Ocean",
+   "margin": "",
+   "text": "A disagreeable rainy day with a strong\nwind on the starboard bow. The N has done very\nwell steaming against the wind and sea. making 5 and 6\nknots with 50 to 60 turns.\n    The Chief conceived a whim to stand a\nfireroom watch to show the department how the thing\nis done &c. He succeeded in burning 90 buckets of\ncoal to his own astonishment, and the amusement of the\nAsst^s^ and firemen. I was favored with an engine\nroom watch. today. the first I have honored with\nexcept by illness of some of the other Engineers.\n    It is like pulling teeth steaming against this\nwind but if they will allow us coal. we can make\nher go.\n                    Lat. 3° 15' N.\n                    Long, 80° 24' W",
+   "lat_ms": "Lat. 3° 15' N.",
+   "lon_ms": "Long, 80° 24' W",
+   "lat": 3.25,
+   "lon": -80.4
+  }
+ ],
+ "uncertain": "Page opens mid-sentence (the shark of Tues 13th). 'bowline' read from 'bowlive'; 'the it' as written. Letter after 'Asst' is superscript, plural s assumed from shape. 'burning 90' number could be 40/90. Month/year inferred.",
+ "summary": "Continuing Nov 13: the shark escapes with the hook, porpoises, a large bird and a swallow visit; position 5 57 N, 80 09 W. Nov 14: rainy, steaming against the wind at 5 and 6 knots; the Chief stands a fireroom watch and burns 90 buckets of coal."
+}

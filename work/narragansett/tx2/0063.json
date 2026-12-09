@@ -1,0 +1,45 @@
+{
+ "leaf": 63,
+ "kind": "journal",
+ "running_head": "Pacific Ocean.",
+ "entries": [
+  {
+   "continued": false,
+   "date_ms": "Thurs 26th.",
+   "date_iso": "1860-07-26",
+   "place_ms": "Pacific Ocean.",
+   "margin": "July",
+   "text": "A fine strong breeze all\nday from the S. steering N W. with all\nsail set. Stopped off one boiler in the\nmorning. but the other did not make\nsteam enough ~~for~~ to keep ther engine going\nso the Capt[ain] concluded to air the screw once\nmore. We have been under steam 19 days (the\nlongest yet) and it seems quite unnatural to\nhave nothing to do. The propeller fall\nparted while they were hoisting it, but the\npawls fortunately caught it. The slight\nshock very much alarmed the Capt[ain], who\nrushed frantically out of his cabin, but soon\ncalmed down when he learnt the extent of\nthe injury.\nLat 50° 43' S\nLong 78° 41' W",
+   "lat_ms": "Lat 50° 43' S",
+   "lon_ms": "Long 78° 41' W",
+   "lat": -50.7167,
+   "lon": -78.6833
+  },
+  {
+   "continued": false,
+   "date_ms": "Fri 27th.",
+   "date_iso": "1860-07-27",
+   "place_ms": "Pacific Ocean.",
+   "margin": "",
+   "text": "Strong breeze all day from S\nsteering N N W: sea rough\nLat 48° 21' S Long 80° 38' W",
+   "lat_ms": "Lat 48° 21' S",
+   "lon_ms": "Long 80° 38' W",
+   "lat": -48.35,
+   "lon": -80.6333
+  },
+  {
+   "continued": false,
+   "date_ms": "Sat 28th.",
+   "date_iso": "1860-07-28",
+   "place_ms": "Pacific Ocean.",
+   "margin": "",
+   "text": "Saturday night again, and a\ncheerless one too. A gale of wind, a drenching\nrain, and a rough sea, are not the most\npleasant things to find enjoyment in.\nWe have a fair wind however, and a fair\nprospect of being in Valparaiso in a few\ndays if the wind shall continue. We are\nnow running under double reefed topsails,\nand reefed courses making about 9 knots\nLat 44° 20' S\nLong 80° 38' W",
+   "lat_ms": "Lat 44° 20' S",
+   "lon_ms": "Long 80° 38' W",
+   "lat": -44.3333,
+   "lon": -80.6333
+  }
+ ],
+ "uncertain": "Longitude on 26th read as 78° 41' (first figure looks like 7 with a looped 8); the latitude is written 50° 43' though the previous leaf has 52° 43'. 'ther engine' as written. Struck word before 'to keep' read as 'for' (heavily scribbled). Position lines in the 26th and 28th are right-indented below the text; 27th is on one line.",
+ "summary": "At sea in the Pacific heading for Valparaiso. On 26 July the propeller is hoisted to air the screw and the fall parts, but the pawls hold; on the 27th and 28th a strong fair wind, gale and rain, nine knots under reefed sails. Positions given each day."
+}

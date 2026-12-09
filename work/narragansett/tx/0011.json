@@ -1,0 +1,42 @@
+{
+  "leaf": 11,
+  "kind": "journal",
+  "running_head": "Atlantic Ocean",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "Tues 10th con",
+      "date_iso": "1860-04-10",
+      "place_ms": "",
+      "text": "The Purser has been serving out clothes and cloth today and quite a number of the officers invested as the Purser's prices are always fair if his goods are not and economy is studied aboard of a manowar to a much greater extent than people suspect.\nBy way of variety we had green peas for dinner; quite a treat a weeks sail from land and so early in the season.\nWe expect to get the N E trades tomorrow or next day and then up comes the old screw again\nLat 32° 21' N\nLong 56° 52' W",
+      "lat_ms": "Lat 32° 21' N",
+      "lon_ms": "Long 56° 52' W",
+      "lat": 32.35,
+      "lon": -56.87
+    },
+    {
+      "continued": false,
+      "date_ms": "Wednes 11th",
+      "date_iso": "1860-04-11",
+      "place_ms": "",
+      "text": "Wind light the most of these 24 hours steering E by S. Hoisted the screw about 4 P M wind freshening and hauling to the Westerd. The fires were banked however, as the Capt was afraid that the wind would not last. An amusing panic was created among the shoulder straps when it was announced that only five days coal was on board, The screw was aired immediately.\nLat 32° 11' N\nLong 56° 45' W",
+      "lat_ms": "Lat 32° 11' N",
+      "lon_ms": "Long 56° 45' W",
+      "lat": 32.18,
+      "lon": -56.75
+    },
+    {
+      "continued": false,
+      "date_ms": "Thurs 12th",
+      "date_iso": "1860-04-12",
+      "place_ms": "",
+      "text": "A fine breeze has been blowing the whole night and all day studding sails set alow and aloft, making seven or eight knots the greater part of the time weather very fine and warm, and all hands in as good humor as possible under the circumstances. Saw a number of dolphin playing around the ship but did not hook any. At the sunset hauled in the lower studding sail and the staysails. The old foggism of the quarter deck being fearful of trusting them out over night, although the weather was very fine and there was lig [clipped]\nLat 31° 34'\nLong 50°-45'",
+      "lat_ms": "Lat 31° 34'",
+      "lon_ms": "Long 50° 45'",
+      "lat": 31.57,
+      "lon": null
+    }
+  ],
+  "uncertain": "Margin month 'April' top left. The first entry is a continuation of the 10 April entry from leaf 0010, marked 'con' at the date. Its lat/long block comes after 'again' in the left-hand margin 'Lat' tag. The Thursday 12th lat/long lines run off the foot of the page: longitude reads 50°-45' (adjudicated); the hemisphere is not written, so lon is left null. The last sentence of the 12th breaks off at 'lig' [clipped] at the right edge of the page. Latitude 'Lat 31° 34'' taken as N.",
+  "summary": "Continues the 10 Apr 1860 entry: the purser sells clothes and cloth, green peas are served for dinner, and the writer expects the NE trades soon, when the old screw will go back in. Lat 32° 21' N, Long 56° 52' W. On 11 Apr the wind is light, the screw is hoisted about 4 P M, and a short coal supply (five days) causes a panic among the officers, so the screw is lowered again; Lat 32° 11' N, Long 56° 45' W. On 12 Apr a fine breeze gives studding sails and 7 to 8 knots; dolphin are seen, and the entry breaks off mid-sentence at the foot of the page with Lat 31° 34'."
+}

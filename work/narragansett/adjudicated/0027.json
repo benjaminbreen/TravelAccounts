@@ -1,0 +1,30 @@
+[
+ {
+  "first": "terriffic",
+  "second": "teriffic",
+  "correct": "teriffic",
+  "verdict": "second",
+  "note": ""
+ },
+ {
+  "first": "witnessed",
+  "second": "witnessd",
+  "correct": "witnessd",
+  "verdict": "second",
+  "note": ""
+ },
+ {
+  "first": "barques",
+  "second": "bargues",
+  "correct": "barques",
+  "verdict": "first",
+  "note": "q formed as in \"quarters\""
+ },
+ {
+  "first": "barque",
+  "second": "bargue",
+  "correct": "barque",
+  "verdict": "first",
+  "note": "q formed as in \"quarters\""
+ }
+]

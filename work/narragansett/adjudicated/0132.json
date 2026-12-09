@@ -1,0 +1,87 @@
+[
+ {
+  "first": "",
+  "second": "Dec Sat 8th",
+  "correct": "Dec. Sat 8th",
+  "verdict": "equivalent",
+  "note": "margin date: first has it in date_ms, second in the text"
+ },
+ {
+  "first": "Beehler",
+  "second": "Beuhler",
+  "correct": "Beuhler",
+  "verdict": "second"
+ },
+ {
+  "first": "completly",
+  "second": "completely",
+  "correct": "completely",
+  "verdict": "second"
+ },
+ {
+  "first": "",
+  "second": "a",
+  "correct": "",
+  "verdict": "first",
+  "note": "no article before Fonda"
+ },
+ {
+  "first": "quadrille",
+  "second": "quartette",
+  "correct": "quartette",
+  "verdict": "second"
+ },
+ {
+  "first": "hombres",
+  "second": "hombres",
+  "correct": "hombresse",
+  "verdict": "neither",
+  "note": "Spanish word with the writer's ending: hombre followed by a double s (long and short) and e"
+ },
+ {
+  "first": "appears",
+  "second": "appeared",
+  "correct": "appeared",
+  "verdict": "second"
+ },
+ {
+  "first": "",
+  "second": "Sund 9",
+  "correct": "Sund 9",
+  "verdict": "equivalent",
+  "note": "margin date: first has it in date_ms, second in the text"
+ },
+ {
+  "first": "s",
+  "second": "",
+  "correct": "",
+  "verdict": "second",
+  "note": "this with a flourish on the s, as in line 1"
+ },
+ {
+  "first": "Chinehas",
+  "second": "Chinchas",
+  "correct": "Chinchas",
+  "verdict": "second"
+ },
+ {
+  "first": "",
+  "second": "Mond 10th",
+  "correct": "Mond 10th",
+  "verdict": "equivalent",
+  "note": "margin date: first has it in date_ms, second in the text"
+ },
+ {
+  "first": "",
+  "second": "Tues 11th",
+  "correct": "Tues 11th",
+  "verdict": "equivalent",
+  "note": "margin date: first has it in date_ms, second in the text"
+ },
+ {
+  "first": "daily",
+  "second": "duty",
+  "correct": "duty",
+  "verdict": "second"
+ }
+]

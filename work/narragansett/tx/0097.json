@@ -1,0 +1,42 @@
+{
+  "leaf": 97,
+  "kind": "journal",
+  "running_head": "Callao.",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "Sept",
+      "date_iso": null,
+      "place_ms": "",
+      "text": "artillery cavalry and infantry of\nthe regular army. but they are a sorry\nlooking set at the best, and would\nhardly make an equal number of\nYankes run",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Oct Monday 1st",
+      "date_iso": "1860-10-01",
+      "place_ms": "",
+      "text": "All hands at work today\nin the Engineers' department rushing\noff the work on hand to go to sea\non Sat[urday], but it is rather doubtful\nwhether we get away. The mail on\nWednes[day] will probably bring more definite\nnews of the exploring expedition we are\ndetailed to assist, and if the orders\nare strict the Wyoming will probably\nbe ordered to go in our place. The\nmost of the officers wish to leave if\npossible and the Chief Engineer is doing\nhis utmost to get things in readiness.\nThe lead has all been taken off as that is\none of the last engineering hobbys and like\nall new brooms sweeps clean. However if no\none made experiments the world would\nmake but little progress in science. so we\nmust contribute our mite",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Tues[day] 2d",
+      "date_iso": "1860-10-02",
+      "place_ms": "",
+      "text": "A very pleasant day but the most\nof the Engineers were too busy to enjoy it.\nWe finished setting the steam valves, and are\nnow waiting for some other work that is ashore.\nThe Mutinee English sloop of war arrived\nlast night from Valparaiso. and saluted\nthe different flags in port. She was one of\nour nearest neighbors in [illegible] but we are anchored\ntoo far out to suit his views. and he has\ngone in some mile or more farther.",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "The first entry continues from leaf 0096 under the margin 'Sept'. 'Sat[urday]' and 'Wednes[day]' are expanded. 'exploring' and 'Yankes' (line 'Yankes run') are as written; 'science' is read as 'science'. 'Mutinee' is the writer's spelling. The word after 'in' on the Tues 2d entry is not readable. Dates 1860 are inferred from the weekday (1 October 1860 was a Monday); the year is not written on the page.",
+  "summary": "Callao, 1 and 2 October 1860. The writer remarks that the regular army would hardly make an equal number of Yankees run. The engineers are rushing work so the ship may go to sea on Saturday, though he doubts it, and the Chief Engineer is getting things ready. On 2 October the Mutinee, an English sloop of war from Valparaiso, arrived and saluted the flags in port, then went farther in."
+}

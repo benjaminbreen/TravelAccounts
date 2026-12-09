@@ -1,0 +1,31 @@
+{
+  "leaf": 19,
+  "kind": "journal",
+  "running_head": "Atlantic Ocean",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "Wednes[day] 2d Con[tinued]",
+      "date_iso": "1860-05-02",
+      "place_ms": "",
+      "text": "hubbub generally. The squall\namounted to nothing but give the ship\na good washing, and affording Jack the same\nfor he seldom gets an opportunity to bathe\nbut when he does, he goes into it with a\nzest and spirit worthy of emulation. The\nsquall killed the wind, so we tried the screw\nthis afternoon, with the starboard boiler, and\nthe liberal allowance of 4 buckets of coal per\nhour; ran two or three hours, and then, stopped\nwith 3 lbs of steam. After a short time started\nahead again. While furling the mainsail,\nJones Captain of the fore top fell from the\nyard and striking Mc Gregor who was on the\nafter fireroom hatch, knocked him into the\n~~hold~~ fireroom and bruised him most severely, and\nthen fell on deck injuring his head in a\nhorrible manner. Cots were soon provided by\nthe Carpenter, and they were mad as comfortable\nas possible under the circumstances.\nLat 2° 59' N\nLong 25° 50' W",
+      "lat_ms": "Lat 2° 59' N",
+      "lon_ms": "Long 25° 50' W",
+      "lat": 2.9833,
+      "lon": -25.8333
+    },
+    {
+      "continued": false,
+      "date_ms": "Thurs[day] 3d",
+      "date_iso": "1860-05-03",
+      "place_ms": "",
+      "text": "Steaming all day but making only\n5 1/2 or 6 knots. weather squally but no wind.\nPassed a ship and a brig this afternoon. The\nformer showing American colors and signals, but\nthey could not be distinguished. The brig was\na Hollander. A number of Skipjacks were\naround the ship this morning, but none were\ntaken. This afternoons. the Capt took alarm\nat the coal figures. and the propeller was aired\ninstanter; very agreable for the Engineers.\nLat 0° 6' N\nLong 25° 52' W\n[sketch, labelled Line[?]]",
+      "lat_ms": "Lat 0° 6' N",
+      "lon_ms": "Long 25° 52' W",
+      "lat": 0.1,
+      "lon": -25.8667
+    }
+  ],
+  "uncertain": "The word before 'hubbub' at the head of the page is overwritten and reads as 'a great' from the sense of leaf 0018; the entry is marked continued. 'hold' is struck before 'fireroom'. 'Hollander' and 'Skipjacks' as written. The small sketch beside the 3rd May lat/long lines (a line with a word beside it) is read as 'Line' and is doubtful. 'agreable' as written. The 3rd May entry ends at the foot of the leaf.",
+  "summary": "At sea near the Equator, 2 to 3 May 1860, between about 3 degrees N and the Line, 25 degrees W. A squall leaves the ship with no wind; the screw is tried under steam at a large coal cost, and a fall from the fore top injures two men (Jones and McGregor). On 3 May the ship passes an American vessel and a Dutch brig, and the Captain stops the engine when he sees the coal figures."
+}

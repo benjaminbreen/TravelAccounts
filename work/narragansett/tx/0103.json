@@ -1,0 +1,42 @@
+{
+  "leaf": 103,
+  "kind": "journal",
+  "running_head": "Callao.",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "Oct",
+      "date_iso": "1860-10-07",
+      "place_ms": "",
+      "text": "in the evening. I made my farewell\ncalls aboard the Wyoming and Lancaster.\nuntill we shall meet again which will not\nbe long probably.",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Mond 8",
+      "date_iso": "1860-10-08",
+      "place_ms": "",
+      "text": "Off again after an endless routin[clipped]\nof humbug and ceremony with the Flag Officer,\nwho has very little firmness and decision of\ncharacter for place of so much responsibility and\ntrust. We got away after a while and are our\nown masters again to the great satisfaction of\nMiss Nancy[?]. Our destination is Guayaquil and we\nhave the American Consul of that city as a\npassenger. a Spanish gentleman who was driven away\nby the revolution some time since. The engines\nwork very smoothly with the new theory of no lead.\nbut the indicator cards show something wrong in the\nvalves yet. The condenser leaks salt water as before\nbut the pumps work well and no difficulty need\nbe apprehended from that source. We are using but\none boiler as we expect to air the screw tomorrow\nmorning. The engine makes 50 turns but our speed\nis very low. with a fine breeze abeam topsails top-\ngallantsails. fore and aft sails set. the engine working\nsteadily smooth sea she logs a short _7 knots._",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Tues[day] 9",
+      "date_iso": "1860-10-09",
+      "place_ms": "",
+      "text": "Hauled the fires this morning and\nhoisted the screw. and shall probably sail the\nrest of the distance. The sea is smooth as a\nmill pond. but the wind is very light. However\nwe are in no great hurry. so we can afford to take\nthings cooly. The various divisions of small arms\nhave been firing at a target today with rather\nindifferent success. The coal heavers made the best\nshots of any. marines not excepted. The latter handled\ntheir arms more promptly, but their balls were",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "The first entry completes the 'Sund[ay] 7' entry from leaf 0102 and is dated 7 October by inference; no day is written. 'Mond[ay] 8' and 'Tues[day] 9' are expanded; the weekdays fit 1860. 'Nancy[?]' is doubtful. The third entry ends at the foot of the page. The 7 knots figure is underlined in the original.",
+  "summary": "Callao to Guayaquil, 7 to 9 October 1860. The writer makes his farewell calls aboard the Wyoming and the Lancaster on the evening of the 7th. On Monday the 8th the Narragansett gets under way for Guayaquil, with the American consul of that city aboard. The engines are running, with a leaking condenser and a fault in the indicator valves, and the ship logs a short 7 knots under sail. On the 9th the fires are hauled and the screw is hoisted; the marines and small arms divisions shoot at a target."
+}

@@ -1,0 +1,56 @@
+[
+  {
+    "first": "July",
+    "second": "",
+    "correct": "July",
+    "verdict": "equivalent",
+    "note": "margin month; the first reader copied it into the text, the second put it in date_ms"
+  },
+  {
+    "first": "pocket",
+    "second": "rocket",
+    "correct": "rocket",
+    "verdict": "second"
+  },
+  {
+    "first": "surprise",
+    "second": "suprise",
+    "correct": "suprise",
+    "verdict": "second",
+    "note": "writer's spelling"
+  },
+  {
+    "first": "instantly",
+    "second": "instanter",
+    "correct": "instanter",
+    "verdict": "second"
+  },
+  {
+    "first": "until",
+    "second": "untill",
+    "correct": "untill",
+    "verdict": "second",
+    "note": "writer's spelling"
+  },
+  {
+    "first": "appeared",
+    "second": "appeard",
+    "correct": "appeard",
+    "verdict": "second",
+    "note": "writer's spelling"
+  },
+  {
+    "first": "Felt",
+    "second": "Peltz",
+    "correct": "Peltz",
+    "verdict": "second",
+    "note": "capital P with loop, then e-l-t-z"
+  },
+  {
+    "first": "Fillian",
+    "second": "Fithian",
+    "correct": "Fithian",
+    "verdict": "second",
+    "note": "enlarged crop: F, dotted i, t (plain stroke without loop), h (looped ascender with arch), i (dot displaced over the a), a, n"
+  }
+]

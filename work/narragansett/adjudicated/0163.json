@@ -1,0 +1,15 @@
+[
+ {
+  "first": "so",
+  "second": "go",
+  "correct": "go",
+  "verdict": "second"
+ },
+ {
+  "first": "were",
+  "second": "ware",
+  "correct": "ware",
+  "verdict": "second",
+  "note": "writer's spelling; a may be written over e"
+ }
+]

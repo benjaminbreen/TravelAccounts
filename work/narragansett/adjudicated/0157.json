@@ -1,0 +1,23 @@
+[
+ {
+  "first": "sergeant",
+  "second": "sargeant",
+  "correct": "sargeant",
+  "verdict": "second",
+  "note": "writer's spelling, letters after s partly overwritten"
+ },
+ {
+  "first": "Iroingo",
+  "second": "Trouin 90",
+  "correct": "Trouin 90",
+  "verdict": "second",
+  "note": "Dupay-Trouin 90 gun ship"
+ },
+ {
+  "first": "gaffs",
+  "second": "yaffs",
+  "correct": "yaffs",
+  "verdict": "second",
+  "note": "first letter is the writer's y form (open top), not his closed g"
+ }
+]

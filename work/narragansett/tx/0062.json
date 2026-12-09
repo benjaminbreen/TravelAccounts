@@ -1,0 +1,31 @@
+{
+  "leaf": 62,
+  "kind": "journal",
+  "running_head": "Pacific Ocean.",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "Tues[?] 24th",
+      "date_iso": "1860-07-24",
+      "place_ms": "Pacific Ocean",
+      "text": "hands but it blew very irregular, and with\ngreat violence accompanied with hail and\nsnow. This forenoon it snowed a few hours\nand covered the hills and mountains with a\nmantle of white, giving us a very striking\nidea of the Antartic regions. Numerous yarns\nwere in circulation about the ship that the\nold man was going to leave in the morning\nif he could see his way out. I hope the\nelements will be in our favor, for I have\nseen quite enough of the Straits of Magellan\nfor one cruise.",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Wedres 25th",
+      "date_iso": "1860-07-25",
+      "place_ms": "Pacific Ocean",
+      "text": "The welcome order to get up steam\nwas given this morning, and we were off by 7 o'clk.\nWind about South, and a rough sea which made\nit very awkward for a short time as we have\nbeen in smooth water a long time, and quite\nlost our sea legs. We have been in the\nStraits days, and although I am glad to\nget out of them on the ocean once more. I\nleave them with a feeling of gratitude and\nthankfulness, for having saved us a long tedious\npassage around the Cape where we should\nhave seen the wonders of the deep in good\nearnest, and had a vivid recollection of its\npassage to the end of our lives. We are making\na good run now going some 7 knots, engine making\n56 and 53 revolutions; wind abeam, and topsails set,\nsteering W by S. After we make a good offing,\nwe shall put her off to the northard and make\na bee line for Valparaiso.\nLat 52° 43' S.\nLong. 78° 41' W.",
+      "lat_ms": "Lat 52° 43' S.",
+      "lon_ms": "Long. 78° 41' W.",
+      "lat": -52.7167,
+      "lon": -78.6833
+    }
+  ],
+  "uncertain": "The leaf starts with the heading 'Pacific Ocean.' above the end of the 24th entry, which began on leaf 0061. The day word for the 24th is hard to read ('Tues' is likely). 'Straits  days': the writer left a blank for the number of days. 'Wedres' is as written. 'northard' and 'yarns' are as written. The lat/long lines are at the foot of the entry. The folio [57] is in pencil at top right and is not transcribed. The lower part of the leaf below the lat/long lines is blank. Line breaks are approximate.",
+  "summary": "The 24 July entry finishes: heavy wind, hail and snow, a snowfall that covers the hills, and rumours that the captain may leave in the morning. On 25 July the ship gets up steam and sails at 7 o'clock with a rough sea from the south, heading out of the Straits of Magellan toward Valparaiso. The position is given as Lat 52 deg 43 min S, Long 78 deg 41 min W."
+}

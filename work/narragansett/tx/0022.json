@@ -1,0 +1,20 @@
+{
+  "leaf": 22,
+  "kind": "journal",
+  "running_head": "Atlantic Ocean",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "Mond[ay] 14th",
+      "date_iso": "1860-05-14",
+      "place_ms": "",
+      "text": "away about 9 A M, and\nit has been a dull tedious calm all\nday, with a very heavy swell running from\nthe Southward; the ship having no steerage\nway, would turn around the compass, first\nin the trough of the sea and then head on\nthis evening however we were favored with a\nlight breeze from S right ahead; small\nfavors thankfully received[?], for anything is\nbetter than a calm with its dull and\nlistless motion.\nThis afternoon a little incident\noccurred to relieve the monotony of our\nmonotonous life, and furnished an item\nfor all who kept private journals.\nA shark was seen from the stern, and a\nline and hook was thrown over baited with a\npiece of pork, which John espied, instantly and\nwithout further ado snapped it and\ntried to swallow it; but the hooks were rather\ndifficult to masticate, ~~and~~ he was not\nhooked untill the fourth bite when he was\nhauled close to the ship and an iron put-\ninto his system as a precaution against the\nhooks giving away; but they held on well,\nand he was hauled safely aboard and land-\ned ~~safely~~ on the poop. All hands rushed\naft to see his sharkship, and all discipline\nwas forgotten for a few minutes, when the\nofficer of the deck cleared the deck in an\ninstant and three or four of the main top-\nmen dissected quite as quickly and effectually\nif not quite so artistically as a new fledged\nM.D. Nothing but a piece of pork was found",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "Page marked [17] in the top right corner by a later hand (page count). The entry continues from the 14th on leaf 0021 ('cleared' + 'away'); the date is repeated in the margin. Struck words are marked as the scribe struck them: 'and' (before 'he was not hooked') and 'safely'. 'received[?]' ('thankfully received') is doubtful. The entry ends mid-sentence at 'Nothing but a piece of pork was found' and continues on leaf 0023. No Lat/Long on this leaf.",
+  "summary": "Becalmed on 14 May 1860 with a heavy swell from the south, then a light breeze at evening. A shark, called John, takes a baited hook and is hauled aboard; the crew rush aft to see it, and the officer of the deck clears the deck. The writer jokes that three or four main top-men dissect it almost as quickly and effectively, though not so artistically, as a newly graduated M.D."
+}

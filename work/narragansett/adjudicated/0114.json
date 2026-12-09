@@ -1,0 +1,55 @@
+[
+  {
+    "first": "",
+    "second": "Oct 28 th Sund",
+    "correct": "Oct 28th Sund",
+    "verdict": "equivalent",
+    "note": "margin date; first reading has it in date_ms"
+  },
+  {
+    "first": "not",
+    "second": "hot",
+    "correct": "hot",
+    "verdict": "second"
+  },
+  {
+    "first": "",
+    "second": "Mond 29 th",
+    "correct": "Mond 29th",
+    "verdict": "equivalent",
+    "note": "margin date; first reading has it in date_ms"
+  },
+  {
+    "first": "",
+    "second": "Tues 30 th",
+    "correct": "Tues 30th",
+    "verdict": "equivalent",
+    "note": "margin date; first reading has it in date_ms"
+  },
+  {
+    "first": "dined",
+    "second": "died",
+    "correct": "died",
+    "verdict": "second",
+    "note": "writer's spelling (n omitted)"
+  },
+  {
+    "first": "",
+    "second": "Wednes 31 st",
+    "correct": "Wednes 31st",
+    "verdict": "equivalent",
+    "note": "margin date; first reading has it in date_ms"
+  },
+  {
+    "first": "apologize",
+    "second": "apologise",
+    "correct": "apologise",
+    "verdict": "second"
+  },
+  {
+    "first": "calm",
+    "second": "calorie",
+    "correct": "calorie",
+    "verdict": "second"
+  }
+]

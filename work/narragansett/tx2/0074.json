@@ -1,0 +1,33 @@
+{
+ "leaf": 74,
+ "kind": "journal",
+ "running_head": "Callao.",
+ "entries": [
+  {
+   "continued": true,
+   "date_ms": "",
+   "date_iso": "1860-08-27",
+   "place_ms": "Callao.",
+   "margin": "Aug -",
+   "text": "the moon is shining most brightly\nand a fine six knot breeze and smooth\nsea: and now while I am writing the\nscrew is being lowered to drag all night\nso as to be all ready in the morning\nLat. 16° 47' S\nLong. 76° 31' W.",
+   "lat_ms": "Lat. 16° 47' S",
+   "lon_ms": "Long. 76° 31' W.",
+   "lat": -16.7833,
+   "lon": -76.5167
+  },
+  {
+   "continued": false,
+   "date_ms": "Wednes 28th.",
+   "date_iso": "1860-08-28",
+   "place_ms": "Callao.",
+   "margin": "",
+   "text": "Started fires at 2 A M\nthis morning and started the engines at\ndaybreak. at[?] steamed in for the land\nwhich was reported about 8 oclock.\nIt was very foggy and it soon shut\nin so thick that we could not see anything\nfor some distance. The ship was instantly\nput about for fear we might possibly\nrun ashore and ingloriously terminate\nthis flattering cruise. The clerk of the\nweather most courteously raised the vail\nwhich obscured the land and the Cap[tain]\ninspired with a sudden fit of courage\nordered the ship to be put about, and\nsteered for the north point of San Lorenzo,\nengine \"_slowed_\" down to 30 and 35 turns.\nAs we neared the point they were run\nup to 40 or 50. and we went poking\nalong like an old Dutch golliot of\nRip Van Winkle^s^ time. The few miles\nfrom the island to the anchorage was soon\nran and we anchored outside of most all\nof the vessels. notwithstanding the Wyoming\nwas anchored some distance in shore and\nclose to the castle. It would be a most\ncommendable proceding if this Cap[tain] could\nhave some practical lessons of seamanship",
+   "lat_ms": "",
+   "lon_ms": "",
+   "lat": null,
+   "lon": null
+  }
+ ],
+ "uncertain": "Page number [69] top right. First entry continues Tues 27th from the previous leaf (no date written on this leaf). 'at[?] steamed': the word before 'steamed' reads 'at' but may be 'it'. 'which' on the line 'which obscured' looks written over another word. 'Winkle^s^': s may be superscript. 'obscured' first letter capital-like O as written; 'weather' initial letters unclear (looks like 'weather'). Entry continues onto next leaf.",
+ "summary": "Last night at sea on 27 August, then Wednesday 28 August: fires started at 2 A M, fog hides the land, the ship is put about and steers for the north point of San Lorenzo, and anchors at Callao outside most vessels; the Wyoming lies inshore near the castle. The writer criticises the Captain's seamanship."
+}

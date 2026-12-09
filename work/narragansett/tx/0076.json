@@ -1,0 +1,31 @@
+{
+  "leaf": 76,
+  "kind": "journal",
+  "running_head": "Callao.",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "",
+      "date_iso": "1860-08-29",
+      "place_ms": "",
+      "text": "by not receiving any letters or papers,\nbut they are all safe at Panama, and\nwe shall have all the better time when we\nget them.",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Thurs 29th",
+      "date_iso": "1860-08-30",
+      "place_ms": "",
+      "text": "We received a visit from the\nEngineers of the Wyoming today and\npassed a few hours very pleasantly. They\nare a very gentlemanly in their demeanor,\n&[?] left a very favorable impression on\nmy mind. Mr Dukehart is an old\nacquaintance that I made while in\nPhilad[elphi]a. at the examination. and I\nfeel very proud of his friendship. They\nare very well pleased with their ship\nand officers, and call her the crack\nship of the Station, and well she\ndeserves the name if the reports of\nher performances are correct. One run\nfrom Panama to this port, a distance\nof 1400 miles she made in six days,\nagainst a strong trade wind, and another\nfrom the Chincha Islands a distance\nof 110 miles in 9 hours, a very quick\nrun for a propeller. Her sailing qualiti[es][clipped]\nare rather inferior to our ship, and her\nappearance on the water is not so fine\neither, but her steaming qualities are\namply sufficient to cover these defects.\nA pleasant cruise to them and a safe\nreturn to their friends. Captain Mitche[ll][clipped]\ndined with our Captain this afternoon.\nHe is just the opposite of his entertain[cut]\nand sustains a high reputation for firmnes[s][clipped]",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "Running head 'Callao.'; the margin 'Aug -' at the top applies. The top text has no date and carries on from the Wed 28th / Thurs entries on leaf 0075, so it is marked continued. 'Thurs 29th' is as written; 29 August 1860 was a Wednesday, so date_iso follows the weekday (30 August), as on the earlier leaves. '&[?]' is read as an ampersand, but the letter could be 'a' or 'and'. Several line-end letters are missing from the image (qualiti[es], Mitche[ll], firmnes[s]); 'entertain[cut]' is cut at the edge of the image. The name 'Dukehart' is copied as read. The text ends at the foot of the page without a full stop and may continue on the next leaf. The page number [71] in pencil at top right is not transcribed.",
+  "summary": "Callao, 29 to 30 August 1860. The writer has no letters yet but expects them from Panama. Engineers from the Wyoming visit the Narragansett, and the writer praises the Wyoming's ship and her speed on the runs from Panama and from the Chincha Islands. Captain Mitchell dines with the Narragansett's captain, and the writer describes his firmness."
+}

@@ -1,0 +1,42 @@
+{
+  "leaf": 135,
+  "kind": "journal",
+  "running_head": "Callao",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "Jan 4th 1861. \u2014 Mond 7th",
+      "date_iso": "1861-01-07",
+      "place_ms": "Callao",
+      "text": "The usual monotony of\nship routine. The weather is very fine and\nwarm. All the Engineers studying for the\nexpected examination.",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Wednes 9th",
+      "date_iso": "1861-01-09",
+      "place_ms": "Callao",
+      "text": "A very pleasant day, several vessels\ncame in to day, and two or three sailed. The Bachanta steam frigate of 50 guns arrived this\nafternoon, with Rear Admiral [blank] of the white who is the flag officer of the this station. She is\na fine ship of the Minnesota class, but not so\nlarge. She anchored a short distance astern of our\nship.",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Thurs 10th",
+      "date_iso": "1861-01-10",
+      "place_ms": "Callao",
+      "text": "The Bachanta saluted the port\nthis morning with 21 guns which was promptly returned\nby the castle. A large number of soldiers were down\non the point this morning early, drilling and going\nthrough a sham fight, probably with a real one in\nview with the Bolivians at some future time. as they\nare on bad terms with each other at the present\ntime. Last night Mr Badlam[?] called on the valiant\n_Capitan_ to inquire the reason why our light was refused\nand met with a most crusty reception from the old\nveteran, and the request for a light refused point\nblank with some very pointed suggestions about the\ngeneral deportment of the Engineers, which afforded\na vast deal of amusement to the mess when they\nlearned the result of the interview. A barrel of\nwhiskey that came aboard a few days since for one\nor two of the mess, excited his ire, and he wanted\nsome opportunity to show his spite and this little\naffair occurred just in time. However it will blow\nover in a short time, and the old fellow will recover\nhis good humor again.",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "The dated line 'Jan 4th 1861. \u2014' stands before the first entry and is kept with 'Mond 7th' in date_ms. 'Badlam[?]' is doubtful. The Rear Admiral's name is left blank on the page, and 'of the white' and 'of the this station' are as written. 'Capitan' is underlined in the manuscript. The page number is not visible.",
+  "summary": "Callao, 7 to 10 January 1861. Routine on the 7th, with the engineers studying for an examination. On the 9th the English steam frigate Bachanta, 50 guns, arrives with a Rear Admiral, flag officer of the station, and anchors near the ship. On the 10th the Bachanta salutes the port and the castle replies; soldiers drill on the point. Mr Badlam asks the Captain why a light was refused and is received crustily, and a barrel of whiskey that came aboard for the mess has annoyed the Captain."
+}

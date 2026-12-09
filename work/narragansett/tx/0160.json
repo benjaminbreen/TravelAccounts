@@ -1,0 +1,20 @@
+{
+ "leaf": 160,
+ "kind": "journal",
+ "running_head": "Callao",
+ "entries": [
+  {
+   "continued": true,
+   "date_ms": "May. —",
+   "date_iso": null,
+   "place_ms": "",
+   "text": "and would trouble no one but himself.\nI enjoyed the trip very much, both for the change\nin the dull monotony of our life here, and the opportun-\nity of seeing the guano bank and life at the Chinchas.\nThe guano on North Island is greatly reduced\nsince ~~we~~ I was here twelve years ago, and a few more years\nwill break the bank. The supply on Middle Island\nis exhausted, but the South Island has not been\ntouched yet. The goverment has curtailed the ship-\nment very much owing to the large stock in the ma-\nrket. and its reduction in price. Very few vessels are\nthere at the islands at present, being a equal number\nnearly of all nations. A very considerable village has\nbeen built on North Island to accommodate the great\nnumber of workmen, and also furnish a resort for the\nofficers and crews of the numerous ships that formerly\nfrequented the place. They boast of a hotel, ten-\npin alley, cock-pit and a whole street of rum shops.\nA fine large pier has also been built to facilitate\nlanding, and removing the guano. A railway is laid\non the top extending to the heap and a number of\ndumps are used for conveying it the lighters, instead\nof the barrows and backing[?] system of former years.\nMules and jackasses furnish the motive power. The\nlighters haul up to the end of the pier, and are rapidly\ndispatched in their turn. One or two cafés of\nmodest pretensions undertake to offer refreshments\nto those inclined: one has a billiard table, reading table,\nbar &c, making a very quiet place of resort to the many\nship captains who are here.\nThe population is cosmopolitan in its character\nand would puzzle a learned savan to classify it. Every\nnation and race almost is represented, making a most\nsingular combination of human nature. The Chinaman",
+   "lat_ms": "",
+   "lon_ms": "",
+   "lat": null,
+   "lon": null
+  }
+ ],
+ "uncertain": "Pencil foliation [155] at top right by a later hand. The top line carries on the sentence that ends leaf 0159 ('free scope'), so the entry is marked continued. The margin month 'May. —' has no day, so date_iso is null. 'since ~~we~~ I was' reads as a struck 'we'. 'backing[?]' is doubtful; may be 'barking' or another word. 'being a equal number' is as written. 'cafés' has an accent as written. The last line ('The Chinaman') runs on to the next leaf. The guano islands named (North, Middle, South Island) are as written.",
+ "summary": "May 1861, Chincha Islands. The writer enjoyed the trip and the chance to see the guano works. Guano on North Island is much reduced and Middle Island's supply is exhausted. Government cut shipments because the market is glutted. A village with a hotel, tenpin alley, cockpit and rum shops has grown on North Island for the workmen and visiting crews. A pier, railway and mule-drawn lighters load the guano. Two cafes serve the ship captains. The population is mixed, and the entry breaks off at 'The Chinaman'."
+}

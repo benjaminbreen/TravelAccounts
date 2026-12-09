@@ -1,0 +1,45 @@
+{
+ "leaf": 116,
+ "kind": "journal",
+ "running_head": "Panama",
+ "entries": [
+  {
+   "continued": true,
+   "date_ms": "",
+   "date_iso": null,
+   "place_ms": "Panama",
+   "margin": "",
+   "text": "for the duties. He is very young. and\nhas an air of superior breeding and manners not\nseen among seamen generally. Rumor says that\nhe has considerable property. and came into the\nservice to see how he would like going to sea. The\nposition he now occupies will afford him better\nopportunities to acquire a knowledge of the countries\nwe visit. and also the position is much better on\nboard of ship. for a man however so well educated\nis a man after all. and no partiality can be shown\nwithout making ill feeling among the others.\nI hope he will succeed in his new proffession. and\ngive satisfaction to the old nervous Paymaster. who\nis as fidgetty as an old maid of fifty winters.",
+   "lat_ms": "",
+   "lon_ms": "",
+   "lat": null,
+   "lon": null
+  },
+  {
+   "continued": false,
+   "date_ms": "Sund 4.",
+   "date_iso": "1860-11-04",
+   "place_ms": "Panama",
+   "margin": "service[?] (cut off at left edge, beside line 'which is performed')",
+   "text": "Sund 4. I went on board the flagship this\nforenoon. with the Captain and Surgeon. to hear the\nwhich is performed every Sabbath. The Episcopal\nservice is used. and they have a fine little melodeon\nand some singers for the musical part of the service.\nI was much pleased with my call. and the kind\nmanner which the Ass[istan]t Engineers treated me. I have\nnever passed a short time more pleasantly. and I\nthink. I shall go aboard often while we remain.\nThe Guatimala arrived this afternoon from\nSan Francisco with the mails and passengers.\nA large merchantman has been in the offing\nall day trying to beat in. She is probably a\ncoal ship.",
+   "lat_ms": "",
+   "lon_ms": "",
+   "lat": null,
+   "lon": null
+  },
+  {
+   "continued": false,
+   "date_ms": "Mond 5th.",
+   "date_iso": "1860-11-05",
+   "place_ms": "Panama",
+   "margin": "",
+   "text": "Mond 5^th^. I made a mistake in the name of\nthe steamer which arrived yes^t^[?] Sunday. It was\nthe Cortez that came from San Francisco and\nthe Gautamala from the Mexican Coast.\nNothing of interest occurred today.",
+   "lat_ms": "",
+   "lon_ms": "",
+   "lat": null,
+   "lon": null
+  }
+ ],
+ "uncertain": "Page begins mid-entry; margin 'Nov -' beside first line. The sentence 'to hear the / which is performed' lacks its noun in the text line; the word 'service' (partly cut) stands in the left margin beside the next line and is recorded in margin. 'yes^t^[?]' in 'yest Sunday' has overwritten letters. 'melodeon' first letter m or h. 'winters' read (could be 'writers'). Spellings 'Guatimala' and 'Gautamala' as written. 'Mond 5th' with th superscript. Pencil [111] top right.",
+ "summary": "Panama, 3-5 November (1860). Concerning the new Paymasters Clerk, a young man of good family. On the 4th the writer visits the flagship (Lancaster) for church service and the Assistant Engineers; the Guatimala arrives from San Francisco. On the 5th he corrects the name of that steamer (Cortez)."
+}

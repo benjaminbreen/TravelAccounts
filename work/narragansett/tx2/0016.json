@@ -1,0 +1,64 @@
+{
+  "leaf": 16,
+  "kind": "journal",
+  "running_head": "Atlantic Ocean.",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "Mond 23d",
+      "date_iso": "1860-04-23",
+      "place_ms": "Atlantic Ocean.",
+      "text": "Hoisted the propeller today at\n3 P M. and made all sail upon the ship\nwind light from the E steering by the wind.\nSaw a large ship to windward steering N.\nsaw another about sunset steering the same\ncourse but could not make her out.\nSogers and sailors were exercised in their usual\ndrill of small arms. Weather clear and\npleasant tonight. light breeze from the\nEastward steering S ½ ~~[illegible]~~ W. sea smooth with\nheavy ground swell running from the N W.\nLat 23° 53 N Long 34° 45' W",
+      "lat_ms": "Lat 23° 53 N",
+      "lon_ms": "Long 34° 45' W",
+      "lat": 23.883,
+      "lon": -34.75
+    },
+    {
+      "continued": false,
+      "date_ms": "Tues 24th",
+      "date_iso": "1860-04-24",
+      "place_ms": "Atlantic Ocean.",
+      "text": "Fine breeze from the Eastward\nall day steering by the wind on the Port\ntack, sea smooth with considerable ground\nswell running. A brig passed us some\nfive miles to windward steering N.\nThe usual routine of sea duty, quarters,\nexercise of small arms, and then do nothing\nas hard as they can.\nLat 22° 12 N Long 34° 40' W",
+      "lat_ms": "Lat 22° 12 N",
+      "lon_ms": "Long 34° 40' W",
+      "lat": 22.2,
+      "lon": -34.667
+    },
+    {
+      "continued": false,
+      "date_ms": "Wednes 25th",
+      "date_iso": "1860-04-25",
+      "place_ms": "Atlantic Ocean.",
+      "text": "Fresh breeze all day from\nE steering S by E ½ E. sea quite rough\nship rolling heavily. Some of the firemen\nhave been at work overhauling the Engines.\nSaw two or three sea birds flying around\nthe ship.\nLat 22° 04' N Long 33° 33' W",
+      "lat_ms": "Lat 22° 04' N",
+      "lon_ms": "Long 33° 33' W",
+      "lat": 22.067,
+      "lon": -33.55
+    },
+    {
+      "continued": false,
+      "date_ms": "Thurs 26th",
+      "date_iso": "1860-04-26",
+      "place_ms": "Atlantic Ocean.",
+      "text": "Strong wind from the E, and\nsqually, steering S S E. to S.\nLat 17° 33' N Long 32° 09' W",
+      "lat_ms": "Lat 17° 33' N",
+      "lon_ms": "Long 32° 09' W",
+      "lat": 17.55,
+      "lon": -32.15
+    },
+    {
+      "continued": false,
+      "date_ms": "Fri 27th",
+      "date_iso": "1860-04-27",
+      "place_ms": "Atlantic Ocean.",
+      "text": "Fresh Breeze from E steering by the\nwind on the Port tack     Lat 14° 50' N\nLong 30° 44' W",
+      "lat_ms": "Lat 14° 50' N",
+      "lon_ms": "Long 30° 44' W",
+      "lat": 14.833,
+      "lon": -30.733
+    }
+  ],
+  "uncertain": "Page number [11] at top right in pencil. Margin 'April' beside the first date. 'Sogers' (soldiers) as written. In the 23rd entry a heavy scribble stands between '½' and 'W' (struck or blotted letter, not read); 'smooth with' has a word overwritten or struck after smooth (possibly 'and'). Latitude on 17 degrees for the 26th is a large jump from 22 degrees on the 25th (as written, 17° 33'). Wind/lat lines on the 27th are on the same line as the end of the entry text.",
+  "summary": "Atlantic Ocean, 23-27 April. The propeller is hoisted and all sail made; ships sighted, small arms drill, fresh to strong easterly breezes, rough sea on the 25th with the ship rolling heavily; latitude falls from 23 N to 14 50 N."
+}

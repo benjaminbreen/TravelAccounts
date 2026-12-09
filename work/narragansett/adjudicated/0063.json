@@ -1,0 +1,16 @@
+[
+  {
+    "first": "the",
+    "second": "ther",
+    "correct": "ther",
+    "verdict": "second",
+    "note": "writer's slip 'ther engine'"
+  },
+  {
+    "first": "26",
+    "second": "20",
+    "correct": "20",
+    "verdict": "second",
+    "note": "Lat 44° 20' S"
+  }
+]

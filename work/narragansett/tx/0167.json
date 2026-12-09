@@ -1,0 +1,31 @@
+{
+ "leaf": 167,
+ "kind": "journal",
+ "running_head": "Callao",
+ "entries": [
+  {
+   "continued": true,
+   "date_ms": "May. —",
+   "date_iso": null,
+   "place_ms": "",
+   "text": "officers having no rank or position like our own\nservice. The Chief's rank is about the same as that of\nFoward officer in our navy. His quarters are on the orlop\ndeck forward of the smoke pipe and not very elaborately\nfurnished. From what I could observe he has no connection\nwith the Ward Room. Johnny Crapaus is behind the age\nin this respect, for nothing would be lost by elevating\nthis officer to an equal position with the others, and\naccording to him the honors and priviliges which the impor-\ntance of his department would seem to require.\n\nThe engines, are direct back acting with no striking\nnovelty about them. I learned they were Napier's of Glasgow,\nbut I cannot vouch for the truth of the statement.\n\nI would liked to have seen the officers quarters, but our\nbrief stay forbid. We passed the bake shop in our rambles\nabout the ship where fresh bread is baked twice a day for\nJack. I was much pleased with my visit and the\nattention we recieved, and I hope to have the pleasure of\ngoing to sea in a large ship at some future day where there\nis some life and excitement, and where there is less of the\nlittle narrow mindness so much displayed on board of our\nsmall vessel.",
+   "lat_ms": "",
+   "lon_ms": "",
+   "lat": null,
+   "lon": null
+  },
+  {
+   "continued": false,
+   "date_ms": "Sund[ay] June 2d,",
+   "date_iso": "1861-06-02",
+   "place_ms": "",
+   "text": "Another steamer with twenty day's later news from the states arrived today, to the great\nsatisfaction of all on board. The war feeling is rampant\nat home. Troops marching, guns firing, flags flying from\nevery prominent public building in the nothern states. voluteers\nenlisting, and every form of the dread and stern peagantry\nof war. A strict blockade is to be maintained in all of\nthe southern ports, and a large army is being concentrated\nat Washington with a view of descent on the southern states\nand crush out the rebellion there. The U S forces have\ndestroyed an immense deal of property at the Gosport-\nNavy Yard, including the fine frigate Merrimack, and\nall the other ships laying there, to prevent them from",
+   "lat_ms": "",
+   "lon_ms": "",
+   "lat": null,
+   "lon": null
+  }
+ ],
+ "uncertain": "Pencil foliation at top left, faint and not read. The top line continues the sentence that ends leaf 0166 ('The assts are petty'), so the first entry is marked continued. The margin month 'May. —' has no day, so date_iso is null for that entry. 'Foward' (probably 'Forward') and 'Johnny Crapaus' are as written, and 'Crapaus' differs from the reading on leaf 0100. 'Napier's' and 'Merrimack' are as written. 'twenty day's later' is as written with the apostrophe. 'strict' is read as written. 'Gosport-' is broken at the line end and kept broken. The last line ('to prevent them from') runs on to the next leaf, 0168.",
+ "summary": "Callao, May and June 1861. The writer compares the rank of the French ship's chief engineer with the American, and says the French officers have no proper rank. He describes the French engines, the bake shop that bakes bread for the crew, and his hope of serving in a larger ship. On Sunday 2 June a steamer brought news from the States: war fever is high in the North, a blockade of the southern ports is ordered, and an army is gathering at Washington. The U S forces have destroyed much property at the Gosport Navy Yard, including the frigate Merrimack, and the other ships there, to prevent them from falling into the enemy's hands; the text is cut off before the reason is given."
+}

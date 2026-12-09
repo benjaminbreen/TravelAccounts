@@ -1,0 +1,37 @@
+[
+ {
+  "first": "purpose",
+  "second": "purposes",
+  "correct": "purpose",
+  "verdict": "first",
+  "note": "Ends in a long e; no s."
+ },
+ {
+  "first": "were",
+  "second": "",
+  "correct": "~~were~~",
+  "verdict": "equivalent",
+  "note": "'were' is struck through; the first reading kept it as plain text, now marked struck."
+ },
+ {
+  "first": "today received",
+  "second": "to day recieved",
+  "correct": "to-day received",
+  "verdict": "first",
+  "note": "Written 'to-day' with a hyphen (word division only); the i-dot stands before the v, so 'received'."
+ },
+ {
+  "first": "Anea",
+  "second": "Inca",
+  "correct": "Inca",
+  "verdict": "second",
+  "note": "Ship's name."
+ },
+ {
+  "first": "she",
+  "second": "which",
+  "correct": "which",
+  "verdict": "second",
+  "note": "Cramped at the line end: 'which'."
+ }
+]

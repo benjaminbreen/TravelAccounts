@@ -1,0 +1,53 @@
+{
+  "leaf": 113,
+  "kind": "journal",
+  "running_head": "Pacific Ocean",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "Oct[ober] Wednes[day] 24.",
+      "date_iso": "1860-10-24",
+      "place_ms": "",
+      "text": "A steady 6 knot- breeze all\nday. and a smooth sea. We crossed the Line\nagain. the fifth time during my life. Passed\na schooner this afternoon about- three miles distant\nsteering South. Flying fish are very abundant in\nthese latitudes.",
+      "lat_ms": "Lat- 0\u00b0 30' N",
+      "lon_ms": "Long. 81\u00b0 34' W",
+      "lat": 0.5,
+      "lon": -81.57
+    },
+    {
+      "continued": false,
+      "date_ms": "Thurs[day] 25.",
+      "date_iso": "1860-10-25",
+      "place_ms": "",
+      "text": "One of the most- beautiful\ndays we have enjoyed for a long time: it seems\nlike the Atlantic tropics. The same steady breeze\nall day. with nothing to vary the monotony of our\nusual daily life. The tanks were all filled tonight-\nto the great delight- of the Engineers. The fire was\nthen drawn. and the mainsail set- again. At\n12 M we were 470 miles distant from Pannama.",
+      "lat_ms": "Lat 1\u00b0 19' N",
+      "lon_ms": "Long 80 47' W",
+      "lat": 1.32,
+      "lon": -80.78
+    },
+    {
+      "continued": false,
+      "date_ms": "Fri[day] 26.",
+      "date_iso": "1860-10-26",
+      "place_ms": "",
+      "text": "Passed the English mail steamer\nsteering S. Nothing but- quarters to day. to vary\nthe routine. We made 144 miles these 24 hours.\nand are now 330 miles from Pannama.",
+      "lat_ms": "Lat-3\u00b0 16' N",
+      "lon_ms": "Long 80\u00b0 23' W",
+      "lat": 3.27,
+      "lon": -80.38
+    },
+    {
+      "continued": false,
+      "date_ms": "Sat[urday] 27.",
+      "date_iso": "1860-10-27",
+      "place_ms": "",
+      "text": "Only 160 miles distant to day\nat noon. and if fortune continues to favor us.\nwe shall be in tomorrow. and get our letters\nand the latest news from home. We have had\na choice assortment- of weather today. Wind and\nrain squalls, sunshine &c. but we have gone steadily\non our course to the great satisfaction of all the\npeople on board. This evening the screw was lowered,\nand the fires started in one boiler. as a precaution\nto any accident.",
+      "lat_ms": "Lat 6\u00b0 02' N",
+      "lon_ms": "Long 79\u00b0 49' W",
+      "lat": 6.03,
+      "lon": -79.82
+    }
+  ],
+  "uncertain": "A new running head, 'Pacific Ocean', starts at the top of the leaf. '12 M' is left as written; 'Pannama' is as written. No latitude or longitude is written on this leaf. Dates are checked against the weekdays (Wednesday 24 to Saturday 27 October 1860). Page number faint, top left, not read.",
+  "summary": "Pacific Ocean, 24 to 27 October 1860. The ship has a steady breeze and a smooth sea, crosses the Line again, and passes a schooner; the writer notes flying fish. On the 25th the tanks are filled, the fire is drawn and the mainsail set, and the ship is 470 miles from Panama. On the 26th she passes the English mail steamer, makes 144 miles in 24 hours and is 330 miles from Panama. On the 27th she is 160 miles from port at noon and expects to arrive next day; the screw is lowered and one boiler fired as a precaution."
+}

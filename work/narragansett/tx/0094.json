@@ -1,0 +1,37 @@
+{
+  "leaf": 94,
+  "kind": "journal",
+  "running_head": "Callao.",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "",
+      "date_iso": "1860-09-17",
+      "place_ms": "Callao",
+      "courses": [],
+      "winds": [],
+      "margin": "",
+      "text": "and did not wish say anything\nunpleasant. merely remarking that we had\nnot been out long enough to drill with\nprecision and promptness of other ships that\nhad been longer in commission, but he\npresumed we would improve rapidly now\nwe are on the Station",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Sund 23d",
+      "date_iso": "1860-09-23",
+      "place_ms": "Callao",
+      "courses": [],
+      "winds": [],
+      "margin": "",
+      "text": "A very dull and quiet\nday. Some gentlemen came on board\nto dinner this afternoon, which made\nthe time pass more pleasantly. A\nMr Parker of the House of Crosby\n& Co and a Peruvian gentleman by the\nname of Mr Delius of the\nLancaster dined with the Engineers.\nThe other gentlemen dined in the\nWard Room, and an invitation extended\nto my humble self one of the\n3d Asst Engineers, to dine with them.\nan occurrence that has not taken place for\na long time; what reason they had for\nextending this civility I cannot imagine.\nbut I accepted it with pleasure and\nenjoyed myself very much. Mr Harris\nMaster of the Lancaster was here also\nand O of the Starboard steerage. Mr\ngave me much information about the\ncountry and its people institutions &c.\nHe spoke English remarkably well as he\nhad been a long time in the U States\nand Canadas. Yesterday His Excellency\nPresident-Castillia visited the Lancaster,\nand was received a national salute of\ntwenty one guns, yards manned, and",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "The first entry continues from leaf 0093 (Monday 17th) with no day mark, so date_ms is empty. 'Sund 23d' is as written; date_iso 1860-09-23 is inferred from the weekday (23 September 1860 was a Sunday). 'O of the Starboard steerage. Mr' is as written; the sense is not clear. Whether Mr Delius belongs to the Lancaster is not certain from the wording. The second entry runs to the foot of the leaf with 'yards manned, and' and continues on the next leaf. Overlap with the bottom half was transcribed once.",
+  "summary": "Callao, 17 to 24 September 1860. On the 17th the Commodore says the ship has not been out long enough to drill with the precision of older ships. On Sunday the 23rd Mr Parker of Crosby & Co and Mr Delius, a Peruvian gentleman of the Lancaster, dine with the Engineers, the other guests dine in the Ward Room, and the writer is invited to dine there too. Mr Harris, master of the Lancaster, gives him information about Peru. On the 24th President Castillia visits the Lancaster and receives a salute of twenty-one guns."
+}

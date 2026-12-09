@@ -1,0 +1,1600 @@
+[
+ {
+  "id": "cheche",
+  "type": "word",
+  "name": "Cheche",
+  "forms": [
+   "Cheche"
+  ],
+  "modern": "chicha",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Drink taken with pisco at the Carnival blow-out ashore at Callao. Fitch's spelling of Spanish chicha, a fermented drink, usually of maize, in Peru.",
+  "sources": [
+   "https://en.wiktionary.org/wiki/chicha"
+  ],
+  "checked": true
+ },
+ {
+  "id": "hama-quake",
+  "type": "word",
+  "name": "Hama Quake",
+  "forms": [
+   "Hama Quake"
+  ],
+  "modern": "zamacueca",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Dance performed at the Carnival ground at Callao, which Fitch watched briefly with disgust. Probably the zamacueca, the Peruvian and Chilean folk dance; the reading of the first word is doubtful.",
+  "sources": [
+   "https://en.wiktionary.org/wiki/zamacueca"
+  ],
+  "checked": true
+ },
+ {
+  "id": "cholos",
+  "type": "word",
+  "name": "Cholos",
+  "forms": [
+   "Cholos",
+   "Cholers"
+  ],
+  "modern": "cholo",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Fitch's word for the mixed-race people of Peru and, by comparison, of Acapulco. They keep booths at the Carnival, dig guano, and fill the ranks of the Peruvian army, where he spells it Cholers.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "fandango",
+  "type": "word",
+  "name": "fandangoes",
+  "forms": [
+   "fandangoes"
+  ],
+  "modern": "fandango",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Evening dances held ashore at Acapulco on San Juan's day. From Spanish fandango, a lively dance.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "senoritas",
+  "type": "word",
+  "name": "senoritas",
+  "forms": [
+   "senoritas"
+  ],
+  "modern": "señoritas",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Spanish for young ladies. Fitch uses it for the women of Lima, Callao and Paita, who visit the ship, are waited on by the officers, and bathe at Paita.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "callaboose",
+  "type": "word",
+  "name": "Callaboose",
+  "forms": [
+   "Callaboose"
+  ],
+  "modern": "calaboose",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Slang for a jail. Three drunken men from the ship were confined in the Callaboose by Peruvian officers at Callao. From Spanish calabozo.",
+  "sources": [
+   "https://en.wiktionary.org/wiki/calaboose"
+  ],
+  "checked": true
+ },
+ {
+  "id": "fonda",
+  "type": "word",
+  "name": "Fonda",
+  "forms": [
+   "Fonda"
+  ],
+  "modern": "fonda",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Spanish for an inn. Fitch and his party found only poor ones in the Spanish town, where an old cross-eyed woman acted as the keeper.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "mayor-domo",
+  "type": "word",
+  "name": "mayor domo",
+  "forms": [
+   "mayor domo"
+  ],
+  "modern": "mayordomo",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Spanish mayordomo, a steward or manager. Fitch applies it to the old cross-eyed woman who keeps a poor inn ashore.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "hombre",
+  "type": "word",
+  "name": "hombre",
+  "forms": [
+   "hombresse",
+   "hombre"
+  ],
+  "modern": "hombre",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Spanish for man. Fitch writes hombresse of a quartet of men talking about money in a drinking place, and hombre of the man hired to do the ship's bilge piping at $5.00.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "reals",
+  "type": "word",
+  "name": "reals",
+  "forms": [
+   "reals"
+  ],
+  "modern": "reales",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Spanish silver coins. Fitch pays an entrance fee in reals at the bullring in Lima; the number is written \"greatio\" in the manuscript.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "adobe",
+  "type": "word",
+  "name": "adobe",
+  "forms": [
+   "adobe"
+  ],
+  "modern": "adobe",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Sun-dried clay brick, from Spanish. Fitch notes adobe walls at the ruined mission near Lima, adobe houses in the Spanish town at Pisco or Callao, and one-storey adobe buildings at Acapulco.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "sombreros",
+  "type": "word",
+  "name": "sombreros",
+  "forms": [
+   "sombreros"
+  ],
+  "modern": "sombrero",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Spanish for hats. Fitch buys five Guayaquil sombreros as souvenirs; the hat fever spreads through the ship.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "instanter",
+  "type": "word",
+  "name": "instanter",
+  "forms": [
+   "instanter"
+  ],
+  "modern": "at once",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Latin-derived word for at once. Fitch uses it for the screw hoisted, the anchor dropped, an unwelcome bumboat man sent off, and an officer who might be removed.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "en-masse",
+  "type": "word",
+  "name": "en masse",
+  "forms": [
+   "en masse"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "French, all together. The men turn to en masse to scrub their clothes in a rain storm.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "capitan",
+  "type": "word",
+  "name": "Capitan",
+  "forms": [
+   "Capitan"
+  ],
+  "modern": "capitán",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Spanish for captain. Fitch calls his Captain the valiant Capitan when a request for a light is refused.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "el-cannonier",
+  "type": "word",
+  "name": "El cannonier",
+  "forms": [
+   "El cannonier"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Fitch's underlined Spanish-style name for the ship's gunner, who is sent ashore to find the shot, gets drunk with the first lieutenant, and is later suspended for disrespect to him. Not identified by name.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "ad-lib",
+  "type": "word",
+  "name": "ad lib",
+  "forms": [
+   "ad lib"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Latin ad libitum, at pleasure: snow and hail in plenty at the anchorage in the Straits.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "nemi-con",
+  "type": "word",
+  "name": "nemi con",
+  "forms": [
+   "nemi con"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Latin nemine contradicente, with no one opposing. The Peruvians and the guano contractors decide nemi con that the guano shall go to Peru.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "none-est",
+  "type": "word",
+  "name": "none est-",
+  "forms": [
+   "none est-"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Fitch's spelling of Latin non est, it is not there: a lighter that was not to be found.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "genus-homo",
+  "type": "word",
+  "name": "genus homo",
+  "forms": [
+   "genus homo"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Latin for the human kind: any person passing the women with their syringes at the Callao Carnival is liable to a wetting.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "pater-familas",
+  "type": "word",
+  "name": "Pater familas",
+  "forms": [
+   "Pater familas"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Latin paterfamilias, father of a family: the English lady's father, who accompanies her on board.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "qui-vive",
+  "type": "word",
+  "name": "qui vive",
+  "forms": [
+   "qui vive"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "French on the qui vive, on the alert: the women watch for passers-by to throw water on at Carnival.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "passe",
+  "type": "word",
+  "name": "passé",
+  "forms": [
+   "passé"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "French, past one's best: the beauty of the passengers on the steamer.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "canard",
+  "type": "word",
+  "name": "canard",
+  "forms": [
+   "canard"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "French, a hoax. Fitch's word for the false report that the squadrons were ordered home.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "lorgnetts",
+  "type": "word",
+  "name": "lorgnetts",
+  "forms": [
+   "lorgnetts"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "French lorgnettes, opera glasses, turned on the ladies of the ship Cromwell.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "curassiers",
+  "type": "word",
+  "name": "curaissers",
+  "forms": [
+   "curaissers"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "French cuirassiers, mounted soldiers with breastplates. The regiment sits in the circle at the Lima bullfight.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "burghomasters",
+  "type": "word",
+  "name": "burghomasters",
+  "forms": [
+   "burghomasters"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Dutch-derived burgomasters, town magistrates. Fitch's word for the authorities of the towns at home.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "en-route",
+  "type": "word",
+  "name": "en route",
+  "forms": [
+   "en route"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "French, on the way: a party going en route for Lima, and the Wyoming leaving en route for home.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "taurus",
+  "type": "word",
+  "name": "Taurus",
+  "forms": [
+   "Taurus",
+   "his bullship"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Fitch's joking name for the bull in the Lima bullfight; the second bull is Taurus second. Latin for bull.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "gumbo",
+  "type": "word",
+  "name": "gumbo",
+  "forms": [
+   "gumbo"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Nickname of the jolly Black bullfighter with a scarlet scarf who handles the bull so skilfully at Lima. Not identified further.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "luff",
+  "type": "word",
+  "name": "Luff",
+  "forms": [
+   "luffs",
+   "Luff",
+   "Leuff",
+   "Lufs"
+  ],
+  "modern": "lieutenant",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Sailors' slang for lieutenant, from the way the word was said. The 1st Luff is the first lieutenant; the luffs together are the lieutenants. Fitch writes Luff, Leuff and Lufs.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "spiritual-luff",
+  "type": "word",
+  "name": "spiritual Luff",
+  "forms": [
+   "spiritual Luff"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "A Mr M, called the spiritual Luff, who comes on board next morning, probably to apologise for an indiscretion. Perhaps a lieutenant of another ship with a liking for spirits. Not identified.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "jack",
+  "type": "word",
+  "name": "Jack",
+  "forms": [
+   "Jack"
+  ],
+  "modern": "common seaman",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Sailors' name for the common seaman, as in Jack's mess, poor Jack and Jack with his old clothes given to the Indians. Fitch always means the seamen collectively.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "sogers",
+  "type": "word",
+  "name": "Sogers",
+  "forms": [
+   "Sogers"
+  ],
+  "modern": "soldiers",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Soldiers, in the sailor's pronunciation: the marines and seamen drilled with small arms.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "dago",
+  "type": "word",
+  "name": "Dago",
+  "forms": [
+   "Dagoes",
+   "Dago"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Slang, used in quotation marks, for Brazilians and other Latin Americans: the Dagoes who run the Rio ferries, the unfortunate Dago bumboat man, and the Dago city Rio.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "dons",
+  "type": "word",
+  "name": "Dons",
+  "forms": [
+   "Dons",
+   "the Don"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Slang for Spanish-speaking gentlemen and officers. The Dons are expected to visit the ship, and our friend the Don is another ship to leeward, probably a Chilean one. Not identified.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "johnny-crapaud",
+  "type": "word",
+  "name": "Johnny Crapaud",
+  "forms": [
+   "Johnny Frapau",
+   "Johnny Crapaus",
+   "Johny",
+   "Johnny"
+  ],
+  "modern": "Johnny Crapaud",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Sailors' name for a Frenchman or for the French collectively, from Crapaud, toad. Fitch means the French sloop Bayonaise at Callao and the French chief engineer. He writes Frapau, Crapaus and Johny.",
+  "sources": [
+   "https://en.wiktionary.org/wiki/Johnny_Crapaud"
+  ],
+  "checked": true,
+  "leaves": [
+   [
+    92,
+    92
+   ],
+   [
+    95,
+    95
+   ],
+   [
+    100,
+    100
+   ],
+   [
+    167,
+    167
+   ]
+  ]
+ },
+ {
+  "id": "johnny-shark",
+  "type": "word",
+  "name": "Johnny",
+  "forms": [
+   "John",
+   "Johnny"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Jocular name for a shark taken on a baited hook: first one hauled aboard, later one that escapes with the hook.",
+  "sources": [],
+  "checked": false,
+  "leaves": [
+   [
+    22,
+    22
+   ],
+   [
+    122,
+    122
+   ]
+  ]
+ },
+ {
+  "id": "john-chinese",
+  "type": "word",
+  "name": "John",
+  "forms": [
+   "John"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Fitch's name for a Chinese labourer: John is gradually taking over the guano digging at the Chincha Islands.",
+  "sources": [],
+  "checked": false,
+  "leaves": [
+   [
+    161,
+    161
+   ]
+  ]
+ },
+ {
+  "id": "john-bull",
+  "type": "word",
+  "name": "John Bull",
+  "forms": [
+   "John Bull",
+   "Johns"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The English personified. Fitch thinks the Yankees could make an Armstrong gun as well as John Bull; Johns is the English as makers of ordinary broadside guns.",
+  "sources": [],
+  "checked": false,
+  "leaves": [
+   [
+    140,
+    140
+   ]
+  ]
+ },
+ {
+  "id": "uncle-sam",
+  "type": "word",
+  "name": "Uncle Sam",
+  "forms": [
+   "Uncle Sam"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The United States government personified: an American sloop of war as one of Uncle Sam's, and the government as the payer of coal bills.",
+  "sources": [],
+  "checked": false,
+  "leaves": [
+   [
+    50,
+    50
+   ],
+   [
+    105,
+    106
+   ],
+   [
+    165,
+    165
+   ]
+  ]
+ },
+ {
+  "id": "yankee",
+  "type": "word",
+  "name": "Yankee",
+  "forms": [
+   "Yankees",
+   "Yankes",
+   "Yankee"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Americans. Fitch spells it Yankes in places, and he applies it also to the Chileans as South American Yankes; he uses it for the railroad at Panama and for doughnuts.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "old-abe",
+  "type": "word",
+  "name": "Old Abe",
+  "forms": [
+   "Old Abe"
+  ],
+  "modern": "Abraham Lincoln",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Nickname of Abraham Lincoln, who must stand up manfully as the southern states secede.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "jeff",
+  "type": "word",
+  "name": "Jeff",
+  "forms": [
+   "Jeff"
+  ],
+  "modern": "Jefferson Davis",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Nickname of Jefferson Davis, who must look sharp before General Scott.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "fireaters",
+  "type": "word",
+  "name": "fireaters",
+  "forms": [
+   "fireaters"
+  ],
+  "modern": "fire-eaters",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Slang for the secessionists who seize forts and arsenals and threaten Fort Sumter.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "joe-portugese",
+  "type": "word",
+  "name": "Joe Portugese",
+  "forms": [
+   "Joe Portugese"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Seamen's name for the Portuguese or Brazilian bumboat man who sells fruit to the men at Santa Catarina.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "bum-boats",
+  "type": "word",
+  "name": "bum-boats",
+  "forms": [
+   "bum-boats"
+  ],
+  "modern": "bumboats",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Small boats that come off to a ship with fruit and fowls to sell. They are searched for liquor, and the first lieutenant takes their eggs.",
+  "sources": [
+   "https://en.wiktionary.org/wiki/bumboat"
+  ],
+  "checked": true
+ },
+ {
+  "id": "skouse",
+  "type": "word",
+  "name": "skouse",
+  "forms": [
+   "skouse"
+  ],
+  "modern": "scouse",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Fitch's spelling of scouse, the stew boiled by seamen, here cooked on a fire of wreckage from spars.",
+  "sources": [
+   "https://en.wiktionary.org/wiki/scouse"
+  ],
+  "checked": true
+ },
+ {
+  "id": "tot",
+  "type": "word",
+  "name": "tot",
+  "forms": [
+   "tot"
+  ],
+  "modern": "tot",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "A ration of grog, the spirit issue to seamen. The main brace spliced on the Fourth of July gave the first extra tot since commissioning.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "main-brace",
+  "type": "word",
+  "name": "main brace spliced",
+  "forms": [
+   "main brace"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Slang for an extra issue of grog. The main brace was spliced on the Fourth of July.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "sea-lawyers",
+  "type": "word",
+  "name": "sea lawyers",
+  "forms": [
+   "sea lawyers"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Slang for sharks, which Fitch says appear around the stern after the screw stops; one is hooked and ironed but escapes.",
+  "sources": [
+   "https://en.wiktionary.org/wiki/sea_lawyer"
+  ],
+  "checked": true
+ },
+ {
+  "id": "french-leave",
+  "type": "word",
+  "name": "French leave",
+  "forms": [
+   "French leave"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Leaving without permission. Two men took French leave at Valparaiso, and a man and a boy later.",
+  "sources": [
+   "https://en.wiktionary.org/wiki/French_leave"
+  ],
+  "checked": true
+ },
+ {
+  "id": "shoulder-straps",
+  "type": "word",
+  "name": "shoulder straps",
+  "forms": [
+   "shoulder straps",
+   "shoulder strap",
+   "_shoulder_ _straps_"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Slang for the commissioned officers, from their epaulet straps, as against the blue jackets and the junior officers outside the saloon.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "blue-jackets",
+  "type": "word",
+  "name": "blue jackets",
+  "forms": [
+   "blue jackets"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Slang for the seamen, set with the shoulder straps.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "plebians",
+  "type": "word",
+  "name": "plebians",
+  "forms": [
+   "plebians"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Fitch's word for the junior officers outside the saloon, himself among them.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "chow-chow",
+  "type": "word",
+  "name": "chow chow",
+  "forms": [
+   "chow chow"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Slang for food: all kinds of chow chow sold at the Christmas booths at Lima.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "salt-horse",
+  "type": "word",
+  "name": "salt horse",
+  "forms": [
+   "salt horse"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Seamen's name for salt beef, given with hard tack to the Indians who came aboard.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "the-cat",
+  "type": "word",
+  "name": "the cat",
+  "forms": [
+   "the cat"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The cat-o'-nine-tails, which the captain used unsparingly on the men for small offences at Sandy Point.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "black-diamonds",
+  "type": "word",
+  "name": "black diamonds",
+  "forms": [
+   "black diamonds",
+   "black diamond"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Coal, which Uncle Sam has to furnish.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "iron-horse",
+  "type": "word",
+  "name": "iron horse",
+  "forms": [
+   "iron horse"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The steam engine, whipped up when land is sighted.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "old-trap",
+  "type": "word",
+  "name": "old trap",
+  "forms": [
+   "old trap",
+   "the traps",
+   "trap will"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Slang for machinery and for the ship herself, which is old, wheezy and asthmatic.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "old-boat",
+  "type": "word",
+  "name": "old boat",
+  "forms": [
+   "old boat"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The ship, measuring off the latitude in fine style under sail and steam.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "old-fogy",
+  "type": "word",
+  "name": "old fogy",
+  "forms": [
+   "old fogy",
+   "old fogies",
+   "old foggism"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "An old-fashioned officer or habit: slow steaming in old fogy style, the old foggism of the quarter deck, and old fogies on the Lancaster.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "droger",
+  "type": "word",
+  "name": "droger",
+  "forms": [
+   "droger"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "A slow coasting vessel: the ship pokes in like an old droger.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "golliot",
+  "type": "word",
+  "name": "golliot",
+  "forms": [
+   "golliot"
+  ],
+  "modern": "galliot",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Fitch's spelling of galliot, a small Dutch trading vessel: the ship goes poking along like one from Rip Van Winkle's time.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "bummers",
+  "type": "word",
+  "name": "bummers",
+  "forms": [
+   "bummers"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Slang for loafers: the crowd that came aboard at Callao to see the ship off, some drunk.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "runners",
+  "type": "word",
+  "name": "runners",
+  "forms": [
+   "runners"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Agents and crimps who come aboard at Callao; sailor runners trying to board a merchant ship are fired on by the mate.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "middies",
+  "type": "word",
+  "name": "Middies",
+  "forms": [
+   "Middies",
+   "Middy"
+  ],
+  "modern": "midshipmen",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Midshipmen. A Middy takes the boat to the French frigate; two Middies of the Wyoming resigned.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "mill",
+  "type": "word",
+  "name": "mill",
+  "forms": [
+   "\"mill\""
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Slang for a prize fight: the fight between Heenan and Sayers excites the seamen.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "starch-up",
+  "type": "word",
+  "name": "starch up",
+  "forms": [
+   "starch up"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Slang for a smartening up before inspection.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "boatswain-bird",
+  "type": "word",
+  "name": "Boatswain",
+  "forms": [
+   "Boatswain"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Seamen's name for the white bird with a red bill and two long tail feathers, the tropicbird.",
+  "sources": [],
+  "checked": false,
+  "leaves": [
+   [
+    17,
+    17
+   ]
+  ]
+ },
+ {
+  "id": "old-salts",
+  "type": "word",
+  "name": "old salts",
+  "forms": [
+   "old salts"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Experienced seamen, who call a mackerel sky a sign of wind and read the catspaws as sign of the trades.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "old-neptune",
+  "type": "word",
+  "name": "old Neptune",
+  "forms": [
+   "Neptune",
+   "old Nep"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The sea-god, for the sea itself, treated as hostile in gales and as no respecter of rank for the seasick consul.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "boreas",
+  "type": "word",
+  "name": "Boreas",
+  "forms": [
+   "Boreas"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Old Boreas, the north wind, personified in a contrary mood.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "barleycorn",
+  "type": "word",
+  "name": "Barleycorn",
+  "forms": [
+   "Barleycorn"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "John Barleycorn, drink: the forward officers patronise him freely.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "botany-bay",
+  "type": "word",
+  "name": "Botany Bay",
+  "forms": [
+   "Botany Bay"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Penal-colony allusion for the poor ports of the Mexican coast, where the ship goes to do penance.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "clerk-of-the-weather",
+  "type": "word",
+  "name": "clerk of the weather",
+  "forms": [
+   "clerk of"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The weather personified, who raised the veil from the land for the ship.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "down-east-lumberman",
+  "type": "word",
+  "name": "down east lumberman",
+  "forms": [
+   "down east lumberman",
+   "downe east lumberman"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Simile for a heavily wallowing ship.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "penny-whistle",
+  "type": "word",
+  "name": "penny whistle",
+  "forms": [
+   "penny whistle"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Small fittings on the machinery, called traps and penny whistle attachments.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "white-feather",
+  "type": "word",
+  "name": "white feather",
+  "forms": [
+   "white feather"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Showing the white feather: cowardice, here of the seasick consul.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "great-unwashed",
+  "type": "word",
+  "name": "great unwashed",
+  "forms": [
+   "great unwashed"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Phrase for the lower classes of Peru.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "paris-of-south-america",
+  "type": "word",
+  "name": "Paris of South America",
+  "forms": [
+   "Paris of South America"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Fitch's name for the port to which he wants to return after Panama; probably Valparaiso.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "pharaohs-lean-kine",
+  "type": "word",
+  "name": "Pharaoh's lean kine",
+  "forms": [
+   "Pharaoh's lean kine"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Biblical allusion to the seven lean cattle in Genesis, for a thin goose.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "grand-vizier",
+  "type": "word",
+  "name": "Grand Vizier",
+  "forms": [
+   "Grand Vizier",
+   "Grand Viszier"
+  ],
+  "modern": "the first lieutenant",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Fitch's nickname for the first lieutenant, after the chief minister of a Turkish sultan. He orders the steerage inspected, quarrels with the Chief Engineer over a regulation, and takes the bumboats' eggs and fowls for the ward room.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "par-excellence",
+  "type": "word",
+  "name": "Par Excellence",
+  "forms": [
+   "Par Excellence",
+   "par excellence"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Nickname for an officer who is to inspect the steerage and who says he will stop steaming wind or no wind. Probably the captain, but possibly the first lieutenant. Not identified by name.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "bashaw",
+  "type": "word",
+  "name": "Bashaw",
+  "forms": [
+   "Bashaw"
+  ],
+  "modern": "the captain",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Fitch's nickname for the captain, after the Turkish title pasha. Bashaw puts on a cocked hat and goes ashore at Rio to see the place, and returns with a dismal yarn of yellow fever.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "aunt-betty",
+  "type": "word",
+  "name": "Aunt Betty",
+  "forms": [
+   "Aunt Betty",
+   "old Bettys",
+   "Betty"
+  ],
+  "modern": "the captain",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Nickname for the captain, who has the screw lowered and the sail furled for fear of running ashore, and whom Fitch calls an old granny. Old Bettys also means fussy officers generally.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "granny",
+  "type": "word",
+  "name": "granny",
+  "forms": [
+   "granny"
+  ],
+  "modern": "the captain",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The captain again, who has no confidence in himself or anyone else.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "old-covey",
+  "type": "word",
+  "name": "old covey",
+  "forms": [
+   "old covey"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Probably the captain, in a state of wretchedness when land is in sight and who orders sail shortened so as not to make the land before daybreak.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "old-cow",
+  "type": "word",
+  "name": "old cow",
+  "forms": [
+   "old cow"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "An officer who orders the coal heavers on deck, against the Chief Engineer's protest. Not identified.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "captains-mock-titles",
+  "type": "word",
+  "name": "valiant commander",
+  "forms": [
+   "valiant commander",
+   "venerable skipper",
+   "his Highness"
+  ],
+  "modern": "the captain",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Fitch's mocking titles for the captain, who dines with the English admiral, shows him round the ship and worries about coal. Also called the valiant Capitan.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "miss-nancy",
+  "type": "word",
+  "name": "Miss Nancy",
+  "forms": [
+   "Miss Nancy"
+  ],
+  "modern": "the Chief Engineer",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Nickname for the Chief Engineer, whose department's slow repairs are criticised, and who gets into a terrible state of mind over officers missing overnight. Fitch's use on later leaves may refer to the same man.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "pills",
+  "type": "word",
+  "name": "Pills",
+  "forms": [
+   "Pills"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Nickname of an officer who must leave the ship to go ashore, disgusted at Spanish ladies who delay their visit. Probably the surgeon. Not identified.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "bowlegs",
+  "type": "word",
+  "name": "Mr Bowlegs",
+  "forms": [
+   "Bowlegs"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Nickname of an officer in violent ill humour who is heard to swear. Not identified.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "sloffendiser",
+  "type": "word",
+  "name": "Sloffendiser",
+  "forms": [
+   "Sloffendiser"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Nickname given by his acquaintances to an assistant engineer of another ship who dines aboard. The reading is doubtful. Not identified.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "cypher",
+  "type": "word",
+  "name": "Cypher",
+  "forms": [
+   "Cypher"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Someone invited by the Ward Room mess to dinner on the Fourth of July. Apparently a nickname. Not identified.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "gopher",
+  "type": "word",
+  "name": "Gopher",
+  "forms": [
+   "Gopher"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Nickname of someone aboard who is knocked about in the rolling of the ship, a new sensation for him. Not identified.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "vacuum",
+  "type": "word",
+  "name": "vacuum",
+  "forms": [
+   "vacuum"
+  ],
+  "modern": "the Captain's clerk",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Nickname of the Captain's clerk, who drank too freely at a masquerade ashore and was rallied about it. Elsewhere vacuum means the condenser vacuum.",
+  "sources": [],
+  "checked": false,
+  "leaves": [
+   [
+    150,
+    150
+   ]
+  ]
+ },
+ {
+  "id": "old-man",
+  "type": "word",
+  "name": "old man",
+  "forms": [
+   "old man"
+  ],
+  "modern": "the captain",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Seamen's term for the captain, in the rumour that he was leaving in the morning.",
+  "sources": [],
+  "checked": false
+ }
+]

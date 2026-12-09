@@ -1,0 +1,42 @@
+{
+  "leaf": 133,
+  "kind": "journal",
+  "running_head": "Callao",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "Dec, Wedn 12th",
+      "date_iso": "1860-12-12",
+      "place_ms": "Callao",
+      "text": "The mail steamer came ~~in from~~\nin from Valparaiso, last night, on her return trip\nto Panama. A very fine day, and a cool breeze.",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Mond 17th",
+      "date_iso": "1860-12-17",
+      "place_ms": "Callao",
+      "text": "Nothing but the dull monotony and\nroutine on board for the past[?] few days, and nothing\nof any interest ashore. We have had very pleasant-\nweather, and take as much comfort as possible under\nthe circumstances. Tomorrow the mail arrives, and we\nshall have more news from the States, which will be\nvery acceptable.",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Sund 23d",
+      "date_iso": "1860-12-23",
+      "place_ms": "Callao",
+      "text": "Since I made my last entry, we have\nhad a mail from the States, but I got but one letter\nThe papers are full of disunion and secession, about the\nrepublican President-elect, but it is all gas and froth,\nand after a few months will subside, and everything will\ngo on as usual.\nThe Arizonia frigate came over from Lorenzo,\nand has anchored just inside of us. The Calypso English\nhas gone to the Chinchas[?] for a short time. The Thisbee\nsloop of war (French) got under weigh and stood out\nto sea this afternoon. destination unknown.\nYesterday three officers went ashore in the dingy\non a shooting expedition, and were obliged to sleep\nout of the ship all night, to the great alarm of\nMiss Nancy, who contrived to get in a terrible state of\nmind. This morning a boat was sent in search of them,\nand two officers who went to Lima were instructed to\nreport them missing. The wanderers returned by the\none o'clock boat, looking rather seedy and dusty, after\ntheir tramp. The river increased so much in the afternoon\nthat they were unable to ford it, and they had to sleep\nin the woods. This morning, they obtained some horses\nand rode down to Callao. a few birds being the\nextent of their game.",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "'past[?]' and 'Chinchas[?]' are doubtful. 'came in from / in from' repeats words, the first pair struck through. 'Arizonia' and 'Thisbee' are as written. 'Calypso English' is as written. The page number at the top right is not legible.",
+  "summary": "Callao, 12 to 23 December 1860. On the 12th the mail steamer comes in from Valparaiso on her way to Panama. The 17th passes in dull routine. On the 23rd the writer says the papers are full of disunion talk about the Republican President-elect, which will subside. The frigate Arizonia comes over from Lorenzo and anchors inside the ship; the English Calypso goes to the Chinchas; the French sloop Thisbee puts to sea. Three officers who went shooting in the dingy sleep out, to the alarm of Miss Nancy, and return next day, the river being too high to ford."
+}

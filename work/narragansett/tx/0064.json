@@ -1,0 +1,42 @@
+{
+  "leaf": 64,
+  "kind": "journal",
+  "running_head": "Pacific Ocean.",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "Sund 29th",
+      "date_iso": "1860-07-29",
+      "place_ms": "Pacific Ocean",
+      "text": "Fresh breeze all day\nfrom S with a heavy sea. Passed a\nmerchant-barque at dark steering the same\ncourse but it was too dark to exchange\nsignals. We rather beat even with our small\nallowance of canvass. All hands are in\ngood spirits at the prospect of arriving\nsoon in Valparaiso.\nLat 41° 48' S\nLong 80° 56' W",
+      "lat_ms": "Lat 41° 48' S",
+      "lon_ms": "Long 80° 56' W",
+      "lat": -41.8,
+      "lon": -80.9333
+    },
+    {
+      "continued": false,
+      "date_ms": "Mond 30th",
+      "date_iso": "1860-07-30",
+      "place_ms": "Pacific Ocean",
+      "text": "The ship has had a most\nthorough scrub to-day from knightheads to\ntaffrail, for the approval of the Dons who\nare expected to visit the ship after we\nget in port. The Chief Engineer with\nhis usual indecision permitted the coalheavers\nto go on deck to clean the paint work,\nand left his own work to be cleaned up\nwhenever it may be convenient. A more\nfilthy place can not be found for some\nmiles around. but after we get into port\nwe shall have an opportunity to hoe out\nsome of the dirt. The wind has been\nbaffling all day, and tonight it hauled\nto the westward, and put us on a bowline\ngoing five[?] or six knots.\nLat 38° 48' S\nLong 78° 15' W",
+      "lat_ms": "Lat 38° 48' S",
+      "lon_ms": "Long 78° 15' W",
+      "lat": -38.8,
+      "lon": -78.25
+    },
+    {
+      "continued": false,
+      "date_ms": "Tues 31st",
+      "date_iso": "1860-07-31",
+      "place_ms": "Pacific Ocean",
+      "text": "Gale of wind all day, one of\nthe notorious northers which prevail on this\ncoast. Reefed topsails and made a snug\nday of it.\nLat 37° 24' S\nLong 77° 27' W",
+      "lat_ms": "Lat 37° 24' S",
+      "lon_ms": "Long 77° 27' W",
+      "lat": -37.4,
+      "lon": -77.45
+    }
+  ],
+  "uncertain": "The margin reads 'July - Aug.' beside the 29th and 'July' beside the 31st; the month is not put in date_ms. 'five' in the 30th entry is doubtful. 'Mond 30th' and 'Tues 31st' are read as written. The folio [59] is in pencil at top right and is not transcribed. The 'Pacific Ocean.' heading is at top. Line breaks are approximate.",
+  "summary": "The ship is off the coast of Chile, heading for Valparaiso. On 29 July a fresh breeze from the south with a heavy sea and a passing merchant barque too dark to signal. On 30 July the ship is scrubbed from bow to stern for the Dons who are expected to visit, and the wind shifts west. On 31 July a gale, one of the northers of this coast, with reefed topsails. Positions are given as 41 deg 48 min S, 38 deg 48 min S and 37 deg 24 min S."
+}

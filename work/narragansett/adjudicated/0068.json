@@ -1,0 +1,44 @@
+[
+  {
+    "first": "nasty",
+    "second": "mostly",
+    "correct": "mostly",
+    "verdict": "second",
+    "note": ""
+  },
+  {
+    "first": "lackeyd",
+    "second": "lackeyed",
+    "correct": "lackey'd",
+    "verdict": "neither",
+    "note": "apostrophe stroke between y and d"
+  },
+  {
+    "first": "",
+    "second": "for",
+    "correct": "for",
+    "verdict": "second",
+    "note": "'for' repeated at the start of the next line"
+  },
+  {
+    "first": "received",
+    "second": "recieved",
+    "correct": "recieved",
+    "verdict": "second",
+    "note": "writer's spelling"
+  },
+  {
+    "first": "Yankees",
+    "second": "Yankees",
+    "correct": "Yankes",
+    "verdict": "neither",
+    "note": "not in compare.json: both readers agreed; manuscript has 'Yankes'"
+  },
+  {
+    "first": "arisen",
+    "second": "arisen",
+    "correct": "arose",
+    "verdict": "neither",
+    "note": "not in compare.json: both readers agreed; manuscript has 'has arose'"
+  }
+]

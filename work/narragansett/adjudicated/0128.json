@@ -1,0 +1,16 @@
+[
+ {
+  "first": "jackknife",
+  "second": "jackaknife",
+  "correct": "jackanknife",
+  "verdict": "neither",
+  "note": "Written 'jackan knife' run together: k, a, then an n-like stroke before 'knife'. The n is not certain."
+ },
+ {
+  "first": "not",
+  "second": "",
+  "correct": "",
+  "verdict": "second",
+  "note": "The page has 'I did care to remain'; there is no 'not'."
+ }
+]

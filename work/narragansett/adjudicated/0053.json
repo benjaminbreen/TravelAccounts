@@ -1,0 +1,22 @@
+[
+ {
+  "first": "that",
+  "second": "their",
+  "correct": "their",
+  "verdict": "second",
+  "note": "third letter closed like an a, but the word has a dotted i and final r"
+ },
+ {
+  "first": "government",
+  "second": "goverment",
+  "correct": "goverment",
+  "verdict": "second",
+  "note": "writer's spelling"
+ },
+ {
+  "first": "Pantegonian",
+  "second": "Pantigonian",
+  "correct": "Pantigonian",
+  "verdict": "second"
+ }
+]

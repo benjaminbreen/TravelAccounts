@@ -1,0 +1,31 @@
+{
+  "leaf": 54,
+  "kind": "journal",
+  "running_head": "Straits of Magellan.",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "July",
+      "date_iso": "1860-07-16",
+      "place_ms": "Straits of Magellan.",
+      "text": "but no one but the Capt went in her.\nThere is not many _curios_ to be obtained\nat such a place as this. but the men\npicked up a few things. deers' horns. moccasins\nand ostrich feathers. which serve to keep as\na ~~[illegible]~~ remembrance of this place. The\nGovernor sent off two deer. as a present to the\nofficers of the ship. which were very acceptable\nto us. The Captain made some inquiry in\nregard to the man who was imprisioned. and\nfound him to be a Scotchman. and his story\nhad been much exaggerated. There are always\ntwo sides to a story.",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Tues 17th,",
+      "date_iso": "1860-07-17",
+      "place_ms": "St Nicholas",
+      "text": "St Nicholas.\nWe started at 6 this morning\nand steamed untill about 1 P M when\nthe Capt concluded to anchor again in\na snug little bay with very high land\naround. We passed Port Famine early\nin the forenoon. and saw the remains of\nthe houses that comprised the settlement.\nIt is cold barren bluff. with no pretense\nto a harbour. and no protection from the\nwind. and nothing but a sort of scrub\nbush. and pine forests. I did not learn\nany particulars in regard to it. but it\nderives its name from the fact that the\ninhabitants were starved out and had to\ngo to Sandy Point. The most of the\nland that we passed to day is very high\nand covered with snow. The highest peak\nwhere we are now laying is white and presents\na very beautiful sight. when the sun is shining\nbrightly. Soon after the anchor was down.",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "Page number [49] top right. The struck word before 'remembrance' is mostly unreadable (a few letters, maybe 'tumb'). 'pretense' is written 'pretens' with a looped final letter, possibly 'pretense' or 'pretensions' cut short. 'deers'' apostrophe placed after the r. 'curios' underlined. 'St Nicholas.' is a heading above the Tues line. 'untill' for 'until' read from 'nutill'. The Tues 17th entry ends mid-sentence ('Soon after the anchor was down.') and may continue on the next leaf.",
+  "summary": "16 July at Sandy Point: the Captain visits ashore, the Governor sends two deer, the imprisoned man is a Scotchman. 17 July: under way at 6, passes Port Famine, anchors in a small bay (St Nicholas) among high snowy land."
+}

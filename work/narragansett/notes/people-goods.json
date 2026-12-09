@@ -1,0 +1,668 @@
+[
+ {
+  "id": "kawesqar-canoe-people",
+  "type": "people",
+  "name": "Canoe people of the Straits (Pantigonians)",
+  "forms": [
+   "Indians",
+   "Indian like",
+   "Pantigonian",
+   "Pantsgonian"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Two canoes of eight or ten people each came alongside at the anchorage on 17 July 1860. The writer calls them Indians and Pantigonians. He describes skin canoes with a fire burning in the bottom, bows, arrows and spears, and trade for tobacco and whisky. A shipmate says they belong to Terra Del Fuego. They were probably Kawésqar (Alacaluf), canoe people of the western Straits, judging by the place, the skin canoes and the fire carried aboard. No words of their language were recorded.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kawésqar_people",
+   "https://en.wikipedia.org/wiki/Fuegians"
+  ],
+  "checked": true,
+  "leaves": [
+   [
+    55,
+    57
+   ]
+  ]
+ },
+ {
+  "id": "cholos",
+  "type": "people",
+  "name": "Cholos",
+  "forms": [
+   "Cholos"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Mixed-race people of Peru, as the writer uses the word. They kept booths at the Lima Carnival, worked in the guano diggings at the Chincha Islands, and are compared with the dark-skinned people of Acapulco.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "chinese-labourers",
+  "type": "people",
+  "name": "Chinese labourers (coolies)",
+  "forms": [
+   "Chinaman",
+   "China women",
+   "coolies"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Chinese labourers at the Chincha Islands, where they dug guano with picks and loaded it into cars. The writer calls them coolies and notes their graves and the women he saw there, the first Chinese women he had seen.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "negroes",
+  "type": "people",
+  "name": "Negroes",
+  "forms": [
+   "negroes"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The writer's word for Black people at Lima and the Chincha Islands. They cooked and sold food at the Christmas festivities and kept booths at Carnival in Lima, and some worked in the guano diggings.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "chileans",
+  "type": "people",
+  "name": "Chileans",
+  "forms": [
+   "Chilians",
+   "Chilian",
+   "Chilean"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "People of Chile. The writer uses the word for the colony at Sandy Point and its supply ship, for a barque, and for Chileans at Valparaiso, whom he calls South American Yankees.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "peruvians",
+  "type": "people",
+  "name": "Peruvians",
+  "forms": [
+   "Peruvians",
+   "Peruvian"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "People and government of Peru. The writer mentions Peruvian warships, officers and visitors at Callao and Guayaquil, a Peruvian frigate allowed no powder, and ladies who visited the ship and spoke no English.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "americans",
+  "type": "people",
+  "name": "Americans (Yankees)",
+  "forms": [
+   "Americans",
+   "Yankes",
+   "Yankees",
+   "Yanke"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The writer's own countrymen as seen abroad: American flags at Valparaiso, a Yankee man of war, and Yankees abroad generally. He thinks they should take charge of Mexico.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "english",
+  "type": "people",
+  "name": "English",
+  "forms": [
+   "Englishmen",
+   "Englishman",
+   "English"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "English ships, steamers and persons met at Valparaiso, Callao and Guayaquil. Twelve Englishmen were taken by the Calypso from a Peruvian guard ship.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "french",
+  "type": "people",
+  "name": "French",
+  "forms": [
+   "Frenck",
+   "Frenchman",
+   "French"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "French ships and officers, chiefly the French squadron at Callao. A French barque was passed at sea.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "spanish",
+  "type": "people",
+  "name": "Spanish",
+  "forms": [
+   "Castilian",
+   "Spanish"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Spanish people and things Spanish: ladies visiting the ship, a consul, Spanish engineers who built the ramparts at Panama, and the Spanish race's taste for bullfights. The writer says the President of Peru is not a pure blooded Castilian.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "scots",
+  "type": "people",
+  "name": "Scots",
+  "forms": [
+   "Scotchmen",
+   "Scotchman",
+   "Scotch"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The prisoner at Sandy Point is a Scotchman. Scotch and English run the Valparaiso railway, and two engineers of the Bachanta were Scotchmen.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "brazilians",
+  "type": "people",
+  "name": "Brazilians",
+  "forms": [
+   "Brazillian",
+   "Brazilian"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The Brazilian squadron at Santa Catarina kept prices high. A Brazilian Minister visited the French ships.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "bolivians",
+  "type": "people",
+  "name": "Bolivians",
+  "forms": [
+   "Bolivians"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Peru is on bad terms with them.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "mexicans",
+  "type": "people",
+  "name": "Mexicans",
+  "forms": [
+   "Mexicans"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The writer goes ashore at Acapulco to see their manners and customs.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "europeans",
+  "type": "people",
+  "name": "Europeans",
+  "forms": [
+   "Europeans"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Said to be in demand to join the Ecuadorian artillery.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "south-carolinians",
+  "type": "people",
+  "name": "South Carolinians",
+  "forms": [
+   "South Carolinians"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Reported to have fired on Fort Sumter in April 1861.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "feejees",
+  "type": "people",
+  "name": "Feejees",
+  "forms": [
+   "Feejee"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Used once as a comparison: an American would be no more tolerated on the Valparaiso railroad than a Feejee. Fijians are not met.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "saxons",
+  "type": "people",
+  "name": "Saxons",
+  "forms": [
+   "Saxon"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "'The Saxon race', the writer's term for the English-speaking peoples, in a passage on Valparaiso.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "coal",
+  "type": "goods",
+  "name": "Coal",
+  "forms": [
+   "coal",
+   "black diamonds"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Fuel for the ship's engines, which governs much of the account. It was rationed to 40 buckets a watch, 115 tons were taken near Rio, and about 3000 tons of Government coal lay at Santa Catarina. Coaling at Panama and Callao was done from lighters. The writer calls it black diamonds.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "guano",
+  "type": "goods",
+  "name": "Guano",
+  "forms": [
+   "guano"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Bird dung dug on the Chincha Islands and shipped from Peru, the cargo of the many ships at Callao. It was carried by track, dump cars and launches to the ships, and was a main source of Peruvian revenue. The writer says the deposit was much reduced since his earlier visits.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "guayaquil-hats",
+  "type": "goods",
+  "name": "Guayaquil hats",
+  "forms": [
+   "Guayaquil hats"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Fine hats, $1 to $20, bought at Guayaquil. The writer says they have a world-wide reputation and that almost everyone aboard bought one; he bought five. They are the Panama hats of commerce, which were made in Ecuador.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "tobacco",
+  "type": "goods",
+  "name": "Tobacco",
+  "forms": [
+   "Tobacco"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "With whisky, the article the canoe people in the Straits most wanted, for which they would exchange anything.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "whisky",
+  "type": "goods",
+  "name": "Whisky",
+  "forms": [
+   "whisky",
+   "whiskey"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Wanted by the canoe people in the Straits in exchange for goods. Elsewhere a barrel brought aboard for the mess, spirits at Sandy Point and the drinking of officers.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "rum",
+  "type": "goods",
+  "name": "Rum",
+  "forms": [
+   "rum shops"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Rum shops are mentioned on North Island at the Chinchas.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "champagne",
+  "type": "goods",
+  "name": "Champagne",
+  "forms": [
+   "champagne"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Part of the Christmas dinner, and drunk at a ward room party.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "cigars",
+  "type": "goods",
+  "name": "Cigars",
+  "forms": [
+   "cigar shops"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Cigar shops and apothecaries were the only shops open on Sunday in Lima.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "fruit",
+  "type": "goods",
+  "name": "Fruit",
+  "forms": [
+   "fruits",
+   "fruit"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Fruit bought at Rio, 'the only thing that was cheap', and brought by canoes at Santa Catarina at lower prices than at Rio.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "fowl",
+  "type": "goods",
+  "name": "Fowl",
+  "forms": [
+   "fowl"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Fowl were offered by canoes at Santa Catarina at prices that damaged the demand. In the Straits the writer says the only game on the shore was fowl, which the canoe people could not catch.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "whale-oil",
+  "type": "goods",
+  "name": "Whale oil and lard oil",
+  "forms": [
+   "of oil",
+   "oil casks",
+   "made into oil"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Two casks of oil were obtained from the whaler Archer for the engineers. Hogs brought from Guayaquil to Callao were made into lard oil.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "whales-teeth",
+  "type": "goods",
+  "name": "Whales teeth",
+  "forms": [
+   "whales teeth"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Given to the writer by the master of the whaler Archer and, later, by Eben Grinnell.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "gold-coin",
+  "type": "goods",
+  "name": "American gold",
+  "forms": [
+   "American gold",
+   "yellow coin"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The crew were paid in gold. American gold stood at a premium of 28 per cent, which later fell to 20 per cent.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "provisions",
+  "type": "goods",
+  "name": "Provisions",
+  "forms": [
+   "provisions",
+   "Provisions"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Fresh provisions laid in at Rio, and provisions high in price at Acapulco. An American barque brought provisions and lumber from San Francisco.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "hogs",
+  "type": "goods",
+  "name": "Hogs",
+  "forms": [
+   "hog boat"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Brought from Guayaquil to Callao to be made into lard oil.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "hemp",
+  "type": "goods",
+  "name": "Hemp (rope)",
+  "forms": [
+   "fathoms of hemp"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Used as a figure for hanging: a few fathoms of hemp would correct the ideas of the southern states.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "ice",
+  "type": "goods",
+  "name": "Ice",
+  "forms": [
+   "cargo of ice"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The supposed cargo of the ship Cromwell, bound for Calcutta.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "incense",
+  "type": "goods",
+  "name": "Incense",
+  "forms": [
+   "incense"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Burned in silver vessels by the virgins in a procession.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "rosewood-maple",
+  "type": "goods",
+  "name": "Rosewood and bird's eye maple",
+  "forms": [
+   "rosewood"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Used in the panel work of the steamer Bogota's saloon.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "velvet",
+  "type": "goods",
+  "name": "Velvet",
+  "forms": [
+   "velvet"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Red velvet in the President's box at a bullfight, and a belt of velvet on the bull.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "powder",
+  "type": "goods",
+  "name": "Gunpowder",
+  "forms": [
+   "out of powder",
+   "any powder"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Peruvian ships at Callao were out of powder for a salute, and the Peruvian frigate there was allowed none aboard.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "adobe-brick",
+  "type": "goods",
+  "name": "Adobe brick",
+  "forms": [
+   "adobe brick"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Walls along the Lima railroad were built of adobe brick.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "bananas",
+  "type": "goods",
+  "name": "Bananas",
+  "forms": [
+   "bannah"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Read doubtfully; bananas grown in the Lima gardens.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "oranges",
+  "type": "goods",
+  "name": "Oranges",
+  "forms": [
+   "oranges"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Orange trees in the walled gardens of Lima, and oranges bought at the pier.",
+  "sources": [],
+  "checked": false
+ }
+]

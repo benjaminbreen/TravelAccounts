@@ -1,0 +1,32 @@
+{
+  "leaf": 47,
+  "kind": "journal",
+  "running_head": "Atlantic Ocean.",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "July, (8th written sideways in left margin)",
+      "date_iso": "1860-07-08",
+      "place_ms": "Atlantic Ocean",
+      "text": "we are not allowed sufficient fuel\nto cook our meals properly, a very\nreprehensible state of things, and could be\neasily remedied by using coal instead of wood\nbut everything is managed one horse power\nstyle aboard of this ship, and this is but one\ninstance of the management. An order was\ngiven for all of the firemen to keep deck\nwatches except 5 men, which has made a good\ndeal of discontent among them, and a\nvery good reason they have. Probably there\nwill be a number of vacancies to fill after\nwe arrive in Valparaiso.\nLat. 46° 21' S\nLong. 62° 51' W",
+      "lat_ms": "Lat. 46° 21' S",
+      "lon_ms": "Long. 62° 51' W",
+      "lat": -46.35,
+      "lon": -62.85,
+      "margin": "8th, Lat 51° 16' S Long 63° 39' W (sideways)"
+    },
+    {
+      "continued": false,
+      "date_ms": "Mond 9th,",
+      "date_iso": "1860-07-09",
+      "place_ms": "Atlantic Ocean",
+      "text": "Five days since I made an entry\nin my journal, having made the last on\nthe Fourth when we were laying too in a\ngale of wind. On the 5th we had a heavy\ngale from the Northward which lasted about\n15 hours, and gave us a fine push. All hands\nwere in in fine spirits, and calculating on being\nin the Straits in another day if the wind\nshould last, but we were doomed to disappointment\nfor it moderated to a light breeze, and then\nit hauled to the Southward and blew great guns\nright in our teeth for two or three days, a\nvery heavy sea running. The hatches were all\nbattened down, and the ship put under close sail\nbut, but she labored and rolled very heavily\nand took in considerable on deck which done no other\nharm than drenching some of the men who were\nunfortunate enough to get caught. Started fires\non the night of the 7th and turned the Engines",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "Pencil foliation [41] is on leaf 0046; this leaf has no number. The margin month reads 'July,'. The sideways note in the left margin reads roughly 'Lat 51 16 S / Long 63 39 W' with a day label that looks like '8th' or '5th'; it is not used for the lat and long fields, because the main text gives 46 21 S, 62 51 W for the same entry. The first entry is not clearly tied to the 4th on leaf 0046 and is taken as a new entry; its day is inferred from the sideways label. 'done' and 'but, but' are copied as written. The 'Mond 9th' entry runs on to leaf 0048.",
+  "summary": "The first entry complains that the ship is not given enough fuel to cook meals properly, while coal could be used in place of wood. An order keeps the firemen on deck watches, which causes discontent, and the writer expects vacancies to fill at Valparaiso. Position lat 46 21 S, long 62 51 W. On Monday 9 July the writer recounts the gale from the north on 5 July, the calm that followed, and the wind that blew from the south for two or three days. The ship put under close sail and shipped water on deck. Fires were started on the night of the 7th."
+}

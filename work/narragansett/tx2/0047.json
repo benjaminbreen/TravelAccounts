@@ -1,0 +1,43 @@
+{
+  "leaf": 47,
+  "kind": "journal",
+  "running_head": "Atlantic Ocean.",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "July",
+      "date_iso": "1860-07-04",
+      "place_ms": "",
+      "text": "we are not allowed sufficient fuel\nto cook our meals properly. A very\nreprehensible state of things. and could be\neasily remedied by using coal instead of wood.\nbut everything is managed one horse power\nstyle aboard of this ship. and this is but one\ninstance of the management. An order was\ngiven for all of the firemen to keep deck\nwatches except 5 men. which has made a good\ndeal of discontent among them. and a\nvery good reason they have. Probably there\nwill be a number of vacancies to fill after\nwe arrive in Valparaiso.\nLat. 46° 21' S\nLong. 62° 51' W",
+      "lat_ms": "Lat. 46° 21' S",
+      "lon_ms": "Long. 62° 51' W",
+      "lat": -46.35,
+      "lon": -62.85
+    },
+    {
+      "continued": false,
+      "date_ms": "8th,",
+      "date_iso": "1860-07-08",
+      "place_ms": "Atlantic Ocean",
+      "margin": "written slanting up the left margin",
+      "text": "Lat. 51° 16' S\nLong 63° 3 9' W",
+      "lat_ms": "Lat. 51° 16' S",
+      "lon_ms": "Long 63° 3 9' W",
+      "lat": -51.27,
+      "lon": -63.65
+    },
+    {
+      "continued": false,
+      "date_ms": "Mond[ay] 9th,",
+      "date_iso": "1860-07-09",
+      "place_ms": "Atlantic Ocean",
+      "text": "Five days since I made an entry\nin my journal. having made the last on\nthe Fourth when we were laying too in a\ngale of wind. On the 5th we had a heavy\ngale from the Northward which lasted about\n15 hours. and gave us a fine push. All hands\nwere in in fine spirits. and calculating on being\nin the Straits in another day if the wind\nshould last. but we were doomed to disappointment\nfor it moderated to a light breeze. and then\nit hauled to the Southward and blew great guns\nright in our teeth for two or three days. a\nvery heavy sea running. The hatches were all\nbattened down. and the ship put under close sail\nbut. but she labored and rolled very heavily\nand took in considerable on deck which done no other\nharm than drenching some of the men who were\nunfortunate enough to get caught. Started fires\non the night of the 7th and turned the Engines",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "The entry continues from leaf 46 ('stores.'), so the top lines are the end of the 4th July entry; the 46° 21' position is read as the 4th by sequence. The 8th position is written slanting up the left margin; the longitude digits read '63° 3 9'' with the 3 and 9 spaced, taken as 63° 39'. 'considerable' is cut at the end of the line ('consideraBl'). 'disappointment' is cut at the margin. 'in in' and 'but. but' are doubled as written. The 9th entry ends 'turned the Engines' and continues on the next leaf.",
+  "summary": "Complaints that firewood is issued instead of coal for the galley and that firemen must keep deck watches; position for 4 and 8 July. On the 9th Fitch notes five days without an entry, a heavy northerly gale on the 5th, then a southerly gale for two or three days with the ship under close sail, and fires started on the night of the 7th."
+}

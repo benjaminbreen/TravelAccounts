@@ -1,0 +1,42 @@
+{
+  "leaf": 39,
+  "kind": "journal",
+  "running_head": "Atlantic Ocean.",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "June,",
+      "date_iso": null,
+      "place_ms": "",
+      "text": "for it would be too much of a good\nthing, to be two months going around\ninto the Pacific. Time will have to\ndecide that question however, so we must\nhave patience.",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Mond[ay] 18th,",
+      "date_iso": "1860-06-18",
+      "place_ms": "Atlantic Ocean",
+      "text": "Hurrah! hurrah! on our\nvoyage to Valparaiso, after 13 days detention\nin taking in our coal. It is not quite\nas encouraging as could be wished for\nwe are steaming right against a strong\nwind. and no prospect of it changing\ntonight. I hear that the screw will be\nhoisted in the morning. when we have\nmade an offing. and take our chance\nwith the sails, a very commendable course\nof the Capt[ain]. as our coals will not last\nlong at the present rate of steaming.\nThe Condenser does not work well as\nformerly. although the vacuum is good.\nit does not deliver fresh water in the\nfresh water Hot well. which keeps the\nthe blow off valves continually open to\nkeep the water fresh in the boilers. and\nmaterially increases the consumption of fuel.\nThe cause of the leak is not very well\nunderstood by the Engineers. and we shall\nhave to do the best we can with it untill\nwe get in port again",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Tues[day] 19th,",
+      "date_iso": "1860-06-19",
+      "place_ms": "Atlantic Ocean",
+      "text": "Weather today has been wild and\nstormy with a strong breeze which hauled\naround to the nothward. when all sail was\nmade. and the propeller was \"_aired_\" the fires",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "Margin date of the 18th is written over an earlier word (looks like 'Sund' or 'Alond' overwritten); read as Mond. 'nothward' as written (probably meant northward). 'aired' is underlined in quotation marks; reading fairly clear. 'Capt' abbreviation expanded. Entry for the 19th continues on next leaf.",
+  "summary": "The ship, no longer detained, leaves St Catherine's bound for Valparaiso on the 18th, steaming against a strong wind with the condenser working badly and a leak; on the 19th the weather turns stormy, the wind hauls northward, all sail is made and the propeller is raised."
+}

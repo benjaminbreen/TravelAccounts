@@ -1,0 +1,42 @@
+{
+  "leaf": 63,
+  "kind": "journal",
+  "running_head": "Pacific Ocean.",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "Thurs 26th",
+      "date_iso": "1860-07-26",
+      "place_ms": "Pacific Ocean",
+      "text": "A fine strong breeze all\nday from the S. steering N W. with all\nsail set. Stopped off one boiler in the\nmorning, but the other did not make\nsteam enough ~~for~~ to keep ther engine going\nso the Capt[ain] concluded to air the screw once\nmore. We have been under steam 19 days (the\nlongest yet) and it seems quite unnatural to\nhave nothing to do. The propeller fall\nparted while they were hoisting it, but the\npawls fortunately caught it. The slight\nshock very much alarmed the Capt[ain], who\nrushed frantically out of his cabin, but soon\ncalmed down when he learnt the extent of\nthe injury.\nLat 50° 43' S\nLong 78° 41' W",
+      "lat_ms": "Lat 50° 43' S",
+      "lon_ms": "Long 78° 41' W",
+      "lat": -50.7167,
+      "lon": -78.6833
+    },
+    {
+      "continued": false,
+      "date_ms": "Fri 27th",
+      "date_iso": "1860-07-27",
+      "place_ms": "Pacific Ocean",
+      "text": "Strong breeze all day from S\nsteering N N W. sea rough\nLat 48° 21' S Long 80° 38' W",
+      "lat_ms": "Lat 48° 21' S",
+      "lon_ms": "Long 80° 38' W",
+      "lat": -48.35,
+      "lon": -80.6333
+    },
+    {
+      "continued": false,
+      "date_ms": "Sat 28th",
+      "date_iso": "1860-07-28",
+      "place_ms": "Pacific Ocean",
+      "text": "Saturday night again, and a\ncheerless one too. A gale of wind, a drenching\nrain, and a rough sea, are not the most\npleasant things to find enjoyment in.\nWe have a fair wind however, and a fair\nprospect of being in Valparaiso in a few\ndays if the wind shall continue. We are\nnow running under double reefed topsails,\nand reefed courses making about 9 knots\nLat 44° 20' S\nLong 80° 38' W",
+      "lat_ms": "Lat 44° 20' S",
+      "lon_ms": "Long 80° 38' W",
+      "lat": -44.3333,
+      "lon": -80.6333
+    }
+  ],
+  "uncertain": "The 26th entry has 'for' struck through before 'to keep', which I read from a small mark. The minutes in the 28th lat line ('20') are read from a small hand and are not certain. The 27th lat line has 'S' after 21' and is read as S. The folio number at top right is faint and not transcribed. Faint ghost writing at the foot of the lower half is not legible and is not transcribed. Line breaks are approximate.",
+  "summary": "The Narragansett is in the Pacific heading for Valparaiso. On 26 July one boiler is shut down and the screw is aired; the propeller fall (rope) parts while the screw is being hoisted, but the pawls catch it. On 27 July a strong breeze from the south. On 28 July a gale with rain and rough seas, but a fair wind and the ship running about 9 knots under reefed sail, with the writer expecting Valparaiso in a few days."
+}

@@ -1,0 +1,31 @@
+{
+  "leaf": 33,
+  "kind": "journal",
+  "running_head": "St. Catherina.",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "",
+      "date_iso": null,
+      "place_ms": "",
+      "text": "aboard with a Middy in charge, with the\ncompliments of the commander &c. and\nreturned after a few moments. After we\ncame to anchor, the Chief Engineer and Purser\nwent ashore to look after their respective business.\nThe coal will have to be brought off in\nlighters, which is a slow an tedious job,\nas we lay a long distance from the shore.\nThis place is rather quiet considering there is\na fort, a few houses, and a pile of coal\nto relieve the eye. The American flag waves\nlazily from building and silently announces\nthe interesting fact that the Consul holds\nforth here. The land is high and imposing,\ncovered with woods and brush, and affords fine\nshooting or sporting, parrots and monkeys are\nthe principal game. The town of St Catherines\nis some eight or ten miles from here, but\nas we have no business to transact up there,\nit is very unlikely that we shall be favored\nwith a view of it. A number of Brazilian\nmen of war are laying here, one or two merchantmen\nand one whaler of New Bedford.\nA number of canoes were alongside with\nfruits and fowl, but the prices asked for\nthe latter damaged the demand, in a great\nmeasure; fruit however was much cheaper than\nat Rio, and Joe Portugese disposed of a\ngoodly quantity to the men.",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Thurs[day] [blot]th",
+      "date_iso": null,
+      "place_ms": "",
+      "text": "All hands were called early this\nmorning to warp the ship in nearer the shore\nin order to facilitate the operation of coaling;\nbut the Capt[ain] became alarmed before she had",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "The first entry continues the word 'boat-' from the foot of leaf 0032 ('sent a boat-aboard'); no date is written on this leaf, so date_iso is null. The date of the second entry is partly covered by an ink blot after 'Thurs'; the day number is not readable. The weekday fits 7 June or 14 June 1860. Leaf 0035 has a Friday 15 June entry that says coaling finished 'yesterday' (14 June), so the blot day may be 14. date_iso is left null until the image is checked. 'Portugese' is copied as written. The Thursday entry runs off the foot of the lower image at 'before she had' and should continue on leaf 0034. Page number not visible. Running head read as 'St. Catherina.' Capt[ain] expanded from 'Capt'.",
+  "summary": "St Catherina, 5 to 7 June. A boat from a French frigate comes aboard with a midshipman and the commander's compliments; the chief engineer and purser go ashore. The coal must be brought out in lighters, a slow job. The place has a fort, a few houses, a pile of coal, and an American consul. The land has woods and game. The town of St Catherines is eight or ten miles away and the writer does not expect to visit. Brazilian warships, merchantmen and a New Bedford whaler are in the harbour. Canoes bring fruit and fowl, and fruit is cheaper than at Rio. On the Thursday (day covered by an ink blot) the ship is warped nearer the shore to coal, but the captain takes alarm before she has finished; the entry continues on leaf 0034."
+}

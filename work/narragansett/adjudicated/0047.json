@@ -1,0 +1,22 @@
+[
+ {
+  "first": "",
+  "second": "Lat 51 16 S Long 63 3 9 W",
+  "correct": "Lat 51° 16' S Long 63° 39' W (margin, 8th)",
+  "verdict": "equivalent",
+  "note": "Sideways margin note; second reader put it in the text, first described it only in uncertain. Added to the margin field in tx."
+ },
+ {
+  "first": "early",
+  "second": "entry",
+  "correct": "entry",
+  "verdict": "second"
+ },
+ {
+  "first": "I",
+  "second": "",
+  "correct": "",
+  "verdict": "second",
+  "note": "'caught. Started fires': no I."
+ }
+]

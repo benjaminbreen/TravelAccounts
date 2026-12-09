@@ -1,0 +1,33 @@
+{
+ "leaf": 33,
+ "kind": "journal",
+ "running_head": "St Catherina.",
+ "entries": [
+  {
+   "continued": true,
+   "date_ms": "",
+   "date_iso": "1860-06-05",
+   "place_ms": "",
+   "margin": "",
+   "text": "aboard with a Middy in charge. with the\ncompliments of the commander &c. and\nreturned after a few moments. After we\ncame to anchor. the Chief Engineer and Purser\nwent ashore to look after their respective business.\nThe coal will have to be brought off in\nlighters. which is a slow an tedious job.\nas we lay a long distance from the shore.\nThis place is _rather_ quiet considering there is\na fort, a few houses. and a pile of coal\nto relieve the eye. The American flag waves\nlazily from building. and silently announces\nthe interesting fact that the Consul holds\nforth here. The land is high and imposing.\ncovered with woods and brush. and affords fine\nshooting or sporting. parrots and monkeys are\nthe principal game. The town of St Catherina\nis some eight or ten miles from here. but\nas we have no business to transact up there.\nit is very unlikely that we shall be favored\nwith a view of it. A number of Brazilian\nmen of war are laying here. one or two merchant men\nand one Whaler of New Bedford.\nA number of canoes were alongside with\nfruits and fowl. but the prices asked for\nthe latter. damaged the demand. in a great\nmeasure; fruit however was much cheaper than\nat Rio. and Joe Portugese disposed of a\ngoodly quantity to the men.",
+   "lat_ms": "",
+   "lon_ms": "",
+   "lat": null,
+   "lon": null
+  },
+  {
+   "continued": false,
+   "date_ms": "Thurs 7th",
+   "date_iso": "1860-06-07",
+   "place_ms": "",
+   "margin": "",
+   "text": "All hands were called early this\nmorning to warp the ship in nearer the shore\nin order to facilitate the operation of coaling;\nbut the Capt became alarmed before she had",
+   "lat_ms": "",
+   "lon_ms": "",
+   "lat": null,
+   "lon": null
+  }
+ ],
+ "uncertain": "Opening entry continues the Tues 5th entry from the previous leaf with no new date; date_iso inferred. 'commander &c.' sign read as &c. 'merchant men' broken at the right edge ('merchant-men' hyphen/line end unclear). The digit of 'Thurs 7th' is partly covered by an ink blot; read as 7 on the dates. 'St Catherina' in the town line: final letters cramped, read as 'Catherina' like the running head ('Catherina' vs 'Catherine' doubtful). 'quiet' written 'quiet' with an unusual first letter. 'Portugese' as written. Last entry ends mid-sentence. No entry for Wed 6th on this leaf.",
+ "summary": "St Catherina, 5-7 June 1860: the ship at anchor; the officers go ashore, coal to be brought off in lighters; description of the fort, American consul, parrots and monkeys; Brazilian men of war and a New Bedford whaler in the harbour; canoes with fruit and fowl. On Thurs 7th the ship is warped nearer shore for coaling."
+}

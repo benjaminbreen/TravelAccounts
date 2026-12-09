@@ -1,0 +1,40 @@
+[
+ {
+  "first": "Sim",
+  "second": "Jim",
+  "correct": "Tim[?]",
+  "verdict": "neither",
+  "note": "capital with a separate hooked cap stroke and no descender, the form of the writer's T and F (cf. Feb in the margin), not his S or J"
+ },
+ {
+  "first": "showed",
+  "second": "shoved",
+  "correct": "shoved",
+  "verdict": "second"
+ },
+ {
+  "first": "some",
+  "second": "soone",
+  "correct": "soone",
+  "verdict": "second"
+ },
+ {
+  "first": "seargeant",
+  "second": "seargent",
+  "correct": "seargent",
+  "verdict": "second"
+ },
+ {
+  "first": "nusance",
+  "second": "nuisance",
+  "correct": "nuisance",
+  "verdict": "second"
+ },
+ {
+  "first": "",
+  "second": "Sund 17th",
+  "correct": "Sund 17th",
+  "verdict": "equivalent",
+  "note": "margin date: first has it in date_ms, second in the text"
+ }
+]

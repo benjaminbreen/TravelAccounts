@@ -1,0 +1,31 @@
+{
+  "leaf": 130,
+  "kind": "journal",
+  "running_head": "Callao.",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "Dec[ember],",
+      "date_iso": "1860-12-06",
+      "place_ms": "Callao.",
+      "text": "had to be started to keep up the steam.\nA number of rounds were fired to experiment\nwith shot and shell. The first target was a rickety\ntrap with an upright spar and cross pieces abo the top\nand bottom. and white cloth spread between and a\nblack ball painted on the white ground. the whole\nto be kept upright in the walter by bags of shot and\nsand attached to the bottom of the upright spar.\nAfter passing Lorenzo. the trap was launched and\na boat lowered to tow it away from the ship, and\nadjust it. The top hamper proved too heavy. and\nwhile attempting to fix it the whole affair tumbled\ntogether in a lump, and disabled it for one day.\nTwo oil casks which we had were lashed together\nand pitched overboard. for a target. which was a very\npoor substitute as it was out of sight the greater\npart of the time. The shells went very wide of the\nmark. but some of the thirty two pounders came very\nnear the mark. We could see the balls [illegible] as they\nwent flying through the air very distinctly. and the\nshells especially. After firing to the satisfaction of\nthe Capt[ain] the order was given to run in and secure. and\nwe stood away to the southward with a light breeze and\nsmooth sea.",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Fri 7th,",
+      "date_iso": "1860-12-07",
+      "place_ms": "Pisco.",
+      "text": "Pisco. We arrived here about\n3 o'clock via the Chinchas. and anchored a mile\nfrom the end of the pier. in 20 feet of water.\nThere is only one small coasting craft here: the\nships all laying over to the islands. We stopped\na few minutes at the islands. and the first\nLeuf went aboard of one or two American ships.\nand a boat from the guard ship came alongside\nwith some officer to pay his respects to the Capt[ain].\nOne ship was very fancifully dressed with flags. and",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "The first entry continues from leaf 0129 ('the other boiler'). 'walter', 'abo' and 'Leuf' are as written; 'Leuf' probably stands for Lieutenant. One word after 'the balls' is not legible and is marked [illegible]. The last sentence stops at 'and' at the foot of the leaf and continues on leaf 0131. The 'Pisco.' heading is the first word of the 7th entry and is carried as place_ms. Folio [125] at the top right is not transcribed.",
+  "summary": "At sea and Pisco, 6 and 7 December 1860. The continued entry tells of the gun practice with shot and shell against a rickety floating target, which falls apart and is replaced by two oil casks; the shells go wide, and the ship stands to the southward. On Friday 7th she arrives at Pisco about 3 o'clock via the Chinchas, anchors a mile off the pier, and finds only one small coasting craft, the ships lying over at the islands. The first Leuf goes aboard American ships, and a boat from the guard ship calls on the Captain."
+}

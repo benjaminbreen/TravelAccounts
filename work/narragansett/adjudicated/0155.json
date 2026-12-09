@@ -1,0 +1,35 @@
+[
+ {
+  "first": "coinciding",
+  "second": "coneiding",
+  "correct": "conciding",
+  "verdict": "neither",
+  "note": "c-o-n-c-i-d-i-n-g; c written like e; no i after o"
+ },
+ {
+  "first": "The",
+  "second": "There",
+  "correct": "There",
+  "verdict": "second"
+ },
+ {
+  "first": "Plaza",
+  "second": "Place",
+  "correct": "Place",
+  "verdict": "second",
+  "note": "P-l-a-c-e, c like e"
+ },
+ {
+  "first": "8 000",
+  "second": "$7000",
+  "correct": "$7000",
+  "verdict": "second",
+  "note": "dollar sign, then 7000"
+ },
+ {
+  "first": "quiet",
+  "second": "quite",
+  "correct": "quite",
+  "verdict": "second"
+ }
+]

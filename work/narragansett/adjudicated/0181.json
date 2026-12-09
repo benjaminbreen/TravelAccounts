@@ -1,0 +1,72 @@
+[
+ {
+  "first": "he",
+  "second": "Gaett",
+  "correct": "Jack",
+  "verdict": "neither",
+  "note": "'for Jack would become very arrogant'; J-a-c-k at line end"
+ },
+ {
+  "first": "She",
+  "second": "The",
+  "correct": "The",
+  "verdict": "second",
+  "note": "this writer's capital T, same form as 'The steamer'"
+ },
+ {
+  "first": "She",
+  "second": "The",
+  "correct": "The",
+  "verdict": "second",
+  "note": "as above"
+ },
+ {
+  "first": "Sund 28th",
+  "second": "",
+  "correct": "Sund 28th",
+  "verdict": "equivalent",
+  "note": "date heading; the second reading kept it in date_ms only"
+ },
+ {
+  "first": "except",
+  "second": "exceptione",
+  "correct": "except one",
+  "verdict": "neither",
+  "note": "'except one' written run together"
+ },
+ {
+  "first": "Fitchin",
+  "second": "Fitthian",
+  "correct": "Fithian",
+  "verdict": "neither",
+  "note": "Fithian's: F-i-t-h-i-a-n-'s, single t, as on leaf 0180"
+ },
+ {
+  "first": "and",
+  "second": "",
+  "correct": "and",
+  "verdict": "first",
+  "note": "written heavily, perhaps over another word, but legible"
+ },
+ {
+  "first": "leave",
+  "second": "left",
+  "correct": "left",
+  "verdict": "second",
+  "note": "written over another word; final letters read 'ft'"
+ },
+ {
+  "first": "Spick",
+  "second": "Frick",
+  "correct": "Frick",
+  "verdict": "second",
+  "note": "initial has the crossbar of this writer's F (cf. Fri, Fithian); lead-in of r dips below the line"
+ },
+ {
+  "first": "barque",
+  "second": "bargue",
+  "correct": "barque",
+  "verdict": "first",
+  "note": "same q form as 'quiet' two lines below"
+ }
+]

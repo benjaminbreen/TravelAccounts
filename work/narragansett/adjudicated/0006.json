@@ -1,0 +1,9 @@
+[
+ {
+  "first": "Northard",
+  "second": "Northerd",
+  "correct": "Northerd",
+  "verdict": "second",
+  "note": "Letter after th is e, not a closed a; writer's spelling."
+ }
+]

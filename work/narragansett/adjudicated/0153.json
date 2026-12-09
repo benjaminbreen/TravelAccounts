@@ -1,0 +1,29 @@
+[
+ {
+  "first": "March April",
+  "second": "",
+  "correct": "March—April",
+  "verdict": "equivalent",
+  "note": "first reader repeats the margin date in the text; the second keeps it only in date_ms"
+ },
+ {
+  "first": "Stombey",
+  "second": "Tombez",
+  "correct": "Tombez",
+  "verdict": "second",
+  "note": "T with a looped head; final z written as a tailed z"
+ },
+ {
+  "first": "hosses",
+  "second": "brasses",
+  "correct": "brasses",
+  "verdict": "second"
+ },
+ {
+  "first": "received",
+  "second": "recieved",
+  "correct": "received",
+  "verdict": "first",
+  "note": "i-dot just before the v"
+ }
+]

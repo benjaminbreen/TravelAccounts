@@ -1,0 +1,49 @@
+[
+  {
+    "first": "Oct",
+    "second": "",
+    "correct": "Oct —",
+    "verdict": "first",
+    "note": "margin month; second reading omits it, first has it at the start of the text (now moved to date_ms)"
+  },
+  {
+    "first": "pi",
+    "second": "in",
+    "correct": "in",
+    "verdict": "second",
+    "note": "i has a long lead-in stroke"
+  },
+  {
+    "first": "big",
+    "second": "brig",
+    "correct": "brig",
+    "verdict": "second"
+  },
+  {
+    "first": "this",
+    "second": "their",
+    "correct": "their",
+    "verdict": "second"
+  },
+  {
+    "first": "Sew",
+    "second": "Tues 23 d Screw",
+    "correct": "Screw",
+    "verdict": "second",
+    "note": "Tues 23d is the margin date, in first's date_ms"
+  },
+  {
+    "first": "Engineers",
+    "second": "Enginer",
+    "correct": "Enginer",
+    "verdict": "second",
+    "note": "writer's spelling"
+  },
+  {
+    "first": "requird",
+    "second": "required",
+    "correct": "requird",
+    "verdict": "first",
+    "note": "writer's spelling"
+  }
+]

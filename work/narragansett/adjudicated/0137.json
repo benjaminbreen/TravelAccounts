@@ -1,0 +1,55 @@
+[
+ {
+  "first": "",
+  "second": "Tues 15th",
+  "correct": "Tues 15th",
+  "verdict": "equivalent",
+  "note": "margin date: first has it in date_ms, second in the text"
+ },
+ {
+  "first": "Buchanta",
+  "second": "Bachanta",
+  "correct": "Bachanta",
+  "verdict": "second"
+ },
+ {
+  "first": "",
+  "second": "Wednes 16th",
+  "correct": "Wednes 16th",
+  "verdict": "equivalent",
+  "note": "margin date: first has it in date_ms, second in the text"
+ },
+ {
+  "first": "",
+  "second": "Thurs 17th",
+  "correct": "Thurs 17th",
+  "verdict": "equivalent",
+  "note": "margin date: first has it in date_ms, second in the text"
+ },
+ {
+  "first": "",
+  "second": "Sund 2 th",
+  "correct": "Sund 20th[?]",
+  "verdict": "equivalent",
+  "note": "margin date: first has it in date_ms, second in the text; the day number is under an ink blot, 20 likely"
+ },
+ {
+  "first": "until",
+  "second": "untill",
+  "correct": "untill",
+  "verdict": "second"
+ },
+ {
+  "first": "one",
+  "second": "on",
+  "correct": "on",
+  "verdict": "second"
+ },
+ {
+  "first": "near a",
+  "second": "rear d at",
+  "correct": "rear d at",
+  "verdict": "second",
+  "note": "line ends rear; next line begins d at; the t has an extra cross stroke"
+ }
+]

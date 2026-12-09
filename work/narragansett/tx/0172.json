@@ -1,0 +1,53 @@
+{
+ "leaf": 172,
+ "kind": "journal",
+ "running_head": "Pacific Ocean.",
+ "entries": [
+  {
+   "continued": true,
+   "date_ms": "June",
+   "date_iso": null,
+   "place_ms": "",
+   "text": "will leave their bones.",
+   "lat_ms": "",
+   "lon_ms": "",
+   "lat": null,
+   "lon": null
+  },
+  {
+   "continued": false,
+   "date_ms": "Sund[ay] 16th",
+   "date_iso": "1861-06-16",
+   "place_ms": "",
+   "text": "Steaming down Panama Bay light breeze ahead. sea very smooth. The land on the starboard side has been in sight all day, and at 11 A M we rounded the southernmost point and steered away to the westward. The Gautemala passed us at midnight, on her upward trip. The Condenser delivers no fresh water to the great disgust of the Ass[istan]t Eng[inee]rs on watch.\nThe crew have nobly contributed about $250.00 for their sick shipmates who went home this week, an act that will redound to their credit forever. There is more practical charity among seamen than in many of the pompous societies at home, where charity is bestowed in many instances for the publicity of the act. All honor to the gallant men who have so generously come forward to the assistance of their bretheren.\nLat 7° 11' N Long 80° 30' W",
+   "lat_ms": "Lat 7° 11' N",
+   "lon_ms": "Long 80° 30' W",
+   "lat": 7.18,
+   "lon": -80.5
+  },
+  {
+   "continued": false,
+   "date_ms": "Mond[ay] 17th",
+   "date_iso": "1861-06-17",
+   "place_ms": "",
+   "text": "A miserable nasty squally day, raining nearly all of the time, and keeping the hoods on which makes the steerage as hot as an oven. This is the kind of weather to expect in these latitudes. The engines work miserably, and require constant watching.\nLat 7° 59' N Long 83° 12' W",
+   "lat_ms": "Lat 7° 59' N",
+   "lon_ms": "Long 83° 12' W",
+   "lat": 7.98,
+   "lon": -83.2
+  },
+  {
+   "continued": false,
+   "date_ms": "Tues[day] 18th",
+   "date_iso": "1861-06-18",
+   "place_ms": "",
+   "text": "Quite a pleasant day, contrasting most favorable with the weather last night. I had the watch from 8 to 12 midnight, and its recollections will not soon be effaced from my memory. The rain poured in torrents for the first three hours deluging the engine and fire rooms, filling the oil cups with water, and making the place as disagreable as it possibly could be.\nThe watch on deck had a most forlorn time, but very fortunately there was no sails to handle, so they made fair weather under the poop and forecastle.",
+   "lat_ms": "",
+   "lon_ms": "",
+   "lat": null,
+   "lon": null
+  }
+ ],
+ "uncertain": "The text opens with 'will leave their bones.', continuing from leaf 0171. 'Ass[istan]t Eng[inee]rs' is expanded with doubt; the scribe's own form is 'Asst.' or 'Ass'ts.' (see leaf 0171). The sum '$250.00' is read as written. 'Lat 7° 11' N' is the observed position for Sunday; the Monday and Tuesday values are read as written. Pencil page number [167] at top right, not transcribed.",
+ "summary": "The ship steams down Panama Bay and rounds the southernmost point on Sunday 16th, then steers west. The Gautemala passes on her upward trip. The crew collect about $250 for sick shipmates sent home. On Monday 17th a squally, wet day, with hot steerage and engines needing constant watch. On Tuesday 18th heavy rain floods the engine and fire rooms."
+}

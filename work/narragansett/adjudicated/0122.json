@@ -1,0 +1,36 @@
+[
+ {
+  "first": "proves",
+  "second": "process",
+  "correct": "process",
+  "verdict": "second"
+ },
+ {
+  "first": "brethren",
+  "second": "bretheren",
+  "correct": "bretheren",
+  "verdict": "second",
+  "note": "Writer's spelling."
+ },
+ {
+  "first": "foretopgallant",
+  "second": "fortopgallant",
+  "correct": "fortopgallant",
+  "verdict": "second",
+  "note": "Writer's spelling."
+ },
+ {
+  "first": "",
+  "second": "Lat 5 57 N Long 80 09 W",
+  "correct": "Lat. 5° 57' N Long. 80° 09' W",
+  "verdict": "second",
+  "note": "The first reader left the Lat/Long lines out of the text; the minutes are 57, not 51 as in tx lat_ms."
+ },
+ {
+  "first": "",
+  "second": "Lat 3 15 N Long 80 24 W",
+  "correct": "Lat. 3° 15' N Long. 80° 24' W",
+  "verdict": "second",
+  "note": "Lat/Long lines omitted from the first reading's text."
+ }
+]

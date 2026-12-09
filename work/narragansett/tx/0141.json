@@ -1,0 +1,42 @@
+{
+  "leaf": 141,
+  "kind": "journal",
+  "running_head": "Callao",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "Sund 27,",
+      "date_iso": "1861-01-27",
+      "place_ms": "Callao",
+      "text": "Three of our mess were ashore\nto day, and we had a very quiet time. The\nCalypso sailed this forenoon, and stood away for\nthe Northward. The Inca arrived with another con-\nsignment of hogs from Guayaquil, which highly\nscented the air as she passed by. Several merchant\nships also arrived, as there was a fine breeze all day.",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Thurs 28",
+      "date_iso": "1861-01-28",
+      "place_ms": "Callao",
+      "text": "A very beautiful day. Several\nvessels arrived, and sailed. Among the latter was the\nThisbee, which sailed for home, after a cruise of\nthree years and a half. She had a fine breeze to carry\nher out, and there are many ~~[illegible]~~ so happy hearts\non board to night, no doubt. Two of the Engineers\nof the Saranac were on board this afternoon and\ndined with us, and returned to their ship in the\ndingy at sunset. A large party of ladies were aboard\nyesterday to inspect the ship and see the officers.\nThe greater part of them were Peruvians, and could\nnot speak a word of English, and our officers had to\nmake them understand by signs. They afterwards went\non board of the Saranac and had a little hop on\nthe quarter deck. Everything is very quiet ashore.\nAmerican gold is worth 28 per cent now, which is quite\nan item in purchasing articles here",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Sund Feb 3d",
+      "date_iso": "1861-02-03",
+      "place_ms": "Callao",
+      "text": "A very quiet still day, and\nonly two Engineers onboard this evening, and it is very\nstill here in our messroom. Some of the officers\nof the Saranac visited our ship to day and one\nof them dined with our mess.\nYesterday the mail steamer arrived from\nPanama with several days later news from the states,\nwhich was very acceptable to our ships company, but\nthere were many disappointed faces both among the\nofficers and men, for there were but few letters. and very",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "'Thurs 28' does not agree with the calendar: 28 January 1861 was a Monday and Thursday was the 31st; date_iso is kept as 1861-01-28. A word struck through after 'many' is not legible and is marked [illegible]. 'onboard' and 'dingy' are as written. The 3 Feb entry says 'Yesterday' for the arrival of the mail steamer. No page number is visible.",
+  "summary": "Callao, 27 January to 3 February 1861. On the 27th the Calypso sails north and the Inca arrives with more hogs from Guayaquil. On the 28th the Thisbee sails for home after three and a half years, two Saranac engineers dine, Peruvian ladies visit the ship, and American gold is worth 28 per cent. On Sunday 3 February two engineers are aboard, the Saranac's officers visit, and the mail steamer arrived from Panama with later news and few letters. The entry breaks off at 'and very'."
+}

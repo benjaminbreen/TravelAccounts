@@ -1,0 +1,20 @@
+{
+  "leaf": 37,
+  "kind": "journal",
+  "running_head": "St Catherina.",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "June,",
+      "date_iso": null,
+      "place_ms": "St Catherina",
+      "text": "June, following the instincts of his nature and\na great general law. There will be\nan end to his reign in a few months and\nand great will be the rejoicing thereat,\nso have patience, have patience boys. and one\nof these days we may be able to contemplate\nhis nothingness from a higher position, and\nthe only feeling excited by the view will be\ncontempt and indifference. and perhaps a little\nfeeling of pity for his insignificance.\nIn one of my rambles I visited the\ngraves of two daughters of Gov[ernor] Gaines of\nOregon, who died in 1851 of yellow fever on\nboard of the U S Ship Supply. The family\nwere bound to Oregon, and the ship stopped\nat Rio where the fever was first brought\non board the ship. After it broke out sail\nwas made for St Catherines. but the fever\nwas raging here also, and but little relief was to\nbe expected here. By some imprudence in exposing\nthemselves to the night air the young ladies\ntook the fever and both died within a few\nhours of each other. brought ashore and buried\nin a retired spot but a short distance from\nthe beach. A decayed wicket fence surrounds\nthe graves. only one side remaining erect. the rest\nhas crumbled down with age and by exposure,\na touching illustration of the mouldering dust\ninclosed. The rank vines and underwood have\nhidden the mounds and rude stones from sight.\nwhich were put up to mark them. more\ndistinctly, but a plain white board painted\nwith black letters. put up by the Steamer\nMetacomet a year ago, gives the stranger some",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "Year not on the page, so date_iso is null. Margin month read as 'June,'; no day written. The entry opens with the same margin date as leaf 0036 but does not clearly carry on from 'the aforesaid person' at the foot of leaf 0036; read as a new entry. 'Gov' is expanded in square brackets (Gov[ernor]). The entry runs on to leaf 0038.",
+  "summary": "At St Catherina in June the writer reflects on the coming end of a man's rule, which he calls insignificant (the subject is not named on this leaf). He visits the graves of two daughters of Governor Gaines of Oregon, who died of yellow fever in 1851 on board the USS Supply. He describes the decayed fence and the board put up by the steamer Metacomet."
+}

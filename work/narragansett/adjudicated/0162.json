@@ -1,0 +1,15 @@
+[
+ {
+  "first": "crude",
+  "second": "rude",
+  "correct": "rude",
+  "verdict": "second"
+ },
+ {
+  "first": "covers",
+  "second": "cover",
+  "correct": "covers",
+  "verdict": "first",
+  "note": "final s beside an ink smudge"
+ }
+]

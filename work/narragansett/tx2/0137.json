@@ -1,0 +1,69 @@
+{
+ "leaf": 137,
+ "kind": "journal",
+ "running_head": "Callao.",
+ "entries": [
+  {
+   "continued": true,
+   "date_ms": "",
+   "date_iso": "1861-01-13",
+   "place_ms": "Callao.",
+   "margin": "Jan",
+   "text": "— but we enjoyed the time we stayed there\nvery well.",
+   "lat_ms": "",
+   "lon_ms": "",
+   "lat": null,
+   "lon": null
+  },
+  {
+   "continued": false,
+   "date_ms": "Tues 15th,",
+   "date_iso": "1861-01-15",
+   "place_ms": "Callao.",
+   "margin": "",
+   "text": "Tues[day] 15th, Everything quiet to day, Castilla\nwent over to Lorenzo to witness the operation of\nraising the Callao frigate and returned again\nthis evening. I did not learn the success of the\nattempt. Some of the officers of the Bachanta.\nvisited our ship to day. and remained a few minutes.\nYesterday. some Spanish ladies visited the ship and\nappeared very much pleased with the attentions.\nshown them. We are having a very quiet time\nhere and not the first thing to do.",
+   "lat_ms": "",
+   "lon_ms": "",
+   "lat": null,
+   "lon": null
+  },
+  {
+   "continued": false,
+   "date_ms": "Wednes 16th.",
+   "date_iso": "1861-01-16",
+   "place_ms": "Callao.",
+   "margin": "",
+   "text": "Wednes[day] 16th. Our valiant commander dined with\nthe English Admiral this evening. and remained\nuntill a late hour. Everything is quiet as a\nPuritan Sunday.",
+   "lat_ms": "",
+   "lon_ms": "",
+   "lat": null,
+   "lon": null
+  },
+  {
+   "continued": false,
+   "date_ms": "Thurs 17th,",
+   "date_iso": "1861-01-17",
+   "place_ms": "Callao.",
+   "margin": "",
+   "text": "Thurs[day] 17th, The Ward Room had the honor\nof a lady dining with them. and her husband also\nThe gentleman does not sustain a very enviable\ncharacter ashore. and it is well known aboard of the\nship, but there are some ladies connected with the\nparties which accounts for the attentions.",
+   "lat_ms": "",
+   "lon_ms": "",
+   "lat": null,
+   "lon": null
+  },
+  {
+   "continued": false,
+   "date_ms": "Sund 20th.",
+   "date_iso": "1861-01-20",
+   "place_ms": "Callao.",
+   "margin": "",
+   "text": "Sund[ay] 2[blot]th. News from home again yesterday\nwith dates to Jan 1st, and very exciting news it\nis. secession and disunion being the principal items.\nSouth Carolina has voted herself out of the\nUnion. but have concluded to let the federal\nlaws continue a short time longer in force. untill\nthey can find some proper substitute for them.\nthey are out of the Union in on sense, and not out\nin another. Poor deluded devils. if they should\nbe allowed to go out by the general government.\nthey would not earn their bread. much more rear\nd at wealthy nation. as they now imagine. I hope",
+   "lat_ms": "",
+   "lon_ms": "",
+   "lat": null,
+   "lon": null
+  }
+ ],
+ "uncertain": "Page opens mid-sentence ('Jan' in left margin is the month; the text continues from previous leaf). 'Sund 20th' has an ink blot over the tens digit, read as 20 by sequence. 'husband also' has a blot through the last letters of husband. 'rear / d at wealthy nation' copied letter by letter, sense unclear [?]. 'Mond' etc. weekday abbreviations expanded by me. Entry for Sund 20th ends 'I hope' at foot and continues on next leaf. 'Castilla' (a name or ship) as written. 'in on sense' as written.",
+ "summary": "At Callao, January 1861: quiet days; Castilla goes to Lorenzo to see a frigate being raised; officers of the Bachanta visit; the English Admiral dines the commander; news from home on Jan 20 of South Carolina secession."
+}

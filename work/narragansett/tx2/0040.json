@@ -1,0 +1,53 @@
+{
+  "leaf": 40,
+  "kind": "journal",
+  "running_head": "Atlantic Ocean.",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "June,",
+      "date_iso": "1860-06-19",
+      "place_ms": "",
+      "text": "banked to see if the fair wind would\ncontinue. and at dark they were drawn\nas everything indicated a steady breeze.\nWe are not making very good speed however\nas the ship is very deep. and wallows along\nlike a downe east lumberman. A great many\nCape Pigeons and other birds have been\nfollowing the ship this afternoon. A large\nAlbatross favored us with his notice. but his\nmodesty kept him to a distance; probably\nhis Delicacy will take flight as we get into\ncolder latitudes. and his appetite gets sharper.\nAll hands are in good spirits at ~~the~~ good\nluck we have met with since we came out.\nand if this wind holds in the same quarter\nwe shall get in into the Straits in the\ncourse of 12 days;\nLat. 29° 10' S\nLong. 47 48 W",
+      "lat_ms": "Lat. 29° 10' S",
+      "lon_ms": "Long. 47 48 W",
+      "lat": -29.17,
+      "lon": -47.8
+    },
+    {
+      "continued": false,
+      "date_ms": "Wednes[day] 20th,",
+      "date_iso": "1860-06-20",
+      "place_ms": "Atlantic Ocean",
+      "text": "Lat. 30° 51' S\nLong. 48°. 31' W",
+      "lat_ms": "Lat. 30° 51' S",
+      "lon_ms": "Long. 48°. 31' W",
+      "lat": -30.85,
+      "lon": -48.52
+    },
+    {
+      "continued": false,
+      "date_ms": "Thurs[day] 21st,",
+      "date_iso": "1860-06-21",
+      "place_ms": "Atlantic Ocean",
+      "text": "Lat. 31° 37 S\nLong. 49° 01 W",
+      "lat_ms": "Lat. 31° 37 S",
+      "lon_ms": "Long. 49° 01 W",
+      "lat": -31.62,
+      "lon": -49.02
+    },
+    {
+      "continued": false,
+      "date_ms": "Fri[day] 22d.",
+      "date_iso": "1860-06-22",
+      "place_ms": "Atlantic Ocean",
+      "text": "Commenced blowing strong\nfrom the westward this morning.\nwhich soon increased to a gale.\nSail was reduced as fast as the\nwind increased. untill everything was\nfurled but the fore and aft trysails.\nThe sea is very rough and occasionally\na good wave would come aboard. drenching",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "Pencil [35] top right. 'downe east' as written. 'Delicacy' has a stroke over the first letters, possibly written over another word; read Delicacy. 'the' before 'good' appears struck through. Latitude and longitude figures have no minute mark on some lines (as written). Entry for the 22nd continues on next leaf, ending 'drenching'. Lat/lon after the first entry belong to the 19th.",
+  "summary": "At sea in the Atlantic: fires drawn, a fair wind, Cape Pigeons and an albatross following, positions for the 19th to 21st given, and on the 22nd a westerly gale with sail reduced to trysails."
+}

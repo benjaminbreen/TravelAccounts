@@ -1,0 +1,33 @@
+{
+ "leaf": 150,
+ "kind": "journal",
+ "running_head": "Callao",
+ "entries": [
+  {
+   "continued": true,
+   "date_ms": "March",
+   "date_iso": null,
+   "place_ms": "Callao",
+   "margin": "March",
+   "text": "occurred this week, on our ship. A party\nof officers went ashore to a masquerading party, and\none of them the Capts clerk, who goes by the name of\nvacuum, imbibed very freely of spirits, and committed\nsome indiscretions under its influence. The next day\nsome of the officers rallied him on the matter, whereupon\nhe manifested great alarm, and was willing to make\nevery apology rather than fight. His fears became so\nmuch excited, that he shaved off his whiskers to avoid\nrecognition, and has quarintined himself. A more egregious\nass, never lived, and his conduct has excessively amused\nthe ships company.\nThe percentage on American gold has\nfell to 20 per cent for some reason, this week, but it\nwill probably go up again soon",
+   "lat_ms": "",
+   "lon_ms": "",
+   "lat": null,
+   "lon": null
+  },
+  {
+   "continued": false,
+   "date_ms": "Sund 17th,",
+   "date_iso": "1861-03-17",
+   "place_ms": "Callao",
+   "margin": "",
+   "text": "The past week has been a very\nquiet one, and nothing has occurred to excite the\nattention of mankind in this part of the world.\nThe Saranac arrived from Valparaiso Fri evening\nand took a berth near our ship. She touched in\na number of ports on the run up, and will also\ntouch in some of the ports on her way to Panama.\nI made a visit to Lima last evening, and rem-\nained untill this morning. There was not much\nchange in the place, and the street scenes were the\nsame as usual. I visited some cosmoramas of various\nviews in Europe, and other places, and was very much\npleased with the exibition. The regimental bands\nwere out during the evening, and favored the crowd\nwith some very fine music, for an hour or more.",
+   "lat_ms": "",
+   "lon_ms": "",
+   "lat": null,
+   "lon": null
+  }
+ ],
+ "uncertain": "Pencil folio [145] top right. 'Capts' written with a raised letter after t, brought down. 'Fri' (Friday) before evening is as it reads. The 'ass,' comma as written. Margin 'March' leads the first line, the date of the opening entry is carried over from leaf 149 (week of 10th-17th).",
+ "summary": "Callao, March 1861. Continuation of the week's news: the captains clerk, nicknamed vacuum, gets drunk at a masquerade and shaves off his whiskers from fear of a challenge. On the 17th the Saranac arrives from Valparaiso; the writer visits Lima and sees cosmoramas and regimental bands."
+}

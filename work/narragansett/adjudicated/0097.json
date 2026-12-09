@@ -1,0 +1,49 @@
+[
+ {
+  "first": "Yankees",
+  "second": "Yankes",
+  "correct": "Yankes",
+  "verdict": "second"
+ },
+ {
+  "first": "pushing",
+  "second": "rushing",
+  "correct": "rushing",
+  "verdict": "second",
+  "note": "No descender on the first letter."
+ },
+ {
+  "first": "so",
+  "second": "",
+  "correct": "",
+  "verdict": "second",
+  "note": "Only one word, \"to\", between \"hand\" and \"go\"."
+ },
+ {
+  "first": "exploding",
+  "second": "exploring",
+  "correct": "exploring",
+  "verdict": "second"
+ },
+ {
+  "first": "scienee",
+  "second": "science",
+  "correct": "science",
+  "verdict": "second",
+  "note": "The writer's c is looped like his e."
+ },
+ {
+  "first": "Mutine",
+  "second": "Mutinee",
+  "correct": "Mutinee",
+  "verdict": "second",
+  "note": "Writer's spelling of the ship name."
+ },
+ {
+  "first": "",
+  "second": "7",
+  "correct": "[illegible]",
+  "verdict": "unreadable",
+  "note": "A single sign like \"7\" or a capital V after \"neighbors in\"; cannot be settled."
+ }
+]

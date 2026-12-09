@@ -1,0 +1,37 @@
+[
+ {
+  "first": "occurred",
+  "second": "occured",
+  "correct": "occured",
+  "verdict": "second",
+  "note": ""
+ },
+ {
+  "first": "",
+  "second": "of",
+  "correct": "of",
+  "verdict": "second",
+  "note": "'of of' repeated across the line"
+ },
+ {
+  "first": "Bills",
+  "second": "Pills",
+  "correct": "Pills",
+  "verdict": "second",
+  "note": "capital P as in his 'President', 'Plaza'"
+ },
+ {
+  "first": "three",
+  "second": "twice",
+  "correct": "twice",
+  "verdict": "second",
+  "note": ""
+ },
+ {
+  "first": "Engs",
+  "second": "Engrs",
+  "correct": "Engrs",
+  "verdict": "second",
+  "note": "superscript-style r present; bracketed expansion kept"
+ }
+]

@@ -1,0 +1,23 @@
+[
+ {
+  "first": "bannah",
+  "second": "bannan",
+  "correct": "bannah",
+  "verdict": "first",
+  "note": ""
+ },
+ {
+  "first": "Yankees",
+  "second": "Yankies",
+  "correct": "Yankees",
+  "verdict": "first",
+  "note": ""
+ },
+ {
+  "first": "train",
+  "second": "trai",
+  "correct": "trai[n][clipped]",
+  "verdict": "unreadable",
+  "note": "final letter lost at right edge"
+ }
+]

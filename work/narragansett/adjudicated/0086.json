@@ -1,0 +1,37 @@
+[
+ {
+  "first": "cuirassiers",
+  "second": "curaissers",
+  "correct": "curaissers",
+  "verdict": "second",
+  "note": ""
+ },
+ {
+  "first": "other",
+  "second": "othe",
+  "correct": "othe",
+  "verdict": "second",
+  "note": ""
+ },
+ {
+  "first": "manœuvres",
+  "second": "maneuveres",
+  "correct": "",
+  "verdict": "unreadable",
+  "note": "writer's own spelling, ten letters ending -anuveres; the letters after m are not clear (ma- or mea-); not the standard spelling"
+ },
+ {
+  "first": "ribbons",
+  "second": "ribbon",
+  "correct": "ribbon",
+  "verdict": "second",
+  "note": ""
+ },
+ {
+  "first": "opened",
+  "second": "opend",
+  "correct": "opend",
+  "verdict": "second",
+  "note": ""
+ }
+]

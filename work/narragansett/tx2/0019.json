@@ -1,0 +1,31 @@
+{
+  "leaf": 19,
+  "kind": "journal",
+  "running_head": "Atlantic Ocean.",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "Wednes 2d",
+      "date_iso": "1860-05-02",
+      "place_ms": "Atlantic Ocean.",
+      "text": "Con[?]. hubbub generally. The squall\namounted to nothing but give the ship\na good washing. and affording Jack the same\nfor he seldom gets an opportunity to bathe\nbut when he does, he goes into it with a\nzest and spirit worthy of emulation. The\nsquall killed the wind, so we tried the screw\nthis afternoon, with the starboard boiler, and\nthe _liberal_ allowance of 4 buckets of coal per\nhour; ran two or three hours, and then. stopped\nwith 3 lbs of steam. After a short time started\nahead again. While furling the mainsail,\nJones Captain of the fore top fell from the\nyard. and striking Mc Gregor who was on the\nafter fireroom hatch. knocked him into the\n~~hold~~ fireroom and bruised him most severely. and\nthen fell on deck injuring his head in a\nhorrible manner. Cots were soon provided by\nthe Carpenter. and they were mad as comfortable\nas possible under the circumstances.\nLat 2° 59' N\nLong 25° 50' W",
+      "lat_ms": "Lat 2° 59' N",
+      "lon_ms": "Long 25° 50' W",
+      "lat": 2.983,
+      "lon": -25.833
+    },
+    {
+      "continued": false,
+      "date_ms": "Thurs 3d",
+      "date_iso": "1860-05-03",
+      "place_ms": "Atlantic Ocean.",
+      "text": "Steaming all day but making only\n5½ or 6 knots. weather squally. but no wind.\nPassed a ship and a brig this afternoon. The\nformer showing American. colors and signals. but\nthey could not be distinguished; the brig was\na Hollander. A number of Skipjacks were\naround the ship this morning. but none were\ntaken. This afternoon. the Capt took alarm\nat the coal figures. and the propeller was _aired_\ninstanter; very agreeable for the Engineers.\nLat 0° 6' N\nLong 25° 52' W",
+      "lat_ms": "Lat 0° 6' N",
+      "lon_ms": "Long 25° 52' W",
+      "lat": 0.1,
+      "lon": -25.867
+    }
+  ],
+  "uncertain": "Margin 'May' beside Wednes 2d. The first word of the continued entry reads 'Con' followed by two stops, doubtful; it follows 'made a great' on the previous leaf. 'hold' struck through before 'fireroom'. 'Mc Gregor' last letters cramped. 'mad' as written. '4 buckets': the numeral could be read as an ampersand-like sign. Beside the lat and long on Thurs 3d there is a small vertical marginal note joined by a brace, not read [illegible].",
+  "summary": "Atlantic Ocean, 2-3 May. The squall on the 2nd amounts to nothing; the screw is tried with one boiler. A seaman, Jones, captain of the fore top, falls from the yard, strikes McGregor on the fireroom hatch and both are badly injured. On the 3rd the ship steams at 5 to 6 knots, passes a ship and a Dutch brig, and the propeller is hoisted when the captain takes alarm at the coal figures. Lat 0 6 N."
+}

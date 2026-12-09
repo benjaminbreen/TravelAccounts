@@ -1,0 +1,30 @@
+[
+ {
+  "first": "fell",
+  "second": "felt",
+  "correct": "felt",
+  "verdict": "second",
+  "note": "last letter heavily inked, followed by the detached cross-stroke he uses for final t"
+ },
+ {
+  "first": "cry",
+  "second": "cryg",
+  "correct": "",
+  "verdict": "unreadable",
+  "note": "c r, then two or three strokes and a descender; neither 'cry' nor 'cryg' can be confirmed"
+ },
+ {
+  "first": "admiration",
+  "second": "animation",
+  "correct": "animation",
+  "verdict": "second",
+  "note": "the second occurrence, 'the greatest animation'"
+ },
+ {
+  "first": "where Pizarro",
+  "second": "wher Pizzaro",
+  "correct": "wher Pizzaro",
+  "verdict": "second",
+  "note": "line-end 'wher'; name written with zz: Pizzaro's"
+ }
+]

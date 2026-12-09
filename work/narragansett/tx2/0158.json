@@ -1,0 +1,33 @@
+{
+  "leaf": 158,
+  "kind": "journal",
+  "running_head": "Callao.",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "",
+      "date_iso": "1861-05-05",
+      "place_ms": "Callao.",
+      "margin": "May -",
+      "text": "harrowed the sensitive nerves of the Purser who\nwill never give very munificiently for charitable objects\nunless there is some selfish policy at the bottom of it.\nThe party enjoyed their visit highly and left the\nship in the sundown boat.\nThe Dupay-Trouin returned from Lorenzo\nthree days ago where she had been practiceing her battery. and\nanchored a short distance from our vessel. making a very\nimposing addition to the shipping in the harbour. The\nCalypso saluted her. and she exchanged salutes with\nthe castle. We recieved an addition to our ships company\nthis week in the shape of a medium sized terrapin. from\na merchant ship in the harbour. He has been fasting for\nsix months previous to joining our vessel. but he looks hale\nand hearty as can be.\nWe recieved a mail from the states on Friday.\nfull of warlike items and secession movements. The\ngoverment is taking a firm stand in the matter. and\nthe results are looked for with much impatience. A few\nfathoms of hemp would correct the absurd ideas that are\nin vogue in some of the southern states.\nThe Carpenter went over to Lorentzo yesterday with\nthe 1st. cutter to assist in raising the sunken frigate.\nNothing was accomplished. however. on account of the ineff-\niciency of the pumping apparatus. Try once more olive\nskins. and perhaps you may effect something.\nWe are off tomorrow for Pisco for a short run\nand target practice.",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Monday 6th,",
+      "date_iso": "1861-05-06",
+      "place_ms": "Callao.",
+      "margin": "",
+      "text": "Weighed anchor this afternoon\nat 4[?] P M. and sailed for the Chinchas and Pisco.\nwith the American Consul as passenger. The engines\nhave worked very well since starting and give no indi-\ncations of heating yet. It seems like old times to\nget out upon the ocean. once more. and everyone seems",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "Pencil page number [153] top right. 'at 4[?] P M': the figure is a short stroke before P M. Right-hand edge words slightly cut at the margin (objects, company, run). 'Lorenzo' is spelled 'Lorenzo' in the first mention and 'Lorentzo' in the later one (second read as written, letter z/tz uncertain). The date for the first entry is carried over from the previous leaf (continued, no new date written).",
+  "summary": "Callao, May 1861: the end of the Peruvian visit; the French flagship Dupay-Trouin returns from Lorenzo and the Calypso salutes it; a terrapin comes aboard; secession news from a mail; failed efforts to raise a sunken frigate. On Monday 6th the ship sails for the Chinchas and Pisco with the American Consul."
+}

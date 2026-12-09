@@ -1,0 +1,53 @@
+{
+  "leaf": 45,
+  "kind": "journal",
+  "running_head": "Atlantic Ocean.",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "June - July,",
+      "date_iso": null,
+      "place_ms": "Atlantic Ocean",
+      "text": "not the most commendable things\nto enhance one's reputation, and whatever\nmay be the result of one, no credit\nwould be gained by an officer who\nwas tried for charges.\nLat. 39° 56' S\nLong. 56° 40' W",
+      "lat_ms": "Lat. 39° 56' S",
+      "lon_ms": "Long. 56° 40' W",
+      "lat": -39.9333,
+      "lon": -56.6667
+    },
+    {
+      "continued": false,
+      "date_ms": "Sund July 1st,",
+      "date_iso": "1860-07-01",
+      "place_ms": "Atlantic Ocean",
+      "text": "Light winds and calms all\nday. This afternoon it has been quite\nfoggy and some rain. Had our usual muster\nand mustered the men in jackets.\nLat. 41° 24 S\nLong. 58° 32 W",
+      "lat_ms": "Lat. 41° 24 S",
+      "lon_ms": "Long. 58° 32 W",
+      "lat": -41.4,
+      "lon": -58.5333
+    },
+    {
+      "continued": false,
+      "date_ms": "Mond 2d,",
+      "date_iso": "1860-07-02",
+      "place_ms": "Atlantic Ocean",
+      "text": "A cold, wet, foggy day, with\na very light wind. No fires in the\nship except in the galley, and the\ndisagreeable weather makes it very uncomfortable.\nLat. 42° 49' S\nLong. 59° 40' W",
+      "lat_ms": "Lat. 42° 49' S",
+      "lon_ms": "Long. 59° 40' W",
+      "lat": -42.8167,
+      "lon": -59.6667
+    },
+    {
+      "continued": false,
+      "date_ms": "Tues 3d,",
+      "date_iso": "1860-07-03",
+      "place_ms": "Atlantic Ocean",
+      "text": "We have had a splendid breeze\nall day, commencing in the night and\nblowing strong untill this afternoon when\nit increased to a gale. The studding\nsails were taken in one after another,\nand sail reduced to double reefed topsails\nand double reefed foresail. The wind moderated\nabout sunset, but the sea is still rough\nand it is not deemed prudent to make\nany more sail. The moon shines bright and\nclear, and the rays reflecting on the\nwhite caps of the waves makes the\nscene of wild grandeur. Our speed has\nbeen the best we have made for a long\nrun. From 10 to 12½ knots was frequent",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "Pencil foliation top left is faint and not transcribed. The margin month reads 'June - July,'. The first entry continues from leaf 0044 (the Court martials line); its Lat and Long lines (39 56 S, 56 40 W) are read as belonging to that entry. Dates are 1860 from the weekdays (1 July 1860 was a Sunday). 'Sund July 1st' has the month written in full. The minute mark is missing after 24 in 'Lat. 41° 24 S' and after 32 in 'Long. 58° 32 W'; copied as written. The Tues 3d entry runs on to leaf 0046.",
+  "summary": "The first entry continues the court-martial discussion from leaf 0044 and comments that no credit comes to an officer who was tried. Sunday 1 July has light winds, then fog and rain, with the usual muster of the men in jackets. Monday 2 July is cold and wet with little wind, and fires are kept only in the galley. On Tuesday 3 July a breeze turns to a gale, sails are reduced, and the ship makes 10 to 12 knots. Positions are given for 30 June, 1 July and 2 July; none for 3 July."
+}

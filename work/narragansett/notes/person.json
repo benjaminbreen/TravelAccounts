@@ -1,0 +1,1376 @@
+[
+ {
+  "id": "hunt-timothy",
+  "type": "person",
+  "name": "Hunt, Timothy A.",
+  "forms": [
+   "Capt Timothy",
+   "Timothy",
+   "gallant skipper"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Commander of the Narragansett. Fitch calls him Timothy (his real first name, not a nickname), the old granny and Aunt Betty, and mocks his nervous handling of sail and cable. Timothy A. Hunt is listed as commander of the Narragansett in the Navy Registers for 1860 and 1861.",
+  "sources": [
+   "Register of the Commissioned and Warrant Officers of the Navy of the United States, 1860 and 1861 editions (Internet Archive, registerofcom18601862wash), Pacific Squadron lists"
+  ],
+  "checked": true
+ },
+ {
+  "id": "fitch-henry-w",
+  "type": "person",
+  "name": "Fitch, Henry Winslow",
+  "forms": [
+   "Henry W. Fitch",
+   "H. W. Fitch",
+   "Mr. Fitch",
+   "Henrys"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Keeper of the journal, of Fairhaven, third assistant engineer in the Narragansett, listed as H. W. Fitch in the Navy Registers for 1860 and 1861. He calls himself 'an Engineer'. Later chief engineer, USN, died 1910. The dog's master 'Henry' on one leaf is perhaps himself.",
+  "sources": [
+   "Register of the Commissioned and Warrant Officers of the Navy of the United States, 1860 and 1861 editions (Internet Archive, registerofcom18601862wash), Pacific Squadron lists",
+   "Hamersly, <i>Records of Living Officers of the U.S. Navy and Marine Corps</i> (1894), entry under Chief Engineers (as quoted in work/narragansett/research.md)"
+  ],
+  "checked": true
+ },
+ {
+  "id": "fithian-edwin",
+  "type": "person",
+  "name": "Fithian, Edwin",
+  "forms": [
+   "Mr Fithian",
+   "Fithian",
+   "Mr F"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Chief engineer of the Narragansett, listed as Edwin Fithian in the Registers for 1860 and 1861. Fitch calls him 'our Chief' and 'Miss Nancy'. He stands against the first lieutenant's regulation, is ordered home in 1861 and leaves in the Golden Age. Frick takes charge.",
+  "sources": [
+   "Register of the Commissioned and Warrant Officers of the Navy of the United States, 1860 and 1861 editions (Internet Archive, registerofcom18601862wash), Pacific Squadron lists"
+  ],
+  "checked": true,
+  "leaves": [
+   [
+    13,
+    13
+   ],
+   [
+    179,
+    181
+   ]
+  ]
+ },
+ {
+  "id": "frick-william",
+  "type": "person",
+  "name": "Frick, William, Jr.",
+  "forms": [
+   "Mr Frick"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Second assistant engineer of the Narragansett, listed as William Frick, jr., in the 1861 Register. He withdraws the carpenter's complaint, and takes charge of the engine department when Fithian goes home.",
+  "sources": [
+   "Register of the Commissioned and Warrant Officers of the Navy of the United States, 1860 and 1861 editions (Internet Archive, registerofcom18601862wash), Pacific Squadron lists"
+  ],
+  "checked": true
+ },
+ {
+  "id": "buehler-william-g",
+  "type": "person",
+  "name": "Buehler, William G.",
+  "forms": [
+   "Mr Buhler",
+   "Buhler",
+   "Beuhler",
+   "Mr B."
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Third assistant engineer of the Narragansett, listed as William G. Buehler in the 1861 Register. Fitch writes Buhler and Beuhler. Struck by the carpenter after calling him no gentleman. Goes ashore with Fitch at Callao. The 'Mr B.' suspended by the captain on a later leaf may be he or Badlam.",
+  "sources": [
+   "Register of the Commissioned and Warrant Officers of the Navy of the United States, 1860 and 1861 editions (Internet Archive, registerofcom18601862wash), Pacific Squadron lists"
+  ],
+  "checked": true,
+  "leaves": [
+   [
+    77,
+    77
+   ],
+   [
+    132,
+    132
+   ]
+  ]
+ },
+ {
+  "id": "badlam-william-h",
+  "type": "person",
+  "name": "Badlam, William H.",
+  "forms": [
+   "Mr Badlam"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Third assistant engineer of the Narragansett, listed as W. H. Badlam in the Registers for 1860 and 1861. Calls on the captain to ask why a light was refused, and gets a crusty reception.",
+  "sources": [
+   "Register of the Commissioned and Warrant Officers of the Navy of the United States, 1860 and 1861 editions (Internet Archive, registerofcom18601862wash), Pacific Squadron lists"
+  ],
+  "checked": true
+ },
+ {
+  "id": "owens-james-h",
+  "type": "person",
+  "name": "Owens, James H.",
+  "forms": [
+   "Owens"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Carpenter of the Narragansett, listed as James H. Owens in the Registers. Fitch reports him striking the third assistant engineer Buhler after being called no gentleman.",
+  "sources": [
+   "Register of the Commissioned and Warrant Officers of the Navy of the United States, 1860 and 1861 editions (Internet Archive, registerofcom18601862wash), Pacific Squadron lists"
+  ],
+  "checked": true,
+  "leaves": [
+   [
+    77,
+    77
+   ]
+  ]
+ },
+ {
+  "id": "boardman",
+  "type": "person",
+  "name": "Boardman",
+  "forms": [
+   "Boardman"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Master's mate of the Narragansett who went ashore at Callao without leave and was roughly treated by the captain. Probably the C. D. Boardman named in the ship's 1860 library catalogue, which is not a Navy Register.",
+  "sources": [
+   "Ship's library catalogue, <i>U.S. Steam Sloop Narragansett</i> (1860), Internet Archive ussteamsloopnarr01narr (as reported in work/narragansett/research.md)"
+  ],
+  "checked": false
+ },
+ {
+  "id": "upham",
+  "type": "person",
+  "name": "Upham",
+  "forms": [
+   "Upham"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Paymaster's clerk, disgusted with the service, who leaves the ship for home at Panama. Probably W. R. Upham, purser's clerk in the ship's 1860 library catalogue.",
+  "sources": [
+   "Ship's library catalogue, <i>U.S. Steam Sloop Narragansett</i> (1860), Internet Archive ussteamsloopnarr01narr (as reported in work/narragansett/research.md)"
+  ],
+  "checked": false
+ },
+ {
+  "id": "evans",
+  "type": "person",
+  "name": "Evans",
+  "forms": [
+   "Evans"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Ordinary seaman appointed paymaster's clerk in Upham's place, 'young, well bred'. As purser's clerk he later walks over the Chincha guano island with Fitch. Not further identified.",
+  "sources": [],
+  "checked": false,
+  "leaves": [
+   [
+    115,
+    115
+   ],
+   [
+    161,
+    161
+   ]
+  ]
+ },
+ {
+  "id": "benson",
+  "type": "person",
+  "name": "Benson",
+  "forms": [
+   "Benson"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Takes the vacancy of master-at-arms after the previous man is disrated. Not identified.",
+  "sources": [],
+  "checked": false,
+  "leaves": [
+   [
+    166,
+    166
+   ]
+  ]
+ },
+ {
+  "id": "mr-s-mess",
+  "type": "person",
+  "name": "Mr S",
+  "forms": [
+   "Mr S"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "One of Fitch's mess, who makes an acrobatic failure at getting into his hammock on the first day out of Boston. Not identified.",
+  "sources": [],
+  "checked": false,
+  "leaves": [
+   [
+    6,
+    6
+   ]
+  ]
+ },
+ {
+  "id": "mr-m-chaplain",
+  "type": "person",
+  "name": "Mr M",
+  "forms": [
+   "Mr M the spiritual Luff"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Called the spiritual Luff; comes aboard early at Panama, perhaps to apologise for his behaviour the day before. Initial and rank are uncertain. Not identified.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "mcgregor",
+  "type": "person",
+  "name": "McGregor",
+  "forms": [
+   "Mc Gregor"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Seaman on the after fireroom hatch, knocked into the fireroom and bruised when Jones falls from the yard. Not identified.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "jones-fore-top",
+  "type": "person",
+  "name": "Jones",
+  "forms": [
+   "Jones"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Captain of the fore top, who falls from the yard while furling the mainsail and is badly hurt. Not identified.",
+  "sources": [],
+  "checked": false,
+  "leaves": [
+   [
+    19,
+    19
+   ]
+  ]
+ },
+ {
+  "id": "gray",
+  "type": "person",
+  "name": "Gray",
+  "forms": [
+   "Gray"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "A seaman who says the canoe people of the Straits belong to Tierra del Fuego and are inferior to the Patagonians. Not identified.",
+  "sources": [],
+  "checked": false,
+  "leaves": [
+   [
+    57,
+    57
+   ]
+  ]
+ },
+ {
+  "id": "j-cyrus",
+  "type": "person",
+  "name": "Cyrus, J.",
+  "forms": [
+   "J Cyrus"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Marine, the first death on board, of inflammation of the bowels; buried on 9 August 1861. Not identified.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "miss-fany",
+  "type": "person",
+  "name": "Miss Fany",
+  "forms": [
+   "Miss Fany"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The ship's dog. She has puppies in Henry's hammock and lets no one but him handle them.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "eben-grinnell",
+  "type": "person",
+  "name": "Grinnell, Eben",
+  "forms": [
+   "Eben Grinnell"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Second officer of the barque Clara Belle and a townsman of Fitch; gives him whales' teeth. Not identified.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "havens-f",
+  "type": "person",
+  "name": "Havens, F.",
+  "forms": [
+   "F. Havens"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Member of a Fairhaven family, with two more of the name on the Clara Belle. Not identified.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "lizzie",
+  "type": "person",
+  "name": "Lizzie",
+  "forms": [
+   "Lizzie"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Fitch's sister, who sends a note about her visit down East. Not identified.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "montgomery-john-b",
+  "type": "person",
+  "name": "Montgomery, John B.",
+  "forms": [
+   "Montgomery"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "John Berrien Montgomery (1794-1873), Flag Officer commanding the Pacific Squadron from 1859 until relieved in January 1862, in the Lancaster. Fitch records his inspection of the Narragansett with his flag lieutenant and his son as secretary. Called Commodore.",
+  "sources": [
+   "Register of the Commissioned and Warrant Officers of the Navy of the United States, 1860 and 1861 editions (Internet Archive, registerofcom18601862wash), Pacific Squadron lists",
+   "Wikipedia, John B. Montgomery, <https://en.wikipedia.org/wiki/John_B._Montgomery>"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q6220059",
+  "leaves": [
+   [
+    93,
+    93
+   ]
+  ]
+ },
+ {
+  "id": "montgomery-engineer",
+  "type": "person",
+  "name": "Montgomery",
+  "forms": [
+   "Mr Montgomery"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Spare engineer sent to the Narragansett when Fithian's orders home did not arrive. Not identified; he is not in the Pacific Squadron lists of the 1861 Register.",
+  "sources": [
+   "Register of the Commissioned and Warrant Officers of the Navy of the United States, 1860 and 1861 editions (Internet Archive, registerofcom18601862wash), Pacific Squadron lists"
+  ],
+  "checked": false,
+  "leaves": [
+   [
+    180,
+    180
+   ]
+  ]
+ },
+ {
+  "id": "ritchie-robert",
+  "type": "person",
+  "name": "Ritchie, Robert",
+  "forms": [
+   "Reitche",
+   "Riche"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Captain who administers the oath of loyalty to the Narragansett's commander at Panama in April 1861 and later acts as flag officer. Probably Captain Robert Ritchie, listed in the 1861 Register as captain of the Saranac. The Lancaster's captain was John Rudd.",
+  "sources": [
+   "Register of the Commissioned and Warrant Officers of the Navy of the United States, 1860 and 1861 editions (Internet Archive, registerofcom18601862wash), Pacific Squadron lists"
+  ],
+  "checked": false
+ },
+ {
+  "id": "mitchell-john-k",
+  "type": "person",
+  "name": "Mitchell, John K.",
+  "forms": [
+   "Capt Mitchell",
+   "Captain Mitche",
+   "Mitchell"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Commander of the Wyoming, listed as John K. Mitchell in the Registers. He dines with the Narragansett's captain and has a name for firmness. Fitch records his dismissal at Panama in 1861. He later served in the Confederate Navy.",
+  "sources": [
+   "Register of the Commissioned and Warrant Officers of the Navy of the United States, 1860 and 1861 editions (Internet Archive, registerofcom18601862wash), Pacific Squadron lists"
+  ],
+  "checked": true
+ },
+ {
+  "id": "murray-francis-k",
+  "type": "person",
+  "name": "Murray, Francis K.",
+  "forms": [
+   "Murray"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "First lieutenant of the Wyoming, listed as Frank Key (Francis K.) Murray in the Registers; in charge of the ship after Mitchell's dismissal.",
+  "sources": [
+   "Register of the Commissioned and Warrant Officers of the Navy of the United States, 1860 and 1861 editions (Internet Archive, registerofcom18601862wash), Pacific Squadron lists"
+  ],
+  "checked": true,
+  "leaves": [
+   [
+    180,
+    180
+   ]
+  ]
+ },
+ {
+  "id": "whipple-john-p",
+  "type": "person",
+  "name": "Whipple, John P.",
+  "forms": [
+   "Whipple"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Chief engineer of the Wyoming, listed as John P. Whipple in the Registers; ordered home in 1861.",
+  "sources": [
+   "Register of the Commissioned and Warrant Officers of the Navy of the United States, 1860 and 1861 editions (Internet Archive, registerofcom18601862wash), Pacific Squadron lists"
+  ],
+  "checked": true
+ },
+ {
+  "id": "peltz-p-g",
+  "type": "person",
+  "name": "Peltz, P. G.",
+  "forms": [
+   "Peltz"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "First assistant engineer of the Wyoming, listed as P. G. Peltz in the Registers; in charge of the engines when Whipple goes home.",
+  "sources": [
+   "Register of the Commissioned and Warrant Officers of the Navy of the United States, 1860 and 1861 editions (Internet Archive, registerofcom18601862wash), Pacific Squadron lists"
+  ],
+  "checked": true
+ },
+ {
+  "id": "dukehart",
+  "type": "person",
+  "name": "Dukehart",
+  "forms": [
+   "Dukehart"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Third assistant engineer of the Wyoming, an old acquaintance of Fitch from Philadelphia, met at the examination. Listed as T. A. (1860) or Thomas M. (1861) Dukehart in the Registers.",
+  "sources": [
+   "Register of the Commissioned and Warrant Officers of the Navy of the United States, 1860 and 1861 editions (Internet Archive, registerofcom18601862wash), Pacific Squadron lists"
+  ],
+  "checked": true
+ },
+ {
+  "id": "munroe",
+  "type": "person",
+  "name": "Munroe",
+  "forms": [
+   "Munroe"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "New third assistant engineer sent to the Wyoming in 1861. Not identified; he is not in the 1861 Register.",
+  "sources": [
+   "Register of the Commissioned and Warrant Officers of the Navy of the United States, 1860 and 1861 editions (Internet Archive, registerofcom18601862wash), Pacific Squadron lists"
+  ],
+  "checked": false
+ },
+ {
+  "id": "cahill-james-n",
+  "type": "person",
+  "name": "Cahill, James N.",
+  "forms": [
+   "Cahill"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Third assistant engineer of the Lancaster, listed as J. N. (James N.) Cahill in the Registers; visits the Narragansett.",
+  "sources": [
+   "Register of the Commissioned and Warrant Officers of the Navy of the United States, 1860 and 1861 editions (Internet Archive, registerofcom18601862wash), Pacific Squadron lists"
+  ],
+  "checked": true
+ },
+ {
+  "id": "cunningham-thomas-s",
+  "type": "person",
+  "name": "Cunningham, Thomas S.",
+  "forms": [
+   "Cunningham"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Third assistant engineer of the Lancaster, listed as T. S. Cunningham in the Registers; made the first call on the Narragansett from that ship and called again at Panama.",
+  "sources": [
+   "Register of the Commissioned and Warrant Officers of the Navy of the United States, 1860 and 1861 editions (Internet Archive, registerofcom18601862wash), Pacific Squadron lists"
+  ],
+  "checked": true
+ },
+ {
+  "id": "delius-herman-a",
+  "type": "person",
+  "name": "Delius, Herman A.",
+  "forms": [
+   "Mr Delius",
+   "Delius"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Third assistant engineer of the Lancaster, listed as Herman A. Delius in the 1861 Register. Fitch calls him a Peruvian gentleman who dined with the engineers.",
+  "sources": [
+   "Register of the Commissioned and Warrant Officers of the Navy of the United States, 1860 and 1861 editions (Internet Archive, registerofcom18601862wash), Pacific Squadron lists"
+  ],
+  "checked": true
+ },
+ {
+  "id": "harris-joseph-w",
+  "type": "person",
+  "name": "Harris, Joseph W.",
+  "forms": [
+   "Mr Harris"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Master of the Lancaster, listed as J. W. (Joseph W.) Harris in the Registers. Dined aboard and gave Fitch information about Peru.",
+  "sources": [
+   "Register of the Commissioned and Warrant Officers of the Navy of the United States, 1860 and 1861 editions (Internet Archive, registerofcom18601862wash), Pacific Squadron lists"
+  ],
+  "checked": true
+ },
+ {
+  "id": "temple-william-g",
+  "type": "person",
+  "name": "Temple, William G.",
+  "forms": [
+   "Mr Temple"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Flag lieutenant who accompanies Flag Officer Montgomery on his inspection. A lieutenant of the Lancaster named Wm. G. Temple appears in the Registers.",
+  "sources": [
+   "Register of the Commissioned and Warrant Officers of the Navy of the United States, 1860 and 1861 editions (Internet Archive, registerofcom18601862wash), Pacific Squadron lists"
+  ],
+  "checked": true
+ },
+ {
+  "id": "bertolette-j-c",
+  "type": "person",
+  "name": "Bertolette, J. C.",
+  "forms": [
+   "Bartelotte"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Assistant surgeon of the Lancaster, listed as J. C. Bertolette in the Registers. Fitch spells it Bartelotte. He had charge of the sick Lieutenant Moore at Lima.",
+  "sources": [
+   "Register of the Commissioned and Warrant Officers of the Navy of the United States, 1860 and 1861 editions (Internet Archive, registerofcom18601862wash), Pacific Squadron lists"
+  ],
+  "checked": true
+ },
+ {
+  "id": "moore-lieut",
+  "type": "person",
+  "name": "Moore",
+  "forms": [
+   "Moore"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Lieutenant of the Lancaster who fell ill at Lima and died. Not identified; he is not in the Registers' Lancaster lists.",
+  "sources": [
+   "Register of the Commissioned and Warrant Officers of the Navy of the United States, 1860 and 1861 editions (Internet Archive, registerofcom18601862wash), Pacific Squadron lists"
+  ],
+  "checked": false,
+  "leaves": [
+   [
+    117,
+    117
+   ]
+  ]
+ },
+ {
+  "id": "fitzhugh-william-e",
+  "type": "person",
+  "name": "Fitzhugh, William E.",
+  "forms": [
+   "Fitzhugh"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Officer cheered by the Lancaster's crew as he left the ship in 1861. Probably Lieutenant William E. Fitzhugh, listed in the 1861 Register of the Pacific Squadron's Saranac.",
+  "sources": [
+   "Register of the Commissioned and Warrant Officers of the Navy of the United States, 1860 and 1861 editions (Internet Archive, registerofcom18601862wash), Pacific Squadron lists"
+  ],
+  "checked": false
+ },
+ {
+  "id": "whittaker-james-w",
+  "type": "person",
+  "name": "Whittaker, James W.",
+  "forms": [
+   "Whittaker"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Engineer of the steam sloop Brooklyn, met at Panama with Snyder; they invite Fitch's party to visit their ship. Listed as James W. Whittaker, second assistant engineer of the Brooklyn, in the Registers.",
+  "sources": [
+   "Register of the Commissioned and Warrant Officers of the Navy of the United States, 1860 and 1861 editions (Internet Archive, registerofcom18601862wash), Pacific Squadron lists"
+  ],
+  "checked": true
+ },
+ {
+  "id": "snyder-henry",
+  "type": "person",
+  "name": "Snyder, Henry",
+  "forms": [
+   "Snyder"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Engineer of the steam sloop Brooklyn, met at Panama with Whittaker. Listed as Henry Snyder, third assistant engineer of the Brooklyn, in the Registers.",
+  "sources": [
+   "Register of the Commissioned and Warrant Officers of the Navy of the United States, 1860 and 1861 editions (Internet Archive, registerofcom18601862wash), Pacific Squadron lists"
+  ],
+  "checked": true
+ },
+ {
+  "id": "clay-john-randolph",
+  "type": "person",
+  "name": "Clay, John Randolph",
+  "forms": [
+   "Mr Clay"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "John Randolph Clay (1808-1885), United States Minister to Peru from 1853. Visits the ship with the flag officer, is reported going home with the claims question undecided, and sails in the Wyoming for Panama. He suspended relations on 19 October 1860 and left Peru after 27 October.",
+  "sources": [
+   "U.S. Department of State, Office of the Historian, <https://history.state.gov/departmenthistory/people/clay-john-randolph>"
+  ],
+  "checked": true
+ },
+ {
+  "id": "castilla-ramon",
+  "type": "person",
+  "name": "Castilla, Ramón",
+  "forms": [
+   "Castillia",
+   "Castilia",
+   "Castilla"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Ramón Castilla (1797-1867), President of Peru 1855-62, whom Fitch sees as dependent on the army. He visits the Lancaster and receives a salute, and survives a reported attempt on his life.",
+  "sources": [
+   "Wikipedia, Ramón Castilla, <https://en.wikipedia.org/wiki/Ramón_Castilla>"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q1763351"
+ },
+ {
+  "id": "echenique-jose-rufino",
+  "type": "person",
+  "name": "Echenique, José Rufino",
+  "forms": [
+   "Echanique"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "José Rufino Echenique (1808-1887), President of Peru 1851-55, overthrown by Castilla. Fitch reports him found hidden on a mail steamer from Valparaiso and taken to a Peruvian steamer.",
+  "sources": [
+   "Wikipedia, José Rufino Echenique, <https://en.wikipedia.org/wiki/José_Rufino_Echenique>"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q1983404"
+ },
+ {
+  "id": "flores-juan-jose",
+  "type": "person",
+  "name": "Flores, Juan José",
+  "forms": [
+   "General Flores",
+   "Flores"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "General Flores, head of the Ecuadorian forces at Guayaquil in 1860, who visits the ship in gold lace and raises troops for war. Probably Juan José Flores (1800-1864), twice president of Ecuador, who took part in the civil war of 1859-60.",
+  "sources": [
+   "Wikipedia, Juan José Flores, <https://en.wikipedia.org/wiki/Juan_José_Flores>"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q554933"
+ },
+ {
+  "id": "pizarro-francisco",
+  "type": "person",
+  "name": "Pizarro, Francisco",
+  "forms": [
+   "Pizzaro"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Francisco Pizarro (died 1541), conqueror of Peru. Fitch sees his remains in a vault of Lima cathedral, a skeleton on a shelf behind a curtain.",
+  "sources": [
+   "Wikipedia, Francisco Pizarro, <https://en.wikipedia.org/wiki/Francisco_Pizarro>"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q44741"
+ },
+ {
+  "id": "bolivar-simon",
+  "type": "person",
+  "name": "Bolívar, Simón",
+  "forms": [
+   "Bolivar"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Simón Bolívar (1783-1830), liberator of Peru; Fitch says his forces besieged the castle of Callao and notes his bronze statue at Lima.",
+  "sources": [
+   "Wikipedia, Simón Bolívar, <https://en.wikipedia.org/wiki/Simón_Bolívar>"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q8605"
+ },
+ {
+  "id": "lincoln-abraham",
+  "type": "person",
+  "name": "Lincoln, Abraham",
+  "forms": [
+   "Abraham Lincoln",
+   "Old Abe",
+   "Lincoln"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Abraham Lincoln, elected President in 1860 and inaugurated on 4 March 1861. Fitch hears of his election by the mail steamer and follows his policy.",
+  "sources": [
+   "Wikipedia, Abraham Lincoln, <https://en.wikipedia.org/wiki/Abraham_Lincoln>"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q91"
+ },
+ {
+  "id": "davis-jefferson",
+  "type": "person",
+  "name": "Davis, Jefferson",
+  "forms": [
+   "Jef Davis",
+   "Jeff"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Jefferson Davis, president of the Confederacy, who offers letters of marque in 1861. Fitch writes 'Jef Davis' and 'Jeff'.",
+  "sources": [
+   "Wikipedia, Jefferson Davis, <https://en.wikipedia.org/wiki/Jefferson_Davis>"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q162269",
+  "leaves": [
+   [
+    165,
+    165
+   ],
+   [
+    177,
+    177
+   ]
+  ]
+ },
+ {
+  "id": "scott-winfield",
+  "type": "person",
+  "name": "Scott, Winfield",
+  "forms": [
+   "Scott"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "General Winfield Scott (1786-1866), commanding general of the U.S. Army in 1861, whom Fitch sees 'playing a deep game' against Jeff Davis.",
+  "sources": [
+   "Wikipedia, Winfield Scott, <https://en.wikipedia.org/wiki/Winfield_Scott>"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q354759",
+  "leaves": [
+   [
+    177,
+    177
+   ]
+  ]
+ },
+ {
+  "id": "anderson-robert",
+  "type": "person",
+  "name": "Anderson, Robert",
+  "forms": [
+   "Major Anderson",
+   "Anderson"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Robert Anderson (1805-1871), Major, 1st Artillery, commanding Fort Sumter in 1861. Fitch first calls him Colonel and reports his reinforcement, then his defence and surrender.",
+  "sources": [
+   "Wikipedia, Robert Anderson (Union officer), <https://en.wikipedia.org/wiki/Robert_Anderson_(Union_officer)>"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q472131"
+ },
+ {
+  "id": "gaines-john-p",
+  "type": "person",
+  "name": "Gaines, John P.",
+  "forms": [
+   "Gov Gaines"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "John Pollard Gaines (1795-1857), governor of Oregon Territory 1850-53. Two daughters died of yellow fever at Santa Catarina on the way to Oregon and are buried there; Wikipedia dates this to 1850, Fitch to 1851.",
+  "sources": [
+   "Wikipedia, John P. Gaines, <https://en.wikipedia.org/wiki/John_P._Gaines>"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q889406"
+ },
+ {
+  "id": "webster-daniel",
+  "type": "person",
+  "name": "Webster, Daniel",
+  "forms": [
+   "Webster"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Daniel Webster, Secretary of State 1850-52, in whose time the dispute over the Lobos Islands guano arose.",
+  "sources": [
+   "Wikipedia, Daniel Webster, <https://en.wikipedia.org/wiki/Daniel_Webster>"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q106231"
+ },
+ {
+  "id": "cathcart",
+  "type": "person",
+  "name": "Cathcart",
+  "forms": [
+   "Cathcart"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "American consul and coal agent at Santa Catarina, said to be Nantucket-born, in Brazil thirty-two years, with a plantation and slaves. A Captain Cathcart is named as acting consul at Desterro in C. S. Stewart's book of 1856.",
+  "sources": [
+   "Stewart, <i>Brazil and La Plata</i> (1856), chapter XVIII heading, Project Gutenberg 54886"
+  ],
+  "checked": true
+ },
+ {
+  "id": "heenan-john-c",
+  "type": "person",
+  "name": "Heenan, John C.",
+  "forms": [
+   "Heenan"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "John Camel Heenan (1834-1873), American prizefighter, who fought Tom Sayers at Farnborough on 17 April 1860; the draw was the talk among the seamen.",
+  "sources": [
+   "Wikipedia, John C. Heenan, <https://en.wikipedia.org/wiki/John_C._Heenan>"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q3181160"
+ },
+ {
+  "id": "sayers-tom",
+  "type": "person",
+  "name": "Sayers, Tom",
+  "forms": [
+   "Sayers"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Tom Sayers (1826-1865), English prizefighter, opponent of Heenan on 17 April 1860.",
+  "sources": [
+   "Wikipedia, Tom Sayers, <https://en.wikipedia.org/wiki/Tom_Sayers>"
+  ],
+  "checked": true,
+  "ref": "wikidata:Q3530878"
+ },
+ {
+  "id": "victoria",
+  "type": "person",
+  "name": "Victoria, Queen",
+  "forms": [
+   "Queen Victoria"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Queen Victoria of Great Britain; her birthday is saluted by the British ship Calypso.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "napier-charles",
+  "type": "person",
+  "name": "Napier, Charles",
+  "forms": [
+   "Charlie Napier"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "A youthful descendant of the old hero Napier, a cadet in an English frigate, named for his great namesake. Probably after Admiral Sir Charles Napier (1786-1860). Not identified further.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "napier-glasgow",
+  "type": "person",
+  "name": "Napier of Glasgow",
+  "forms": [
+   "Napier"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Maker of the engines of a French ship Fitch visits; he says he cannot vouch for it. Probably the Glasgow marine engineers of the Napier family.",
+  "sources": [],
+  "checked": false,
+  "leaves": [
+   [
+    167,
+    167
+   ]
+  ]
+ },
+ {
+  "id": "maudslay-sons-field",
+  "type": "person",
+  "name": "Maudslay, Sons and Field",
+  "forms": [
+   "Maudsley Sons & Field"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "London marine engine makers, named as makers of the Bachanta's engines. The firm was at Lambeth.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "crosby-and-co",
+  "type": "person",
+  "name": "Crosby & Co",
+  "forms": [
+   "Crosby & Co",
+   "Crosby an Co"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Firm of merchants at Callao, which lends Fitch papers; its store flies many flags on Washington's birthday. Mr Parker is of the house. Not further identified.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "parker-crosby",
+  "type": "person",
+  "name": "Parker",
+  "forms": [
+   "Mr Parker"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Of the house of Crosby & Co at Callao; dined aboard on 23 September. Not identified.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "pearson",
+  "type": "person",
+  "name": "Pearson",
+  "forms": [
+   "Mr Pearson"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Dines on board at Callao with a friend, then visits the Bachanta. Not identified.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "brown-capt",
+  "type": "person",
+  "name": "Brown",
+  "forms": [
+   "Capt Brown"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Master of the whaler Clarice of Nantucket, twenty-seven years at sea; met at Paita. Not identified.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "hamersly",
+  "type": "person",
+  "name": "Hamersly, Lewis R.",
+  "forms": [
+   "Hamersly"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Naval officer and compiler of <i>Records of Living Officers of the U.S. Navy</i>, cited in the 1925 Navy Department letter for Fitch's service. His entry on Fitch is quoted in the research notes.",
+  "sources": [
+   "Hamersly, <i>Records of Living Officers of the U.S. Navy and Marine Corps</i> (1894), as quoted in work/narragansett/research.md"
+  ],
+  "checked": false
+ },
+ {
+  "id": "sypher-j-h",
+  "type": "person",
+  "name": "Sypher, J. H.",
+  "forms": [
+   "J.H. Sypher"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Commander, U.S.N., Superintendent of the Office of Naval Records and Library; signs the Navy Department letter of 21 February 1925 that answers the Society's inquiry. Not further identified.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "watson-arthur-c",
+  "type": "person",
+  "name": "Watson, Arthur C.",
+  "forms": [
+   "Arthur C. Watson"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Addressee of the 1925 Navy Department letter, at the Old Dartmouth Historical Society and Whaling Museum, New Bedford. His office there is not known.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "worth-henry-b",
+  "type": "person",
+  "name": "Worth, Henry B.",
+  "forms": [
+   "Henry B. Worth"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Henry Barnard Worth (1858-1923), New Bedford lawyer and historian, secretary of the Old Dartmouth Historical Society from 1913. Signs the note on the keeper of the journal; the signature is read with doubt.",
+  "sources": [
+   "New Bedford Whaling Museum, finding aids MSS 59 and MSS 132, <https://whalingmuseum.org/?p=1925>, <https://whalingmuseum.org/?p=2005> (as reported in work/narragansett/research.md)"
+  ],
+  "checked": false
+ },
+ {
+  "id": "aesop",
+  "type": "person",
+  "name": "Aesop",
+  "forms": [
+   "Æsop"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Greek fabulist. Fitch cites 'Æsop's fable to the letter' of the timid made bold, for the captain's carrying sail in a gale.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "falstaff",
+  "type": "person",
+  "name": "Falstaff",
+  "forms": [
+   "Falstaff"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Shakespeare's Sir John Falstaff, invoked: even he would reject the ragged soldiers of Guayaquil.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "neptune",
+  "type": "person",
+  "name": "Neptune",
+  "forms": [
+   "Neptune"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Roman sea god, 'old Neptune', for the sea and its hardships.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "caudle",
+  "type": "person",
+  "name": "Mrs Caudle",
+  "forms": [
+   "Caudle"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Mrs Caudle, the scolding wife of Douglas Jerrold's <i>Curtain Lectures</i>, alluded to for the ill feeling on board.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "mrs-grundy",
+  "type": "person",
+  "name": "Mrs Grundy",
+  "forms": [
+   "Mrs Grundy"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Proverbial arbiter of propriety, from Thomas Morton's play <i>Speed the Plough</i>.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "ravel",
+  "type": "person",
+  "name": "Ravel",
+  "forms": [
+   "Ravel"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "One of the Ravel family of acrobats and pantomimists, to whom Fitch compares a messmate's gymnastics.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "rip-van-winkle",
+  "type": "person",
+  "name": "Rip Van Winkle",
+  "forms": [
+   "Rip Van Winkle"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Washington Irving's character, used for the ship's slow progress and her crawl into Callao.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "santa-claus",
+  "type": "person",
+  "name": "Santa Claus",
+  "forms": [
+   "Old Santa Claus"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Christmas figure, in Fitch's reflection on children at home.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "christ",
+  "type": "person",
+  "name": "Christ",
+  "forms": [
+   "Christ's"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Jesus of Nazareth, whose entry into Jerusalem is represented in a Lima procession that Fitch misses.",
+  "sources": [],
+  "checked": false
+ }
+]

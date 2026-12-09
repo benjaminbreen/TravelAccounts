@@ -1,0 +1,45 @@
+{
+ "leaf": 133,
+ "kind": "journal",
+ "running_head": "Callao.",
+ "entries": [
+  {
+   "continued": false,
+   "date_ms": "Dec. Wednes 12th,",
+   "date_iso": "1860-12-12",
+   "place_ms": "Callao.",
+   "margin": "",
+   "text": "Dec[ember]. Wednes[day] 12th, The mail steamer came ~~in from~~\nin from Valparaiso, last night, on her return trip\nto Panama. A very fine day, and a cool breeze.",
+   "lat_ms": "",
+   "lon_ms": "",
+   "lat": null,
+   "lon": null
+  },
+  {
+   "continued": false,
+   "date_ms": "Mond 17th.",
+   "date_iso": "1860-12-17",
+   "place_ms": "Callao.",
+   "margin": "",
+   "text": "Mond[ay] 17th. Nothing but the dull monotony and\nroutine on board for the ~~past~~[?] few days. and nothing\nof any interest ashore. We have had very pleasant\nweather, and take as much comfort as possible. under\nthe circumstances. Tomorrow the mail arrives. and we\nshall have more news from the States. which will be\nvery acceptable.",
+   "lat_ms": "",
+   "lon_ms": "",
+   "lat": null,
+   "lon": null
+  },
+  {
+   "continued": false,
+   "date_ms": "Sund 23d,",
+   "date_iso": "1860-12-23",
+   "place_ms": "Callao.",
+   "margin": "",
+   "text": "Sund[ay] 23d, Since I've[?] made my last entry, we have\nhad a mail from the states. but I got but one letter\nThe papers are full of disunion and secession, about the\nrepublican President-elect. but it is all gas and froth,\nand after a few months will subside. and everything will\ngo on as usual.\nThe Arizonia frigate came over from Lorenzo,\nand has anchored just inside of us. The Calypso English\nhas gone to the Chinchas for a short time. The Thisbee[?]\nsloop of war (French) got under weigh and stood out\nto sea this afternoon. destination unknown.\nYesterday three officers went ashore in the dingy\non a shooting expedition. and were obliged to sleep\nout of the ship all night. to the great alarm of\nMiss Nancy. who contrived to get in a terrible state of\nmind. This morning a boat was sent in search of them.\nand two officers who went to Lima were instructed to\nreport them missing. The wanderers returned by the\none oclock boat looking rather seedy and dusty. after\ntheir tramp. The river increased so much in the afternoon\nthat they were unable to ford it. and they had to sleep\nin the woods. This morning, they obtained some horses\nand rode down to Callao. a few birds being the\nextent of their game.",
+   "lat_ms": "",
+   "lon_ms": "",
+   "lat": null,
+   "lon": null
+  }
+ ],
+ "uncertain": "'past' (Dec 17) is overwritten in heavy ink, doubtful. 'I've' in 'Since I've made' doubtful (letter after I unclear). Small superscript marks before 'The Calypso' and 'The Thisbee' not read. 'Thisbee' and 'Arizonia' as spelled, ship names uncertain. 'Lorenzo' (San Lorenzo island) read. 'Mifs' (long s) written Miss. Weekday abbreviations expanded by me. Gap on page between Dec 12 and Dec 17 entries.",
+ "summary": "At Callao: mail steamer arrives from Valparaiso (Dec 12); dull routine (Dec 17); on Dec 23 the writer notes papers full of secession talk, ships Arizonia, Calypso and a French sloop of war moving, and three officers who went shooting ashore and slept in the woods returning."
+}

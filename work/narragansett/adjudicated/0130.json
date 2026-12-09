@@ -1,0 +1,49 @@
+[
+ {
+  "first": "pickly",
+  "second": "rickety",
+  "correct": "rickety",
+  "verdict": "second"
+ },
+ {
+  "first": "piers about",
+  "second": "pieces also",
+  "correct": "pieces abo",
+  "verdict": "neither",
+  "note": "'pieces' is clear; the next word is written 'abo' (about cut short, or 'alo'), not 'about' or 'also' in full."
+ },
+ {
+  "first": "water",
+  "second": "walter",
+  "correct": "walter",
+  "verdict": "second",
+  "note": "Writer's spelling as it stands: a, l, then a crossed t."
+ },
+ {
+  "first": "slackened",
+  "second": "launched",
+  "correct": "launched",
+  "verdict": "second"
+ },
+ {
+  "first": "plump",
+  "second": "lump",
+  "correct": "lump",
+  "verdict": "second",
+  "note": "The mark before 'lump' is a stray stroke, not a p."
+ },
+ {
+  "first": "like",
+  "second": "tire",
+  "correct": "[illegible]",
+  "verdict": "unreadable",
+  "note": "A heavily overwritten word, perhaps struck; neither 'like' nor 'tire' can be confirmed."
+ },
+ {
+  "first": "Lieut",
+  "second": "Leuf",
+  "correct": "Leuf",
+  "verdict": "second",
+  "note": "Writer's spelling, for 'Luff' (first lieutenant)."
+ }
+]

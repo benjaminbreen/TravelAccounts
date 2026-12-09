@@ -1,0 +1,37 @@
+[
+  {
+    "first": "clearing",
+    "second": "learning",
+    "correct": "learning",
+    "verdict": "second",
+    "note": "'rn' partly overwritten"
+  },
+  {
+    "first": "00",
+    "second": "oo",
+    "correct": "00",
+    "verdict": "first",
+    "note": "$750.00"
+  },
+  {
+    "first": "this",
+    "second": "V",
+    "correct": "V.",
+    "verdict": "second",
+    "note": "'of V. is', abbreviation for Valparaiso"
+  },
+  {
+    "first": "the",
+    "second": "that",
+    "correct": "that",
+    "verdict": "second",
+    "note": ""
+  },
+  {
+    "first": "",
+    "second": "V",
+    "correct": "",
+    "verdict": "first",
+    "note": "no V: the writer's capital R has a lead-in stroke"
+  }
+]

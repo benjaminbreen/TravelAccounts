@@ -1,0 +1,42 @@
+{
+  "leaf": 123,
+  "kind": "journal",
+  "running_head": "Pacific Ocean,",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "Nov[ember] \u2014 Thurs[day] 15.",
+      "date_iso": "1860-11-15",
+      "place_ms": "Pacific Ocean,",
+      "text": "The southerly wind still holds\non like a firey creditor[?]. and the engines have to\nwork like Trogans[?] to make any headway against\nit. The coal is disappearing rapidly to the\ngreat dismay of the venerable skipper. who has\nconceived an idea that the engines can be made\nto go without burning coal.\nOur hawk companion was caught this ev[ening][?]\nby one of the men in the mizzen top. and\nbrought down on deck. He did not manifest\nmuch fear or ferocity. but appeared exhausted\nwith his long travels. After Jack had examined\nhim to his satisfaction. he let him go. when he\nhe took lodgings on the main yard.\nLat. 0\u00b0 52 N\nLong. 80\u00b0 49 W",
+      "lat_ms": "Lat. 0\u00b0 52 N",
+      "lon_ms": "Long. 80\u00b0 49 W",
+      "lat": 0.87,
+      "lon": -80.82
+    },
+    {
+      "continued": false,
+      "date_ms": "Fri[day] 16.",
+      "date_iso": "1860-11-16",
+      "place_ms": "Pacific Ocean,",
+      "text": "Land ho! this morning broad on\nthe sport[?] bow. and about eight or ten miles\ndistant. Saw a barque also on the starboard\nbow. some three or four miles distant. The\nwind still holds on from the same quarter. but\nvery light with considerable ground swell. We have\nmade eight knots part of the time. the screw running[?]\n55 to 60 turns. If we meet with no accident we\nshall be in to Payta tomorrow eve. and have a\nshort rest.\nLat. 1\u00b0 09 S\nLong. 81\u00b0 03' W",
+      "lat_ms": "Lat. 1\u00b0 09 S",
+      "lon_ms": "Long. 81\u00b0 03' W",
+      "lat": -1.15,
+      "lon": -81.05
+    },
+    {
+      "continued": false,
+      "date_ms": "Sat 17.",
+      "date_iso": "1860-11-17",
+      "place_ms": "Pacific Ocean,",
+      "text": "The engines have worked very well\ntoday. the ship making 7 and 8 knots against\na strong head wind. We have been in sight of\nland all day, and have several sail. one of which\nwas a steamer. By observation today, we were 80\nmiles from Paita. and if we keep up steam, we\nshall be in by midnight.\nLat, 5\u00b0 48' N\nLong, 81\u00b0 18' W",
+      "lat_ms": "Lat, 5\u00b0 48' N",
+      "lon_ms": "Long, 81\u00b0 18' W",
+      "lat": 5.8,
+      "lon": -81.3
+    }
+  ],
+  "uncertain": "'creditor[?]', 'Trogans[?]', 'sport[?]', 'ev[ening][?]' and 'running[?]' are doubtful. 'when he / he' repeats 'he'. The latitude of the 17th reads 5 48 N, though Paita is about 5 degrees south; the sign is as written. The running head 'Pacific Ocean,' has a comma. Folio at the top right is faint and not transcribed.",
+  "summary": "Pacific Ocean, 15 to 17 November 1860. A southerly wind holds, the engines work hard, and the coal runs down to the dismay of the Captain. A hawk is caught on the 15th, examined and let go. Land is sighted on the 16th, with a barque, and Paita is expected the next evening. On the 17th the engines do well at 7 and 8 knots against a strong head wind, the ship is 80 miles from Paita and should be in by midnight."
+}

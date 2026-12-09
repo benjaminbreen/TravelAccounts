@@ -1,0 +1,30 @@
+[
+ {
+  "first": "",
+  "second": "about",
+  "correct": "about",
+  "verdict": "second",
+  "note": "first 'about' (after 'place') is not struck out"
+ },
+ {
+  "first": "learn",
+  "second": "learne",
+  "correct": "learne",
+  "verdict": "second",
+  "note": "writer's spelling"
+ },
+ {
+  "first": "Pantagonia",
+  "second": "Pantigonia",
+  "correct": "Pantigonia",
+  "verdict": "second",
+  "note": "dotted i after t"
+ },
+ {
+  "first": "prisioners",
+  "second": "prisoners",
+  "correct": "prisioners",
+  "verdict": "first",
+  "note": "writer's spelling"
+ }
+]

@@ -1,0 +1,21 @@
+{
+ "leaf": 69,
+ "kind": "journal",
+ "running_head": "Valparaiso.",
+ "entries": [
+  {
+   "continued": false,
+   "date_ms": "[overwritten] Mond 20th.",
+   "date_iso": "1860-08-20",
+   "place_ms": "Valparaiso.",
+   "margin": "Aug.",
+   "text": "A long time has elapsed since\nan entry in my journal. but the novelty\nand attractions of Valparaiso must answer\nfor the neglect. I have enjoyed our stay\nhere very much. and the fine weather\nmuch more, after our harsh treatment\ncoming around. The appearance of the\ncity is much the same as ten years ago\nwhen I was here in the old Florida on.\nmy first voyage. A fine new building\nhas been erected at the head of the mole.\ncalled the Bourse. and used as a reading\nroom, telegraph station, and guard room.\nA variety of American papers are taken.\nand I passed many pleasant hours looking\nover the files and learning the items that\nhave transpired. A revolution in Sicily. names\nof the candidates for President. and the\npassage of the Navy Bill increasing very\nmaterially the pay of the officers. The\nEngineers receive an increase of .25 percent\non present rates. giving your humble servant\n$750.oo; not bad. The appearance of V. is\nmore like an American city than any foreign\ncity I have ever seen. and far superior to that\n\"Dago\" city V Rio. The buildings are very fine\nin some respects. and there is general air\nof enterprise and thrift about that is very\ngratifying to an American, and a great\nmany speak the English language. which fact\n~~that~~ shows the influence and importance of\nthe Saxon race in this country. The climate\nhas much influence over the character of\nthe people. for the Spanish people have a",
+   "lat_ms": "",
+   "lon_ms": "",
+   "lat": null,
+   "lon": null
+  }
+ ],
+ "uncertain": "Date: the weekday and day number are written over an earlier figure (looks like '26th' underneath); read as Mond 20th, which suits 20 Aug 1860 being a Monday. 'V Rio' in 'that \"Dago\" city V Rio' is unclear (initial V or 'of'?). 'V.' for Valparaiso in 'The appearance of V. is'. 'fact' (written feet-like). A line passes through 'that' at the end of the line 'the items that'; read as a stray stroke, not a deletion. Entry runs on to the next leaf.",
+ "summary": "Entry for Monday 20 August 1860 at Valparaiso: the writer notes the gap since the last entry, recalls visiting ten years before in the old Florida, describes the Bourse reading room, news of a revolution in Sicily, presidential candidates and the Navy Bill raising engineers' pay to $750, and praises the city over Rio."
+}

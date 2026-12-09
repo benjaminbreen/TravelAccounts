@@ -1,0 +1,22 @@
+[
+ {
+  "first": "Guayaquil This",
+  "second": "Guayaguil Tues",
+  "correct": "Guayaquil Tues",
+  "verdict": "neither",
+  "note": "place name as in leaf 0149; the next word is 'Tues'"
+ },
+ {
+  "first": "mattresses",
+  "second": "mattrasses",
+  "correct": "mattrasses",
+  "verdict": "second"
+ },
+ {
+  "first": "fine",
+  "second": "fun",
+  "correct": "fun",
+  "verdict": "second",
+  "note": "f-u-n, no i-dot and no final e"
+ }
+]

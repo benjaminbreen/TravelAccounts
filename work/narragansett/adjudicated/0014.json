@@ -1,0 +1,29 @@
+[
+  {
+    "first": "sails",
+    "second": "salts",
+    "correct": "salts",
+    "verdict": "second"
+  },
+  {
+    "first": "sags",
+    "second": "rags",
+    "correct": "rags",
+    "verdict": "second",
+    "note": "initial r as in 'rapidly'"
+  },
+  {
+    "first": "relieve",
+    "second": "relive",
+    "correct": "relieve",
+    "verdict": "first",
+    "note": "a looped e stands between i and v"
+  },
+  {
+    "first": "",
+    "second": "by",
+    "correct": "by",
+    "verdict": "second",
+    "note": "'has been by S 1/2 E'"
+  }
+]

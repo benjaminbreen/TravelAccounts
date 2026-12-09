@@ -1,0 +1,33 @@
+{
+  "leaf": 102,
+  "kind": "journal",
+  "running_head": "Callaos.",
+  "entries": [
+    {
+      "continued": true,
+      "place_ms": "Callaos.",
+      "margin": "Oct",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null,
+      "date_ms": "Oct",
+      "date_iso": null,
+      "text": "our ship. I went up to Lima and\nmade my farewell calls. walked around the\ncity. and returned again in the evening.\nDuring my walks around the city. I saw two\nregiments of ifantry down in the bed of the\nriver with their arms and knapsacks. diligently\ndoing their washing. an operation I had never\nheard of before. One regiment finished their\nabbutions. while I was looking at them. famed[?]\nranks. sounded a series of infernal charges on\na series of execrable trumpets. played a piece with\nband. and then filed off and marched into the\ncity. a great deal cleaner of no wiser.\nThe scene was a very fine one ^as^[?] if I had an\nartists skill I should certainly made a sketch\nof the place. as a souvenir of this beautiful\ncity and splendid landscape. I bade adieu\nto its busy streets magnificent and venerable\nchurches. beautiful and tasty shops and stores.\nclean and well regulated streets. and last but\nnot least. the dark eyed senoritas. with feelings\nof sincere regret. and a secret wish that we\nmay once more visit this country. before we\ngo home."
+    },
+    {
+      "continued": false,
+      "place_ms": "Callaos.",
+      "margin": "",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null,
+      "date_ms": "Sund 7.",
+      "date_iso": "1860-10-07",
+      "text": "A fine pleasant day. very much\nlike our June days at home. The American\nmen of war sent two boats each from their\nships and towed in the Mary Hill to a\nsecure berth. She has 800 tons of guano on\nboard which will probably be taken out of her\nbut the hull will not pay the expense of repair\ning in this country. The Englishman banged away\nhis salutes this morning. and was answered by\nthe other flags. Some ladies were aboard and dined\nin the Ward Room today. and went ashore again"
+    }
+  ],
+  "uncertain": "'abbutions' read as written (abolutions/ablutions): doubtful letters. 'famed[?]' before 'ranks' doubtful. 'cleaner of no wiser' as written ('or' intended?). '^as^[?]' inserted word after 'one' is unclear. 'ifantry' written without n. 'artists' has a small superscript mark after it. Pencil page number [97] at top right.",
+  "summary": "At Callao; on 6 Oct the writer visits Lima, sees regiments washing in the river, and takes his leave; on 7 Oct the Mary Hill, loaded with 800 tons of guano, is towed to a safe berth and ladies dine in the Ward Room."
+}

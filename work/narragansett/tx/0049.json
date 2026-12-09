@@ -1,0 +1,31 @@
+{
+  "leaf": 49,
+  "kind": "journal",
+  "running_head": "Straits of Maggellan",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "",
+      "date_iso": "1860-07-12",
+      "place_ms": "",
+      "text": "morning. but hauled to E S E. and increased\nto a fresh gale this afternoon with squalls\nof snow and hail. Distance from the Straits\nat 12 o'clock 95 miles. and this evening we are\nonly 40[?] miles from land. If it should\nblow heavy and we should get caught on a\nlee shore and the Engines disabled. (three ifs)\nthe officers would have to carry sail if they\nwish to keep afloat, I trust no such\nopportunity will occur, and if the wind does not\nincrease we shall get in and laugh at old\nNeptune, untill we reach the Pacific where I\nhope he will be more lenient with us than\nhe has been this side of the Cape.\nThe hatches are alled battened down\nagain, and everything made ready for the\nworst. The sea is rough and keeps the decks\nwet and sloppy.\nLat, 51° 03' S\nLong, 67° 27' W",
+      "lat_ms": "Lat, 51° 03' S",
+      "lon_ms": "Long, 67° 27' W",
+      "lat": -51.05,
+      "lon": -67.45
+    },
+    {
+      "continued": false,
+      "date_ms": "Fri[day] 13th",
+      "date_iso": "1860-07-13",
+      "place_ms": "Possession Bay.",
+      "text": "Possession Bay.\nStraits of Magellan\nMade land this morning at day-\nlight, after standing on and off all night,\nand steered for the Straits under easy steaming.\nThe order was passed about 9 A M. to light\nthe fires in the port boiler, and like every thing\nelse aboard of the ship, like the cows' narrative\nof world wide notoriety, away behind. The furnaces\nhad not been cleaned out, or wooded even,\nand after a great push and bustle in which\nthe Capt[ain] manifested much impatience, steam\nwas reported at 1 P M. The long delay in\nmaking the fires burn was attributable chiefly",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "The first entry is the rest of Thursday 12 July from leaf 0048; its date is inferred. The margin on this leaf has only 'July' and no place. 'Possession Bay.' is a place heading beside the date. A second heading 'Straits of Magellan' appears in the body of the page, under 'Possession Bay.' The distance from land '40' is marked [?]; '95' miles from the Straits is read as written. 'Capt' expanded as Capt[ain]. The last entry breaks off at 'chiefly' at the foot of the leaf and continues on leaf 0050. The pencil folio on this leaf is not transcribed.",
+  "summary": "The ship is off the Straits of Magellan in a fresh gale with snow and hail, about 40 miles from land. The crew battens down the hatches. On 13 July 1860 she makes land at Possession Bay, enters the Straits under easy steaming, and lights fires in the port boiler; the Captain is impatient at the delay."
+}

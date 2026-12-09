@@ -1,0 +1,21 @@
+[
+  {
+    "first": "Barque",
+    "second": "Bargue",
+    "correct": "Bargue",
+    "verdict": "second",
+    "note": "writer's spelling"
+  },
+  {
+    "first": "grow",
+    "second": "growl",
+    "correct": "growl",
+    "verdict": "second"
+  },
+  {
+    "first": "vies with",
+    "second": "outdo",
+    "correct": "outdo",
+    "verdict": "second"
+  }
+]

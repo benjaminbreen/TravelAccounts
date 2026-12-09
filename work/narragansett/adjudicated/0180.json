@@ -1,0 +1,72 @@
+[
+ {
+  "first": "July",
+  "second": "",
+  "correct": "July",
+  "verdict": "equivalent",
+  "note": "margin month label; the second reading put it in date_ms only"
+ },
+ {
+  "first": "Hitchins",
+  "second": "Fitzhugh s",
+  "correct": "Fithian's",
+  "verdict": "neither",
+  "note": "enlarged crop: F-i-t-h-i-a-n-'s, dotted i twice, crossed t, apostrophe s"
+ },
+ {
+  "first": "Ti",
+  "second": "Wi",
+  "correct": "Wi",
+  "verdict": "second",
+  "note": "capital W followed by a small dotted i; ship abbreviation, presumably the Wyoming"
+ },
+ {
+  "first": "steamers",
+  "second": "steamer",
+  "correct": "steamer",
+  "verdict": "second",
+  "note": "'steamer, arrives' with a comma"
+ },
+ {
+  "first": "flatter",
+  "second": "flutter",
+  "correct": "flatter",
+  "verdict": "first",
+  "note": "closed a after l"
+ },
+ {
+  "first": "Capt",
+  "second": "Cap",
+  "correct": "Capt",
+  "verdict": "first",
+  "note": "t is written"
+ },
+ {
+  "first": "cheered",
+  "second": "cheerd",
+  "correct": "cheered",
+  "verdict": "first",
+  "note": "four letters between h and d"
+ },
+ {
+  "first": "received",
+  "second": "recieved",
+  "correct": "recieved",
+  "verdict": "second",
+  "note": "writer's spelling"
+ },
+ {
+  "first": "Le",
+  "second": "Le",
+  "correct": "L",
+  "verdict": "neither",
+  "note": "'befor the L' : the loop read as e is the base loop of this writer's capital L (same form in Lancaster, Lieut); ship abbreviation for Lancaster"
+ },
+ {
+  "first": "Le",
+  "second": "Le",
+  "correct": "L",
+  "verdict": "neither",
+  "note": "'The crew of the L' : as above"
+ }
+]

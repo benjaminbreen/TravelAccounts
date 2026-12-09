@@ -1,0 +1,23 @@
+[
+  {
+    "first": "barque",
+    "second": "bargue",
+    "correct": "barque",
+    "verdict": "first",
+    "note": ""
+  },
+  {
+    "first": "44",
+    "second": "41",
+    "correct": "41",
+    "verdict": "second",
+    "note": "Lat 41° 48' S"
+  },
+  {
+    "first": "this",
+    "second": "the",
+    "correct": "this",
+    "verdict": "first",
+    "note": ""
+  }
+]

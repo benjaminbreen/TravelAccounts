@@ -1,0 +1,64 @@
+[
+  {
+    "first": "Nov",
+    "second": "",
+    "correct": "Nov —",
+    "verdict": "first",
+    "note": "margin month; second reading omits it, first has it at the start of the text (now moved to date_ms)"
+  },
+  {
+    "first": "profession",
+    "second": "proffession",
+    "correct": "proffession",
+    "verdict": "second"
+  },
+  {
+    "first": "",
+    "second": "Sund 4",
+    "correct": "Sund 4",
+    "verdict": "equivalent",
+    "note": "margin date; first reading has it in date_ms"
+  },
+  {
+    "first": "service",
+    "second": "",
+    "correct": "service",
+    "verdict": "equivalent",
+    "note": "written in the left margin before 'which'; second omits it"
+  },
+  {
+    "first": "Franeisco",
+    "second": "Francisco",
+    "correct": "Francisco",
+    "verdict": "second",
+    "note": "writer's c is formed like e"
+  },
+  {
+    "first": "",
+    "second": "Mond 5 th",
+    "correct": "Mond 5th",
+    "verdict": "equivalent",
+    "note": "margin date; first reading has it in date_ms"
+  },
+  {
+    "first": "yesterday",
+    "second": "yes t",
+    "correct": "yest[erday]",
+    "verdict": "second",
+    "note": "abbreviation yest with raised t"
+  },
+  {
+    "first": "Colon",
+    "second": "Cortez",
+    "correct": "Cortez",
+    "verdict": "second",
+    "note": "ship name"
+  },
+  {
+    "first": "Franeisco",
+    "second": "Francisco",
+    "correct": "Francisco",
+    "verdict": "second",
+    "note": "writer's c is formed like e"
+  }
+]

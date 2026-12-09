@@ -1,0 +1,31 @@
+{
+  "leaf": 29,
+  "kind": "journal",
+  "running_head": "Rio Harbour.",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "Sat[urday] 26th",
+      "date_iso": "1860-05-26",
+      "place_ms": "",
+      "text": "however the \"Faculty,\" were satisfied\nthat the precise spot had been found, and the\nanchor was submerged instanter in 30 fathom\nof water, and quiet reigned in Warsaw. Bashaw\ndonned cocked hat &c and went ashore, to see\nthe place and gather the items. He soon returned\nwith a most dismal yarn about the yellow fever\nand issued an order that no officer would be\nallowed to remain out of the ship after dark\nand also reported the ship was going to leave\non Thurs[day] next without fail. This was very pleasing\nintelligence for us all, after our washing had all\nbeen sent ashore, and only four or five days to\nhave it returned. However everything goes to\nmake a voyage, so \"Good-morning.\"",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Sat[urday] June 2d",
+      "date_iso": "1860-06-02",
+      "place_ms": "",
+      "text": "We sailed this morning for St Catharines\nto take in the remainder of our coal and\nthen proceed on our voyage. Our stay at Rio\nhas been short, but not unpleasant in any\nparticular instance. Our only restriction was to\nremain onboard all night, or rather no one was\nallowed out of the ship after sunset, as the\nCapt[ain] learned a most dismal yarn about\nthe yellow fever when he first went ashore and\nhad a wholsome horror of having anything of that\nkind ~~to~~ coming aboard the ship; but to show\nthe consistency of ~~the~~ his Highness, any of\nthe officers were allowed to go ashore and trot\naround in the boiling sun which was far more\ninjurious than a night ashore; however as long as\none is in the Service they have got to go after sand.\nThere is some very fine scenery about the place\nand if there had been nothing else worthy of",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "The first entry continues from the foot of leaf 0028 ('after a while'). 'Faculty' is in quotation marks in the manuscript. 'sand' at the end of the Rio sentence ('go after sand') is doubtful. Struck words 'to' and 'the' are shown as ~~struck~~ as seen. 'wholsome', 'Thurs[day]', 'Capt[ain]', 'Bashaw' and 'St Catharines' are copied from the manuscript. The Rio sentence 'and if there had been nothing else worthy of' runs off the foot of the lower image and should continue on leaf 0030. Dates: 2 June 1860 was a Saturday.",
+  "summary": "Rio Harbour, 26 May and 2 June. The anchor is down in 30 fathoms. Someone goes ashore and returns with news of yellow fever, and an order bars officers from remaining out of the ship after dark. The ship is to leave on Thursday. On 2 June the ship sails for St Catharines to take in the rest of her coal. The writer says the stay at Rio was short and restricted, and praises the scenery. The entry continues on the next leaf."
+}

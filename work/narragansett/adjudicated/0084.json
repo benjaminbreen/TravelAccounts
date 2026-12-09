@@ -1,0 +1,65 @@
+[
+ {
+  "first": "",
+  "second": "&",
+  "correct": "",
+  "verdict": "first",
+  "note": "the word before 'some' is 'in', written over another letter; no separate &"
+ },
+ {
+  "first": "for arena",
+  "second": "or areana",
+  "correct": "or areana",
+  "verdict": "second",
+  "note": ""
+ },
+ {
+  "first": "exhibitions",
+  "second": "exibitions",
+  "correct": "exibitions",
+  "verdict": "second",
+  "note": ""
+ },
+ {
+  "first": "as",
+  "second": "a",
+  "correct": "a",
+  "verdict": "second",
+  "note": ""
+ },
+ {
+  "first": "recived",
+  "second": "received",
+  "correct": "received",
+  "verdict": "second",
+  "note": ""
+ },
+ {
+  "first": "in",
+  "second": "",
+  "correct": "in",
+  "verdict": "first",
+  "note": "'in' after the struck words is not struck"
+ },
+ {
+  "first": "publie",
+  "second": "public",
+  "correct": "public",
+  "verdict": "second",
+  "note": "final c formed like his c in 'place', 'entrance'"
+ },
+ {
+  "first": "throng",
+  "second": "through",
+  "correct": "throug",
+  "verdict": "neither",
+  "note": "written 'throug.'"
+ },
+ {
+  "first": "greato",
+  "second": "greatio",
+  "correct": "greatio",
+  "verdict": "second",
+  "note": "in quotation marks"
+ }
+]

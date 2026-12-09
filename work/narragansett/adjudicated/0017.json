@@ -1,0 +1,49 @@
+[
+  {
+    "first": "gallant",
+    "second": "gallants",
+    "correct": "gallants",
+    "verdict": "second"
+  },
+  {
+    "first": "Whit",
+    "second": "White",
+    "correct": "White",
+    "verdict": "second"
+  },
+  {
+    "first": "quarters",
+    "second": "quaters",
+    "correct": "quaters",
+    "verdict": "second",
+    "note": "writer's spelling"
+  },
+  {
+    "first": "customers",
+    "second": "custom",
+    "correct": "customers",
+    "verdict": "first",
+    "note": "-ers cramped at the right edge"
+  },
+  {
+    "first": "government",
+    "second": "goverment",
+    "correct": "goverment",
+    "verdict": "second",
+    "note": "writer's spelling"
+  },
+  {
+    "first": "$ 18",
+    "second": "$14",
+    "correct": "$14",
+    "verdict": "second",
+    "note": "written $14,00 with a comma"
+  },
+  {
+    "first": "seamans",
+    "second": "seaman",
+    "correct": "seaman",
+    "verdict": "second",
+    "note": "no s after the n; the line ends short of the edge"
+  }
+]

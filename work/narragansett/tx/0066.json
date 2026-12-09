@@ -1,0 +1,31 @@
+{
+  "leaf": 66,
+  "kind": "journal",
+  "running_head": "Pacific Ocean.",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "Fri ~~4th~~ 3d",
+      "date_iso": "1860-08-03",
+      "place_ms": "Pacific Ocean",
+      "text": "Started the fires last evening,\nas the wind died away to a calm, and\nthe Capt[ain] was anxious to get in. The\nengines made a good log, so far as _no_ of\nturns. but the ship logged but 8 knots at\n60 and 65 turns. We made land about\nnoon as it was so foggy that we could\nsee more than a few ships length ahead.\nthe steam whistle was used for the first\ntime since we left, and made a most villanous\nnoise. All at once the fog _lifted_ and we could\nsee the breakers very distinctly. We ran in\nall day, but the fog came on again and we\nhad to stand off again to the great disappointment\nof all hands and detriment of hungry\nstomachs. However if we have good success we\nshall get in tomorrow, and have a fresh bite,\nand hear any quantity of news.\n\"The Masters\" mates broke all the tumblers\nin their mess this morning out of spite to each\nother. a most singular mode of gratifying\nspite and malice. Boys will be boys however,\nand these youngsters are no exception to the\ngeneral rule.\nLat 33° 32' S\nLong 72° 11' W",
+      "lat_ms": "Lat 33° 32' S",
+      "lon_ms": "Long 72° 11' W",
+      "lat": -33.5333,
+      "lon": -72.1833
+    },
+    {
+      "continued": false,
+      "date_ms": "Sat 4th",
+      "date_iso": "1860-08-04",
+      "place_ms": "Pacific Ocean",
+      "text": "We stood off and on all\nnight acting the sentry over Valparaiso,\nbut we might have stood on much longer\nthan we did and not have had so far\nto run in the morning. We had a [illegible] good\nbreeze however and a plenty of steam,\nand soon rounded the point which makes\nthe harbor, and came to an anchor about\n9 o'clock. Our entrance into the port did",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "The 3d entry has '4th' struck through before '3d'. The 'Masters' mates' passage has a quotation mark before 'Masters' and it may be written 'Master's' or 'Masters'; I have written it as shown. The word after 'a' in the 4th entry is not clear. 'Capt', 'villanous', 'bite' and 'Masters' are read as written. The 4th entry runs to the foot of the lower half, so it probably continues on leaf 0067. Folio [61] at top right is not transcribed. Line breaks are approximate.",
+  "summary": "The ship makes land in fog near Valparaiso on 3 August 1860 but the fog closes in and she stands off again. The mates break tumblers in their mess out of spite. On 4 August the ship stands off and on through the night, then in the morning runs round the point into the harbour and anchors at about 9 o'clock. The lat/long on 3 August gives 33 deg 32 min S, 72 deg 11 min W."
+}

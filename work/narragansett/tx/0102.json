@@ -1,0 +1,31 @@
+{
+  "leaf": 102,
+  "kind": "journal",
+  "running_head": "Callao.",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "Oct",
+      "date_iso": "1860-10-06",
+      "place_ms": "",
+      "text": "our ship. I went up to Lima and\nmade my farewell calls. walked around the\ncity and returned again in the evening.\nDuring my walks around the city. I saw two\nregiments of ifantry down in the bed of the\nriver with their arms and knapsacks. diligently\ndoing their washing. an operation I had never\nheard of before. One regiment finished their\nablutions, while I was looking at them. formed\nranks. sounded a series of infernal charges on\na series of execrable trumpets. played a piece with\nband. and then filed off and marched into the\ncity, a great deal cleaner of no wiser.\nThe scene was a very fine one. and if I had an\nartists' skill I should certainly made a sketch\nof the place. as a souvenir of this beautiful\ncity and splendid landscape. I bade adieu\nto its busy streets magnificent and venerable\nchurches. beautiful and tasty shops and stores.\nclean and well regulated streets. and last but\nnot least, the dark eyed senoritas, with feelings\nof sincere regret. and a secret wish that we\nmay once more visit this country. before we\ngo home.",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Sund 7",
+      "date_iso": "1860-10-07",
+      "place_ms": "",
+      "text": "A fine pleasant day, very much\nlike our June days at home. The American\nmen of war sent two boats each from their\nships and towed in the Mary Hill to a\nsecure berth. She has 800 tons of guano on\nboard which will probably be taken out of her\nbut the hull will not pay the expense of repair\ning in this country. The Englishman banged away\nhis salutes this morning. and was answered by\nthe other flags. Some ladies were aboard and dined\nin the Ward Room today. and went ashore again",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "The first entry completes the sentence left at the foot of leaf 0101 ('anchored near to our ship.'); it is dated 6 October by inference. 'Sund[ay] 7' is expanded; the weekday fits 7 October 1860. 'should certainly made' is the writer's wording. 'repair' and 'ing' are split across lines as written. The second entry ends at the foot of the page. Pencilled page number in the corner reads [97].",
+  "summary": "Callao, 6 and 7 October 1860. The writer makes his farewell calls in Lima and walks round the city, where he watches two infantry regiments wash in the river bed and then march back in with bands and trumpets. On Sunday 7 October the American men of war tow the Mary Hill to a safe berth; she carries 800 tons of guano. The Englishman fires his salutes, which the other flags answer."
+}

@@ -1,0 +1,23 @@
+[
+ {
+  "first": "Catheart",
+  "second": "Cathcart",
+  "correct": "Cathcart",
+  "verdict": "second",
+  "note": "fifth letter is c, no loop"
+ },
+ {
+  "first": "Government",
+  "second": "Goverment",
+  "correct": "Goverment",
+  "verdict": "second",
+  "note": ""
+ },
+ {
+  "first": "munificent",
+  "second": "munificient",
+  "correct": "munificient",
+  "verdict": "second",
+  "note": ""
+ }
+]

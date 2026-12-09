@@ -1,0 +1,42 @@
+[
+  {
+    "first": "July",
+    "second": "",
+    "correct": "July",
+    "verdict": "equivalent",
+    "note": "margin month; the first reader copied it into the text, the second put it in date_ms"
+  },
+  {
+    "first": "police",
+    "second": "notice",
+    "correct": "notice",
+    "verdict": "second",
+    "note": "no descender on the first letter, so not p; the t is crossed late, above the last letters"
+  },
+  {
+    "first": "lot",
+    "second": "tot",
+    "correct": "lot",
+    "verdict": "first"
+  },
+  {
+    "first": "st",
+    "second": "t",
+    "correct": "t",
+    "verdict": "second",
+    "note": "Ass^t: A-s-s-t, no second s"
+  },
+  {
+    "first": "pounds",
+    "second": "rounds",
+    "correct": "rounds",
+    "verdict": "second"
+  },
+  {
+    "first": "recieving",
+    "second": "recieved",
+    "correct": "recievd",
+    "verdict": "neither",
+    "note": "written 'recievd'"
+  }
+]

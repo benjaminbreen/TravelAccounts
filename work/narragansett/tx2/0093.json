@@ -1,0 +1,33 @@
+{
+  "leaf": 93,
+  "kind": "journal",
+  "running_head": "Callao.",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "Sept",
+      "date_iso": "1860-09-16",
+      "place_ms": "Callao.",
+      "margin": "",
+      "text": "and Mr Delius. came on board and\npassed the afternoon and evening with\nus and we had a very pleasant time.\nThis evening there has been several distinct\nshocks of an earthquake have been felt\nand a rumbling sound. heard. The last\nof this month is the anniversary of the\ndestruction of old Callao and the reason\nmay be peculiar to them",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Mond 17th",
+      "date_iso": "1860-09-17",
+      "place_ms": "Callao.",
+      "margin": "",
+      "text": "Inspection day by the Flag\nofficer! Everybody has been scouring and\ncleaning the past few days in anticipation\nof this visit in order to make it pass\noff to the credit of the ship. Commodore\nMontgomery was accompanied by Mr Temple\nFlag Lieut. and his son as private secretary\nin full dress with swords. and memorandum\nbooks to take notes and time of the\nperformances. All of our officers were dressed\nin undress uniform. side arms and pistols.\nAfter he had been aboard a few minutes.\nthe drum beat to general quarters.\n~~quarters~~. and the round of inspection\nwas commened. first exercise with the\nlarge guns. the pivot. fire quarters. boarders\npikemen. small arms and rifles. and lastly\nthe boats were manned. and some exercising with\nthe howitzer was displayed. The most of\nthe drilling was tolerable. but one division\nof small arms was a miserable failure.\nand they failed to pivot the large gun\nafter spending an hour ~~to~~[?] in the attempt.\nSome other little deficiencies were noted.\nbut the Commodore is very much of a",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "The leaf opens in the middle of the Sunday 16th entry; month not given on the leaf, year from context. 'Delius' is written 'Delins' or 'Delius' with a looped capital; doubtful. 'Temple' read from 'Tempe/Temple'; the final letters are cramped. 'Montgomery' as written. 'commened' as written (the line shows 'commened'). The word struck after 'an hour' is hard to read; may be 'to' or 'tt'. 'the' of 'the boats' stands outdented in the left margin. 'scouring' is read from 'scowring' and may have an extra stroke. 'Mond' with a stroke for 'Monday' written as 'Mond 17th'. Year 1860 not written.",
+  "summary": "On Sunday 16th two Lancaster engineers visit the ship and spend the evening, and several earthquake shocks are felt. On Monday 17th Commodore Montgomery inspects the ship with his flag lieutenant Mr Temple and his son as secretary; the drills are fair, but one division of small arms fails to pivot a large gun."
+}

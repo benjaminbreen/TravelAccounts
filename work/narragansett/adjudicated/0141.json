@@ -1,0 +1,37 @@
+[
+ {
+  "first": "",
+  "second": "Sund 27",
+  "correct": "Jan Sund, 27,",
+  "verdict": "equivalent",
+  "note": "margin date: first has it in date_ms, second in the text"
+ },
+ {
+  "first": "",
+  "second": "Thurs 28",
+  "correct": "Thurs 28,",
+  "verdict": "equivalent",
+  "note": "margin date: first has it in date_ms, second in the text"
+ },
+ {
+  "first": "Shibee",
+  "second": "Thisbee",
+  "correct": "Thisbee",
+  "verdict": "second",
+  "note": "capital T as in Thurs"
+ },
+ {
+  "first": "",
+  "second": "so",
+  "correct": "so",
+  "verdict": "second",
+  "note": "so follows a crossed-out word (perhaps doubts)"
+ },
+ {
+  "first": "",
+  "second": "Sund Feb 3d",
+  "correct": "Sund Feb 3d",
+  "verdict": "equivalent",
+  "note": "margin date: first has it in date_ms, second in the text"
+ }
+]

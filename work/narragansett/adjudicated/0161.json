@@ -1,0 +1,37 @@
+[
+ {
+  "first": "sently",
+  "second": "senty",
+  "correct": "senty",
+  "verdict": "second",
+  "note": "writer's spelling"
+ },
+ {
+  "first": "climbed",
+  "second": "climbered",
+  "correct": "climbered",
+  "verdict": "second",
+  "note": "writer's spelling"
+ },
+ {
+  "first": "meni",
+  "second": "nem",
+  "correct": "nemi",
+  "verdict": "neither",
+  "note": "Latin nem. con. (nemine contradicente), written 'nemi con'"
+ },
+ {
+  "first": "government",
+  "second": "goverment",
+  "correct": "goverment",
+  "verdict": "second",
+  "note": "writer's spelling"
+ },
+ {
+  "first": "many",
+  "second": "may",
+  "correct": "may",
+  "verdict": "second",
+  "note": "writer's slip"
+ }
+]

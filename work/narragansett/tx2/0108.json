@@ -1,0 +1,33 @@
+{
+ "leaf": 108,
+ "kind": "journal",
+ "running_head": "Guayaquil",
+ "entries": [
+  {
+   "continued": false,
+   "date_ms": "Mond 15.",
+   "date_iso": "1860-10-15",
+   "place_ms": "Guayaquil",
+   "margin": "",
+   "text": "Mond 15. A confounded hot day, thermometer\nup to baking. and every body looking for a\nplace to keep cool, and every body complained of\nill sucess. in fact it is the hottest day we\nhave experienced since leaving the Atlantic tropics.\nMy impressions of the city are rather favorable\nso far as I can from appearances. but I have\nnot been ashore yet. There is but one principa[l]\nstreet where they do business. and that is\non the bank of the river. and looks very lively\nin the morning. A great many canoes are laying\nalong the shore, loaded with fruit and other\ncommodities. The greater part have a little grass\ncovering to protect the occupants from the sun.\nAn occasional coasting or river craft my be seen,\nbut the show of commerce is rather meagre. Some\nPeruvian men of war are laying here. and one or\ntwo merchantmen and that comprises the sum\ntotal of the shipping. The appearance of the\ncity is not _very_ magnificent. the only buildings\nvisible are two story. with the tile roof peculiar to\nthis country, have great many windows with large\nwhite curtains to shield the people from the\nsun; but I must withold any farther opinions\nuntill I have been ashore. and viewed the town\nand its lions.",
+   "lat_ms": "",
+   "lon_ms": "",
+   "lat": null,
+   "lon": null
+  },
+  {
+   "continued": false,
+   "date_ms": "Tues 16.",
+   "date_iso": "1860-10-16",
+   "place_ms": "Guayaquil",
+   "margin": "",
+   "text": "Tues 16. Another steaming hot day. The\nfireman and coal heavers. finished their dirty\njob in the bilges and have now got the engine\nto overhaul and repair. while the deck hands\ndress in white and do nothing. but some\ntrifling duty about the ship. Firemen recieve\nhigher wages than seamen. so they must expect\nto worok for it.",
+   "lat_ms": "",
+   "lon_ms": "",
+   "lat": null,
+   "lon": null
+  }
+ ],
+ "uncertain": "Month not stated on this leaf; dates inferred from 'Oct' on leaf 0109 (Wednes 17). 'principa[l]': last letter a flourish at the margin. 'my be seen', 'worok' as written. Pencil [103] top right.",
+ "summary": "At Guayaquil in hot weather; first impressions of the city from shipboard, canoes, Peruvian men of war. On the 16th the firemen finish the bilges and the engine is to be overhauled."
+}

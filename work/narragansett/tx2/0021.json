@@ -1,0 +1,86 @@
+{
+  "leaf": 21,
+  "kind": "journal",
+  "running_head": "Atlantic Ocean.",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "Tues 8th",
+      "date_iso": "1860-05-08",
+      "place_ms": "Atlantic Ocean.",
+      "text": "Nothing of any importance\noccurred today. The S E trades have not\nbeen steady since we ~~recieved~~ took them. and\ntoday the wind has been light and baffling.\nLat 5° 08' S\nLong 30° 02' W",
+      "lat_ms": "Lat 5° 08' S",
+      "lon_ms": "Long 30° 02' W",
+      "lat": -5.133,
+      "lon": -30.033
+    },
+    {
+      "continued": false,
+      "date_ms": "Wednes 9th",
+      "date_iso": "1860-05-09",
+      "place_ms": "Atlantic Ocean.",
+      "text": "And there was a great calm\nLat 5° 57' S\nLong 30 38 W",
+      "lat_ms": "Lat 5° 57' S",
+      "lon_ms": "Long 30 38 W",
+      "lat": -5.95,
+      "lon": -30.633
+    },
+    {
+      "continued": false,
+      "date_ms": "Thurs 10th",
+      "date_iso": "1860-05-10",
+      "place_ms": "Atlantic Ocean.",
+      "text": "Light breeze. from S E. Passed\nan English Bargue this forenoon;\nLat 6° 56' S\nLong 31° 36' W",
+      "lat_ms": "Lat 6° 56' S",
+      "lon_ms": "Long 31° 36' W",
+      "lat": -6.933,
+      "lon": -31.6
+    },
+    {
+      "continued": false,
+      "date_ms": "Fri 11th",
+      "date_iso": "1860-05-11",
+      "place_ms": "Atlantic Ocean.",
+      "text": "Light baffling winds and\ncalms; not very encouraging to the ships\ncompany, and prophetic of a long passage\nto Rio. Nothing to do but growl and\nfind fault, which the Engineers Mess of\nthis ship outdo[?] any other Mess. and might\nchallenge competition.\nLat 7° 59' S.\nLong 31° 31' W.",
+      "lat_ms": "Lat 7° 59' S.",
+      "lon_ms": "Long 31° 31' W.",
+      "lat": -7.983,
+      "lon": -31.517
+    },
+    {
+      "continued": false,
+      "date_ms": "Sat 12th",
+      "date_iso": "1860-05-12",
+      "place_ms": "Atlantic Ocean.",
+      "text": "Light winds\nLat 9° 31 S\nLong 32° 32 W",
+      "lat_ms": "Lat 9° 31 S",
+      "lon_ms": "Long 32° 32 W",
+      "lat": -9.517,
+      "lon": -32.533
+    },
+    {
+      "continued": false,
+      "date_ms": "Sund 13th",
+      "date_iso": "1860-05-13",
+      "place_ms": "Atlantic Ocean.",
+      "text": "Calms and very light winds\nwith heavy ground swell from S E.\nLat, 10° 22 S\nLong, 32° 47 W",
+      "lat_ms": "Lat, 10° 22 S",
+      "lon_ms": "Long, 32° 47 W",
+      "lat": -10.367,
+      "lon": -32.783
+    },
+    {
+      "continued": false,
+      "date_ms": "Mond 14th",
+      "date_iso": "1860-05-14",
+      "place_ms": "Atlantic Ocean.",
+      "text": "Last night and this morning\nwe had a hard rain storm with no wind\nhowever. and it was very acceptable to the\nmen who turned to _en masse_ to scrub their\nclothes and themselves too. It cleared",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "No page number at the top of this leaf. Margin 'May' beside Tues 8th. The struck word on the 8th is read as 'recieved', letters partly lost under the line. 'Bargue' as written. 'outdo' on the 11th doubtful (ouldo / outdo). A small mark sits above 'Engineers' on the 11th, not read. Mond 14th entry continues on next leaf. Longitude on the 9th has no degree sign or minute mark.",
+  "summary": "Atlantic Ocean, 8-14 May. Light baffling winds and calms in the S E trades, an English barque passed on the 10th; the engineers' mess complains of a long passage to Rio. Latitude runs from 5 08 S to 10 22 S. On the 14th a hard rain storm and the men scrub clothes."
+}

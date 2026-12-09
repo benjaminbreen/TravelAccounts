@@ -1,0 +1,48 @@
+[
+ {
+  "first": "Col",
+  "second": "Coll",
+  "correct": "Coll",
+  "verdict": "second",
+  "note": "written Coll; tx expansion kept as Col[one]l"
+ },
+ {
+  "first": "received",
+  "second": "recieved",
+  "correct": "recieved",
+  "verdict": "second"
+ },
+ {
+  "first": "way",
+  "second": "war",
+  "correct": "war",
+  "verdict": "second"
+ },
+ {
+  "first": "all",
+  "second": "ball",
+  "correct": "all",
+  "verdict": "first",
+  "note": "the stroke before all is the writer's lead-in stroke, not b"
+ },
+ {
+  "first": "",
+  "second": "Sat 9th",
+  "correct": "Sat 9th",
+  "verdict": "equivalent",
+  "note": "margin date: first has it in date_ms, second in the text"
+ },
+ {
+  "first": "dull",
+  "second": "full",
+  "correct": "dull",
+  "verdict": "first",
+  "note": "c-bowl with heavy ascender: d; the descender belongs to the line below"
+ },
+ {
+  "first": "bubbly",
+  "second": "lubberly",
+  "correct": "lubberly",
+  "verdict": "second"
+ }
+]

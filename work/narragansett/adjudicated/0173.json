@@ -1,0 +1,36 @@
+[
+  {
+    "first": "June",
+    "second": "",
+    "correct": "June",
+    "verdict": "equivalent",
+    "note": "margin month; the first reader copied it into the text, the second put it in date_ms"
+  },
+  {
+    "first": "received",
+    "second": "recieved",
+    "correct": "recieved",
+    "verdict": "second",
+    "note": "writer's spelling"
+  },
+  {
+    "first": "760",
+    "second": "460",
+    "correct": "460",
+    "verdict": "second"
+  },
+  {
+    "first": "55",
+    "second": "5 8",
+    "correct": "58",
+    "verdict": "second",
+    "note": "second figure written over in darker ink; reads 8"
+  },
+  {
+    "first": "24",
+    "second": "2 8",
+    "correct": "28",
+    "verdict": "second",
+    "note": "second figure written over in darker ink; reads 8"
+  }
+]

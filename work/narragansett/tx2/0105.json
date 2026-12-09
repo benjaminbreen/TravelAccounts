@@ -1,0 +1,33 @@
+{
+  "leaf": 105,
+  "kind": "journal",
+  "running_head": "Callao.",
+  "entries": [
+    {
+      "continued": false,
+      "place_ms": "Callao.",
+      "margin": "Oct",
+      "lat_ms": "Lat. 6° 25' S",
+      "lon_ms": "Long. 81° 25' W.",
+      "lat": -6.4167,
+      "lon": -81.4167,
+      "date_ms": "Fri 12.",
+      "date_iso": "1860-10-12",
+      "text": "A very eventful day for our\nship. for the first court martial was held\nto day. to try one of the seamen for insolence\nto the officer of the deck. a week ago. The\nlearned court adjourned without coming to any\ndecision. and will probably close the case tomorrow\nThere will be enough of them hereafter now\nthe ice is broken. and poor Jack will have to\nbridle his tongue. or his wages will sadly reduced\nat the end of his cruise. This Station seems to\nbe prolific of court martials. and our ship will\ndoubtless contribute her share to sustain the\ncharacter of the station.\nLand was _almost_ seen on the Starboard\nbeam this afternoon. and two sails on the port\nbeam. but so distant ~~that~~ that they could not be\nmade out. We were 215 miles from our port\nto day at 12 M. and most probably we shall\ntry the black diamond breeze to-morrow. and\nhurry the old boat up a little.\nLat. 6° 25' S\nLong. 81° 25' W."
+    },
+    {
+      "continued": false,
+      "place_ms": "Callao.",
+      "margin": "",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null,
+      "date_ms": "Sat 13.",
+      "date_iso": "1860-10-13",
+      "text": "Land ho! this morning. and we\nhave been running close to it all day.\nseeing the surf some of the time. We have\nhad a glorious breeze this afternoon. making\nour 8 knots and more. passed an spoke the\nAmerican schooner Page of ?an from San Francisco\nbound to Paita. A steamer passed us bast[?]\nnight and a ship also. This evening Aunt\nBetty got himself in the family way and gave\nthe order to lower the screw. and start the fires.\nin anticipation of some imaginary catastrophe to\nhappen to night. However Uncle Sam has to"
+    }
+  ],
+  "uncertain": "'~~that~~ that': the first 'that' looks overwritten or struck, second 'that' is clear; reading uncertain. 'Page' (schooner name) and the word after 'of' ('?an', possibly an abbreviated place or 'N.Y.') uncertain: written 'Page of an' as best seen; 'of an' read with doubt. 'bast[?]' probably 'last'. 'first' reads close to 'flirst'. Running head 'Callao.' Date mark 'Oct' in margin at top, with 'Fri 12.' on the first line.",
+  "summary": "At sea off the Peruvian coast; first court martial of the cruise (a seaman for insolence) on 12 Oct; land sighted, speaks the schooner Page bound for Paita, screw lowered and fires started on 13 Oct."
+}

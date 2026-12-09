@@ -1,0 +1,69 @@
+{
+ "leaf": 128,
+ "kind": "journal",
+ "running_head": "Callao.",
+ "entries": [
+  {
+   "continued": false,
+   "date_ms": "Nov. Wednes 28.",
+   "date_iso": "1860-11-28",
+   "place_ms": "Callao",
+   "margin": "",
+   "text": "Coaling ship all day. nothing of\nany importance occurred to day. worthy of note.",
+   "lat_ms": "",
+   "lon_ms": "",
+   "lat": null,
+   "lon": null
+  },
+  {
+   "continued": false,
+   "date_ms": "Thurs 29th,",
+   "date_iso": "1860-11-29",
+   "place_ms": "Callao",
+   "margin": "",
+   "text": "The mail steamer sailed for\nPanama. with our letter bag. and the best wishes\nof all. A gentleman and lady visited the ship\nthis afternoon. who are going home in her. The\nlady was a very intelligent looking woman. and is\nthe second lady who speaks English that I have\nseen since leaving the states.",
+   "lat_ms": "",
+   "lon_ms": "",
+   "lat": null,
+   "lon": null
+  },
+  {
+   "continued": false,
+   "date_ms": "Fri 30.th",
+   "date_iso": "1860-11-30",
+   "place_ms": "Callao",
+   "margin": "",
+   "text": "I was ordered aboard of the Archer\nof New Bedford this morning to get two casks\nof oil for the Engineers department. and had\na very pleasant time. The Capt was very sociable.\nand agreeable. presented me with some whales teeth\nand a jackaknife. He had a number of fancy\narticles which he had made during the long\ncruises they make.",
+   "lat_ms": "",
+   "lon_ms": "",
+   "lat": null,
+   "lon": null
+  },
+  {
+   "continued": false,
+   "date_ms": "Sat Dec 1st,",
+   "date_iso": "1860-12-01",
+   "place_ms": "Callao",
+   "margin": "",
+   "text": "We were paid off this\nmorning in the genuine yellow coin to our great\nsatisfaction. as we had some anticipations of the\nPeruvian lead. that we had seen come off in the\nboat. The men were paid off with it and a per-\ncentage allowed them.",
+   "lat_ms": "",
+   "lon_ms": "",
+   "lat": null,
+   "lon": null
+  },
+  {
+   "continued": false,
+   "date_ms": "Sund 2d,",
+   "date_iso": "1860-12-02",
+   "place_ms": "Callao",
+   "margin": "",
+   "text": "I went up to Lima last night\nbut saw nothing remarkable. The streets were full of\npeople. walking around to the various shops. Three bands\nwere stationed near the bridge and played for an hour.\n    There is a feeling of uneasiness among all classes\non account of the late attempt on the life of the\nPresident; double guards and patrols. and every other\nprecaution against an outbreak. There was to be one\ngrand bullfight to day. but I did care to remain. so\nI come down. Very refining recreation for the Sabbath.",
+   "lat_ms": "",
+   "lon_ms": "",
+   "lat": null,
+   "lon": null
+  }
+ ],
+ "uncertain": "'jackaknife' as written. 'did care to remain' copied as it appears (sense suggests a 'not'; none seen). 'Three bands' read as 'bands', first letter slightly unclear. 'Lima' and 'Archer of New Bedford' clear. Nov 30 weekday abbreviation reads Fri. Year inferred.",
+ "summary": "At Callao, Nov 28 to Dec 2 1860. Coaling; the mail steamer sails for Panama; the writer visits the whaler Archer of New Bedford for oil and is given whales' teeth and a jackknife; the crew is paid off in gold on Dec 1; on Dec 2 he goes to Lima, where there is unease after the attempt on the President."
+}

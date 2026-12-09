@@ -1,0 +1,42 @@
+{
+  "leaf": 121,
+  "kind": "journal",
+  "running_head": "Pacific Ocean",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "Nov[ember] \u2014 Sund[ay] 11th",
+      "date_iso": "1860-11-11",
+      "place_ms": "Pacific Ocean",
+      "text": "Under sailing orders. and none\nof the officers were allowed to go ashore. The\nletter bag was sent however. but no one but the\nCapt[ain]s clerk went in her. Some of the men went\naboard of the Lancaster. and the Mutinee[?]. and\nsome of the officers of the ships visited our ship.\nThe order was passed this evening. to have steam\nby 4 A M. so we are off in the morning again\nto see the fair senoritas again.\nThe gunner is in hot water again. and\nsuspended for disrespect to the 1st Luff. He is an\nignorant ass. and if he would let rum alone. might\nmake a passable officer. but he has a sailor's failings\nand if he does not turn over a new leaf. he will never\nreceive[?] his warrant,",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Mond[ay] 12.",
+      "date_iso": "1860-11-12",
+      "place_ms": "Pacific Ocean",
+      "text": "Under weigh this morning for\nPaita. Steamed with one boiler for a short\ndistance. but there was no wind to make a dreught-\nand the other one was started. The weather is terribly\nhot and oppressive. and the Engineers have now\ngot a chance to test their physical endurance of\nheat to their complete satisfaction. The engines\ndo not work well. but thump very badly! The\nlead is taken off again; but it does not appear\nto be of any advantage to them. The cards taken\nare very singular looking affairs. and not at all\ncoincident with the general theories of engineering\nLat.\nLong, Panama Bay",
+      "lat_ms": "Lat.",
+      "lon_ms": "Long, Panama Bay",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Tues[?] 13th,",
+      "date_iso": "1860-11-13",
+      "place_ms": "Pacific Ocean",
+      "text": "Steaming all day; making 55 tuns\nsmooth sea; light breeze, with fore and aft sails set\npart of the time; logging 8 knots; the same old song.\nOne of the men hooked a shark from the poop, and\ntried to drown him with the line. After he was quite",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "'Tues[?]' (13th) is a doubtful weekday. 'Mutinee[?]' and 'receive[?]' are doubtful. 'dreught-' and 'tuns' are as written. The 'Lat. / Long, Panama Bay' lines have no figures. The last sentence stops at 'After he was quite' at the foot of the leaf and continues on leaf 0122. The running head 'Pacific Ocean' is carried as place_ms. Folio not transcribed.",
+  "summary": "Panama and Panama Bay, 11 to 13 November 1860. On Sunday 11th the ship is under sailing orders and no one goes ashore; men visit the Lancaster and the Mutinee, steam is ordered for 4 A.M., and the writer says the gunner is suspended for disrespect to the 1st Luff. On Monday 12th she gets under weigh for Paita with one boiler, and the engineers suffer in the heat. On the 13th she steams all day, logging 8 knots, and a man hooks a shark from the poop."
+}

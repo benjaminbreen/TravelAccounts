@@ -1,0 +1,53 @@
+{
+  "leaf": 129,
+  "kind": "journal",
+  "running_head": "Callao.",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "Dec[ember]. Mond[ay] 3d,",
+      "date_iso": "1860-12-03",
+      "place_ms": "Callao.",
+      "text": "Another mail from home this\nmorning. with letters and papers to the officers\nand men. Some received nothing. and indulged in all\nkinds of quandries in consequence. while others of a\nmore vindictive nature. expressed their disappointment\nin words not fit for ears polite. I received one\nthat has been three months coming. probably been[?] up to\nSan Francisco on a pleasure trip. the\nother was dated Nov 8th, and had the latest news\nof the day. The steamer also brought the news of\nthe election of Abraham Lincoln for President for the\nnext four years. and the complete triumph of the\nRepublican party. The South consequently are very much\nincensed and threaten secession and disunion &c. and\nthe papers are filled with the most arrant nonsense\nand tirade in regard to matter.\nAn English sloop of war (the Clypso[?] came in yesterday\nmorning and anchored a short distance aster[?] of us.\nShe is one of their old frigates razeed to a sloop\nof war. carrying her battery on the gun deck. This\nmorning she saluted the Peruvian flag with 21 guns\nwhich was returned from the castle.",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Tues 4.",
+      "date_iso": "1860-12-04",
+      "place_ms": "Callao.",
+      "text": "Nothing to write today.",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Wedns 5th.",
+      "date_iso": "1860-12-05",
+      "place_ms": "Callao.",
+      "text": "We have been getting the ship ready\nfor sea today, as we sail for the Chinchas tomorrow\nfor a brief stay. and then return for a long stop here.\nThe English mail steamer sailed this evening for\nValparaiso. with a large number of passengers. and\namount of freight",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Thurs 6th.",
+      "date_iso": "1860-12-06",
+      "place_ms": "Callao.",
+      "text": "We got under weigh at 9 A M.\nthis morning for the Chinchas with one boiler to\ntest the experiment of the 1st Lieut who has conceived\nthe notion that one third of the fuel is saved thereby.\nThe fallacy of this was completely demonstrated\ntoday, for after the fires were dirty. the other boiler",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "'been[?]', 'Clypso[?]' and 'aster[?]' are doubtful. 'quandries' is as written. 'Wedns' and 'Thurs' keep the writer's form. The last sentence stops at 'the other boiler' at the foot of the leaf and continues on leaf 0130. Folio at the top left is faint and not transcribed.",
+  "summary": "Callao, 3 to 6 December 1860. The mail brings letters and the news of Lincoln's election; the South is angry and threatens secession. An English sloop of war, the Clypso, comes in and salutes the Peruvian flag. On the 5th the ship gets ready for sea for the Chinchas, and on the 6th she gets under weigh at 9 A M with one boiler to test the First Lieutenant's notion that a third of the fuel is saved, which the writer says is proved false."
+}

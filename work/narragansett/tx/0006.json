@@ -1,0 +1,42 @@
+{
+  "leaf": 6,
+  "kind": "journal",
+  "running_head": "",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "Mond Nov 14th 1859",
+      "date_iso": "1859-11-14",
+      "place_ms": "",
+      "text": "Started fires under the boilers at 12 oclock midnight, and worked the engines untill 9 oclock A M, when the order was given to cast off the fasts[?] and back out of the dock.\nAt 10 A M discharged the pilot and stood out to sea; wind blowing fresh from the N W. and quite cool; Engines working very smoothly.",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Tues 15th",
+      "date_iso": "1859-11-15",
+      "place_ms": "",
+      "text": "Steaming out of Boston Bay, with fresh breeze from the N W steering E S E, sea smooth. Watches set and all well\nMr S, one of our mess executed a gymnastic feat in attempting to get into his hammock, that would have made a decided hit for a Ravel, and established the reputation of any ordinary performer. As it was, however, the audience encored to the echo, voted it one of the best jokes of the season.\nLast part of the day steering S by W steaming easy, wind light from the Northerd, and a heavy ground swell running. Stopped the Engines at seven bells, to cool off hot bearings and overhaul water valves of steam cylinders.\nLat 41°. 16 N\nLong 69.",
+      "lat_ms": "Lat 41°. 16 N",
+      "lon_ms": "Long 69.",
+      "lat": 41.27,
+      "lon": -69.0
+    },
+    {
+      "continued": false,
+      "date_ms": "Wedns 16th",
+      "date_iso": "1859-11-16",
+      "place_ms": "",
+      "text": "Made all sail on the ship, a wind blowing light from the Westard, steering S by W. several sail in sight. Started the Engines at 9 P.M, and took in all sail. During the",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "Pencil page number '[1]' at top right (this is the leaf's own numbering in the 1859 volume, not a date). 'fasts[?]' (the word may be 'lasts'). The 16 Nov entry breaks off at the foot of the page ('During the') and continues on the next leaf. Longitude '69' has no minutes and no hemisphere written; west is assumed from the course and was not written on the page, so lon -69.0 is an inference. Lat 41°. 16' read as 41.27 (observed value; no dead-reckoning figure given). The 'Lat' line in the text is written as 'Lat 41°. 16 N'. Entries carry no margin place name.",
+  "summary": "The ship leaves the dock at Boston on 14 Nov 1859 after getting up steam at midnight, and drops the pilot at 10 A M. On 15 Nov she steams out of Boston Bay E S E, then S by W; a mess-mate's clumsy attempt to climb into his hammock is told as a joke, and the engines stop to cool hot bearings. Noon position Lat 41° 16' N, Long 69. On 16 Nov she makes sail, sights several sail, and starts the engines at 9 P M."
+}

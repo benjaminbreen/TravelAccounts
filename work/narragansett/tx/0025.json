@@ -1,0 +1,42 @@
+{
+  "leaf": 25,
+  "kind": "journal",
+  "running_head": "Atlantic Ocean .",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "May 17th",
+      "date_iso": "1860-05-17",
+      "place_ms": "",
+      "text": "Our Boston friend was in sight\nthis morning, on the lee bow, but could\nonly be seen from the mast-head; but the\nwind hauling to the northward, we kept\nour course . S by W. and set studding sails\nwhile Bosty kept close to the wind and\nwe soon lessened the distance between us.\nWe crossed her wake this afternoon, some two\nmiles distant, and to night she was just\nin sight on our weather beam; probably the\nlast we shall ever see of her, unless some\nchance should bring us together on our station.\nOur courses are widely different, she bound\nto the Indies, while we have a two years\ncruise in the Pacific. A hearty wish for her\nsuccess as well as our own, and a safe return to\nthe friends left behind. This evening the wind\nis nearly astern, which gives a very unpleasant\nmotion to the ship. Another sail was reported\non the weather quarter this afternoon: we also\npassed an English brig this morning (arthur hil),\n20 days from Rio bound to Falmouth England\nLat 12° 45 S\nLong 33° 45 W",
+      "lat_ms": "Lat 12° 45 S",
+      "lon_ms": "Long 33° 45 W",
+      "lat": -12.75,
+      "lon": -33.75
+    },
+    {
+      "continued": false,
+      "date_ms": "Fri[day] 18th",
+      "date_iso": "1860-05-18",
+      "place_ms": "",
+      "text": "Light baffling winds all night and\nall day, veering from N E to N W stering S S W.\nA heavy ground swell running from E. Started\nFresh water Apparatus this forenoon,\nLat 14° 16 S\nLong 33° 51 W",
+      "lat_ms": "Lat 14° 16 S",
+      "lon_ms": "Long 33° 51 W",
+      "lat": -14.27,
+      "lon": -33.85
+    },
+    {
+      "continued": false,
+      "date_ms": "Sat[urday] 19th",
+      "date_iso": "1860-05-19",
+      "place_ms": "",
+      "text": "Fine breeze tonight from E stering\nS W by S. studding sails set, making 7 and 8 knots\nwhich is very gratifying to the ships company\nafter the tedious calms, and baffling winds we\nexperienced the past few days.",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "Running head 'Atlantic Ocean .' is written with a period after it. '(arthur hil)' is written in lower case in the manuscript and is copied as seen; the brig's name is doubtful. 'Bosty' is copied as written; it is probably the name of the Boston ship in company and is not identified. 'stering' (for steering) occurs in both places. 'ships company' may have an apostrophe that is not clear. Year 1860 is inferred from the weekdays (17 to 19 May 1860 were Thursday to Saturday) and the brief's date range. Lat and long converted from degrees and minutes as written. The brig is not identified.",
+  "summary": "Atlantic Ocean, 17 to 19 May. The Boston ship, bound for the Indies, is in sight on the lee bow and the Narragansett crosses her wake; she is last seen on the weather beam that night. An English brig, 20 days from Rio for Falmouth, is passed on the 17th. Light baffling winds on 18 May, then a fine breeze on 19 May with studding sails set, making 7 and 8 knots. Positions 12 45 S, 33 45 W (17 May) and 14 16 S, 33 51 W (18 May)."
+}

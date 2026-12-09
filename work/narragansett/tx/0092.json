@@ -1,0 +1,51 @@
+{
+  "leaf": 92,
+  "kind": "journal",
+  "running_head": "Callao.",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "",
+      "date_iso": "1860-09-14",
+      "place_ms": "Callao",
+      "courses": [],
+      "winds": [],
+      "margin": "",
+      "text": "growling. A French sloop of war came\nin last evening, and saluted the American\nflag with thirteen guns before she anchored.\nThe Lancaster returned it after some delay\nbut it was not done as well as Johny\nfired his.",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Sat 15th",
+      "date_iso": "1860-09-15",
+      "place_ms": "Callao",
+      "courses": [],
+      "winds": [],
+      "margin": "",
+      "text": "Nothing of any note occured\nto day. Some Spanish ladies who were\ninvited off to the ship by the Ward\nRoom officers made us a visit to day,\nand enjoyed themselves finely. They stayed\ntheir welcome out, to the great disgust\nof of some of the officers, and especially\nPills who had to leave the ship and\ngo ashore. The boat was called away\ntwice but the fair \"senoritas\" changed their\nminds as many times, and finally concluded\nto stay to dinner, after keeping the unlucky\nshoulder straps waiting the entire afternoon.\nThe joke is the best of the season, and\namused us plebians outside of the saloon,\nto see the woeful visages of the officers\nwho were so delightfully sold, and will\nnot be likely to invite any more senoritas\nhere for the present. They were very fond\nof running up and down stairs and\nshowing their pretty ankles and white linen\nrather high up. Of course we young men\nwould look at such things, and roll\nup our eyes in pious horror.",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Sund 16th",
+      "date_iso": "1860-09-16",
+      "place_ms": "Callao",
+      "courses": [],
+      "winds": [],
+      "margin": "",
+      "text": "Visiting day all around, officers\nand men from all three[?] ships exchanged\nvisits and had a very social day. Two\nof the Ass[istan]t Eng[inee]rs of the Lancaster, Mr Cahill",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "The first entry continues from leaf 0091 ('liberal in our growling') with no day mark; its date is carried from Fri 14th, so date_ms is empty. Dates Sat 15th and Sund 16th are as written; the ISO dates are inferred from the weekday, the month of the leaf and the Fri 14th entry on leaf 0091 (14 September 1860 was a Friday). Margin shows 'Sept' with a dash at the top. 'all three[?] ships' is doubtful. 'Pills' is a nickname as written. The last entry runs to the foot of the leaf and continues on the next leaf. Overlap with the bottom half was transcribed once.",
+  "summary": "Callao, 14 to 16 September 1860. A French sloop of war salutes the American flag, and the Lancaster returns the salute less well than Johny (the French) fired his. On Saturday some Spanish ladies visit the ship at the invitation of the Ward Room officers and stay to dinner, to the annoyance of the officers. On Sunday officers and men from the three ships exchange visits; Mr Cahill, an assistant engineer of the Lancaster, is named and the second is named on the next leaf."
+}

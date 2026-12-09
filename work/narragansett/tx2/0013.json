@@ -1,0 +1,42 @@
+{
+  "leaf": 13,
+  "kind": "journal",
+  "running_head": "Atlantic Ocean.",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "Sat 14th",
+      "date_iso": "1860-04-14",
+      "place_ms": "Atlantic Ocean.",
+      "text": "the hammocks looking as though they had\nserved a campaign in a coal mine. Nothing\nmore of note transpired worthy of notice\nLat 31° 24' N\nLong 44° 00' W",
+      "lat_ms": "Lat 31° 24' N",
+      "lon_ms": "Long 44° 00' W",
+      "lat": 31.4,
+      "lon": -44.0
+    },
+    {
+      "continued": false,
+      "date_ms": "Sund 15th",
+      "date_iso": "1860-04-15",
+      "place_ms": "Atlantic Ocean.",
+      "text": "Nothing today to relieve the monotony\nof sea life. The weather has been very pleasant,\nwind nearly S steering by the wind on the starboard\ntack. Saw a sail on the lee bow. and passed\nanother steering to the westerd. This afternoon saw\na sail on the weather quarter steering N E. wind\nhas been very baffling and light this afternoon. and this\nevening had a heavy rain squall and some prospect\nof the wind hauling to the N.\nLat 31°-16' N\nLong 42° 26' W",
+      "lat_ms": "Lat 31°-16' N",
+      "lon_ms": "Long 42° 26' W",
+      "lat": 31.267,
+      "lon": -42.433
+    },
+    {
+      "continued": false,
+      "date_ms": "Mond 16th",
+      "date_iso": "1860-04-16",
+      "place_ms": "Atlantic Ocean.",
+      "text": "Steaming again today after a\nlong rest. The wind which has been baffling and\nlight hauled more to the S so the Capt con-\ncluded to try the screw a short time. and it\nwas accordingly lowered this morning about 7 oclock\nand has been going all day except two hours\ndelay to replace delivery valve on the salt water air\npump which was carried away. Our speed has not\nbeen very satisfactory; wind light ahead sea smooth\n45 turns 6 to 7 knots; this evening 60 turns 8.5 kts.\nThe Chief Engineer and the Grand Vizier came\nto loggerheads today about some monsensical regulation\nwhich the latter wished to enforce. Mr F took\nvery firm and decided ground against it to the\ngreat satisfaction of the Assts. We have seen a\nnumber of ships today. but have not passed near\nenough to speak any of them. Have seen a large\nnumber of Portugese men of war, which is considered",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "Margin 'April' at top left. The 'Sat 14th' date is repeated at the top as the entry continues from the previous leaf. 'Chief Engineer' written 'Chief Engin[eer]' with a flourish, read as Engineer. 'Mr F' possibly initial F with flourish. 'monsensical' as written, may be 'nonsensical'. 'pleasant' in Sund 15th has a flourished ending. 'Assts' read as Assistants abbreviation, left as written. Mond 16th entry continues on next leaf. Staining at top.",
+  "summary": "Atlantic Ocean, 14-16 April. Hammocks dirty with coal dust; light baffling winds; sails sighted. On the 16th the screw is lowered and the ship steams again at 6 to 8.5 knots after a delay for the air pump valve; the chief engineer and the first lieutenant quarrel over a regulation; Portuguese men of war seen."
+}

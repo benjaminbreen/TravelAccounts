@@ -1,0 +1,46 @@
+{
+  "leaf": 163,
+  "kind": "journal",
+  "running_head": "Callao.",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "",
+      "date_iso": "1861-05-11",
+      "place_ms": "Callao.",
+      "margin": "May -",
+      "text": "poor fellow. who was ordered into the boat and\nsent back. although he begged hard to remain. telling the\nCaptain that he would be brutally flogged for his\nattempt to escape. but it was of no avail. go he must.\nto the great indignation of the men. who anthemised the\nConsul and Captain in no small degree. What a contrast\nto the Calypso. when she was down here last. sent a boat\naboard and took out twelve Englishmen without as much\nas saying by your leave. Such examples are required to\nimpress these people with some ideas of justice and right.\nand a proper respect to the citizens of other nations.\nWe left with a light breeze steaming easy and by\nsunset the islands were nearly out of sight.\nThis afternoon the divisions having been exercising at\ntarget practice. and some very good shots were made by\nthe captains of the guns. The shot made the dirt fly\nwhere they struck the ground. The 11\" inch shell were load-\ned with only powder enough to blow out the fuse. when they\ncan be picked up and used again."
+      ,
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Sund 12th,",
+      "date_iso": "1861-05-12",
+      "place_ms": "Callao.",
+      "margin": "",
+      "text": "A very quiet day on board. We have\nengine room watches as the fires are banked.\nEl _cannonier_. was dispatched ashore with a party\nof men to search for the shot fired away yesterday. and\nreturned with a general assortment of pills and the\ngreater part of our own. There is a small burying place\nnear the shore where the men of war bury their officers and\nmen who decease in this place. The Carpenter has\nbeen making targets for the small arms tomorrow. the\ndifferent divisions being detailed for that exercise.",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Mond 13th,",
+      "date_iso": "1861-05-13",
+      "place_ms": "Callao.",
+      "margin": "",
+      "text": "All of the divisions ware ashore\nthis forenoon. drilling. and firing. with ball and blank\ncartridge. The marines target was riddled the most. but\nthe other divisions could not give them the credit. A\ncoalheaver made the best shot of the day. but it was",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "No page number seen. 'anthemised' read as written (possibly meant anathemised). 'contrast' is cramped. 'having' and 'drilling' each carry a small cross mark; not transcribed. 'El cannonier' underlined; 'cannonier' read letter by letter. 'pills' may be 'fills'. 'ware ashore' as written. Date carried over from leaf 160 for the opening lines (continuing the man from the guard-ship); the incident belongs to Saturday 11th.",
+  "summary": "Callao head, May 1861: the guard-ship man is sent back despite pleading; contrast with the Calypso's taking Englishmen. Target practice on the 11th; Sunday 12th the cannonier searches ashore for fired shot; Monday 13th small-arms drill ashore, marines' target riddled most."
+}

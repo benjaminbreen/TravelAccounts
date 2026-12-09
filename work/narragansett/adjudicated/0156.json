@@ -1,0 +1,36 @@
+[
+ {
+  "first": "Callao April Sund 21st",
+  "second": "",
+  "correct": "Callao April Sund 21st",
+  "verdict": "equivalent",
+  "note": "running head and date line: first reading carries them in text, second only in the fields"
+ },
+ {
+  "first": "government",
+  "second": "goverment",
+  "correct": "goverment",
+  "verdict": "second",
+  "note": "writer's spelling"
+ },
+ {
+  "first": "received",
+  "second": "recieved",
+  "correct": "recieved",
+  "verdict": "second",
+  "note": "writer's spelling"
+ },
+ {
+  "first": "",
+  "second": "success",
+  "correct": "success",
+  "verdict": "equivalent",
+  "note": "struck-out word; first has it as ~~success~~"
+ },
+ {
+  "first": "burghmasters",
+  "second": "burghomasters",
+  "correct": "burghomasters",
+  "verdict": "second"
+ }
+]

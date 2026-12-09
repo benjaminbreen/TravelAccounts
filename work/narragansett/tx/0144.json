@@ -1,0 +1,20 @@
+{
+ "leaf": 144,
+ "kind": "journal",
+ "running_head": "Callao.",
+ "entries": [
+  {
+   "continued": false,
+   "date_ms": "Feb.",
+   "date_iso": null,
+   "place_ms": "Callao.",
+   "text": "Feb. Carnival. During the first three days,\nriot runs loose, and the sexes are on the qui vive\nto throw water on any unfortunate person who gets in\nthe way. The women take their positions in the balconie[clipped]\nand verandahs. armed with cups, pails and tubs of\nwater, and some of the most vindictive have large syringes\nwith which they douse any genus homo who passes within\nrange of their artillery. The male population are\nentirely at a disadvantage in this contest, for the\nfirst day, as they have to stand on the ground\nand return the fire with eggshells filled with water,\nand large squirt guns, but the second and third\ndays, they have the privilege of storming the enemy's\nposition, and turning their weapons against them,\nand fine sport it is too. Great caution is required\nto effect a passage through the streets without\ngetting a damp suit, and in some streets it is\nwholly impossible. The projecting balconies however afford\nsome protection to the pedestrian, and by keeping a\nvigillant lookout, one can sometimes accomplish a\ngood distance in safety. If the pavement is wet\nin any place, then lookout for a shot. The\nconsumption of eggshells is enormous, for everyone\nfeels in duty bound to throw a few, and some expend\nlarge sums on them. They are saved up the entire\nyear for this occasion, and are filled with water,\nand sealed with sealing wax. They are are a very\nharmless missile, unless thrown with great force, when\nthe glass has to suffer. Another more elegant missle\nis the wax eggs, filled with cologne and perfumed\nwater, and made in various shapes, colored and ornamented\nas the fancy may dictate. These are rather too costly\nto be thrown, but are intended to be crushed on any\nparticular friend or acquaintance as a token of esteem",
+   "lat_ms": "",
+   "lon_ms": "",
+   "lat": null,
+   "lon": null
+  }
+ ],
+ "uncertain": "Foliation [139] in pencil at top right, not part of the text. Margin date gives month only (Feb.); no day or year on the page, so date_iso is null. The year is not stated; the Carnival reference alone does not fix it. 'balconie' is cut at the right edge ([clipped]). 'They are are' is as written. Upper half and lower half overlap by one line; counted once.",
+ "summary": "Callao, February: the writer describes the Carnival water-throwing. Eggshells filled with water and scented wax eggs are thrown, and the men are at a disadvantage on the first day. No ships or persons named."
+}

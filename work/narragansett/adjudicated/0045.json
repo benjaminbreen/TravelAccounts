@@ -1,0 +1,16 @@
+[
+ {
+  "first": "me",
+  "second": "one",
+  "correct": "one",
+  "verdict": "second",
+  "note": "o-n-e, two humps; same form as 'one' elsewhere."
+ },
+ {
+  "first": "12½",
+  "second": "12 1/2",
+  "correct": "12½",
+  "verdict": "equivalent",
+  "note": "Fraction notation."
+ }
+]

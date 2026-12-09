@@ -1,0 +1,31 @@
+{
+ "leaf": 171,
+ "kind": "journal",
+ "running_head": "Panama Bay.",
+ "entries": [
+  {
+   "continued": true,
+   "date_ms": "June",
+   "date_iso": null,
+   "place_ms": "",
+   "text": "armies. A host of resignations have taken place, and for a wonder many want to come back again. I recieved a letter from home with good news, and one from a friend in Boston with items and personalities in full.\nThe Engineer Corps is being augmented by 1st, 2d, and 3d Ass'ts. which will have to reduce our chances of promotion. I hope they will get but very few, and those of good abilities.\nLat 8° 02' N Long 79° 34' W",
+   "lat_ms": "Lat 8° 02' N",
+   "lon_ms": "Long 79° 34' W",
+   "lat": 8.03,
+   "lon": -79.57
+  },
+  {
+   "continued": false,
+   "date_ms": "Sat[urday] 15th",
+   "date_iso": "1861-06-15",
+   "place_ms": "",
+   "text": "Under weigh once more, and bound for Acapulco to protect the mail steamers from any privateers that may presume to attack them when coaling. It has been very hot and sultry since we arrived, the ship being more like an oven than a habitation. But little rain has fallen, and that in the daytime. I have been ashore obtaining stores for three days. and I am heartily sick of Panama. We were sworn to support the Union on Wednes[day] 12th, Capt Reitche administering the oath to our commander. and he in turn to the officers, not one hesitated to take it. The crew took it by acclamation. We mustered with our side arms during the ceremony. Secession appears to be at a discount just now. and some of the advocates on this ship have curtailed their opinions very much since 200,000 men were called out by the goverment.\nSouthern Chivalry. Bah! The Orizibo came in from San Francisco this morning with the mails and passengers for the States. She brings many papers[?] also, but I have not seen any yet.\nWe steamed over to the Saranac to ~~land~~ leave three men who are on the sick list. They will be sent home by the next steamer where the poor fellows will",
+   "lat_ms": "",
+   "lon_ms": "",
+   "lat": null,
+   "lon": null
+  }
+ ],
+ "uncertain": "The text opens with 'armies.', continuing from leaf 0170. The latitude 'Lat 8° 02' N' has a doubtful first digit (read as 8). 'Capt Reitche' is as written and differs from 'Capt Riche' on leaf 0178. 'Orizibo' (the steamer that came in from San Francisco) is as written; leaf 0176 has 'Orizaba'. 'many papers[?]' is doubtful. The Sat 15th entry runs on to the next leaf.",
+ "summary": "The ship is at Panama Bay and is under weigh for Acapulco on Saturday 15th June, to protect the mail steamers while they coal. The writer has been ashore for stores and records that the crew took an oath to support the Union on Wednesday 12th, administered by Capt Reitche. The steamer Orizibo came in from San Francisco with mails, and the ship has steamed to the Saranac to land three sick men for home."
+}

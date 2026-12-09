@@ -1,0 +1,35 @@
+[
+ {
+  "first": "Yankees",
+  "second": "Yankes",
+  "correct": "Yankes",
+  "verdict": "second"
+ },
+ {
+  "first": "bombarding",
+  "second": "bombardig",
+  "correct": "bombardig",
+  "verdict": "second",
+  "note": "No n written before the final g at the cramped line end."
+ },
+ {
+  "first": "Panama",
+  "second": "Pannama",
+  "correct": "Pannama",
+  "verdict": "second"
+ },
+ {
+  "first": "does",
+  "second": "docs",
+  "correct": "does[?]",
+  "verdict": "unreadable",
+  "note": "The writer's c and e have the same looped form; \"does\" or \"docs\"."
+ },
+ {
+  "first": "",
+  "second": "+",
+  "correct": "+",
+  "verdict": "second",
+  "note": "A cross sign in ink at the line end after \"greatest\"."
+ }
+]

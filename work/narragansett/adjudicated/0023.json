@@ -1,0 +1,35 @@
+[
+  {
+    "first": "Jack s",
+    "second": "Jacks",
+    "correct": "Jacks'",
+    "verdict": "neither",
+    "note": "apostrophe written after the s"
+  },
+  {
+    "first": "lazy",
+    "second": "dainty",
+    "correct": "dainty",
+    "verdict": "second"
+  },
+  {
+    "first": "the",
+    "second": "this",
+    "correct": "this",
+    "verdict": "second"
+  },
+  {
+    "first": "fraction",
+    "second": "fractio",
+    "correct": "fraction",
+    "verdict": "first",
+    "note": "end blotted and at the right edge, but the n is partly visible"
+  },
+  {
+    "first": "thereby",
+    "second": "therby",
+    "correct": "therby",
+    "verdict": "second",
+    "note": "writer's spelling"
+  }
+]

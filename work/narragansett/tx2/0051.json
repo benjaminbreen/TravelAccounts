@@ -1,0 +1,31 @@
+{
+ "leaf": 51,
+ "kind": "journal",
+ "running_head": "Straits of Magellan.",
+ "entries": [
+  {
+   "continued": true,
+   "date_ms": "July —",
+   "date_iso": "1860-07-13",
+   "place_ms": "Straits of Magellan.",
+   "text": "from the shore in 17 fathoms of water.\nbanked the fires and lay almost as still\nas in a land locked harbour. Every precaution\nwas taken against a gale. and all hands had\na quiet night after our rough treatment from\nold Nep.",
+   "lat_ms": "",
+   "lon_ms": "",
+   "lat": null,
+   "lon": null
+  },
+  {
+   "continued": false,
+   "date_ms": "Sat 14th,",
+   "date_iso": "1860-07-14",
+   "place_ms": "Gregory Bay",
+   "text": "Gregory Bay.\nUnderweigh at 8 o'clock this morning\nwith a strong wind right astern. and a\nstrong current against us varying from 4\nto 8 knots. The forward crank pin began\nto heat just as we entered the Narrows.\nand occasioned some delay but. we soon\ncooled it and had no more trouble with\nthe Engine during the day. and running it\nthe greater part of the time upwards of 60\nturns. In some parts of the Narrows we did\nnot seem to go ahead at all although the\nlog showed 11 and 11 1/2 knots. We set sail in\nthe forenoon. which materially assisted us.\nThe land presented the same desolate\nappearance as yesterday. covered with snow in\nmost places. without a tree or shrub to relieve\nthe dreary monotony of its view. One or two\nIndians were seen on a distant hill. by the\nPurser. who communicated his discovery to Ward\nRoom by a ludicrous attempt at a war whoop.\nThe strong current against us prevented our\nmaking a a good run. and we made only about\n[blank] miles of distance. We anchored in Gregory Bay\nthis evening at 4.30 P M and banked fires.",
+   "lat_ms": "",
+   "lon_ms": "",
+   "lat": null,
+   "lon": null
+  }
+ ],
+ "uncertain": "'Gregory Bay' is a heading written above the Sat 14th line. The number before 'miles' near the end appears to be missing (nothing visible after 'about'); marked [blank]. '8 o'clock' and 'to 8 knots' read as 8. 'relieve' runs into the right margin and the last letters are cramped. '11 1/2' is written 11/2. 'a a' is repeated as written. 'Nep.' as written.",
+ "summary": "Night of 13 July at anchor, then 14 July: under way through the Narrows with a strong current against; crank pin heats; Indians seen on a distant hill by the Purser; anchors in Gregory Bay at 4.30 P M."
+}

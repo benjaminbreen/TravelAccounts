@@ -1,0 +1,20 @@
+{
+  "leaf": 124,
+  "kind": "journal",
+  "running_head": "Paita. Peru.",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "Nov[ember] \u2014 Sund[ay] 18",
+      "date_iso": "1860-11-18",
+      "place_ms": "Paita. Peru.",
+      "text": "By an act of almost superhuman\ndaring on the part of the Capt[ain], we came to\nanchor last night close to the shore, hauled the\nfires and blowed out the boilers. The conduct of\nsome of the officials was very amusing while we\nwere coming in. A gun was fired for a pilot. which\ndid not come however. The engines were stopped and\nstarted several times to sound. and in coming in\nto the harbour, the skipper liked to had a fit,\nbut he finally got the anchor down without any\nmishap. This morning one ship, a whaler, was seen.\ntwo coal hulks, and a fleet of small craft close\nin shore. comprising all the shipping in port. A\nmore desolate, sterile barren looking place I never\nsaw before in my ~~place~~ life. The shore is a high\nbluf of clay rock and sand, crumbling down in many\nplaces. The town is built close to the beach on\na level place. formed by the bluf falling away,\nand is nearly the same color of the sand. The house\nbeing built of bamboo smeared over with mud. and\nheavily thatched; the streets narrow and filthy,\nand are nearly all alike in appearance. One or\ntwo buildings have an air of comfort about them, but\nthey belong to foreigners. The custom house is built\nof corrugated iron plates. and is quite an ornament\nto the place. There is not a particle of vegetation\nto be seen. and I was told that every thing. even the\nwater has to be brought upwards of twenty miles from\nthe interior. With all its disadvantages, it is a\nfavorite place for recruiting whalers: and they obtain\nfresh provisions at very reasonable rates. I met\nCapt[ain] Brown of the Clarice. and enjoyed myself very\nmuch conversing about Nantucket where he belongs.",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "'place' before 'life' is struck through in the manuscript. 'bluf', 'blowed' and 'liked to had a fit' are as written. The running head 'Paita. Peru.' is a centred heading, carried as place_ms. No latitude or longitude on this leaf. Folio [119] at the top right is not transcribed.",
+  "summary": "Paita, Peru, 17 and 18 November 1860. The ship anchors close to the shore after a difficult approach in the dark. On Sunday 18th the writer describes the town as desolate, built of bamboo and mud under a clay bluff, with a corrugated iron custom house, and water brought from twenty miles inland. Whalers recruit there. He meets Capt Brown of the Clarice, a Nantucket man."
+}

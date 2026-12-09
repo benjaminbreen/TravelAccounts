@@ -1,0 +1,43 @@
+[
+ {
+  "first": "scarcely",
+  "second": "hardly",
+  "correct": "hardly",
+  "verdict": "second"
+ },
+ {
+  "first": "port side",
+  "second": "sport said",
+  "correct": "port waist",
+  "verdict": "neither",
+  "note": "'the port waist boat'; the p has the writer's usual lead-in stroke; second word w-a-i-s-t with dotted i."
+ },
+ {
+  "first": "water",
+  "second": "watches",
+  "correct": "watches",
+  "verdict": "second",
+  "note": "'the fireroom watches very close and hot'."
+ },
+ {
+  "first": "Northard",
+  "second": "Northerd",
+  "correct": "Northerd",
+  "verdict": "second",
+  "note": "Writer's spelling."
+ },
+ {
+  "first": "",
+  "second": "April 4th",
+  "correct": "April 4th",
+  "verdict": "equivalent",
+  "note": "Margin date: first reading has it in date_ms, second in the text."
+ },
+ {
+  "first": "",
+  "second": "6th",
+  "correct": "6th",
+  "verdict": "equivalent",
+  "note": "Margin date: first reading has it in date_ms, second in the text."
+ }
+]

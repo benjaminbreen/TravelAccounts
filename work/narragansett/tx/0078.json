@@ -1,0 +1,31 @@
+{
+  "leaf": 78,
+  "kind": "journal",
+  "running_head": "Callao.",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "",
+      "date_iso": "1860-09-01",
+      "place_ms": "",
+      "text": "the observers who viewed the elevation of\nthis impatant appendage with the liveliest\ninterest; however Monday will finish it-\nI trust. and then I shall have my time\nall to myself. The officers returned\nthis forenoon highly pleased with their\nvisit and the scenes which they saw there.",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Mond 3d",
+      "date_iso": "1860-09-03",
+      "place_ms": "",
+      "text": "Every one has been on the\ntiptoe of expectation. today looking\nfor the Lancaster which left Panama\nthe same time the English Mail\nSteamer sailed. She came in yesterday\nwith the mails and late papers of\nthe middle of Aug. I went aboard with\nthe 2d Lieut[enant] to open the Fredonia's\nletter bag which was supposed to have\nsome letters inclosed, directed to this\nship. but nothing was found. The\nPurser of the steamer (Bogota) was very\ngentlemanly in his deportment and very\nobliging in producing the letter bag, and\nshowing us around the ship and many\nother little affairs. Her cabin is fitted\nup most magnificently, and reflects\nmuch taste on the designer. The panel\nwork is finished with rosewood and birds\neye maple, and very rich gems of oriental\npainting interspersed. She has four cylinders\na high pressure exhausting into a low pressure\nand Morgans feathering floats in the wheels.\nShe is built of iron like the majority\nof English steamers, and is considered a\nfine model by their architects, although",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "Running head 'Callao.'; the margin 'Sept.' at the top is the month for the page. The top entry has no date and carries on from the Sat Sept 1st entry on leaf 0077 ('alarm of'), so it is marked continued. date_iso for it is 1 September. 'Mond 3d' is as written; 3 September 1860 was a Monday, so date_iso agrees with the weekday. Both the Fredonia (letter bag) and the Bogota (steamer) are named; how they relate is not clear. 'impatant' and 'tiptoe' are copied as written. 'Morgans' has no apostrophe on the page. The Mond 3d entry ends at the foot of the page with 'although' and continues on the next leaf (0079). The page number [73] in pencil at top right is not transcribed.",
+  "summary": "Callao, 1 to 3 September 1860. Observers have viewed the elevation of an important appendage (not named on this page) and the officers came back from the visit pleased. The writer is waiting for the Lancaster, which left Panama with the English mail steamer. On 3 September he goes aboard with the second lieutenant to open the Fredonia's letter bag, which holds nothing for the ship, and the purser of the steamer Bogota shows them her cabin, engines and iron hull."
+}

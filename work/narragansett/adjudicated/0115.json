@@ -1,0 +1,72 @@
+[
+  {
+    "first": "Coaling",
+    "second": "Nov 1 st Thurs Coalg",
+    "correct": "Coalig",
+    "verdict": "neither",
+    "note": "the writer's short -ing (ig, no n), as in nothig and attemptig on this leaf; margin date is in first's date_ms"
+  },
+  {
+    "first": "nothing",
+    "second": "nothg",
+    "correct": "nothig",
+    "verdict": "neither",
+    "note": "writer's short -ing"
+  },
+  {
+    "first": "Multine",
+    "second": "Mutinee",
+    "correct": "Mutinee",
+    "verdict": "second",
+    "note": "ship name"
+  },
+  {
+    "first": "canvas",
+    "second": "canvass Fri 2 d",
+    "correct": "canvass",
+    "verdict": "second",
+    "note": "Fri 2d is the margin date, in first's date_ms"
+  },
+  {
+    "first": "squalls",
+    "second": "roste",
+    "correct": "rodste[?]",
+    "verdict": "unreadable",
+    "note": "letters look like r-o-d-s-t-e; neither squalls nor roste"
+  },
+  {
+    "first": "",
+    "second": "Sat 3 d",
+    "correct": "Sat 3d",
+    "verdict": "equivalent",
+    "note": "margin date; first reading has it in date_ms"
+  },
+  {
+    "first": "Fanny",
+    "second": "Fany",
+    "correct": "Fany",
+    "verdict": "second",
+    "note": "name"
+  },
+  {
+    "first": "attempting",
+    "second": "attemptg",
+    "correct": "attemptig",
+    "verdict": "neither",
+    "note": "writer's short -ing"
+  },
+  {
+    "first": "operations",
+    "second": "operat",
+    "correct": "operat[clipped]",
+    "verdict": "unreadable",
+    "note": "line end tight at the binding; letters after operat not in the image"
+  },
+  {
+    "first": "usual",
+    "second": "insual",
+    "correct": "usual",
+    "verdict": "first",
+    "note": "lead-in stroke on u"
+  }
+]

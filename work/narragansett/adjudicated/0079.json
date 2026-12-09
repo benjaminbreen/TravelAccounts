@@ -1,0 +1,37 @@
+[
+ {
+  "first": "minutes",
+  "second": "minut",
+  "correct": "minute[s][clipped]",
+  "verdict": "unreadable",
+  "note": "ending lost at right edge"
+ },
+ {
+  "first": "any",
+  "second": "an",
+  "correct": "an",
+  "verdict": "second",
+  "note": ""
+ },
+ {
+  "first": "this",
+  "second": "their",
+  "correct": "their",
+  "verdict": "second",
+  "note": ""
+ },
+ {
+  "first": "expire",
+  "second": "excite",
+  "correct": "excite",
+  "verdict": "second",
+  "note": "c written like e"
+ },
+ {
+  "first": "afternoon",
+  "second": "afterno",
+  "correct": "afterno[on][clipped]",
+  "verdict": "unreadable",
+  "note": "ending lost at right edge"
+ }
+]

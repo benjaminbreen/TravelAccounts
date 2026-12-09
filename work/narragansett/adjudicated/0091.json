@@ -1,0 +1,23 @@
+[
+ {
+  "first": "",
+  "second": "long",
+  "correct": "~~long~~",
+  "verdict": "first",
+  "note": "'long' is struck through; the first reading has it as struck text"
+ },
+ {
+  "first": "bronze",
+  "second": "bronz",
+  "correct": "bronz",
+  "verdict": "second",
+  "note": ""
+ },
+ {
+  "first": "bought",
+  "second": "brought",
+  "correct": "bought",
+  "verdict": "first",
+  "note": "no r; written 'bought' with a loose u"
+ }
+]

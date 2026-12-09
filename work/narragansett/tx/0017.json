@@ -1,0 +1,42 @@
+{
+  "leaf": 17,
+  "kind": "journal",
+  "running_head": "Atlantic Ocean",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "Sat[urday] 28th",
+      "date_iso": "1860-04-28",
+      "place_ms": "",
+      "text": "Nothing worthy of note occurred\nto day. The wind continued fresh from\nthe E the most of the night. when it\nmoderated to a light breeze. This afternoon\nit hauled more to the N. set fore topmast\nand top gallants studding sails. Weather very\nfine an[d][?] quite warm.\nLat 12° 37' N\nLong 29° 15' W",
+      "lat_ms": "Lat 12° 37' N",
+      "lon_ms": "Long 29° 15' W",
+      "lat": 12.6167,
+      "lon": -29.25
+    },
+    {
+      "continued": false,
+      "date_ms": "Sund[ay] 29th",
+      "date_iso": "1860-04-29",
+      "place_ms": "",
+      "text": "All hands mustered in White\npants today for the first time since we sailed.\nA large white bird with red bill and two\nlong feathers extending from his tail flew\naround the ship several hours; It is known\nas the Boatswain among seamen, flying\nfish and flying squid are very abundant\nin these latitudes. We have had a fine\nbreeze with smooth sea and have made a\nvery good day's run.\nLat 10° 29' N\nLong 27° 50' W",
+      "lat_ms": "Lat 10° 29' N",
+      "lon_ms": "Long 27° 50' W",
+      "lat": 10.4833,
+      "lon": -27.8333
+    },
+    {
+      "continued": false,
+      "date_ms": "Mond[ay] 30th",
+      "date_iso": "1860-04-30",
+      "place_ms": "",
+      "text": "The Pivot gun crew were\nexercised at their quaters, and one round\nof shell fired. The discharge was not\nso loud as I expected; but the shell\nmade a thrilling noise tearing through\nthe air and exploded about one mile\nfrom the ship, with a dull heavy report\nand scattered the fragments in every direction.\nOne cannot be too safe from such customers.\nThe gunner stated that one round cost\ngoverment about $14,00 just an able seaman\nwages; a very substantial argument for peace\nreformers to use against the barbarous trade",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "'an[d][?]' (28th) is doubtful. 'quaters' and 'goverment' and '$14,00' are as written. The 30th entry ends at the foot of the leaf mid-sentence at 'trade' and continues on leaf 0018. The 29th's Lat/Long line is at the top of the bottom half and is transcribed once. No page number is visible.",
+  "summary": "At sea in the Atlantic, 28 to 30 April 1860, at about 10 to 13 degrees N, 27 to 29 degrees W. Light winds and fair weather; the ship sets topmast and topgallant studding sails. All hands muster in white trousers on Sunday. The pivot gun crew fire one shell in exercise; the gunner gives its cost equal to an able seaman's wages, and the writer says peace reformers could use the cost against the trade."
+}

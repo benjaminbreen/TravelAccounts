@@ -1,0 +1,40 @@
+[
+ {
+  "first": "education",
+  "second": "eddication",
+  "correct": "eddication",
+  "verdict": "second"
+ },
+ {
+  "first": "penance",
+  "second": "pennance",
+  "correct": "pennance",
+  "verdict": "second"
+ },
+ {
+  "first": "Botany",
+  "second": "Bolany",
+  "correct": "Botany",
+  "verdict": "first",
+  "note": "Uncrossed t, as often in this hand."
+ },
+ {
+  "first": "joke",
+  "second": "brisk",
+  "correct": "brick",
+  "verdict": "neither",
+  "note": "Letters b-r-i-c-k; the fourth letter is the writer's looped c, not his s. Kept with [?] in tx."
+ },
+ {
+  "first": "blunting",
+  "second": "bunting",
+  "correct": "bunting",
+  "verdict": "second"
+ },
+ {
+  "first": "Mutine",
+  "second": "Mutinee",
+  "correct": "Mutinee",
+  "verdict": "second"
+ }
+]

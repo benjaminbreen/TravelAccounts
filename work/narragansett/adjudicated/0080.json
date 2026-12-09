@@ -1,0 +1,37 @@
+[
+ {
+  "first": "ashes",
+  "second": "arches",
+  "correct": "arches",
+  "verdict": "second",
+  "note": ""
+ },
+ {
+  "first": "anon",
+  "second": "among",
+  "correct": "amon",
+  "verdict": "neither",
+  "note": "no g; writer's form"
+ },
+ {
+  "first": "struggle",
+  "second": "struggl",
+  "correct": "struggl[e][clipped]",
+  "verdict": "unreadable",
+  "note": "ending lost at right edge"
+ },
+ {
+  "first": "bottle",
+  "second": "better",
+  "correct": "bo[?]",
+  "verdict": "unreadable",
+  "note": "reads b-o-o-t-?-e-r/s under a long t-bar; neither reading fits the letters"
+ },
+ {
+  "first": "disappointment",
+  "second": "disappointmen",
+  "correct": "disappointmen[t][clipped]",
+  "verdict": "unreadable",
+  "note": "ending lost at right edge"
+ }
+]

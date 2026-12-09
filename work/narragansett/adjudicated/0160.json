@@ -1,0 +1,29 @@
+[
+ {
+  "first": "",
+  "second": "I",
+  "correct": "I",
+  "verdict": "second",
+  "note": "'I' written over a struck-out word (probably 'we')"
+ },
+ {
+  "first": "government",
+  "second": "goverment",
+  "correct": "goverment",
+  "verdict": "second",
+  "note": "writer's spelling"
+ },
+ {
+  "first": "first barge",
+  "second": "fine large",
+  "correct": "fine large",
+  "verdict": "second"
+ },
+ {
+  "first": "to",
+  "second": "",
+  "correct": "",
+  "verdict": "second",
+  "note": "no 'to' in the manuscript"
+ }
+]

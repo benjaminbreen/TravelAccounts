@@ -1,0 +1,44 @@
+[
+  {
+    "first": "windard",
+    "second": "windward",
+    "correct": "windard",
+    "verdict": "first",
+    "note": "writer's spelling"
+  },
+  {
+    "first": "Rogers",
+    "second": "Sogers",
+    "correct": "Sogers",
+    "verdict": "second",
+    "note": "sailors' word for soldiers"
+  },
+  {
+    "first": "1/2",
+    "second": "½",
+    "correct": "½",
+    "verdict": "equivalent",
+    "note": "notation of the fraction only"
+  },
+  {
+    "first": "and",
+    "second": "with",
+    "correct": "~~with~~",
+    "verdict": "second",
+    "note": "'with' is written and struck through"
+  },
+  {
+    "first": "windard",
+    "second": "windward",
+    "correct": "windard",
+    "verdict": "first",
+    "note": "writer's spelling"
+  },
+  {
+    "first": "09",
+    "second": "04",
+    "correct": "04",
+    "verdict": "second",
+    "note": "open-topped 4 with descender; the writer's 9 has a closed bowl, as in Long 32° 09' below"
+  }
+]

@@ -1,0 +1,23 @@
+[
+ {
+  "first": "gruil",
+  "second": "quiet",
+  "correct": "quiet",
+  "verdict": "second",
+  "note": "q formed like his g; final t with detached cross-stroke"
+ },
+ {
+  "first": "1",
+  "second": "O",
+  "correct": "O",
+  "verdict": "second",
+  "note": "an oval O preceded by a comma; a blank space follows 'Mr' on the next line"
+ },
+ {
+  "first": "Castilla",
+  "second": "Castillia",
+  "correct": "Castillia",
+  "verdict": "second",
+  "note": "writer's spelling of Castilla"
+ }
+]

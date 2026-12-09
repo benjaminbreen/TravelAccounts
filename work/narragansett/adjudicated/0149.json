@@ -1,0 +1,37 @@
+[
+ {
+  "first": "$3",
+  "second": "$5",
+  "correct": "$5",
+  "verdict": "second",
+  "note": "the digit has a separate flag stroke above, like the 5 in '15 days' on leaf 0146"
+ },
+ {
+  "first": "Guayaquil",
+  "second": "Guayaguil",
+  "correct": "Guayaquil",
+  "verdict": "first",
+  "note": "q and g both carry a looped descender in this hand (cf. 'quite', 'quiet')"
+ },
+ {
+  "first": "steamers",
+  "second": "ste mers",
+  "correct": "ste-mers",
+  "verdict": "neither",
+  "note": "written 'ste-' at line end and 'mers' on the next line; no a"
+ },
+ {
+  "first": "receive",
+  "second": "recieve",
+  "correct": "receive",
+  "verdict": "first",
+  "note": "i-dot just before the v"
+ },
+ {
+  "first": "Guayaquil",
+  "second": "Guayaguil",
+  "correct": "Guayaquil",
+  "verdict": "first",
+  "note": "as above"
+ }
+]

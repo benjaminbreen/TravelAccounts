@@ -1,0 +1,53 @@
+{
+  "leaf": 9,
+  "kind": "journal",
+  "running_head": "Atlantic Ocean",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "",
+      "date_iso": null,
+      "place_ms": "",
+      "text": "disappointed the expectations of every one",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "April 1st",
+      "date_iso": "1860-04-01",
+      "place_ms": "",
+      "text": "Since the last entry in this Journal over three months have elapsed. The ship having been detained at the Navy Yard Gosport, awaiting a new screw and some addition to her keel in order to increase her speed.\nWe left the Navy Yard Sat April a few minutes past 1 P M and anchored the same night in Hampton Roads. remained untill morning when we proceeded to cruise off and on the mouth of Chesapeake Bay to test the steaming powers of the ship. The speed attained although very fair hardly came up to the expectations of the officers; anchored the same night in Lynnhaven Bay experienced a heavy gale of wind. That night and remained at the anchorage Monday; put to sea Tues morn and have made a fine run thus far. We have had one heavy gale of wind, lost the port waist boat which was taken off from the davits[?] by a heavy sea. The hatches were battened down fore and aft, which made the fireroom watches very close and hot. The ship is very wet and uncomfortable, and rolls fearfully. We are in good weather today, screw tried up, sailing under all sail wind light from the Northerd, steering E by S.\nLat 34° 26 N\nLong 61° 45 W",
+      "lat_ms": "Lat 34° 26 N",
+      "lon_ms": "Long 61° 45 W",
+      "lat": 34.43,
+      "lon": -61.75
+    },
+    {
+      "continued": false,
+      "date_ms": "April 4th",
+      "date_iso": "1860-04-04",
+      "place_ms": "",
+      "text": "Lat 36° 36' N\nLong 72° 49 W",
+      "lat_ms": "Lat 36° 36' N",
+      "lon_ms": "Long 72° 49 W",
+      "lat": 36.6,
+      "lon": -72.82
+    },
+    {
+      "continued": false,
+      "date_ms": "6th",
+      "date_iso": "1860-04-06",
+      "place_ms": "",
+      "text": "Lat 34° 59' N\nLong 70° 55' W",
+      "lat_ms": "Lat 34° 59' N",
+      "lon_ms": "Long 70° 55' W",
+      "lat": 34.98,
+      "lon": -70.92
+    }
+  ],
+  "uncertain": "The first line continues the sentence 'Our speed has been very low and has' from leaf 0008. 'Sat April' has no day number written. Entry dated 1 April 1860 by the 'three months' since the last entry (25 Dec 1859). 'davits' [?] (the word is a little unclear, possibly 'devils' or 'davits'). Several entries carry the lat/long only; the '6th' is written with a ditto mark for the month. Lat/long are read as written: 34° 26 N, 36° 36' N, 34° 59' N. Longitudes given as W and converted to negative. The 'Lat'/'Long' lines have the degree sign and minute mark as written.",
+  "summary": "Continues the 25 Dec 1859 entry on the trial trip. From 1 April 1860 the Narragansett has been at the Navy Yard, Gosport, for a new screw and an addition to her keel to improve speed. She left the yard on Sat, anchored in Hampton Roads, and tested her steaming off Chesapeake Bay, then anchored in Lynnhaven Bay, where a heavy gale struck and a boat was lost off the davits. She put to sea on Tuesday and sailed under all sail with light wind from the north. Positions: 1 April Lat 34° 26 N, Long 61° 45 W; 4 April Lat 36° 36 N, Long 72° 49 W; 6 April Lat 34° 59 N, Long 70° 55 W."
+}

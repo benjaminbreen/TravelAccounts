@@ -1,0 +1,31 @@
+{
+ "leaf": 152,
+ "kind": "journal",
+ "running_head": "Callao",
+ "entries": [
+  {
+   "continued": true,
+   "date_ms": "March",
+   "date_iso": null,
+   "place_ms": "Callao",
+   "text": "March — and a figure representing the deity is always\ncarried around during the feast days. At \"the head of the\nprocession were a number of young men dressed in white\nrobes, with a large lantern surmounted with a cross in one\nhand; then a party of persons who might be invited guests\nin our country, with some priests, one of whom kept up an\ninfernal chanting, next a long file of people on each side\nof the street, males one side, and the females on the other,\nwith a lighted taper in one hand, then the figure of\nthe saint on a rich shrine, borne on the shoulders of a\nnumber of men, preceded by a company of _virgins_ burning\nincense in silver vessels. The _virgins_ were of every shade from\nwhite to ebony, and an evil spirit suggested to me that\n~~they~~ the different shades might possibly represent the\ndifferent degrees of virginity in the party. The usual\nmilitary guard with a band closed the rear. The scene\nwas very impressive and striking as the procession wound\nslowly through the streets, the band playing a solemn piece\nof music.\n\"The mail arrived the past week, but it brought\nme nothing. I presume, it will do better next time.\nOur troubles are in a fair way of adjustment at home\nand I hope the country will soon be quiet once more.",
+   "lat_ms": "",
+   "lon_ms": "",
+   "lat": null,
+   "lon": null
+  },
+  {
+   "continued": false,
+   "date_ms": "Sund 31st",
+   "date_iso": "1861-03-31",
+   "place_ms": "Callao",
+   "text": "\"The past week is Holy Week in\nthe Catholic Calender, and it has been a continual\nholiday ashore among the church people. I went up\nto Lima on Thurs[day]. and remained one night, to see\nthe ceremonies of Holy Week, as it was observed in the\nchurches. The interest manifested by the people, was far\ngreater than on any other occasion which I have ever seen.\nThe streets and churches were crowded with people dressed\nin their piefest[?] attire, and presenting a most beautiful\nscene, as they passed through the different churches, which\nwere magnificently illuminated and dressed with flowers\nin honor of the occasion. Every body was out, old and young,",
+   "lat_ms": "",
+   "lon_ms": "",
+   "lat": null,
+   "lon": null
+  }
+ ],
+ "uncertain": "The first entry continues the sentence 'in honor of some saint-' from leaf 0151, so continued is true; no day is written on this leaf, so date_iso is null. Foliation [147] at top right, not text. 'piefest[?]' is doubtful. 'Calender' is written as read. 'virgins' is underlined in the manuscript and marked _virgins_. 31 March 1861 is a Sunday. The entry ends with 'Every body was out, old and young,' and continues on the next leaf. Halves overlap by one line; counted once.",
+ "summary": "Callao, March: a Holy Week procession in Lima and the saint's figure carried through the streets, with the writer's remark on the virgins, and news that the mail brought him nothing. On 31 March he goes up to Lima for the Holy Week services and describes the crowds in the churches. No ships named."
+}

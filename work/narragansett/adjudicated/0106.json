@@ -1,0 +1,37 @@
+[
+ {
+  "first": "14",
+  "second": "4",
+  "correct": "4",
+  "verdict": "second",
+  "note": "Lat 4° 30' S; the stroke before the 4 is a lead-in, not a 1."
+ },
+ {
+  "first": "",
+  "second": "Guayaquill Ecuador",
+  "correct": "Guayaquill. Ecaudor",
+  "verdict": "equivalent",
+  "note": "Heading line after the date; the first reading put it in place_ms. See the next record for the spelling."
+ },
+ {
+  "first": "Ecuador",
+  "second": "Ecuador",
+  "correct": "Ecaudor",
+  "verdict": "neither",
+  "note": "Both readings normalise the spelling; the page has \"Ecaudor\"."
+ },
+ {
+  "first": "bungaling",
+  "second": "bengaling",
+  "correct": "bungaling[?]",
+  "verdict": "unreadable",
+  "note": "The vowel after b is a single cramped stroke; u or e."
+ },
+ {
+  "first": "unseamanlike",
+  "second": "unseam en like",
+  "correct": "unseamenlike",
+  "verdict": "second",
+  "note": "\"en\" is written above the line over the m."
+ }
+]

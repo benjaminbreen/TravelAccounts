@@ -1,0 +1,43 @@
+[
+  {
+    "first": "",
+    "second": "Mond 15",
+    "correct": "Mond 15",
+    "verdict": "equivalent",
+    "note": "margin date; first reading has it in date_ms"
+  },
+  {
+    "first": "success",
+    "second": "sucess",
+    "correct": "success",
+    "verdict": "first",
+    "note": "seven letters: s-u-c-c-e-s-s"
+  },
+  {
+    "first": "principal",
+    "second": "principa",
+    "correct": "principal",
+    "verdict": "first",
+    "note": "final a-l squeezed at line end but present"
+  },
+  {
+    "first": "further",
+    "second": "farther",
+    "correct": "farther",
+    "verdict": "second"
+  },
+  {
+    "first": "",
+    "second": "Tues 16",
+    "correct": "Tues 16",
+    "verdict": "equivalent",
+    "note": "margin date; first reading has it in date_ms"
+  },
+  {
+    "first": "work",
+    "second": "worok",
+    "correct": "worok",
+    "verdict": "second",
+    "note": "writer's spelling"
+  }
+]

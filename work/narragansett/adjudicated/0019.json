@@ -1,0 +1,58 @@
+[
+  {
+    "first": "",
+    "second": "Con",
+    "correct": "Con",
+    "verdict": "second",
+    "note": "'Con' (continued) after the date in the margin; recorded in date_ms"
+  },
+  {
+    "first": "McGregor",
+    "second": "Mc Gregor",
+    "correct": "Mc Gregor",
+    "verdict": "second",
+    "note": "written as two words"
+  },
+  {
+    "first": "hold",
+    "second": "",
+    "correct": "~~hold~~",
+    "verdict": "equivalent",
+    "note": "'hold' is struck through; first reading kept it, second left it out"
+  },
+  {
+    "first": "made",
+    "second": "mad",
+    "correct": "mad",
+    "verdict": "second",
+    "note": "writer's spelling"
+  },
+  {
+    "first": "30",
+    "second": "50",
+    "correct": "50",
+    "verdict": "second",
+    "note": "same 5 as in 25°"
+  },
+  {
+    "first": "5 1/2",
+    "second": "5½",
+    "correct": "5½",
+    "verdict": "equivalent",
+    "note": "notation of the fraction only"
+  },
+  {
+    "first": "afternoons",
+    "second": "afternoon",
+    "correct": "afternoons",
+    "verdict": "first",
+    "note": "final s before the stop"
+  },
+  {
+    "first": "agreable",
+    "second": "agreeable",
+    "correct": "agreable",
+    "verdict": "first",
+    "note": "one e between r and a; writer's spelling"
+  }
+]

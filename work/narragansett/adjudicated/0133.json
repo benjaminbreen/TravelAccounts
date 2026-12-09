@@ -1,0 +1,63 @@
+[
+ {
+  "first": "",
+  "second": "Dec Wednes 12th",
+  "correct": "Dec, Wednes 12th",
+  "verdict": "equivalent",
+  "note": "margin date: first has it in date_ms, second in the text"
+ },
+ {
+  "first": "in from",
+  "second": "",
+  "correct": "~~in from~~",
+  "verdict": "neither",
+  "note": "struck through at the end of the first line"
+ },
+ {
+  "first": "",
+  "second": "Mond 17th",
+  "correct": "Mond 17th",
+  "verdict": "equivalent",
+  "note": "margin date: first has it in date_ms, second in the text"
+ },
+ {
+  "first": "fast",
+  "second": "",
+  "correct": "past[?]",
+  "verdict": "neither",
+  "note": "first letter heavily overwritten; the long stroke matches the writer's p"
+ },
+ {
+  "first": "",
+  "second": "Sund 23d",
+  "correct": "Sund 23d",
+  "verdict": "equivalent",
+  "note": "margin date: first has it in date_ms, second in the text"
+ },
+ {
+  "first": "",
+  "second": "ve",
+  "correct": "I",
+  "verdict": "first",
+  "note": "I written over another word"
+ },
+ {
+  "first": "Arizona",
+  "second": "Arizonia",
+  "correct": "Arizonia",
+  "verdict": "second"
+ },
+ {
+  "first": "Chilian",
+  "second": "Thisbee",
+  "correct": "Thisbee",
+  "verdict": "second",
+  "note": "French sloop of war"
+ },
+ {
+  "first": "Naney",
+  "second": "Nancy",
+  "correct": "Nancy",
+  "verdict": "second"
+ }
+]

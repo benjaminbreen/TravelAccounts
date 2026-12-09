@@ -1,0 +1,42 @@
+{
+ "leaf": 163,
+ "kind": "journal",
+ "running_head": "Callao",
+ "entries": [
+  {
+   "continued": true,
+   "date_ms": "May —",
+   "date_iso": null,
+   "place_ms": "",
+   "text": "poor fellow. who was ordered into the boat and\nsent back, although he begged hard to remain, telling the\nCaptain that he would be brutally flogged for his\nattempt to escape, but it was of no avail, go he must,\nto the great indignation of the men, who anthemised[?] the\nConsul and Captain in no small degree. What a contrast\nto the Calypso; when she was down here last, sent a boat\naboard and took out twelve Englishmen without as much\nas saying by your leave. Such examples are required to\nimpress these people with some ideas of justice and right,\nand a proper respect to the citizens of other nations.\n\nWe left with a light breeze steaming easy and by\nsunset, the islands were nearly out of sight.\n\nThis afternoon the divisions having been exercising at\ntarget practice, and some very good shots were made by\nthe captains of the guns. The shot made the dirt fly\nwhere they struck the ground. The 11\" inch shell were load-\ned with only powder enough to blow out the fuse. when they\ncan be picked up and used again.",
+   "lat_ms": "",
+   "lon_ms": "",
+   "lat": null,
+   "lon": null
+  },
+  {
+   "continued": false,
+   "date_ms": "Sund[ay] 12th,",
+   "date_iso": "1861-05-12",
+   "place_ms": "",
+   "text": "A very quiet day on board. We have\nengine room watches as the fires are banked.\n\n_El cannonier_ was dispatched ashore with a party\nof men to search for the shot fired away yesterday, and\nreturned with a general assortment of pills and the\ngreater part of our own. There is a small burying place\nnear the shore where the men of war bury their officers and\nmen who decease in this place. The Carpenter has\nbeen making targets for the small arms to morrow, the\ndifferent divisions being detailed for that exercise.",
+   "lat_ms": "",
+   "lon_ms": "",
+   "lat": null,
+   "lon": null
+  },
+  {
+   "continued": false,
+   "date_ms": "Mond[ay] 13th,",
+   "date_iso": "1861-05-13",
+   "place_ms": "",
+   "text": "All of the divisions ware ashore\nthis forenoon, drilling and firing, with ball and blank\ncartridge. The marines target was riddled the most, but\nthe other divisions could not give them the credit. A\ncoal heaver made the best shot of the day, but it was",
+   "lat_ms": "",
+   "lon_ms": "",
+   "lat": null,
+   "lon": null
+  }
+ ],
+ "uncertain": "The top line continues the sentence that ends leaf 0162 ('tidings for the'); the entry is marked continued. The margin month 'May —' has no day, so date_iso is null. 'anthemised[?]' is doubtful (may be 'anathemised'). The word 'having' in the 'divisions having been exercising' line has a strike-like mark above it; it is read here as plain and should be checked against the image. '11\" inch' is as written. 'El cannonier' is underlined, and a nickname is likely. The last line of the 13 May entry ('but it was') continues to the next leaf.",
+ "summary": "May 1861. A man from the guard ship swam to the writer's ship and asked to stay aboard, but he was sent back to the boat in spite of begging. The men were angry with the Captain and Consul for this. The writer contrasts it with the Calypso, which once sent a boat aboard and took out twelve Englishmen without asking. The ship left the islands at sunset. Gunnery practice was held the afternoon before Sunday 12 May; the gunner's party then went ashore and brought back a mixed store of pills and most of the ship's own shot. On Monday 13 May the divisions drilled and fired ball and blank cartridge. The marines' target was hit most, and a coal heaver made the best single shot."
+}

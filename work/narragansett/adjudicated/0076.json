@@ -1,0 +1,30 @@
+[
+ {
+  "first": "received",
+  "second": "recieved",
+  "correct": "received",
+  "verdict": "first",
+  "note": "dot falls over the minim after the second e"
+ },
+ {
+  "first": "qualities",
+  "second": "qualit",
+  "correct": "qualiti[es][clipped]",
+  "verdict": "unreadable",
+  "note": "ending lost at right edge"
+ },
+ {
+  "first": "Mitchell",
+  "second": "Mitche",
+  "correct": "Mitche[ll][clipped]",
+  "verdict": "unreadable",
+  "note": "ending lost at right edge"
+ },
+ {
+  "first": "firmness",
+  "second": "firmnes",
+  "correct": "firmnes[s][clipped]",
+  "verdict": "unreadable",
+  "note": "final letter lost at right edge"
+ }
+]

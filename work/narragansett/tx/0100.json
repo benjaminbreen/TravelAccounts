@@ -1,0 +1,31 @@
+{
+  "leaf": 100,
+  "kind": "journal",
+  "running_head": "Callao.",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "Oct",
+      "date_iso": "1860-10-04",
+      "place_ms": "",
+      "text": "to renew the acquaintance while here.\nWe shall probably have a chance to become\nbetter acquainted if we meet in Pannama.",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Fri 5th[?]",
+      "date_iso": "1860-10-05",
+      "place_ms": "",
+      "text": "Nothing but the same monotony\nof man of war life to day. The French\nman of war alluded to yesterday was the\nsloop of war Bayonaise. and this morning\nwith the usual promptness and spirit of\ncourtesy characteristic of Johnny Frapau.\nhe banged away the customary salutes to\nall the flags in port. which was returned\npromptly by all the flags but the\nPeruvians. who unfortunately happened to be\nout of powder, and had to send to Lima\nfor a supply. The Peruvian frigate laying\nhere is not allowed any powder on board\nfor fear of her running away. or using\nit for other purposes than those intended\nby goverment. It is rather a geer[?] state\nof things when a government cannot trust\nthe navy in peace, for it certainly could\nbe little relied upon in war when the\ncountry most needed its aid. This is\nnot the only exception however. for the army\nis as fickle and unstable as any nation\nthat has a trace of Spanish blood in\nit. They have no cause for complaint, for\nthe country is not badly governed, but the\ndifficulty is everybody wants to be governor\nor President. Castillia the present President\nis not a pure blooded Castilian: hence the\nopposition and dislike of the upper classes.\nConsequently he has to look for support to",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "The margin day reads as 'Fri 3th' in the hand; the weekday fits 5 October 1860, so it is read as 5th[?]. The first entry continues the Thurs 4th entry from leaf 0099. The second entry runs over to the next leaf (ends 'support to'). 'geer[?]' is doubtful. 'Bayonaise' and 'Johnny Frapau' are as written. 'Castillia' and 'Pannama' are as written. Page number [95] is in pencil in the corner.",
+  "summary": "Callao, 4 and 5 October 1860. The French sloop of war Bayonaise fires the customary salutes to the flags in port, and the Peruvians, who were out of powder, send to Lima for a supply. He comments that the Peruvian navy could not be relied on in war, and that the President, Castillia, lacks support from the upper classes because he is not of pure Castilian blood."
+}

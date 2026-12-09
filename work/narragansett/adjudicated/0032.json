@@ -1,0 +1,44 @@
+[
+ {
+  "first": "ran",
+  "second": "run",
+  "correct": "run",
+  "verdict": "second",
+  "note": ""
+ },
+ {
+  "first": "in",
+  "second": "on",
+  "correct": "on",
+  "verdict": "second",
+  "note": ""
+ },
+ {
+  "first": "prices",
+  "second": "prias",
+  "correct": "prias",
+  "verdict": "second",
+  "note": "writer's spelling, as earlier in the line"
+ },
+ {
+  "first": "leak",
+  "second": "leek",
+  "correct": "leek",
+  "verdict": "second",
+  "note": ""
+ },
+ {
+  "first": "P",
+  "second": "A",
+  "correct": "A",
+  "verdict": "second",
+  "note": "\"12 A.M.\""
+ },
+ {
+  "first": "boatt",
+  "second": "boat",
+  "correct": "boat",
+  "verdict": "second",
+  "note": "final t rewritten over another letter"
+ }
+]

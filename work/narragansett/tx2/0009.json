@@ -1,0 +1,49 @@
+{
+ "leaf": 9,
+ "kind": "journal",
+ "running_head": "Atlantic Ocean.",
+ "entries": [
+  {
+   "continued": true,
+   "date_ms": "",
+   "date_iso": null,
+   "place_ms": "Atlantic Ocean.",
+   "text": "disappointed the expectations of every one"
+  },
+  {
+   "continued": false,
+   "date_ms": "April 1st",
+   "date_iso": "1860-04-01",
+   "place_ms": "Atlantic Ocean.",
+   "text": "Since the last entry in this\nJournal over three months have elapsed.\nThe ship having been detained at the Navy\nYard Gosport, awaiting a new screw and some\naddition to her keel in order to increase\nher speed.\nWe left the Navy Yard Sat April\na few minutes past 1 P M and anchored\nthe same night in Hampton Roads, remained\nuntill morning when we proceeded to cruise off\nand on _the mouth[?]_ of Chesapeake Bay to\ntest the steaming powers of the ship. The\nspeed attained although very fair hardly came\nup to the expectations of the officers; anchored\nthe same night in Lynnhaven Bay experienced a\nheavy gale of wind that night and remained at\nthe anchorage Monday; put to sea Tues morn\nand have made a fine run, thus far. We have\nhad one heavy gale of wind, lost the sport[?] said[?]\nboat which was taken off from the davits by\na heavy sea. The hatches were battened down\nfore and aft, which made the fireroom watches\nvery close and hot. The ship is very wet and\nuncomfortable, and rolls fearfully. We are in\ngood weather today, screw tried up, sailing under\nall sail wind light from the Northerd, steering\nE by S\nLat 34° 26' N\nLong 61° 45' W",
+   "lat_ms": "Lat 34° 26' N",
+   "lon_ms": "Long 61° 45' W",
+   "lat": 34.43,
+   "lon": -61.75
+  },
+  {
+   "continued": false,
+   "date_ms": "April 4th",
+   "date_iso": "1860-04-04",
+   "place_ms": "Atlantic Ocean.",
+   "text": "April 4th Lat 36° 36' N\nLong 72° 49' W",
+   "lat_ms": "Lat 36° 36' N",
+   "lon_ms": "Long 72° 49' W",
+   "lat": 36.6,
+   "lon": -72.82
+  },
+  {
+   "continued": false,
+   "date_ms": "\" 6th",
+   "date_iso": "1860-04-06",
+   "place_ms": "Atlantic Ocean.",
+   "text": "\" 6th Lat 34° 59' N\nLong 70° 55' W",
+   "lat_ms": "Lat 34° 59' N",
+   "lon_ms": "Long 70° 55' W",
+   "lat": 34.98,
+   "lon": -70.92
+  }
+ ],
+ "uncertain": "Year 1860 inferred (entry says three months since the December entry). 'Sat April' is written with no day number. 'the mouth[?]' could be 'the month'. 'lost the sport[?] said[?] boat' is doubtful (possibly a port quarter boat). The day of the first Lat/Long block is not stated; it follows the text of the 1st-3rd April run and may be a later day. The April 4th and 6th lines are in a smaller hand at the foot of the page and have 'Lat' written small above the April 4th figure.",
+ "summary": "Written on 1 April 1860: after three months detained at Gosport Navy Yard for a new screw and keel, the ship left on a Saturday, anchored in Hampton Roads and Lynnhaven Bay, put to sea on Tuesday; heavy gale, a boat lost, ship wet and rolling; positions for later days given."
+}

@@ -1,0 +1,31 @@
+{
+ "leaf": 164,
+ "kind": "journal",
+ "running_head": "Callao",
+ "entries": [
+  {
+   "continued": true,
+   "date_ms": "May —",
+   "date_iso": null,
+   "place_ms": "",
+   "text": "a chance one, as he is not a crack shooter.\n\nThe men had a fine time running over the hills\nof sand skirmishing with blank cartridge, playing the\nZouave drill, and a variety of other evolutions. The\nSharpe's rifles had a precious tramp, but the excitement\nof firing made them indifferent to fatigue, while the\nnovelty of the exercise was highly enjoyed by all of the\nmen. They returned aboard about 1 PM with a fine\nrelish for their dinner and well satisfied with the frolic.\n\nThe gunner's mate looked as savage as a butcher's dog\nwhen the arms were returned to him, as he had the un-\nenviable job of cleaning them inside and out.\n\nAt 3 PM we weighed anchor and steamed over\nto Callao taking a good berth inside of our old one,\nand near the old Maid. The Dugay-Trouin[?] is still\nhere, and the French sloop Corneilla, the same vessel\nthat we saw in Pisco. The Cabanthee[?] has gone on\na cruise somewhere. Everything appears about the same\nas when we left, and there is every probability of our\nremaining here another long term.",
+   "lat_ms": "",
+   "lon_ms": "",
+   "lat": null,
+   "lon": null
+  },
+  {
+   "continued": false,
+   "date_ms": "Sund[ay] 19th,",
+   "date_iso": "1861-05-19",
+   "place_ms": "",
+   "text": "The most interesting\nevent of the week, was the arrival of the mail\non Fri eve with further intelligence from home.\n\nWar is the universal topic in the Northern States\nat the present time, and 20.000 troops are now\nin Washington, and large numbers on the way 75000\nis the number required by the President, each state fur-\nnishing a proportionate quota. The Southern ports\nare to be put under blockade. all the vessels of the\nnavy to be fitted away with all possible dispatch.\n\nFort Sumter has been bombarded and the interior\nburned by hot shot and shell from the various batt-\neries of the South Carolinians. Major Anderson made\na gallant defense, but his force was too feeble to cope",
+   "lat_ms": "",
+   "lon_ms": "",
+   "lat": null,
+   "lon": null
+  }
+ ],
+ "uncertain": "Pencil foliation [159] at top right by a later hand. The first line continues the sentence that ends leaf 0163 ('but it was'), so the entry is marked continued. 'Dugay-Trouin[?]' and 'Cabanthee[?]' are doubtful ship names. 'Sharpe's' is as written. 'Corneilla' is the French sloop named. '20.000' and '75000' are as written. The last line ('to cope') runs on to the next leaf. The margin month 'May —' has no day, so date_iso is null for that entry.",
+ "summary": "Callao, May 1861. The men had a field exercise on the sand hills with blank cartridge and rifles, and enjoyed it. The gunner's mate cleaned the arms. The ship weighed at 3 PM and moored back at Callao, near the old Maid. The French ships Dugay-Trouin and Corneilla are still in port. On Sunday 19 May the writer reports the mail from home, with war the universal topic in the northern states: 20,000 troops in Washington and 75,000 called for. The Southern ports are to be blockaded. Fort Sumter has been bombarded and burned, and Major Anderson's garrison could not hold out. The entry ends at 'to cope'."
+}

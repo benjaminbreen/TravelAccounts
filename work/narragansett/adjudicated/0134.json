@@ -1,0 +1,28 @@
+[
+ {
+  "first": "",
+  "second": "Christmas Tues Dec 25th",
+  "correct": "Christmas Tues Dec 25th",
+  "verdict": "equivalent",
+  "note": "margin date: first has it in date_ms, second in the text"
+ },
+ {
+  "first": "sale",
+  "second": "sal",
+  "correct": "sa[blot]",
+  "verdict": "unreadable",
+  "note": "an ink blot covers the end of the word after sa"
+ },
+ {
+  "first": "mestizos",
+  "second": "natives",
+  "correct": "natives",
+  "verdict": "second"
+ },
+ {
+  "first": "in",
+  "second": "if",
+  "correct": "if",
+  "verdict": "second"
+ }
+]

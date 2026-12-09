@@ -1,0 +1,58 @@
+[
+ {
+  "first": "fiery",
+  "second": "firey",
+  "correct": "firey",
+  "verdict": "second",
+  "note": "Writer's spelling."
+ },
+ {
+  "first": "ev",
+  "second": "eve",
+  "correct": "ev",
+  "verdict": "first",
+  "note": "'ev' written in full at the line end, with space after it; not clipped."
+ },
+ {
+  "first": "when",
+  "second": "whence he",
+  "correct": "when he",
+  "verdict": "neither",
+  "note": "Written 'whenhe' at the line end, and the next line begins 'he took', so the writer repeated 'he': 'when he / he took'."
+ },
+ {
+  "first": "",
+  "second": "Lat 0 52 N Long 80 49 W",
+  "correct": "Lat. 0° 52 N Long. 80° 49 W",
+  "verdict": "second",
+  "note": "Lat/Long lines omitted from the first reading's text."
+ },
+ {
+  "first": "running",
+  "second": "runing",
+  "correct": "running[?]",
+  "verdict": "unreadable",
+  "note": "Cramped at the line end; the number of n strokes cannot be counted."
+ },
+ {
+  "first": "Paita",
+  "second": "Payta",
+  "correct": "Payta",
+  "verdict": "second",
+  "note": "Proper name; spelled Payta here, Paita elsewhere on the leaf."
+ },
+ {
+  "first": "",
+  "second": "Lat 1 09 S Long 81 03 W",
+  "correct": "Lat. 1° 09 S Long. 81° 03' W",
+  "verdict": "second",
+  "note": "Lat/Long lines omitted from the first reading's text."
+ },
+ {
+  "first": "",
+  "second": "Lat 5 48 N Long 81 18 W",
+  "correct": "Lat, 5° 48' N Long, 81° 18' W",
+  "verdict": "second",
+  "note": "Lat/Long lines omitted from the first reading's text. The degree figure has the same form as the 5s in '55 to 60 turns' on this leaf; tx lat_ms had 3. N as written, though Paita lies at about 5° S."
+ }
+]

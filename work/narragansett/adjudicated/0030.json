@@ -1,0 +1,37 @@
+[
+ {
+  "first": "would",
+  "second": "woud",
+  "correct": "woud",
+  "verdict": "second",
+  "note": ""
+ },
+ {
+  "first": "Ovardo",
+  "second": "Ovirdo",
+  "correct": "Ovardo",
+  "verdict": "first",
+  "note": "Rue de Ovardo; a dot or accent stands over the a"
+ },
+ {
+  "first": "run",
+  "second": "rune",
+  "correct": "rune",
+  "verdict": "second",
+  "note": ""
+ },
+ {
+  "first": "&",
+  "second": "",
+  "correct": "~~it~~",
+  "verdict": "neither",
+  "note": "struck-out \"it\" before \"a street\""
+ },
+ {
+  "first": "unmeal",
+  "second": "urinal",
+  "correct": "urinal",
+  "verdict": "second",
+  "note": ""
+ }
+]

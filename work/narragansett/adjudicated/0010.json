@@ -1,0 +1,56 @@
+[
+ {
+  "first": "ships",
+  "second": "ship",
+  "correct": "ship",
+  "verdict": "second",
+  "note": "'swell ship rolling heavily'."
+ },
+ {
+  "first": "done",
+  "second": "some",
+  "correct": "some",
+  "verdict": "second"
+ },
+ {
+  "first": "windward",
+  "second": "windard",
+  "correct": "windard",
+  "verdict": "second",
+  "note": "Writer's spelling."
+ },
+ {
+  "first": "Northard",
+  "second": "Northerd",
+  "correct": "Northerd",
+  "verdict": "second",
+  "note": "Writer's spelling."
+ },
+ {
+  "first": "",
+  "second": "Sund 8th",
+  "correct": "Sund 8th",
+  "verdict": "equivalent",
+  "note": "Date: first reading has it in date_ms, second in the text."
+ },
+ {
+  "first": "",
+  "second": "&c",
+  "correct": "&c",
+  "verdict": "second",
+  "note": "'running 7. 7. 5 &c'."
+ },
+ {
+  "first": "Cap",
+  "second": "Capt",
+  "correct": "Capt",
+  "verdict": "equivalent",
+  "note": "Capt with t; first reading expanded it as Cap[tain]."
+ },
+ {
+  "first": "nincompoops",
+  "second": "rincompoops",
+  "correct": "nincompoops",
+  "verdict": "first"
+ }
+]

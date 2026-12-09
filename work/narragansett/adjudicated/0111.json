@@ -1,0 +1,70 @@
+[
+  {
+    "first": "Oct",
+    "second": "",
+    "correct": "Oct —",
+    "verdict": "first",
+    "note": "margin month; second reading omits it, first has it at the start of the text (now moved to date_ms)"
+  },
+  {
+    "first": "",
+    "second": "Fri 19",
+    "correct": "Fri 19",
+    "verdict": "second",
+    "note": "margin date; first reading's date_ms had Sept[?] 19, corrected to Fri 19"
+  },
+  {
+    "first": "",
+    "second": "Sat 20",
+    "correct": "Sat 20",
+    "verdict": "equivalent",
+    "note": "margin date; first reading has it in date_ms"
+  },
+  {
+    "first": "from",
+    "second": "",
+    "correct": "~~from~~ ^by^",
+    "verdict": "equivalent",
+    "note": "from is struck through with by written above; tx now marks the strike"
+  },
+  {
+    "first": "an",
+    "second": "ano",
+    "correct": "an",
+    "verdict": "first",
+    "note": "final stroke is a flourish on n"
+  },
+  {
+    "first": "Loufs",
+    "second": "Lufs",
+    "correct": "Lufs",
+    "verdict": "second",
+    "note": "the loop after L is the foot of the capital L, as in Lancaster; cf. Luff on 0114"
+  },
+  {
+    "first": "familias",
+    "second": "familas",
+    "correct": "familas",
+    "verdict": "second"
+  },
+  {
+    "first": "",
+    "second": "Sund 21 st",
+    "correct": "Sund 21st",
+    "verdict": "equivalent",
+    "note": "margin date; first reading has it in date_ms"
+  },
+  {
+    "first": "",
+    "second": "Mond 22",
+    "correct": "Mond 22",
+    "verdict": "equivalent",
+    "note": "margin date; first reading has it in date_ms"
+  },
+  {
+    "first": "varied",
+    "second": "marked",
+    "correct": "varied",
+    "verdict": "first"
+  }
+]

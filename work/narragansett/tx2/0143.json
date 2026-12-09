@@ -1,0 +1,33 @@
+{
+ "leaf": 143,
+ "kind": "journal",
+ "running_head": "Callao.",
+ "entries": [
+  {
+   "continued": true,
+   "date_ms": "",
+   "date_iso": "1861-02-09",
+   "place_ms": "Callao.",
+   "margin": "Feb.",
+   "text": "Jim[?] can take courage. I was on board\ntwice. and dined one day with the Engineers\nmess. They have a singular combination of disposition\nin the mess. and they do not harmonize very\nwell. I do not like her as well as the other\nships I have met on the station. nor the Engineers\ntake them as a class. although some of them are\nvery fine fellows. The Forward Officers are the\nhardest set I have ever seen. and they patronize\nold _John_ Barleycorn very freely. to judge by their\nlooks. The ship will be absent about a month\nand. stop here on her return to Panama.\nQuite an excitement was created last night.\nby some sailor runners attempting to board a\nmerchant ship a short distance from our vess. The\nmate fired twice at them. when they shoved off.\nIt appears they have a grudge against him for\nwounding one of their number when the ship was\nhere soone time ago. and they took this occasion\nto board the ship. when the captain and crew were\nashore. but they met with a very warm reception.\nand did not accomplish their purpose. A boat\ncame to our ship to ask for protection. and a guard\nof marines with the seargent were sent aboard to keep\na lookout for the villians. Hanging is the best\nremedy for this great nuisance. and a few examples\nought to be made of the devils",
+   "lat_ms": "",
+   "lon_ms": "",
+   "lat": null,
+   "lon": null
+  },
+  {
+   "continued": false,
+   "date_ms": "Sund 17th,",
+   "date_iso": "1861-02-17",
+   "place_ms": "Callao.",
+   "margin": "",
+   "text": "Sund[ay] 17th, We have had a very gay week.\ncelebrating the Carnival. which lasted three days.\nand absorbed the attention of the population to the\nentire exclusion of everything else.\nThe festivities commenced Monday. and terminated\nThurs night. by what is termed burying the",
+   "lat_ms": "",
+   "lon_ms": "",
+   "lat": null,
+   "lon": null
+  }
+ ],
+ "uncertain": "Page opens mid-sentence ('Feb' in left margin); continues Sat 9th entry. First word 'Jim' doubtful (might be Tim/Fim). The sentence 'I do not like her...' refers to the Saranac (not named in this text). 'vess.' as written (cut short). 'soone' as written. 'villians' doubtful first letters. 'seargent' as written. No page number visible at top. Entry Sund 17th ends 'burying the' at foot and continues on next leaf. Weekday and month abbreviations expanded by me.",
+ "summary": "Continues Feb 1861 at Callao: remarks on the Engineers' mess of another ship, an attempt by sailor runners to board a merchant ship, with a marine guard sent; on Sunday Feb 17 the writer describes the three-day carnival ending Thursday night with the burying of the (next leaf)."
+}

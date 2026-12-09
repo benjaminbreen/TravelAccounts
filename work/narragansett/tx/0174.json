@@ -1,0 +1,31 @@
+{
+ "leaf": 174,
+ "kind": "journal",
+ "running_head": "Acapulco.",
+ "entries": [
+  {
+   "continued": true,
+   "date_ms": "June",
+   "date_iso": "1861-06-23",
+   "place_ms": "",
+   "text": "thread for adjusting the slides. The old trap is getting to be wheezy and asthmetic, but it is owing to the indifference and neglect of those who have charge of it. I think I could do better myself, after a little experience in one or two other ships. The men had a hot job for five hours in repairing the breakdown. Several sea lawyers[?] made their appearance around the stern, after the screw stopped, and one was hooked and ironed, but he got away to the great disgust of those on the poop.\nLat 15° 18' N Long 98° 00' W",
+   "lat_ms": "Lat 15° 18' N",
+   "lon_ms": "Long 98° 00' W",
+   "lat": 15.3,
+   "lon": -98.0
+  },
+  {
+   "continued": false,
+   "date_ms": "Mond[ay] 24th",
+   "date_iso": "1861-06-24",
+   "place_ms": "Acapulco Mexico.",
+   "text": "We arrived this afternoon about 3 P.M. after a run of 9 days from Panama, the longest time we have yet steamed without stopping for a few days. The detention last night was vexations, and after the engines were running finely the water valves must give aw way and another hot job with two hours longer detention was kindly vouschafed us. However we were quite fortunate afterwards, and made the port this afternoon, where we found the Cyane, and several coasting craft. The harbor is an excellent one, completely land locked on every side by high hills and mountains that protect the shipping from heavy gales of wind. The water is deep and no reefs or shoals to endanger navigation.\nA fort on the north side on a high bluff commands both harbour and town. The rainy season has commenced in good earnest, for we had a perfect shower bath ever since we arrived. The weather is very hot here, but not so bad as Panama, a cool breeze generally prevai during the afternoon. The scenery around the harbor is grand and beautiful, reminding me somewhat of Rio.\nProvisions are high so we are told, which will have a tendency to keep down mess bills.",
+   "lat_ms": "",
+   "lon_ms": "",
+   "lat": null,
+   "lon": null
+  }
+ ],
+ "uncertain": "'sea lawyers[?]' is doubtful (probably sharks). The count of days from Panama (read as 9) is doubtful; the ship left Panama about 15 June. The text opens with 'thread for adjusting the slides', continuing from leaf 0173. Pencil page number [169] at top right, not transcribed. The Monday 24th entry is a full day entry with place heading 'Acapulco Mexico.' as written. The Monday entry is complete on this leaf.",
+ "summary": "The ship reaches Acapulco on Monday 24th June, about 3 P.M., after a run of about nine days from Panama. The engines fail in the night and are repaired; 'sea lawyers' appear at the stern after the screw stops and one is hooked and ironed but escapes. She finds the Cyane and several coasting craft in the harbour. The writer describes the land-locked harbour, the fort, the start of the rainy season and high provision prices."
+}

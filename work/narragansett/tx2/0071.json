@@ -1,0 +1,33 @@
+{
+ "leaf": 71,
+ "kind": "journal",
+ "running_head": "Pacific Ocean",
+ "entries": [
+  {
+   "continued": true,
+   "date_ms": "",
+   "date_iso": "1860-08-20",
+   "place_ms": "Pacific Ocean",
+   "margin": "Aug.",
+   "text": "Fresh provisions are quite cheap,\nand we enjoyed the best the market\naffords. The beef especially is very fine.\nand very cheap; eggs however are very dear\n.50 per dozen. They are a luxury and can\nbe dispensed with by the most people. at\nsuch prices.\nHove in our anchor this morning.\nunder the immediate supervision of the 1st\nLeuff[?] who made a great display of his\nabilities during the operation. Started fires\nat 8 o'clock. and weighed anchor at 1. and stood\nout to sea bound to Callao. where we expect\nto meet the Lancaster and Wyoming. The Engines\nworked finely, making 60 to 65 turns. but she only\nlogged only 8 knots. although the sea was remarkably\nsmooth and but a light breeze. She roundly\ndeserves the name given her in Norfolk: Mary-a-\ngo. given on account of her snail proclivities.\nThe Esmeralda. Chilian sloop-of-war steamed\nin this morning from her cruise to search for\nan island reported to have been thrown up\nby a volcanic action near Juan Fernandez.\nWe did not learn the success of her cruise.",
+   "lat_ms": "",
+   "lon_ms": "",
+   "lat": null,
+   "lon": null
+  },
+  {
+   "continued": false,
+   "date_ms": "Tues 21st.",
+   "date_iso": "1860-08-21",
+   "place_ms": "Pacific Ocean",
+   "margin": "",
+   "text": "A very fine day with a fine breeze.\nwhich hauled on our quarter during the day.\nThe condenser does not work well. and returns\nnothing but salt water to the boilers. This morning\nan order was passed from the Capt to stop off\none boiler, and we have been jogging along in\nold fogy style all day.\nLat. 30° 20' S\nLong. 73° 15' W",
+   "lat_ms": "Lat. 30° 20' S",
+   "lon_ms": "Long. 73° 15' W",
+   "lat": -30.3333,
+   "lon": -73.25
+  }
+ ],
+ "uncertain": "'Leuff[?]' is the writer's rendering of 'Lieut' for the first lieutenant, with 'ist' as '1st' above. 'Esmeralda' first letters unclear (E-x-). 'Hove' initial H flourish. The first entry carries no date; it follows the 20 August entry at Valparaiso and includes the departure for Callao (date_iso 08-20 inferred, not written). Ink blot over 'on' in 'given on account'. Chilian as written.",
+ "summary": "Leaving Valparaiso for Callao under steam, apparently on 20 August: the writer notes cheap provisions, the first lieutenant weighing anchor, 8 knots with the engines at 60-65 turns, and the Chilian sloop Esmeralda coming in. On 21 August a fine breeze, the condenser fails and one boiler is stopped off. Lat 30 20 S, Long 73 15 W."
+}

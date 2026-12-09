@@ -1,0 +1,47 @@
+[
+ {
+  "first": "Crapaus",
+  "second": "Crapaud",
+  "correct": "Crapaus",
+  "verdict": "first",
+  "note": "writer's spelling of Crapaud"
+ },
+ {
+  "first": "privileges",
+  "second": "priviliges",
+  "correct": "priviliges",
+  "verdict": "second"
+ },
+ {
+  "first": "Napier s",
+  "second": "Napiers",
+  "correct": "Napier's",
+  "verdict": "first",
+  "note": "apostrophe written as a raised mark"
+ },
+ {
+  "first": "received",
+  "second": "recieved",
+  "correct": "recieved",
+  "verdict": "second"
+ },
+ {
+  "first": "northern",
+  "second": "nothern",
+  "correct": "nothern",
+  "verdict": "second"
+ },
+ {
+  "first": "volunteers",
+  "second": "voluteers",
+  "correct": "voluteers",
+  "verdict": "second"
+ },
+ {
+  "first": "pageantry",
+  "second": "peageantry",
+  "correct": "peagantry",
+  "verdict": "neither",
+  "note": "letters after p partly overwritten"
+ }
+]

@@ -1,0 +1,31 @@
+{
+  "leaf": 58,
+  "kind": "journal",
+  "running_head": "Borja Bay.",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "July 18th",
+      "date_iso": "1860-07-18",
+      "place_ms": "Borja Bay.",
+      "text": "Off again this morning at 4 A M.\nto the great regret of our savage friends\nwho set up a terrific howling as we left.\nWe steamed with only boiler and did not accomplish\na great deal to day, the tide being against us\nall day. Several canoes were seen in shore, but\nwe so far out that they did not seem to notice\nus. The land ~~has~~ was very high and in some\nplaces the channel quite narrow. The water is\ndeep however and no rocks and reefs to endanger\nnavigation. We anchored in a snug little bay\nabout 2 P M in very deep water. fifteen fathom\nforward and thirty aft, a very steep descent.\nTwo high montains look down upon us, while\nthe smaller ones with which we are surrounded,\ncompletely protect us from any gales or high\nwinds. One of Ass[istan]t. Engineers shot twice at a\nloon. but he sustained the renowened agility of\nhis species and dodged the flash like a flash.\nA great many ducks have been seen since we\nleft Sandy Point, but we could not stop to\nhunt them.",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Thurs[day] 19th",
+      "date_iso": "1860-07-19",
+      "place_ms": "Playa Parda",
+      "text": "Playa Parda\nThe one boiler experiment did\nnot please the gallant skipper, so we stand\nup with two again this morning, and made a\nvery fine run today. Passed a Chilian bargue\nthis forenoon. the [illegible] of Valvaraiso, 35 days\nout bound for Sandy Point to relieve the colony.\nno doubt her arrival will be most joyfully\ngreeted by every one. She reported southerly winds\nand very light outside, which is just what\nwe want. Came into the Straits on Tues[day], and\nis getting along as well as an old tub could\nbe expected. We passed some large mountains",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "Pencil folio [53] at top right, not transcribed. The day of the week in the second date ('Thurs' for 19 July 1860) is hard to read and marked as expanded; the year is inferred. 'has' is struck through before 'was' in 'The land has was'. 'the [illegible] of Valvaraiso': one word is illegible, and the writer spells Valparaiso 'Valvaraiso' here. 'Ass[istan]t.' is an expansion. The last line runs on to leaf 0059.",
+  "summary": "The ship leaves Borja Bay on 18 July 1860 and steams against the tide, then anchors in a snug bay with high mountains around. An assistant engineer misses a loon. On 19 July, at Playa Parda, the crew gives up the one-boiler experiment and runs under two boilers. They pass a Chilean barque, 35 days out from Valparaiso for Sandy Point."
+}

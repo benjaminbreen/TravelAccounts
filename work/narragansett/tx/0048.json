@@ -1,0 +1,53 @@
+{
+  "leaf": 48,
+  "kind": "journal",
+  "running_head": "Atlantic Ocean.",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "July",
+      "date_iso": null,
+      "place_ms": "",
+      "text": "July — slowly as the Capt[ain] was afraid we should\nmake a lee shore on the Falkland Islands.\nWe did not make much progress, against\nthe heavy sea. but this morning when the\nwind lulled a little they were let out- to 60\nturns when the forward link motion broke\ndown, and completely disabled the Engines.\nThe fires were banked, and all hands were\nturned too to repair the damage.\nLat, 50° 11' S\nLong, 64° 48' W",
+      "lat_ms": "Lat, 50° 11' S",
+      "lon_ms": "Long, 64° 48' W",
+      "lat": -50.1833,
+      "lon": -64.8
+    },
+    {
+      "continued": false,
+      "date_ms": "Tues[day] 10th",
+      "date_iso": "1860-07-10",
+      "place_ms": "",
+      "text": "All hands at work repairing break.\nWind blowing strong from S and W, and a\nvery heavy sea running, which caused the ship\nto roll very much, and retarded the work\nin a great measure, as the men had to stop\nand hold on to keep themselves on their feet\nLat, 49° 19' S\nLong, 65° 53' W",
+      "lat_ms": "Lat, 49° 19' S",
+      "lon_ms": "Long, 65° 53' W",
+      "lat": -49.3167,
+      "lon": -65.8833
+    },
+    {
+      "continued": false,
+      "date_ms": "Wednes[day] 11th",
+      "date_iso": "1860-07-11",
+      "place_ms": "",
+      "text": "Finished the repairs yesterday afternoon and started fires last night, wind blowing strong from S. steering S S W. Engines making about 40 turns ship making 2 and 3 knots.\nThe wind lulled this forenoon, and we have been making 4 or 5 knots. The Engines are not doing their best, as the link motion is rather shaky: and the Capt[ain] does not want to drive it too hard. The weather is very fine but quite cool, although no ice yet.\nLat, 49° 38' S\nLong, 66° 18' W",
+      "lat_ms": "Lat, 49° 38' S",
+      "lon_ms": "Long, 66° 18' W",
+      "lat": -49.6333,
+      "lon": -66.3
+    },
+    {
+      "continued": false,
+      "date_ms": "Thurs[day] 12th",
+      "date_iso": "1860-07-12",
+      "place_ms": "",
+      "text": "Steaming all day. and making very good time. 6 to 7[?] knots, and this evening about 8 and 9. The wind was right ahead this",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "Pencil folio [43] at top right, not transcribed. The first entry gives only the month 'July' with no day; date_iso left null. Years 1860 for 10-12 July inferred from the brief and the weekdays. 'Capt' expanded as Capt[ain]. 'turned too to repair' doubtful. '6 to 7' doubtful (possibly 6 6 or 6 to 7). Last entry breaks off at 'this' at the foot of the leaf and continues on leaf 0049.",
+  "summary": "In the Atlantic the captain fears a lee shore on the Falkland Islands. A broken forward link motion disables the engines and the crew repair them, finishing on 10 July 1860. From 10 to 12 July the ship makes slow progress against a heavy sea and then steams at 6 to 7 knots. Lat and long are given for the first three entries."
+}

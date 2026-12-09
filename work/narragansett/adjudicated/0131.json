@@ -1,0 +1,35 @@
+[
+ {
+  "first": "part",
+  "second": "party",
+  "correct": "party",
+  "verdict": "second"
+ },
+ {
+  "first": "chutes",
+  "second": "shutes",
+  "correct": "shutes",
+  "verdict": "second",
+  "note": "Writer's spelling."
+ },
+ {
+  "first": "exercise",
+  "second": "exercis",
+  "correct": "exercis",
+  "verdict": "second",
+  "note": "Writer's spelling; no final e."
+ },
+ {
+  "first": "means",
+  "second": "dimes",
+  "correct": "dimes",
+  "verdict": "second"
+ },
+ {
+  "first": "There",
+  "second": "Theres",
+  "correct": "Theres",
+  "verdict": "second",
+  "note": "Writer's 'Theres is'."
+ }
+]

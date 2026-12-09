@@ -1,0 +1,31 @@
+{
+  "leaf": 99,
+  "kind": "journal",
+  "running_head": "Callao.",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "Oct",
+      "date_iso": "1860-10-03",
+      "place_ms": "",
+      "text": "the little groups around the deck verify it. as they stand with gaping mouths\nand open ears listening to the disgusting\ndetails as they are read by some worthy\ntar who has received a little eddication\nand elected orator by common consent.\nThe order was passed by the 1st Lieut[enant],\nthat we shall sail for Pannama on Sat[urday]\nmorning 6th if the engines are ready, so we\nshall have to make our adieus to the fair\nsenoritas and seens of Lima and prepare\nto do pennance at some Botany Bay port\non the Mexican Coast.",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Thurs 4th",
+      "date_iso": "1860-10-04",
+      "place_ms": "",
+      "text": "Our repairs are rapidly progressing\nand we shall probably be ready for sea\nin two or three days. The best brick[?]\nis that we are going to Guayaquil first\nand afterwards proceed to Pannama.\nThe Lancaster sails on Mond[ay] for\nPannama direct. and the Wyoming\nwill remain untill the pleasure of\nthe American minister is known when\nshe will make a short cruise somewhere\nfor variety sake if nothing else. A\nnumber of merchant vessels arrived to\nday. some of them are very fine clipper\nships. This evening a French frigate was\nseen in the offing. and the bunting was\nkept flying after sunset. The Mutinee\nsailed this afternoon for Pannama\nvia the intermediate ports. She is a very\npretty ship and sails and steams very\nwell. I visited her Engineers while in\nValparaiso, but I have not had an opportunity",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "The first entry continues the Wednes 3d entry from leaf 0098 at the top of the page. 'brick[?]' (line 'The best brick') is doubtful. 'Sat[urday]', 'Mond[ay]' and 'Lieut[enant]' are expanded. 'Pannama' is kept as the writer spells it. 'senoritas' and 'seens' are as written. Dates are inferred from the weekdays (4 October 1860 was a Thursday).",
+  "summary": "Callao, 3 and 4 October 1860. Men gather on deck to hear details of the prize fight read aloud by a man chosen as orator. The first lieutenant passes the order that the ship will sail for Panama on Saturday 6 October if the engines are ready; the best rumour is that Guayaquil comes first. The Lancaster is to sail direct for Panama, the Wyoming will stay until the American minister's pleasure is known, and the Mutinee sails for Panama by the intermediate ports."
+}

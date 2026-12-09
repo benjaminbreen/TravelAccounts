@@ -1,0 +1,20 @@
+{
+  "leaf": 107,
+  "kind": "journal",
+  "running_head": "Guayaquil.",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "Oct",
+      "date_iso": "1860-10-14",
+      "place_ms": "",
+      "text": "Captain ~~that~~ the tide was turning, and\nif he got under weigh immediatly he would\nhave it in his favor. for a wonder he consented,\nalthough it was night, and the river full of\ncrockidiles, or alligators ready to devour the\nunfortunate crew, if we had got wrecked. The\nscenery along the banks of the river is very monotonous\nand uninteresting, after one has been accustomed\nto it, but to our eyes it was very pleasant after\nour long sojourn on Neptune's domains. The forest\nis a dense thicket, extending to the edge of the\nwater, and from appearances as impenatrable as\nthe Dismal Swamp, and full of mosquitos and\nreptiles. We passed some of the small coasting craft\nwhich ply on the river, in the early part of the\nevening, but it was soon dark, and we continued\nthe rest of the run in darkness. The current\nruns very swiftly some five or six knots, and is\nvery muddy. I cannot form any idea of the place\ntonight, although it looks very bright and cheerful\nwith the numerous gas lights, and sounds of the\nchurch bells, and indistinct strains of music which\ncome floating over the water.\nThe sentence of the court martial was\nread today by the captain. 30 days confinement\non bread and water, and loss of one months pay.\nThis was given with some sage advice more forcible\nthan polite, but it did not seem to have but\nlittle effect on Jack who looked as though\nhe did not care a straw for all the advice in\nChristendom.",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "The first line continues the 'He informed' sentence at the foot of leaf 0106 ('He informed Captain ... that the tide was turning'), so the entry is dated 14 October by inference. 'that' in the first line is struck through in the original. 'impenatrable' and 'months pay' are as written. The second paragraph has no date and is part of the same entry. The pencilled page number in the corner reads [102]. The margin reads 'Oct' only. 'Guayaquil.' is the running head.",
+  "summary": "Guayaquil, 14 October 1860. The writer describes the river trip up to the city at night on the turning tide: the banks are monotonous, the forest thick, the water muddy and swift. He gives the city's lights and church bells as seen from the ship. The court martial sentence on a seaman is read by the captain: 30 days' confinement on bread and water and the loss of one month's pay. The man seemed unmoved by the advice that went with it."
+}

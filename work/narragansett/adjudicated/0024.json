@@ -1,0 +1,30 @@
+[
+ {
+  "first": "May Wednes 16th",
+  "second": "",
+  "correct": "May Wednes 16th",
+  "verdict": "equivalent",
+  "note": "marginal date; second reading kept it only in date_ms"
+ },
+ {
+  "first": "Cromwell",
+  "second": "Cromell",
+  "correct": "Cromwell",
+  "verdict": "first",
+  "note": "ship name; a mark stands over the w"
+ },
+ {
+  "first": "epile",
+  "second": "excite",
+  "correct": "excite",
+  "verdict": "second",
+  "note": ""
+ },
+ {
+  "first": "seen",
+  "second": "seend",
+  "correct": "seend",
+  "verdict": "second",
+  "note": "writer's spelling"
+ }
+]

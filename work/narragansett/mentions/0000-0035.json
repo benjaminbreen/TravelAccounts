@@ -1,0 +1,898 @@
+[
+ {
+  "type": "person",
+  "key": "fitch-henry-w",
+  "forms": [
+   "Henry W. Fitch",
+   "H. W. Fitch",
+   "Mr. Fitch"
+  ],
+  "leaves": [
+   1,
+   2
+  ],
+  "what": "Henry W. Fitch of Fairhaven, assistant engineer in the Narragansett and keeper of the journal; the 1925 Navy Department letter says he was Third Assistant Engineer in 1859-1860, later Chief Engineer (rank of Commander), and died at Washington 19 May 1910 (1). The journal text of these leaves never gives his name; the writer calls himself 'An Engineer (your humble servant)' (34)."
+ },
+ {
+  "type": "person",
+  "key": "sypher-jh",
+  "forms": [
+   "J.H. Sypher"
+  ],
+  "leaves": [
+   1
+  ],
+  "what": "Commander, U.S.N., Superintendent of the Office of Naval Records and Library, Navy Department; signs the typed letter of 21 February 1925 (1)."
+ },
+ {
+  "type": "person",
+  "key": "watson-arthur-c",
+  "forms": [
+   "Arthur C. Watson"
+  ],
+  "leaves": [
+   1
+  ],
+  "what": "Addressee of the 1925 letter, at the Old Dartmouth Historical Society and Whaling Museum, New Bedford (1)."
+ },
+ {
+  "type": "person",
+  "key": "worth-henry-b",
+  "forms": [
+   "Henry B. Worth"
+  ],
+  "leaves": [
+   2
+  ],
+  "what": "Signs the explanatory note on the keeper of the journal; the signature is doubtful in the transcription (2)."
+ },
+ {
+  "type": "person",
+  "key": "hamersly",
+  "forms": [
+   "Hamersly"
+  ],
+  "leaves": [
+   1
+  ],
+  "what": "Author of 'Records of Living Officers of the U.S. Navy' (3rd edition), cited in the 1925 letter as the source for Fitch's service (1)."
+ },
+ {
+  "type": "person",
+  "key": "ravel",
+  "forms": [
+   "Ravel"
+  ],
+  "leaves": [
+   6
+  ],
+  "what": "A mess-mate's awkward climb into his hammock is said to have 'made a decided hit for a Ravel', that is, for one of the acrobatic Ravel family of performers (6)."
+ },
+ {
+  "type": "person",
+  "key": "mr-s-mess",
+  "forms": [
+   "Mr S"
+  ],
+  "leaves": [
+   6
+  ],
+  "what": "One of the writer's mess, who 'executed a gymnastic feat' in trying to get into his hammock (6)."
+ },
+ {
+  "type": "person",
+  "key": "mr-f-chief-engineer",
+  "forms": [
+   "Mr F"
+  ],
+  "leaves": [
+   13
+  ],
+  "what": "Apparently the Chief Engineer, who takes 'very firm and decided ground' against the Grand Vizier's regulation to the satisfaction of the assistants (13). Not necessarily the writer, who is an assistant."
+ },
+ {
+  "type": "person",
+  "key": "jones-fore-top",
+  "forms": [
+   "Jones"
+  ],
+  "leaves": [
+   19
+  ],
+  "what": "Captain of the fore top; falls from the yard while furling the mainsail and is badly hurt (19)."
+ },
+ {
+  "type": "person",
+  "key": "mcgregor",
+  "forms": [
+   "Mc Gregor"
+  ],
+  "leaves": [
+   19
+  ],
+  "what": "Seaman on the after fireroom hatch, knocked into the fireroom by Jones's fall and bruised (19)."
+ },
+ {
+  "type": "person",
+  "key": "cathcart",
+  "forms": [
+   "Cathcart"
+  ],
+  "leaves": [
+   34
+  ],
+  "what": "American Consul at St Catherina and coal agent for Government, born on Nantucket, 32 years in Brazil, with a plantation and slaves; the writer talks with him on the beach (34)."
+ },
+ {
+  "type": "ship",
+  "key": "narragansett",
+  "forms": [
+   "NARRAGAN-SETT",
+   "NARRAGANSETT"
+  ],
+  "leaves": [
+   1
+  ],
+  "what": "The U.S.S. Narragansett, on which Fitch served; named only in the 1925 letter (1). The journal text calls her 'the ship'."
+ },
+ {
+  "type": "ship",
+  "key": "cromwell-boston",
+  "forms": [
+   "Cromwell"
+  ],
+  "leaves": [
+   24
+  ],
+  "what": "Ship of Boston, 46 days out, bound for Calcutta, with ladies among the passengers and a supposed cargo of ice; spoken on 16 May (24)."
+ },
+ {
+  "type": "ship",
+  "key": "bosty",
+  "forms": [
+   "Bosty",
+   "Boston friend"
+  ],
+  "leaves": [
+   25
+  ],
+  "what": "The Boston ship 'bound to the Indies' that keeps company with the Narragansett on 17 May and is last seen on the weather beam (25). The name is not otherwise explained and the ship is probably the Cromwell, but the text does not say so."
+ },
+ {
+  "type": "ship",
+  "key": "arthur-hill-brig",
+  "forms": [
+   "arthur hil"
+  ],
+  "leaves": [
+   25
+  ],
+  "what": "English brig passed on 17 May, 20 days from Rio bound to Falmouth; the name is written in lower case in brackets and is doubtful (25)."
+ },
+ {
+  "type": "ship",
+  "key": "champion-steamer",
+  "forms": [
+   "Champion"
+  ],
+  "leaves": [
+   31
+  ],
+  "what": "Steamer that touched at Rio for coal on her way to the United States; the writer's letters went by her (31)."
+ },
+ {
+  "type": "place",
+  "key": "boston",
+  "forms": [
+   "Boston Bay",
+   "Boston"
+  ],
+  "leaves": [
+   6,
+   8,
+   24,
+   25
+  ],
+  "what": "Port the Narragansett left on 14 November 1859 (6, 8); also the home port of the ship Cromwell and of the 'Boston friend' (24, 25)."
+ },
+ {
+  "type": "place",
+  "key": "norfolk",
+  "forms": [
+   "Norfolk"
+  ],
+  "leaves": [
+   8,
+   24,
+   26
+  ],
+  "what": "Port reached after the trial trip from Boston, where the ship lay waiting for her engines (8); the last place where the officers had seen ladies (24); the last General Quarters drill (26)."
+ },
+ {
+  "type": "place",
+  "key": "gosport",
+  "forms": [
+   "Navy Yard",
+   "Gosport"
+  ],
+  "leaves": [
+   9
+  ],
+  "what": "Navy Yard at Gosport, where the ship was detained three months for a new screw and an addition to her keel (9)."
+ },
+ {
+  "type": "place",
+  "key": "hampton-roads",
+  "forms": [
+   "Hampton Roads"
+  ],
+  "leaves": [
+   9
+  ],
+  "what": "Anchorage the first night after leaving the Navy Yard (9)."
+ },
+ {
+  "type": "place",
+  "key": "chesapeake-bay",
+  "forms": [
+   "Chesapeake Bay"
+  ],
+  "leaves": [
+   9
+  ],
+  "what": "The ship cruised off its mouth to test her steaming (9)."
+ },
+ {
+  "type": "place",
+  "key": "lynnhaven-bay",
+  "forms": [
+   "Lynnhaven Bay"
+  ],
+  "leaves": [
+   9
+  ],
+  "what": "Anchorage where the ship rode out a heavy gale before putting to sea (9)."
+ },
+ {
+  "type": "place",
+  "key": "washington",
+  "forms": [
+   "WASHINGTON",
+   "Washington"
+  ],
+  "leaves": [
+   1
+  ],
+  "what": "Navy Department, Washington, source of the 1925 letter; Fitch died there (1)."
+ },
+ {
+  "type": "place",
+  "key": "new-bedford",
+  "forms": [
+   "New Bedford"
+  ],
+  "leaves": [
+   1,
+   33
+  ],
+  "what": "Home of the museum to which the letter is addressed (1) and of a whaler lying at St Catherina (33)."
+ },
+ {
+  "type": "place",
+  "key": "fairhaven",
+  "forms": [
+   "Fairhaven"
+  ],
+  "leaves": [
+   2
+  ],
+  "what": "Fitch's home town (2)."
+ },
+ {
+  "type": "place",
+  "key": "nantucket",
+  "forms": [
+   "Nantucket"
+  ],
+  "leaves": [
+   34
+  ],
+  "what": "Birthplace of the consul Cathcart, whose mother still lives there (34)."
+ },
+ {
+  "type": "place",
+  "key": "atlantic-ocean",
+  "forms": [
+   "Atlantic Ocean"
+  ],
+  "leaves": [
+   7,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   30,
+   31,
+   32
+  ],
+  "what": "Running head on leaves covering the passage from Boston to Rio and on to St Catherina."
+ },
+ {
+  "type": "place",
+  "key": "the-line",
+  "forms": [
+   "the Line"
+  ],
+  "leaves": [
+   12,
+   18
+  ],
+  "what": "The Equator, to be crossed soon after leaving the northern trades (12, 18)."
+ },
+ {
+  "type": "place",
+  "key": "horse-latitudes",
+  "forms": [
+   "Horse Latitudes"
+  ],
+  "leaves": [
+   12
+  ],
+  "what": "Calm belt still to be crossed; the writer worries about coal (12)."
+ },
+ {
+  "type": "place",
+  "key": "calcutta",
+  "forms": [
+   "Calcutta"
+  ],
+  "leaves": [
+   24
+  ],
+  "what": "Destination of the ship Cromwell (24)."
+ },
+ {
+  "type": "place",
+  "key": "falmouth",
+  "forms": [
+   "Falmouth"
+  ],
+  "leaves": [
+   25
+  ],
+  "what": "Destination of the English brig arthur hil (25)."
+ },
+ {
+  "type": "place",
+  "key": "indies",
+  "forms": [
+   "Indies"
+  ],
+  "leaves": [
+   25
+  ],
+  "what": "Where the Boston ship is bound (25)."
+ },
+ {
+  "type": "place",
+  "key": "pacific",
+  "forms": [
+   "Pacific"
+  ],
+  "leaves": [
+   1,
+   25
+  ],
+  "what": "The Narragansett's station: 'a two years cruise in the Pacific' (25)."
+ },
+ {
+  "type": "place",
+  "key": "cape-frio",
+  "forms": [
+   "Cape Frio"
+  ],
+  "leaves": [
+   28
+  ],
+  "what": "Passed about 10 A.M. on 25 May on the run into Rio (28)."
+ },
+ {
+  "type": "place",
+  "key": "rio-de-janeiro",
+  "forms": [
+   "Rio Harbour",
+   "Rio"
+  ],
+  "leaves": [
+   21,
+   25,
+   28,
+   29,
+   31,
+   32,
+   33
+  ],
+  "what": "Reached at 8 o'clock on 25 May; the ship anchors in 30 fathoms on 26 May, coaling and restrictions on shore leave over yellow fever, left on 2 June (28, 29). Description of the town, market and ferries (30, 31)."
+ },
+ {
+  "type": "place",
+  "key": "rue-de-ovardo",
+  "forms": [
+   "Rue de Ovardo"
+  ],
+  "leaves": [
+   30
+  ],
+  "what": "'The Broadway of the city', narrow, with a single water course in the middle (30). Probably the Rua do Ouvidor."
+ },
+ {
+  "type": "place",
+  "key": "valparaiso",
+  "forms": [
+   "Valparaiso"
+  ],
+  "leaves": [
+   31
+  ],
+  "what": "Port the ship must reach 'if it holds together long enough' (31)."
+ },
+ {
+  "type": "place",
+  "key": "new-york",
+  "forms": [
+   "New York"
+  ],
+  "leaves": [
+   31
+  ],
+  "what": "New York ferries are the model for boats a Rio company plans to buy (31)."
+ },
+ {
+  "type": "place",
+  "key": "united-states",
+  "forms": [
+   "U States"
+  ],
+  "leaves": [
+   31
+  ],
+  "what": "Where the Rio ferry company sent an agent to buy boats (31)."
+ },
+ {
+  "type": "place",
+  "key": "brazil",
+  "forms": [
+   "Brazil"
+  ],
+  "leaves": [
+   26,
+   27,
+   33,
+   34
+  ],
+  "what": "The consul's description of the people and country accords with all the writer has heard of Brazil (34)."
+ },
+ {
+  "type": "place",
+  "key": "st-catherina",
+  "forms": [
+   "St Catharines",
+   "St Catherines",
+   "St. Catherina",
+   "St Catherina"
+  ],
+  "leaves": [
+   29,
+   33,
+   34,
+   35
+  ],
+  "what": "Anchorage where the ship took in coal in June 1860 (29, 33-35). Running head 'St. Catherina'; the town of St Catherines is eight or ten miles from the anchorage (33)."
+ },
+ {
+  "type": "word",
+  "key": "grand-vizier",
+  "forms": [
+   "Grand Vizier"
+  ],
+  "leaves": [
+   12,
+   13
+  ],
+  "what": "Sailors' nickname for the first lieutenant, who orders the steerage reported for inspection (12) and quarrels with the Chief Engineer over a regulation (13)."
+ },
+ {
+  "type": "word",
+  "key": "par-excellence",
+  "forms": [
+   "Par Excellence"
+  ],
+  "leaves": [
+   12,
+   14
+  ],
+  "what": "Nickname for an officer, apparently the first lieutenant or captain: inspects the steerage (12) and says he will stop steaming 'wind or no wind', with the assistant engineers saying amen (14). Written 'par[?] excellence' on leaf 12."
+ },
+ {
+  "type": "word",
+  "key": "bashaw",
+  "forms": [
+   "Bashaw"
+  ],
+  "leaves": [
+   29
+  ],
+  "what": "Nickname for the Captain, who dons cocked hat and goes ashore at Rio and returns with the yellow fever yarn (29)."
+ },
+ {
+  "type": "word",
+  "key": "his-highness",
+  "forms": [
+   "his Highness"
+  ],
+  "leaves": [
+   29
+  ],
+  "what": "The Captain, mocked for keeping the men aboard after dark while sending officers ashore into the sun (29)."
+ },
+ {
+  "type": "word",
+  "key": "faculty",
+  "forms": [
+   "Faculty"
+  ],
+  "leaves": [
+   29
+  ],
+  "what": "In quotation marks: the officers who choose the anchorage at Rio (29)."
+ },
+ {
+  "type": "word",
+  "key": "shoulder-straps",
+  "forms": [
+   "shoulder straps"
+  ],
+  "leaves": [
+   11
+  ],
+  "what": "Slang for the officers: 'an amusing panic was created among the shoulder straps' at the news of five days' coal (11)."
+ },
+ {
+  "type": "word",
+  "key": "foggism",
+  "forms": [
+   "foggism"
+  ],
+  "leaves": [
+   11
+  ],
+  "what": "The 'old foggism of the quarter deck' in fearing to leave studding sails out overnight (11)."
+ },
+ {
+  "type": "word",
+  "key": "jack",
+  "forms": [
+   "Jack"
+  ],
+  "leaves": [
+   15,
+   19,
+   20,
+   23,
+   32
+  ],
+  "what": "Sailors' slang for the ordinary seaman: Jack and the squall's wash (19), the rain (20), Jacks' mess (23), the auction (32). 'Jack was never intended for a soldier' (15)."
+ },
+ {
+  "type": "word",
+  "key": "john-shark",
+  "forms": [
+   "John"
+  ],
+  "leaves": [
+   22
+  ],
+  "what": "Jocular name for the shark that takes the baited hook; his 'sharkship' is hauled aboard (22)."
+ },
+ {
+  "type": "word",
+  "key": "middy",
+  "forms": [
+   "Middy"
+  ],
+  "leaves": [
+   33
+  ],
+  "what": "Midshipman, in charge of the boat from the French frigate (33)."
+ },
+ {
+  "type": "word",
+  "key": "iron-horse",
+  "forms": [
+   "iron horse"
+  ],
+  "leaves": [
+   32
+  ],
+  "what": "The steam engine: 'the iron horse was whipped up' on sighting land (32)."
+ },
+ {
+  "type": "word",
+  "key": "trap",
+  "forms": [
+   "the traps",
+   "trap will"
+  ],
+  "leaves": [
+   7,
+   31
+  ],
+  "what": "Slang for machinery: 'traps and penny whistle attachments' (7); 'the old trap' for the ship, which must run to Valparaiso (31)."
+ },
+ {
+  "type": "word",
+  "key": "penny-whistle",
+  "forms": [
+   "penny whistle"
+  ],
+  "leaves": [
+   7
+  ],
+  "what": "'Traps and penny whistle attachments' of the machinery that might be improved (7)."
+ },
+ {
+  "type": "word",
+  "key": "old-salts",
+  "forms": [
+   "old salts"
+  ],
+  "leaves": [
+   12,
+   14
+  ],
+  "what": "Experienced seamen, who call a mackerel sky a sign of wind (12) and take the catspaws as sign of the NE trades (13, 14)."
+ },
+ {
+  "type": "word",
+  "key": "mackerel-sky",
+  "forms": [
+   "mackerel"
+  ],
+  "leaves": [
+   12
+  ],
+  "what": "'Mackerel sky so called by the old salts' promising more wind (12)."
+ },
+ {
+  "type": "word",
+  "key": "boatswain-bird",
+  "forms": [
+   "Boatswain"
+  ],
+  "leaves": [
+   17
+  ],
+  "what": "Seamen's name for the large white bird with red bill and two long tail feathers (17)."
+ },
+ {
+  "type": "word",
+  "key": "skipjacks",
+  "forms": [
+   "Skipjacks"
+  ],
+  "leaves": [
+   19
+  ],
+  "what": "Fish seen around the ship, none taken (19)."
+ },
+ {
+  "type": "word",
+  "key": "nautilus",
+  "forms": [
+   "Nautilus"
+  ],
+  "leaves": [
+   14
+  ],
+  "what": "Floating creatures with little sails abounding in that part of the ocean (14)."
+ },
+ {
+  "type": "word",
+  "key": "portuguese-man-of-war",
+  "forms": [
+   "Portugese men of war"
+  ],
+  "leaves": [
+   13
+  ],
+  "what": "Seen in large numbers, taken as sign of the NE trades (13)."
+ },
+ {
+  "type": "word",
+  "key": "en-masse",
+  "forms": [
+   "en masse"
+  ],
+  "leaves": [
+   21
+  ],
+  "what": "French phrase: the men 'turned to en masse to scrub their clothes' (21)."
+ },
+ {
+  "type": "word",
+  "key": "lorgnetts",
+  "forms": [
+   "lorgnetts"
+  ],
+  "leaves": [
+   24
+  ],
+  "what": "Opera glasses turned on the ladies of the Cromwell (24)."
+ },
+ {
+  "type": "word",
+  "key": "instanter",
+  "forms": [
+   "instanter"
+  ],
+  "leaves": [
+   19,
+   29
+  ],
+  "what": "Latin-derived 'at once': the propeller aired 'instanter' (19); the anchor submerged 'instanter' (29)."
+ },
+ {
+  "type": "word",
+  "key": "none-est",
+  "forms": [
+   "none est-"
+  ],
+  "leaves": [
+   34
+  ],
+  "what": "Latin 'non est': the lighter was 'none est-' (34)."
+ },
+ {
+  "type": "word",
+  "key": "boreas",
+  "forms": [
+   "Boreas"
+  ],
+  "leaves": [
+   35
+  ],
+  "what": "'Old Boreas', the north wind, personified as in a contrary mood (35)."
+ },
+ {
+  "type": "word",
+  "key": "dagoes",
+  "forms": [
+   "Dagoes"
+  ],
+  "leaves": [
+   31
+  ],
+  "what": "Slang in quotation marks for the Brazilians who run the Rio ferries (31)."
+ },
+ {
+  "type": "word",
+  "key": "joe-portugese",
+  "forms": [
+   "Joe Portugese"
+  ],
+  "leaves": [
+   33
+  ],
+  "what": "Seamen's nickname for the Portuguese or Brazilian bumboat man who sells fruit to the men at St Catherina (33)."
+ },
+ {
+  "type": "goods",
+  "key": "coal",
+  "forms": [
+   "coal"
+  ],
+  "leaves": [
+   7,
+   10,
+   11,
+   12,
+   13,
+   14,
+   19,
+   23,
+   29,
+   31,
+   33,
+   34,
+   35
+  ],
+  "what": "Coal for the engines: rationed to 40 buckets a watch (10), five days' supply (11, 12, 14), 4 buckets an hour for the screw (19), seventeen tons left (23), 115 tons taken near Rio (31), about 3000 tons of Government coal at St Catherina (34, 35)."
+ },
+ {
+  "type": "goods",
+  "key": "fruit",
+  "forms": [
+   "fruits",
+   "fruit"
+  ],
+  "leaves": [
+   31,
+   33
+  ],
+  "what": "Fruit bought at Rio, 'the only thing that was cheap' (31), and brought by canoes at St Catherina, cheaper than at Rio (33)."
+ },
+ {
+  "type": "goods",
+  "key": "fowl",
+  "forms": [
+   "fowl"
+  ],
+  "leaves": [
+   33
+  ],
+  "what": "Fowl offered by canoes at St Catherina at prices that damaged the demand (33)."
+ },
+ {
+  "type": "goods",
+  "key": "ice",
+  "forms": [
+   "cargo of ice"
+  ],
+  "leaves": [
+   24
+  ],
+  "what": "Supposed cargo of the ship Cromwell, bound for Calcutta (24)."
+ },
+ {
+  "type": "goods",
+  "key": "clothes-cloth",
+  "forms": [
+   "clothes",
+   "cloth"
+  ],
+  "leaves": [
+   11,
+   15,
+   21
+  ],
+  "what": "The Purser sells clothes and cloth to the officers (11); the men sew over the Purser's clothes (15)."
+ },
+ {
+  "type": "goods",
+  "key": "champagne",
+  "forms": [
+   "champagne"
+  ],
+  "leaves": [
+   8
+  ],
+  "what": "Part of the Christmas dinner (8)."
+ },
+ {
+  "type": "goods",
+  "key": "provisions",
+  "forms": [
+   "provisions"
+  ],
+  "leaves": [
+   31
+  ],
+  "what": "Fresh provisions laid in at Rio (31)."
+ }
+]

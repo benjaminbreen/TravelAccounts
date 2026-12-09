@@ -1,0 +1,35 @@
+[
+ {
+  "first": "contend",
+  "second": "content",
+  "correct": "contend",
+  "verdict": "first"
+ },
+ {
+  "first": "2½",
+  "second": "2 1/2",
+  "correct": "2½",
+  "verdict": "equivalent",
+  "note": "Fraction notation; written 2 with 1/2 as a stacked fraction."
+ },
+ {
+  "first": "Lea",
+  "second": "Lea",
+  "correct": "La",
+  "verdict": "neither",
+  "note": "Proper name 'La Plata'. The loop after L is the tail of the capital, the same form as in 'Lieut' on this page."
+ },
+ {
+  "first": "commission",
+  "second": "ommission",
+  "correct": "ommission",
+  "verdict": "second",
+  "note": "Writer's spelling."
+ },
+ {
+  "first": "done",
+  "second": "some",
+  "correct": "some",
+  "verdict": "second"
+ }
+]

@@ -1,0 +1,31 @@
+{
+  "leaf": 42,
+  "kind": "journal",
+  "running_head": "Atlantic Ocean.",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "June-",
+      "date_iso": "1860-06-24",
+      "place_ms": "",
+      "text": "hauled on the port quarter. and blew\nquite a fresh breeze. but wind or no\nwind when the screw starts it has got\nto work a stated time before it comes\nup again. The condenser works all\nright again to the great satisfaction\nof all concerned. The difficulty appeared\nto be in the outboard discharge of the\nfresh water hot-well. which took in salt\nwater when the ship rolled. After the\nvalve was overhauled and repacked. the\ncondenser gave no trouble whatever.\nLat. 33° 28' S\nLong. 47° 37' W.",
+      "lat_ms": "Lat. 33° 28' S",
+      "lon_ms": "Long. 47° 37' W.",
+      "lat": -33.47,
+      "lon": -47.62
+    },
+    {
+      "continued": false,
+      "date_ms": "Mond[ay] 25th,",
+      "date_iso": "1860-06-25",
+      "place_ms": "Atlantic Ocean",
+      "text": "Fine breeze last night\nand the greater part of the day.\nbut it has been rather baffling. We\nkept our course however. An experiment\nwas tried with the screw this morning\nto satisfy the Capt[ain]. The engines were\nstopped and the blades of the screw placed\nupright to see how much it would retard\nthe speed of the ship under sail. A few\nminutes trial sufficed him. and we went\nahead again. What the result was I\nhave not learned. The wind hauling\nahead all sail was taken in and we\nwent on under steam; engine making about\n50 turns. ship making about 6 knots.\nWind abeam with all sail set. strong breeze\nscrew making 50 turns. \"8-6\" knots. A\nFrench barque and another \"ship\" passed us this\nafternoon\nLat. 35° 00 S\nLong. 50° 00 W",
+      "lat_ms": "Lat. 35° 00 S",
+      "lon_ms": "Long. 50° 00 W",
+      "lat": -35.0,
+      "lon": -50.0
+    }
+  ],
+  "uncertain": "Pencil [37] top right. 'speed', 'trial' and 'sufficed' are written with unclear vowels ('spied'/'treal'/'suffieed' possible); read as modern forms where the letters are ambiguous. '\"8-6\" knots' has quotation marks around 8-6 as written; reading of 8 uncertain. 'ship' in 'another ship' appears in quotation marks (\"ship\"). Entry for the 24th began on leaf 41.",
+  "summary": "The 24th ends with a fresh breeze and the condenser working again after the outboard discharge valve is repacked; on the 25th a trial is made with the screw blades upright to test the drag under sail, then the ship goes on under steam at about 6 knots, passed by a French barque and another vessel."
+}

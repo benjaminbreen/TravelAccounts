@@ -1,0 +1,30 @@
+[
+  {
+    "first": "",
+    "second": "Tues 6",
+    "correct": "Tues 6",
+    "verdict": "equivalent",
+    "note": "margin date; first reading has it in date_ms"
+  },
+  {
+    "first": "influence",
+    "second": "influen",
+    "correct": "influenc[clipped]",
+    "verdict": "unreadable",
+    "note": "line end tight at the binding; final letter not in the image"
+  },
+  {
+    "first": "",
+    "second": "Wednes 7",
+    "correct": "Wednes 7",
+    "verdict": "equivalent",
+    "note": "margin date; first reading has it in date_ms"
+  },
+  {
+    "first": "most",
+    "second": "vast",
+    "correct": "most",
+    "verdict": "first",
+    "note": "m with the writer's lead-in hook; cf. most on 0109"
+  }
+]

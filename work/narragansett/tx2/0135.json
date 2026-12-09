@@ -1,0 +1,45 @@
+{
+ "leaf": 135,
+ "kind": "journal",
+ "running_head": "Callao.",
+ "entries": [
+  {
+   "continued": false,
+   "date_ms": "Jan 4th 1861. — Mond 7th.",
+   "date_iso": "1861-01-07",
+   "place_ms": "Callao.",
+   "margin": "1861.",
+   "text": "Jan[uary] 4th 1861. —\nMond[ay] 7th. The usual monotony of\nship routine. The weather is very fine. and\nwarm. All the Engineers studying for the\nexpected examination.",
+   "lat_ms": "",
+   "lon_ms": "",
+   "lat": null,
+   "lon": null
+  },
+  {
+   "continued": false,
+   "date_ms": "Wednes 9th,",
+   "date_iso": "1861-01-09",
+   "place_ms": "Callao.",
+   "margin": "",
+   "text": "Wednes[day] 9th, A very pleasant day, several vessels\ncame in to day. and two or three sailed. The\nBachanta steam frigate of 50 guns. arrived this\nafternoon. with Rear Admiral [gap] of the whit[?]\nwho is the flag officer of the this station. She is\na fine ship of the Minnesota class, but not so\nlarge. She anchored a short distance astern of our\nship.",
+   "lat_ms": "",
+   "lon_ms": "",
+   "lat": null,
+   "lon": null
+  },
+  {
+   "continued": false,
+   "date_ms": "Thurs 10th,",
+   "date_iso": "1861-01-10",
+   "place_ms": "Callao.",
+   "margin": "",
+   "text": "Thurs[day] 10th, The Bachanta saluted the port\nthis morning with 21 guns which was promptly returned\nby the castle. A large number of soldiers were down\non the point this morning early. drilling and going\nthrough a sham fight, probably with a real one in\nview with the Bolivians at some future time. as they\nare on bad terms with each other at the present\ntime. Last night Mr Badlam called on the valiant\n_Capitan_ to inquire the reason why our light was refused,\nand met with a most crusty reception. from the old\nveteran. and the request for a light refused point\nblank with some very pointed suggestions about the\ngeneral deportment of the Engineers. which afforded\na vast deal of amusement to the mess. when they\nlearned the result of the interview. A barrel of\nwhiskey that came aboard a few days since for one\nor two of the mess. excited his ire. and he wanted\nsome opportunity to show his spite and this little\naffair occurred just in time. However it will blow\nover in a short time. and the old fellow will wear\nhis good humor again.",
+   "lat_ms": "",
+   "lon_ms": "",
+   "lat": null,
+   "lon": null
+  }
+ ],
+ "uncertain": "Dec 25 to Jan 4 gap: new year heading 'Jan 4th 1861.' then Mond 7th. Blank left after 'Rear Admiral' for a name; 'of the whit[?]' cut off at edge. 'Bachanta' ship name read as written (letters 'Bach' doubtful). 'refused' (first, 'was refused,') ending crowded. Small superscript marks before 'The' / 'Thurs' not transcribed. Day and month abbreviations expanded by me.",
+ "summary": "At Callao, January 1861: engineers study for an expected examination; a steam frigate of 50 guns with a Rear Admiral arrives and salutes the port; Mr Badlam is refused a light by the Capitan, which amuses the engineers' mess."
+}

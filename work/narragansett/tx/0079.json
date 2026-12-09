@@ -1,0 +1,31 @@
+{
+  "leaf": 79,
+  "kind": "journal",
+  "running_head": "Callao.",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "",
+      "date_iso": "1860-09-03",
+      "place_ms": "",
+      "text": "I do not fancy the model of her\nstern and some other arrangements\nabout her hull. For safety and comfort\nshe can not be surpassed by any\nAmerican boats that have ever been on\nthis coast. Saturday night at 15 minute[s][clipped]\nbefore 12 experienced a slight shock of\nan earthquake, which awoke several of\nthe men in their hammocks, and quite\nalarmed. our worthy captain who is reported\nto have left his cabin in shirt-tail.\nThese shocks are common occurrences in\nthis country, so we must get to them,\nand then their novelty will wear off and\nexcite no interest.",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Tues 4th",
+      "date_iso": "1860-09-04",
+      "place_ms": "",
+      "text": "I visited the town this afterno[on][clipped]\nfor a short time, but there is but little\nto interest or amuse one. I found the\ncity much improved, and much enlarged\nthat is in the way of Spanish countries.\nThe castle has been much altered in some\nparts, but on the whole going to ruin.\nThe embankment around the ditch\nhas been cut away in some parts to destroy\nthe use of the ditch, to prevent any force\nobtaining and holding the castle in case of\na revolution, as the party which gets\nit holds the country. This is on the\nprinciple of cutting off one's nose to spite\nthe face, for a foreign force could easily\nobtain possession of this fortification. if they\nhad the courage to storm it, now that it\nis weakened of one of its most formidable\ndefences. I went down on the point to",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "Running head 'Callao.'; the margin 'Sept -' at the top applies. The top entry has no date and carries on from the 'although' at the foot of leaf 0078 (Mond 3d), so it is marked continued. 'Tues 4th' is as written; 4 September 1860 was a Tuesday. 'her' in the first line is taken to refer to the Bogota. Line-end letters in 'minute[s]' and 'afterno[on]' are missing from the image. The Tues 4th entry ends at the foot of the page with 'to' and continues on the next leaf (0080). The pencil page number at top left is faint and not transcribed.",
+  "summary": "Callao, 3 to 4 September 1860. The writer does not like the model of the Bogota's stern but finds her safer and more comfortable than any American boat on the coast. An earthquake shock on Saturday night wakes several men, and the captain is said to have left his cabin in his shirt. On 4 September the writer visits the town, finds it improved, the castle going to ruin, and the embankment round the ditch cut away to stop a force holding it."
+}

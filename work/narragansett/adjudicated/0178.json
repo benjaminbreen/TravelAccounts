@@ -1,0 +1,22 @@
+[
+  {
+    "first": "July",
+    "second": "",
+    "correct": "July",
+    "verdict": "equivalent",
+    "note": "margin month; the first reader copied it into the text, the second put it in date_ms"
+  },
+  {
+    "first": "pocket",
+    "second": "rocket",
+    "correct": "rocket",
+    "verdict": "second"
+  },
+  {
+    "first": "comnet",
+    "second": "commet",
+    "correct": "commet",
+    "verdict": "second",
+    "note": "writer's spelling"
+  }
+]

@@ -1,0 +1,16 @@
+[
+ {
+  "first": "bluff",
+  "second": "bluf",
+  "correct": "bluf",
+  "verdict": "second",
+  "note": "Writer's spelling."
+ },
+ {
+  "first": "bluff",
+  "second": "bluf",
+  "correct": "bluf",
+  "verdict": "second",
+  "note": "Writer's spelling."
+ }
+]

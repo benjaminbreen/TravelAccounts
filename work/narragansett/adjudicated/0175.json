@@ -1,0 +1,50 @@
+[
+  {
+    "first": "spirit",
+    "second": "sport ?",
+    "correct": "sport(?)",
+    "verdict": "second",
+    "note": "the writer wrote 'sport' followed by his own '(?)'"
+  },
+  {
+    "first": "gratifies",
+    "second": "gratiffies",
+    "correct": "gratiffies",
+    "verdict": "second",
+    "note": "writer's spelling"
+  },
+  {
+    "first": "indispen",
+    "second": "indespen",
+    "correct": "indespen",
+    "verdict": "second",
+    "note": "writer's spelling (indespen-sible)"
+  },
+  {
+    "first": "one",
+    "second": "on",
+    "correct": "one",
+    "verdict": "first",
+    "note": "the writer repeated 'one': 'one one of the principal streets'"
+  },
+  {
+    "first": "committee",
+    "second": "com ittee",
+    "correct": "comittee",
+    "verdict": "second",
+    "note": "divided com-/ittee across the line, one m"
+  },
+  {
+    "first": "justification",
+    "second": "purification",
+    "correct": "purification",
+    "verdict": "second"
+  },
+  {
+    "first": "intelligen",
+    "second": "intelligent",
+    "correct": "intelligent",
+    "verdict": "second",
+    "note": "the -nt is squeezed in at the line end and is in the image"
+  }
+]

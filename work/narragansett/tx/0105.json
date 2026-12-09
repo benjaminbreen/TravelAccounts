@@ -1,0 +1,31 @@
+{
+  "leaf": 105,
+  "kind": "journal",
+  "running_head": "Callao.",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "Fri 12",
+      "date_iso": "1860-10-12",
+      "place_ms": "",
+      "text": "A very eventful day for our\nship. for the first court martial was held\nto day. to try one of the seamen for insolence\nto the officer of the deck, a week ago. The\nlearned court adjourned without coming to any\ndecision. and will probably close the case tomorrow.\nThere will be enough of them hereafter now\nthe ice is broken. and poor Jack will have to\nbridle his tongue, or his wages will sadly reduced\nat the end of his cruise. This Station seems to\nbe prolific of court martials. and our ship will\ndoubtless contribute her share to sustain the\ncharacter of the station.\nLand was almost seen on the Starboard\nbeam this afternoon, and two sails on the port\nbeam. but so distant that they could not be\nmade out. We were 215 miles from our port\nto day at 12 M. and most probably we shall\ntry the black diamond breeze to-morrow. and\nhurry the old boat up a little.\nLat. 6° 23' S\nLong. 81° 25' W",
+      "lat_ms": "Lat. 6° 23' S",
+      "lon_ms": "Long. 81° 25' W",
+      "lat": -6.38,
+      "lon": -81.42
+    },
+    {
+      "continued": false,
+      "date_ms": "Sat 13",
+      "date_iso": "1860-10-13",
+      "place_ms": "",
+      "text": "Land ho! this morning. and we\nhave been running close to it all day,\nseeing the surf some of the time. We have\nhad a glorious breeze this afternoon, making\nour 8 knots and more. passed an spoke the\nAmerican schooner Page[?] of an from San Francisco\nbound to Paita. A steamer passed us last\nnight and a ship also. This evening Aunt\nBetty got himself in the family way[?] and gave\nthe order to lower the screw. and start the fires.\nin anticipation of some imaginary catastrophe to\nhappen to night. However Uncle Sam has to",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "'Sat[urday] 13' and 'Fri 12' are read from the margin; the weekdays fit 1860. The Fri 12 entry carries the latitude and longitude lines written after it. 'Page[?] of an' is doubtful, perhaps a schooner's name. 'family way[?]' and 'Aunt Betty got himself' are read as written but the phrase is not clear; 'Aunt Betty' is a nickname, apparently for the captain. The Sat 13 entry runs over to the next leaf (ends 'Uncle Sam has to'). The pencilled page number in the corner is faint and not read.",
+  "summary": "Off the Peruvian coast, 12 and 13 October 1860. On the 12th the first court martial is held on the ship, of a seaman for insolence to the officer of the deck; the court adjourns without a decision. The ship is 215 miles from port, with a position given. On the 13th the land is sighted and the ship runs close to it all day; an American schooner from San Francisco bound for Paita is spoken, and the captain, nicknamed Aunt Betty, orders the screw lowered and the fires started against some imagined danger."
+}

@@ -1,0 +1,1122 @@
+[
+ {
+  "type": "person",
+  "key": "captain-narragansett",
+  "forms": [
+   "Captain Timothy",
+   "Timothy",
+   "Capt",
+   "Captain",
+   "old man",
+   "gallant skipper"
+  ],
+  "leaves": [
+   38,
+   39,
+   42,
+   43,
+   44,
+   48,
+   49,
+   52,
+   53,
+   54,
+   58,
+   62,
+   63,
+   65,
+   66,
+   67,
+   68,
+   71
+  ],
+  "what": "The ship's captain, unnamed except as Capt[ain] Timothy (67) and 'Timothy' (65), probably a nickname or the real name; the leaf 65 line is 'For once in his natural life, Timothy carried sail' (65). He saves coal for the Straits (38), is alarmed when the propeller fall parts (63) and acts ludicrously when the cable runs out at Valparaiso (67). 'the old man' (62) is a rumour that he would leave the Straits in the morning."
+ },
+ {
+  "type": "person",
+  "key": "governor-gaines",
+  "forms": [
+   "Governor Gaines"
+  ],
+  "leaves": [
+   37
+  ],
+  "what": "Governor Gaines of Oregon, whose two daughters died of yellow fever in 1851 on board the Supply and are buried at St Catherina (37)."
+ },
+ {
+  "type": "person",
+  "key": "governor-sandy-point",
+  "forms": [
+   "Govenor"
+  ],
+  "leaves": [
+   52,
+   53,
+   54
+  ],
+  "what": "Unnamed Chilian governor of the penal colony at Sandy Point; comes off to the ship, rules with unlimited power, ill-treats the men (52), fears for the supply ship (53) and sends two deer to the officers (54)."
+ },
+ {
+  "type": "person",
+  "key": "rip-van-winkle",
+  "forms": [
+   "Rip Van Winkle"
+  ],
+  "leaves": [
+   43
+  ],
+  "what": "Washington Irving's character, used to describe the ship's slow progress (43)."
+ },
+ {
+  "type": "person",
+  "key": "aesop",
+  "forms": [
+   "Æsop"
+  ],
+  "leaves": [
+   65
+  ],
+  "what": "Fitch cites Æsop's fable of the timid made bold to explain the captain's carrying sail (65)."
+ },
+ {
+  "type": "ship",
+  "key": "supply",
+  "forms": [
+   "Supply"
+  ],
+  "leaves": [
+   37
+  ],
+  "what": "U S Ship Supply, on board which Governor Gaines's daughters died of yellow fever in 1851 (37)."
+ },
+ {
+  "type": "ship",
+  "key": "metacomet",
+  "forms": [
+   "Metacomet"
+  ],
+  "leaves": [
+   37
+  ],
+  "what": "Steamer that put up the board marking the graves at St Catherina a year before (37)."
+ },
+ {
+  "type": "ship",
+  "key": "spray",
+  "forms": [
+   "Spray"
+  ],
+  "leaves": [
+   53,
+   60
+  ],
+  "what": "The ship's boat; goes ashore at Sandy Point (53) and takes a shooting party after fowl (60)."
+ },
+ {
+  "type": "ship",
+  "key": "fredonia",
+  "forms": [
+   "Fredonia"
+  ],
+  "leaves": [
+   68
+  ],
+  "what": "Store ship lying moored in shore at Valparaiso with the English and French store ships (68)."
+ },
+ {
+  "type": "ship",
+  "key": "lancaster",
+  "forms": [
+   "Lancaster"
+  ],
+  "leaves": [
+   71
+  ],
+  "what": "U.S. ship the Narragansett expects to meet at Callao (71)."
+ },
+ {
+  "type": "ship",
+  "key": "wyoming",
+  "forms": [
+   "Wyoming"
+  ],
+  "leaves": [
+   71
+  ],
+  "what": "U.S. ship the Narragansett expects to meet at Callao (71)."
+ },
+ {
+  "type": "ship",
+  "key": "esmeralda",
+  "forms": [
+   "Esmeralda"
+  ],
+  "leaves": [
+   71
+  ],
+  "what": "Chilian sloop-of-war that steams into Valparaiso from a cruise to search for a volcanic island near Juan Fernandez (71)."
+ },
+ {
+  "type": "ship",
+  "key": "florida",
+  "forms": [
+   "Florida"
+  ],
+  "leaves": [
+   69
+  ],
+  "what": "Ship in which Fitch first visited Valparaiso some ten years earlier (69)."
+ },
+ {
+  "type": "ship",
+  "key": "nary-a-go",
+  "forms": [
+   "Nary-a-go"
+  ],
+  "leaves": [
+   71
+  ],
+  "what": "Name given the Narragansett at Norfolk for her slow speed (71)."
+ },
+ {
+  "type": "ship",
+  "key": "chilian-barque",
+  "forms": [
+   "Chilian bargue"
+  ],
+  "leaves": [
+   58
+  ],
+  "what": "Chilian barque, 35 days out from Valparaiso for Sandy Point with supplies for the colony (58)."
+ },
+ {
+  "type": "place",
+  "key": "st-catherine",
+  "forms": [
+   "St Catherina",
+   "St Catherines",
+   "St. Catherine's",
+   "St Catherine"
+  ],
+  "leaves": [
+   36,
+   37,
+   38
+  ],
+  "what": "Santa Catarina island, Brazil; the ship's coaling stop in June 1860 (36-38). Fitch visits the graves of the Gaines daughters there (37)."
+ },
+ {
+  "type": "place",
+  "key": "rio",
+  "forms": [
+   "Rio"
+  ],
+  "leaves": [
+   37,
+   65,
+   68,
+   69
+  ],
+  "what": "Rio de Janeiro; the ship stopped there (37), compared unfavourably with Valparaiso (68, 69) and the 'old run to Rio' (65)."
+ },
+ {
+  "type": "place",
+  "key": "oregon",
+  "forms": [
+   "Oregon"
+  ],
+  "leaves": [
+   37
+  ],
+  "what": "Destination of Governor Gaines's family (37)."
+ },
+ {
+  "type": "place",
+  "key": "atlantic-ocean",
+  "forms": [
+   "Atlantic Ocean"
+  ],
+  "leaves": [
+   39,
+   40,
+   41,
+   42,
+   43,
+   44,
+   45,
+   46,
+   47,
+   48
+  ],
+  "what": "Heading of the passage south to the Straits, 18 June to 12 July 1860 (39-48)."
+ },
+ {
+  "type": "place",
+  "key": "pacific-ocean",
+  "forms": [
+   "Pacific Ocean",
+   "Pacific"
+  ],
+  "leaves": [
+   39,
+   49,
+   62,
+   63,
+   64,
+   65,
+   66,
+   71
+  ],
+  "what": "Heading of the passage from the Straits to Valparaiso, 24 July to 4 August 1860 (62-66) and out of Valparaiso (71); also named as the ocean beyond the Straits (39, 49)."
+ },
+ {
+  "type": "place",
+  "key": "river-plate",
+  "forms": [
+   "La Plata"
+  ],
+  "leaves": [
+   43
+  ],
+  "what": "River Plate; its current causes a 2.5 knot set against the ship (43)."
+ },
+ {
+  "type": "place",
+  "key": "falkland-islands",
+  "forms": [
+   "Falkland Islands"
+  ],
+  "leaves": [
+   48
+  ],
+  "what": "The captain fears making a lee shore on the Falkland Islands (48)."
+ },
+ {
+  "type": "place",
+  "key": "patagonia",
+  "forms": [
+   "Pantigonia",
+   "Pantagonia"
+  ],
+  "leaves": [
+   46,
+   52,
+   57
+  ],
+  "what": "Patagonia, in the writer's spellings Pantigonia (46, 52) and Pantagonia (57)."
+ },
+ {
+  "type": "place",
+  "key": "straits-of-magellan",
+  "forms": [
+   "Straits of Magellan",
+   "Straits of Maggellan",
+   "Straits"
+  ],
+  "leaves": [
+   38,
+   40,
+   46,
+   47,
+   49,
+   50,
+   51,
+   52,
+   53,
+   54,
+   55,
+   56,
+   57,
+   58,
+   59,
+   60,
+   61,
+   62
+  ],
+  "what": "The Straits of Magellan, entered 13 July 1860 (49, 50) and left 25 July (62)."
+ },
+ {
+  "type": "place",
+  "key": "cape-horn",
+  "forms": [
+   "the Cape"
+  ],
+  "leaves": [
+   49,
+   62
+  ],
+  "what": "'This side of the Cape' (49) and the 'passage around the Cape' (62); presumably Cape Horn."
+ },
+ {
+  "type": "place",
+  "key": "possession-bay",
+  "forms": [
+   "Possession Bay"
+  ],
+  "leaves": [
+   49
+  ],
+  "what": "First anchorage place heading in the Straits, 13 July (49)."
+ },
+ {
+  "type": "place",
+  "key": "virgin-point",
+  "forms": [
+   "Virgin Point"
+  ],
+  "leaves": [
+   50
+  ],
+  "what": "Passed 5 or 6 miles off on entering the Straits, 13 July (50)."
+ },
+ {
+  "type": "place",
+  "key": "the-narrows",
+  "forms": [
+   "Narrows"
+  ],
+  "leaves": [
+   51
+  ],
+  "what": "The Narrows of the Straits, where the crank pin heated on 14 July (51); the reading N is doubtful."
+ },
+ {
+  "type": "place",
+  "key": "gregory-bay",
+  "forms": [
+   "Gregory Bay"
+  ],
+  "leaves": [
+   51
+  ],
+  "what": "Anchorage on the evening of 14 July (51)."
+ },
+ {
+  "type": "place",
+  "key": "sandy-point",
+  "forms": [
+   "Sandy Point"
+  ],
+  "leaves": [
+   52,
+   54,
+   58
+  ],
+  "what": "Chilian penal colony in Famine Reach, visited 15-17 July 1860 (52-54); also named as the barque's destination (58) and where ducks were seen after (58)."
+ },
+ {
+  "type": "place",
+  "key": "famine-reach",
+  "forms": [
+   "Famine Reach"
+  ],
+  "leaves": [
+   52
+  ],
+  "what": "Place heading for Sandy Point (52, 53)."
+ },
+ {
+  "type": "place",
+  "key": "port-famine",
+  "forms": [
+   "Port Famine"
+  ],
+  "leaves": [
+   54
+  ],
+  "what": "Passed on 17 July; remains of the houses seen; named for the starved settlers (54)."
+ },
+ {
+  "type": "place",
+  "key": "st-nicholas-bay",
+  "forms": [
+   "St-Nicholas"
+  ],
+  "leaves": [
+   54
+  ],
+  "what": "Anchorage on 17 July where the canoe people came aboard (54)."
+ },
+ {
+  "type": "place",
+  "key": "borja-bay",
+  "forms": [
+   "Borja Bay"
+  ],
+  "leaves": [
+   58
+  ],
+  "what": "Place heading for 18 July, where the ship left the canoe people (58)."
+ },
+ {
+  "type": "place",
+  "key": "playa-parda",
+  "forms": [
+   "Playa Parda"
+  ],
+  "leaves": [
+   58
+  ],
+  "what": "Place heading for 19 July (58)."
+ },
+ {
+  "type": "place",
+  "key": "point-tamar",
+  "forms": [
+   "Point Tamar"
+  ],
+  "leaves": [
+   59
+  ],
+  "what": "Place heading for 20 July, a bay with very deep water (59)."
+ },
+ {
+  "type": "place",
+  "key": "harbour-of-mercy",
+  "forms": [
+   "Harbour of Mercy",
+   "Port. Mercy"
+  ],
+  "leaves": [
+   60
+  ],
+  "what": "Anchorage 22-23 July (60); written Port. Mercy in the text of the 22d."
+ },
+ {
+  "type": "place",
+  "key": "tierra-del-fuego",
+  "forms": [
+   "Terra Del Fuego"
+  ],
+  "leaves": [
+   57
+  ],
+  "what": "Home, according to a crewman, of the canoe people (57)."
+ },
+ {
+  "type": "place",
+  "key": "antarctic",
+  "forms": [
+   "Antartic"
+  ],
+  "leaves": [
+   62
+  ],
+  "what": "Snowy hills give an idea of 'the Antartic regions' (62)."
+ },
+ {
+  "type": "place",
+  "key": "united-states",
+  "forms": [
+   "the states",
+   "the States"
+  ],
+  "leaves": [
+   43,
+   68
+  ],
+  "what": "Fitch's home country; 'the states' (43, 44)."
+ },
+ {
+  "type": "place",
+  "key": "valparaiso",
+  "forms": [
+   "Valparaiso",
+   "Valvaraiso"
+  ],
+  "leaves": [
+   38,
+   39,
+   47,
+   58,
+   61,
+   62,
+   63,
+   64,
+   66,
+   67,
+   68,
+   69,
+   70
+  ],
+  "what": "The ship's destination; entered 4 August 1860 (66, 67) and left 20 August (71)."
+ },
+ {
+  "type": "place",
+  "key": "callao",
+  "forms": [
+   "Callao"
+  ],
+  "leaves": [
+   68,
+   71
+  ],
+  "what": "Next destination; the American consul there asked the captain to come with speed (68, 71)."
+ },
+ {
+  "type": "place",
+  "key": "santiago",
+  "forms": [
+   "Santiago"
+  ],
+  "leaves": [
+   70
+  ],
+  "what": "A railroad has been begun from Valparaiso to Santiago (70)."
+ },
+ {
+  "type": "place",
+  "key": "andes",
+  "forms": [
+   "Andes"
+  ],
+  "leaves": [
+   70
+  ],
+  "what": "Seen snow-covered from the hills at Valparaiso (70)."
+ },
+ {
+  "type": "place",
+  "key": "juan-fernandez",
+  "forms": [
+   "Juan Fernandez"
+  ],
+  "leaves": [
+   71
+  ],
+  "what": "Near it a volcanic island was reported (71)."
+ },
+ {
+  "type": "place",
+  "key": "norfolk",
+  "forms": [
+   "Norfolk"
+  ],
+  "leaves": [
+   71
+  ],
+  "what": "Where the ship got her nickname Nary-a-go (71)."
+ },
+ {
+  "type": "place",
+  "key": "sicily",
+  "forms": [
+   "Sicily"
+  ],
+  "leaves": [
+   69
+  ],
+  "what": "A revolution there reported in American papers (69)."
+ },
+ {
+  "type": "place",
+  "key": "bourse",
+  "forms": [
+   "Bourse"
+  ],
+  "leaves": [
+   69
+  ],
+  "what": "New building at the head of the mole at Valparaiso, used as reading room and telegraph station (69)."
+ },
+ {
+  "type": "place",
+  "key": "cafe-de-bolsa",
+  "forms": [
+   "Bolsa"
+  ],
+  "leaves": [
+   68
+  ],
+  "what": "Cafe de Bolsa, Valparaiso, where Fitch ate a bountiful dinner (68)."
+ },
+ {
+  "type": "people",
+  "key": "indians-straits",
+  "forms": [
+   "Indians",
+   "Indian"
+  ],
+  "leaves": [
+   51,
+   53,
+   55,
+   56
+  ],
+  "what": "The canoe people met in the Straits on 17 July 1860: two canoes of eight or ten each, chief with yellow flannel on a pole (55); their dress, looks and habits (56, 57). Also 'Indians' seen on a hill (51) and furs obtained from them (53)."
+ },
+ {
+  "type": "people",
+  "key": "patagonians",
+  "forms": [
+   "Pantigonian",
+   "Pantsgonian"
+  ],
+  "leaves": [
+   53,
+   55,
+   57
+  ],
+  "what": "Patagonians, in the writer's spellings; the gigantic race not seen, said to be six and seven feet tall (57); also 'Pantigonian' navy (55) and literature (53)."
+ },
+ {
+  "type": "people",
+  "key": "chileans",
+  "forms": [
+   "Chilians",
+   "Chilian",
+   "Chilean"
+  ],
+  "leaves": [
+   52,
+   53,
+   58,
+   61,
+   70,
+   71
+  ],
+  "what": "Chileans: the colony's flag and supply ship (52, 53), barque (58, 61), and 'South American Yankes' (70)."
+ },
+ {
+  "type": "people",
+  "key": "brazilians",
+  "forms": [
+   "Brazilian"
+  ],
+  "leaves": [
+   36
+  ],
+  "what": "The Brazilian squadron at St Catherina keeps prices high (36)."
+ },
+ {
+  "type": "people",
+  "key": "spanish",
+  "forms": [
+   "Spanish"
+  ],
+  "leaves": [
+   65,
+   69
+  ],
+  "what": "A Spanish bark (65); 'the Spanish people' (69)."
+ },
+ {
+  "type": "people",
+  "key": "french",
+  "forms": [
+   "Frenck",
+   "French"
+  ],
+  "leaves": [
+   42,
+   68,
+   70
+  ],
+  "what": "A French barque passed (42) and the French store ship (68)."
+ },
+ {
+  "type": "people",
+  "key": "scots",
+  "forms": [
+   "Scotchman",
+   "Scotch"
+  ],
+  "leaves": [
+   54,
+   70
+  ],
+  "what": "The prisoner at Sandy Point is a Scotchman (54); the Valparaiso railway is run by Scotch and English (70)."
+ },
+ {
+  "type": "people",
+  "key": "english",
+  "forms": [
+   "English"
+  ],
+  "leaves": [
+   52,
+   53,
+   68,
+   69,
+   70
+  ],
+  "what": "English flags and store ship at Valparaiso (68); English spoken there (69)."
+ },
+ {
+  "type": "people",
+  "key": "americans",
+  "forms": [
+   "American",
+   "Yankes",
+   "Yanke"
+  ],
+  "leaves": [
+   36,
+   53,
+   59,
+   65,
+   67,
+   68,
+   69,
+   70
+  ],
+  "what": "Americans: American flags at Valparaiso (68); 'Yanke man of war' (67); 'Yankes' (68)."
+ },
+ {
+  "type": "people",
+  "key": "saxons",
+  "forms": [
+   "Saxon"
+  ],
+  "leaves": [
+   69
+  ],
+  "what": "'The Saxon race' (69)."
+ },
+ {
+  "type": "people",
+  "key": "feejees",
+  "forms": [
+   "Feejee"
+  ],
+  "leaves": [
+   70
+  ],
+  "what": "An American would be no more tolerated on the railroad than a Feejee (70)."
+ },
+ {
+  "type": "word",
+  "key": "grand-vizier",
+  "forms": [
+   "Grand Viszier",
+   "Viszier"
+  ],
+  "leaves": [
+   36
+  ],
+  "what": "Nickname for the first lieutenant; he sends for the ward room steward and takes the eggs and fowls brought by bum-boats (36)."
+ },
+ {
+  "type": "word",
+  "key": "luff",
+  "forms": [
+   "luffs",
+   "Luff",
+   "Leuff"
+  ],
+  "leaves": [
+   43,
+   71
+  ],
+  "what": "Sailors' slang for lieutenant: 'the luffs' (43), 'the Luff' (43), '1st Leuff' (71)."
+ },
+ {
+  "type": "word",
+  "key": "dago",
+  "forms": [
+   "Dago"
+  ],
+  "leaves": [
+   36,
+   69
+  ],
+  "what": "Slang for Brazilians and South Americans: 'unfortunate Dago' (36); 'Dago city Rio' (69)."
+ },
+ {
+  "type": "word",
+  "key": "dons",
+  "forms": [
+   "Dons",
+   "Don"
+  ],
+  "leaves": [
+   64,
+   65
+  ],
+  "what": "Slang for Spanish or Chilean gentlemen or officers: 'the Dons' expected to visit (64), 'the Don' (65)."
+ },
+ {
+  "type": "word",
+  "key": "jack",
+  "forms": [
+   "Jack"
+  ],
+  "leaves": [
+   46,
+   55
+  ],
+  "what": "Slang for the common seaman: 'pleased Jack very much' (46); Jack gives the Indians old clothes (55)."
+ },
+ {
+  "type": "word",
+  "key": "bum-boats",
+  "forms": [
+   "bum-boats"
+  ],
+  "leaves": [
+   36
+  ],
+  "what": "Bum-boats come off with fruit to sell and are searched for liquor (36)."
+ },
+ {
+  "type": "word",
+  "key": "main-brace-spliced",
+  "forms": [
+   "main brace"
+  ],
+  "leaves": [
+   46
+  ],
+  "what": "'The main brace was spliced' means an extra tot of grog (46)."
+ },
+ {
+  "type": "word",
+  "key": "tot",
+  "forms": [
+   "tot"
+  ],
+  "leaves": [
+   46
+  ],
+  "what": "'The first extra tot of grog' (46)."
+ },
+ {
+  "type": "word",
+  "key": "cypher",
+  "forms": [
+   "Cypher"
+  ],
+  "leaves": [
+   46
+  ],
+  "what": "Someone invited by the Ward Room mess to dinner on the Fourth of July (46); apparently a nickname, unidentified."
+ },
+ {
+  "type": "word",
+  "key": "old-nep",
+  "forms": [
+   "Neptune",
+   "old Nep"
+  ],
+  "leaves": [
+   49,
+   51,
+   60
+  ],
+  "what": "The sea-god as a figure for the sea: 'old Nep' (51), 'old Neptune' (49, 60)."
+ },
+ {
+  "type": "word",
+  "key": "old-man",
+  "forms": [
+   "old man"
+  ],
+  "leaves": [
+   62
+  ],
+  "what": "The captain, in the rumour that he was leaving in the morning (62)."
+ },
+ {
+  "type": "word",
+  "key": "timothy",
+  "forms": [
+   "Timothy"
+  ],
+  "leaves": [
+   65,
+   67
+  ],
+  "what": "Fitch's name for the captain: 'Timothy carried sail' (65), 'Capt Timothy' (67)."
+ },
+ {
+  "type": "word",
+  "key": "skouse",
+  "forms": [
+   "skouse"
+  ],
+  "leaves": [
+   61
+  ],
+  "what": "Quoted as the food boiled with firewood by the boat's crew, ie scouse (61)."
+ },
+ {
+  "type": "word",
+  "key": "pharaohs-lean-kine",
+  "forms": [
+   "Pharaoh's lean kine"
+  ],
+  "leaves": [
+   61
+  ],
+  "what": "A goose that was thin, from Genesis (61)."
+ },
+ {
+  "type": "word",
+  "key": "uncle-sam",
+  "forms": [
+   "Uncle Sam"
+  ],
+  "leaves": [
+   50
+  ],
+  "what": "Uncle Sam's sloop of war, ie an American ship (50)."
+ },
+ {
+  "type": "word",
+  "key": "salt-horse",
+  "forms": [
+   "salt horse"
+  ],
+  "leaves": [
+   56
+  ],
+  "what": "Salt beef, fed to the Indians with hard tack (56)."
+ },
+ {
+  "type": "word",
+  "key": "hard-tack",
+  "forms": [
+   "hard tack"
+  ],
+  "leaves": [
+   56
+  ],
+  "what": "Ship's biscuit given to the Indians (56)."
+ },
+ {
+  "type": "word",
+  "key": "shoulder-straps",
+  "forms": [
+   "shoulder straps",
+   "shoulder strap"
+  ],
+  "leaves": [
+   44,
+   67
+  ],
+  "what": "Slang for officers: 'all the shoulder straps and blue jackets' (67); 'tomorrow morning' strap (44)."
+ },
+ {
+  "type": "word",
+  "key": "blue-jackets",
+  "forms": [
+   "blue jackets"
+  ],
+  "leaves": [
+   67
+  ],
+  "what": "Slang for the crew (67)."
+ },
+ {
+  "type": "word",
+  "key": "french-leave",
+  "forms": [
+   "French leave"
+  ],
+  "leaves": [
+   70
+  ],
+  "what": "Two men deserted at Valparaiso (70)."
+ },
+ {
+  "type": "word",
+  "key": "ad-lib",
+  "forms": [
+   "ad lib"
+  ],
+  "leaves": [
+   60
+  ],
+  "what": "Latin 'ad libitum', of snow and hail (60)."
+ },
+ {
+  "type": "word",
+  "key": "instanter",
+  "forms": [
+   "instanter"
+  ],
+  "leaves": [
+   36
+  ],
+  "what": "Latin, 'at once' (36)."
+ },
+ {
+  "type": "word",
+  "key": "down-east-lumberman",
+  "forms": [
+   "down east lumberman",
+   "downe east lumberman"
+  ],
+  "leaves": [
+   40,
+   59
+  ],
+  "what": "Simile for a heavily wallowing ship (40, 59)."
+ },
+ {
+  "type": "word",
+  "key": "old-fogy",
+  "forms": [
+   "old fogy"
+  ],
+  "leaves": [
+   71
+  ],
+  "what": "'Old fogy style', of slow steaming (71)."
+ },
+ {
+  "type": "word",
+  "key": "droger",
+  "forms": [
+   "droger"
+  ],
+  "leaves": [
+   67
+  ],
+  "what": "Slow coasting vessel; 'poking in like an old droger' (67)."
+ },
+ {
+  "type": "word",
+  "key": "cat",
+  "forms": [
+   "the cat"
+  ],
+  "leaves": [
+   52
+  ],
+  "what": "The cat-o'-nine-tails, used on the men at Sandy Point (52)."
+ },
+ {
+  "type": "word",
+  "key": "south-american-yankes",
+  "forms": [
+   "South American Yankes"
+  ],
+  "leaves": [
+   70
+  ],
+  "what": "The Chileans' cognomen (70)."
+ },
+ {
+  "type": "word",
+  "key": "propellar-duck",
+  "forms": [
+   "propellar or side wheel duck"
+  ],
+  "leaves": [
+   61
+  ],
+  "what": "Name for a steamer duck (61)."
+ },
+ {
+  "type": "person",
+  "key": "gray",
+  "forms": [
+   "Gray"
+  ],
+  "leaves": [
+   57
+  ],
+  "what": "A man of the crew who says the canoe people belong to Terra Del Fuego and are inferior to the Patagonians (57)."
+ }
+]

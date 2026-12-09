@@ -1,0 +1,53 @@
+{
+  "leaf": 20,
+  "kind": "journal",
+  "running_head": "Atlantic Ocean",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "Fri[day] 4th",
+      "date_iso": "1860-05-04",
+      "place_ms": "",
+      "text": "Light baffling wind from\nS E all day. Saw several vessels very\ndistant.\n[marginal note, bracketed to 'Thurs 3d']\nLat 1° 14' N\nLong 25° 50' W",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Sat[urday] 5th",
+      "date_iso": "1860-05-05",
+      "place_ms": "",
+      "text": "Light breeze and calms the\nmost of the day; wind S E steering by\nthe wind on the Port tack. Saw a large\nship on the lee bow steering the same\ncourse; we gained on her slowly and at\nsunset she was about 6 or 8 miles distant.\nThis evening it is very pleasant, with\na bright moonlight. smooth sea and very\nlight breeze.\nLat 0° 59' S\nLong 26° 53' W",
+      "lat_ms": "Lat 0° 59' S",
+      "lon_ms": "Long 26° 53' W",
+      "lat": -0.9833,
+      "lon": -26.8833
+    },
+    {
+      "continued": false,
+      "date_ms": "Sund[ay] 6th",
+      "date_iso": "1860-05-06",
+      "place_ms": "",
+      "text": "Moderate breeze with considerable\nswell steering by the wind on the Port-tack.\nThis afternoon the wind hauled more to\nthe Eastward enabling the ship to go her\ncourse S 1/2 W. Very fine weather and very\nwarm. thermometer nearly 100°!\nLat 2° 08' S\nLong 27° 51' W",
+      "lat_ms": "Lat 2° 08' S",
+      "lon_ms": "Long 27° 51' W",
+      "lat": -2.1333,
+      "lon": -27.85
+    },
+    {
+      "continued": false,
+      "date_ms": "Mond[ay] 7th",
+      "date_iso": "1860-05-07",
+      "place_ms": "",
+      "text": "Fine breeze today from the\nS E, with a long heavy ground swell.\nSaw several sails, and one, a herm[?] brig\nshowing Hamburg Colors passed about\na mile distant. All hands were called to\nquarters this morning by the roll of the drum\nand the thrilling notes of the fife. By way of\nvariety we had a smart rain squall about noon\nwhich washed down the ship in good style, and\ngave Jack some fresh water for a wash.\nLat 3° 44' S\nLong 28° 17' W",
+      "lat_ms": "Lat 3° 44' S",
+      "lon_ms": "Long 28° 17' W",
+      "lat": -3.7333,
+      "lon": -28.2833
+    }
+  ],
+  "uncertain": "Page marked [15] in the top right corner by a later hand (page count). The brace and 'Thurs 3d' in the margin of the 4th: the Lat 1° 14' N / Long 25° 50' W lines are written against the 3rd May (leaf 0019 gives 0° 6' N, 25° 52' W for that day). The 4th entry's own position is not given. 'herm[?] brig' (7th) is not read with certainty. The Lat/Long line on 6 May sits at the foot of the top half and is transcribed once. The 7th entry ends at the foot of the leaf.",
+  "summary": "Near the Line and then south of it, 4 to 7 May 1860, at about 1 degree N to 4 degrees S, 25 to 28 degrees W. Light winds and calms, then a fine breeze. The thermometer reaches nearly 100 degrees. A Hamburg-coloured brig passes at a mile. All hands are called to quarters with the drum and fife, and a rain squall washes the ship down."
+}

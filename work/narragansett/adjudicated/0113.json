@@ -1,0 +1,43 @@
+[
+  {
+    "first": "",
+    "second": "Wednes 24",
+    "correct": "Wednes 24",
+    "verdict": "equivalent",
+    "note": "margin date; first reading has it in date_ms"
+  },
+  {
+    "first": "abou",
+    "second": "about",
+    "correct": "about",
+    "verdict": "second"
+  },
+  {
+    "first": "",
+    "second": "Lat 0 30 N Long 81 34 W Thurs 25",
+    "correct": "Lat 0 30 N Long 81 34 W Thurs 25",
+    "verdict": "equivalent",
+    "note": "position and margin date; first has them in lat_ms/lon_ms and date_ms"
+  },
+  {
+    "first": "",
+    "second": "Lat 1 19 N Long 80 47 W Fri 26",
+    "correct": "Lat 1 19 N Long 80 47 W Fri 26",
+    "verdict": "equivalent",
+    "note": "position and margin date; first has them in lat_ms/lon_ms and date_ms"
+  },
+  {
+    "first": "",
+    "second": "Lat 3 16 N Long 80 23 W Sat 27",
+    "correct": "Lat 3 16 N Long 80 23 W Sat 27",
+    "verdict": "equivalent",
+    "note": "position and margin date; first has them in lat_ms/lon_ms and date_ms"
+  },
+  {
+    "first": "",
+    "second": "Lat 6 02 N Long 79 49 W",
+    "correct": "Lat 6 02 N Long 79 49 W",
+    "verdict": "equivalent",
+    "note": "position; first has it in lat_ms/lon_ms. The 40-word gap between the readings is these positions and dates only; no prose is missing from either"
+  }
+]

@@ -1,0 +1,42 @@
+{
+  "leaf": 104,
+  "kind": "journal",
+  "running_head": "Callao.",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "Oct",
+      "date_iso": "1860-10-09",
+      "place_ms": "",
+      "text": "wide of the mark. The American Consul\nshowed the white feather this morning. the gentle\nrocking in cradle of the deep affected his stomach\nto such an extent that he had to give up and lie\ndown. Old Neptune is no respecter of rank\nor persons. and all travellers on his domain\nmust pay the penalty.\nLat 10° 22' S\nLong 78° 50' W",
+      "lat_ms": "Lat 10° 22' S",
+      "lon_ms": "Long 78° 50' W",
+      "lat": -10.37,
+      "lon": -78.83
+    },
+    {
+      "continued": false,
+      "date_ms": "Wednes[day] 10th",
+      "date_iso": "1860-10-10",
+      "place_ms": "",
+      "text": "Nothing to write today. A\nlight breeze from S E, with a smooth\nsea. Every one seems to have the most sublime\nindifference in regard to the time of our\narrival. or anything else which pertains to our\ncruise. Since we received our letters. and heard\nfrom the States, there has been a better state\nof feeling aboard. and the little petty quarrels\nand differences have been smoothed over, and\na more harmonious feelings will prevail in\nfuture.\nLat 9° 13' S\nLong 79° 45' W",
+      "lat_ms": "Lat 9° 13' S",
+      "lon_ms": "Long 79° 45' W",
+      "lat": -9.22,
+      "lon": -79.75
+    },
+    {
+      "continued": false,
+      "date_ms": "Thurs[day] 11",
+      "date_iso": "1860-10-11",
+      "place_ms": "",
+      "text": "The scraping mania attacked\nthe 1st Lieut[enant] again this morning. and the\ngun carriages were thoroughly scraped of the\nprevious coats of paint with which they had\nbeen honored, and a coat of stain[?] applied\ninstead. This with some other treatment in\nfuture, will doubtless restore them to their\nprevious glory. This evening the Doctor treated\nthe Consul to some choice pieces of music,\non the flute. which pleased the small audience\nvery much.\nLat 7° 47' S\nLong 80° 36' W",
+      "lat_ms": "Lat 7° 47' S",
+      "lon_ms": "Long 80° 36' W",
+      "lat": -7.78,
+      "lon": -80.6
+    }
+  ],
+  "uncertain": "The first entry continues the Tues[day] 9 entry from leaf 0103 ('wide of the mark'), so the date is inferred as 9 October; its latitude and longitude lines come after it on the page and are attached to it, though they may belong to the 9th or 10th. 'stain[?]' is doubtful. 'Thurs[day] 11' and 'Wednes[day] 10th' are expanded; the weekdays fit 1860. The 'Lat' and 'Long' lines are copied into 'text' as written. Pencilled page number in the corner reads [99].",
+  "summary": "Off the coast, 9 to 11 October 1860. The writer reports that the American consul was seasick and had to lie down, and that the ship's people have made up their quarrels. Positions are given for 9, 10 and 11 October, moving north from about 10 degrees south. On the 11th the gun carriages are scraped of their paint and given a coat of stain, and the Doctor plays the flute for the consul."
+}

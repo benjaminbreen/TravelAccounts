@@ -1,0 +1,86 @@
+{
+  "leaf": 21,
+  "kind": "journal",
+  "running_head": "Atlantic Ocean",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "Tues[day] 8th",
+      "date_iso": "1860-05-08",
+      "place_ms": "",
+      "text": "Nothing of any importance\noccurred today. The S E[?] trades have not\nbeen steady since we ~~[illegible]~~ took them, and\ntoday the wind has been light and baffling.\nLat 5° 08' S\nLong 30° 02' W",
+      "lat_ms": "Lat 5° 08' S",
+      "lon_ms": "Long 30° 02' W",
+      "lat": -5.1333,
+      "lon": -30.0333
+    },
+    {
+      "continued": false,
+      "date_ms": "Wednes[day] 9th",
+      "date_iso": "1860-05-09",
+      "place_ms": "",
+      "text": "And there was a great calm\nLat 5° 57' S\nLong 30° 38' W",
+      "lat_ms": "Lat 5° 57' S",
+      "lon_ms": "Long 30° 38' W",
+      "lat": -5.95,
+      "lon": -30.6333
+    },
+    {
+      "continued": false,
+      "date_ms": "Thurs[day] 10th",
+      "date_iso": "1860-05-10",
+      "place_ms": "",
+      "text": "Light breeze from S E. Passed\nan English Bargue this forenoon.\nLat 6° 56' S\nLong 31° 36' W",
+      "lat_ms": "Lat 6° 56' S",
+      "lon_ms": "Long 31° 36' W",
+      "lat": -6.9333,
+      "lon": -31.6
+    },
+    {
+      "continued": false,
+      "date_ms": "Fri[day] 11th",
+      "date_iso": "1860-05-11",
+      "place_ms": "",
+      "text": "Light baffling winds and\ncalms; not very encouraging to the ships\ncompany, and prophetic of a long passage\nto Rio. Nothing to do but growl and\nfind fault, which the Engineers' Mess of\nthis ship outdo any other Mess, and might\nchallenge competition.\nLat 7° 59' S\nLong 31° 31' W",
+      "lat_ms": "Lat 7° 59' S",
+      "lon_ms": "Long 31° 31' W",
+      "lat": -7.9833,
+      "lon": -31.5167
+    },
+    {
+      "continued": false,
+      "date_ms": "Sat[urday] 12th",
+      "date_iso": "1860-05-12",
+      "place_ms": "",
+      "text": "Light winds.\nLat 9° 31' S\nLong 32° 32' W",
+      "lat_ms": "Lat 9° 31' S",
+      "lon_ms": "Long 32° 32' W",
+      "lat": -9.5167,
+      "lon": -32.5333
+    },
+    {
+      "continued": false,
+      "date_ms": "Sund[ay] 13th",
+      "date_iso": "1860-05-13",
+      "place_ms": "",
+      "text": "Calms and very light winds\nwith heavy ground swell from S E.\nLat 10° 22' S\nLong 32° 47' W",
+      "lat_ms": "Lat 10° 22' S",
+      "lon_ms": "Long 32° 47' W",
+      "lat": -10.3667,
+      "lon": -32.7833
+    },
+    {
+      "continued": false,
+      "date_ms": "Mond[ay] 14th",
+      "date_iso": "1860-05-14",
+      "place_ms": "",
+      "text": "Last night and this morning\nwe had a hard rain storm with no wind\nhowever, and it was very acceptable to the\nmen who turned to _en masse_ to scrub their\nclothes and themselves too. It cleared",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "'S E[?] trades' (8th): the point before 'E' is doubtful (may be N E). The struck word after 'since we' is not readable and is marked [illegible]. The 14th entry ends at the foot of the leaf mid-sentence at 'cleared' and continues on leaf 0022. The 8th's Lat/Long lines and the 11th's are in the text as written.",
+  "summary": "In the S E trades south of the Line, 8 to 14 May 1860, between about 5 and 10 degrees S, 30 and 33 degrees W. Calms and baffling winds slow the ship. A passing English barque is seen on 10 May. The writer complains of idleness and the Engineers' mess. A hard rain on 14 May lets the men wash their clothes."
+}

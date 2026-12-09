@@ -1,0 +1,42 @@
+{
+  "leaf": 77,
+  "kind": "journal",
+  "running_head": "Callao.",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "",
+      "date_iso": "1860-08-30",
+      "place_ms": "",
+      "text": "and strength of character.\nA rather spicy affair occurred onboard\ntoday, which was disgraceful to the\nactors. and very discreditable to the\nship. Mr Buhler one of the 3d Ass[ist]t\nEngr[ineer]s had a an altercation with the\nCarpenter Mr Owens, and called\nhim no gentleman. when the latter\nimmediately struck him or struck at\nhim several times. when he was stopped\nby some other officers who were present.\nThe affair was immediately reported to\n1st Lieut[enant] by Mr B. but was subsequently\nwithdrawn by Mr Frick, to the great\nsatisfaction of the officers, who wish to\nsee harmony and good feeling on shipboard.\nAs the affair ended, the Carpenter has\nthe best of it; but it will probably not\nbe renewed in the ship, but it may be\non shore.",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Fri 31st",
+      "date_iso": "1860-08-31",
+      "place_ms": "",
+      "text": "A survey was held on our\nengines today by order of the Captain.\nThe board consisting of the three Senior\nEngineers of the Wyoming. If the old\nshell gets hauled to pieces here we shall\nhave a good time here. Some of our\nmess went up to Lima, to see the city\nand festivities in honor of the President's\nbirth day.",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Sat. Sept 1st",
+      "date_iso": "1860-09-01",
+      "place_ms": "",
+      "text": "Nothing any great interest occured\ntoday. I finished my smoke pipe or rather\ngot it up in its place and carried away\none of the eye bolts, to the great alarm of",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "Running head 'Callao.' applies to the page. The top entry has no date and carries on from the Thurs entry on leaf 0076, so it is marked continued. Sat 1 September 1860 is a Saturday and Fri 31 August is a Friday, so those two agree with the calendar. The writer's numbering skips a day between 'Thurs 29th' and 'Fri 31st' (Thursday was 30 August), and earlier leaves had 'Sund 25th' and 'Wednes 28th' one day behind. date_iso follows the weekdays; date_ms is as written. 'Nothing any great interest' appears to omit 'of' and is copied as written. 'had a an' is written twice as shown. The names Buhler and Frick are as read. The Sat 1st entry ends at the foot of the page at 'alarm of' and continues on the next leaf.",
+  "summary": "Callao, 29 August to 1 September 1860. The assistant engineer Mr Buhler quarrels with the carpenter Mr Owens, who strikes at him; Mr B. reports it to the first lieutenant and Mr Frick withdraws it. A survey is held on the engines by the captain's order, and some of the mess go to Lima for the President's birthday. The writer gets his smoke pipe up and carries away an eye bolt."
+}

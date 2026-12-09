@@ -1,0 +1,23 @@
+[
+ {
+  "first": "Fri 22d Washington s",
+  "second": "Washingtons",
+  "correct": "Fri 22d, Washington's",
+  "verdict": "equivalent",
+  "note": "first reader repeats the margin date in the text; the second keeps it only in date_ms; apostrophe difference only"
+ },
+ {
+  "first": "one shore",
+  "second": "ohehore",
+  "correct": "one shore",
+  "verdict": "first",
+  "note": "the loop over 'one' is the descender of 'yester-' in the line above; small s before h as in 'ashore' below"
+ },
+ {
+  "first": "",
+  "second": "day",
+  "correct": "day",
+  "verdict": "second",
+  "note": "'day' is not struck through; the stroke under it is the comma flourish"
+ }
+]

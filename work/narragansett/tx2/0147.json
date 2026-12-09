@@ -1,0 +1,45 @@
+{
+ "leaf": 147,
+ "kind": "journal",
+ "running_head": "Callao",
+ "entries": [
+  {
+   "continued": true,
+   "date_ms": "Feb",
+   "date_iso": null,
+   "place_ms": "Callao",
+   "margin": "",
+   "text": "which the former was killed. The Ward Room\nMess published a written denial of the affair so far\nas this ship is concerned, but the Peruvians now say it\nwas an officer of the Saranac. She will probably be back\nin a fortnight, and put the lie to the report.",
+   "lat_ms": "",
+   "lon_ms": "",
+   "lat": null,
+   "lon": null
+  },
+  {
+   "continued": false,
+   "date_ms": "Tues 19th,",
+   "date_iso": "1861-02-19",
+   "place_ms": "Callao",
+   "margin": "",
+   "text": "Another mail yesterday with\nletters and papers from home. From what I can\nglean from the papers, the secession excitement is sub-\nsiding in some degree, but there is still grave cause\nfor alarm, as the fireaters have taken posession of\nthe forts and arsenals in some of the states, and\nare trying to provoke a collision with the U S\nforces and open civil war. The goverment hase\ntaken a firmer stand which disconcerts the traitors\nand disunionists, and it may have the effect of\nchecking their mad schemes. I hope a few week will\nsettle the controversy, a give peace and quiet to the coun-\ntry. I recieved two letters with good news from my\nown family, but very indifferent in regard to the\nfinancial affairs of the town. The R R Road has\nplayed the deuce with the monied interests of F H\nand it will be long before they recover from its\neffects.",
+   "lat_ms": "",
+   "lon_ms": "",
+   "lat": null,
+   "lon": null
+  },
+  {
+   "continued": false,
+   "date_ms": "Wednes 20th,",
+   "date_iso": "1861-02-20",
+   "place_ms": "Callao",
+   "margin": "",
+   "text": "I had the good fortune to meet\na townsman yesterday Eben Grinnell 2d Officer of\nthe barque Clara Belle of N B. now laying off and on\nthe port for recruits. It was a very pleasant meeting\nfor both of us, and we talked over town affairs for\na long time together. As it is doubtful about her\nanchoring, I shall not have the pleasure of going on\nboard of her where there are two more of the F H Cravers[?]\nHe made me a present of some whales teeth which are\nquite a curiosity for our ship. I hope they will have\na prosperous voyage and a safe return to their homes",
+   "lat_ms": "",
+   "lon_ms": "",
+   "lat": null,
+   "lon": null
+  }
+ ],
+ "uncertain": "'hase' in 'goverment hase' as written (the e looks over an a). 'a give peace' may be an ampersand written as a. 'F H Cravers[?]' doubtful (the F H is probably Fairhaven; last word unclear). 'The R R Road' as written. Last line ends mid-sentence.",
+ "summary": "Callao, February 1861. The Peruvian report of a duel is denied for this ship, said to concern an officer of the Saranac. On the 19th the writer gets mail, discusses the secession crisis and news of Fairhaven finances. On the 20th he meets Eben Grinnell, 2d officer of the barque Clara Belle of N B, who gives him whales teeth."
+}

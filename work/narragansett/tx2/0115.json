@@ -1,0 +1,45 @@
+{
+ "leaf": 115,
+ "kind": "journal",
+ "running_head": "Panama",
+ "entries": [
+  {
+   "continued": false,
+   "date_ms": "Nov 1st Thurs.",
+   "date_iso": "1860-11-01",
+   "place_ms": "Panama",
+   "margin": "",
+   "text": "Nov 1^st^ Thurs. Coal[in]g ship and doing noth[in]g\ngenerally. The Mutinee[?] is here again. and sailed\ninto port under canvass.",
+   "lat_ms": "",
+   "lon_ms": "",
+   "lat": null,
+   "lon": null
+  },
+  {
+   "continued": false,
+   "date_ms": "Fri 2d.",
+   "date_iso": "1860-11-02",
+   "place_ms": "Panama",
+   "margin": "",
+   "text": "Fri 2^d^. Nothing worthy of notice occured\nto day. Rain and roste[?] is the order of the\nday.",
+   "lat_ms": "",
+   "lon_ms": "",
+   "lat": null,
+   "lon": null
+  },
+  {
+   "continued": false,
+   "date_ms": "Sat. 3d.",
+   "date_iso": "1860-11-03",
+   "place_ms": "Panama",
+   "margin": "",
+   "text": "Sat. 3^d^. Miss Fany increased the ships\ncompany by a dozen puppies this morning to the\ngreat interest. The operation commenced last\nnight about 12 oclock. when she carried the first\none and put in Henrys hammock. In attempt[in]g\nto get in herself she awoke him. when he got\nup and put her in a box and covered her from\nthe rain. H^er^ attachment to her master is very strong\nas her actions last night show. To day she will not\npermit any one but him to handle her progeny.\nThis evening seven were taken away from her as\nthe whole family is rather large for one.\nA heavy swell has been running all day.\nand the ship rolled so heavy as to suspend operat[ions]\nin the lighter. A small lake[?] was turned out\nagain as insual. This entry will pass for Fri\nand Sat both. as it is dated one day ahead.\nNothing of importance has occurred to day.\nCunningham came aboard and made us a call this\nafternoon. the first we have recieved from the\nLancaster. Upham the Paymasters Clerk left\nthe ship this morning for home. being disgusted\nwith the service. and this ship in particular. He\nhas a very unfortunate disposition. which makes\nhim very disagreeable when he has the sulks. and\nhis departure will not be very much regretted.\nOne of the ordinary seaman. Evans has been appointed\nhis successor. and. appears to be fully competent",
+   "lat_ms": "",
+   "lon_ms": "",
+   "lat": null,
+   "lon": null
+  }
+ ],
+ "uncertain": "'Mutinee': last letters unclear, possibly a ship name (Mutine); marked [?]. 'roste[?]' in 'Rain and roste is the order of the day' doubtful. 'lake[?]' in 'A small lake was turned out again': doubtful word (puppy-related). 'insual' as written. Line-end 'operat' in 'operat[ions]' has a hooked sign, expansion supplied. Abbreviated 'ing' endings (tilde-like loop) expanded as [in]. 'Fany' as written. The paragraph 'Nothing of importance has occurred to day' has no date and may be written on a later day (see 'dated one day ahead'); kept inside the 3rd entry. Page ends at 'competent' without punctuation. No pencil number read.",
+ "summary": "At Panama, 1-3 November (1860). Coaling; the Mutinee[?] sails in. The ship's dog Miss Fany has a litter of puppies. Cunningham of the Lancaster calls; Upham, the Paymasters Clerk, leaves the ship for home and Evans takes his place."
+}

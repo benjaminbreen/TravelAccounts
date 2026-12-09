@@ -1,0 +1,34 @@
+{
+ "leaf": 6,
+ "kind": "journal",
+ "running_head": "[1]",
+ "entries": [
+  {
+   "continued": false,
+   "date_ms": "Mond Nov 14th, 1859.",
+   "date_iso": "1859-11-14",
+   "place_ms": "",
+   "text": "Started fires under the boilers at 12\noclock midnight, and worked the engines untill\n9 oclock A M, when the order was given to\ncast off the fasts and back out of the dock,\nAt 10 A M discharged the pilot and stood\nout to sea; wind blowing fresh from the\nN W and quite cool; Engines working very smoothly,"
+  },
+  {
+   "continued": false,
+   "date_ms": "Tues 15th",
+   "date_iso": "1859-11-15",
+   "place_ms": "",
+   "text": "Steaming out of Boston Bay,\nwith fresh breeze from the N W steering\nE S E, sea smooth. Watches set and all well\nMr S, one of our mess executed a gymnastic feat\nin attempting to get into his hammock, that\nwould have made a decided hit for a Ravel,\nand established the reputation of any ordinary\nperformer. As it was, however, the audience encored\nto the echo, voted it one of the best jokes\nof the season.\nLast part of the day steering S by W\nsteaming easy, wind light from the Northerd,\nand a heavy ground swell running. Stopped the\nEngines at seven bells, to cool off hot bearings, and\noverhaul water valves of steam cylinders.\nLat 41°, 16' N\nLong 69,",
+   "lat_ms": "Lat 41°, 16' N",
+   "lon_ms": "Long 69,",
+   "lat": 41.27,
+   "lon": null
+  },
+  {
+   "continued": false,
+   "date_ms": "Wednes 16th",
+   "date_iso": "1859-11-16",
+   "place_ms": "",
+   "text": "Made all sail on the ship, a\nwind blowing light from the Westard, steering\nS by W, several sail in sight. Started the Engines,\nat 9 P M, and took in all sail. During the"
+  }
+ ],
+ "uncertain": "Pencil [1] at top right is a later page number. 'Boston' is written with a long s and could be read 'Bolton'. 'Northerd' and 'Long 69,' (minutes not written, only a mark after 69) read with some doubt. Lat 41° 16' converted to 41.27. Show-through of the facing page visible.",
+ "summary": "The ship leaves the dock at Boston on 14 November 1859, steams out of Boston Bay, and heads S by W; a messmate Mr S comically fails to get into his hammock; engines stopped to cool bearings; on the 16th sail is made."
+}

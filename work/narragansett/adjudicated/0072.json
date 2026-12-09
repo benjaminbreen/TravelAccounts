@@ -1,0 +1,23 @@
+[
+ {
+  "first": "or",
+  "second": "for",
+  "correct": "or",
+  "verdict": "first",
+  "note": "the stroke before 'or' is a diagonal mark on the paper"
+ },
+ {
+  "first": "matter",
+  "second": "matters",
+  "correct": "matter",
+  "verdict": "first",
+  "note": "final r with closing flourish, no s"
+ },
+ {
+  "first": "Capt",
+  "second": "Cap",
+  "correct": "Capt",
+  "verdict": "first",
+  "note": ""
+ }
+]

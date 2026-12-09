@@ -1,0 +1,27 @@
+{
+ "leaf": 171,
+ "kind": "journal",
+ "running_head": "Panama Bay.",
+ "entries": [
+  {
+   "continued": true,
+   "date_ms": "June,",
+   "date_iso": "1861-06-11",
+   "place_ms": "Panama Bay.",
+   "text": "armies. A host of resignations have taken\nplace, and for a wonder many want to come\nback again. I recieved a letter from home with\ngood news, and one from ~~home~~ a friend in Boston\nwith items and personalities in full.\nThe Engineer Corps is being augmented by\n1st, 2d, and 3d Ass'ts which will have to reduce\nour chances of promotion. I hope they will get\nbut very few, and those of good abilities.\nLat 8° 02' N Long 79° 34' W",
+   "lat_ms": "Lat 8° 02' N",
+   "lon_ms": "Long 79° 34' W",
+   "lat": 8.033,
+   "lon": -79.567
+  },
+  {
+   "continued": false,
+   "date_ms": "Sat 15th,",
+   "date_iso": "1861-06-15",
+   "place_ms": "Panama Bay.",
+   "text": "Under weigh once more, and bound\nfor Acapulco to protect the mail steamers from\nany privateers that may presume to attack them\nwhen coaling. It has been very hot and sultry\nsince we arrived, the ship being more like an oven\nthan a habitation. But little rain has fallen,\nand that in the day time. I have been ashore\nobtaining stores for three days, and I am heartily\nsick of Panama. We were sworn to support the\nUnion on Wednes 12th, Capt Reitche[?] administering\nthe oath to our commander, and he in turn to the\nofficers, not one hesitated to take it. The crew\ntook it by acclamation. We mustered with our side\narms during the ceremony. Secession appears to be\nat a discount just now, and some of the advocates\non this ship have curtailed their opinions very much\nsince 200,000 men were called out by the goverment.\nSouthern Chivalry. Bah! The Orizibo[?] came in\nfrom San Francisco this morning with the mails and\npassengers for the States. She brings many papers\nalso, but I have not seen any yet.\nWe steamed over to the Saranac to ~~land~~ leave\nthree men who are on the sick list. They will be sent\nhome by the next steamer where the poor fellows will"
+  }
+ ],
+ "uncertain": "Opening 'armies.' continues the previous leaf. The Sat 15th entry runs on to the next leaf. 'Reitche', 'Orizibo' (steamer name, perhaps Orizaba) doubtful. 'many' written 'may' with a small n above. Lat line first digit read 8 and 'Long 79° 34'' as written. 'Ass'ts' abbreviation kept as written. In the Sat 15th text, Wednes 12th refers back to an earlier date; the Sat 15th entry may include material for the 12th-15th.",
+ "summary": "Panama Bay: resignations and war news from home, engineers augmented; sailing for Acapulco on 15 June to protect mail steamers; officers and crew sworn to support the Union; steamer arrives from San Francisco; sick men left on the Saranac."
+}

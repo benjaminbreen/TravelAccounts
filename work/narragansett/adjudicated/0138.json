@@ -1,0 +1,42 @@
+[
+ {
+  "first": "Assit",
+  "second": "Asst",
+  "correct": "Asst",
+  "verdict": "second",
+  "note": "t written raised"
+ },
+ {
+  "first": "Buchanta",
+  "second": "Bachanta",
+  "correct": "Bachanta",
+  "verdict": "second"
+ },
+ {
+  "first": "",
+  "second": "Wednes 23d",
+  "correct": "Wednes 23d",
+  "verdict": "equivalent",
+  "note": "margin date: first has it in date_ms, second in the text"
+ },
+ {
+  "first": "",
+  "second": "Fri 25th",
+  "correct": "Fri 25th",
+  "verdict": "equivalent",
+  "note": "margin date: first has it in date_ms, second in the text"
+ },
+ {
+  "first": "her",
+  "second": "their",
+  "correct": "ther",
+  "verdict": "neither",
+  "note": "t written as the writer's lead-in stroke, as in his the"
+ },
+ {
+  "first": "and",
+  "second": "at",
+  "correct": "at",
+  "verdict": "second"
+ }
+]

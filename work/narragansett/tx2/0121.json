@@ -1,0 +1,45 @@
+{
+ "leaf": 121,
+ "kind": "journal",
+ "running_head": "Pacific Ocean",
+ "entries": [
+  {
+   "continued": false,
+   "date_ms": "Nov — Sund 11th,",
+   "date_iso": "1860-11-11",
+   "place_ms": "Pacific Ocean",
+   "margin": "",
+   "text": "Under sailing orders. and none\nof the officers were allowed to go ashore. The\nletter bag was sent however. but no one but the\nCapt^n^s clerk went in her. Some of the men went\naboard of the Lancaster. and the Mutinee. and\nsome of the officers of the ships visited our ship.\n    The order was passed this evening. to have steam\nby 4 A M. so we are off in the morning again\nto see the fair senoritas again.\n    The gunner is in hot water again. and\nsuspended for disrespect to the 1st Luff. He is an\nignorant ass. and if he would let rum alone. might\nmake a passable officer. but he has a sailors failings\nand if he does not turn over a new leaf. he will never\nreceive his warrant,",
+   "lat_ms": "",
+   "lon_ms": "",
+   "lat": null,
+   "lon": null
+  },
+  {
+   "continued": false,
+   "date_ms": "Mond 12.",
+   "date_iso": "1860-11-12",
+   "place_ms": "Pacific Ocean",
+   "margin": "",
+   "text": "Under weigh this morning for\nPaita. Steamed with one boiler for a short\ndistance. but there was no wind to make a draught\nand the other one was started. The weather is terribly\nhot and oppressive. and the Engineers have now\ngot a chance to test their physical endurance of\nheat to their complete satisfaction. The engines\ndo not work well. but thump very badly. The\nlead is taken off again. but it does not appear\nto be of any advantage to them. The cards taken\nare very singular looking affairs. and not at all\ncoincident with the general theories of engineering\n                    Lat.\n                    Long, Panama Bay",
+   "lat_ms": "Lat.",
+   "lon_ms": "Long, Panama Bay",
+   "lat": null,
+   "lon": null
+  },
+  {
+   "continued": false,
+   "date_ms": "Tues 13th,",
+   "date_iso": "1860-11-13",
+   "place_ms": "Pacific Ocean",
+   "margin": "",
+   "text": "Steaming all day: making 55 tuns\nsmooth sea: light breeze. with fore and aft sails set\npart of the time; logging 8 knots; the same old song.\nOne of the men hooked a shark from the poop. and\ntried to drown him with the line. After he was quite",
+   "lat_ms": "",
+   "lon_ms": "",
+   "lat": null,
+   "lon": null
+  }
+ ],
+ "uncertain": "Capt^n^s: superscript letter after Capt, expanded form not supplied; apostrophe not clear. 'Mutinee' and 'Luff' as written. 'tuns' may be 'turns'. 'logging 8 knots' number read as 8 (could be 5). Lat. and Long. left blank by the writer. Year 1860 inferred.",
+ "summary": "Nov 11: under sailing orders at Panama, no shore leave; the gunner suspended for disrespect to the 1st Luff. Nov 12: under weigh for Paita, engines thump, great heat. Nov 13: steaming, a shark hooked from the poop."
+}

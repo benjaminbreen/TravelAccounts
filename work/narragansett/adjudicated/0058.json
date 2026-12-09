@@ -1,0 +1,57 @@
+[
+ {
+  "first": "sat",
+  "second": "so",
+  "correct": "so",
+  "verdict": "second"
+ },
+ {
+  "first": "has",
+  "second": "",
+  "correct": "~~has~~",
+  "verdict": "second",
+  "note": "struck through; 'was' follows"
+ },
+ {
+  "first": "mountains",
+  "second": "montains",
+  "correct": "montains",
+  "verdict": "second",
+  "note": "writer's spelling"
+ },
+ {
+  "first": "renowned",
+  "second": "renowened",
+  "correct": "renowened",
+  "verdict": "second",
+  "note": "writer's spelling"
+ },
+ {
+  "first": "stand",
+  "second": "steamd",
+  "correct": "stand",
+  "verdict": "first",
+  "note": "one minim before d, so not steamd; letter after t may be a loop of the t"
+ },
+ {
+  "first": "barque",
+  "second": "bargue",
+  "correct": "bargue",
+  "verdict": "second",
+  "note": "letter after r has a looped g-form descender"
+ },
+ {
+  "first": "Valparaiso",
+  "second": "Valvaraiso",
+  "correct": "Valvaraiso",
+  "verdict": "second",
+  "note": "writer's spelling of the name"
+ },
+ {
+  "first": "wind",
+  "second": "winds",
+  "correct": "winds",
+  "verdict": "second",
+  "note": "final s blotted"
+ }
+]

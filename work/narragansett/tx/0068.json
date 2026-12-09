@@ -1,0 +1,20 @@
+{
+  "leaf": 68,
+  "kind": "journal",
+  "running_head": "Valparaiso.",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "Sat 4th",
+      "date_iso": "1860-08-04",
+      "place_ms": "Valparaiso",
+      "text": "are laying here mostly merchantmen, but\nno American man-of-war. American and\nEnglish flags predominate, and some very fine\nships may be seen. The Store ship Fredonia\nlays snugly moored in shore, in company with\nthe English and French store ships. I went\nashore during the afternoon to see the place\nand get some peaches, (as the Yankes would\nsay) and inquire the price of provisions as\ncaterer of the Engineers Mess. I did not\ngo around a great deal, as I had no guide,\nand it is rather barren amusement to stalk\naround in a strange place alone, starched up\nlike a lackey'd footman in gold lace and buttons,\nand I chartered one of the numerous whale boats,\nwhich is the kind used here and came on\nboard early, with three or four ideas: that\nprovisions are high compared with home prices,\nthat the place is a very fine one and much\nsuperior to Rio; and that the Cafe de\nBolsa deserves my heart-felt thanks for\nfor a bountiful dinner I ate there, after my\nsomewhat practical diet of baked beans and\npork which has graced the festive board of\nthe Asst[istant] Engineers for quite a period previous\nto this. The weather is delightful here, and\nI feel more at home than in any place\nwe have been in since leaving the States. Our\nstay is to be short. I learn, as the Capt[ain]\nrecieved a note from the American Consul at\nCallao asking him to repair to that place\nwith all possible speed to give emphasis to some\nof the Consuls' arguments in some diplomatic\nsnarl which has arose.",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "The leaf opens mid-sentence: '...are laying here mostly merchantmen', which continues the last words of leaf 0067 ('A large number of occu[?]'). The word before 'are laying' may be 'vessels' but is cut off on leaf 0067. No new date is given on this leaf, so the date is carried from the 4 August entry on leaf 0067. 'Cafe de Bolsa' is written without accents. 'lackey'd', 'starched' and 'Fredonia' are read as written. The folio [63] at top right is not transcribed. Line breaks are approximate.",
+  "summary": "At Valparaiso in early August 1860 the writer says the harbour has merchant ships and no American man-of-war, with English and American flags most common. He goes ashore for the afternoon to see the place, buy peaches, and ask the price of provisions for the engineers' mess. He finds the town much better than Rio and praises a dinner at the Cafe de Bolsa. The ship's stay will be short because the captain has a note from the American consul at Callao asking him to come there quickly."
+}

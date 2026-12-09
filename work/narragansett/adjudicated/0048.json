@@ -1,0 +1,29 @@
+[
+ {
+  "first": "July",
+  "second": "",
+  "correct": "July",
+  "verdict": "equivalent",
+  "note": "margin month; first also copied it into the text"
+ },
+ {
+  "first": "go",
+  "second": "be",
+  "correct": "60",
+  "verdict": "neither",
+  "note": "'let out to 60 turns'; figure 6 with o"
+ },
+ {
+  "first": "by",
+  "second": "S",
+  "correct": "S",
+  "verdict": "second",
+  "note": "steering S S W"
+ },
+ {
+  "first": "abaut",
+  "second": "about",
+  "correct": "about",
+  "verdict": "second"
+ }
+]

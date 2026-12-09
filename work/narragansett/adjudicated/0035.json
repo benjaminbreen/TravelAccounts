@@ -1,0 +1,23 @@
+[
+ {
+  "first": "Government",
+  "second": "Goverment",
+  "correct": "Goverment",
+  "verdict": "second",
+  "note": ""
+ },
+ {
+  "first": "generally suppose",
+  "second": "genally suppo",
+  "correct": "genally supp[clipped]",
+  "verdict": "neither",
+  "note": "\"genally\" clear; rest of suppose lost at the right edge under a blot"
+ },
+ {
+  "first": "is",
+  "second": "was",
+  "correct": "is[?]",
+  "verdict": "unreadable",
+  "note": "one word written over the other (is / was); cannot tell which is the later"
+ }
+]

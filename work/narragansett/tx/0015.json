@@ -1,0 +1,53 @@
+{
+  "leaf": 15,
+  "kind": "journal",
+  "running_head": "Atlantic Ocean",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "Thurs[day] 19th",
+      "date_iso": "1860-04-19",
+      "place_ms": "",
+      "text": "Calm and pleasant weather today, and very warm; the appearance\nof the clouds indacate that we are in the N E trades, but the wind is minus[?] as\nyet. The firemen have been overhauling the\nEngines. and looking at the bearings &c.\nBut very little going on on deck, except the\nCarpenters gang who are making chocks for\none of the waist boats; the men pass their\ntime in sewing over the Pursers clothes. and\nmaking sinnet hats; at night amuse themselves\nby a little sparring with a pair of gloves.\nA squad of seamen are drilled every day\nin the infantry or small arms exercise which\naffords much fun as Jack was never intended\nfor a soldier. and any attempt to make\nhim such is looked upon by him as a great\njoke.\nLat 25° 54' N Long 36° 37' W",
+      "lat_ms": "Lat 25° 54' N",
+      "lon_ms": "Long 36° 37' W",
+      "lat": 25.9,
+      "lon": -36.6167
+    },
+    {
+      "continued": false,
+      "date_ms": "Fri[day] 20th",
+      "date_iso": "1860-04-20",
+      "place_ms": "",
+      "text": "Wind very light and dead ahead from\nS. Nothing of any note occurred today.\nLat 25° 40' N Long 36° 49' W",
+      "lat_ms": "Lat 25° 40' N",
+      "lon_ms": "Long 36° 49' W",
+      "lat": 25.6667,
+      "lon": -36.8167
+    },
+    {
+      "continued": false,
+      "date_ms": "Sat[urday] 21st",
+      "date_iso": "1860-04-21",
+      "place_ms": "",
+      "text": "Under sail all day, wind S sailing\nby the wind. Saw a bargree about five miles\ndistant steering N.\nLat 25° 26' N Long 36° 58' W",
+      "lat_ms": "Lat 25° 26' N",
+      "lon_ms": "Long 36° 58' W",
+      "lat": 25.4333,
+      "lon": -36.9667
+    },
+    {
+      "continued": false,
+      "date_ms": "Sund[ay] 22d",
+      "date_iso": "1860-04-22",
+      "place_ms": "",
+      "text": "Started fires this morning, under\nstarboard and donkey boilers to see if steam\ncould be kept up under with one boilers alone.\nstarted the engines about 12 M, running 40 to\n50 turns 12 to 15 lbs steam. making 5 and 6\nknots. wind S sea smooth. heavy swell from N E\nsteering S by E. Engines not working well\nLat 25° 31' N Long 35° 34[?]' W",
+      "lat_ms": "Lat 25° 31' N",
+      "lon_ms": "Long 35° 34' W",
+      "lat": 25.5167,
+      "lon": -35.5667
+    }
+  ],
+  "uncertain": "No leaf number on the page. 'minus[?]' in the 19th entry (word before 'as yet'). 'bargree' (21st) is read as barque; the spelling is as written. The 22nd's longitude 'Long 35° 34[?]'' has a doubtful minute figure. The 19th's Lat/Long line sits at the top of the bottom half and is transcribed once under the 19th.",
+  "summary": "Calm, warm weather in the N E trades from 19 to 22 April 1860, at about 25 to 26 degrees N, 35 to 37 degrees W. The firemen overhaul the engines; the crew sews and drills; the ship sails on 21 April, a 'bargree' (barque) is seen, then fires are started on 22 April and she runs under steam at 5 and 6 knots, with the engines not working well."
+}

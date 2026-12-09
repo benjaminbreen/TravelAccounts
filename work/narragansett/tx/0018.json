@@ -1,0 +1,42 @@
+{
+  "leaf": 18,
+  "kind": "journal",
+  "running_head": "Atlantic Ocean",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "Mond[ay] 30th",
+      "date_iso": "1860-04-30",
+      "place_ms": "",
+      "text": "of war. Wind has been light\nthe greater part of this day, from N E\nsteering S S E. One of the Marines got\nwrathy at one of his fellows, and smote him\nin the eye to the great ~~of~~ damage of marine\nnumber two. Marine number one was politely\nput in irons for this turbulent outburst of\nhis combativeness.\nLat 8° 16' N\nLong 26° 55' W",
+      "lat_ms": "Lat 8° 16' N",
+      "lon_ms": "Long 26° 55' W",
+      "lat": 8.2667,
+      "lon": -26.9167
+    },
+    {
+      "continued": false,
+      "date_ms": "Tues[day] 1st",
+      "date_iso": "1860-05-01",
+      "place_ms": "",
+      "text": "A most beautiful day, and a\nlight breeze from the N E all day, varying from\n6 knots to 9. The wind freshens during the\nnight and moderates during the day, making\nan average breeze during the whole 24 hours.\nWe begin to feel the heat as we are very near\nthe Line, and the awnings and wind sails are\nvery acceptable to every one. A number of\nthe officers appeared in white suits today, but\nthey are the idlers for the most part.\nLast night the Southern Cross was visible\nfor the first time, which is one of the most\nbeautiful constellations in the Souther Hemisphere.\nWe shall sink the North Star in a night or\ntwo, and change it for other constellations.\nLat 5° 52' N\nLong 26° 24' W",
+      "lat_ms": "Lat 5° 52' N",
+      "lon_ms": "Long 26° 24' W",
+      "lat": 5.8667,
+      "lon": -26.4
+    },
+    {
+      "continued": false,
+      "date_ms": "Wednes[day] 2d",
+      "date_iso": "1860-05-02",
+      "place_ms": "",
+      "text": "A change in the weather today;\nThe Capt[ain] got into a most ludricous\nfright this forenoon while the Gunner had\nthe deck because a rain squall made its\nappearance to wind^w^ard; and had all sail but\nthe topsails taken in, and made a great",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "Page marked [13] in the top right corner by a later hand (page count). The 30th April entry continues from leaf 0017 ('barbarous trade' + 'of war.'), and the date is repeated at the head of the page. 'of' is struck in 'great ~~of~~ damage'. 'wrathy' and 'Souther Hemisphere' are as written. The 2nd May entry ends mid-sentence at 'a great' and continues on leaf 0019. The margin reads 'April - May' at the head of the page, and 'May' beside the 1st.",
+  "summary": "At sea near the Line, 30 April to 2 May 1860, between about 8 degrees N and 5 degrees N, 26 degrees W. A fight between two Marines is punished. The men begin to feel the heat, and the Southern Cross is seen for the first time. The Captain is alarmed by a squall while the Gunner has the deck."
+}

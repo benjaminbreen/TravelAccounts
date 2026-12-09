@@ -1,0 +1,45 @@
+{
+  "leaf": 157,
+  "kind": "journal",
+  "running_head": "Callao",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "April -",
+      "date_iso": null,
+      "place_ms": "Callao",
+      "margin": "",
+      "text": "The Wyoming has arrived at San Francisco\nbut her boilers are in a most miserable condition.\nand her officers are in no great hurry to leave that\nport. if there is any plausable reason for them to stay there.\nLast evening a marine guard was sent on board\nof an American ship to quiet a row caused by an\nexcess of _spirits_ by all hands. The captain and mate have\nboth got their wives with them. and the best of feeling\ndoes not prevail among the after guard. Last night\nthe mates lady got slightly erratic. and smote the Captains\nlady with an iron belaying pin. both of the male bipeds\nrushed to the rescue of their spouses. and a very interesting\nscene occurred. The sargeant reported everything quiet in\nWarsaw this morning when he left.",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Sund 28th,",
+      "date_iso": "1861-04-28",
+      "place_ms": "Callao",
+      "margin": "",
+      "text": "The Dupay-Trouin 90 gun ship flag ship\nof the French Admiral arrived this afternoon. and anchor-\ned about a mile from our ship. but she did not re-\nmain but a short time. and steamed over to Lorenzo.\nShe ~~was~~ is a very large ship. but most lubberly rigged.\nthe yaffs of the fore and aft sails were almost upright.\nand looked any thing but seamen like. Probably she has gone\nover to the island to exercise her battery and refit ship after\nher passage out from France.\nThe men have had general liberty this week with\n$10.00 each to have a spree with. The weather is somewhat\ncooler than usual with heavy fogs in the morning.\nI hope we will have a cruise soon for it is very\ndull here doing nothing. and the mess all finding\nfault.",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "May Sund 5th,",
+      "date_iso": "1861-05-05",
+      "place_ms": "Callao",
+      "margin": "",
+      "text": "A large party of Peruvian ladies\nand gentlemen visited the ship this afternoon and\npartook of the hospitalities of the ward room mess.\nThe numerous popping of champagne corks must have",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "Faint pencil number at top left not read. First entry has no day number, only 'April-' in the margin. 'Dupay-Trouin' and 'Lorenzo' copied as written; the number 90 is joined to Trouin. Small carets (insertion marks) above several words are not transcribed.",
+  "summary": "At Callao: the Wyoming reaches San Francisco with bad boilers; a brawl between the wives of the captain and mate of an American ship; the French flagship Dupay-Trouin arrives and goes to Lorenzo; liberty for the men; a party of Peruvian visitors on 5 May."
+}

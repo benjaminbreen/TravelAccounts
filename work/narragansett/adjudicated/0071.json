@@ -1,0 +1,44 @@
+[
+  {
+    "first": "to",
+    "second": "our",
+    "correct": "one",
+    "verdict": "neither",
+    "note": "'Hove in one anchor'"
+  },
+  {
+    "first": "Lieut",
+    "second": "Leuff",
+    "correct": "Leuff",
+    "verdict": "second",
+    "note": ""
+  },
+  {
+    "first": "Nary",
+    "second": "Mary",
+    "correct": "Nary",
+    "verdict": "first",
+    "note": ""
+  },
+  {
+    "first": "",
+    "second": "a",
+    "correct": "a",
+    "verdict": "second",
+    "note": "'by a volcanic action'"
+  },
+  {
+    "first": "in",
+    "second": "on",
+    "correct": "on",
+    "verdict": "second",
+    "note": ""
+  },
+  {
+    "first": "foggy",
+    "second": "fogy",
+    "correct": "fogy",
+    "verdict": "second",
+    "note": "writer's spelling"
+  }
+]

@@ -1,0 +1,42 @@
+{
+  "leaf": 60,
+  "kind": "journal",
+  "running_head": "Straits of Magellan.",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "Sat 21st",
+      "date_iso": "1860-07-21",
+      "place_ms": "Straits of Magellan",
+      "text": "A miserable rainy stormy\nday with heavy squals of wind. We\nhave made a very comfortable day of it.\nawnings spread, and all hands doing nothing.\nA boat with a shooting ^party^ left the ship\nin the Spray to try their luck after the\nfowl that have been flying around; after a\nlong chase they returned with four or five\nducks and guese[?]. Whether they will be good\nfor anything remains to be seen",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Sund 22d",
+      "date_iso": "1860-07-22",
+      "place_ms": "Harbour of Mercy",
+      "text": "Under weigh again this morning\nabout 7 o'clock. wind blowing strong from N W\nand after a few hours increased to a heavy gale.\nThe water was not rough as we have not got\nout far enough for the swell to rise, so we\nsteamed bravely on and came to an anchor\nabout 1 P M in Port. Mercy[?] The wind\nhas ~~blood~~ blown hard all this afternoon\naccompanied with heavy squalls of hail\nand snow. Our anchorage is very secure,\nand we can afford to laugh at old\nNeptune untill we are on his domains\nagain.",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Mond. 23d",
+      "date_iso": "1860-07-23",
+      "place_ms": "Harbour of Mercy",
+      "text": "Laying at anchor all day; the\nwind blowing from N W, and snow and\nhail ad lib. The weather is not freezing,\nbut it is very cold and disagreeable, and\nhot-shot are at a premium. I went\nashore this morning with some of the\nofficers, to look at the shore and bring\noff any curiosities we might find. The\nMaster had his gun with him to shoot\nany game that might be seen. The first\nwas a species of duck called by as the",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "Folio number [55] in pencil at top right, not transcribed. 'Port. Mercy' in the 22d entry: 'Mercy' is written heavily over earlier letters ('A' and probably 'wind'). 'guese' is probably 'geese' but the first letters are unclear. 'blood' is struck through before 'blown'. The 23d entry ends at the foot of the lower half with 'called by as the'; it probably continues on leaf 0061 (check that leaf). Line breaks are approximate.",
+  "summary": "Fitch is in the Straits of Magellan on 21 July 1860: a rainy day when a shooting party from the Spray brings back four or five ducks and geese. On 22 July the ship sails and comes to anchor at the Harbour of Mercy in a gale with hail and snow. On 23 July the ship lies at anchor in cold weather, and the writer goes ashore with officers while the Master shoots game."
+}

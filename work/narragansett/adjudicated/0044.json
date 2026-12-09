@@ -1,0 +1,65 @@
+[
+ {
+  "first": "S",
+  "second": "",
+  "correct": "",
+  "verdict": "second",
+  "note": "Lat. 36° 08 has no S written."
+ },
+ {
+  "first": "S",
+  "second": "",
+  "correct": "",
+  "verdict": "second",
+  "note": "Lat. 36° 38 has no S written."
+ },
+ {
+  "first": "",
+  "second": "37 29 S Long 51 07 W Lat",
+  "correct": "Lat 37° 29 S Long 51° 07' W (margin, 28th)",
+  "verdict": "equivalent",
+  "note": "Sideways margin note '28th Lat 37° 29 S Long 51° 07' W'; first reader put a misreading of it in lat_ms, second put it in the text. lat_ms corrected and the note given its own entry in tx."
+ },
+ {
+  "first": "34",
+  "second": "38",
+  "correct": "38",
+  "verdict": "second",
+  "note": "Lat 38° 38' S."
+ },
+ {
+  "first": "Albatross",
+  "second": "Albratoss",
+  "correct": "Albratoss",
+  "verdict": "second",
+  "note": "Writer's spelling."
+ },
+ {
+  "first": "in",
+  "second": "",
+  "correct": "~~a~~",
+  "verdict": "neither",
+  "note": "'and ~~a~~ some explanation': a struck-out a."
+ },
+ {
+  "first": "momentous",
+  "second": "momentuous",
+  "correct": "momentuous",
+  "verdict": "second",
+  "note": "Writer's spelling."
+ },
+ {
+  "first": "a",
+  "second": "",
+  "correct": "~~a~~",
+  "verdict": "neither",
+  "note": "'assume ~~a~~ more': the a is crossed out."
+ },
+ {
+  "first": "these",
+  "second": "thes",
+  "correct": "these",
+  "verdict": "first",
+  "note": "The s is blotted or overwritten but the word is complete."
+ }
+]

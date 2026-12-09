@@ -1,0 +1,31 @@
+{
+ "leaf": 150,
+ "kind": "journal",
+ "running_head": "Callao",
+ "entries": [
+  {
+   "continued": true,
+   "date_ms": "March.",
+   "date_iso": null,
+   "place_ms": "Callao",
+   "text": "March. — occurred this week, on our ship. A party\nof officers went ashore to a masquerading party, and\none of them the Capt[ain]s clerk, who goes by the name of\nvacuum, imbibed very freely of spirits, and committed\nsome indiscretions under its influence. \"The next day\nsome of the officers rallied him on the matter, whereupon\nhe manifested great alarm, and was willing to make\nevery apology rather than fight. His fears became so\nmuch excited, that he shaved off his whiskers to avoid\nrecognition, and has quarintined himself. A more egregious\nass never lived, and his conduct has excessively amused\nthe ship's company.\n\"The percentage on American gold has\nfell to 20 per cent for some reason, this week, but it\nwill probably go up again soon.",
+   "lat_ms": "",
+   "lon_ms": "",
+   "lat": null,
+   "lon": null
+  },
+  {
+   "continued": false,
+   "date_ms": "Sund 17th",
+   "date_iso": "1861-03-17",
+   "place_ms": "Callao",
+   "text": "\"The past week has been a very\nquiet one, and nothing has occurred to excite the\nattention of mankind in this part of the world.\n\"The Saranac arrived from Valparaiso Fri evening\nand took a berth near our ship. She touched in\na number of ports on the run up, and will also\ntouch in some of the ports on her way to Panama.\nI made a visit to Lima last evening, and remained\nuntill this morning. \"There was not much\nchange in the place, and the street scenes were the\nsame as usual. I visited some cosmoramas of various\nviews in Europe, and other places, and was very much\npleased with the exibition. \"The regimental bands\nwere out during the evening, and favored the crowd\nwith some very fine music, for an hour or more.",
+   "lat_ms": "",
+   "lon_ms": "",
+   "lat": null,
+   "lon": null
+  }
+ ],
+ "uncertain": "The first entry continues 'A very amusing episode' from leaf 0149, so continued is true; its day is the 10th, but no day is written on this leaf, so date_iso is null. Foliation [145] at top right, not text. 17 March 1861 is a Sunday. 'vacuum' is written in lower case. 'Capt[ain]s' is read as 'Capts'. 'exibition', 'untill', 'has fell' and 'cosmoramas' are as written. Quotation marks as written. Halves overlap by one line; counted once.",
+ "summary": "Callao, March: an officer's clerk drinks at a masquerade, then panics at the prospect of a challenge and shaves off his whiskers; American gold falls to 20 per cent. The Saranac arrives from Valparaiso on Friday evening and takes a berth near the ship, and the writer visits Lima."
+}

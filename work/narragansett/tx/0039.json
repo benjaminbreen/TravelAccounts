@@ -1,0 +1,42 @@
+{
+  "leaf": 39,
+  "kind": "journal",
+  "running_head": "Atlantic Ocean.",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "June,",
+      "date_iso": null,
+      "place_ms": "Atlantic Ocean",
+      "text": "for it would be too much of a good\nthing, to be two months going around\ninto the Pacific. Time will have to\ndecide that question however, so we must\nhave patience.",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Mond 18th,",
+      "date_iso": "1860-06-18",
+      "place_ms": "Atlantic Ocean",
+      "text": "Hurrah ! hurrah ! on our\nvoyage to Valparaiso, after 13 days detention\nin taking in our coal. It is not quite\nas encouraging as could be wished for\nwe are steaming right against a strong\nwind, and no prospect of it changing\ntonight. I hear that the screw will be\nhoisted in the morning, when we have\nmade an offing, and take our chance\nwith the sails, a very commendable course\nof the Capt. as our coals will not last\nlong at the present rate of steaming.\nThe Condenser does not work well as\nformerly, although the vacuum is good,\nit does not deliver fresh water in the\nfresh water Hot well, which keeps the\nthe blow off valves continually open to\nkeep the water fresh in the boilers, and\nmaterially increases the consumption of fuel.\nThe cause of the leak is not very well\nunderstood by the Engineers, and we shall\nhave to do the best we can with it untill\nwe get in port again",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Tues 19th,",
+      "date_iso": "1860-06-19",
+      "place_ms": "Atlantic Ocean",
+      "text": "Weather today has been wild and\nstormy with a strong breeze which hauled\naround to the nothward, when all sail was\nmade, and the propeller was \"_aired_\" the fires",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "Pencil foliation at top left is not transcribed. The first entry continues from leaf 0038 and its opening is mid-sentence. 'Mond' has an overwritten or scribbled first letter, so read as 'Mond'. Weekday 'Tues' read from the image; 19 June 1860 was a Tuesday. Years inferred from the June margin and the 17 June 1860 Sunday on leaf 0038. 'Hot well' capitalised as written. 'the the blow off' repeats 'the' across a line break as written. The last entry runs on to leaf 0040.",
+  "summary": "In the Atlantic the writer says it would be too much to spend two months going round into the Pacific, and that time will decide. On Monday 18 June, after 13 days' detention taking in coal, the ship steams against a strong wind and the captain is thought commendable for trying the sails. The condenser does not deliver fresh water to the hot well, so the blow-off valves stay open and fuel use rises. On Tuesday 19 June a gale hauls the wind round to the north and the propeller is 'aired' (meaning unclear)."
+}

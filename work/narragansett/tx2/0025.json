@@ -1,0 +1,45 @@
+{
+ "leaf": 25,
+ "kind": "journal",
+ "running_head": "Atlantic Ocean",
+ "entries": [
+  {
+   "continued": false,
+   "date_ms": "May 17th",
+   "date_iso": "1860-05-17",
+   "place_ms": "",
+   "margin": "",
+   "text": "Our Boston friend was in sight\nthis morning, on the lee bow, but could\nonly be seen from the mast-head; but the\nwind hauling to the northward, we kept\nour course. S by W. and set studding sails\nwhile Bosty kept close to the wind and\nwe soon lessened the distance between us.\nWe crossed her wake this afternoon, some two\nmiles distant, and to night she was just\nin sight on our weather beam; probably the\nlast we shall ever see of her, unless some\nchance should bring us together on our station.\nOur courses are widely different, she bound\nto the Indies, while we have a two years\ncruise in the Pacific. A hearty wish for her\nsuccess as well as our own, and a safe return to\nthe friends left behind. This evening the wind\nis nearly astern, which gives a very unpleasant\nmotion to the ship. Another sail was reported\non the weather quarter this afternoon: we also\npassed an English brig this morning (arthur hail)[?]\n20 days from Rio bound to Falmouth England\nLat 12° 45' S\nLong 33° 45' W",
+   "lat_ms": "Lat 12° 45' S",
+   "lon_ms": "Long 33° 45' W",
+   "lat": -12.75,
+   "lon": -33.75
+  },
+  {
+   "continued": false,
+   "date_ms": "Fri 18th",
+   "date_iso": "1860-05-18",
+   "place_ms": "",
+   "margin": "",
+   "text": "Light baffling winds all night and\nall day, veering from N E to N W steering S S W.\nA heavy ground swell running from E. Started\nFresh water Apparatus this forenoon. Lat. 14° 16' S\nLong. 33° 51' W",
+   "lat_ms": "Lat. 14° 16' S",
+   "lon_ms": "Long. 33° 51' W",
+   "lat": -14.267,
+   "lon": -33.85
+  },
+  {
+   "continued": false,
+   "date_ms": "Sat 19th",
+   "date_iso": "1860-05-19",
+   "place_ms": "",
+   "margin": "",
+   "text": "Fine breeze tonight from E steering\nS W by S. studding sails set, making 7 and 8 knots\nwhich is very gratifying to the ships company\nafter the tedious calms, and baffling winds we\nexperienced the past few days.",
+   "lat_ms": "",
+   "lon_ms": "",
+   "lat": null,
+   "lon": null
+  }
+ ],
+ "uncertain": "Parenthesis after 'English brig this morning' read as '(arthur hail)', doubtful (possibly a rather hail or similar). 'Bosty' as written. 'Fresh water Apparatus' capitals as written. 'Falmouth' F is large flourished; 'Sat' day name read from margin.",
+ "summary": "Atlantic Ocean, 17-19 May 1860: the Boston ship (Cromell) is left behind; an English brig 20 days from Rio bound to Falmouth is passed; fresh water apparatus started; fine breeze with studding sails, 7 and 8 knots. Lat 12 45 S on 17th, 14 16 S on 18th."
+}

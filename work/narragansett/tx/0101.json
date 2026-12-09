@@ -1,0 +1,31 @@
+{
+  "leaf": 101,
+  "kind": "journal",
+  "running_head": "Callao.",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "Oct",
+      "date_iso": "1860-10-05",
+      "place_ms": "",
+      "text": "the lower classes, and in order to\ncommand their admiration and good will, he\nhas to gratify their tastes and desires for show\nand display. and anything else that will please\nthe great unwashed. One great hobby of theirs\nis the army, which numbers some 10000 men.\nall of the privates are Cholers, and many of the\nofficers are half breeds. This makes a sure\nthing for his Excellency, as he is secure against\na revolution so long as he fosters the army.\nand they will remain devoted to him, so long\nas he looks out for their interests. but not a\nmoment longer. for he will not. some one else\nwill. and it would not cost them anything\nto change. Castilia is a man of great firmness\nand decision of character, and would undoubtedly\ndo much different under different circumstances,\nbut he has to act according to destiny. and\nshould be judged as liberally as possible.",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Sat 6",
+      "date_iso": "1860-10-06",
+      "place_ms": "",
+      "text": "A great excitement was created in\nthe harbour last night by the bargue Mary Hill\nof Boston catching fire and burning brightly for\nseveral hours befor she was put out. Boats from\nall the ships in the harbour, were sent to aid in\nextinguishing the flames. but they did avail much\nuntill the arrivall of the French boats with some\nhand pumps. when it was nearly put out.\nThe crew were all arrested and taken on board\nof the Lancaster to await an investigation of the\naffair. as there is no doubt that she was set on\nfire purposely. as she was leaky and the men\nwere afraid to go to sea in her.\nThe English steamer Vixen came in this\nforenoon. from Pannama, and anchored near to",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "The first entry continues the 'Fri 5th' entry from leaf 0100, with the margin 'Oct'. The second entry ends at the foot of the page ('anchored near to'); the sentence goes on at the top of leaf 0102 ('our ship.'). 'Sat 6' is read from the margin; the weekday fits 6 October 1860. 'Cholers' and '10000' are as written. Pencilled page number in the corner reads [96].",
+  "summary": "Callao, 5 and 6 October 1860. The writer comments on President Castilla, who must please the army to keep his position, and says he should be judged liberally. On the night of 5 October the barque Mary Hill of Boston caught fire in the harbour; boats from the ships helped, and the crew were taken on board the Lancaster to await an inquiry, since the ship was believed to have been set on fire on purpose. The English steamer Vixen arrived from Panama on the forenoon of the 6th."
+}

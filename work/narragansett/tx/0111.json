@@ -1,0 +1,64 @@
+{
+  "leaf": 111,
+  "kind": "journal",
+  "running_head": "Guayaquil",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "Oct \u2014",
+      "date_iso": null,
+      "place_ms": "",
+      "text": "and Flores is anxious to be ready.",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Fri 19,",
+      "date_iso": "1860-10-19",
+      "place_ms": "",
+      "text": "The Andes propeller (English) came\nin last- night- from Pannama. but- brought\nno news. or papers. The St. Marys is the only\n~~English~~ American ship there. the Lancaster not having\narrived. The English Consul dined aboard.\nwith the Ward Room mess this afternoon.",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Sat 20.",
+      "date_iso": "1860-10-20",
+      "place_ms": "",
+      "text": "We were favored by a visit- ~~from~~ ^by^ a\nbeautiful young lady this afternoon. decidedly\nthe prettiest- face ~~since~~ I have seen since we left\nthe states. She is an English lady the daughter\nof an English merchant- here. and it- like home to\nhear our language spoken by a lady once more.\nThe _shoulder_ _straps_ attired themselves in their _store_\nclothes on the occasion. and were as polite as so\nmany young roosters. The M D. treated her with some\nairs on the flute. and one of the Lufs tuned\nhis guitar. but- did not venture to execute any-\nthing. Pater familas accompanied his daughter which\nmade it- look very respectable in the eyes of Mrs Grundy.\nSome new men were shipped to day. and some others\ntaken aboard as passengers to Pannama,",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Sund[ay] 21st,",
+      "date_iso": "1860-10-21",
+      "place_ms": "",
+      "text": "Nothing to do but- read and\nwrite all day. The boilers were pumped up this\nevening and everything is now ~~ready~~ ready for the match.",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Mond[ay] 22.",
+      "date_iso": "1860-10-22",
+      "place_ms": "",
+      "text": "We sailed this morning at 9 oclock.\nwind and tide against us. The engines worked\nmiserably. and could not be run more than\n50 turns without everything heating. Our run down\nthe river. was not varied by anything of any great-\nimportance. We saw several alligators sunning themselves\non the muddy banks. and a number of turkey buzzards[?]",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "The first line of the leaf continues the entry from leaf 0110 and carries only 'Oct \u2014' in the margin. 'turkey buzzards[?]' is doubtful. Struck words in the text: 'English' before 'American', 'from' replaced by an inserted 'by', 'since', and the first 'ready' before 'ready for the match'. 'Pannama', 'familas' and 'oclock' are as written. 'The M D.' (the surgeon) is as written. The meaning of 'ready for the match' is not clear. Page number faint, top left, not read.",
+  "summary": "Guayaquil, 18 to 22 October 1860. Flores is anxious to be ready for war. The English steamer Andes comes in from Panama with no news, and the St. Marys is the only American ship at Panama, the Lancaster not having arrived. An English merchant's daughter visits the ship with her father, and the officers dress up and play the flute and guitar for her. New men are shipped, passengers are taken for Panama, and the boilers are got ready. On Monday 22 the ship sails at 9 with wind and tide against her and the engines working badly; the writer sees alligators and turkey buzzards on the river banks."
+}

@@ -1,0 +1,31 @@
+{
+ "leaf": 149,
+ "kind": "journal",
+ "running_head": "Callao",
+ "entries": [
+  {
+   "continued": false,
+   "date_ms": "March. Sund 3d",
+   "date_iso": "1861-03-03",
+   "place_ms": "Callao",
+   "text": "There has been nothing\nof any importance occurring this week. We have\nhad fine weather the whole week, and very little to\ndo. The bilge piping drags its slow length along,\nthe hombre who is doing it, taking his own time\nworking only 7 hours a day; wages $5,00. \"This job\nwill reflect very little credit on the Engineers of the\nship, for it might easily have been done on board\nwith the firemen, without employing assistance from\nthe shore. Some ladies and gentlemen visited the\nship to day and examined the different parts of\nthe vessel with much interest.",
+   "lat_ms": "",
+   "lon_ms": "",
+   "lat": null,
+   "lon": null
+  },
+  {
+   "continued": false,
+   "date_ms": "Sund 10th",
+   "date_iso": "1861-03-10",
+   "place_ms": "Callao",
+   "text": "The mail arrived yesterday, having\nbeen delayed a number of days by the steamer running\nashore in Guayaquil river. One of the intermediate ste-\nmers brought the mails and passengers to this port.\nThe dates are twenty days later, and the news is\nrather more encouraging in my opinion than the\nlast steamer. The fireaters have not yet attacked the\nFort Sumpter yet, and it is hoped they will not. but\nthey will take it at a fearful price if they attempt it;\n\"The northern sections of the country are in a prosperous\ncondition, and the disunion schemes at the south react on\ntheir own heads, and the distress and wretchedness\nin some of the states is painful to read. Poor deluded\ndevils, they will awake to their position when it is too\nlate to retreat.\nI did not receive a thing, my papers having\ngone to some unknown region. However I have had access\nto a number of others, and read all the news.\nThe Calypso sailed this week for Guayaquil. The\n~~Cap~~ Calanthe[?] has been over to Lorenzo exercising her\nbattery, and has returned again. A very amusing episode",
+   "lat_ms": "",
+   "lon_ms": "",
+   "lat": null,
+   "lon": null
+  }
+ ],
+ "uncertain": "Faint foliation at top left, not text. The margin month is March; 'Sund 3d' and 'Sund 10th' fall on Sundays in March 1861. 'hombre' and '$5,00' are read as written (the comma may be a decimal point). The word struck through before 'Calanthe[?]' is read as 'Cap' but is doubtful; 'Calanthe[?]' is doubtful. 'react' is doubtful. The entry on 10 March ends at the foot of the page with 'A very amusing episode', which continues on leaf 0150. Halves overlap by one line; counted once.",
+ "summary": "Callao, 3 and 10 March 1861: a quiet week with fine weather, the ship's bilge piping being done by a hired man, and visitors shown over the ship. The mail reached Callao after a steamer ran aground in the Guayaquil river; the news includes Fort Sumter not yet attacked. Ships named: the Calypso (sailing for Guayaquil) and a vessel 'Calanthe' (name doubtful)."
+}

@@ -1,0 +1,42 @@
+{
+  "leaf": 13,
+  "kind": "journal",
+  "running_head": "Atlantic Ocean",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "Sat[urday] 14th",
+      "date_iso": "1860-04-14",
+      "place_ms": "",
+      "text": "The hammocks looking as though they had\nserved a campaign in a coal mine. Nothing\nmore of note transpired worthy of notice\nLat 31° 24' N\nLong 44° 00' W",
+      "lat_ms": "Lat 31° 24' N",
+      "lon_ms": "Long 44° 00' W",
+      "lat": 31.4,
+      "lon": -44.0
+    },
+    {
+      "continued": false,
+      "date_ms": "Sund[ay] 15th",
+      "date_iso": "1860-04-15",
+      "place_ms": "",
+      "text": "Nothing today to relieve the monotony\nof sea life. The weather has been very pleasant,\nwind nearly S steering by the wind on the starboard\ntack. Saw a sail on the lee bow. and passed\nanother steering to the westerd. This afternoon saw\na sail on the weather quarter steering N E. wind\nhas been very baffling and light this afternoon. and this\nevening had a heavy rain squall and some prospect\nof the wind hauling to the N.\nLat 31° 16' N\nLong 42° 26' W",
+      "lat_ms": "Lat 31° 16' N",
+      "lon_ms": "Long 42° 26' W",
+      "lat": 31.2667,
+      "lon": -42.4333
+    },
+    {
+      "continued": false,
+      "date_ms": "Mond[ay] 16th",
+      "date_iso": "1860-04-16",
+      "place_ms": "",
+      "text": "Steaming again today after a\nlong rest. The wind which has been baffling and\nlight hauled more to the S so the Capt[ain] con-\ncluded to try the screw a short time. and it\nwas accordingly lowered this morning about 7 o'clock\nand has been going all day except two hours\ndelay to replace delivery valve on the salt water air\npump which was carried away. Our speed has not\nbeen very satisfactory; wind light ahead sea smooth\n45 turns 6 to 7 knots. this evening 60 turns 8.5 kts.\nThe Chief Engin[ee]r and the Grand Vizier came\nto loggerheads today about some nonsensical regulation\nwhich the latter wished to enforce. Mr F took\nvery firm and decided ground against it to the\ngreat satisfaction of the Asst[ant]s. We have seen a\nnumber of ships today. but have not passed near\nenough to speak any of them. Have seen a large\nnumber of Portugese men of war, which is considered",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "Leaf opens with 'Sat 14th' written again at the head of the page, after the entry on 0012 ends 'enough,'. Read as a new entry with the date repeated, not a continuation. The Lat/Long lines at the top of 0013b repeat those of 0013a's 15th entry and are transcribed once. 'wind nearly S' and the name 'Mr F' are read from the image; 'Engin[ee]r' and 'Asst[ant]s' are abbreviations. The 16th entry ends mid-sentence at 'considered' and continues on the next leaf. The 15th and 14th entries' Lat/Long lines are kept in their text.",
+  "summary": "At sea in the Atlantic, 14 to 16 April 1860. The ship is near 31 degrees 16 to 24 minutes N, 42 to 44 degrees W. The screw is lowered on 16 April after a long spell under sail. The Chief Engineer, Mr F, takes a firm stand against a regulation the Grand Vizier wished to enforce, to the satisfaction of the assistant engineers. Portuguese men of war are seen."
+}

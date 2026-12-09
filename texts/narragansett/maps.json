@@ -1,0 +1,123 @@
+{
+ "lede": "Fitch copied the ship's noon position into his journal on most days at sea. The first map plots those positions from Hampton Roads to Acapulco; the second and third show the Straits of Magellan and the coast between Guayaquil and Pisco. Every point opens the page of the journal it comes from.",
+ "method": "Latitudes and longitudes are the journal's own figures. Two are left out because they cannot be right as written (8 July 1860 and 9 June 1861), and one written as north latitude off Paita is plotted as south. Ports are put at the modern town or anchorage. The anchorages at St Nicholas Bay, Borja Bay and Point Tamar are placed from the run of the days and no chart was consulted; Playa Parda is placed at the inlet of that name. The trial trip from Boston to Norfolk in 1859 has one position and is not joined to the rest.",
+ "colors": {},
+ "maps": [
+  {
+   "id": "voyage",
+   "kind": "world",
+   "title": "The cruise, 1860–1861",
+   "width": 1200,
+   "height": 610,
+   "rotate": 75,
+   "caption": "Hampton Roads to Rio de Janeiro and Santa Catarina, through the Straits of Magellan to Valparaiso and Callao, and north to Guayaquil, Panama and Acapulco. Each small circle is one day's noon position as written in the journal.",
+   "labels": {
+    "boston": {
+     "dx": 8,
+     "dy": -6
+    },
+    "rio-de-janeiro": {
+     "dx": 9,
+     "dy": 4
+    },
+    "sandy-point": {
+     "dx": 9,
+     "dy": 10
+    },
+    "valparaiso": {
+     "dx": -9,
+     "dy": 4,
+     "anchor": "end"
+    },
+    "callao": {
+     "dx": -9,
+     "dy": 4,
+     "anchor": "end"
+    },
+    "guayaquil": {
+     "dx": -9,
+     "dy": 6,
+     "anchor": "end"
+    },
+    "panama-city": {
+     "dx": 9,
+     "dy": -5
+    },
+    "acapulco": {
+     "dx": -9,
+     "dy": -5,
+     "anchor": "end"
+    }
+   },
+   "seaLabels": [
+    {
+     "text": "PACIFIC OCEAN",
+     "lat": -25,
+     "lon": -120
+    },
+    {
+     "text": "ATLANTIC OCEAN",
+     "lat": 5,
+     "lon": -28,
+     "size": 11
+    }
+   ]
+  },
+  {
+   "id": "straits",
+   "kind": "detail",
+   "title": "The Straits of Magellan, 13–25 July 1860",
+   "width": 1000,
+   "height": 560,
+   "bbox": [
+    -75.6,
+    -54.6,
+    -67.6,
+    -51.7
+   ],
+   "connect": true,
+   "caption": "The anchorages from Possession Bay to the Harbour of Mercy. Names are the writer's; Sandy Point is Punta Arenas. The line joins the anchorages in order and is not the course.",
+   "labels": {},
+   "seaLabels": [
+    {
+     "text": "ATLANTIC",
+     "lat": -52.0,
+     "lon": -68.2,
+     "size": 11
+    },
+    {
+     "text": "PACIFIC",
+     "lat": -52.2,
+     "lon": -75.0,
+     "size": 11
+    }
+   ],
+   "itinerary": false
+  },
+  {
+   "id": "coast",
+   "kind": "detail",
+   "title": "Guayaquil to Pisco, 1860–1861",
+   "width": 760,
+   "height": 1000,
+   "bbox": [
+    -84.5,
+    -15.0,
+    -74.0,
+    -0.5
+   ],
+   "caption": "The Peruvian coast, where the ship spent some nine months: Callao and Lima, Pisco and the Chincha Islands, Paita, and Guayaquil up its river.",
+   "labels": {},
+   "seaLabels": [
+    {
+     "text": "PACIFIC OCEAN",
+     "lat": -9,
+     "lon": -82.3,
+     "size": 11
+    }
+   ],
+   "itineraryTitle": "Ports and anchorages",
+   "itineraryDates": "1859 – 1861"
+  }
+ ]
+}

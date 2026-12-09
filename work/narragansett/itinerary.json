@@ -1,0 +1,186 @@
+[
+ {
+  "d": "1859-11-14",
+  "to": "1859-11-15",
+  "stop": "boston",
+  "leaf": 6,
+  "vessel": "narragansett",
+  "text": "Leaves the dock at Boston for the trial trip to Norfolk."
+ },
+ {
+  "d": "1860-04-01",
+  "to": "1860-04-01",
+  "stop": "norfolk",
+  "leaf": 9,
+  "vessel": "narragansett",
+  "text": "After three months at the Gosport yard for a new screw, at sea from Hampton Roads for the Pacific."
+ },
+ {
+  "d": "1860-05-26",
+  "to": "1860-06-02",
+  "stop": "rio-de-janeiro",
+  "leaf": 28,
+  "vessel": "narragansett",
+  "text": "At anchor at Rio; one day ashore; yellow fever in the city."
+ },
+ {
+  "d": "1860-06-05",
+  "to": "1860-06-17",
+  "stop": "santa-catarina-island",
+  "leaf": 33,
+  "vessel": "narragansett",
+  "text": "Thirteen days waiting for coal; the consul Cathcart; the graves of two American women."
+ },
+ {
+  "d": "1860-07-13",
+  "to": "1860-07-13",
+  "stop": "possession-bay",
+  "leaf": 49,
+  "vessel": "narragansett",
+  "text": "Makes the land and enters the Straits of Magellan in snow and hail."
+ },
+ {
+  "d": "1860-07-14",
+  "to": "1860-07-14",
+  "stop": "gregory-bay",
+  "leaf": 51,
+  "vessel": "narragansett",
+  "text": "At anchor; through the Narrows with a hot crank pin."
+ },
+ {
+  "d": "1860-07-15",
+  "to": "1860-07-16",
+  "stop": "sandy-point",
+  "leaf": 52,
+  "vessel": "narragansett",
+  "text": "Sandy Point, the Chilean penal colony; the Governor comes off."
+ },
+ {
+  "d": "1860-07-17",
+  "to": "1860-07-17",
+  "stop": "st-nicholas-bay",
+  "leaf": 55,
+  "vessel": "narragansett",
+  "text": "Two canoes of people come alongside and trade for tobacco and bread."
+ },
+ {
+  "d": "1860-07-18",
+  "to": "1860-07-18",
+  "stop": "borja-bay",
+  "leaf": 58,
+  "vessel": "narragansett",
+  "text": "Leaves Borja Bay against the tide."
+ },
+ {
+  "d": "1860-07-19",
+  "to": "1860-07-21",
+  "stop": "playa-parda",
+  "leaf": 59,
+  "vessel": "narragansett",
+  "text": "At anchor among ice-covered mountains; boats survey and shoot."
+ },
+ {
+  "d": "1860-07-22",
+  "to": "1860-07-25",
+  "stop": "harbour-of-mercy",
+  "leaf": 60,
+  "vessel": "narragansett",
+  "text": "Held by gales, hail and snow at the western mouth; to sea on the 25th."
+ },
+ {
+  "d": "1860-08-04",
+  "to": "1860-08-20",
+  "stop": "valparaiso",
+  "leaf": 66,
+  "vessel": "narragansett",
+  "text": "Anchors in some disorder; the city, the Bourse and the railroad."
+ },
+ {
+  "d": "1860-08-28",
+  "to": "1860-10-08",
+  "stop": "callao",
+  "leaf": 74,
+  "vessel": "narragansett",
+  "text": "Joins the squadron; an earthquake; Lima, the bullfight and the cathedral; repairs to the engines."
+ },
+ {
+  "d": "1860-10-14",
+  "to": "1860-10-22",
+  "stop": "guayaquil",
+  "leaf": 106,
+  "vessel": "narragansett",
+  "text": "Up the river by night; General Flores visits the ship; hats bought."
+ },
+ {
+  "d": "1860-10-28",
+  "to": "1860-11-13",
+  "stop": "panama-city",
+  "leaf": 114,
+  "vessel": "narragansett",
+  "text": "The station headquarters; coaling; the town, the walls and the cemetery."
+ },
+ {
+  "d": "1860-11-17",
+  "to": "1860-11-20",
+  "stop": "paita",
+  "leaf": 124,
+  "vessel": "narragansett",
+  "text": "A desolate town; a New Bedford whaling master three years out."
+ },
+ {
+  "d": "1860-11-23",
+  "to": "1860-12-06",
+  "stop": "callao",
+  "leaf": 126,
+  "vessel": "narragansett",
+  "text": "An attempt on President Castilla; news of Lincoln's election."
+ },
+ {
+  "d": "1860-12-07",
+  "to": "1860-12-09",
+  "stop": "pisco",
+  "leaf": 130,
+  "vessel": "narragansett",
+  "text": "Target practice on the way; a regatta and a hop among the guano ships at the Chinchas; ashore at Pisco."
+ },
+ {
+  "d": "1860-12-10",
+  "to": "1861-05-06",
+  "stop": "callao",
+  "leaf": 132,
+  "vessel": "narragansett",
+  "text": "Five months in port: Christmas at Lima, the British frigate Bachanta, Carnival, Holy Week, the news of secession."
+ },
+ {
+  "d": "1861-05-07",
+  "to": "1861-05-09",
+  "stop": "chincha-islands",
+  "leaf": 159,
+  "vessel": "narragansett",
+  "text": "Pisco and the Chincha Islands; the guano works and the Chinese labourers."
+ },
+ {
+  "d": "1861-05-10",
+  "to": "1861-06-04",
+  "stop": "callao",
+  "leaf": 164,
+  "vessel": "narragansett",
+  "text": "A field exercise on the sand hills; the fall of Fort Sumter; sails for Panama on 4 June."
+ },
+ {
+  "d": "1861-06-11",
+  "to": "1861-06-15",
+  "stop": "panama-city",
+  "leaf": 170,
+  "vessel": "narragansett",
+  "text": "Coal and stores from the store ship Warren; the ship's company take the new oath."
+ },
+ {
+  "d": "1861-06-24",
+  "to": "1861-08-11",
+  "stop": "acapulco",
+  "leaf": 174,
+  "vessel": "narragansett",
+  "text": "Guarding the mail steamers while they coal; San Juan's day, the Fourth of July, officers ordered home. The journal ends here."
+ }
+]

@@ -1,0 +1,42 @@
+{
+  "leaf": 17,
+  "kind": "journal",
+  "running_head": "Atlantic Ocean.",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "Sat 28th",
+      "date_iso": "1860-04-28",
+      "place_ms": "Atlantic Ocean.",
+      "text": "Nothing worthy of note occurred\nto day. The wind continued fresh from\nthe E the most of the night. when it\nmoderated to a light breeze. This afternoon\nit hauled more to the N. set fore topmast\nand top gallants studding sails. Weather very\nfine an quite warm.\nLat 12° 37' N\nLong 29° 15' W",
+      "lat_ms": "Lat 12° 37' N",
+      "lon_ms": "Long 29° 15' W",
+      "lat": 12.617,
+      "lon": -29.25
+    },
+    {
+      "continued": false,
+      "date_ms": "Sund 29th",
+      "date_iso": "1860-04-29",
+      "place_ms": "Atlantic Ocean.",
+      "text": "All hands mustered in White\npants today for the first time since we sailed\nA large white bird with red bill and two\nlong feathers extending from his tail flew\naround the ship several hours; It is known\nas the Boatswain among seamen, Flying\nfish and flying squid are very abundant\nin these latitudes. We have had a fine\nbreeze with smooth sea and have made a\nvery good days run.\nLat 10° 29' N\nLong 27° 50' W",
+      "lat_ms": "Lat 10° 29' N",
+      "lon_ms": "Long 27° 50' W",
+      "lat": 10.483,
+      "lon": -27.833
+    },
+    {
+      "continued": false,
+      "date_ms": "Mond 30th",
+      "date_iso": "1860-04-30",
+      "place_ms": "Atlantic Ocean.",
+      "text": "The Pivot gun crew were\nexercised at their quaters, and one round\nof shell fired. The discharge was not\nso loud as I expected; but the shell\nmade a thrilling noise tearing through\nthe air and exploded about one mile\nfrom the ship, with a dull heavy report\nand scattered the fragments in every direction\nOne cannot be too safe from such custom[?]\nThe gunner stated that one round cost\ngoverment about $14,00[?] just an able seaman[?]\nwages; a very substantial argument for peace\nreformers to use against the barbarous trade",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "Margin 'April' beside the 28th. 'fore topmast' final letters run on. 'an quite' as written. 'Pivot' has a flourish after the t (possibly Pivots). 'quaters' as written. 'custom[?]' end of word cramped at the right edge. '$14,00' digits doubtful (could be 18,00). 'seaman[?]' end cramped at the margin. 'goverment' as written. Mond 30th entry continues on next leaf. Lat lines: 29th 'Long 27° 50' W' has the W resembling N.",
+  "summary": "Atlantic Ocean, 28-30 April. Light easterly breeze, studding sails set; on the 29th all hands muster in white pants and a white bird with long tail feathers (the boatswain bird) circles the ship, flying fish and squid abundant. On the 30th the pivot gun crew exercises and a shell is fired; the writer remarks on its cost."
+}

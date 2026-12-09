@@ -1,0 +1,49 @@
+[
+  {
+    "first": "June",
+    "second": "",
+    "correct": "June",
+    "verdict": "equivalent",
+    "note": "margin month; the first reader copied it into the text, the second put it in date_ms"
+  },
+  {
+    "first": "low",
+    "second": "on",
+    "correct": "on",
+    "verdict": "second"
+  },
+  {
+    "first": "Guatemala",
+    "second": "Gautemala",
+    "correct": "Gautemala",
+    "verdict": "second",
+    "note": "writer's spelling of the ship name"
+  },
+  {
+    "first": "Assts Engs",
+    "second": "Ass t Eng rs",
+    "correct": "Asst Engrs",
+    "verdict": "second",
+    "note": "Ass^t Eng^rs with raised letters; no plural s on Asst"
+  },
+  {
+    "first": "brethren",
+    "second": "bretheren",
+    "correct": "bretheren",
+    "verdict": "second",
+    "note": "writer's spelling"
+  },
+  {
+    "first": "miserable",
+    "second": "miserably",
+    "correct": "miserably",
+    "verdict": "second"
+  },
+  {
+    "first": "disagreeable",
+    "second": "disagreable",
+    "correct": "disagreable",
+    "verdict": "second",
+    "note": "writer's spelling"
+  }
+]

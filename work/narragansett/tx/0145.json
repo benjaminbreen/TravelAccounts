@@ -1,0 +1,20 @@
+{
+ "leaf": 145,
+ "kind": "journal",
+ "running_head": "Callao.",
+ "entries": [
+  {
+   "continued": true,
+   "date_ms": "Feb.",
+   "date_iso": null,
+   "place_ms": "Callao.",
+   "text": "Feb. — and friendship, and is a very delicate way\nof expressing ones regard when modesty prevents a more\nopen declaration.\n[ornament]\nAs for the feminine gender, they have to keep\nin doors, with all the avenues locked and barred, for\nself protection. Let one appear in the street and she\nis lucky if she escapes with her clothes whole. The\ncrowd surround her, pelt her with eggs, pour water upon\nher, and if they are in the vicinity of a fountain, she\nis generally treated to a genuine bath all under, and\nthen permitted to depart, to ponder on the useful and\nwise institution of Carnival, and its benefits on the\nhuman race. Some ill starred girls passing near the\npier were taken up bodily and thrown into the dock, but\nthe boatmen took care that no injury was done more\nthan a good ducking. The real fun is during the\nsecond and third days, when parties of men go around\nwith scaling ladders, and take the balconies by storm,\nand drench every woman they can find, with the water\nthey have obtained to souse the passers by. This is\nfine fun, and as no one gets angry, it is kept up\nwith great spirit on both sides. In Lima the women\nentirely stopped the passing in some of the streets, and\nexacted a fee of the passenger under a penalty of a\ndrenching. The third day the enthusiasm begins to flag\nand it begins to be a bore, but the lower classes keep\nit up with unabated ardor. During the evenings and\nnights masquerades are given both public and private,\nand large sums of money are expended by the masqueraders\nin preparing their costumes, and fancy dresses. Every class\nand color can conceal themselves under a mask, and the\noccasion is given to sensuality and dissipation.\nThe fourth day the. the people go down on the\nlong point by the castle, and end the festivities by a",
+   "lat_ms": "",
+   "lon_ms": "",
+   "lat": null,
+   "lon": null
+  }
+ ],
+ "uncertain": "The entry carries on from leaf 0144 (the Carnival essay), so continued is true. Foliation in faint pencil at top left (about [140]), not part of the text. '[ornament]' marks a row of small marks above the second paragraph; it is not writing. 'a bore' and 'exacted' are read as written but not certain. The margin date gives month only (Feb.); the year is not stated, so date_iso is null. Upper and lower halves overlap by several lines; counted once.",
+ "summary": "Callao, February, continued: the writer describes the Carnival customs for women and men, including drenching, the street fee in Lima, masquerades, and the fourth day's end of the festivities on the long point by the castle. No ships or persons named."
+}

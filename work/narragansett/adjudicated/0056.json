@@ -1,0 +1,50 @@
+[
+ {
+  "first": "necklace",
+  "second": "neck tie",
+  "correct": "neck tie",
+  "verdict": "second"
+ },
+ {
+  "first": "dilapidated",
+  "second": "delapidated",
+  "correct": "dalapidated",
+  "verdict": "neither",
+  "note": "second letter closed like a; third-syllable a overwritten"
+ },
+ {
+  "first": "sou",
+  "second": "sow",
+  "correct": "sow",
+  "verdict": "second",
+  "note": "writer's spelling"
+ },
+ {
+  "first": "made",
+  "second": "mad",
+  "correct": "mad",
+  "verdict": "second",
+  "note": "writer's spelling"
+ },
+ {
+  "first": "laughed",
+  "second": "laughad",
+  "correct": "laughad",
+  "verdict": "second",
+  "note": "writer's spelling"
+ },
+ {
+  "first": "cover",
+  "second": "covere",
+  "correct": "covere",
+  "verdict": "second",
+  "note": "writer's spelling"
+ },
+ {
+  "first": "buccaneer",
+  "second": "buccaner",
+  "correct": "buccaner",
+  "verdict": "second",
+  "note": "writer's spelling"
+ }
+]

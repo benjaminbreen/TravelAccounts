@@ -1,0 +1,57 @@
+{
+ "leaf": 72,
+ "kind": "journal",
+ "running_head": "Pacific Ocean.",
+ "entries": [
+  {
+   "continued": false,
+   "date_ms": "Wednes 22d.",
+   "date_iso": "1860-08-22",
+   "place_ms": "Pacific Ocean.",
+   "margin": "Aug -",
+   "text": "Hoisted the screw this\nmorning, and logged the difference of\nspeed while dragging it and having it hoisted.\nOnly 1/2 of a knot, not so much as I should\nhave supposed. We are now in the S E trades\nand shall probably have them all the way to\nCallao. The smoke pipe carried away while\nlowering it this morning, and I have got a\nfine job to fix it again.\nLat 27° 32' S.\nLong 73° 55' W.",
+   "lat_ms": "Lat 27° 32' S.",
+   "lon_ms": "Long 73° 55' W.",
+   "lat": -27.5333,
+   "lon": -73.9167
+  },
+  {
+   "continued": false,
+   "date_ms": "Thurs 23d.",
+   "date_iso": "1860-08-23",
+   "place_ms": "Pacific Ocean.",
+   "margin": "",
+   "text": "A good six knot breeze all\nday, with a very smooth sea. Have been\nengaged all day at work on the smoke\npipe, which is a very nasty job. The men\nfor coal heavers are all ordered on deck, by\nthe \"old cow\", and the Engines can go to the\ndevil for all he cares. The Chief Engineer\nremonstrated but to no purpose, so the Commander\nwill have to settle the matters.\nLat. 25° 07' S.\nLong, 74° 26' W.",
+   "lat_ms": "Lat. 25° 07' S.",
+   "lon_ms": "Long, 74° 26' W.",
+   "lat": -25.1167,
+   "lon": -74.4333
+  },
+  {
+   "continued": false,
+   "date_ms": "Fri 24th.",
+   "date_iso": "1860-08-24",
+   "place_ms": "Pacific Ocean.",
+   "margin": "",
+   "text": "Nothing of any importance\noccurred to day. Moderate breeze all\nday from S to S E.\nLat. 23° 14' S.\nLong, 74° 50' W.",
+   "lat_ms": "Lat. 23° 14' S.",
+   "lon_ms": "Long, 74° 50' W.",
+   "lat": -23.2333,
+   "lon": -74.8333
+  },
+  {
+   "continued": false,
+   "date_ms": "Sat 25th.",
+   "date_iso": "1860-08-25",
+   "place_ms": "Pacific Ocean.",
+   "margin": "Lat, 21° 06' S\nLong, 75° 53' W",
+   "text": "Beat to general quarters this\nforenoon, and exercised the men at the\ngreat guns, and with small arms. It is\nleaked out that the Cap[tain] wants to make\na good impression on the Commodore when\nhe gets into Callao, where we expect to meet\nhim. We have had a fine steady breeze all\nday from S E. and very smooth sea.",
+   "lat_ms": "Lat, 21° 06' S",
+   "lon_ms": "Long, 75° 53' W",
+   "lat": -21.1,
+   "lon": -75.8833
+  }
+ ],
+ "uncertain": "Page number [67] in top right corner. Margin latitude and longitude for Sat 25th written sideways in left margin, faint. 'matters' has a flourish loop round it. Quotation marks around old cow as written.",
+ "summary": "Pacific Ocean, 22-25 August. The screw is hoisted and the smoke pipe carried away while being lowered; the writer repairs it. The Commander overrules the Chief Engineer about the coal heavers. Exercise at quarters before reaching Callao and the Commodore."
+}

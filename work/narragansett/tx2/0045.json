@@ -1,0 +1,53 @@
+{
+  "leaf": 45,
+  "kind": "journal",
+  "running_head": "Atlantic Ocean.",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "June - July.",
+      "date_iso": "1860-06-30",
+      "place_ms": "",
+      "text": "not the most commendable things\nto enhance one's reputation. and whatever\nmay be the result of one. no credit\nwould be gained by an officer who\nwas tried for charges.\nLat. 39° 56' S\nLong. 56° 40' W.",
+      "lat_ms": "Lat. 39° 56' S",
+      "lon_ms": "Long. 56° 40' W.",
+      "lat": -39.93,
+      "lon": -56.67
+    },
+    {
+      "continued": false,
+      "date_ms": "Sund[ay] July 1st,",
+      "date_iso": "1860-07-01",
+      "place_ms": "Atlantic Ocean",
+      "text": "Light winds and calms all\nday. This afternoon it has been quite\nfoggy and some rain. Had our usual muster\nand mustered the men in jackets.\nLat. 41° 24 S\nLong. 58° 32 W",
+      "lat_ms": "Lat. 41° 24 S",
+      "lon_ms": "Long. 58° 32 W",
+      "lat": -41.4,
+      "lon": -58.53
+    },
+    {
+      "continued": false,
+      "date_ms": "Mond[ay] 2d,",
+      "date_iso": "1860-07-02",
+      "place_ms": "Atlantic Ocean",
+      "text": "A cold. wet. foggy day. with\na very light wind. No fires in the\nship except in the galley. and the\ndisagreeable weather makes it very uncomfortable\nLat. 42° 49 S\nLong. 59° 40 W",
+      "lat_ms": "Lat. 42° 49 S",
+      "lon_ms": "Long. 59° 40 W",
+      "lat": -42.82,
+      "lon": -59.67
+    },
+    {
+      "continued": false,
+      "date_ms": "Tues[day] 3d.",
+      "date_iso": "1860-07-03",
+      "place_ms": "Atlantic Ocean",
+      "text": "We have had a splendid breeze\nall day. commencing in the night. and\nblowing strong untill[?] this afternoon when\nit increased to a gale. The studding\nsails were taken in one after another.\nand sail reduced to double reefed topsails\nand double reefed foresail. The wind moderated\nabout sunset. but the sea is still rough\nand it is not deemed prudent to make\nany more sail. The moon shines bright and\nclear. and the rays reflecting on the\nwhite caps of the waves. makes the\nscene of wild grandeur. Our speed has\nbeen the best we have made for a long\nrun. From 10 to 12 1/2 knots was frequent[blot]",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "Margin reads 'June - July.' The positions after the opening entry (39° 56' S, 56° 40' W) belong to 30 June by sequence. Positions have no minute marks on some lines, as written. 'untill' is written with an unclear first letter ('abtill'). 'studding' reads 'studdig' possibly. 'uncomfortable' last letters crowded at the margin. 'speed' written 'spied'-like. 'frequent' is the last word on the leaf, partly under a blot; the entry continues on the next leaf. Fractions: '12 1/2'.",
+  "summary": "End of the Engineer's court-martial remark; positions for 30 June to 2 July, light winds and fog, then on 3 July a splendid breeze rising to a gale with sail reduced to double-reefed topsails and foresail, and speeds of 10 to 12 1/2 knots."
+}

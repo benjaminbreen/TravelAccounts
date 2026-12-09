@@ -1,0 +1,75 @@
+{
+  "leaf": 44,
+  "kind": "journal",
+  "running_head": "Atlantic Ocean.",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "",
+      "date_iso": null,
+      "place_ms": "Atlantic Ocean",
+      "text": "shoulder strap, tomorrow morning.\nWe saw considerable kelp floating by\nand also a large number of birds.\nI saw the first school of porpoises\nto day I have seen since we left the\nstates.",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "26th,",
+      "date_iso": "1860-06-26",
+      "place_ms": "Atlantic Ocean",
+      "text": "Lat. 36° 08'\nLong. 50° 37' W",
+      "lat_ms": "Lat. 36° 08'",
+      "lon_ms": "Long. 50° 37' W",
+      "lat": -36.1333,
+      "lon": -50.6167
+    },
+    {
+      "continued": false,
+      "date_ms": "27th,",
+      "date_iso": "1860-06-27",
+      "place_ms": "Atlantic Ocean",
+      "text": "Lat. 36° 38'\nLong. 50° 26' W",
+      "lat_ms": "Lat. 36° 38'",
+      "lon_ms": "Long. 50° 26' W",
+      "lat": -36.6333,
+      "lon": -50.4333
+    },
+    {
+      "continued": false,
+      "date_ms": "28th, (written sideways in left margin)",
+      "date_iso": "1860-06-28",
+      "place_ms": "Atlantic Ocean",
+      "text": "Lat 37° 29 S\nLong 51° 07' W",
+      "lat_ms": "Lat 37° 29 S",
+      "lon_ms": "Long 51° 07' W",
+      "lat": -37.4833,
+      "lon": -51.1167
+    },
+    {
+      "continued": false,
+      "date_ms": "(no date written)",
+      "date_iso": null,
+      "place_ms": "Atlantic Ocean",
+      "text": "Lat. 38° 38' S\nLong. 54° 14' W",
+      "lat_ms": "Lat. 38° 38' S",
+      "lon_ms": "Long. 54° 14' W",
+      "lat": -38.6333,
+      "lon": -54.2333
+    },
+    {
+      "continued": false,
+      "date_ms": "Sat 30th,",
+      "date_iso": "1860-06-30",
+      "place_ms": "Atlantic Ocean",
+      "text": "Cool weather and a fine breeze\ntoday. We did not make so good a run\nas we might have done. as yesterday\nafternoon and evening was quite calm\nand we did not make much progress.\nWhales were seen today, and several large\nAlbratoss; The water was much discolored\nand several attempts were made to sound,\nbut without success however. 45 fathoms\nwas the longest line used. Our course was\naltered to S S W two points more to the\nS than we have been steering.\nThe little affair of etiquette\nthat occurred yesterday, was amicably settled\ntoday after some diplomacy by the Capt,\nand ~~a~~ some explanation by each of the\nprincipal parties; and thus ended this\nmomentuous affair, which threatened to\nassume ~~a~~ more formidable proportions\nand end in a court-martial to one\nof these parties. The Engineer who was\none of the parties was much elated at\nthe termination of the dispute, and thought\nhe had gained a point, ridiculing the idea\nof a court martial &c. Court martials are",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "Pencil foliation [39] top right is not transcribed. The first entry continues the 29th entry from leaf 0043. The sideways margin note at the top left reads '28th Lat 37° 29 S Long 51° 07' W' and is given as its own entry. The position lines for 26, 27 and 28 June come after the 29th entry on leaf 0043, so they look like a later catch-up of days left blank. The third position line has no date written; since the margin note gives the 28th, its date is left open. 'Lat 38 38' sits in an unlabelled column. 'Capt' and 'Engr' are abbreviations left as written. 'Court martials' is written in full, the last line runs on to leaf 0045.",
+  "summary": "The entry from leaf 0043 goes on with kelp, birds and the first porpoises seen since leaving the States. Position lines are given for 26 to 28 June, moving south and west. On Saturday 30 June the wind is cool and fine, but calm weather slows the ship. Whales and albatross are seen, and the captain alters course two points. The ship's quarrel between an engineer and a lieutenant is settled by the captain, and the writer comments on the engineer's attitude to a court-martial."
+}

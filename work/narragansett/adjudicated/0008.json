@@ -1,0 +1,29 @@
+[
+ {
+  "first": "detestable",
+  "second": "delectable",
+  "correct": "delectable",
+  "verdict": "second"
+ },
+ {
+  "first": "raisins",
+  "second": "rasins",
+  "correct": "rasins",
+  "verdict": "second",
+  "note": "Writer's spelling, no i after a."
+ },
+ {
+  "first": "sails",
+  "second": "sail",
+  "correct": "sails",
+  "verdict": "first",
+  "note": "Final s with flourish at line end."
+ },
+ {
+  "first": "confusion",
+  "second": "conclusion",
+  "correct": "conclusion",
+  "verdict": "second",
+  "note": "Looped ascender after conc is an l, no descender for f."
+ }
+]

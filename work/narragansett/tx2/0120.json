@@ -1,0 +1,33 @@
+{
+ "leaf": 120,
+ "kind": "journal",
+ "running_head": "Panama.",
+ "entries": [
+  {
+   "continued": true,
+   "date_ms": "",
+   "date_iso": null,
+   "place_ms": "Panama.",
+   "margin": "",
+   "text": "Noo[?] to have gone up into the bushes and\nand seen their domicil. but the island has\na number of pleasants residents in the way of\nsnakes. and as I have no partiality for such company,\nI did not push my investigations very far.\n    A beautiful roe came down to the shore to see\nthe strange visitors. but it was very timid, and\nnot disposed to cultivate a close acquaintance.\nWe saw some sheep also. After a short row around\nthe island, we returned to the ship. the most of\nus satisfied with our exercise:",
+   "lat_ms": "",
+   "lon_ms": "",
+   "lat": null,
+   "lon": null
+  },
+  {
+   "continued": false,
+   "date_ms": "Sat 10th,",
+   "date_iso": "1860-11-10",
+   "place_ms": "Panama.",
+   "margin": "",
+   "text": "The mail arrived from the States\nto day but it was very scanty. Our mess were\nquite unfortunate; only one member got a letter.\nI do not understand why I do not receive any,\nfor it is quite time I heard something from home.\nI hope the next mail will send something down\nto Callao for me.\n    We were informed today that we should\nsail for Callao on Monday, via Paita. and remain\nsome months. It was also rumored that we shall\ngo down to Valparaiso again. but there is nothing\nauthentic about it. The Cyane came in this\nforenoon from Realejo. where she has been stationed\nsome time. She has been nine days in the bay,\nsailing sixty miles. The winds are very light and\nbaffling. which makes it very difficult for sailing\nvessels to accomplish much. She has come down to be\nrelieved. and the officers and men will probably be\nhere shortly. Cunningham made us a short call\nfrom the Lancaster",
+   "lat_ms": "",
+   "lon_ms": "",
+   "lat": null,
+   "lon": null
+  }
+ ],
+ "uncertain": "First word of the page read as Noo[?]; page opens mid-sentence. Month not given on this page, so dates are null. Realejo and Paita readings fairly sure. Date 1860-11-10 inferred from the next leaf (Nov, Sund 11th) and the weekday.",
+ "summary": "At Panama. A visit to an island where snakes, a roe and sheep are seen. Sat 10th: the mail arrives, scanty; ship to sail for Callao via Paita; the Cyane arrives from Realejo; Cunningham calls from the Lancaster."
+}

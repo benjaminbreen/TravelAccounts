@@ -1,0 +1,33 @@
+{
+  "leaf": 106,
+  "kind": "journal",
+  "running_head": "Callao.",
+  "entries": [
+    {
+      "continued": true,
+      "place_ms": "Callao.",
+      "margin": "Oct",
+      "lat_ms": "Lat. 4° 30' S",
+      "lon_ms": "Long. 81° 25' W",
+      "lat": -4.5,
+      "lon": -81.4167,
+      "date_ms": "Oct",
+      "date_iso": "1860-10-13",
+      "text": "to furnish the black diamonds. so we\nmust submit with the best possible grace.\nLat. 4° 30' S\nLong. 81° 25' W"
+    },
+    {
+      "continued": false,
+      "place_ms": "Guayaquill. Ecuador.",
+      "margin": "",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null,
+      "date_ms": "Sund 14.",
+      "date_iso": "1860-10-14",
+      "text": "Guayaquill. Ecuador.\nWe arrived this evening\nabout 9-30 P M. and after a most bengaling[?]\nand unseam^en^like attempt we moored ship with\ntwo anchors. _hauled_ the fires and _blew_ out\nthe boilers. We ought to have been up before\nsunset in the common course of human events\nbut Aunt Betty conceived a notion last night\nthat we should run ashore before morning. if\nhe did not shorten sail. consequently every thing\nwas furled. and we drifted lazily along under\nbare poles. and had to steam all day to make\nup for it. A more thorough old _granny_ never\nhad command of a vessel. for he has not\nthe least particle of confidence in himself or\nany one else. and if we are ever so unfortunate\nas to get on a lee shore. good bye to the old\nNarragansett.\nWe had a most beautiful day. but\nvery little wind. and most excessively hot.\nWe ran along in sight of land the greater\npart of the day. and passed close to the\nIsland Santa Clara. a large barren rock. and\na few hours after anchored off the island\nPuna. opposite a small village. hoisted our colors\nand fired a gun for a pilot. The American\nConsul. and the Carpenter went ashore in the\nSpray. and soon returned with that important\npersonage. A middle aged man dressed in a\nscrupulously clean pants and jacket. He informed"
+    }
+  ],
+  "uncertain": "'bengaling[?]' (possibly 'bungaling') uncertain. 'unseam^en^like': superscript 'en' placed above the line between 'unseam' and 'like'. 'Island' initial letter looks like P (Peland) but read as Island. 'Narragansett' underlined in pencil (later hand). 'hauled', 'blew', 'granny' underlined in ink. 'Guayaquill' as written. Pencil page number [101] at top right.",
+  "summary": "Lat/long continued from 13 Oct; on 14 Oct the ship arrives at Guayaquil, Ecuador, passing the Island Santa Clara and anchoring off the island Puna; the American Consul goes ashore and returns with a pilot."
+}

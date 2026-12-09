@@ -1,0 +1,64 @@
+{
+  "leaf": 46,
+  "kind": "journal",
+  "running_head": "Atlantic Ocean.",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "July,",
+      "date_iso": null,
+      "place_ms": "Atlantic Ocean",
+      "text": "logged. but we are not doing so well tonight\nmaking but 7½. I have no reason to growl\nfor this time, for two more days of this\nwind will carry us in to the Straits of\nMagellan, and then we shall have a\nshort turn of steaming.\nLat. 44° 06' S\nLong. 61° 23' W",
+      "lat_ms": "Lat. 44° 06' S",
+      "lon_ms": "Long. 61° 23' W",
+      "lat": -44.1,
+      "lon": -61.3833
+    },
+    {
+      "continued": false,
+      "date_ms": "Wedn 4th,",
+      "date_iso": "1860-07-04",
+      "place_ms": "Atlantic Ocean",
+      "text": "Fourth of July - what\na booming of cannon, banging of guns\nsnapping of crackers is taking place\nat home to day. Then the usual\nstereotyped procession, military and civic,\nthe orator of the day, the corporation\ndinner, and the grand display of fireworks\nin the evening. How I would like to\nstep ashore and spend a few hours and\nthen return again: wishing is a useless\noccupation and rarely rewards its devotess,\nunless an effort is made to achieve the\ndesired end or object. By of contrast\nwe are almost becalmed off the coast of\nPantigonia. rough sea cold raw weather, and\nno fires to keep comfortable by. The\n\"_main brace_\" was spliced at 4 o'clock\nthis afternoon, which pleased Jack very\nmuch as it is the first extra \"tot\" of\ngrog they have received since the ship\nhas been in commission. The Ward Room\nMess had an extra dinner ~~for~~ in honor\nof the day and invited Cypher to join them\nwhich was accepted of course. Our own mess\nhowever could not celebrate in that way, for\nalthough we had a good variety of stores.",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "5th",
+      "date_iso": "1860-07-05",
+      "place_ms": "Atlantic Ocean",
+      "text": "Lat. 47° 06' S\nLong. 64° 02' W",
+      "lat_ms": "Lat. 47° 06' S",
+      "lon_ms": "Long. 64° 02' W",
+      "lat": -47.1,
+      "lon": -64.0333
+    },
+    {
+      "continued": false,
+      "date_ms": "6th",
+      "date_iso": "1860-07-06",
+      "place_ms": "Atlantic Ocean",
+      "text": "Lat. 49° 50' S\nLong. 65° 29' W",
+      "lat_ms": "Lat. 49° 50' S",
+      "lon_ms": "Long. 65° 29' W",
+      "lat": -49.8333,
+      "lon": -65.4833
+    },
+    {
+      "continued": false,
+      "date_ms": "7th",
+      "date_iso": "1860-07-07",
+      "place_ms": "Atlantic Ocean",
+      "text": "Lat. 51° 04' S\nLong. 64° 41' W",
+      "lat_ms": "Lat. 51° 04' S",
+      "lon_ms": "Long. 64° 41' W",
+      "lat": -51.0667,
+      "lon": -64.6833
+    }
+  ],
+  "uncertain": "Pencil foliation [41] top right is not transcribed. The margin month reads 'July,'. The first entry continues from leaf 0045 and begins mid-sentence at 'logged', and the word before it is unclear. 'growl' (line 3) is doubtful. The lat and long for 5th, 6th and 7th July are in sideways writing down the left margin, not in the main text; their day labels are read from that writing and are not matched to any prose on this leaf, so these three entries hold only the position lines. The 5th, 6th and 7th dates are inferred from the label. 'Cypher' (invited to dinner by the Ward Room mess) is not identified. 'Pantigonia' is kept as the writer spells it. 'for' struck through in 'dinner for in honor' is copied as ~~for~~. The 4th entry ends the leaf; the leaf is full.",
+  "summary": "The first entry, continuing from leaf 0045, says the ship is making only 7½ knots and expects two more days of this wind before the Straits of Magellan. Position lat 44 06 S, long 61 23 W. On Wednesday 4 July the writer thinks of the Fourth of July at home and says the ship is becalmed off Patagonia in cold raw weather. The main brace is spliced at 4 o'clock, the first extra tot since the ship was commissioned, and the ward room mess holds an extra dinner. Margin positions are given for 5, 6 and 7 July."
+}

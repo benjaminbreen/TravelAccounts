@@ -1,0 +1,75 @@
+{
+ "leaf": 173,
+ "kind": "journal",
+ "running_head": "Pacific Ocean",
+ "entries": [
+  {
+   "continued": true,
+   "date_ms": "June",
+   "date_iso": "1861-06-18",
+   "place_ms": "",
+   "text": "The Gopher recieved some severe knocks during the rolling of the vessel, which was probably a new sensation to him.\nLat 9° 9' N Long 85° 44' W",
+   "lat_ms": "Lat 9° 9' N",
+   "lon_ms": "Long 85° 44' W",
+   "lat": 9.15,
+   "lon": -85.73
+  },
+  {
+   "continued": false,
+   "date_ms": "Wednes[day] 19th",
+   "date_iso": "1861-06-19",
+   "place_ms": "",
+   "text": "A fine pleasant day with a fresh breeze nearly ahead. The fore and aft sails have been set part of the time, but the wind has been too sharp to use them much. Engines not working very well. Distance from Acapulco 770 miles, nearly one half the distance\n_(20th) Lat 11° 38' N Long 90° 27' W_",
+   "lat_ms": "(19th) Lat 10° 30' N",
+   "lon_ms": "(19th) Long 84° 14' W",
+   "lat": 10.5,
+   "lon": -84.23
+  },
+  {
+   "continued": false,
+   "date_ms": "Thurs[day] 20th",
+   "date_iso": "1861-06-20",
+   "place_ms": "",
+   "text": "A fine clear day, with heavy ground swell from the S. _which causes the ship to roll very deeply._\n_(19th) Lat 10° 30' N Long 84° 14' W_",
+   "lat_ms": "(20th) Lat 11° 38' N",
+   "lon_ms": "(20th) Long 90° 27' W",
+   "lat": 11.63,
+   "lon": -90.45
+  },
+  {
+   "continued": false,
+   "date_ms": "Fri[day] 21st",
+   "date_iso": "1861-06-21",
+   "place_ms": "",
+   "text": "A beautiful day heavy swell from the S. Distant from Acapulco 460 miles. Very dully on board.\nLat, 12° 45' N Long, 92° 54' W",
+   "lat_ms": "Lat, 12° 45' N",
+   "lon_ms": "Long, 92° 54' W",
+   "lat": 12.75,
+   "lon": -92.9
+  },
+  {
+   "continued": false,
+   "date_ms": "Sat[urday] 22d",
+   "date_iso": "1861-06-22",
+   "place_ms": "",
+   "text": "A very fine pleasant day. Wind W, very light. Heavy ground swell which makes the ship roll deeply. Saw large shoals of skipjacks\nLat, 13° 58' N Long, 95° 28' W",
+   "lat_ms": "Lat, 13° 58' N",
+   "lon_ms": "Long, 95° 28' W",
+   "lat": 13.97,
+   "lon": -95.47
+  },
+  {
+   "continued": false,
+   "date_ms": "Sund[ay] 23d",
+   "date_iso": "1861-06-23",
+   "place_ms": "",
+   "text": "A rainy wet. no wind, and the sea almost as smooth as a mill pond. Land was seen on the starboard beam this afternoon but very distant. Our distance from Acapulco was only 137 miles at noon, so we shall be in tomorrow if nothing occurs to prevent. This afternoon the outboard valve of the cut off of the forward cylinder became detached from the stem fell into the steam chest and stopped the engine instantly. The steam covers were removed from both chests and the cut off valves taken out of the forward engine: only one could be removed from the after. The steel stems were found to be very much corroded, so much so that it would be very unsafe to trust the",
+   "lat_ms": "",
+   "lon_ms": "",
+   "lat": null,
+   "lon": null
+  }
+ ],
+ "uncertain": "The first entry carries on from Tuesday 18th (leaf 0172). The two parenthesised positions are placed oddly on the page: '(20th) Lat 11° 38' N Long 90° 27' W' is written at the end of the Wednesday text, and '(19th) Lat 10° 30' N Long 84° 14' W' comes after the Thursday text. The lat/lon fields follow the parenthesised date, so Wednesday takes the (19th) position and Thursday the (20th) one; both lines stay in the text where written. 'Sund 23d' text runs on to the next leaf. Pencil page number [167] is not on this leaf; no page number read.",
+ "summary": "From Tuesday 18th to Thursday 20th June the ship steams west towards Acapulco with heavy ground swell, and the Gopher is knocked about in the rolling. On Friday 21st and Saturday 22nd she runs in light winds and sees skipjacks. On Sunday 23rd she is 137 miles from Acapulco at noon, when the outboard valve of the forward cut-off cylinder comes loose and stops the engine; the steel stems are found badly corroded."
+}

@@ -1,0 +1,54 @@
+{
+  "leaf": 20,
+  "kind": "journal",
+  "running_head": "Atlantic Ocean.",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "Fri 4th",
+      "date_iso": "1860-05-04",
+      "place_ms": "Atlantic Ocean.",
+      "text": "Light baffling wind from\nS E all day. Saw several vessels very\ndistant.\n{ Lat 1° 14' N\n{ Long 25° 50' W",
+      "margin": "Thurs 3d (written vertically beside the brace)",
+      "lat_ms": "Lat 1° 14' N",
+      "lon_ms": "Long 25° 50' W",
+      "lat": 1.233,
+      "lon": -25.833
+    },
+    {
+      "continued": false,
+      "date_ms": "Sat 5th",
+      "date_iso": "1860-05-05",
+      "place_ms": "Atlantic Ocean.",
+      "text": "Light breeze and calms the\nmost of the day; wind S E steering by\nthe wind on the Port tack. Saw a large\nship on the lee bow steering the same\ncourse; we gained on her slowly[?] and at\nsunset she was about 6 or 8 miles distant.\nThis evening it is very pleasant. with\na bright moonlight. smooth sea and very\nlight breeze.\nLat 0° 59' S\nLong 26° 53' W",
+      "lat_ms": "Lat 0° 59' S",
+      "lon_ms": "Long 26° 53' W",
+      "lat": -0.983,
+      "lon": -26.883
+    },
+    {
+      "continued": false,
+      "date_ms": "Sund 6th",
+      "date_iso": "1860-05-06",
+      "place_ms": "Atlantic Ocean.",
+      "text": "Moderate breeze with considerabl\ne [blot] swell steering by the wind on the Port tack.\nThis afternoon the wind hauled more to\nthe Eastward enabling the ship to go her\ncourse. S ½ W. Very fine weather and very\nwarm. thermometer nearly 100°!\nLat 2° 08 S\nLong 27 51 W",
+      "lat_ms": "Lat 2° 08 S",
+      "lon_ms": "Long 27 51 W",
+      "lat": -2.133,
+      "lon": -27.85
+    },
+    {
+      "continued": false,
+      "date_ms": "Mond 7th",
+      "date_iso": "1860-05-07",
+      "place_ms": "Atlantic Ocean.",
+      "text": "Fine breeze today from the\nS E. with a long heavy ground swell.\nSaw several sails. and one, a herm brig\nshowing Hamburg Colors passed about\na mile distant. All hands were called to\nquarters this morning by the roll of the drum\nand the thrilling notes of the fife. By way of\nvariety we had a smart rain squall about noon\nwhich washed down the ship in good style. and\ngave Jack some fresh water for a wash Lat 3° 44 S\nLong 28° 17 W",
+      "lat_ms": "Lat 3° 44 S",
+      "lon_ms": "Long 28° 17 W",
+      "lat": -3.733,
+      "lon": -28.283
+    }
+  ],
+  "uncertain": "Page number [15] at top right in pencil. Margin 'May'. The lat/long of the Fri 4th entry are marked with a brace and the words 'Thurs 3d' written sideways, so they may belong to the 3d rather than the 4th; recorded under the 4th as placed. 'slowly' on Sat 5th: first letter could be b or s. In Sund 6th the word 'considerable' is broken at the line end ('considerabl' then 'e') with a blot after the e at the start of the next line. Hamburg and 'herm' as written (herm possibly an abbreviation of hermaphrodite, not expanded). Longitudes on the 6th and 7th have no degree sign written (27 51, 28 17), as I read them. The 6th latitude 2° 08 S the minute figure could be 08 or 03.",
+  "summary": "Atlantic Ocean, 4-7 May. Light baffling winds and calms near the Line, the ship crosses to south latitude on the 5th. A large ship is gained on slowly. On the 6th very warm, thermometer nearly 100. On the 7th a Hamburg brig passes, all hands called to quarters by drum and fife, and a rain squall washes the ship."
+}

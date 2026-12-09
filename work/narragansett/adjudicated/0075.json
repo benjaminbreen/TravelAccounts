@@ -1,0 +1,37 @@
+[
+ {
+  "first": "Capt",
+  "second": "Cap",
+  "correct": "Capt",
+  "verdict": "first",
+  "note": ""
+ },
+ {
+  "first": "Capt",
+  "second": "Cap",
+  "correct": "Capt",
+  "verdict": "first",
+  "note": ""
+ },
+ {
+  "first": "",
+  "second": "be",
+  "correct": "be",
+  "verdict": "second",
+  "note": "'be' repeated at start of next line"
+ },
+ {
+  "first": "been",
+  "second": "ben",
+  "correct": "ben",
+  "verdict": "second",
+  "note": ""
+ },
+ {
+  "first": "miss",
+  "second": "mis",
+  "correct": "miss",
+  "verdict": "first",
+  "note": "short s then long s before the hyphen"
+ }
+]

@@ -1,0 +1,9 @@
+[
+ {
+  "first": "routine",
+  "second": "routin",
+  "correct": "routin[clipped]",
+  "verdict": "unreadable",
+  "note": "Line end at the right edge of the scan; any final e is not in the image."
+ }
+]

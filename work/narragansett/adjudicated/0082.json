@@ -1,0 +1,30 @@
+[
+ {
+  "first": "customs",
+  "second": "custom",
+  "correct": "custom",
+  "verdict": "second",
+  "note": "final m with a flourish, no s"
+ },
+ {
+  "first": "which",
+  "second": "",
+  "correct": "",
+  "verdict": "second",
+  "note": "'through I was riding': no 'which' on the page"
+ },
+ {
+  "first": "must",
+  "second": "most",
+  "correct": "most",
+  "verdict": "second",
+  "note": ""
+ },
+ {
+  "first": "most",
+  "second": "mos",
+  "correct": "mos",
+  "verdict": "second",
+  "note": ""
+ }
+]

@@ -1,0 +1,882 @@
+[
+ {
+  "id": "narragansett",
+  "type": "ship",
+  "name": "USS Narragansett",
+  "forms": [
+   "NARRAGAN-SETT",
+   "NARRAGANSETT",
+   "Narragansett"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "The writer's own ship, a screw sloop built at the Boston Navy Yard, launched in February 1859 and commissioned in November 1859. The journal usually calls her 'the ship'. Her nickname at Norfolk was 'Nary-a-go' for her slowness. She left Norfolk for the Pacific in March 1860 and reached Valparaiso in August.",
+  "sources": [
+   "Wikipedia, \"USS Narragansett (1859)\", https://en.wikipedia.org/wiki/USS_Narragansett_(1859)"
+  ],
+  "checked": true
+ },
+ {
+  "id": "nary-a-go",
+  "type": "ship",
+  "name": "Nary-a-go",
+  "forms": [
+   "Nary-a-go"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Nickname given at Norfolk to the Narragansett for her slow speed. Same vessel as the Narragansett.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "lancaster",
+  "type": "ship",
+  "name": "USS Lancaster",
+  "forms": [
+   "Lancaster"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "US screw sloop, flagship of the Pacific Squadron. The writer expects to meet her at Callao, sees her at Panama and Acapulco, and describes her guns. President Castilla visits her. Lieutenant Moore dies aboard. Identified as USS Lancaster, launched 1858, which reached Panama in December 1859 and was Pacific flagship until 1866.",
+  "sources": [
+   "Wikipedia, \"USS Lancaster (1858)\", https://en.wikipedia.org/wiki/USS_Lancaster_(1858)"
+  ],
+  "checked": true
+ },
+ {
+  "id": "wyoming",
+  "type": "ship",
+  "name": "USS Wyoming",
+  "forms": [
+   "Wyoming"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "US screw sloop under Captain Mitchell, three months at Callao. Her engineers visit and call her the crack ship of the station; her senior engineers survey the Narragansett's engines. She later takes Mr Clay and family north from Callao and reaches San Francisco. Identified as USS Wyoming, commissioned October 1859 under Commander John K. Mitchell.",
+  "sources": [
+   "Wikipedia, \"USS Wyoming (1859)\", https://en.wikipedia.org/wiki/USS_Wyoming_(1859)"
+  ],
+  "checked": true
+ },
+ {
+  "id": "saranac",
+  "type": "ship",
+  "name": "USS Saranac",
+  "forms": [
+   "Saranac"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "US sloop of war on the Pacific station. She returns to Callao from a cruise to look for the Levant, sails for Valparaiso, comes back, and goes on to Panama via Guayaquil. At Panama she takes three sick men of the Narragansett. Identified as the side-wheel steam sloop USS Saranac (1848), on Pacific duty from 1857.",
+  "sources": [
+   "Wikipedia, \"USS Saranac (1848)\", https://en.wikipedia.org/wiki/USS_Saranac_(1848)"
+  ],
+  "checked": true
+ },
+ {
+  "id": "cyane",
+  "type": "ship",
+  "name": "USS Cyane",
+  "forms": [
+   "Cyane"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "US sloop of war of 18 guns. She comes into Panama from Realejo to be relieved, and is at Acapulco in July 1861, where she fires the Fourth of July salute and salutes the Lancaster. Identified as USS Cyane (1837), a sloop with 18 32-pounders, in the Pacific Squadron from 1858.",
+  "sources": [
+   "Wikipedia, \"USS Cyane (1837)\", https://en.wikipedia.org/wiki/USS_Cyane_(1837)"
+  ],
+  "checked": true
+ },
+ {
+  "id": "st-marys",
+  "type": "ship",
+  "name": "USS St. Marys",
+  "forms": [
+   "St. Marys"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "American ship at Panama with 50 cases of Panama fever aboard; one of her lieutenants is sent away drunk from the Ward Room. Identified as the sloop of war USS St. Marys (1844), which was at Panama in 1859-60.",
+  "sources": [
+   "Wikipedia, \"USS St. Mary's (1844)\", https://en.wikipedia.org/wiki/USS_St._Mary%27s_(1844)"
+  ],
+  "checked": true
+ },
+ {
+  "id": "brooklyn",
+  "type": "ship",
+  "name": "USS Brooklyn",
+  "forms": [
+   "Brooklyn"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Steam sloop. One of her engineers visits the Narragansett at Panama, and her officers are over from Aspinwall. Later ordered to the disturbance in South Carolina. Identified as USS Brooklyn (1858), which was in the Gulf of Mexico and at Aspinwall in 1860, then at Pensacola in 1861.",
+  "sources": [
+   "Wikipedia, \"USS Brooklyn (1858)\", https://en.wikipedia.org/wiki/USS_Brooklyn_(1858)"
+  ],
+  "checked": true
+ },
+ {
+  "id": "merrimack",
+  "type": "ship",
+  "name": "USS Merrimack",
+  "forms": [
+   "Merrimack",
+   "Merrimac"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Frigate. William Walters died aboard her two years before 1860, and his tomb is at Panama; she was destroyed with the other ships at Gosport Navy Yard in April 1861. Identified as the steam frigate Merrimack, Pacific flagship 1857-59, burned at Gosport on 20 April 1861 and later rebuilt as CSS Virginia.",
+  "sources": [
+   "Wikipedia, \"USS Merrimack (1855)\", https://en.wikipedia.org/wiki/USS_Merrimack_(1855)"
+  ],
+  "checked": true
+ },
+ {
+  "id": "supply",
+  "type": "ship",
+  "name": "USS Supply",
+  "forms": [
+   "Supply"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "US Ship on which the daughters of Governor Gaines of Oregon died of yellow fever in 1851. Probably the store ship USS Supply (1846), which was in the Pacific from 1850; the Wikipedia article does not mention the Gaines family.",
+  "sources": [
+   "Wikipedia, \"USS Supply (1846)\", https://en.wikipedia.org/wiki/USS_Supply_(1846)"
+  ],
+  "checked": false
+ },
+ {
+  "id": "metacomet",
+  "type": "ship",
+  "name": "Metacomet",
+  "forms": [
+   "Metacomet"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Steamer that put up the board marking the graves at Santa Catarina a year before the visit. Not identified.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "warren",
+  "type": "ship",
+  "name": "USS Warren",
+  "forms": [
+   "Warren"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Store ship and coal station at Panama, near which the Narragansett anchors. Identified as USS Warren (1827), a sloop of war used as a store ship after 1849 and sold at Panama on 1 January 1863.",
+  "sources": [
+   "Wikipedia, \"USS Warren (1827)\", https://en.wikipedia.org/wiki/USS_Warren_(1827)"
+  ],
+  "checked": true
+ },
+ {
+  "id": "fredonia",
+  "type": "ship",
+  "name": "Fredonia",
+  "forms": [
+   "Fredonia"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Store ship moored inshore at Valparaiso with the English and French store ships; the Narragansett's officers open her letter bag. Probably the US storeship Fredonia of the 1850s. Not confirmed.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "levant",
+  "type": "ship",
+  "name": "USS Levant",
+  "forms": [
+   "Levant"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Ship that the Saranac went to look for without news of her. Identified as USS Levant (1837), which sailed from Hawaii for Panama on 18 September 1860 and was never seen again.",
+  "sources": [
+   "Wikipedia, \"USS Levant (1837)\", https://en.wikipedia.org/wiki/USS_Levant_(1837)"
+  ],
+  "checked": true
+ },
+ {
+  "id": "minnesota",
+  "type": "ship",
+  "name": "USS Minnesota",
+  "forms": [
+   "Minnesota"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "American steam frigate, named as the class of ship to which the Bachanta belongs, though the Bachanta is smaller. Identified as the screw frigate USS Minnesota, launched in 1855.",
+  "sources": [
+   "Wikipedia, \"USS Minnesota (1855)\", https://en.wikipedia.org/wiki/USS_Minnesota_(1855)"
+  ],
+  "checked": true
+ },
+ {
+  "id": "penn",
+  "type": "ship",
+  "name": "USS Pennsylvania",
+  "forms": [
+   "old Penn"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Old vessel destroyed at Gosport Navy Yard, which the writer thinks could have become a floating battery. Probably the old ship of the line Pennsylvania, burned there in April 1861. Not checked.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "bachanta",
+  "type": "ship",
+  "name": "HMS Bacchante",
+  "forms": [
+   "Bachanta"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "English steam frigate of 50 guns, flagship of the Rear Admiral, arrived at Callao. The ships exchange salutes and visits and the writer describes her engines. Probably HMS Bacchante, the wood screw frigate launched at Portsmouth in 1859; the guns and station are not confirmed.",
+  "sources": [
+   "Wikipedia, \"HMS Bacchante\", https://en.wikipedia.org/wiki/HMS_Bacchante"
+  ],
+  "checked": false
+ },
+ {
+  "id": "calypso",
+  "type": "ship",
+  "name": "HMS Calypso",
+  "forms": [
+   "Calypso",
+   "Clypso"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "English sloop of war on the Callao station, three and a half years out, an old frigate razeed. She salutes the Peruvian flag and the French flagship, visits the Chinchas, and sails for Guayaquil and north. Probably HMS Calypso, sixth rate launched 1845. Not confirmed.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "mutine",
+  "type": "ship",
+  "name": "HMS Mutine",
+  "forms": [
+   "Mutinee"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "English sloop of war that arrived at Callao from Valparaiso, saluted the flags and sailed for Panama by the intermediate ports. A vessel of the same name sails into Panama under canvas and her men visit. Probably HMS Mutine, a sloop launched in 1859; the Pacific service is not confirmed.",
+  "sources": [
+   "Wikipedia, \"HMS Mutine (1859)\", https://en.wikipedia.org/wiki/HMS_Mutine_(1859)"
+  ],
+  "checked": false
+ },
+ {
+  "id": "vixen",
+  "type": "ship",
+  "name": "HMS Vixen",
+  "forms": [
+   "Vixen"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "English steamer that came into Callao from Panama on 6 October and anchored near the Narragansett. Perhaps HMS Vixen, a paddle sloop of 1841. Not confirmed.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "duguay-trouin",
+  "type": "ship",
+  "name": "Duguay-Trouin",
+  "forms": [
+   "Dupay-Trouine",
+   "Dupay-Trouin",
+   "Dugay-Trouin"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "French 90-gun ship, flagship of the French admiral. She arrives at Callao, practises at Lorenzo, exchanges salutes and is visited by the writer. Identified as Duguay-Trouin, a ship of the line of 1854 converted to steam, which sailed to New Caledonia in 1860.",
+  "sources": [
+   "Wikipedia, \"French ship Duguay-Trouin (1854)\", https://en.wikipedia.org/wiki/French_ship_Duguay-Trouin_(1854)"
+  ],
+  "checked": true
+ },
+ {
+  "id": "bayonnaise",
+  "type": "ship",
+  "name": "Bayonnaise",
+  "forms": [
+   "Bayonaise"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "French sloop of war that fired the salutes to the flags at Callao on 5 October; the Peruvians had no powder to answer. The unnamed French sloop of war that saluted with thirteen guns earlier is probably the same. Not otherwise checked.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "thisbee",
+  "type": "ship",
+  "name": "Thisbé",
+  "forms": [
+   "Thisbee"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "French sloop of war at Callao that sails for home after a cruise of three and a half years. Probably the French Thisbé. Not checked.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "calanthe",
+  "type": "ship",
+  "name": "Calanthe",
+  "forms": [
+   "Calathe",
+   "Calanthe",
+   "Cabanthee"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "French corvette that arrived at Callao fifteen days from Valparaiso to relieve one of the French ships, exercised her battery at Lorenzo and went on a cruise. The three spellings are taken as one vessel. Not identified.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "corneille",
+  "type": "ship",
+  "name": "Corneille",
+  "forms": [
+   "Corneilla"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "French sloop at Callao, the same vessel the writer saw at Pisco. Not identified.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "callao-frigate",
+  "type": "ship",
+  "name": "Callao (Peruvian frigate)",
+  "forms": [
+   "Callao frigate"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Peruvian frigate that was being raised at Lorenzo; President Castilla goes to watch, and she is righted on an even keel. The name Callao is shared with the port. Not identified further.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "esmeralda",
+  "type": "ship",
+  "name": "Esmeralda",
+  "forms": [
+   "Esmeralda"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Chilean sloop of war that steams into Valparaiso from a cruise to search for a volcanic island near Juan Fernandez. Probably the Chilean corvette Esmeralda of 1855. Not checked.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "tombez",
+  "type": "ship",
+  "name": "Tombez",
+  "forms": [
+   "Tombez"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Vessel in which President Castilla went over to the island at Callao and returned. Not identified.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "peruana",
+  "type": "ship",
+  "name": "Peruana",
+  "forms": [
+   "Peruana"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Steamer that came into Callao and sailed again the next evening. Probably a Peruvian coastal steamer. Not identified.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "arizonia",
+  "type": "ship",
+  "name": "Arizonia",
+  "forms": [
+   "Arizonia"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Frigate that came over from Lorenzo and anchored just inside the Narragansett at Callao. Probably the Peruvian frigate being raised there. Not identified.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "bogota",
+  "type": "ship",
+  "name": "Bogotá",
+  "forms": [
+   "Bogota"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "English mail steamer, iron built, with four cylinders and Morgan's feathering floats; her purser shows the writer over her. Probably a steamer of the Pacific Steam Navigation Company. Not checked.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "andes",
+  "type": "ship",
+  "name": "Andes",
+  "forms": [
+   "Andes propeller"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "English propeller steamer that came into Guayaquil from Panama without news. Not identified. The word Andes elsewhere means the mountains.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "orizaba",
+  "type": "ship",
+  "name": "Orizaba",
+  "forms": [
+   "Orizibo",
+   "Orizaba"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Mail steamer from San Francisco at Panama (written Orizibo) and at Acapulco with passengers for California. Identified as the side-wheel steamer Orizaba of 1854, on the San Francisco and Panama run for Pacific Mail in 1860.",
+  "sources": [
+   "Wikipedia, \"Orizaba (1854 ship)\", https://en.wikipedia.org/wiki/Orizaba_(1854_ship)"
+  ],
+  "checked": true
+ },
+ {
+  "id": "sonora",
+  "type": "ship",
+  "name": "Sonora",
+  "forms": [
+   "Sonora"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Steamer that came into Acapulco on her trip to Panama, with few passengers and patriotic ones. Probably a Pacific Mail steamer. Not checked.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "golden-age",
+  "type": "ship",
+  "name": "Golden Age",
+  "forms": [
+   "Golden Age"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Steamer in which Mr Fithian left Acapulco for home. Probably the Pacific Mail steamer of that name. Not checked.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "cortez",
+  "type": "ship",
+  "name": "Cortes",
+  "forms": [
+   "Cortez"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Steamer that arrived at Panama from San Francisco on 4 November; the writer first took the name for the Guatemala. Probably a Pacific Mail steamer. Not checked.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "guatemala",
+  "type": "ship",
+  "name": "Guatemala",
+  "forms": [
+   "Guatimala",
+   "Gautamala",
+   "Gautemala"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Steamer that arrived at Panama on 4 November with mails; on the next day the writer corrects himself and says the Cortez came from San Francisco and the Guatemala from the Mexican coast. A steamer of this name passed the Narragansett upward from Panama later. Not identified.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "uncle-sam-steamer",
+  "type": "ship",
+  "name": "Uncle Sam",
+  "forms": [
+   "Uncle Sam"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Steamer that arrived from Panama with news ten days later. The same words elsewhere mean the US government. Not checked.",
+  "sources": [],
+  "checked": false,
+  "leaves": [
+   [
+    182,
+    182
+   ]
+  ]
+ },
+ {
+  "id": "inca",
+  "type": "ship",
+  "name": "Inca",
+  "forms": [
+   "Inca"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Steamer that brought hog boats from Guayaquil to Callao for lard oil. Not identified.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "st-louis",
+  "type": "ship",
+  "name": "St Louis",
+  "forms": [
+   "St Louis"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "New steamer that passed the Narragansett in the night off Acapulco and sent up a rocket. Not identified.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "baltic",
+  "type": "ship",
+  "name": "SS Baltic",
+  "forms": [
+   "Baltic"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Steamer in which Major Anderson's force sailed for New York after Fort Sumter. Identified as the Collins Line steamer Baltic, chartered as a relief ship; Anderson's dispatch of 18 April 1861 is dated from her off Sandy Hook.",
+  "sources": [
+   "Wikipedia, \"Battle of Fort Sumter\", https://en.wikipedia.org/wiki/Battle_of_Fort_Sumter",
+   "Wikipedia, \"SS Baltic (1850)\", https://en.wikipedia.org/wiki/SS_Baltic_(1850)"
+  ],
+  "checked": true
+ },
+ {
+  "id": "isabel",
+  "type": "ship",
+  "name": "Isabel",
+  "forms": [
+   "Isabel"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Steamer that carried Anderson's force from the fort to the Baltic. Identified as the steamer Isabel that took the garrison out after the surrender.",
+  "sources": [
+   "Wikipedia, \"Battle of Fort Sumter\", https://en.wikipedia.org/wiki/Battle_of_Fort_Sumter"
+  ],
+  "checked": true
+ },
+ {
+  "id": "champion",
+  "type": "ship",
+  "name": "Champion",
+  "forms": [
+   "Champion"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Steamer that touched at Rio for coal on her way to the United States; the writer's letters went by her. Not identified.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "archer",
+  "type": "ship",
+  "name": "Archer",
+  "forms": [
+   "Archer"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Whaler of New Bedford at Callao. The captain gives the writer whale's teeth and a jackknife, and the writer is sent aboard for casks of oil. Not identified further.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "clara-belle",
+  "type": "ship",
+  "name": "Clara Belle",
+  "forms": [
+   "Clara Belle"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Barque of New Bedford off Callao for recruits; Eben Grinnell of the writer's town is her second officer. Not identified further.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "clarice",
+  "type": "ship",
+  "name": "Clarice",
+  "forms": [
+   "Clarice"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Whaler of Nantucket under Captain Brown at Paita; she sails on another cruise. Not identified further.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "mary-hill",
+  "type": "ship",
+  "name": "Mary Hill",
+  "forms": [
+   "Mary Hill"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Barque of Boston that caught fire in Callao harbour on the night of 5 October, believed set alight on purpose; boats of the men of war tow her to a safe berth with 800 tons of guano aboard. Not identified further.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "cromwell-boston",
+  "type": "ship",
+  "name": "Cromwell",
+  "forms": [
+   "Cromwell"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Ship of Boston, 46 days out and bound for Calcutta, spoken at sea on 16 May with ladies among the passengers. Probably the 'Boston friend' that keeps company with the Narragansett the next day. Not identified further.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "bosty",
+  "type": "ship",
+  "name": "Bosty",
+  "forms": [
+   "Bosty",
+   "Boston friend"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Boston ship that kept company with the Narragansett and was last seen on the weather beam. Probably the Cromwell, but the text does not say so.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "arthur-hill",
+  "type": "ship",
+  "name": "Arthur Hill",
+  "forms": [
+   "arthur hil"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "English brig passed at sea on 17 May, 20 days from Rio and bound for Falmouth. The name is written in lower case and is doubtful. Not identified.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "chilian-barque",
+  "type": "ship",
+  "name": "Chilean barque",
+  "forms": [
+   "Chilian bargue"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Chilean barque of Valparaiso, 35 days out and bound for Sandy Point with supplies for the colony. Name not given.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "page-schooner",
+  "type": "ship",
+  "name": "Page",
+  "forms": [
+   "schooner Page"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "American schooner from San Francisco bound for Paita, spoken on 13 October. The name is doubtful. Not identified.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "old-maid",
+  "type": "ship",
+  "name": "The old Maid",
+  "forms": [
+   "old Maid"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Ship or mark near which the Narragansett takes a berth at Callao. Not identified.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "florida",
+  "type": "ship",
+  "name": "Florida",
+  "forms": [
+   "old Florida"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Ship in which the writer first visited Valparaiso about ten years earlier. Not identified.",
+  "sources": [],
+  "checked": false
+ },
+ {
+  "id": "spray",
+  "type": "ship",
+  "name": "Spray",
+  "forms": [
+   "Spray"
+  ],
+  "modern": "",
+  "lat": null,
+  "lon": null,
+  "approx": false,
+  "note": "Ship's boat of the Narragansett. She goes ashore at Sandy Point, takes a shooting party after fowl, takes the consul and carpenter to Puna and fetches the pilot, and is sent to pick up a man who swam from the Peruvian guard ship.",
+  "sources": [],
+  "checked": false
+ }
+]

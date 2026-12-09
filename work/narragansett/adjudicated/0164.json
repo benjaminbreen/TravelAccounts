@@ -1,0 +1,29 @@
+[
+ {
+  "first": "Square",
+  "second": "zouave",
+  "correct": "Zouave",
+  "verdict": "second",
+  "note": "capital Z"
+ },
+ {
+  "first": "Sharpe s",
+  "second": "Sharpes",
+  "correct": "Sharpe's",
+  "verdict": "first",
+  "note": "apostrophe written as a raised mark"
+ },
+ {
+  "first": "Corneille",
+  "second": "Corneillsa",
+  "correct": "Corneilla",
+  "verdict": "neither",
+  "note": "a letter after ll is written over; the word ends in a"
+ },
+ {
+  "first": "Friday",
+  "second": "Fri eve",
+  "correct": "Fri eve",
+  "verdict": "second"
+ }
+]

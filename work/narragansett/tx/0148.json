@@ -1,0 +1,31 @@
+{
+ "leaf": 148,
+ "kind": "journal",
+ "running_head": "Callao.",
+ "entries": [
+  {
+   "continued": false,
+   "date_ms": "Fri 22d",
+   "date_iso": "1861-02-22",
+   "place_ms": "Callao.",
+   "text": "Fri 22d, Washington's Birthday, but no salute\nfrom our ship, although the only American man of war\nin port. An officer called on our commander yester-\nday to ascertain if we should salute, but our one shore\nBetty[?] informed him that he should not, which must\nhave sounded very strange on the Frenchman's[?] ears.\n\"To day as I was ashore almost everyone expressed\nsurprise that no demonstration was made by our ship\non this national holiday, but I could only refer them\nto the captain who is the little monarch of this\nshallop. All the men of war and many of the\nmerchantmen displayed their entire bunting on the occasion,\nand the flagstaffs on shore were well filled, especially the\nstore of Crosby an Co which made a very fine display\nwith various flags.\nI went on board of the Clara Belle this\nafternoon, and stopped a few minutes, to see two of\nmy acquaintances who were on board. She has been standing\noff and on ever since Sunday, and will go to sea\nthis evening. She is a very snug little barque, and\nthey get along very pleasantly together. My stay was very\nbrief, as the 2d Officer had to leave the ship again on\nduty.",
+   "lat_ms": "",
+   "lon_ms": "",
+   "lat": null,
+   "lon": null
+  },
+  {
+   "continued": false,
+   "date_ms": "Sund 24th",
+   "date_iso": "1861-02-24",
+   "place_ms": "Callao.",
+   "text": "A very fine day, and very quiet too.\nA Peruvian gunboat arrived this afternoon from the\nsouthward; she is an English model and is probably\njust out from England. Our old neighbor the Calypso\nreturned yesterday and took her old berth near us.\nI learn she has six or eight months longer to remain\non this station before her cruise is ended. A long time\nfor one cruise, as she has been out upwards of three years\nand a half. There is nothing transpiring worthy of note,\nand not anything worth of record.",
+   "lat_ms": "",
+   "lon_ms": "",
+   "lat": null,
+   "lon": null
+  }
+ ],
+ "uncertain": "Foliation [143] at top right, not text. The date line ends the previous entry on leaf 0147 at 'homes', so this leaf opens a new entry. Dates 22 and 24 February 1861 are Friday and Sunday, which fits the year. 'Betty[?]' (the shore agent or person named) and 'Frenchman's[?]' are doubtful. 'worth of record' is read as written. Halves overlap by a line; counted once.",
+ "summary": "Callao, 22 and 24 February 1861: on Washington's Birthday the Narragansett fired no salute, the writer visits the barque Clara Belle, and on the 24th a Peruvian gunboat and the Calypso arrive. Ships named: Clara Belle, Calypso, a Peruvian gunboat (unnamed)."
+}

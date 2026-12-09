@@ -1,0 +1,42 @@
+{
+ "leaf": 169,
+ "kind": "journal",
+ "running_head": "Pacific Ocean.",
+ "entries": [
+  {
+   "continued": true,
+   "date_ms": "June,",
+   "date_iso": "1861-06-05",
+   "place_ms": "Pacific Ocean.",
+   "text": "last night, and the former was sent below.\nHe was on duty this afternoon however, but his\nexperience in the Navy is limited. The Gunner's\nmate has been filling the cartridge boxes with ball-\ncartridge and caps this afternoon, so we shall be pre-\npared for a brush if anything occurs to occasion one.\nLat 10° 09' S\nLong 78° 52' W",
+   "lat_ms": "Lat 10° 09' S",
+   "lon_ms": "Long 78° 52' W",
+   "lat": -10.15,
+   "lon": -78.867
+  },
+  {
+   "continued": false,
+   "date_ms": "Thurs 6th,",
+   "date_iso": "1861-06-06",
+   "place_ms": "Pacific Ocean.",
+   "text": "Steaming steadily all day, with a\nfine breeze from the southward, all sail set. We\nsighted the Lobos Islands and passed within a few\nmiles of them. There was some dispute about the title\nof them when Webster was Secretary of State, but Peru\nproved a prior claim and retained possession of them.\nA sail was in sight about dusk but her character\ncould not be made out. The engines have run re-\nmarkably well since leaving port, but the condenser acts\nvery erratic in delivering fresh water. A little investigation\nby some of the senior Engineers might reveal the cause of\nits non delivery of fresh water.\nLat 7° 27' S Long 80° 33' W",
+   "lat_ms": "Lat 7° 27' S",
+   "lon_ms": "Long 80° 33' W",
+   "lat": -7.45,
+   "lon": -80.55
+  },
+  {
+   "continued": false,
+   "date_ms": "Fri 7th,",
+   "date_iso": "1861-06-07",
+   "place_ms": "Pacific Ocean.",
+   "text": "The fires were hauled this afternoon,\nand the screw hoisted once more. We have a fine breeze\nthis evening, and the _old boat_ is measuring off Lat\nin fine style. We like to run down a small craft\nlast night, his light being hid under a bushel. He\nproduced it after a while but doused it again after we\npassed him. The men were called to general quarters\nand exercised in applying preventer braces, stoppers and other\nrigging to the spars. A fine breeze and smooth sea,\nmaking 7 to 8 knots.\nLat 4° 16' S\nLong 81° 40' W",
+   "lat_ms": "Lat 4° 16' S",
+   "lon_ms": "Long 81° 40' W",
+   "lat": -4.267,
+   "lon": -81.667
+  }
+ ],
+ "uncertain": "Opening line continues the previous leaf. A stroke runs through '78°' in the first Long line; read as 78. First latitude has no sign for the lat number conversion beyond S. 'erratic' last letter doubtful (written 'erratie'). 'We like to run down' reading uncertain.",
+ "summary": "Pacific, bound for Panama: past the Lobos Islands on 6 June, fires hauled and screw hoisted on 7 June."
+}

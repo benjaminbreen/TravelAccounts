@@ -1,0 +1,53 @@
+{
+  "leaf": 15,
+  "kind": "journal",
+  "running_head": "Atlantic Ocean.",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "Thurs 19th",
+      "date_iso": "1860-04-19",
+      "place_ms": "Atlantic Ocean.",
+      "text": "Calm and pleasant weather\ntoday and very warm; the appearance\nof the clouds indacate that we are in the\nN E trades, but the wind is minus[?] as\nyet. The firemen have been overhauling the\nEngines. and looking at the bearings &c.\nBut very little going on on deck, except the\nCarpenters gang who are making chocks for\none of the waist boats; the men pass their\ntime in sewing over the Pursers clothes. and\nmaking sinnet hats; at night amuse themselves\nby a little sparring with a pair of gloves,\nA squad of seamen are drilled every day\nin the infantry or small arms exercise which\naffords much fun as Jack was never intended\nfor a soldier. and any attempt to make\nhim such is looked upon by him as a great\njoke.\nLat 25° 54' N Long 36° 37' W",
+      "lat_ms": "Lat 25° 54' N",
+      "lon_ms": "Long 36° 37' W",
+      "lat": 25.9,
+      "lon": -36.617
+    },
+    {
+      "continued": false,
+      "date_ms": "Fri 20th",
+      "date_iso": "1860-04-20",
+      "place_ms": "Atlantic Ocean.",
+      "text": "Wind very light and dead ahead from\nS. Nothing of any note occurred to day.\nLat, 25° 40' N Long, 36° 49' W",
+      "lat_ms": "Lat, 25° 40' N",
+      "lon_ms": "Long, 36° 49' W",
+      "lat": 25.667,
+      "lon": -36.817
+    },
+    {
+      "continued": false,
+      "date_ms": "Sat 21st",
+      "date_iso": "1860-04-21",
+      "place_ms": "Atlantic Ocean.",
+      "text": "Under sail all day. wind S sailing\nby the wind. Saw a bargree[?] about five miles\ndistant steering N.\nLat 25° 26' N Long 36° 58' W",
+      "lat_ms": "Lat 25° 26' N",
+      "lon_ms": "Long 36° 58' W",
+      "lat": 25.433,
+      "lon": -36.967
+    },
+    {
+      "continued": false,
+      "date_ms": "Sund 22d",
+      "date_iso": "1860-04-22",
+      "place_ms": "Atlantic Ocean.",
+      "text": "Started fires this morning, under\nstarboard and donkey boilers to see if stea[m]\ncould be kept up under with one boilers alone\nstarted the engines about 12 M, running 40 to\n50 turns, 12 to 15 lbs steam. making 5 and 6\nknots wind S sea smooth. heavy swell from N E\nsteering & S by E. Engines not working well\nLat 25° 31' N\nLong 35° 38' W",
+      "lat_ms": "Lat 25° 31' N",
+      "lon_ms": "Long 35° 38' W",
+      "lat": 25.517,
+      "lon": -35.633
+    }
+  ],
+  "uncertain": "Margin 'April' top left. 'minus' (19th) doubtful, first letter unclear. 'bargree' (21st) doubtful; may be a different spelling of barque or bark. 'stea' at the right edge on 22d runs into the margin with a flourish; final letter not clear. 'steering & S by E' the sign before S read as an ampersand, doubtful. 'Long 35° 38'' on 22d: last digits fairly clear but could be 35. 'indacate' and 'recieved'-type spellings are as written. 'one boilers' as written.",
+  "summary": "Atlantic Ocean, 19-22 April. Calm, warm weather in the N E trades region with no wind; crew mend clothes, spar with gloves and drill with small arms. A barque sighted on the 21st; on the 22nd fires are lit under the starboard and donkey boilers to test steaming on one boiler, and the engines run poorly."
+}

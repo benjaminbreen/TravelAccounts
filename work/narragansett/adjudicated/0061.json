@@ -1,0 +1,44 @@
+[
+  {
+    "first": "propeller",
+    "second": "propellar",
+    "correct": "propellar",
+    "verdict": "second",
+    "note": "final letters overwritten; heavy 'a' before 'r'"
+  },
+  {
+    "first": "",
+    "second": "a",
+    "correct": "a",
+    "verdict": "second",
+    "note": "'a' repeated at the start of the next line"
+  },
+  {
+    "first": "Pharaohs clean",
+    "second": "Pharaoh s lean",
+    "correct": "Pharaoh's lean",
+    "verdict": "second",
+    "note": ""
+  },
+  {
+    "first": "time",
+    "second": "tim",
+    "correct": "tim",
+    "verdict": "second",
+    "note": "word ends with 'm' and a flourish; margin space follows"
+  },
+  {
+    "first": "spears",
+    "second": "species",
+    "correct": "specimens[?]",
+    "verdict": "neither",
+    "note": "letters after 'spe' run together; 'speci-' then minims and 's'"
+  },
+  {
+    "first": "southward",
+    "second": "southwest",
+    "correct": "southw[?]",
+    "verdict": "unreadable",
+    "note": "ending of the word blotted"
+  }
+]

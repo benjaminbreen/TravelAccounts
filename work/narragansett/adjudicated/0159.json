@@ -1,0 +1,44 @@
+[
+ {
+  "first": "Piseo",
+  "second": "Pisco",
+  "correct": "Pisco",
+  "verdict": "second",
+  "note": "writer's c resembles e"
+ },
+ {
+  "first": "government",
+  "second": "goverment",
+  "correct": "goverment",
+  "verdict": "second",
+  "note": "writer's spelling"
+ },
+ {
+  "first": "Piseo",
+  "second": "Pisco",
+  "correct": "Pisco",
+  "verdict": "second",
+  "note": "writer's c resembles e"
+ },
+ {
+  "first": "",
+  "second": "Island San Lorenzo",
+  "correct": "Island San Lorenzo",
+  "verdict": "second",
+  "note": "place heading of the Sat 11th entry"
+ },
+ {
+  "first": "",
+  "second": "was",
+  "correct": "was",
+  "verdict": "second",
+  "note": "'was' is not struck out"
+ },
+ {
+  "first": "pitable",
+  "second": "pitiable",
+  "correct": "pitable",
+  "verdict": "first",
+  "note": "writer's spelling"
+ }
+]

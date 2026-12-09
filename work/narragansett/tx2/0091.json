@@ -1,0 +1,33 @@
+{
+  "leaf": 91,
+  "kind": "journal",
+  "running_head": "Callao.",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "Sept",
+      "date_iso": null,
+      "place_ms": "Callao.",
+      "margin": "",
+      "text": "to hide it from view. The sexton\ninformed us that it was not a certain\nthing about the identity of these remains,\nbut common report gave credence to the\nfact. There was a mournful interest in\ngazing at the mouldering remains of this\nbrutal monster who has handed his name\ndown to posterity covered with crime and\nblood, but long since silent and dead.\nWhat an array of victims he will meet at\nthe judgement seat no man can conceive. but\nan eternity of misery would hardly punish\nhim for his atrocities. A visit to the\nstatue of Bolivar in bronz a master piece\nof statuary in the square fronting the Church\nSan Francisco. and a stroll around the\ncity. and then a short ride in the cars brought\nus down to the salt water again. and so\nterminated my visit to Lima: and a very\npleasant one too. and I hope those in\nfuture will be equally so.",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Fri 14th",
+      "date_iso": "1860-09-14",
+      "place_ms": "Callao.",
+      "margin": "",
+      "text": "We were honored with a visit\nfrom the Flag officer and American Minister\nMr Clay this afternoon. but he did not\nremain but a few minutes. All of our\nofficers have been in uniform this afternoon\nin anticipation. of his visit. and were in\nanything but pleasant humor at the long\ndelay they were subject to. Next Monday he\nwill come in state to inspect the ship, and\nthen there will be another starch up and\ngrand parade. However it is only once in\na cruise. so we must be liberal in our",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "'Fri 14th' is written in the left margin with the 'th' raised and a trailing mark. The month is not repeated beside it; September taken from the running head and context (14 Sept 1860 was a Friday). 'sexton' may be 'secton'. 'bronz' ends with a flourish and may be 'bronze'. 'Flag' has a stray looped letter before it. 'brought' last letters run together. 'cruise' may be 'criuse'. 'Pizzaro' not on this leaf. The first entry's date (September, no day) is not given on this leaf.",
+  "summary": "The writer finishes the Lima visit: the sexton is doubtful about whether the skeleton is Pizarro's, then a statue of Bolivar and a train ride back to Callao. On Friday 14th the Flag officer and the American minister Mr Clay visit the ship briefly, with a state inspection planned for Monday."
+}

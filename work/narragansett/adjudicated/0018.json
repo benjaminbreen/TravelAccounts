@@ -1,0 +1,54 @@
+[
+  {
+    "first": "S",
+    "second": "N",
+    "correct": "N",
+    "verdict": "second"
+  },
+  {
+    "first": "and",
+    "second": "at",
+    "correct": "at",
+    "verdict": "second"
+  },
+  {
+    "first": "of",
+    "second": "",
+    "correct": "~~of~~",
+    "verdict": "equivalent",
+    "note": "'of' is struck through; first reading kept it, second left it out"
+  },
+  {
+    "first": "S",
+    "second": "N",
+    "correct": "N",
+    "verdict": "second"
+  },
+  {
+    "first": "32",
+    "second": "52",
+    "correct": "52",
+    "verdict": "second",
+    "note": "same 5 as in the degrees; the writer's 3 has two bowls"
+  },
+  {
+    "first": "ludicrous",
+    "second": "ludricous",
+    "correct": "ludricous",
+    "verdict": "second",
+    "note": "writer's spelling"
+  },
+  {
+    "first": "pain",
+    "second": "rain",
+    "correct": "rain",
+    "verdict": "second"
+  },
+  {
+    "first": "windard",
+    "second": "wind w ard",
+    "correct": "wind^w^ard",
+    "verdict": "second",
+    "note": "w inserted above the line with a caret"
+  }
+]

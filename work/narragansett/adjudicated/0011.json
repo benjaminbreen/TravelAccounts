@@ -1,0 +1,50 @@
+[
+ {
+  "first": "manner",
+  "second": "",
+  "correct": "manowar",
+  "verdict": "neither",
+  "note": "Small cramped word at line end after 'aboard of a'; reads m-a-n-o-w-a-r run together (man o' war), not manner."
+ },
+ {
+  "first": "fogyism",
+  "second": "foggism",
+  "correct": "foggism",
+  "verdict": "second",
+  "note": "Writer's spelling."
+ },
+ {
+  "first": "then",
+  "second": "them",
+  "correct": "them",
+  "verdict": "second"
+ },
+ {
+  "first": "weights",
+  "second": "night",
+  "correct": "night",
+  "verdict": "second",
+  "note": "'out over night'."
+ },
+ {
+  "first": "the wind lig",
+  "second": "there was lit",
+  "correct": "there was lig [clipped]",
+  "verdict": "neither",
+  "note": "Line end: 'and there was lig', rest of the word lost at the right edge."
+ },
+ {
+  "first": "at",
+  "second": "",
+  "correct": "",
+  "verdict": "second",
+  "note": "Margin 'Lat' is written with a gap (L at); there is no separate 'at'."
+ },
+ {
+  "first": "5?",
+  "second": "50",
+  "correct": "50",
+  "verdict": "second",
+  "note": "Long 50° 45'."
+ }
+]

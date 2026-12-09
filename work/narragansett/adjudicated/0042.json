@@ -1,0 +1,16 @@
+[
+ {
+  "first": "spied",
+  "second": "speed",
+  "correct": "spied",
+  "verdict": "first",
+  "note": "Writer's spelling; dotted i after p."
+ },
+ {
+  "first": "At Frenck",
+  "second": "A French",
+  "correct": "A Frenck",
+  "verdict": "neither",
+  "note": "'A' ends the line; next line begins 'Frenck', ending in k."
+ }
+]

@@ -1,0 +1,33 @@
+{
+ "leaf": 62,
+ "kind": "journal",
+ "running_head": "Pacific Ocean.",
+ "entries": [
+  {
+   "continued": true,
+   "date_ms": "",
+   "date_iso": "1860-07-24",
+   "place_ms": "Pacific Ocean.",
+   "margin": "July",
+   "text": "hands but it blew very irregular, and with\ngreat violence accompanied with hail and\nsnow. this forenoon it snowed a few hours\nand covered the hills and mountains with a\nmantle of white. giving us a very striking\nidea of the Antarctic regions. Numerous yarns\nwere in circulation about the ship that the\nold man was going to leave in the morning\nif he could see his way out. I hope the\nelements will be in our favor. for I have\nseen quite enough of the Straits of Magellan\nfor one cruise.",
+   "lat_ms": "",
+   "lon_ms": "",
+   "lat": null,
+   "lon": null
+  },
+  {
+   "continued": false,
+   "date_ms": "Wednes 25th.",
+   "date_iso": "1860-07-25",
+   "place_ms": "Pacific Ocean.",
+   "margin": "",
+   "text": "The welcome order to get up steam\nwas given this morning, and we were off by 7 o'cl[oc]k.\nWind about South. and a rough sea which made\nit very awkward for a short time as we have\nbeen in smooth water a long time: and quite\nlost our sea legs. We have been in the\nStraits  days, and although I am glad to\nget out of them on the ocean once more. I\nleave them with a feeling of gratitude and\nthankfulness. for having saved us a long tedious\npassage around the Cape where we should\nhave seen the wonders of the deep in good\nearnest. and had a vivid recollection of its\npassage to the end of our lives. We are making\na good run now going some 7 knots. engine making\n56 and 55 revolutions; wind abeam. and topsails set.\nsteering W by S. After we make a good offing.\nwe shall put her off to the northward and make\na bee line for Valparaiso\nLat 52° 43' S.\nLong. 78° 41' W.",
+   "lat_ms": "Lat 52° 43' S.",
+   "lon_ms": "Long. 78° 41' W.",
+   "lat": -52.7167,
+   "lon": -78.6833
+  }
+ ],
+ "uncertain": "Page number [57] top right (archive). Number of days after 'Straits' left blank by the writer (gap before 'days'). 'topsails' read from 'tysails'/'topsails' looped form; '56 and 55' revolutions: first figure could be 50. 'that the' in 'ship that the old man' lightly struck-looking mark. 'o'clk' expansion supplied.",
+ "summary": "The ship leaves the Straits of Magellan on 25 July 1860 under steam into the Pacific, steering W by S for a good offing before heading north to Valparaiso; snow on the hills the day before. Noon position 52 43 S, 78 41 W."
+}

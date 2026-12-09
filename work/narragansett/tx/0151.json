@@ -1,0 +1,20 @@
+{
+ "leaf": 151,
+ "kind": "journal",
+ "running_head": "Callao",
+ "entries": [
+  {
+   "continued": false,
+   "date_ms": "March — Sund 24th",
+   "date_iso": "1861-03-24",
+   "place_ms": "Callao",
+   "text": "\"The Saranac sailed for\nPanama via Guayaquil \"Tues morning all well.\nHer officers report that the Lancaster is coming\ndown here to recruit the men and health of the\nship generally, but it requires confirmation.\nOne of the mail steamers arrived the other evening\nfrom Valparaiso with expresident Echanique concealed\non board. Report says that he gave the steward of the\nsteamer a large sum to stow him away, and after the\narrival of the steamer, His Excellency's servant informed\nthe authorities of his masters presence, when a guard was\nimmediately put on board, guardboats stationed around the\nship, and a vigorous search commenced on board the steamer.\nHe was found after a while, concealed under a pile of\nmattrasses and removed to a Peruvian steamer, which has\nsince gone over to Lorenzo to ensure the security of the\nprisioner. Echanique has many friends here, and if\nhe had once got ashore there would have been fun for\na week, as Castilla would make a determined resistance\nbefore yielding. He has the army and the castle which are\ntwo very unpleasant facts for the revolutionary party, and\nthey will have to use gold as well lead to overcome the\narmy.\nI went up to Lima to see the representation of\nChrist's entry into Jerusalem, but the procession did not\nmove untill near dark, and I did not wish to remain all\nnight so I missed it. I met the Chief at the station\ngoing up, when I left, so I presume he saw the procession.\nA great many people had long palm leaves, which were\nintended to be strewn in the street as the procession moved\nalong. I visited some of the churches where there was any\nservice, and found them the coolest places in the city.\nThere has been a number of processions in Callao and\nBella Vista the past week, but saw only one which is a\ntype of them all. They ^are^ generally in honor of some saint-",
+   "lat_ms": "",
+   "lon_ms": "",
+   "lat": null,
+   "lon": null
+  }
+ ],
+ "uncertain": "Faint foliation at top left, not text. 24 March 1861 is a Sunday. 'Echanique' (the name of the former Peruvian president) is written without an accent as far as can be seen; 'fun' in 'would have been fun for a week' is read as written. The 'Lancaster' report is written as read; the report is said to need confirmation. 'are' is inserted above the line. The entry ends mid-word at a line break ('saint-') and continues on leaf 0152. Halves overlap by one line; counted once.",
+ "summary": "Callao, 24 March 1861: the Saranac sails for Panama via Guayaquil, and the officers report that the Lancaster is coming to recruit men. The ex-president Echanique is found hidden on a mail steamer from Valparaiso and taken to a Peruvian steamer at Lorenzo. The writer visits Lima for Christ's entry procession, which he misses, and sees processions in Callao and Bella Vista. Ships named: Saranac, Lancaster (report), a Peruvian steamer, a mail steamer (unnamed)."
+}

@@ -1,0 +1,36 @@
+[
+ {
+  "first": "by",
+  "second": "S",
+  "correct": "S",
+  "verdict": "second",
+  "note": "E S E"
+ },
+ {
+  "first": "35",
+  "second": "95",
+  "correct": "95",
+  "verdict": "second",
+  "note": "first digit has the loop and curved tail of this writer's 9"
+ },
+ {
+  "first": "all",
+  "second": "alled",
+  "correct": "alled",
+  "verdict": "second",
+  "note": "writer's spelling"
+ },
+ {
+  "first": "Magellass",
+  "second": "Magellan",
+  "correct": "Magellan",
+  "verdict": "second",
+  "note": "final n with flourish"
+ },
+ {
+  "first": "steaming",
+  "second": "steam",
+  "correct": "steaming",
+  "verdict": "first"
+ }
+]

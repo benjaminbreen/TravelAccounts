@@ -1,0 +1,23 @@
+[
+ {
+  "first": "imprisoned",
+  "second": "imprisioned",
+  "correct": "imprisioned",
+  "verdict": "second",
+  "note": "writer's spelling"
+ },
+ {
+  "first": "until",
+  "second": "untill",
+  "correct": "untill",
+  "verdict": "second",
+  "note": "writer's spelling"
+ },
+ {
+  "first": "pretence",
+  "second": "pretense",
+  "correct": "pretense",
+  "verdict": "second",
+  "note": "end cramped at margin"
+ }
+]

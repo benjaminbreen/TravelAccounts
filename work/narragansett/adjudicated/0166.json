@@ -1,0 +1,28 @@
+[
+ {
+  "first": "Spanish",
+  "second": "French",
+  "correct": "French",
+  "verdict": "second",
+  "note": "'French' written over a struck word at the start of the line, after struck 'English'"
+ },
+ {
+  "first": "particularly",
+  "second": "particularily",
+  "correct": "particularily",
+  "verdict": "second"
+ },
+ {
+  "first": "fashioned",
+  "second": "fashion",
+  "correct": "fashiond",
+  "verdict": "neither"
+ },
+ {
+  "first": "assists",
+  "second": "asst s",
+  "correct": "assts",
+  "verdict": "second",
+  "note": "abbreviation for assistants, ts raised"
+ }
+]

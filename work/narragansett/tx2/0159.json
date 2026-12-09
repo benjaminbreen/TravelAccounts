@@ -1,0 +1,45 @@
+{
+  "leaf": 159,
+  "kind": "journal",
+  "running_head": "Callao.",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "",
+      "date_iso": "1861-05-06",
+      "place_ms": "Callao.",
+      "margin": "May -",
+      "text": "enlivened by the change. We are making\n6 knots with 50 turns of the screw fresh breeze\nahead.",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Tues 7th,",
+      "date_iso": "1861-05-07",
+      "place_ms": "Pisco.",
+      "margin": "",
+      "text": "Pisco. Anchored this morning\nabout 9 oclock. banked fires in one boiler and hauled\nthem in the other. I learn that we return to the\nChinchas tomorrow and shall remain there a number\nof days. There are but few vessels at the islands\nnow. the goverment having reduced the shipments in\na great measure. A number of the officers improved\nthe occasion to visit Pisco. a two hours inspection having\nsatisfied the most of them.\nThe master-at-arms. had some difficulty\nwith one of the petty officers. and attempted to chastise\nthat worthy while at the mast. for which he was put\nin the cells in irons to reflect on the ups and downs\nthat befall the human race. A court martial is hinted\nby some of the officials",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Sat 11th,",
+      "date_iso": "1861-05-11",
+      "place_ms": "Island San Lorenzo.",
+      "margin": "",
+      "text": "Island San Lorenzo.\nWe anchored here this afternoon after a\npleasant run from the Chinchas which place we\nleft yesterday at 3 P M. We steamed the whole dis-\ntance as there was but very little wind. The captain\nimagined that we should get ashore if we run\nfast. and passed an order to run very slow during the\nnight. so the engines were just kept moving. notwith-\nstanding we had plenty of steam and good fires enough\nto drive her 7 knots. As a consequence Lorenzo was\nnot in sight this morning at daylight. and we\ndid not reach the anchorage untill late this afternoon\nSuch weakness and want of calculation on the part\nof a commander in the navy is truly pitiable. and he\nshould be kept at home to superintend some hospital\ngarden where his old maidish whims would have free scope",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "No clear page number seen (smudge top right). 'oclock' written with a looped o and a mark that may be an apostrophe-like flourish: read as oclock. 'notwithstanding' split across lines as 'notwith-' 'standing'. Place name Pisco follows the date on the same line, not in the margin. The final line 'free scope' ends at the page edge; the next word may continue on the next leaf.",
+  "summary": "Callao head, May 1861: the ship runs to Pisco and anchors on 7 May, with word of a return to the Chinchas; trouble between the master-at-arms and a petty officer. On Saturday 11th she anchors at San Lorenzo after a slow run from the Chinchas, and the writer complains of the captain's slow-running order."
+}

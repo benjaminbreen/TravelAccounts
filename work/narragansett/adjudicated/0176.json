@@ -1,0 +1,50 @@
+[
+  {
+    "first": "June",
+    "second": "",
+    "correct": "June",
+    "verdict": "equivalent",
+    "note": "margin month; the first reader copied it into the text, the second put it in date_ms"
+  },
+  {
+    "first": "now",
+    "second": "s ot",
+    "correct": "~~spot~~",
+    "verdict": "neither",
+    "note": "'spot' written and cancelled with a cross before 'stop'"
+  },
+  {
+    "first": "oftener",
+    "second": "often",
+    "correct": "often",
+    "verdict": "second"
+  },
+  {
+    "first": "received",
+    "second": "recieved",
+    "correct": "recieved",
+    "verdict": "second",
+    "note": "writer's spelling"
+  },
+  {
+    "first": "9",
+    "second": "f",
+    "correct": "7",
+    "verdict": "neither",
+    "note": "the writer's 7 (short top stroke, long descender), as in '7 o'clock' on leaf 0170"
+  },
+  {
+    "first": "until",
+    "second": "untill",
+    "correct": "untill",
+    "verdict": "second",
+    "note": "writer's spelling"
+  },
+  {
+    "first": "effect",
+    "second": "offect",
+    "correct": "offect",
+    "verdict": "second",
+    "note": "writer's spelling"
+  }
+]

@@ -1,0 +1,31 @@
+{
+  "leaf": 12,
+  "kind": "journal",
+  "running_head": "Atlantic Ocean.",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "April 13th",
+      "date_iso": "1860-04-13",
+      "place_ms": "Atlantic Ocean.",
+      "text": "Weather very fine and pleasant\nwith a very fine breeze from S & W. steering\nE S E. studding sails set alow and aloft.\nNothing occurred to change the monotony of\nsea life this day. The Grand Vizier (1st Lieut)\npromulgated an order that the steerage should\nbe reported every morning before 10 oclock\nready for inspection \"par excellence\". which\norder was recieved with much indignation by\nthe mess. and more notice and attention was\npaid to it than it deserved; but we are\nidle now and it proves the old adage. give\na man nothing to do and plenty to eat\naboard of a ship and he will growl from\none end of the day to the other.\nLat 31° 47' N\nLong 47° 19' W",
+      "lat_ms": "Lat 31° 47' N",
+      "lon_ms": "Long 47° 19' W",
+      "lat": 31.783,
+      "lon": -47.317
+    },
+    {
+      "continued": false,
+      "date_ms": "Sat 14th",
+      "date_iso": "1860-04-14",
+      "place_ms": "Atlantic Ocean.",
+      "text": "The same beautiful weather and\nwind has favored us only the wind has hauled\na point or two to the S and our is changed\nto S E by E. which brings us on a bowline and\nall of the studdingsails in. The beautiful\nsilvery clouds that have floated over us for\nthe past few days have gave way to others of\na dark and threatening appearance. and the\n_mackerel_ sky so called by the old salts) promises\nmore wind and from a different quarter; I hope\nit will come from the N and give us a good\nlift on our long journey. and avoid (steaming\nagain. however there is but five days coal aboard\nand we have the Line to cross and Horse Latitudes\npass. yet so the coal will be made the most of.\nAll hands were called to air their hamocks\nand bedding and in truth they needed it enough,",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "Page number [7] at top right. Quotes around par excellence not certain (may be underlining or quotation marks). 'our' for 'course' as written? 'S and our is changed' read as written. Year inferred from weekday. 'S & W' in first entry: ampersand-like sign between S and W, small superscript letter possibly. Entry for Sat 14th continues on next leaf.",
+  "summary": "Atlantic Ocean, 13-14 April. Fine weather, ship steering ESE under studding sails; the first lieutenant (the Grand Vizier) orders the steerage reported for inspection, which angers the mess. On the 14th the wind hauls and clouds threaten; five days coal left."
+}

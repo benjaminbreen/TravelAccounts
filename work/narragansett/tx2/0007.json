@@ -1,0 +1,27 @@
+{
+ "leaf": 7,
+ "kind": "journal",
+ "running_head": "Atlantic Ocean",
+ "entries": [
+  {
+   "continued": true,
+   "date_ms": "",
+   "date_iso": "1859-11-16",
+   "place_ms": "Atlantic Ocean",
+   "text": "last part of these 24 hours, steaming with\nlight breeze & on starboard quarter and a\nsmooth sea; propeller making about fifty turns\nper minute, and making but seven knots an\nhour which is a very low figure for the ship consid-\ning the circumstances. An opinion has been expressed\nby some of the knowing ones, that for speed, she is\na complete failure. The machinery works well\nthus far and the boilers give complete satisfaction\nas regards to making steam. Some of the traps\nand penny whistle attachments might be improved\nand altered to work more efficiently.\nThe men were mustered this morning\nafter breakfast and their quarters assigned them\nin action. Afterwards manned one of the broad-\nside guns, and fired several round of shot to\ntest the range of the piece. saw several sail this\nforenoon, and the Hamburg steamer.\nSteering W. by S the whole of these 24 hours\nLat 40°, 17' N\nLong 70° 30' W",
+   "lat_ms": "Lat 40°, 17' N",
+   "lon_ms": "Long 70° 30' W",
+   "lat": 40.28,
+   "lon": -70.5
+  },
+  {
+   "continued": false,
+   "date_ms": "Dec 25th",
+   "date_iso": "1859-12-25",
+   "place_ms": "Atlantic Ocean",
+   "text": "Christmas at sea - and Sunday\ntoo - Instead of a good discourse, a fine choir\nand greetings with esteemed and beloved friends,\nour ears have been greeted with the perpetual\nchug, _chug_, of the engine, the rough discordant greeting\nof the coal buckets as the firemen hauled them over\nthe floor, slaming and banging of the furnace doors\nfire tools and shovels, as the men were firing, the\noccasional roaring deafening sound of the escaping steam\nwhen the engines were stopped to cool bearings and\nadjust parts of the machinery; and united with all\nof these noises, we had the sickening heat of the"
+  }
+ ],
+ "uncertain": "The page opens with the heading 'Atlantic Ocean' above text that continues the 16 Nov entry; the date of the lat/long line is assumed to be that day. 'breeze &' read as an ampersand; 'buckets' and 'chug' (second one underlined) read with moderate confidence. Long gap in dates between this page's two entries (no days between 16 Nov and 25 Dec on the page).",
+ "summary": "Steaming in the Atlantic at about seven knots, opinions that the ship is slow, crew mustered and gun fired, a Hamburg steamer seen; then Christmas Day (Sunday) at sea, with a description of the noise and heat of the engine room."
+}

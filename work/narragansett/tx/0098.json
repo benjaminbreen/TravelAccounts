@@ -1,0 +1,31 @@
+{
+  "leaf": 98,
+  "kind": "journal",
+  "running_head": "Callao.",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "Oct",
+      "date_iso": null,
+      "place_ms": "",
+      "text": "Quite an excitement was created on\nboard to day by a report that our Minister\nMr Clay was going home and no decision\ncould be made in regard to the claims\nnow pending between the two governments.\nalso an order to all vessels laying outside\nthe Lancaster must haul in shore to\nprevent the barbarous Yankes from bombardig\nthe town. The report probably started\nabout the same time the cook served out\nsoup from the coppers",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Wednes 3d",
+      "date_iso": "1860-10-03",
+      "place_ms": "",
+      "text": "News from home this morning.\nthe first I have heard for six months\nand it was most acceptable. I received\nsix letters and several papers. but there\nare more letters and papers on the road\nor miscarried. for I received nothing from\nhome, that is directly. and I know there\nmust be some in some place. However\nwhen we arrive at Pannama. I shall\nlook for the missing \"does[?]\" and the papers\nand magazines that have been sent to me.\nSome of the officers received over a dozen\nletters and a large number of papers.\nOne of the fireman received eleven letters\nand forty papers. Almost every one received\nsomething either a letter or paper. the latter\nof every creed and variety. from grave\ncommercial papers. down to the comic monthlys[?]\nincluding the flaming pictorials. and slang\nsporting[?] journals. The brutal \"mill\" between\nHeenan and Sayers excites the greatest +\ninterest on board among the seamen, and",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "The first entry has no day in the margin; it is probably 2 October, after the 'Tues 2d' entry on leaf 0097, but this is inferred. 'Wednes' is expanded as Wednes[day]. 'does[?]', 'monthlys[?]' and 'sporting[?]' are doubtful. 'Lancaster' appears in both entries. A pencilled note in the lower left corner, in another hand and not the writer's, reads: 'Sayers was Englishman / fight was in England / Heenan, and Amer[ican?] won'. It is not part of the entry and is not in 'text'.",
+  "summary": "Callao, 2 and 3 October 1860. The writer reports an excitement on board over a report that the Minister, Mr Clay, was going home without a decision on the pending claims, and an order that vessels outside the Lancaster must haul in shore. On 3 October the first news from home in six months arrived: he received six letters and several papers, and expects more at Panama. The writer says almost every man aboard had a letter or paper, and the Heenan and Sayers prize fight was the talk among the seamen."
+}

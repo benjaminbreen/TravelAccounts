@@ -1,0 +1,53 @@
+{
+ "leaf": 114,
+ "kind": "journal",
+ "running_head": "Pacific Ocean",
+ "entries": [
+  {
+   "continued": false,
+   "date_ms": "Oct[ober] 28th, Sund[ay].",
+   "date_iso": "1860-10-28",
+   "place_ms": "",
+   "text": "Steami[n]g all day in a\nroasti[n]g atmosphere, which tried the oil\nout of everyone. We arrived at Panama at\n4 P.M. the head quarters of the Station,\nhaving been in commission one year lacking a\nday. The Lancaster is here and also the\nSt. Marys. the latter with 50 cases of Panama\nfever on board. We recieved a number of letters\nand papers, but- I was not so fortunate as some,\nalthough I recieved a number of papers.\nThere is some mismanagement- in the mails\nas there are a number of letters missing. It- is\nhot enough here to satisfy a Tartar.",
+   "lat_ms": "",
+   "lon_ms": "",
+   "lat": null,
+   "lon": null
+  },
+  {
+   "continued": false,
+   "date_ms": "Mond[ay] 29th,",
+   "date_iso": "1860-10-29",
+   "place_ms": "",
+   "text": "Nothing to do today but- loaf\naround and pant. It- is decidedly the warmest-\nclimate- we have been in yet. We recieved visits\nfrom a number of naval officers. today. and some\nof ours own went- ashore. This afternoon we had\na few drenching showers. which is the closing scene\nof the afternoon here.",
+   "lat_ms": "",
+   "lon_ms": "",
+   "lat": null,
+   "lon": null
+  },
+  {
+   "continued": false,
+   "date_ms": "Tues[day] 30th.",
+   "date_iso": "1860-10-30",
+   "place_ms": "",
+   "text": "A lieut- from the St. Marys dined[?]\nin the Ward Room. and imbibed too much whiskey\nfor his mental powers. and got so uproarious. that\nhe had to be sent- away in one of our boats. The\n1st Lieut- asserted his authority- in a very officious\nmanner. and the other officers enlightened him\nwith their views on the matter. Hot- as Egypt-\nand raining like a sieve.",
+   "lat_ms": "",
+   "lon_ms": "",
+   "lat": null,
+   "lon": null
+  },
+  {
+   "continued": false,
+   "date_ms": "Wednes[day] 31st.",
+   "date_iso": "1860-10-31",
+   "place_ms": "",
+   "text": "Mr M[?] the spiritual Luff[?] came\non board early this morning. probably to apologise\nfor his indiscretion yesterday.\nCommenced coaling ship today. the coal very\ndirty and wet. Rain and calorie as usual.",
+   "lat_ms": "",
+   "lon_ms": "",
+   "lat": null,
+   "lon": null
+  }
+ ],
+ "uncertain": "'Mr M' and 'Luff' are doubtful. 'died' in 'A lieut from the St. Marys died in the Ward Room' does not fit the sense (he then 'imbibed too much whiskey'); 'dined' may be meant. 'calorie' is as written. 'ours own' is as written. The page number in the top-right box reads [109] or [169]; the box is faint. \"dined[?]\" in the entry for Tues 30th is cramped at the page edge and could be read \"died\"; the sentence that follows fits \"dined\".",
+ "summary": "Panama, 28 to 31 October 1860. The ship arrives at Panama at 4 P.M. on Sunday 28 October, the Station headquarters, a year less a day after going into commission, and receives letters and papers; the writer complains of the mails. The Lancaster and the St. Marys are there, the St. Marys with 50 cases of fever. On the 30th a lieutenant of the St. Marys, in the Ward Room, takes too much whiskey and is sent away in a boat. On the 31st Mr M, the 'spiritual Luff', comes aboard to apologise, and coaling begins."
+}

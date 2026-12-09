@@ -1,0 +1,16 @@
+[
+  {
+    "first": "received",
+    "second": "recieved",
+    "correct": "received",
+    "verdict": "unreadable",
+    "note": "the letters between c and v are run together with no i-dot; order of e and i cannot be told"
+  },
+  {
+    "first": "",
+    "second": "to",
+    "correct": "to",
+    "verdict": "second",
+    "note": "'to' written over 'of', not struck out; first reading had ~~to~~"
+  }
+]

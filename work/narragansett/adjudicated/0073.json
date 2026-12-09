@@ -1,0 +1,30 @@
+[
+ {
+  "first": "light",
+  "second": "lighty",
+  "correct": "lighty",
+  "verdict": "second",
+  "note": "final stroke descends and loops like the writer's y"
+ },
+ {
+  "first": "both",
+  "second": "",
+  "correct": "both",
+  "verdict": "first",
+  "note": "at line end, faint but present"
+ },
+ {
+  "first": "do",
+  "second": "to",
+  "correct": "to",
+  "verdict": "second",
+  "note": "t with crossbar"
+ },
+ {
+  "first": "Candle",
+  "second": "Candle",
+  "correct": "Caudle",
+  "verdict": "neither",
+  "note": "second letter pair is a-u (cup-shaped), not a-n: 'Caudle families' (Mrs Caudle)"
+ }
+]

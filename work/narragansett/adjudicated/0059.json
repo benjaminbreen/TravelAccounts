@@ -1,0 +1,29 @@
+[
+ {
+  "first": "some",
+  "second": "som",
+  "correct": "som",
+  "verdict": "second",
+  "note": "line end"
+ },
+ {
+  "first": "vegetation",
+  "second": "vegitation",
+  "correct": "vegitation",
+  "verdict": "second",
+  "note": "writer's spelling"
+ },
+ {
+  "first": "Gamar",
+  "second": "Tamar",
+  "correct": "Tamar",
+  "verdict": "second",
+  "note": "capital T as in 'Two'"
+ },
+ {
+  "first": "spin",
+  "second": "run",
+  "correct": "run",
+  "verdict": "second"
+ }
+]

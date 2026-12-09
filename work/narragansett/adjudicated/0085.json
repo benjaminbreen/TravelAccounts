@@ -1,0 +1,16 @@
+[
+ {
+  "first": "Maladors",
+  "second": "Matadors",
+  "correct": "Matadors",
+  "verdict": "second",
+  "note": ""
+ },
+ {
+  "first": "gat",
+  "second": "gate",
+  "correct": "gate",
+  "verdict": "second",
+  "note": "final e run into the line-end stroke"
+ }
+]

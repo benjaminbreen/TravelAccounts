@@ -1,0 +1,23 @@
+[
+ {
+  "first": "June",
+  "second": "",
+  "correct": "June",
+  "verdict": "equivalent",
+  "note": "Margin month; first reader also put it at the head of the text, second left it to date_ms."
+ },
+ {
+  "first": "Visjier",
+  "second": "Vizzier",
+  "correct": "Viszier",
+  "verdict": "neither",
+  "note": "Letters read V-i-s-z-i-e-r; the z has the same looped descender as in 'Brazilian'. The letter before z is doubtful; kept [?]."
+ },
+ {
+  "first": "Visjier",
+  "second": "Vizzier",
+  "correct": "Viszier",
+  "verdict": "neither",
+  "note": "Same word as above; same letter forms."
+ }
+]

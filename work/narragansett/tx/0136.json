@@ -1,0 +1,42 @@
+{
+  "leaf": 136,
+  "kind": "journal",
+  "running_head": "Callao",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "Fri 11th",
+      "date_iso": "1861-01-11",
+      "place_ms": "Callao",
+      "text": "The 2d cutter went over to Lorenzo\nwith the seine to try their luck this morning, and\nreturned about 9 o'clock with a large number of\nthe finny tribe, which were divided among the messes\nof the ship, and some were sent over to the Calypso.\nThe English Admiral and Captain visited our\nship this forenoon, and the valiant commander\nshowed them around the ship. They were both\nold veterans and time had frosted their heads with\nhis indelible mark.",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Sat 12th",
+      "date_iso": "1861-01-12",
+      "place_ms": "Callao",
+      "text": "All hands have had a holiday\nand mend and make clothes or do nothing as suits\ntheir fancy. The Bachanta has been blazing away\na number of times saluting the various officials\nwho have been aboard. The steamer from Valp-\naraiso came in this morning and will leave here\non the 14th for Panama.",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Sund 13th",
+      "date_iso": "1861-01-13",
+      "place_ms": "Callao",
+      "text": "Mr Pearson and a friend of his\ndined with us to day, and afterwards went on\nboard the Bachanta, to see the machinery of\nthat ship. She is very plainly and roughly-\nfinished inside, but everything is strong and sub-\nstantial, and made for service. Her battery is very\nheavy and well mounted, and the enemy would\nnot forget it in a hurry. The engines are very\nmassive and well finished, and are from the\ncelebrated firm of Maudsley Sons & Field, London.\nThe Asst[ant] Engr[ineer]s were very attentive and polite to\nus, showed us around the engine room and boilers,\nand other parts of the ship. Her cylinders are\n78\" dia[meter]. and she burns 70 tons of coal per day when\nsteaming. She makes from 8 to 11 knots, so the English\nmen say, but it is rather doubtful especially the\nlast figure. Our time was rather limited, and we\ndid not have an opportunity to see all we wished.",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "'Valp-' and 'araiso' are one word broken across lines. 'Asst[ant]' and 'Engr[ineer]s' are expanded; 'dia[meter]' is expanded. Page number [131] in the top-right corner. 'Jan' is in the left margin beside the first date.",
+  "summary": "Callao, 11 to 13 January 1861. On the 11th the second cutter takes a seine to Lorenzo and brings back many fish, some for the Calypso, and the English Admiral and Captain visit the ship. On the 12th is a holiday, the Bachanta fires salutes, and the steamer from Valparaiso comes in. On the 13th Mr Pearson and a friend dine on board and then visit the Bachanta; the writer describes her engines by Maudsley Sons & Field, her 78 inch cylinders and her coal use of 70 tons a day, and doubts the speed claimed by the English."
+}

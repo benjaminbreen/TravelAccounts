@@ -1,0 +1,31 @@
+{
+  "leaf": 8,
+  "kind": "journal",
+  "running_head": "",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "",
+      "date_iso": null,
+      "place_ms": "",
+      "text": "fireroom, and the delectable odors of the bilge and the stewing frying oil used on the engines.\nNot the most pleasant Christmas one could pass, but life has its ups and downs, and this is one of the downs, so it behoves us to take it as philosophically as possible, and trust to our fortune for a more pleasant one next year.\nWe enjoyed one of the grossers pleasures if deprived of higher enjoyments, for our dinner was a very fine one for man of war at sea as we had a roast turkey, oyster pie, plum pudding, and some champagne and rasins as a sort of after piece, a better dinner I trow. than many a poor fellow or woman ate, a merry Christmas to all and many more to come. And never want a meal or be deprived of a warm place to sleep in.",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "",
+      "date_iso": null,
+      "place_ms": "",
+      "text": "The last days entry was at sea on our trial trip from Boston to Norfolk, of one week, where we arrived Nov [?]th safe and sound but with a very poor report of the vessels performance both under steam and canvass. The utmost speed made by the ship under most favorable circumstances was only 9 or 10 knots; and that with steam and sails combined. We have been laying at N[?] the whole time since our arrival, waiting to have the engines finished, and for the Department to come to some conclusion in regard to the final destination of the ship. The present trip is to test still further the qualities of the ship, under the immediate observation of a Board of Naval officers whose report will decide the matter.\nOur speed has been very low and has",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "The first entry continues the 25 Dec 1859 entry from leaf 0007 ('sickening heat of the'). Pencil page number '[3]' top right. 'Nov [?]th': the day numeral is unclear (may be 1 or 14, the ship sailed from Boston on 14 Nov). 'N[?]' ('laying at N[?]') is ambiguous, possibly an abbreviation for Norfolk. 'grossers' as written. The second entry has no date heading and is a retrospective account of the trial trip, so date_iso is null. The final sentence breaks off at the foot of the page ('Our speed has been very low and has') and continues on leaf 0009. Running head not legible.",
+  "summary": "Christmas 1859 at sea: the writer describes the engine room smells and noise, calls it a poor Christmas but takes it cheerfully, and lists the dinner (roast turkey, oyster pie, plum pudding, champagne, raisins). He then looks back on the trial trip from Boston to Norfolk, arrived safe, with a poor report: top speed about 9 or 10 knots under steam and sail combined. The ship has lain at N[?] waiting for the engines to be finished and for the Department to settle her final destination; the present trip tests her qualities before a Board of Naval officers. The page ends mid-sentence on the subject of low speed."
+}

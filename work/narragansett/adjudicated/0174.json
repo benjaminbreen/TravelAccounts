@@ -1,0 +1,44 @@
+[
+  {
+    "first": "June",
+    "second": "",
+    "correct": "June",
+    "verdict": "equivalent",
+    "note": "margin month; the first reader copied it into the text, the second put it in date_ms"
+  },
+  {
+    "first": "asthmatic",
+    "second": "asthmetic",
+    "correct": "asthmetic",
+    "verdict": "second",
+    "note": "writer's spelling"
+  },
+  {
+    "first": "9",
+    "second": "7",
+    "correct": "9",
+    "verdict": "first",
+    "note": "figure retouched in heavy ink with a closed loop at the top; reads 9"
+  },
+  {
+    "first": "",
+    "second": "aw",
+    "correct": "aw",
+    "verdict": "second",
+    "note": "'give aw way': the writer began 'away' and did not strike it"
+  },
+  {
+    "first": "vouchsafed",
+    "second": "vouschafed",
+    "correct": "vouschafed",
+    "verdict": "second",
+    "note": "writer's spelling"
+  },
+  {
+    "first": "prevails",
+    "second": "prevai",
+    "correct": "prevai",
+    "verdict": "second",
+    "note": "the page edge is visible with blank paper after 'prevai'; not clipped"
+  }
+]

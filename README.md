@@ -39,9 +39,18 @@ No edition or translation was found; a machine transcription is online.
 
 No edition of the whole text was found; extracts on Smyrna are in print.
 
+**An engineer in the Narragansett, 1859–1861.** The journal of Henry W. Fitch of Fairhaven, assistant engineer in the United States steam sloop Narragansett: Boston and Norfolk to Rio de Janeiro, through the Straits of Magellan in midwinter, and up the Pacific coast to Valparaiso, Callao, Guayaquil, Panama and Acapulco, with the news of secession as the mail steamers brought it. New Bedford Whaling Museum, ODHS 472; images at [archive.org/details/narragansettscre00narr](https://archive.org/details/narragansettscre00narr).
+
+- 192 images, about 48,000 words, transcribed with facing page images
+- an introduction on the manuscript, its keeper, the ship and the cruise, with a list of what was and was not checked
+- 366 notes on people, vessels, places, peoples, words and goods
+- a map of the cruise drawn from the journal's noon positions, and maps of the Straits of Magellan and the Peruvian coast
+
+No edition was found.
+
 ## Status of the texts
 
-The transcriptions were read from the page images by Claude Fable 5.2, an AI model made by Anthropic, under the editor's direction. No person has yet collated them against the manuscripts. Each account carries one of four labels: read once, sampled, read twice, collated.
+The transcriptions were read from the page images by Claude Fable 5.2, an AI model made by Anthropic, under the editor's direction, except the Narragansett journal, which was read by smaller Claude models as described below. No person has yet collated them against the manuscripts. Each account carries one of four labels: read once, sampled, read twice, collated.
 
 Rob Roy journal (sampled): every leaf was read once. Thirty-four leaves (11,744 words) were read a second time independently, the two readings were compared word by word, and each difference was settled against the image. The first reading was wrong in 212 words, an accuracy of 98.2 per cent. The 34 sampled leaves are corrected; the others are not. Of the 480 notes, 216 rest on a source that was opened; the rest are marked as not checked or not identified.
 
@@ -53,6 +62,8 @@ Kemp's voyage to Mexico (read twice): every page was read twice; 72 differences 
 Galland's voyage to the Levant (read twice): every page was read twice and 1,653 differences were settled against the image. The first reading was wrong in 1,904 of 81,390 words compared, an accuracy of 97.7 per cent; the count includes line-end strokes and hyphens treated differently by the two readings. Struck-out words and marginal notes were read twice but not compared word by word, and the first state under the deletions is the least certain part. Of the 868 notes, 304 rest on a source that was opened, in most cases a Wikipedia article.
 
 A fourth text was read and set aside. The Évora manuscript headed as a relation given by Estêvão Lopes of the Pacheco embassy to Peking (Cod. CXVI/2-11, n.º 45) proved to be a partial copy of a letter printed at Lisbon in 1754. The working files are in `work/lopes/`.
+
+Narragansett journal (read twice): every image was read once by Claude Haiku 5.5 and once by Claude Sonnet 5.5, and the 880 differences of substance were settled against the image by Claude Opus. The first reading was wrong in 696 of 48,344 words, an accuracy of 98.6 per cent. Both readers sometimes gave the standard spelling for the writer's own; where both did, the comparison did not catch it, so the spelling of ordinary words is less sure than the figure suggests. Abbreviations are not uniformly expanded. Line ends on images 74 to 83 are cut off in the scans.
 
 ## Build
 
@@ -95,4 +106,4 @@ Follow `docs/PIPELINE.md`: check that the text is unprinted, set up `meta.json` 
 
 ## Credits and rights
 
-Made by Benjamin Breen. Transcriptions, translations, notes, introductions and maps are released under CC BY-NC 4.0. Page images of the Rob Roy journal are from the Nantucket Historical Association's digitisation, published on the Internet Archive with a public domain mark. Page images of the Bishop of Nanking's journey are served by the Biblioteca Nacional de Portugal.
+Made by Benjamin Breen. Transcriptions, translations, notes, introductions and maps are released under CC BY-NC 4.0. Page images of the Narragansett journal are from the New Bedford Whaling Museum's digitisation on the Internet Archive, which carries no statement of rights. Page images of the Rob Roy journal are from the Nantucket Historical Association's digitisation, published on the Internet Archive with a public domain mark. Page images of the Bishop of Nanking's journey are served by the Biblioteca Nacional de Portugal.

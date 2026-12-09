@@ -1,0 +1,62 @@
+[
+  {
+    "first": "Oct",
+    "second": "",
+    "correct": "Oct —",
+    "verdict": "first",
+    "note": "margin month; second reading omits it, first has it at the start of the text (now moved to date_ms)"
+  },
+  {
+    "first": "posses",
+    "second": "posess",
+    "correct": "posess",
+    "verdict": "second"
+  },
+  {
+    "first": "redeemable",
+    "second": "redeemiable",
+    "correct": "redeemiable",
+    "verdict": "second",
+    "note": "writer's spelling"
+  },
+  {
+    "first": "souviners",
+    "second": "sousiners",
+    "correct": "sousiners",
+    "verdict": "second",
+    "note": "fourth letter formed as s, not v"
+  },
+  {
+    "first": "had",
+    "second": "hed",
+    "correct": "hed",
+    "verdict": "second"
+  },
+  {
+    "first": "sagmuffin",
+    "second": "ragmuffin",
+    "correct": "ragmuffin",
+    "verdict": "second",
+    "note": "writer's r; cf. ragmuffin on 0112"
+  },
+  {
+    "first": "",
+    "second": "Flag",
+    "correct": "~~Flag~~",
+    "verdict": "equivalent",
+    "note": "Flag is struck through; first marks it struck, second has it as plain text"
+  },
+  {
+    "first": "",
+    "second": "Thurs 18",
+    "correct": "Thurs 18",
+    "verdict": "equivalent",
+    "note": "margin date; first reading has it in date_ms"
+  },
+  {
+    "first": "defeating",
+    "second": "defective",
+    "correct": "defective",
+    "verdict": "second"
+  }
+]

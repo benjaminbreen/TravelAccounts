@@ -1,0 +1,42 @@
+{
+  "leaf": 14,
+  "kind": "journal",
+  "running_head": "Atlantic Ocean",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "Mond 16th",
+      "date_iso": "1860-04-16",
+      "place_ms": "Atlantic Ocean",
+      "text": "by the old salts as sign that we are\nnear the N E trade winds.\nLat 31° 25' N\nLong 39° 50' W",
+      "lat_ms": "Lat 31° 25' N",
+      "lon_ms": "Long 39° 50' W",
+      "lat": 31.417,
+      "lon": -39.833
+    },
+    {
+      "continued": false,
+      "date_ms": "Tues 17th",
+      "date_iso": "1860-04-17",
+      "place_ms": "Atlantic Ocean",
+      "text": "Bunk. bunk bunk - bunk bunk\nbunk, the engine has been going all night\nand all day. without stopping; The sea\nhas been very smooth and a light wind right-\nahead and we have made very good time under\nsteam. Our course has been S ½ E making Lat\nas we have got quite far enough to the East.\nPassed very near to a ship this morning. but\nnot near enough to hail her; saw two or three\nothers but very distant. The coal is disappear-\n-ing rapidly. and if the screw is kept in the\nwater much longer, we shall have to depend\non the rags to carry us along. Par Excellence\nmade the remark today that he should stop\nsteaming tomorrow wind or no wind. to\nwhich the Assts Engrs say amen.\nLat 29° 06' N\nLong 37° 46' W",
+      "lat_ms": "Lat 29° 06' N",
+      "lon_ms": "Long 37° 46' W",
+      "lat": 29.1,
+      "lon": -37.767
+    },
+    {
+      "continued": false,
+      "date_ms": "Wednes 18th",
+      "date_iso": "1860-04-18",
+      "place_ms": "Atlantic Ocean",
+      "text": "Triced up the screw this\nmorning although the wind was very light and\nhas been so all day; but we could not steam\nand keep our coal too, so we shall have\nto trust to dame fortune for a fair wind.\nThere has been light catspaws from the N E\nall day moving the ship about 1 or 2 knots\nThe Nautilus abound in great numbers in\nthis part of the ocean. and relive the monotony\nof the ocean by their little sails as they float\nby the ship. Our course has been by S ½ E\nand we have made more Lat than before\nLat 26° 34' N Long 36° 50' W",
+      "lat_ms": "Lat 26° 34' N",
+      "lon_ms": "Long 36° 50' W",
+      "lat": 26.567,
+      "lon": -36.833
+    }
+  ],
+  "uncertain": "Page number [9] at top right in pencil. Margin 'April' top left. The 'Mond' of the first date looks overwritten or blotted (a first attempt struck over). 'Triced' first letter could be T or other. 'Par Excellence' is the writer's nickname for the first lieutenant, capitalised and without quotes here. 'by S ½ E' read as written, 'by' possibly a slip. 'Assts Engrs' left abbreviated with superscript letters brought down; expansion not supplied. 'The Nautilus abound' as written. 'relive' as written. Wednes 18th final lat/long on one line.",
+  "summary": "Atlantic Ocean, 16-18 April. Portuguese men of war taken as a sign of the N E trades. The engine runs all night and day on the 17th and coal runs low; on the 18th the screw is hoisted and the ship relies on light catspaws; nautilus seen floating by."
+}

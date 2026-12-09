@@ -1,0 +1,30 @@
+[
+ {
+  "first": "Butler",
+  "second": "Buhler",
+  "correct": "Buhler",
+  "verdict": "second",
+  "note": "B-u-h-l-e-r; no t"
+ },
+ {
+  "first": "our",
+  "second": "on",
+  "correct": "on",
+  "verdict": "second",
+  "note": ""
+ },
+ {
+  "first": "Captain",
+  "second": "Cap",
+  "correct": "Captain",
+  "verdict": "first",
+  "note": "written out in full"
+ },
+ {
+  "first": "shell",
+  "second": "mill",
+  "correct": "shell",
+  "verdict": "first",
+  "note": "first letter descends below the line (long s)"
+ }
+]

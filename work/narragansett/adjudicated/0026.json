@@ -1,0 +1,23 @@
+[
+ {
+  "first": "",
+  "second": "herm",
+  "correct": "herm",
+  "verdict": "second",
+  "note": "\"herm brig\""
+ },
+ {
+  "first": "till",
+  "second": "but at",
+  "correct": "but at",
+  "verdict": "second",
+  "note": ""
+ },
+ {
+  "first": "barque",
+  "second": "bargue",
+  "correct": "barque",
+  "verdict": "first",
+  "note": "q formed as in \"quarter\" on the same page"
+ }
+]

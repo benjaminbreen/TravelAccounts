@@ -1,0 +1,31 @@
+{
+ "leaf": 38,
+ "kind": "journal",
+ "running_head": "St Catherina.",
+ "entries": [
+  {
+   "continued": true,
+   "date_ms": "June,",
+   "date_iso": null,
+   "place_ms": "St Catherina",
+   "text": "trace of the sleepers beneath, and marks\nthe place more distinctly, and attracts the\nnotice of the passer by, who would otherwise\noverlook this humble burial place.\nIt must have been very sad to the family\nand friends of the young ladies to part\nwith them in such a wild country so far\nfrom home, and leave them alone in their\nlast resting place without the hope of ever\nvisiting their tombs again, and with no one\nbut strangers to cherish the spot and\nkeep it from oblivion; but Death never\nchooses time or place for his work; all are\nalike to the great destroyer, watch therefore,\nfor ye know not at what hour He cometh.",
+   "lat_ms": "",
+   "lon_ms": "",
+   "lat": null,
+   "lon": null
+  },
+  {
+   "continued": false,
+   "date_ms": "Sund 17th,",
+   "date_iso": "1860-06-17",
+   "place_ms": "St Catherina",
+   "text": "Under weigh again this morning,\nbut after proceeding down the bay a few\nmiles we came to under the lee of the Island\nSt. Catherine's, and banked the fires. to await\na change of wind which is now directly\nahead. with the appearance of heavy weather\noutside. The Cap[tain] is very anxious to save\nour coal for any emergency that may arise\nin the Straits of Magellan, and prefers\nto wait untill he has a fair wind so as\nhe can sail. than to waste fuel by steaming\nagainst a head wind, and all hands\nare very well satisfied with his course.\nAll sorts of wagers and estimates are\nmade about the next run to Valparaiso;\nsome setting at 20 days and others all the way\nup to 60. I hope the last class of individuals\nwill lose their bets if they have made any,",
+   "lat_ms": "",
+   "lon_ms": "",
+   "lat": null,
+   "lon": null
+  }
+ ],
+ "uncertain": "Pencil foliation [33] top right is not transcribed. The first entry continues from leaf 0037; its margin 'June,' is written at the top. The date 1860-06-17 is worked out from 'Sund 17th' under the June margin (17 June 1860 was a Sunday); the year is inferred, not written. 'than' (line 'than to waste fuel') and 'sorts' are read with some doubt. 'untill' is written as found. The Capt. abbreviation is expanded to Cap[tain].",
+ "summary": "The first entry, which carries on from leaf 0037, reflects on the young ladies' graves near St Catherina and on death coming without warning. On Sunday 17 June the ship gets under way but stops under the lee of the island of St Catherina to wait for a fair wind; the captain saves coal for the Straits of Magellan. The crew bet on the passage to Valparaiso, from 20 to 60 days."
+}

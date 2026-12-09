@@ -1,0 +1,35 @@
+[
+ {
+  "first": "Naney",
+  "second": "Nancy",
+  "correct": "Nancy",
+  "verdict": "second",
+  "note": "The writer's c has a closed loop like his e, as in \"Lancaster\" and \"occasion\" on the same page; the same nickname \"Miss Nancy\" recurs on leaf 103."
+ },
+ {
+  "first": "Mercedes",
+  "second": "Mercades",
+  "correct": "Mercades",
+  "verdict": "second",
+  "note": "Writer's spelling. Preceded in the left margin by \"St\", which neither reader recorded; added to tx as \"St Mercades\"."
+ },
+ {
+  "first": "fulfilled",
+  "second": "puzzled",
+  "correct": "puzzled",
+  "verdict": "second"
+ },
+ {
+  "first": "fillagree",
+  "second": "fillagrie",
+  "correct": "fillagrie",
+  "verdict": "second"
+ },
+ {
+  "first": "&",
+  "second": "",
+  "correct": "~~&~~",
+  "verdict": "neither",
+  "note": "A struck-through sign between \"Cathedral\" and \"and\"."
+ }
+]

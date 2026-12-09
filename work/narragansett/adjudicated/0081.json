@@ -1,0 +1,30 @@
+[
+ {
+  "first": "Starth",
+  "second": "North",
+  "correct": "North",
+  "verdict": "second",
+  "note": "North River steamboat"
+ },
+ {
+  "first": "actually",
+  "second": "actualy",
+  "correct": "actually",
+  "verdict": "first",
+  "note": "double l; y partly at edge"
+ },
+ {
+  "first": "relief",
+  "second": "relie",
+  "correct": "relie[f][clipped]",
+  "verdict": "unreadable",
+  "note": "final letter lost at right edge"
+ },
+ {
+  "first": "approval",
+  "second": "approva",
+  "correct": "approva[l][clipped]",
+  "verdict": "unreadable",
+  "note": "final letter lost at right edge"
+ }
+]

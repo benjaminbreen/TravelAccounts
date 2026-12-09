@@ -1,0 +1,53 @@
+{
+ "leaf": 170,
+ "kind": "journal",
+ "running_head": "Pacific Ocean.",
+ "entries": [
+  {
+   "continued": false,
+   "date_ms": "June, Sat[urday] 8th",
+   "date_iso": "1861-06-08",
+   "place_ms": "",
+   "text": "We passed near Plata Island this afternoon, but not near enough to observe it very closely. An American whaling barque passed us steering S. The engines work very well after their rest although they made some noise when first started. The weather is very fine and is getting uncomfortably warm.\nLat, 1° 54' S\nLong. 81° 20' W",
+   "lat_ms": "Lat, 1° 54' S",
+   "lon_ms": "Long. 81° 20' W",
+   "lat": -1.9,
+   "lon": -81.33
+  },
+  {
+   "continued": false,
+   "date_ms": "Sund[ay] 9th",
+   "date_iso": "1861-06-09",
+   "place_ms": "",
+   "text": "Steaming all day with a fresh breeze on port quarter. all sail set, making 8-4 to 10 knots the most of the time. Several turtle were seen during the day probably on a sea excursion for their health.\nLat, 7°-25' N; Long, 80° 56' W",
+   "lat_ms": "Lat, 7°-25' N",
+   "lon_ms": "Long, 80° 56' W",
+   "lat": 7.42,
+   "lon": -80.93
+  },
+  {
+   "continued": false,
+   "date_ms": "Mond[ay] 10th",
+   "date_iso": "1861-06-10",
+   "place_ms": "",
+   "text": "Nothing of any importance occured to day; engines working well.\nLat 5° 01' N\nLong 80° 24 W",
+   "lat_ms": "Lat 5° 01' N",
+   "lon_ms": "Long 80° 24 W",
+   "lat": 5.02,
+   "lon": -80.4
+  },
+  {
+   "continued": false,
+   "date_ms": "Tues[day] 11th",
+   "date_iso": "1861-06-11",
+   "place_ms": "Panama Bay.",
+   "text": "We arrived here this evening at 7 o'clock, and anchored near the coal station and store ship Warren. A boat from the Saranac boarded us before we anchored, and gave us some very startling rumours in regard to the troubles at home, and the destination of our ship. We were to leave in twelve hours work night and day to get stores and coal on board and other rumours of the same stamp. We are going to Acapulco to protect the steamers while coaling. Anything for a change, after our seven months cruise in Callao. I think we shall have a pleasant time for a few months. We recieved news of very late dates from home where the war feeling is now at its pitch. The next mail will no doubt bring news of an engagement between the hostile",
+   "lat_ms": "",
+   "lon_ms": "",
+   "lat": null,
+   "lon": null
+  }
+ ],
+ "uncertain": "The Sunday 9th latitude reads 7° 25' N, which cannot follow 1° 54' S on Saturday at this speed; one of the two is probably misread, and both are kept as written. 'Lat' and 'Long' lines are copied as written, including 'Long 80° 24 W' with no full stop. The Tuesday 11th entry breaks off at 'hostile' at the foot of the leaf and continues on the next leaf. Pencil page number [165] at top right, not transcribed.",
+ "summary": "The ship passes Plata Island on Saturday 8th, then steams north. On Tuesday 11th June she anchors in Panama Bay near the coal station and store ship Warren, after a boat from the Saranac brings rumours of trouble at home. The ship is to go to Acapulco to protect the steamers while coaling."
+}

@@ -1,0 +1,1798 @@
+[
+ {
+  "type": "ship",
+  "key": "saranac",
+  "forms": [
+   "Saranac"
+  ],
+  "leaves": [
+   147,
+   150,
+   151,
+   170,
+   171
+  ],
+  "what": "US ship on the Pacific station. Said to have an officer in a duel rumour (147); arrives at Callao from Valparaiso and berths near the Narragansett (150); sails for Panama via Guayaquil (151); in Panama Bay she sends a boat with rumours of home troubles (170) and takes three sick men of the Narragansett (171)."
+ },
+ {
+  "type": "ship",
+  "key": "calypso",
+  "forms": [
+   "Calypso"
+  ],
+  "leaves": [
+   148,
+   149,
+   158,
+   162,
+   163,
+   165,
+   166
+  ],
+  "what": "British man of war on the Callao station, three and a half years out. Returns to her berth (148), sails for Guayaquil (149), comes to the Chinchas (162), is contrasted with the Narragansett when she took twelve Englishmen from a Peruvian guard ship (163), salutes the French flagship (158) and fires a salute for Queen Victoria's birthday (166)."
+ },
+ {
+  "type": "ship",
+  "key": "clara-belle",
+  "forms": [
+   "Clara Belle"
+  ],
+  "leaves": [
+   147,
+   148
+  ],
+  "what": "Barque of New Bedford off Callao for recruits; Eben Grinnell is her second officer (147). The writer visits her on 22 Feb and she sails that evening (148)."
+ },
+ {
+  "type": "ship",
+  "key": "narragansett",
+  "forms": [
+   "Narragansett"
+  ],
+  "leaves": [
+   155
+  ],
+  "what": "The writer's own ship; Master's mate Boardman takes French leave of her (155)."
+ },
+ {
+  "type": "ship",
+  "key": "lancaster",
+  "forms": [
+   "Lancaster"
+  ],
+  "leaves": [
+   151,
+   178,
+   179,
+   180,
+   181
+  ],
+  "what": "US ship. Reported coming to Callao to recruit (151); arrives at Acapulco from the Sandwich Islands on 15 July, saluted by the Cyane (179); sails for Panama (181). Abbreviated 'the L' on 180."
+ },
+ {
+  "type": "ship",
+  "key": "wyoming",
+  "forms": [
+   "Wyoming"
+  ],
+  "leaves": [
+   157,
+   178,
+   179,
+   180,
+   181
+  ],
+  "what": "US steam sloop. Reaches San Francisco with bad boilers (157); arrives at Acapulco on 16 July (179); her captain Mitchell dismissed at Panama (180); sails for San Francisco (181); reported coming up the coast again (178)."
+ },
+ {
+  "type": "ship",
+  "key": "cyane",
+  "forms": [
+   "Cyane"
+  ],
+  "leaves": [
+   174,
+   176,
+   177,
+   179,
+   180,
+   181
+  ],
+  "what": "US sloop of war at Acapulco, 18 guns. Target firing (176), fires the Fourth of July salute and rockets (176, 177), salutes the Lancaster (179), inspected by the Flag Officer, her men take the oath (180), goes to sea for San Jose (181)."
+ },
+ {
+  "type": "ship",
+  "key": "duguay-trouin",
+  "forms": [
+   "Dupay-Trouin",
+   "Dupay-Trouine",
+   "Dugay-Trouin"
+  ],
+  "leaves": [
+   157,
+   158,
+   164,
+   166
+  ],
+  "what": "French 90-gun ship, flagship of the French admiral. Arrives at Callao and goes to Lorenzo (157), returns and exchanges salutes (158), visited by the writer and officers (166, 167). Spelled three ways in the manuscript."
+ },
+ {
+  "type": "ship",
+  "key": "corneille",
+  "forms": [
+   "Corneilla"
+  ],
+  "leaves": [
+   164
+  ],
+  "what": "French sloop, the same vessel seen at Pisco (164)."
+ },
+ {
+  "type": "ship",
+  "key": "calanthe",
+  "forms": [
+   "Calathe",
+   "Calanthe",
+   "Cabanthee"
+  ],
+  "leaves": [
+   146,
+   149,
+   164
+  ],
+  "what": "French corvette, arrived at Callao 15 days from Valparaiso to relieve one of their ships (146); exercises her battery at Lorenzo (149); gone on a cruise (164). The three spellings may or may not be one vessel."
+ },
+ {
+  "type": "ship",
+  "key": "tombez",
+  "forms": [
+   "Tombez"
+  ],
+  "leaves": [
+   153
+  ],
+  "what": "Vessel in which Castilla went over to the island and returned (153)."
+ },
+ {
+  "type": "ship",
+  "key": "baltic",
+  "forms": [
+   "Baltic"
+  ],
+  "leaves": [
+   165
+  ],
+  "what": "Steamer in which Major Anderson's force sailed for New York after Fort Sumter (165)."
+ },
+ {
+  "type": "ship",
+  "key": "isabel",
+  "forms": [
+   "Isabel"
+  ],
+  "leaves": [
+   165
+  ],
+  "what": "Steamer that took Anderson's force from the fort to the Baltic (165)."
+ },
+ {
+  "type": "ship",
+  "key": "merrimack",
+  "forms": [
+   "Merrimack"
+  ],
+  "leaves": [
+   167
+  ],
+  "what": "Frigate destroyed at Gosport Navy Yard (167)."
+ },
+ {
+  "type": "ship",
+  "key": "penn",
+  "forms": [
+   "old Penn"
+  ],
+  "leaves": [
+   168
+  ],
+  "what": "Old vessel at Gosport Navy Yard, destroyed; the writer thinks she could have been made a floating battery (168)."
+ },
+ {
+  "type": "ship",
+  "key": "warren",
+  "forms": [
+   "Warren"
+  ],
+  "leaves": [
+   170
+  ],
+  "what": "Store ship and coal station at Panama (170)."
+ },
+ {
+  "type": "ship",
+  "key": "orizaba",
+  "forms": [
+   "Orizibo",
+   "Orizaba"
+  ],
+  "leaves": [
+   171,
+   176
+  ],
+  "what": "Mail steamer from San Francisco at Panama (171, written Orizibo) and at Acapulco with passengers for California (176)."
+ },
+ {
+  "type": "ship",
+  "key": "gautemala",
+  "forms": [
+   "Gautemala"
+  ],
+  "leaves": [
+   172
+  ],
+  "what": "Steamer that passed the Narragansett on her upward trip from Panama (172)."
+ },
+ {
+  "type": "ship",
+  "key": "sonora",
+  "forms": [
+   "Sonora"
+  ],
+  "leaves": [
+   176
+  ],
+  "what": "Steamer from Acapulco to Panama with patriotic passengers (176)."
+ },
+ {
+  "type": "ship",
+  "key": "st-louis",
+  "forms": [
+   "St Louis"
+  ],
+  "leaves": [
+   179
+  ],
+  "what": "New steamer that passed the Narragansett in the night off Acapulco (179)."
+ },
+ {
+  "type": "ship",
+  "key": "golden-age",
+  "forms": [
+   "Golden Age"
+  ],
+  "leaves": [
+   181
+  ],
+  "what": "Steamer in which Mr Fithian left Acapulco for home (181)."
+ },
+ {
+  "type": "ship",
+  "key": "uncle-sam-steamer",
+  "forms": [
+   "Uncle Sam"
+  ],
+  "leaves": [
+   182
+  ],
+  "what": "Steamer arrived from Panama with ten days' later news (182). The same words on 165 mean the US government; see the word record."
+ },
+ {
+  "type": "ship",
+  "key": "spray",
+  "forms": [
+   "Spray"
+  ],
+  "leaves": [
+   162
+  ],
+  "what": "The Narragansett's boat, sent to pick up a man who swam from the Peruvian guard ship (162)."
+ },
+ {
+  "type": "ship",
+  "key": "old-maid",
+  "forms": [
+   "old Maid"
+  ],
+  "leaves": [
+   164
+  ],
+  "what": "The Narragansett takes a berth at Callao near 'the old Maid' (164); a ship or a mark, not identified."
+ },
+ {
+  "type": "person",
+  "key": "eben-grinnell",
+  "forms": [
+   "Eben Grinnell"
+  ],
+  "leaves": [
+   147
+  ],
+  "what": "Townsman of the writer, 2d officer of the barque Clara Belle; gives him some whales' teeth (147)."
+ },
+ {
+  "type": "person",
+  "key": "boardman",
+  "forms": [
+   "Boardman"
+  ],
+  "leaves": [
+   155
+  ],
+  "what": "Master's mate who left the Narragansett without leave at Callao, roughly treated by the Captain (155)."
+ },
+ {
+  "type": "person",
+  "key": "evans",
+  "forms": [
+   "Evans"
+  ],
+  "leaves": [
+   161
+  ],
+  "what": "Purser's Clerk who toured the Chincha guano island with the writer (161)."
+ },
+ {
+  "type": "person",
+  "key": "echanique",
+  "forms": [
+   "Echanique"
+  ],
+  "leaves": [
+   151
+  ],
+  "what": "Ex-president of Peru, found hidden on a mail steamer from Valparaiso and taken to a Peruvian steamer (151)."
+ },
+ {
+  "type": "person",
+  "key": "castilla",
+  "forms": [
+   "Castilla"
+  ],
+  "leaves": [
+   151,
+   153
+  ],
+  "what": "Ruler of Peru, with the army and the castle (151); went over to the island in the Tombez (153)."
+ },
+ {
+  "type": "person",
+  "key": "lincoln",
+  "forms": [
+   "Lincoln",
+   "Old Abe"
+  ],
+  "leaves": [
+   154,
+   156,
+   165
+  ],
+  "what": "President. Took his seat and organised his Cabinet (154); his policy seems to confound the traitors (156); called 'Old Abe' (165)."
+ },
+ {
+  "type": "person",
+  "key": "jeff-davis",
+  "forms": [
+   "Jef Davis",
+   "Jeff"
+  ],
+  "leaves": [
+   165,
+   177
+  ],
+  "what": "Confederate president; offers letters of marque (165); must look sharp (177)."
+ },
+ {
+  "type": "person",
+  "key": "major-anderson",
+  "forms": [
+   "Major Anderson"
+  ],
+  "leaves": [
+   164
+  ],
+  "what": "Commander at Fort Sumter; made a gallant defence, surrendered, sailed for New York (164, 165)."
+ },
+ {
+  "type": "person",
+  "key": "general-scott",
+  "forms": [
+   "Scott"
+  ],
+  "leaves": [
+   177
+  ],
+  "what": "Playing a deep game against Jeff (177)."
+ },
+ {
+  "type": "person",
+  "key": "webster",
+  "forms": [
+   "Webster"
+  ],
+  "leaves": [
+   169
+  ],
+  "what": "Secretary of State at the time of the dispute over the Lobos Islands (169)."
+ },
+ {
+  "type": "person",
+  "key": "queen-victoria",
+  "forms": [
+   "Queen Victoria"
+  ],
+  "leaves": [
+   166
+  ],
+  "what": "Her birthday saluted by the Calypso (166)."
+ },
+ {
+  "type": "person",
+  "key": "christ",
+  "forms": [
+   "Christ"
+  ],
+  "leaves": [
+   151
+  ],
+  "what": "Representation of Christ's entry into Jerusalem at Lima (151)."
+ },
+ {
+  "type": "person",
+  "key": "benson",
+  "forms": [
+   "Benson"
+  ],
+  "leaves": [
+   166
+  ],
+  "what": "Takes the vacancy of master-at-arms (166)."
+ },
+ {
+  "type": "person",
+  "key": "napier",
+  "forms": [
+   "Napier"
+  ],
+  "leaves": [
+   167
+  ],
+  "what": "Maker of the French ship's engines, 'of Glasgow' (167)."
+ },
+ {
+  "type": "person",
+  "key": "fithian",
+  "forms": [
+   "Fithian"
+  ],
+  "leaves": [
+   179,
+   180,
+   181
+  ],
+  "what": "Chief engineer of the Narragansett, ordered home; leaves in the Golden Age (179, 180, 181)."
+ },
+ {
+  "type": "person",
+  "key": "whipple",
+  "forms": [
+   "Whipple"
+  ],
+  "leaves": [
+   179
+  ],
+  "what": "Chief engineer of the Wyoming, ordered home (179)."
+ },
+ {
+  "type": "person",
+  "key": "peltz",
+  "forms": [
+   "Peltz"
+  ],
+  "leaves": [
+   179
+  ],
+  "what": "1st Assistant, now in charge on the Wyoming (179)."
+ },
+ {
+  "type": "person",
+  "key": "munroe",
+  "forms": [
+   "Munroe"
+  ],
+  "leaves": [
+   179
+  ],
+  "what": "New 3d assistant engineer sent to the Wyoming (179)."
+ },
+ {
+  "type": "person",
+  "key": "montgomery",
+  "forms": [
+   "Montgomery"
+  ],
+  "leaves": [
+   180
+  ],
+  "what": "Spare engineer who comes to the Narragansett (180)."
+ },
+ {
+  "type": "person",
+  "key": "murray",
+  "forms": [
+   "Murray"
+  ],
+  "leaves": [
+   180
+  ],
+  "what": "1st Lieutenant in charge of the Wyoming (180)."
+ },
+ {
+  "type": "person",
+  "key": "mitchell",
+  "forms": [
+   "Mitchell"
+  ],
+  "leaves": [
+   180
+  ],
+  "what": "Captain of the Wyoming, dismissed at Panama (180)."
+ },
+ {
+  "type": "person",
+  "key": "fitzhugh",
+  "forms": [
+   "Fitzhugh"
+  ],
+  "leaves": [
+   180
+  ],
+  "what": "Officer cheered by the Lancaster's crew as he left (180)."
+ },
+ {
+  "type": "person",
+  "key": "frick",
+  "forms": [
+   "Frick"
+  ],
+  "leaves": [
+   181
+  ],
+  "what": "Takes charge of the engine department after Fithian (181)."
+ },
+ {
+  "type": "person",
+  "key": "j-cyrus",
+  "forms": [
+   "J Cyrus"
+  ],
+  "leaves": [
+   182
+  ],
+  "what": "Marine, died of inflammation of the bowels, the first death on board; buried 9 Aug (182)."
+ },
+ {
+  "type": "person",
+  "key": "capt-ritchie",
+  "forms": [
+   "Reitche",
+   "Riche"
+  ],
+  "leaves": [
+   171,
+   178
+  ],
+  "what": "Captain of the Lancaster and acting Flag Officer: administers the oath to the Narragansett's commander (171, written Reitche), acts as Flag Officer (178, written Riche). Identification as one man is from context."
+ },
+ {
+  "type": "person",
+  "key": "lizzie",
+  "forms": [
+   "Lizzie"
+  ],
+  "leaves": [
+   156
+  ],
+  "what": "The writer's sister; sent a note about her visit down East (156)."
+ },
+ {
+  "type": "person",
+  "key": "havens",
+  "forms": [
+   "F. Havens"
+  ],
+  "leaves": [
+   147
+  ],
+  "what": "Family of Fairhaven; two more on board the Clara Belle (147)."
+ },
+ {
+  "type": "person",
+  "key": "crosby-and-co",
+  "forms": [
+   "Crosby an Co"
+  ],
+  "leaves": [
+   148
+  ],
+  "what": "Firm whose store at Callao flew many flags on Washington's Birthday (148)."
+ },
+ {
+  "type": "place",
+  "key": "callao",
+  "forms": [
+   "Callao"
+  ],
+  "leaves": [
+   144,
+   145,
+   146,
+   147,
+   148,
+   149,
+   150,
+   151,
+   152,
+   153,
+   154,
+   155,
+   156,
+   157,
+   158,
+   159,
+   160,
+   161,
+   162,
+   163,
+   164,
+   165,
+   166,
+   167,
+   168,
+   170
+  ],
+  "what": "Port where the ship lay from Jan. to May 1861 and again after Pisco; Carnival, Lent and Holy Week described (144-168)."
+ },
+ {
+  "type": "place",
+  "key": "lima",
+  "forms": [
+   "Lima"
+  ],
+  "leaves": [
+   145,
+   150,
+   151,
+   152
+  ],
+  "what": "Visited by the writer: Carnival street fee (145), cosmoramas (150), Christ's entry procession (151), Holy Week (152)."
+ },
+ {
+  "type": "place",
+  "key": "bella-vista",
+  "forms": [
+   "Bella Vista"
+  ],
+  "leaves": [
+   151
+  ],
+  "what": "Place near Callao with processions (151)."
+ },
+ {
+  "type": "place",
+  "key": "place-de-acho",
+  "forms": [
+   "Place de Acho"
+  ],
+  "leaves": [
+   155
+  ],
+  "what": "Lima bullring where the circus drew 10,000 to 15,000 (155)."
+ },
+ {
+  "type": "place",
+  "key": "mercedes",
+  "forms": [
+   "St Mercedes"
+  ],
+  "leaves": [
+   153
+  ],
+  "what": "Church in Lima not open because of an attack on a priest (153)."
+ },
+ {
+  "type": "place",
+  "key": "lorenzo",
+  "forms": [
+   "Island San Lorenzo",
+   "Lorenzo"
+  ],
+  "leaves": [
+   149,
+   151,
+   157,
+   158,
+   159
+  ],
+  "what": "Island off Callao: French ships go there (157, 158), attempt to raise a sunken frigate (158), the Narragansett anchors there (159); Castilla's island (153)."
+ },
+ {
+  "type": "place",
+  "key": "chinchas",
+  "forms": [
+   "Chinchas"
+  ],
+  "leaves": [
+   153,
+   158,
+   159,
+   160
+  ],
+  "what": "Guano islands; ship to go there to try new brasses (153), sails for them (158), anchored and visited (159-162)."
+ },
+ {
+  "type": "place",
+  "key": "north-island",
+  "forms": [
+   "North Island"
+  ],
+  "leaves": [
+   160
+  ],
+  "what": "Chincha island with the village, pier and railway (160)."
+ },
+ {
+  "type": "place",
+  "key": "middle-island",
+  "forms": [
+   "Middle Island"
+  ],
+  "leaves": [
+   160
+  ],
+  "what": "Chincha island whose guano is exhausted (160)."
+ },
+ {
+  "type": "place",
+  "key": "south-island",
+  "forms": [
+   "South Island"
+  ],
+  "leaves": [
+   160
+  ],
+  "what": "Chincha island not yet touched (160)."
+ },
+ {
+  "type": "place",
+  "key": "pisco",
+  "forms": [
+   "Pisco"
+  ],
+  "leaves": [
+   158,
+   159,
+   164
+  ],
+  "what": "Port reached on 7 May 1861 (158, 159) where the French sloop Corneilla was also seen (164)."
+ },
+ {
+  "type": "place",
+  "key": "guayaquil",
+  "forms": [
+   "Guayaquil"
+  ],
+  "leaves": [
+   149,
+   151
+  ],
+  "what": "Steamer ran ashore in the river (149); the Calypso sails for it (149); Saranac sails via it (151)."
+ },
+ {
+  "type": "place",
+  "key": "valparaiso",
+  "forms": [
+   "Valparaiso"
+  ],
+  "leaves": [
+   146,
+   150,
+   151
+  ],
+  "what": "Port the French corvette (146) and the Saranac (150) came from; mail steamer with Echanique (151)."
+ },
+ {
+  "type": "place",
+  "key": "panama",
+  "forms": [
+   "Panama"
+  ],
+  "leaves": [
+   150,
+   151,
+   154,
+   155,
+   156,
+   168,
+   170,
+   171,
+   172,
+   174,
+   176,
+   180,
+   181,
+   182
+  ],
+  "what": "Mails come from it (154, 155); the ship ordered there (168) and anchors in the bay (170-172); the Wyoming's captain dismissed there (180)."
+ },
+ {
+  "type": "place",
+  "key": "panama-bay",
+  "forms": [
+   "Panama Bay"
+  ],
+  "leaves": [
+   170,
+   171,
+   172
+  ],
+  "what": "Ship anchored near the coal station (170) and steamed down it (172)."
+ },
+ {
+  "type": "place",
+  "key": "acapulco",
+  "forms": [
+   "Acapulco"
+  ],
+  "leaves": [
+   170,
+   171,
+   173,
+   174,
+   175,
+   176,
+   177,
+   178,
+   179,
+   180,
+   181,
+   182,
+   183
+  ],
+  "what": "Mexican port where the ship arrived on 24 June (174) and stayed to August (175-183)."
+ },
+ {
+  "type": "place",
+  "key": "san-francisco",
+  "forms": [
+   "San Francisco"
+  ],
+  "leaves": [
+   157,
+   171,
+   178,
+   180,
+   181,
+   182
+  ],
+  "what": "Port the Wyoming reached (157); steamers come from it (171, 179, 181)."
+ },
+ {
+  "type": "place",
+  "key": "san-jose",
+  "forms": [
+   "San Jose"
+  ],
+  "leaves": [
+   181
+  ],
+  "what": "Port the Cyane was bound for (181)."
+ },
+ {
+  "type": "place",
+  "key": "new-york",
+  "forms": [
+   "New York"
+  ],
+  "leaves": [
+   165
+  ],
+  "what": "Where Anderson's force was taken (165)."
+ },
+ {
+  "type": "place",
+  "key": "washington",
+  "forms": [
+   "Washington"
+  ],
+  "leaves": [
+   164,
+   167
+  ],
+  "what": "Army concentrating there (164, 167)."
+ },
+ {
+  "type": "place",
+  "key": "fort-sumter",
+  "forms": [
+   "Fort Sumpter",
+   "Fort Sumter"
+  ],
+  "leaves": [
+   149,
+   164
+  ],
+  "what": "Fort bombarded and burned, surrendered (149, 164, 165)."
+ },
+ {
+  "type": "place",
+  "key": "gosport",
+  "forms": [
+   "Gosport"
+  ],
+  "leaves": [
+   167
+  ],
+  "what": "Navy Yard where ships were destroyed (167)."
+ },
+ {
+  "type": "place",
+  "key": "virginia",
+  "forms": [
+   "Virginia"
+  ],
+  "leaves": [
+   165
+  ],
+  "what": "Seceded (165)."
+ },
+ {
+  "type": "place",
+  "key": "missouri",
+  "forms": [
+   "Missouri"
+  ],
+  "leaves": [
+   181
+  ],
+  "what": "Federal victory over the secessionists (181)."
+ },
+ {
+  "type": "place",
+  "key": "manassas",
+  "forms": [
+   "Manassas"
+  ],
+  "leaves": [
+   182
+  ],
+  "what": "Battle reported (182)."
+ },
+ {
+  "type": "place",
+  "key": "lobos-islands",
+  "forms": [
+   "Lobos Islands"
+  ],
+  "leaves": [
+   169
+  ],
+  "what": "Passed within a few miles; title disputed under Webster (169)."
+ },
+ {
+  "type": "place",
+  "key": "plata-island",
+  "forms": [
+   "Plata Island"
+  ],
+  "leaves": [
+   170
+  ],
+  "what": "Passed on 8 June (170)."
+ },
+ {
+  "type": "place",
+  "key": "sandwich-islands",
+  "forms": [
+   "Sandwich Islands"
+  ],
+  "leaves": [
+   179
+  ],
+  "what": "Where the Lancaster came from, 28 days out (179)."
+ },
+ {
+  "type": "place",
+  "key": "glasgow",
+  "forms": [
+   "Glasgow"
+  ],
+  "leaves": [
+   167
+  ],
+  "what": "Where the French ship's engines were made (167)."
+ },
+ {
+  "type": "place",
+  "key": "boston",
+  "forms": [
+   "Boston"
+  ],
+  "leaves": [
+   171
+  ],
+  "what": "Where a friend of the writer wrote (171)."
+ },
+ {
+  "type": "place",
+  "key": "new-bedford",
+  "forms": [
+   "N.B."
+  ],
+  "leaves": [
+   147,
+   154
+  ],
+  "what": "Home port of the Clara Belle and of a whaler at Callao (147, 154)."
+ },
+ {
+  "type": "place",
+  "key": "fairhaven",
+  "forms": [
+   "F. H."
+  ],
+  "leaves": [
+   147
+  ],
+  "what": "The writer's town (147)."
+ },
+ {
+  "type": "place",
+  "key": "peru",
+  "forms": [
+   "Peru"
+  ],
+  "leaves": [
+   169,
+   175
+  ],
+  "what": "Held the Lobos Islands (169); Cholos of Peru (175)."
+ },
+ {
+  "type": "place",
+  "key": "england",
+  "forms": [
+   "England"
+  ],
+  "leaves": [
+   148
+  ],
+  "what": "A Peruvian gunboat said to be just out from England (148)."
+ },
+ {
+  "type": "place",
+  "key": "europe",
+  "forms": [
+   "Europe"
+  ],
+  "leaves": [
+   150,
+   155
+  ],
+  "what": "Cosmoramas of views in Europe (150); mails for Europe (155)."
+ },
+ {
+  "type": "place",
+  "key": "france",
+  "forms": [
+   "France"
+  ],
+  "leaves": [
+   157
+  ],
+  "what": "French ship's passage out from France (157)."
+ },
+ {
+  "type": "place",
+  "key": "california",
+  "forms": [
+   "California"
+  ],
+  "leaves": [
+   176,
+   178
+  ],
+  "what": "Passengers for California (176); steamer due from California (178)."
+ },
+ {
+  "type": "place",
+  "key": "rio",
+  "forms": [
+   "Rio"
+  ],
+  "leaves": [
+   174
+  ],
+  "what": "Acapulco's scenery compared to Rio (174)."
+ },
+ {
+  "type": "people",
+  "key": "peruvians",
+  "forms": [
+   "Peruvians",
+   "Peruvian"
+  ],
+  "leaves": [
+   146,
+   147,
+   148,
+   151,
+   157,
+   161,
+   162
+  ],
+  "what": "Peruvian visitors, officers, gunboat and government (146, 148, 157, 162, 163)."
+ },
+ {
+  "type": "people",
+  "key": "french",
+  "forms": [
+   "French",
+   "Frenchman"
+  ],
+  "leaves": [
+   146,
+   148,
+   157,
+   164,
+   165,
+   166,
+   168
+  ],
+  "what": "French ships and officers at Callao (146, 148, 157, 158, 166, 167)."
+ },
+ {
+  "type": "people",
+  "key": "mexicans",
+  "forms": [
+   "Mexicans"
+  ],
+  "leaves": [
+   175
+  ],
+  "what": "The writer goes ashore at Acapulco to see their manners and customs (175)."
+ },
+ {
+  "type": "people",
+  "key": "chinese",
+  "forms": [
+   "Chinaman",
+   "China women",
+   "coolies"
+  ],
+  "leaves": [
+   160,
+   161,
+   162
+  ],
+  "what": "Chinese diggers and coolies at the Chincha guano islands (160-162)."
+ },
+ {
+  "type": "people",
+  "key": "cholos",
+  "forms": [
+   "Cholos"
+  ],
+  "leaves": [
+   146,
+   161,
+   175
+  ],
+  "what": "Mixed-race people of Peru; booths at Carnival (146), diggers at the Chinchas (161); compared with the people of Acapulco (175)."
+ },
+ {
+  "type": "people",
+  "key": "negroes",
+  "forms": [
+   "negroes"
+  ],
+  "leaves": [
+   146,
+   161
+  ],
+  "what": "Took part in Carnival booths (146) and work in the guano diggings (161)."
+ },
+ {
+  "type": "people",
+  "key": "yankees",
+  "forms": [
+   "Yankees"
+  ],
+  "leaves": [
+   176
+  ],
+  "what": "The writer thinks they should take charge of Mexico (176)."
+ },
+ {
+  "type": "people",
+  "key": "englishmen",
+  "forms": [
+   "Englishmen"
+  ],
+  "leaves": [
+   163
+  ],
+  "what": "Twelve taken by the Calypso from a Peruvian guard ship (163)."
+ },
+ {
+  "type": "people",
+  "key": "south-carolinians",
+  "forms": [
+   "South Carolinians"
+  ],
+  "leaves": [
+   164
+  ],
+  "what": "Fired on Fort Sumter (164)."
+ },
+ {
+  "type": "people",
+  "key": "spanish",
+  "forms": [
+   "Spanish"
+  ],
+  "leaves": [
+   153,
+   175,
+   183
+  ],
+  "what": "The writer did not understand Spanish (153); a Spanish tune (183)."
+ },
+ {
+  "type": "people",
+  "key": "brazilians",
+  "forms": [
+   "Brazillian"
+  ],
+  "leaves": [
+   168
+  ],
+  "what": "Brazilian Minister visited the French ships (168)."
+ },
+ {
+  "type": "word",
+  "key": "cheche",
+  "forms": [
+   "Cheche"
+  ],
+  "leaves": [
+   146
+  ],
+  "what": "Drink at the Carnival blow-out with Pisco (146); probably chicha, no gloss given."
+ },
+ {
+  "type": "word",
+  "key": "cholos-word",
+  "forms": [
+   "Cholos"
+  ],
+  "leaves": [
+   146,
+   161,
+   175
+  ],
+  "what": "Writer's term for the mixed local people: Carnival booths (146), guano diggers (161), Acapulco comparison (175)."
+ },
+ {
+  "type": "word",
+  "key": "fandangoes",
+  "forms": [
+   "fandangoes"
+  ],
+  "leaves": [
+   175
+  ],
+  "what": "Dances held in the evening on San Juan's day (175)."
+ },
+ {
+  "type": "word",
+  "key": "hama-quake",
+  "forms": [
+   "Hama Quake"
+  ],
+  "leaves": [
+   146
+  ],
+  "what": "Dance at the Carnival ground, probably the zamacueca (146)."
+ },
+ {
+  "type": "word",
+  "key": "qui-vive",
+  "forms": [
+   "qui vive"
+  ],
+  "leaves": [
+   144
+  ],
+  "what": "Women 'on the qui vive' to throw water at Carnival (144)."
+ },
+ {
+  "type": "word",
+  "key": "genus-homo",
+  "forms": [
+   "genus homo"
+  ],
+  "leaves": [
+   144
+  ],
+  "what": "Latin, 'any genus homo' passing the women's syringes (144)."
+ },
+ {
+  "type": "word",
+  "key": "hombre",
+  "forms": [
+   "hombre"
+  ],
+  "leaves": [
+   149
+  ],
+  "what": "The man hired to do the bilge piping, wages $5,00 (149)."
+ },
+ {
+  "type": "word",
+  "key": "canard",
+  "forms": [
+   "canard"
+  ],
+  "leaves": [
+   154
+  ],
+  "what": "Writer's word for the false report of squadrons ordered home (154)."
+ },
+ {
+  "type": "word",
+  "key": "nemi-con",
+  "forms": [
+   "nemi con"
+  ],
+  "leaves": [
+   161
+  ],
+  "what": "Latin 'nem. con.': 'decided nemi con' that Peru should give them the guano (161)."
+ },
+ {
+  "type": "word",
+  "key": "instanter",
+  "forms": [
+   "instanter"
+  ],
+  "leaves": [
+   179,
+   181
+  ],
+  "what": "Latin: 'went on board instanter' (179), 'remove an officer instanter' (181)."
+ },
+ {
+  "type": "word",
+  "key": "elite",
+  "forms": [
+   "elite"
+  ],
+  "leaves": [
+   183
+  ],
+  "what": "French: 'the elite of the town' at Acapulco (183)."
+ },
+ {
+  "type": "word",
+  "key": "passe",
+  "forms": [
+   "passé"
+  ],
+  "leaves": [
+   177
+  ],
+  "what": "French: the passengers' beauty was passé (177)."
+ },
+ {
+  "type": "word",
+  "key": "burghomasters",
+  "forms": [
+   "burghomasters"
+  ],
+  "leaves": [
+   156
+  ],
+  "what": "Writer's word for the town authorities at home (156)."
+ },
+ {
+  "type": "word",
+  "key": "zouave",
+  "forms": [
+   "Zouave"
+  ],
+  "leaves": [
+   164
+  ],
+  "what": "Zouave drill played by the men on the sand hills (164)."
+ },
+ {
+  "type": "word",
+  "key": "french-leave",
+  "forms": [
+   "French leave"
+  ],
+  "leaves": [
+   155,
+   166
+  ],
+  "what": "Slang for leaving without leave: Boardman (155), a boy (166)."
+ },
+ {
+  "type": "word",
+  "key": "vacuum",
+  "forms": [
+   "vacuum"
+  ],
+  "leaves": [
+   150
+  ],
+  "what": "Nickname of the Captain's clerk, who shaved off his whiskers (150)."
+ },
+ {
+  "type": "word",
+  "key": "el-cannonier",
+  "forms": [
+   "El cannonier",
+   "cannonier"
+  ],
+  "leaves": [
+   163,
+   168
+  ],
+  "what": "The ship's gunner, sent ashore to find the shot (163) and drunk with the 1st Lieutenant (168); 'El cannonier' is underlined."
+ },
+ {
+  "type": "word",
+  "key": "johnny-crapaus",
+  "forms": [
+   "Johnny Crapaus"
+  ],
+  "leaves": [
+   167
+  ],
+  "what": "Nickname for the French, here applied to the French chief engineer (167)."
+ },
+ {
+  "type": "word",
+  "key": "john",
+  "forms": [
+   "John"
+  ],
+  "leaves": [
+   161
+  ],
+  "what": "The writer's name for the Chinese workers at the Chinchas (161)."
+ },
+ {
+  "type": "word",
+  "key": "jack",
+  "forms": [
+   "Jack"
+  ],
+  "leaves": [
+   167,
+   181,
+   182
+  ],
+  "what": "Sailors' slang for the common seaman (167, 181, 182)."
+ },
+ {
+  "type": "word",
+  "key": "bummers",
+  "forms": [
+   "bummers"
+  ],
+  "leaves": [
+   168
+  ],
+  "what": "Crowd who came on board at Callao to see the ship off, some drunk (168)."
+ },
+ {
+  "type": "word",
+  "key": "sea-lawyers",
+  "forms": [
+   "sea lawyers"
+  ],
+  "leaves": [
+   174
+  ],
+  "what": "Appeared round the stern after the screw stopped; one was hooked and ironed but got away (174). Probably sharks."
+ },
+ {
+  "type": "word",
+  "key": "fireaters",
+  "forms": [
+   "fireaters"
+  ],
+  "leaves": [
+   147,
+   149
+  ],
+  "what": "Slang for the secessionists (147, 149)."
+ },
+ {
+  "type": "word",
+  "key": "gopher",
+  "forms": [
+   "Gopher"
+  ],
+  "leaves": [
+   173
+  ],
+  "what": "Nickname of someone aboard, knocked about in the rolling (173)."
+ },
+ {
+  "type": "word",
+  "key": "old-trap",
+  "forms": [
+   "old trap"
+  ],
+  "leaves": [
+   174
+  ],
+  "what": "Slang for the ship, 'wheezy and asthmetic' (174)."
+ },
+ {
+  "type": "word",
+  "key": "old-boat",
+  "forms": [
+   "old boat"
+  ],
+  "leaves": [
+   169
+  ],
+  "what": "The ship, 'measuring off Lat in fine style' (169)."
+ },
+ {
+  "type": "word",
+  "key": "tars",
+  "forms": [
+   "tars"
+  ],
+  "leaves": [
+   176
+  ],
+  "what": "Sailors, treated to a swim (176)."
+ },
+ {
+  "type": "word",
+  "key": "main-brace",
+  "forms": [
+   "main brace"
+  ],
+  "leaves": [
+   177
+  ],
+  "what": "'The main brace was spliced', an extra issue of liquor on the Fourth of July (177)."
+ },
+ {
+  "type": "word",
+  "key": "middies",
+  "forms": [
+   "Middies"
+  ],
+  "leaves": [
+   180
+  ],
+  "what": "Midshipmen of the Wyoming who resigned (180)."
+ },
+ {
+  "type": "word",
+  "key": "old-abe",
+  "forms": [
+   "Old Abe"
+  ],
+  "leaves": [
+   165
+  ],
+  "what": "Nickname of Lincoln (165)."
+ },
+ {
+  "type": "word",
+  "key": "uncle-sam",
+  "forms": [
+   "Uncle Sam"
+  ],
+  "leaves": [
+   165
+  ],
+  "what": "The US government as paymaster (165)."
+ },
+ {
+  "type": "word",
+  "key": "jeff",
+  "forms": [
+   "Jeff"
+  ],
+  "leaves": [
+   177
+  ],
+  "what": "Jefferson Davis: 'Jeff must look sharp' (177)."
+ },
+ {
+  "type": "word",
+  "key": "caterer",
+  "forms": [
+   "caterer"
+  ],
+  "leaves": [
+   175
+  ],
+  "what": "The writer's duty at the mess, ashore at Acapulco (175)."
+ },
+ {
+  "type": "goods",
+  "key": "guano",
+  "forms": [
+   "guano"
+  ],
+  "leaves": [
+   160,
+   161,
+   162
+  ],
+  "what": "Chincha Islands export; railways, lighters, pier (160-162)."
+ },
+ {
+  "type": "goods",
+  "key": "whales-teeth",
+  "forms": [
+   "whales teeth"
+  ],
+  "leaves": [
+   147
+  ],
+  "what": "Given by Eben Grinnell (147)."
+ },
+ {
+  "type": "goods",
+  "key": "american-gold",
+  "forms": [
+   "American gold"
+  ],
+  "leaves": [
+   150
+  ],
+  "what": "Premium fell to 20 per cent (150)."
+ },
+ {
+  "type": "goods",
+  "key": "champagne",
+  "forms": [
+   "champagne"
+  ],
+  "leaves": [
+   157
+  ],
+  "what": "Corks popping at the ward room party (157)."
+ },
+ {
+  "type": "goods",
+  "key": "pisco-spirit",
+  "forms": [
+   "Pisco"
+  ],
+  "leaves": [
+   146
+  ],
+  "what": "Spirit drunk at Carnival with Cheche (146)."
+ },
+ {
+  "type": "goods",
+  "key": "coal",
+  "forms": [
+   "coal"
+  ],
+  "leaves": [
+   163,
+   170,
+   171,
+   176,
+   178,
+   182
+  ],
+  "what": "Bituminous coal burned at Acapulco (178); steamers stop to coal (176)."
+ },
+ {
+  "type": "goods",
+  "key": "rum",
+  "forms": [
+   "rum"
+  ],
+  "leaves": [
+   160
+  ],
+  "what": "Rum shops on North Island (160)."
+ },
+ {
+  "type": "goods",
+  "key": "provisions",
+  "forms": [
+   "provisions",
+   "Provisions",
+   "lumber"
+  ],
+  "leaves": [
+   174,
+   176,
+   181
+  ],
+  "what": "Cargo of a barque from San Francisco (181); provisions high at Acapulco (174, 176)."
+ },
+ {
+  "type": "goods",
+  "key": "cologne",
+  "forms": [
+   "cologne"
+  ],
+  "leaves": [
+   144
+  ],
+  "what": "Wax eggs filled with cologne at Carnival (144)."
+ },
+ {
+  "type": "goods",
+  "key": "oakum",
+  "forms": [
+   "oakum"
+  ],
+  "leaves": [
+   165
+  ],
+  "what": "Exposed in the seams, ship caulked (165)."
+ },
+ {
+  "type": "goods",
+  "key": "hemp",
+  "forms": [
+   "hemp"
+  ],
+  "leaves": [
+   158
+  ],
+  "what": "'Fathoms of hemp' would correct secessionist ideas (158)."
+ },
+ {
+  "type": "goods",
+  "key": "sealing-wax",
+  "forms": [
+   "sealing wax"
+  ],
+  "leaves": [
+   144
+  ],
+  "what": "Seals the eggshells (144)."
+ },
+ {
+  "type": "goods",
+  "key": "eggshells",
+  "forms": [
+   "eggshells"
+  ],
+  "leaves": [
+   144
+  ],
+  "what": "Filled with water for Carnival (144, 145)."
+ },
+ {
+  "type": "goods",
+  "key": "incense",
+  "forms": [
+   "incense"
+  ],
+  "leaves": [
+   152
+  ],
+  "what": "Burned in silver vessels by the virgins (152)."
+ }
+]

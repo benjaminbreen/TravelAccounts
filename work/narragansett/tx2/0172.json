@@ -1,0 +1,45 @@
+{
+ "leaf": 172,
+ "kind": "journal",
+ "running_head": "Pacific Ocean.",
+ "entries": [
+  {
+   "continued": true,
+   "date_ms": "June,",
+   "date_iso": "1861-06-15",
+   "place_ms": "Pacific Ocean.",
+   "text": "will leave their bones."
+  },
+  {
+   "continued": false,
+   "date_ms": "Sund 16th,",
+   "date_iso": "1861-06-16",
+   "place_ms": "Pacific Ocean.",
+   "text": "Steaming down Panama Bay\nlight breeze ahead sea very smooth. The land on\nthe starboard side has been in sight all day, and\nat 11 A M we rounded the southernmost point and\nsteered away to the westward. The Gautemala\npassed us at midnight, on her upward trip. The\nCondenser delivers no fresh water to the great dis-\ngust of the Ass't Eng'rs on watch.\nThe crew have nobly contributed about $250.00\nfor their sick shipmates who went home this week, an\nact that will redound to their credit forever. There\nis more practical charity among seamen than in many\nof the pompous societies at home, where charity is be-\nstowed in many instances for the publicity of the act.\nAll honor to the gallant men who have so generous-\nly come forward to the assistance of their bretheren.\nLat 7° 11' N Long 80° 30' W",
+   "lat_ms": "Lat 7° 11' N",
+   "lon_ms": "Long 80° 30' W",
+   "lat": 7.183,
+   "lon": -80.5
+  },
+  {
+   "continued": false,
+   "date_ms": "Mond 17th,",
+   "date_iso": "1861-06-17",
+   "place_ms": "Pacific Ocean.",
+   "text": "A miserable nasty squally day, raining\nnearly all of the time, and keeping the hoods on which\nmakes the steerage as hot as an oven. This is the kind\nof weather to expect in these latitudes. The engines\nwork miserably, and require constant watching.\nLat 7° 59' N Long 83° 12' W",
+   "lat_ms": "Lat 7° 59' N",
+   "lon_ms": "Long 83° 12' W",
+   "lat": 7.983,
+   "lon": -83.2
+  },
+  {
+   "continued": false,
+   "date_ms": "Tues 18th.",
+   "date_iso": "1861-06-18",
+   "place_ms": "Pacific Ocean.",
+   "text": "Quite a pleasant day, contrasting\nmost favorable with the weather last night. I had the\nwatch from 8 to 12 midnight, and its recollections will\nnot soon be effaced from my memory. The rain poured\nin torrents for the first three hours deluging the engine\nand fire rooms, filling the oil cups with water, and making\nthe place as disagreable as it possibly could be.\nThe watch on deck had a most forlorn time, but\nvery fortunately there was no sails to handle, so they\nmade fair weather under the poop and forecastle."
+  }
+ ],
+ "uncertain": "Opening 'will leave their bones.' continues the previous leaf's sentence. Dollar sign before 250.00 is a cursive form read as $. 'Gautemala' (ship name) copied as it appears; 'fire rooms' may be one word 'firerooms'. Line break after 'Bay' in Sund 16th: 'Bay' ends a line, no punctuation.",
+ "summary": "Leaving Panama Bay for Acapulco, 16 to 18 June: rounding the point, crew contribute $250 for sick shipmates, squally rain, a rough night watch."
+}

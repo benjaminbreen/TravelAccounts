@@ -1,0 +1,20 @@
+{
+  "leaf": 50,
+  "kind": "journal",
+  "running_head": "Straits of Magellan.",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "",
+      "date_iso": "1860-07-13",
+      "place_ms": "",
+      "text": "to the villanous coal which would\nnot ignite and burn untill it was red\nhot. As soon as both boilers were in\nworking order the Engines were run up\nto 60 and 70 turns. wind light and aft-\nsea smooth as a mill-pond: ship logging\n10[?] and 11 knots. the best she has made\nunder steam alone. The Engines worked\nmost admirably at the high speed they run\nand gave no trouble whatever. We made\nthe land rapidly and passed _Virgin Point_\nin all its purity and innocence distant\n5 or 6 miles. A flock of beautiful white\npigions flew around the ship for a short\ntime as if to welcome our approach to their\ncold abodes, and then flew away after\na very close and careful examination of our\nship. The land was covered with snow in\nmany places, and presented a bleak and desolate\nappearance, hardly habitable by beasts much\nmuch more by man. Two colums of smoke\nwere seen this afternoon showing unmistakeable\nsigns of human habitations, but the long distance\nand the intervening hills prevented our seeing\nanything else. We passed a point of land\nwhere a school of seals and flock of birds\nappeared to be having a tea party... whether the\nseals or the birds were the entertainers could\nhardly be ascertained, but the most friendly\nand social feeling seemed to prevail, and both\nparties must have retired at night satisfied with\none pleasant day of their lives, and also with the\nunusual sight of one of Uncle Sams Sloops of war.\nThis evening we anchored some three or four miles",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "The leaf opens mid-sentence with the rest of Friday 13 July from leaf 0049, so date_iso is inferred and the margin has only 'July'. 'pigions' (the birds that flew around the ship) is copied as written. '10' for the speed is doubtful. 'Virgin Point' is underlined in the manuscript. The pencil folio at top right is not transcribed. The last line runs on to leaf 0051.",
+  "summary": "The ship runs through the Straits of Magellan on 13 July 1860 under steam at 10 and 11 knots, passes Virgin Point, and sees snow-covered land, two columns of smoke, seals and birds, and an American sloop of war. The entry ends with the ship anchoring three or four miles on."
+}

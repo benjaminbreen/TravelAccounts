@@ -1,0 +1,69 @@
+{
+ "leaf": 111,
+ "kind": "journal",
+ "running_head": "Guayaquil",
+ "entries": [
+  {
+   "continued": true,
+   "date_ms": "",
+   "date_iso": null,
+   "place_ms": "Guayaquil",
+   "margin": "",
+   "text": "and Flores is anxious to be ready.",
+   "lat_ms": "",
+   "lon_ms": "",
+   "lat": null,
+   "lon": null
+  },
+  {
+   "continued": false,
+   "date_ms": "Fri 19.",
+   "date_iso": "1860-10-19",
+   "place_ms": "Guayaquil",
+   "margin": "",
+   "text": "Fri 19. The Andes propeller (English) came\nin last night from Pannama. but brought\nno news, or papers. The St. Marys is the only\n~~English~~ American ship there. the Lancaster not having\narrived. The English Consul dined aboard.\nwith the Ward Room mess this afternoon.",
+   "lat_ms": "",
+   "lon_ms": "",
+   "lat": null,
+   "lon": null
+  },
+  {
+   "continued": false,
+   "date_ms": "Sat 20.",
+   "date_iso": "1860-10-20",
+   "place_ms": "Guayaquil",
+   "margin": "",
+   "text": "Sat 20. We were favored by a visit ~~from~~ ^by^ a\nbeautiful young lady this afternoon. decidedly\nthe prettiest face ~~since~~ I have seen since we left\nthe states. She is ano English lady. the daughter\nof an English merchant here. and it like home to\nhear our language spoken by a lady once more.\nThe _shoulder_ _Straps_. attired themselves in their _store_\nclothes on the occasion. and were as polite as so\nmany young roosters. The M D. treated her with some\nairs on the flute. and one of the Lufs tuned\nhis guitar. but did not venture to execute any-\nthing. Pater familas accompanied his daughter. which\nmade it look very respectable in the eyes of Mrs Grundy\nSome new men were shipped to day. and some others.\ntaken aboard as passengers to Pannama.",
+   "lat_ms": "",
+   "lon_ms": "",
+   "lat": null,
+   "lon": null
+  },
+  {
+   "continued": false,
+   "date_ms": "Sund 21st.",
+   "date_iso": "1860-10-21",
+   "place_ms": "Guayaquil",
+   "margin": "",
+   "text": "Sund 21^st^. Nothing to do but read and\nwrite all day. The boilers were pumped up this\nevening and everything is now ready for the match.",
+   "lat_ms": "",
+   "lon_ms": "",
+   "lat": null,
+   "lon": null
+  },
+  {
+   "continued": false,
+   "date_ms": "Mond 22.",
+   "date_iso": "1860-10-22",
+   "place_ms": "Guayaquil",
+   "margin": "",
+   "text": "Mond 22. We sailed this morning at 9 oclock.\nwind and tide against us. The engines worked\nmiserably. and could not be run more than\n50 turns without everything heating. Our rundown\nthe river. was not marked[?] by anything of any great\nimportance. We saw several alligators sunning themselves\non the muddy banks. and a number of turkey buzzards",
+   "lat_ms": "",
+   "lon_ms": "",
+   "lat": null,
+   "lon": null
+  }
+ ],
+ "uncertain": "First line (Oct - and Flores...) continues the entry of 18 Oct. 'Lufs' as written (probably Lieuts). 'ano' for 'an' as written. 'it like home' as written, no word between. 'marked[?]': first letters ambiguous. 'oclock' with apostrophe-like mark. 'Sund 21st' has 'st' superscript with a ditto mark beneath. Struck: 'English' before 'American', 'from' with 'by' above, first 'since'. Underlining on 'shoulder', 'Straps', 'store'. Text ends at 'buzzards' mid-sentence. Pencil number top left faint, unread.",
+ "summary": "Guayaquil, 19-22 October (1860). The Andes arrives from Panama; the English Consul dines aboard; an English lady visits the ship; the ship sails on the 22nd with the engines working badly, going down the river past alligators and turkey buzzards."
+}

@@ -1,0 +1,44 @@
+[
+ {
+  "first": "49",
+  "second": "47",
+  "correct": "47",
+  "verdict": "second",
+  "note": ""
+ },
+ {
+  "first": "veil",
+  "second": "vail",
+  "correct": "vail",
+  "verdict": "second",
+  "note": ""
+ },
+ {
+  "first": "Capt",
+  "second": "Cap",
+  "correct": "Capt",
+  "verdict": "first",
+  "note": ""
+ },
+ {
+  "first": "run",
+  "second": "ran",
+  "correct": "ran",
+  "verdict": "second",
+  "note": ""
+ },
+ {
+  "first": "proceeding",
+  "second": "proceding",
+  "correct": "proceeding",
+  "verdict": "first",
+  "note": "two e's after c, the second written like u"
+ },
+ {
+  "first": "Capt",
+  "second": "Cap",
+  "correct": "Capt",
+  "verdict": "first",
+  "note": ""
+ }
+]

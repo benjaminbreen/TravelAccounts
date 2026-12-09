@@ -1,0 +1,23 @@
+[
+  {
+    "first": "kept",
+    "second": "keep",
+    "correct": "keep",
+    "verdict": "second",
+    "note": ""
+  },
+  {
+    "first": "shed",
+    "second": "shered",
+    "correct": "sherd[?]",
+    "verdict": "neither",
+    "note": "letters between 'sh' and 'd' cramped"
+  },
+  {
+    "first": "ran across",
+    "second": "run acrossed",
+    "correct": "run acrossed",
+    "verdict": "second",
+    "note": ""
+  }
+]

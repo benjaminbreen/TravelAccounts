@@ -1,0 +1,55 @@
+[
+  {
+    "first": "shocks",
+    "second": "chocks",
+    "correct": "chocks",
+    "verdict": "second",
+    "note": "initial c, not the writer's pointed s"
+  },
+  {
+    "first": "I",
+    "second": "S",
+    "correct": "S",
+    "verdict": "second"
+  },
+  {
+    "first": "bargue",
+    "second": "bargree",
+    "correct": "bargree",
+    "verdict": "second",
+    "note": "b-a-r-g-r-e-e; the sixth letter could be u (bargrue)"
+  },
+  {
+    "first": "steam",
+    "second": "stea",
+    "correct": "steam",
+    "verdict": "first",
+    "note": "am cramped at the right edge but present"
+  },
+  {
+    "first": "boiler",
+    "second": "boilers",
+    "correct": "boilers",
+    "verdict": "second"
+  },
+  {
+    "first": "I",
+    "second": "S",
+    "correct": "S",
+    "verdict": "second"
+  },
+  {
+    "first": "",
+    "second": "&",
+    "correct": "",
+    "verdict": "first",
+    "note": "a single capital S with an extra loop; no separate ampersand"
+  },
+  {
+    "first": "34",
+    "second": "38",
+    "correct": "34",
+    "verdict": "unreadable",
+    "note": "Long 35° 3x' W: the second figure is an open looped form that could be 4 or 8"
+  }
+]

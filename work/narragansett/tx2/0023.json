@@ -1,0 +1,31 @@
+{
+  "leaf": 23,
+  "kind": "journal",
+  "running_head": "Atlantic Ocean.",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "Mond 14th",
+      "date_iso": "1860-05-14",
+      "place_ms": "Atlantic Ocean.",
+      "text": "in his gullet. and after a\nfew choice _cutlets_ were appropriated for Jacks'\nmess, and also his jaws taken out, his remains\nwere thrown overboard as a warning to all\nother sharks not to trust to appearances.\nHe was quite a small one, about five or\nsix feet long. and two rows of teeth around\neach jaw. Our mess had a piece fried for\nsupper. which some of the dainty young men\nof this mess pretended to consider a great\ndelicacy; but copious doses of Worcestershire sauce\nand catsup to make it go down. Some\nfeeble attempts at wit were made after\ntea. by one or two of the aforesaid young men,\nbut they were promptly frowned down by the\nolder members of the mess, on the ground that\nany undue exercise of that faculty, while under\nthe influence of Shark meat would certainly be\nfollowed by a corresponding fit of stupidity;\nat some subsequent time. A sail was\nreported, but too distant to make out\nLat 10° 39' S.\nLong 33° 02' W.",
+      "lat_ms": "Lat 10° 39' S.",
+      "lon_ms": "Long 33° 02' W.",
+      "lat": -10.65,
+      "lon": -33.033
+    },
+    {
+      "continued": false,
+      "date_ms": "Tues 15th",
+      "date_iso": "1860-05-15",
+      "place_ms": "Atlantic Ocean.",
+      "text": "Saw several sails today. one of\nwhich was a large merchant ship supposed\nto be the same one that we passed May 3d.\nMeasured the coal remaing in the bunkers\nto day and found seventeen tons and a fractio[?]\nLight winds and calm. with a very heavy\nground swell running from the S. One\nwhole mile of Lat was made today. therby\nshowing some things can be done as well as\nothers.\nLat. 10° 40' S\nLong. 32° 51' W",
+      "lat_ms": "Lat. 10° 40' S",
+      "lon_ms": "Long. 32° 51' W",
+      "lat": -10.667,
+      "lon": -32.85
+    }
+  ],
+  "uncertain": "No page number seen at the top of this leaf. Margin 'May' beside the first line. 'Mond 14th' repeated at top for the continued entry. 'fractio[?]' is cut off at the right edge; the ending was not read. 'remaing', 'therby' as written. 'Worcestershire' spelling as written, partly crowded. 'corresponding' is heavily inked. 'Jacks'' with an apostrophe after the s. The 15th entry ends with the lat and long lines; the page ends there.",
+  "summary": "Atlantic Ocean, 14-15 May. The shark's remains go overboard after cutlets are taken for Jack's mess; the writer's mess has a piece fried for supper with Worcestershire sauce. On the 15th several sails seen, coal in the bunkers measured at seventeen tons and a fraction, and only one mile of latitude made in a calm."
+}

@@ -1,0 +1,23 @@
+[
+ {
+  "first": "and",
+  "second": "an",
+  "correct": "an",
+  "verdict": "second",
+  "note": "\"slow an tedious\""
+ },
+ {
+  "first": "Catharines",
+  "second": "Catherina",
+  "correct": "Catherines",
+  "verdict": "neither",
+  "note": "St Catherines; e after h, ending compressed (possibly Catherins)"
+ },
+ {
+  "first": "near",
+  "second": "nearer",
+  "correct": "nearer",
+  "verdict": "second",
+  "note": ""
+ }
+]

@@ -1,0 +1,23 @@
+{
+  "leaf": 87,
+  "kind": "journal",
+  "running_head": "Callao.",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "Sept",
+      "date_iso": null,
+      "place_ms": "Callao",
+      "courses": [],
+      "winds": [],
+      "margin": "",
+      "text": "futile attempts in the same manner\nin which he was completely humbugged\nby the cloth of pider[?], he halted a\nmoment to see if he had not been a little\nhasty in his attacks. but before he had\ntime to come to any definite conclusion, one\nof the Matadors ran up and ~~through~~^tossed^\none end of his scarf in his face; this\naffront was not to be endured for a\nmoment, so he made a most furious charge\nat him. but the cloth blinded him and\nthe Matador dodged one side while Taurus\nwent bolting off at nothing, but he imme-\n-diately wore ship and at him again but with\nno better succes; the other Matadors now\nrelieved their companion, but the bull\nhad no better success in his charges. but\nsome of the men had some narrow escapes\nand often had to drop their scarfs, or\nleave them on the bulls horns, and make\nthe best of their way out of the arena.\nA jolly darkey who sported a scarlet\nscarf was an object of the greatest aversion\nto Taurus, but \"gumbo\" handled his scarf\nso skillfuly that his bullship was completely\nhumbugged by his sable antagonist, and\ngave up the contest in disgust.\nThis part of the exibition varys in\nlength according to pluch shown by\nthe bull: if he fights well they keep up\nthe sport, untill he is sufficiently worried\nor tired to be a little docile; if he\ndoes not show much spirit, after a\nfew minuts one of the men runs up",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "Continues the bullfight account from leaf 0086; no new day mark, so date_iso is null. Doubtful: 'pider' (line 'by the cloth of pider'). 'pluch' ('pluch shown by the bull') is as written; the word may be 'pluck'. 'wore ship' is as written, and 'imme-/-diately' is broken across lines as written. 'tossed' is an interlineation above a struck 'through'. Entry runs to the foot of the leaf at 'one of the men runs up' and continues on the next leaf. Overlap with the bottom half was transcribed once.",
+  "summary": "Callao, September, continued. Bullfight at the Plaza de Acho: a matador's scarf-work and the bull's charges, with several narrow escapes, and a darkey in a scarlet scarf who handles the bull so skilfully that the bull gives up in disgust. The length of the sport depends on how the bull fights; the entry ends as one of the men runs up."
+}

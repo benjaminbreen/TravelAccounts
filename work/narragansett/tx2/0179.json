@@ -1,0 +1,37 @@
+{
+ "leaf": 179,
+ "kind": "journal",
+ "running_head": "Acapulco",
+ "entries": [
+  {
+   "continued": true,
+   "date_ms": "July,",
+   "date_iso": "1861-07-09",
+   "place_ms": "Acapulco",
+   "text": "in managing it, they will obtain better results.\nThe devil got into the engine last night and they\nhad to stop an hour and arrange matters again."
+  },
+  {
+   "continued": false,
+   "date_ms": "Sund 14th,",
+   "date_iso": "1861-07-14",
+   "place_ms": "Acapulco",
+   "text": "A very quiet day, hot and close\nwith plenty of flies to annoy us the whole time.\nWe returned Tues and learned the steamer passed us\nin the night, but we did not see her as she carries no\nlights now. They saw our lights and sent up a rocket\nbut our lookouts did not see it. Her name was the\nSt Louis, a new vessel recently sent out here. We\nhave had a very quiet week with nothing to do to pass\naway the time."
+  },
+  {
+   "continued": false,
+   "date_ms": "Mond 15th,",
+   "date_iso": "1861-07-15",
+   "place_ms": "Acapulco",
+   "text": "The Lancaster arrived this afternoon\nfrom the Sandwich Islands 28 days out. She took\nus by suprise being unexpected by the officers. The\nCapt went on board instanter, and remained untill\nnear sundown to the great disgust of the 1st Lieut\nwho appeard very anxious to go on board himself. Our\npapers and advices were very acceptable to them, their\nlatest dates being May 1st; She makes a very fine\nappearance alongside of our little craft. The Cyane\nsaluted the Flag which was returned by the Lancaster,\nwith 7 guns"
+  },
+  {
+   "continued": false,
+   "date_ms": "Sund 21st,",
+   "date_iso": "1861-07-21",
+   "place_ms": "Acapulco",
+   "text": "Quite an exciting week in naval\ncircles. The Wyoming arrived on the 16th, the day after\nthe Lancaster, increasing our squadron to four vessels here\nin Acapulco. The W brought some interesting news\nto the Engineers. Chief Eng'r Whipple, has been ordered\nhome from the W. and 1st Ass't Peltz is now in charge\nOur Chief Mr Fithian[?] is to be ordered home also,\nand the senior Ass't is to have charge. Two new 3ds\nhave come out to fill the vacancies occasioned by the\nChiefs going home. Mr Munroe to the Wyoming, and"
+  }
+ ],
+ "uncertain": "Opening 'in managing it' continues the Tues 9th entry from the previous leaf; margin 'July,'. Date iso for that continuation is inferred. A blank line space separates it from Sund 14th, and the 'Sund 14th' entry refers back to events of the 9th. 'Fithian' (Chief) doubtful; 'Peltz' and 'Munroe' read as written. 'Lieut' kept as written. Leap in dates 15 to 21 July. Ends mid-sentence.",
+ "summary": "Acapulco, 9 to 21 July 1861: quiet week; the St Louis passes unseen; the Lancaster arrives from the Sandwich Islands and the Wyoming follows; changes among the Chief and Assistant Engineers."
+}

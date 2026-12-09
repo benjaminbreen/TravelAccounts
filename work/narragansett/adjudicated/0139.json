@@ -1,0 +1,33 @@
+[
+ {
+  "first": "Buchanta",
+  "second": "Bachanta",
+  "correct": "Bachanta",
+  "verdict": "second"
+ },
+ {
+  "first": "agreeable",
+  "second": "agreable",
+  "correct": "agreable",
+  "verdict": "second"
+ },
+ {
+  "first": "supernumeraries",
+  "second": "supernumaries",
+  "correct": "supernumaries",
+  "verdict": "second"
+ },
+ {
+  "first": "",
+  "second": "of",
+  "correct": "of",
+  "verdict": "second",
+  "note": "of written twice, at line end"
+ },
+ {
+  "first": "Buchanta",
+  "second": "Bachanta",
+  "correct": "Bachanta",
+  "verdict": "second"
+ }
+]

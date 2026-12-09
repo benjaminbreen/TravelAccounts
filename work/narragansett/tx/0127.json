@@ -1,0 +1,64 @@
+{
+  "leaf": 127,
+  "kind": "journal",
+  "running_head": "Callao.",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "Fri 23",
+      "date_iso": "1860-11-23",
+      "place_ms": "Callao.",
+      "text": "clothes, and seeing at a glance the purpose of\nthe conspirators, he ordered the soldiers to immediately\nshoot down the officers. which they immediately obeyed\nand instantly killed seven of them. The affair has\ncaused an immense excitement but the guards have\nbeen doubled and other precautions taken to prevent\nan outbreak. It was a very narrow escape for the\nPresident and he may thank his stars that the people\nare so fickle. for if the soldiers were to be relied upon,\nthere would have been another government today.\nThe Wyoming sailed on the 16th with Mr Clay and\nfamily, for Panama en route for home.\nThere is not much news here and but little\nchange since we left.",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Sat 24th,",
+      "date_iso": "1860-11-24",
+      "place_ms": "Callao.",
+      "text": "I went ashore a short time, but everything\nis the same as when we ~~were~~ here before. We are to commence\ncoaling ship Monday, and get ready to go to the Chincha\nIslands for a short time.",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Sund 25th.",
+      "date_iso": "1860-11-25",
+      "place_ms": "Callao.",
+      "text": "An English steamer came in from the\nsouthward, this afternoon, and the Peruana came in last\nnight. Everything has been very quiet today and nothing\nof any note occurred",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Mond 26.",
+      "date_iso": "1860-11-26",
+      "place_ms": "Callao.",
+      "text": "Doing nothing all day. We have been\nwaiting for the coal. but no lighter has appeared yet;\nprobably waiting for another invitation.",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Tues 27.",
+      "date_iso": "1860-11-27",
+      "place_ms": "Callao.",
+      "text": "All hands coaling ship to-day, received 2\nlighters containing about 60 tons. and another is ready\nas soon as she is alongside in the morning.\nThe Inca arrived with a hog boat this morning from\nGuayaquil. These porkers are imported for the lard which is\nmade into oil. The Peruana sailed this evening again\nThere is not the slightest excitement on shore. and\nbut little of any thing worthy of note.",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "The first entry continues from the 23 Nov entry on leaf 0126 ('night-' there, 'clothes' there). 'were' before 'here before' is struck through. 'Sat 24th,', 'Sund 25th.' and 'Tues 27.' keep the superscript endings brought down to the line. 'about 60 tons' is as written. No latitude or longitude on this leaf.",
+  "summary": "Callao, 23 to 27 November 1860. The continued entry tells how the President was woken in the attempt on his life and ordered the soldiers to shoot seven of the officers. The Wyoming sailed on the 16th with Mr Clay and family for Panama. On the 24th the writer goes ashore briefly, and the ship is to coal on Monday and go to the Chincha Islands. On the 25th an English steamer comes in and the Peruana came in the night before. The ship waits for coal on the 26th, receives two lighters of about 60 tons on the 27th, and the Inca arrives from Guayaquil with a boat of hogs imported for lard oil."
+}

@@ -1,0 +1,1394 @@
+[
+ {
+  "type": "ship",
+  "key": "narragansett",
+  "forms": [
+   "Narragansett"
+  ],
+  "what": "The writer's own screw sloop, in Callao harbour then bound for Guayaquil; called a 'granny' and a 'little narrow cooped up vessel' (81, 106).",
+  "leaves": [
+   106
+  ]
+ },
+ {
+  "type": "ship",
+  "key": "wyoming",
+  "forms": [
+   "Wyoming"
+  ],
+  "what": "U.S. steam sloop on station at Callao for three months, anchored inshore near the castle (74, 75); her engineers visit and call her the crack ship of the Station (76); her three senior engineers hold a survey on the Narragansett's engines (77); to stay at Callao until the minister's pleasure is known (99). Captain Mitchell commands her.",
+  "leaves": [
+   74,
+   75,
+   76,
+   77,
+   97,
+   99,
+   103
+  ]
+ },
+ {
+  "type": "ship",
+  "key": "lancaster",
+  "forms": [
+   "Lancaster"
+  ],
+  "what": "U.S. flagship-class screw steamer, arrived 5 Sept from Panama with no letter bag (80); a large screw ship with 20 9-inch guns and two 11-inch pivots, her engineers visit (81, 92, 96); visited by President Castilla and saluted (94, 95); sails for Panama direct (99). The writer also abbreviates her 'L' (95).",
+  "leaves": [
+   78,
+   80,
+   92,
+   94,
+   96,
+   98,
+   99,
+   101,
+   103
+  ]
+ },
+ {
+  "type": "ship",
+  "key": "fredonia",
+  "forms": [
+   "Fredonia"
+  ],
+  "what": "The 'Fredonia's letter bag' opened aboard the mail steamer on 3 Sept; nothing for the ship (78). Possibly the bag's ship of origin; the steamer itself is named Bogota.",
+  "leaves": [
+   78
+  ]
+ },
+ {
+  "type": "ship",
+  "key": "bogota",
+  "forms": [
+   "Bogota"
+  ],
+  "what": "English mail steamer, iron-built, with four cylinders and Morgan's feathering floats; her purser shows the writer over her (78).",
+  "leaves": [
+   78
+  ]
+ },
+ {
+  "type": "ship",
+  "key": "mutine",
+  "forms": [
+   "Mutinee"
+  ],
+  "what": "English sloop of war from Valparaiso, arrived and saluted the flags in port (97); sailed for Panama by the intermediate ports (99). Written Mutinee.",
+  "leaves": [
+   97,
+   99
+  ]
+ },
+ {
+  "type": "ship",
+  "key": "bayonnaise",
+  "forms": [
+   "Bayonaise"
+  ],
+  "what": "French sloop of war that fired the salutes to the flags in port on 5 Oct (100); the Peruvians had no powder to return it.",
+  "leaves": [
+   100
+  ]
+ },
+ {
+  "type": "ship",
+  "key": "mary-hill",
+  "forms": [
+   "Mary Hill"
+  ],
+  "what": "Barque of Boston that caught fire in the harbour on the night of 5 Oct, believed set alight on purpose; crew taken aboard the Lancaster (101); towed to a safe berth, 800 tons of guano on board (102).",
+  "leaves": [
+   101,
+   102
+  ]
+ },
+ {
+  "type": "ship",
+  "key": "vixen",
+  "forms": [
+   "Vixen"
+  ],
+  "what": "English steamer that came in from Panama on 6 Oct and anchored near the Narragansett (101).",
+  "leaves": [
+   101
+  ]
+ },
+ {
+  "type": "ship",
+  "key": "spray",
+  "forms": [
+   "Spray"
+  ],
+  "what": "Boat in which the American consul and the carpenter went ashore at Puna and fetched the pilot (106).",
+  "leaves": [
+   106
+  ]
+ },
+ {
+  "type": "ship",
+  "key": "page-schooner",
+  "forms": [
+   "Page"
+  ],
+  "what": "American schooner, name read 'Page[?] of an', from San Francisco for Paita, spoken on 13 Oct (105). Name doubtful.",
+  "leaves": [
+   105
+  ]
+ },
+ {
+  "type": "ship",
+  "key": "french-sloop-callao",
+  "forms": [
+   "French sloop of war"
+  ],
+  "what": "French sloop of war that came into Callao and saluted the American flag with thirteen guns (92); visited by the President of Peru (95). Probably the same as the Bayonaise (100).",
+  "leaves": [
+   92,
+   95
+  ]
+ },
+ {
+  "type": "ship",
+  "key": "french-frigate",
+  "forms": [
+   "French frigate"
+  ],
+  "what": "A French frigate seen in the offing on 4 Oct (99).",
+  "leaves": [
+   99
+  ]
+ },
+ {
+  "type": "ship",
+  "key": "peruvian-frigates",
+  "forms": [
+   "two large screw frigates"
+  ],
+  "what": "Two Peruvian screw frigates of English build, 'formidable in appearance only' (75); one lies off San Lorenzo for misdemeanour; the one in port is allowed no powder (100).",
+  "leaves": [
+   75
+  ]
+ },
+ {
+  "type": "person",
+  "key": "mitchell",
+  "forms": [
+   "Capt Mitchell",
+   "Captain Mitche"
+  ],
+  "what": "Captain of the Wyoming; suggests the Narragansett anchor on his port quarter (75); dines with the Narragansett's captain and has a reputation for firmness (76).",
+  "leaves": [
+   75,
+   76
+  ]
+ },
+ {
+  "type": "person",
+  "key": "dukehart",
+  "forms": [
+   "Dukehart"
+  ],
+  "what": "Engineer of the Wyoming, an old acquaintance of the writer from Philadelphia, met at the examination (76). Name as read; may be doubtful.",
+  "leaves": [
+   76
+  ]
+ },
+ {
+  "type": "person",
+  "key": "buhler",
+  "forms": [
+   "Buhler"
+  ],
+  "what": "3d Assistant Engineer of the Narragansett; quarrels with the carpenter Mr Owens and reports it to the first lieutenant (77). Name as read.",
+  "leaves": [
+   77
+  ]
+ },
+ {
+  "type": "person",
+  "key": "owens",
+  "forms": [
+   "Owens"
+  ],
+  "what": "Carpenter of the Narragansett; struck Mr Buhler after being called no gentleman (77).",
+  "leaves": [
+   77
+  ]
+ },
+ {
+  "type": "person",
+  "key": "frick",
+  "forms": [
+   "Frick"
+  ],
+  "what": "Officer who withdrew the complaint against the carpenter (77).",
+  "leaves": [
+   77
+  ]
+ },
+ {
+  "type": "person",
+  "key": "bolivar",
+  "forms": [
+   "Bolivar"
+  ],
+  "what": "Besieged the castle of Callao, where the garrison perished (80); statue in bronze in the square before the Church of San Francisco, Lima (91).",
+  "leaves": [
+   80,
+   91
+  ]
+ },
+ {
+  "type": "person",
+  "key": "pizarro",
+  "forms": [
+   "Pizzaro"
+  ],
+  "what": "His remains shown in the vault of Lima cathedral, a mouldering skeleton on a shelf behind a curtain (90, 91).",
+  "leaves": [
+   90
+  ]
+ },
+ {
+  "type": "person",
+  "key": "clay",
+  "forms": [
+   "Mr Clay"
+  ],
+  "what": "American Minister, reported going home with the claims question undecided (98); visits the ship with the flag officer on 14 Sept (91).",
+  "leaves": [
+   91,
+   98
+  ]
+ },
+ {
+  "type": "person",
+  "key": "cahill",
+  "forms": [
+   "Cahill"
+  ],
+  "what": "Assistant Engineer of the Lancaster, visits the Narragansett on 16 Sept (92).",
+  "leaves": [
+   92
+  ]
+ },
+ {
+  "type": "person",
+  "key": "delius",
+  "forms": [
+   "Mr Delius",
+   "Delius"
+  ],
+  "what": "Peruvian gentleman who dined aboard with the Engineers (93, 94), described as of the Lancaster.",
+  "leaves": [
+   93,
+   94
+  ]
+ },
+ {
+  "type": "person",
+  "key": "montgomery",
+  "forms": [
+   "Montgomery"
+  ],
+  "what": "Flag officer who inspects the ship on 17 Sept with his flag lieutenant and his son as secretary (93).",
+  "leaves": [
+   93
+  ]
+ },
+ {
+  "type": "person",
+  "key": "temple",
+  "forms": [
+   "Mr Temple"
+  ],
+  "what": "Flag Lieutenant accompanying Commodore Montgomery (93).",
+  "leaves": [
+   93
+  ]
+ },
+ {
+  "type": "person",
+  "key": "parker",
+  "forms": [
+   "Mr Parker"
+  ],
+  "what": "Of the House of Crosby & Co, dined aboard on 23 Sept (94).",
+  "leaves": [
+   94
+  ]
+ },
+ {
+  "type": "person",
+  "key": "harris",
+  "forms": [
+   "Mr Harris"
+  ],
+  "what": "Master of the Lancaster, dined aboard and gave the writer information about Peru (94).",
+  "leaves": [
+   94
+  ]
+ },
+ {
+  "type": "person",
+  "key": "castilla",
+  "forms": [
+   "Castillia",
+   "Castilia"
+  ],
+  "what": "President of Peru, visits the Lancaster and receives a 21-gun salute (94, 95); not of pure Castilian blood, depends on the army (100, 101). Spelled Castillia, Castilia.",
+  "leaves": [
+   94,
+   100,
+   101
+  ]
+ },
+ {
+  "type": "person",
+  "key": "crosby",
+  "forms": [
+   "Crosby & Co"
+  ],
+  "what": "Firm at Callao that lends the writer papers (80); Mr Parker is of the house (94).",
+  "leaves": [
+   80
+  ]
+ },
+ {
+  "type": "person",
+  "key": "heenan",
+  "forms": [
+   "Heenan"
+  ],
+  "what": "Prize fighter; the Heenan and Sayers fight was the talk among the seamen (98).",
+  "leaves": [
+   98
+  ]
+ },
+ {
+  "type": "person",
+  "key": "sayers",
+  "forms": [
+   "Sayers"
+  ],
+  "what": "Prize fighter, opponent of Heenan (98).",
+  "leaves": [
+   98
+  ]
+ },
+ {
+  "type": "person",
+  "key": "rip-van-winkle",
+  "forms": [
+   "Rip Van Winkle"
+  ],
+  "what": "Literary allusion for slow old times, applied to the ship's crawl into Callao (74).",
+  "leaves": [
+   74
+  ]
+ },
+ {
+  "type": "person",
+  "key": "neptune",
+  "forms": [
+   "Neptune"
+  ],
+  "what": "Sea god, in 'Old Neptune is no respecter of rank' (104) and 'Neptune's domains' (107).",
+  "leaves": [
+   104,
+   107
+  ]
+ },
+ {
+  "type": "person",
+  "key": "american-consul-guayaquil",
+  "forms": [
+   "American Consul"
+  ],
+  "what": "A Spanish gentleman, consul at Guayaquil, driven away by revolution, carried as passenger (103); seasick (104); goes ashore at Puna for the pilot (106).",
+  "leaves": [
+   103,
+   104
+  ]
+ },
+ {
+  "type": "person",
+  "key": "pilot-puna",
+  "forms": [
+   "personage"
+  ],
+  "what": "The Guayaquil river pilot fetched from Puna, a middle aged man in clean pants and jacket (106).",
+  "leaves": [
+   106
+  ]
+ },
+ {
+  "type": "person",
+  "key": "caudle",
+  "forms": [
+   "Caudle families"
+  ],
+  "what": "Allusion to Mrs Caudle, the scolding wife, for the ill feeling on board (73).",
+  "leaves": [
+   73
+  ]
+ },
+ {
+  "type": "word",
+  "key": "old-cow",
+  "forms": [
+   "old cow"
+  ],
+  "what": "Nickname for a senior officer who orders the coal heavers on deck (72); not identified.",
+  "leaves": [
+   72
+  ]
+ },
+ {
+  "type": "word",
+  "key": "old-covey",
+  "forms": [
+   "old covey"
+  ],
+  "what": "Nickname, probably for the captain, in a state of wretchedness when land is in sight (73).",
+  "leaves": [
+   73
+  ]
+ },
+ {
+  "type": "word",
+  "key": "pills",
+  "forms": [
+   "Pills"
+  ],
+  "what": "Nickname of an officer who had to leave the ship when the boat was called away (92); probably the surgeon.",
+  "leaves": [
+   92
+  ]
+ },
+ {
+  "type": "word",
+  "key": "bowlegs",
+  "forms": [
+   "Mr _Bowlegs_",
+   "Bowlegs"
+  ],
+  "what": "Nickname of an officer in a violent ill humour and heard to swear (81); not identified.",
+  "leaves": [
+   81
+  ]
+ },
+ {
+  "type": "word",
+  "key": "miss-nancy",
+  "forms": [
+   "Miss Nancy"
+  ],
+  "what": "Nickname for the Chief Engineer (96) and, apparently, the captain or chief (103).",
+  "leaves": [
+   96,
+   103
+  ]
+ },
+ {
+  "type": "word",
+  "key": "aunt-betty",
+  "forms": [
+   "Aunt Betty"
+  ],
+  "what": "Nickname for the captain, who orders sail furled and the screw lowered from nervousness (105, 106); also called an old _granny_.",
+  "leaves": [
+   106
+  ]
+ },
+ {
+  "type": "word",
+  "key": "granny",
+  "forms": [
+   "granny"
+  ],
+  "what": "'A more thorough old _granny_ never had command of a vessel', of the captain (106).",
+  "leaves": [
+   106
+  ]
+ },
+ {
+  "type": "word",
+  "key": "first-luff",
+  "forms": [
+   "Luff"
+  ],
+  "what": "Slang for the first lieutenant, ashore while the ship is made ready for the Commodore (81).",
+  "leaves": [
+   81
+  ]
+ },
+ {
+  "type": "word",
+  "key": "johnny-crapaud",
+  "forms": [
+   "Johny",
+   "Johnny Frapau",
+   "Johnny"
+  ],
+  "what": "Sailors' name for the French; the French sloop of war's salute (92, 100) and civilities (95). 'Frapau' is probably Crapaud.",
+  "leaves": [
+   92,
+   95,
+   100
+  ]
+ },
+ {
+  "type": "word",
+  "key": "taurus",
+  "forms": [
+   "Taurus"
+  ],
+  "what": "Writer's name for the bull in the bullfight (85-89); also 'his bullship' (87).",
+  "leaves": [
+   85,
+   87,
+   89
+  ]
+ },
+ {
+  "type": "word",
+  "key": "gumbo",
+  "forms": [
+   "gumbo"
+  ],
+  "what": "Nickname of the jolly 'darkey' with the scarlet scarf who handled the bull so skilfully (87).",
+  "leaves": [
+   87
+  ]
+ },
+ {
+  "type": "word",
+  "key": "uncle-sam",
+  "forms": [
+   "Uncle Sam"
+  ],
+  "what": "The government as furnisher of coal: 'Uncle Sam has to furnish the black diamonds' (105, 106).",
+  "leaves": [
+   105
+  ]
+ },
+ {
+  "type": "word",
+  "key": "black-diamonds",
+  "forms": [
+   "black diamonds",
+   "black diamond"
+  ],
+  "what": "Coal (105, 106).",
+  "leaves": [
+   105,
+   106
+  ]
+ },
+ {
+  "type": "word",
+  "key": "coal-heavers",
+  "forms": [
+   "coal heavers"
+  ],
+  "what": "Men who shovel coal; they make the best shots at the target (72, 103).",
+  "leaves": [
+   72,
+   103
+  ]
+ },
+ {
+  "type": "word",
+  "key": "jack",
+  "forms": [
+   "poor Jack",
+   "Jack"
+  ],
+  "what": "Sailors' name for the common seaman, as in 'poor Jack will have to bridle his tongue' (105, 107).",
+  "leaves": [
+   105,
+   107
+  ]
+ },
+ {
+  "type": "word",
+  "key": "shoulder-straps",
+  "forms": [
+   "shoulder straps"
+  ],
+  "what": "Slang for officers kept waiting by the Spanish ladies (92).",
+  "leaves": [
+   92
+  ]
+ },
+ {
+  "type": "word",
+  "key": "old-fogies",
+  "forms": [
+   "old fogies"
+  ],
+  "what": "Slang for old-fashioned officers aboard the Lancaster (81).",
+  "leaves": [
+   81
+  ]
+ },
+ {
+  "type": "word",
+  "key": "plebians",
+  "forms": [
+   "plebians"
+  ],
+  "what": "The writer's word for the junior officers outside the saloon (92).",
+  "leaves": [
+   92
+  ]
+ },
+ {
+  "type": "word",
+  "key": "golliot",
+  "forms": [
+   "golliot"
+  ],
+  "what": "'like an old Dutch golliot of Rip Van Winkle's time' (74), a galliot.",
+  "leaves": [
+   74
+  ]
+ },
+ {
+  "type": "word",
+  "key": "mill",
+  "forms": [
+   "\"mill\""
+  ],
+  "what": "Slang for a prize fight: 'The brutal \"mill\" between Heenan and Sayers' (98).",
+  "leaves": [
+   98
+  ]
+ },
+ {
+  "type": "word",
+  "key": "starch-up",
+  "forms": [
+   "starch up"
+  ],
+  "what": "Slang for a smartening up before inspection (91).",
+  "leaves": [
+   91
+  ]
+ },
+ {
+  "type": "word",
+  "key": "white-feather",
+  "forms": [
+   "white feather"
+  ],
+  "what": "'showed the white feather', of the seasick consul (104).",
+  "leaves": [
+   104
+  ]
+ },
+ {
+  "type": "word",
+  "key": "great-unwashed",
+  "forms": [
+   "great unwashed"
+  ],
+  "what": "Phrase for the lower classes in Peru (101).",
+  "leaves": [
+   101
+  ]
+ },
+ {
+  "type": "word",
+  "key": "clerk-of-the-weather",
+  "forms": [
+   "clerk of"
+  ],
+  "what": "'The clerk of the weather most courteously raised the vail' (74).",
+  "leaves": [
+   74
+  ]
+ },
+ {
+  "type": "word",
+  "key": "botany-bay",
+  "forms": [
+   "Botany Bay"
+  ],
+  "what": "Penal-colony allusion for the Mexican coast ports: 'do pennance at some Botany Bay port' (99).",
+  "leaves": [
+   99
+  ]
+ },
+ {
+  "type": "word",
+  "key": "callaboose",
+  "forms": [
+   "Callaboose"
+  ],
+  "what": "Slang for jail; three drunk men confined in it by Peruvian officers (95).",
+  "leaves": [
+   95
+  ]
+ },
+ {
+  "type": "word",
+  "key": "senoritas",
+  "forms": [
+   "senoritas",
+   "senoritas"
+  ],
+  "what": "Spanish for young ladies; the Lima and Callao women (92, 99, 102). Also 'seens' (99).",
+  "leaves": [
+   92,
+   99,
+   102
+  ]
+ },
+ {
+  "type": "word",
+  "key": "seens",
+  "forms": [
+   "seens"
+  ],
+  "what": "Written 'senoritas and seens of Lima' (99); probably scenes, as read.",
+  "leaves": [
+   99
+  ]
+ },
+ {
+  "type": "word",
+  "key": "cholos",
+  "forms": [
+   "Cholers"
+  ],
+  "what": "Peruvian term (cholos) for the mixed-race privates of the army, written Cholers (101).",
+  "leaves": [
+   101
+  ]
+ },
+ {
+  "type": "word",
+  "key": "matador",
+  "forms": [
+   "Matadors",
+   "Matador"
+  ],
+  "what": "Spanish: the bull-killer; the first matador was hissed, then regained favour (86-88).",
+  "leaves": [
+   85,
+   86,
+   87,
+   88
+  ]
+ },
+ {
+  "type": "word",
+  "key": "curassiers",
+  "forms": [
+   "curaissers"
+  ],
+  "what": "French cuirassiers, a regiment seated in the circle at the bullfight (86).",
+  "leaves": [
+   86
+  ]
+ },
+ {
+  "type": "word",
+  "key": "plaza-de-acho",
+  "forms": [
+   "Plaza de Acho"
+  ],
+  "what": "Bullring of Lima, glossed 'or being interpreted means the place of the bull' (84).",
+  "leaves": [
+   84
+  ]
+ },
+ {
+  "type": "word",
+  "key": "bravo",
+  "forms": [
+   "_bravo_"
+  ],
+  "what": "Cry of the ladies at the bullfight (90).",
+  "leaves": [
+   90
+  ]
+ },
+ {
+  "type": "word",
+  "key": "en-route",
+  "forms": [
+   "en route"
+  ],
+  "what": "French, 'en route for the renowned city of churches' (82).",
+  "leaves": [
+   82
+  ]
+ },
+ {
+  "type": "word",
+  "key": "adieu",
+  "forms": [
+   "adieu",
+   "adieus"
+  ],
+  "what": "French, farewell: 'make our adieus to the fair senoritas' (99), 'bade adieu' (102).",
+  "leaves": [
+   99,
+   102
+  ]
+ },
+ {
+  "type": "word",
+  "key": "souvenir",
+  "forms": [
+   "souvenir"
+  ],
+  "what": "French, 'as a souvenir of this beautiful city' (102).",
+  "leaves": [
+   102
+  ]
+ },
+ {
+  "type": "word",
+  "key": "vespers",
+  "forms": [
+   "Vespers"
+  ],
+  "what": "The church service the party witnessed in Lima (84).",
+  "leaves": [
+   84
+  ]
+ },
+ {
+  "type": "word",
+  "key": "mass",
+  "forms": [
+   "mass"
+  ],
+  "what": "A choir singing mass in the Lima church (84).",
+  "leaves": [
+   84
+  ]
+ },
+ {
+  "type": "word",
+  "key": "reals",
+  "forms": [
+   "reals"
+  ],
+  "what": "Spanish coin: the entrance fee paid at the bullring, number read 'greatio' (84).",
+  "leaves": [
+   84
+  ]
+ },
+ {
+  "type": "word",
+  "key": "turned-in",
+  "forms": [
+   "_turned in_"
+  ],
+  "what": "Underlined phrase 'turned in', went to bed (90).",
+  "leaves": [
+   90
+  ]
+ },
+ {
+  "type": "word",
+  "key": "humbug",
+  "forms": [
+   "humbug",
+   "humbugged"
+  ],
+  "what": "Used for ceremony and for fooling the bull (87, 103).",
+  "leaves": [
+   87,
+   103
+  ]
+ },
+ {
+  "type": "word",
+  "key": "darkey",
+  "forms": [
+   "darkey"
+  ],
+  "what": "Writer's word for the Black bullfighter 'gumbo' (87).",
+  "leaves": [
+   87
+  ]
+ },
+ {
+  "type": "word",
+  "key": "ye-commodore",
+  "forms": [
+   "ye Commodore"
+  ],
+  "what": "Archaic 'ye Commodore' (81).",
+  "leaves": [
+   81
+  ]
+ },
+ {
+  "type": "place",
+  "key": "callao",
+  "forms": [
+   "Callao"
+  ],
+  "what": "Port of Lima, where the ship anchors 28 Aug and remains to 8 Oct (74-103); old Callao in ruins, destroyed anniversary (80, 93); town visited (79); dance houses (95).",
+  "leaves": [
+   72,
+   80,
+   93,
+   95
+  ]
+ },
+ {
+  "type": "place",
+  "key": "san-lorenzo",
+  "forms": [
+   "San Lorenzo"
+  ],
+  "what": "Island off Callao; the ship steers for its north point (74); lighthouse (75); a Peruvian frigate laid off it (75).",
+  "leaves": [
+   74,
+   75
+  ]
+ },
+ {
+  "type": "place",
+  "key": "lima",
+  "forms": [
+   "Lima"
+  ],
+  "what": "Capital; reached by railroad from Callao (75, 82, 83); cathedral, Pizarro's remains, statue of Bolivar (90, 91); feast of St Mercades (96); farewell calls (102).",
+  "leaves": [
+   75,
+   77,
+   82,
+   83,
+   90,
+   91,
+   95,
+   96,
+   99,
+   100,
+   102
+  ]
+ },
+ {
+  "type": "place",
+  "key": "payta",
+  "forms": [
+   "Payta",
+   "Paita"
+  ],
+  "what": "Port where the Lancaster first heard of the Narragansett's arrival (81); American schooner bound there (105). Written Payta, Paita.",
+  "leaves": [
+   81,
+   105
+  ]
+ },
+ {
+  "type": "place",
+  "key": "valparaiso",
+  "forms": [
+   "Valparaiso"
+  ],
+  "what": "Chilean port, source of the crew's liberty and fresh provisions (73); the Mutinee came from it (97, 99).",
+  "leaves": [
+   73,
+   82,
+   97,
+   99
+  ]
+ },
+ {
+  "type": "place",
+  "key": "panama",
+  "forms": [
+   "Panama",
+   "Pannama"
+  ],
+  "what": "Port where mails are held (76, 98); Lancaster and Mutinee sail for it (99); the ship expects to go there after Guayaquil (99, 103).",
+  "leaves": [
+   76,
+   78,
+   98,
+   99,
+   100,
+   101
+  ]
+ },
+ {
+  "type": "place",
+  "key": "chincha-islands",
+  "forms": [
+   "Chincha Islands"
+  ],
+  "what": "Wyoming's run of 110 miles from there in 9 hours (76).",
+  "leaves": [
+   76
+  ]
+ },
+ {
+  "type": "place",
+  "key": "philadelphia",
+  "forms": [
+   "Philada"
+  ],
+  "what": "Philadelphia (written Philad[elphi]a), where the writer met Mr Dukehart at the examination (76).",
+  "leaves": [
+   76
+  ]
+ },
+ {
+  "type": "place",
+  "key": "cape-horn",
+  "forms": [
+   "the Horn"
+  ],
+  "what": "Passage 'off the Horn' remembered as a time of bad feeling (73).",
+  "leaves": [
+   73
+  ]
+ },
+ {
+  "type": "place",
+  "key": "cape-cod",
+  "forms": [
+   "Cape Cod"
+  ],
+  "what": "The Lima railroad recalls the whortle-berry train of the Cape Cod Railroad (82).",
+  "leaves": [
+   82
+  ]
+ },
+ {
+  "type": "place",
+  "key": "guayaquil",
+  "forms": [
+   "Guayaquil"
+  ],
+  "what": "Destination of the ship, with its river passage at night (99, 103, 106, 107).",
+  "leaves": [
+   99,
+   103
+  ]
+ },
+ {
+  "type": "place",
+  "key": "puna",
+  "forms": [
+   "Puna"
+  ],
+  "what": "Island off which the ship anchored to take a pilot (106).",
+  "leaves": [
+   106
+  ]
+ },
+ {
+  "type": "place",
+  "key": "santa-clara",
+  "forms": [
+   "Santa Clara"
+  ],
+  "what": "Large barren rock passed close (106).",
+  "leaves": [
+   106
+  ]
+ },
+ {
+  "type": "place",
+  "key": "dismal-swamp",
+  "forms": [
+   "Dismal Swamp"
+  ],
+  "what": "Compared with the river forest, 'as impenatrable' (107).",
+  "leaves": [
+   107
+  ]
+ },
+ {
+  "type": "place",
+  "key": "peru",
+  "forms": [
+   "Peru",
+   "Peruvian",
+   "Peruvians"
+  ],
+  "what": "Country of Callao and Lima; its navy and army criticised (75, 84, 100, 101).",
+  "leaves": [
+   75,
+   81,
+   84,
+   86,
+   94,
+   95,
+   100
+  ]
+ },
+ {
+  "type": "place",
+  "key": "mexican-coast",
+  "forms": [
+   "Mexican Coast"
+  ],
+  "what": "Where the ship expects to do penance at a 'Botany Bay port' (99).",
+  "leaves": [
+   99
+  ]
+ },
+ {
+  "type": "place",
+  "key": "plaza-lima",
+  "forms": [
+   "Grand Plaza"
+  ],
+  "what": "Square in front of the cathedral at Lima where the procession marched (96).",
+  "leaves": [
+   96
+  ]
+ },
+ {
+  "type": "place",
+  "key": "church-san-francisco",
+  "forms": [
+   "San Francisco"
+  ],
+  "what": "Church in Lima, before which stands the Bolivar statue (91); also the American schooner's port (105).",
+  "leaves": [
+   91,
+   105
+  ]
+ },
+ {
+  "type": "place",
+  "key": "canadas",
+  "forms": [
+   "Canadas"
+  ],
+  "what": "Where Mr Harris had spent time (94).",
+  "leaves": [
+   94
+  ]
+ },
+ {
+  "type": "place",
+  "key": "us",
+  "forms": [
+   "U States"
+  ],
+  "what": "The United States, where Mr Harris had spent time (94).",
+  "leaves": [
+   94
+  ]
+ },
+ {
+  "type": "people",
+  "key": "yankees",
+  "forms": [
+   "Yankes",
+   "Yankees"
+  ],
+  "what": "Americans: 'the barbarous Yankes' (98), 'us Yankees' (83), 'equal number of Yankes' (97).",
+  "leaves": [
+   83,
+   97,
+   98
+  ]
+ },
+ {
+  "type": "people",
+  "key": "peruvians",
+  "forms": [
+   "Peruvians",
+   "Peruvian"
+  ],
+  "what": "People of Peru: at the ticket box (84); out of powder (100).",
+  "leaves": [
+   75,
+   81,
+   84,
+   94,
+   95,
+   100
+  ]
+ },
+ {
+  "type": "people",
+  "key": "french",
+  "forms": [
+   "French"
+  ],
+  "what": "The French squadron and boats at Callao (92, 95, 100, 101).",
+  "leaves": [
+   92,
+   95,
+   99,
+   100,
+   101
+  ]
+ },
+ {
+  "type": "people",
+  "key": "english",
+  "forms": [
+   "English",
+   "Englishman"
+  ],
+  "what": "English steamers and sloop of war at Callao (97, 101, 102).",
+  "leaves": [
+   75,
+   78,
+   82,
+   94,
+   97,
+   101,
+   102
+  ]
+ },
+ {
+  "type": "people",
+  "key": "spanish",
+  "forms": [
+   "Spanish"
+  ],
+  "what": "Spanish ladies visit the ship (92); Spanish race delights in bullfights (89); Spanish consul (103).",
+  "leaves": [
+   79,
+   89,
+   92,
+   100,
+   103
+  ]
+ },
+ {
+  "type": "people",
+  "key": "castilian",
+  "forms": [
+   "Castilian"
+  ],
+  "what": "Spanish blood: the President is not a pure blooded Castilian (100).",
+  "leaves": [
+   100
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "guano",
+  "forms": [
+   "guano"
+  ],
+  "what": "Cargo of the many ships at Callao (75); 800 tons in the Mary Hill (102).",
+  "leaves": [
+   75,
+   102
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "coal",
+  "forms": [
+   "black diamonds",
+   "coal"
+  ],
+  "what": "Coal fuel: 'black diamond breeze' (105), 'black diamonds' (106).",
+  "leaves": [
+   72,
+   103,
+   106
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "rosewood",
+  "forms": [
+   "rosewood"
+  ],
+  "what": "Used in the panel work of the Bogota's cabin (78).",
+  "leaves": [
+   78
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "bird-eye-maple",
+  "forms": [
+   "maple"
+  ],
+  "what": "Panel work of the Bogota (78).",
+  "leaves": [
+   78
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "oranges",
+  "forms": [
+   "orange"
+  ],
+  "what": "Orange trees in the Lima walled gardens (83).",
+  "leaves": [
+   83
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "bananas",
+  "forms": [
+   "bannah"
+  ],
+  "what": "Read 'bannah[?]'; bananas in the Lima gardens (83).",
+  "leaves": [
+   83
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "velvet",
+  "forms": [
+   "velvet"
+  ],
+  "what": "Red velvet in the President's box (85); belt of velvet on the bull (89).",
+  "leaves": [
+   85,
+   89
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "adobe-brick",
+  "forms": [
+   "adobe brick"
+  ],
+  "what": "Walls along the Lima railroad (82).",
+  "leaves": [
+   82
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "powder",
+  "forms": [
+   "powder"
+  ],
+  "what": "Peruvian frigate allowed none (100); Peruvian ships out of powder (100).",
+  "leaves": [
+   100
+  ]
+ },
+ {
+  "type": "goods",
+  "key": "cigars",
+  "forms": [
+   "cigar shops"
+  ],
+  "what": "Open on Sunday in Lima (83).",
+  "leaves": [
+   83
+  ]
+ }
+]

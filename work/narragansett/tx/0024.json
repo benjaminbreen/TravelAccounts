@@ -1,0 +1,20 @@
+{
+  "leaf": 24,
+  "kind": "journal",
+  "running_head": "Atlantic Ocean",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "May. Wednes[day] 16th",
+      "date_iso": "1860-05-16",
+      "place_ms": "",
+      "text": "May. Wednes[day] 16th, very light winds and calms\nall night and all day, with the same\nold swell from the S. which would seem to\nindicate very heavy weather at the Southward,\nThis afternoon about 5 P.M. spoke ship\nCromwell of Boston, 46 days from Boston bound\nto Calcutta, She was very deep. supposed to\nhave a cargo of ice. Among the passengers were\ntwo or three ladies, the only ones we have seen\nsince we left Norfolk. Our officers in their\neagerness to catch a glimpse of them crowded\nthe poop in all sorts of dress, regardless of the\nimproper appearance to a stranger ship. and\nthe Capt[ain] gave them an invitation to go down,\nand dress in uniform. All of the glasses and\nlorgnetts were brought into requisition, to obtain\na nearer glimpse of the fair sex. and they recipro-\ncated the act in good earnest, for they stared as\nhard and as constantly as their eyes would permit;\nWhether they were interested in our ship as a\nman of war, or whether it was a deeper interest\nin the officers, has not yet been ascertained;\nbut if they have ever seen a well disciplined ship\nand one kept in good order, this craft would not\nexcite their admiration to an unlimited extent.\nShe kept within a short distance untill dark,\nwhen she kept off a point and we soon\nlost sight of her. Several sail were seend\nduring the day, but very distant.\nLat 11° 22' S\nLong 33° 14 W.",
+      "lat_ms": "Lat 11° 22' S",
+      "lon_ms": "Long 33° 14 W.",
+      "lat": -11.37,
+      "lon": -33.23
+    }
+  ],
+  "uncertain": "Page number [19] in the top right corner is a foliation mark and is not included in the text. 'Wednes[day]' is a truncated word; the last letters are unclear. 'Capt[ain]' is written 'Capt'. The year 1860 is inferred from the weekday (16 May 1860 was a Wednesday) and the brief's date range; it is not written on the page. Lat and long converted from degrees and minutes as written.",
+  "summary": "Atlantic Ocean, 16 May, with light winds and calms and a heavy swell from the south. About 5 P.M. the ship spoke the ship Cromwell of Boston, 46 days from Boston for Calcutta, supposed to carry ice. Passengers included two or three ladies, and the Narragansett's officers crowded the poop to look at them. Latitude 11 22 S, longitude 33 14 W."
+}

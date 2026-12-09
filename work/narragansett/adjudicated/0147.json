@@ -1,0 +1,63 @@
+[
+ {
+  "first": "Feb",
+  "second": "",
+  "correct": "Feb.",
+  "verdict": "equivalent",
+  "note": "first reader repeats the margin date in the text; the second keeps it only in date_ms"
+ },
+ {
+  "first": "fireeaters",
+  "second": "fireaters",
+  "correct": "fireaters",
+  "verdict": "second"
+ },
+ {
+  "first": "possesion",
+  "second": "posession",
+  "correct": "posession",
+  "verdict": "second"
+ },
+ {
+  "first": "government have",
+  "second": "goverment hase",
+  "correct": "goverment hase",
+  "verdict": "second",
+  "note": "'hase' written with a long s, as read"
+ },
+ {
+  "first": "&",
+  "second": "a",
+  "correct": "a",
+  "verdict": "second",
+  "note": "a with a lead-in stroke, same form as other a's on the page"
+ },
+ {
+  "first": "received",
+  "second": "recieved",
+  "correct": "received",
+  "verdict": "first",
+  "note": "i-dot stands just before the v"
+ },
+ {
+  "first": "& C",
+  "second": "H",
+  "correct": "H",
+  "verdict": "second",
+  "note": "'of F. H.' (Fairhaven); the second letter is the writer's H"
+ },
+ {
+  "first": "permits",
+  "second": "recruits",
+  "correct": "recruits",
+  "verdict": "second",
+  "note": "c written like e: 'reeruits'"
+ },
+ {
+  "first": "B Havens",
+  "second": "F H Cravers",
+  "correct": "F. Havens",
+  "verdict": "neither",
+  "note": "initial is F with a point, same form as the F in 'F. H.' above; then Havens"
+ }
+]

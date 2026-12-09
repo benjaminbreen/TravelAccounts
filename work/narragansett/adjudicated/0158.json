@@ -1,0 +1,73 @@
+[
+ {
+  "first": "munificently",
+  "second": "munificiently",
+  "correct": "munificiently",
+  "verdict": "second"
+ },
+ {
+  "first": "lift",
+  "second": "left",
+  "correct": "lift",
+  "verdict": "first",
+  "note": "writer's spelling"
+ },
+ {
+  "first": "Trouine",
+  "second": "Trouin",
+  "correct": "Trouine",
+  "verdict": "first",
+  "note": "final stroke reads as e; minims hard to count"
+ },
+ {
+  "first": "practicing",
+  "second": "practiceing",
+  "correct": "practiceing",
+  "verdict": "second"
+ },
+ {
+  "first": "received",
+  "second": "recieved",
+  "correct": "recieved",
+  "verdict": "second"
+ },
+ {
+  "first": "received",
+  "second": "recieved",
+  "correct": "recieved",
+  "verdict": "second"
+ },
+ {
+  "first": "government",
+  "second": "goverment",
+  "correct": "goverment",
+  "verdict": "second",
+  "note": "writer's spelling"
+ },
+ {
+  "first": "Lorenzo",
+  "second": "Lorentzo",
+  "correct": "Lorenzo",
+  "verdict": "first",
+  "note": "writer's z has a tall lead stroke, same as in 'sized'"
+ },
+ {
+  "first": "trip",
+  "second": "run",
+  "correct": "run",
+  "verdict": "second"
+ },
+ {
+  "first": "1 PM",
+  "second": "4 P M",
+  "correct": "1 PM",
+  "verdict": "first"
+ },
+ {
+  "first": "healing",
+  "second": "heating",
+  "correct": "heating",
+  "verdict": "second",
+  "note": "unlooped t, not looped l"
+ }
+]

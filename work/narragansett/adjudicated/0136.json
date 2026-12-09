@@ -1,0 +1,41 @@
+[
+ {
+  "first": "",
+  "second": "Fri 11th",
+  "correct": "Jan Fri 11th",
+  "verdict": "equivalent",
+  "note": "margin date: first has it in date_ms, second in the text"
+ },
+ {
+  "first": "",
+  "second": "Sat 12th",
+  "correct": "Sat 12th",
+  "verdict": "equivalent",
+  "note": "margin date: first has it in date_ms, second in the text"
+ },
+ {
+  "first": "Buchanta",
+  "second": "Bachanta",
+  "correct": "Bachanta",
+  "verdict": "second"
+ },
+ {
+  "first": "",
+  "second": "Sund 13th",
+  "correct": "Sund 13th",
+  "verdict": "equivalent",
+  "note": "margin date: first has it in date_ms, second in the text"
+ },
+ {
+  "first": "Buchanta",
+  "second": "Bachanta",
+  "correct": "Bachanta",
+  "verdict": "second"
+ },
+ {
+  "first": "are",
+  "second": "were",
+  "correct": "were",
+  "verdict": "second"
+ }
+]

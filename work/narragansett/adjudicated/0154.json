@@ -1,0 +1,48 @@
+[
+ {
+  "first": "April",
+  "second": "",
+  "correct": "April —",
+  "verdict": "equivalent",
+  "note": "first reader repeats the margin date in the text; the second keeps it only in date_ms"
+ },
+ {
+  "first": "received",
+  "second": "recieved",
+  "correct": "received",
+  "verdict": "first",
+  "note": "i-dot over the letter before v"
+ },
+ {
+  "first": "ondents",
+  "second": "ondants",
+  "correct": "ondants",
+  "verdict": "second"
+ },
+ {
+  "first": "received",
+  "second": "recieved",
+  "correct": "received",
+  "verdict": "first",
+  "note": "i-dot placed late, as often in this hand; the minims read rece-i-ved"
+ },
+ {
+  "first": "indefinite",
+  "second": "indifinite",
+  "correct": "indifinite",
+  "verdict": "second"
+ },
+ {
+  "first": "government",
+  "second": "goverment",
+  "correct": "goverment",
+  "verdict": "second"
+ },
+ {
+  "first": "and",
+  "second": "any",
+  "correct": "any",
+  "verdict": "second",
+  "note": "a-n-y with a y descender"
+ }
+]

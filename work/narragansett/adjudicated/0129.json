@@ -1,0 +1,28 @@
+[
+ {
+  "first": "received",
+  "second": "recieved",
+  "correct": "received",
+  "verdict": "first",
+  "note": "i-dot stands before the v."
+ },
+ {
+  "first": "squandris",
+  "second": "quandries",
+  "correct": "quandries",
+  "verdict": "second"
+ },
+ {
+  "first": "received",
+  "second": "recieved",
+  "correct": "received",
+  "verdict": "first",
+  "note": "i-dot stands before the v."
+ },
+ {
+  "first": "raised",
+  "second": "razeed",
+  "correct": "razeed",
+  "verdict": "second"
+ }
+]

@@ -1,0 +1,45 @@
+{
+ "leaf": 126,
+ "kind": "journal",
+ "running_head": "Pacific Ocean.",
+ "entries": [
+  {
+   "continued": false,
+   "date_ms": "Nov — Wednes 21.",
+   "date_iso": "1860-11-21",
+   "place_ms": "Pacific Ocean.",
+   "margin": "",
+   "text": "Steaming all day. wind light. and\nright ahead. A large number of finbacks have\nbeen playing around the ship; some of them coming\nwithin a stones throw. One or two shools of porpoises\nwere also seen. but they always give us a wide berth\nProbably the screw is an object of distrust.\n    We have been making 8 knots against head wind\nand sea. with 55 to 58 turns.  Lat 8° 16' S Long 79° 55' W",
+   "lat_ms": "Lat 8° 16' S",
+   "lon_ms": "Long 79° 55' W",
+   "lat": -8.27,
+   "lon": -79.92
+  },
+  {
+   "continued": false,
+   "date_ms": "Thurs 22.",
+   "date_iso": "1860-11-22",
+   "place_ms": "Pacific Ocean.",
+   "margin": "",
+   "text": "The old engine shows signs of\ngiving out. after the long run _it_ has made. We\nstopped several times today for some trifling thing\nthat has occurred. If she will only hold together\nuntill tomorrow we shall be securely anchored in\nCallao. as we were only 120 miles distant today\nat 12 midday. We saw a large ship this morning\nsteering to the westward. The weather has been\ncloudy and drizzily something like our N E weather\nat home. There has been a short chop sea. which has\nretarded the speed of the ship very much. sometimes\nmaking only 5 knots.\n                    Lat. 10° 09 S\n                    Long. 78 46 W",
+   "lat_ms": "Lat. 10° 09 S",
+   "lon_ms": "Long. 78 46 W",
+   "lat": -10.15,
+   "lon": -78.77
+  },
+  {
+   "continued": false,
+   "date_ms": "Fri 23",
+   "date_iso": "1860-11-23",
+   "place_ms": "Callao",
+   "margin": "",
+   "text": "We arrived at 1-30\nP. M. and took a good berth near the English\nstore ship. and much nearer the shore than our former\nposition. A number of runners and agents came\naboard. to see their friends and learn the news. They\nreported another attempt on the life of Castillia\nthis morning at 6 oclock. by several officers of high\nrank. accompanied by some soldiers. The guards\nat the palace had been partly bribed and the soldiers\nthat went with them; after obtaining an entrance into\nthe palace they found some difficulty in forcing the door\nof the Presidents private room. and in the noise and\nconfusion he was aroused. and came out in his night",
+   "lat_ms": "",
+   "lon_ms": "",
+   "lat": null,
+   "lon": null
+  }
+ ],
+ "uncertain": "Page break: last entry continues on next leaf (ends 'in his night'). 'shools' as written. 'Castillia' as written. 'Presidents' has a superscript letter after t (probably s), written Presidents^s^ or similar; left as Presidents. Nov 22 longitude has no degree mark.",
+ "summary": "Nov 21-22 at sea steaming to Callao in head winds with finbacks and porpoises; the engine is failing. Nov 23 arrives at Callao at 1-30 P.M.; reports of an attempt on the life of President Castillia."
+}

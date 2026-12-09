@@ -1,0 +1,49 @@
+[
+ {
+  "first": "pleasant",
+  "second": "plasant",
+  "correct": "plasant",
+  "verdict": "second",
+  "note": "writer's spelling"
+ },
+ {
+  "first": "climes and",
+  "second": "clines",
+  "correct": "climes ~~and~~",
+  "verdict": "neither",
+  "note": "'climes' with m; 'and' after it struck out"
+ },
+ {
+  "first": "contemporaries",
+  "second": "cotemporaries",
+  "correct": "cotemporaries",
+  "verdict": "second"
+ },
+ {
+  "first": "Pantagonian",
+  "second": "Pantsgonian",
+  "correct": "Pantsgonian",
+  "verdict": "second",
+  "note": "letter after t has the form of this writer's short s; could be a malformed e"
+ },
+ {
+  "first": "34",
+  "second": "84",
+  "correct": "84",
+  "verdict": "second",
+  "note": "8 written in the &-like form the writer uses elsewhere"
+ },
+ {
+  "first": "proportioned Pray",
+  "second": "proportion Gray",
+  "correct": "proportioned Gray",
+  "verdict": "neither",
+  "note": "'proportioned' cramped at margin; capital G of the name Gray"
+ },
+ {
+  "first": "on",
+  "second": "in",
+  "correct": "in",
+  "verdict": "second"
+ }
+]

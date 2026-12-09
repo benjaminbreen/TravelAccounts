@@ -1,0 +1,16 @@
+[
+  {
+    "first": "Engineers",
+    "second": "Enginiers",
+    "correct": "Enginiers",
+    "verdict": "second",
+    "note": "writer's spelling"
+  },
+  {
+    "first": "Yankees",
+    "second": "Yankees",
+    "correct": "Yankes",
+    "verdict": "neither",
+    "note": "not in compare.json: both readers agreed; manuscript has 'Yankes'"
+  }
+]

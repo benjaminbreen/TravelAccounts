@@ -1,0 +1,42 @@
+{
+  "leaf": 32,
+  "kind": "journal",
+  "running_head": "Atlantic Ocean.",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "Sund[ay] 3d",
+      "date_iso": "1860-06-03",
+      "place_ms": "",
+      "text": "Steaming all day. A steamer\npassed us in the night about a mile distant.\nThe sea is very smooth and not a breath of air.\nA public auction was held Sat[urday] afternoon to\ndispose of the effects of two men who run\naway in Rio. The prias realised on some things\nwas a little stiff for auction prias, but Jack\ntook it for granted that what he bought at\nauction must be cheap. The Condenser has\nbeen working very unsatisfactory, giving a vacuum\nof only 15\" to 20\". There is a leek also, as the\nfresh water feed throws nothing but salt water\nwhich keeps the \"blows\" open continually.\nLat 24° 46' S\nLong 45° 11' W",
+      "lat_ms": "Lat 24° 46' S",
+      "lon_ms": "Long 45° 11' W",
+      "lat": -24.77,
+      "lon": -45.18
+    },
+    {
+      "continued": false,
+      "date_ms": "Mond[ay] 4th",
+      "date_iso": "1860-06-04",
+      "place_ms": "",
+      "text": "Steaming to day although the wind\nhas been fair and fresh; no sail has been\nmade however, as it is so comfortable to jog\nalong without it. The Engines were slowed\ndown this afternoon, so that the ship would\nnot make the land in the night. How\nmuch more sensible it would have been to\nhave carried sail and drove the Engines a\nlittle harder, and got in to night, but\nNaval stupidity is proverbial, and we must\nendure in silence.\nLat 26° 23' S\nLong 47° 09' W",
+      "lat_ms": "Lat 26° 23' S",
+      "lon_ms": "Long 47° 09' W",
+      "lat": -26.38,
+      "lon": -47.15
+    },
+    {
+      "continued": false,
+      "date_ms": "Tues[day] 5th",
+      "date_iso": "1860-06-05",
+      "place_ms": "",
+      "text": "Land ho! this morning right\nahead, and the iron horse was whipped up\nbut we did not arrive at the anchorage\nuntill after 12 A.M. We met a French\nfrigate beating out, and he sent a boat-",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "Page number [27] top right is a foliation mark and is not in the text. 'prias' is copied as written and probably means 'prices'. 'Jack' is copied as written (a general name for a sailor). The last line ends 'sent a boat-' at the foot of the lower image; the word continues on leaf 0033 and is left broken here. The 15\" to 20\" inch marks are copied as written. 'Lat 24° 46' S' and 'Long 45° 11' W' are read as written. Dates are from weekdays (3 to 5 June 1860 were Sunday to Tuesday). Lat and long converted from degrees and minutes as written.",
+  "summary": "Atlantic Ocean, 3 to 5 June. The ship steams in smooth seas. A steamer passes in the night. On 2 June a public auction sold the effects of two men who ran away at Rio. The condenser gives a poor vacuum and there is a leak. On 4 June the engines are slowed so the ship would not make the land at night; the writer says carrying sail would have been more sensible. On 5 June land is sighted ahead in the morning, the ship does not reach the anchorage until after noon, and a French frigate is met. The entry runs on to the next leaf."
+}

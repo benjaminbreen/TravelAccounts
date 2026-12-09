@@ -1,0 +1,20 @@
+{
+  "leaf": 70,
+  "kind": "journal",
+  "running_head": "Valparaiso.",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "Mond 20th",
+      "date_iso": "1860-08-20",
+      "place_ms": "Valparaiso",
+      "text": "a proverbial reputation for indolence and\nlistlessness, but the Chilians are an exception\nto the rule, for they are very enterprising\nin their habits and are quite worthy of\nthe cognomen South American Yankes. An\nimmense deal of flour is raised here\nand of very fine quality. A railroad has\nbeen commenced to Santiago. and has\nprogressed some fifteen miles, but it will\nbe many years before it is completed\nowing to the nature of the country and\nthe bad management of the Enginiers.\nIt is exclusively Scotch and English, and\nan American would no more be tolerated\nabout it than a Feejee. A number of\nfine large bonded warehouses have been\nrecently erected and are a great convenience\nto the merchants and importers. Some\nvery fine views are to be had from the\nhills, both of the harbour and city, and\ndistant Andes covered with snow. We\nare not in the right season to see\nthe city and its amusements, for this\nis the winter season (although it is as\nwarm as the summers at home) and none\nof the pleasure gardens are open. A\nmasquerade ball was given at the theatre\nthe other night, which some of our officers\nattended and had a very good time.\nLiberty was given to the men who\nhad a good time, and came aboard\nin all stages from dead drunk to fully\nsober. Two took French leave, with a\nview of bettering their fortunes and\nmaking themselves more comfortable.",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "The leaf opens with 'a proverbial reputation', which completes 'have a' at the foot of leaf 0069. The folio [65] at top right is not transcribed. 'Chilians' and 'Feejee' are read as written. The paragraph beginning 'Liberty' has no new date and is taken as part of the 20 August entry. The leaf ends with no lat/long. Line breaks are approximate.",
+  "summary": "The entry dated 20 August 1860 continues at Valparaiso. The writer describes the Chileans as enterprising, the flour trade, a railway toward Santiago that is only fifteen miles along, the foreign-run merchant houses and warehouses, and the views of the harbour and the Andes. He mentions a masquerade ball at the theatre. He says liberty was given to men who had been ashore, and that two men deserted to better their fortunes."
+}

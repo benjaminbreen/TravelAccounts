@@ -1,0 +1,57 @@
+{
+ "leaf": 113,
+ "kind": "journal",
+ "running_head": "Pacific Ocean",
+ "entries": [
+  {
+   "continued": false,
+   "date_ms": "Wednes 24.",
+   "date_iso": "1860-10-24",
+   "place_ms": "Pacific Ocean",
+   "margin": "",
+   "text": "Wednes 24. A steady 6 knot breeze all\nday. and a smooth sea. We crossed the Line\nagain. the fifth time during my life. Passed\na schooner this afternoon about three miles distant\nsteering South. Flying fish are very abundant in\nthese latitudes.\nLat. 0° 30' N\nLong. 81° 34' W",
+   "lat_ms": "Lat. 0° 30' N",
+   "lon_ms": "Long. 81° 34' W",
+   "lat": 0.5,
+   "lon": -81.567
+  },
+  {
+   "continued": false,
+   "date_ms": "Thurs 25.",
+   "date_iso": "1860-10-25",
+   "place_ms": "Pacific Ocean",
+   "margin": "",
+   "text": "Thurs 25. One of the most beautiful\ndays we have enjoyed for a long time. it seems\nlike the Atlantic tropics. The same steady breeze\nall day. with nothing to vary the monotony of our\nusual daily life. The tanks were all filled tonight\nto the great delight of the Engineers. The fire was\nthen drawn. and the mainsail set again. At\n12 M we were 470 miles distant from Pannama.\nLat 1° 19' N\nLong 80 47' W",
+   "lat_ms": "Lat 1° 19' N",
+   "lon_ms": "Long 80 47' W",
+   "lat": 1.317,
+   "lon": -80.783
+  },
+  {
+   "continued": false,
+   "date_ms": "Fri 26.",
+   "date_iso": "1860-10-26",
+   "place_ms": "Pacific Ocean",
+   "margin": "",
+   "text": "Fri 26. Passed the English mail steamer\nsteering S. Nothing but quarters to day. to vary\nthe routine. We made 144 miles these 24 hours.\nand are now 330. miles from Pannama.\nLat 3° 16' N\nLong 80° 23' W",
+   "lat_ms": "Lat 3° 16' N",
+   "lon_ms": "Long 80° 23' W",
+   "lat": 3.267,
+   "lon": -80.383
+  },
+  {
+   "continued": false,
+   "date_ms": "Sat 27.",
+   "date_iso": "1860-10-27",
+   "place_ms": "Pacific Ocean",
+   "margin": "",
+   "text": "Sat 27. Only 160 miles distant to day\nat noon. and if fortune continues to favor us.\nwe shall. be in tomorrow. and get our letters\nand the latest news from home. We have had\na choice assortment of weather today. Wind and\nrain squalls. sunshine &c. but we have gone steadily\non our course to the great satisfaction of all the\npeople. on board. This evening. the screw was lowered.\nand the fires started in one boiler. as a precaution\nto any accident.\nLat 6° 02' N\nLong 79° 49' W",
+   "lat_ms": "Lat 6° 02' N",
+   "lon_ms": "Long 79° 49' W",
+   "lat": 6.033,
+   "lon": -79.817
+  }
+ ],
+ "uncertain": "Margin 'Oct -' beside first line. Latitude on 24th: first figure 0 (read 0° 30'). Long 80° 23' on the 26th: minutes could be 25. 'Fri 26' read; 'Thurs 25' initial letter flourish. '&c.' written as '&c'. 'Pannama' as written. Faint pencil number top left not read.",
+ "summary": "At sea off Ecuador and Colombia, 24-27 October (1860), heading north for Panama. Crossed the Line on the 24th (fifth time in the writer's life), passed the English mail steamer on the 26th, 160 miles from Panama on the 27th."
+}

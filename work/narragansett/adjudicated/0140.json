@@ -1,0 +1,22 @@
+[
+ {
+  "first": "rangements",
+  "second": "angements",
+  "correct": "angements",
+  "verdict": "second",
+  "note": "written ar- / angements"
+ },
+ {
+  "first": "disagreeable",
+  "second": "disagreable",
+  "correct": "disagreable",
+  "verdict": "second"
+ },
+ {
+  "first": "",
+  "second": "then",
+  "correct": "then",
+  "verdict": "second",
+  "note": "when then they"
+ }
+]

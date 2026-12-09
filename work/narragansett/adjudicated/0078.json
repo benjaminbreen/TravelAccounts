@@ -1,0 +1,51 @@
+[
+ {
+  "first": "important",
+  "second": "impatant",
+  "correct": "impatant",
+  "verdict": "second",
+  "note": "writer's spelling; no r"
+ },
+ {
+  "first": "Speedonas",
+  "second": "Fredonia s",
+  "correct": "Fredonia's",
+  "verdict": "second",
+  "note": "the storeship Fredonia"
+ },
+ {
+  "first": "enclosed",
+  "second": "inclosed",
+  "correct": "inclosed",
+  "verdict": "second",
+  "note": ""
+ },
+ {
+  "first": "this",
+  "second": "their",
+  "correct": "this",
+  "verdict": "first",
+  "note": "ends in s; the h has a loop that looks like e"
+ },
+ {
+  "first": "groems",
+  "second": "gems",
+  "correct": "gems",
+  "verdict": "second",
+  "note": "reading of the middle letters uncertain"
+ },
+ {
+  "first": "cylinders",
+  "second": "cylinder",
+  "correct": "cylinders",
+  "verdict": "first",
+  "note": "final s at the edge but visible"
+ },
+ {
+  "first": "pressure",
+  "second": "pressur",
+  "correct": "pressure",
+  "verdict": "first",
+  "note": "final e partly at the edge"
+ }
+]

@@ -1,0 +1,29 @@
+[
+ {
+  "first": "11½",
+  "second": "11 1/2",
+  "correct": "11½",
+  "verdict": "equivalent",
+  "note": "fraction written 11 1/2; notation only"
+ },
+ {
+  "first": "wave whose",
+  "second": "war whoop",
+  "correct": "war whoop",
+  "verdict": "second"
+ },
+ {
+  "first": "",
+  "second": "a",
+  "correct": "a",
+  "verdict": "second",
+  "note": "'a a good run', a repeated in the manuscript"
+ },
+ {
+  "first": "Was",
+  "second": "We",
+  "correct": "Was",
+  "verdict": "first",
+  "note": "letters after W partly overwritten; reads Was"
+ }
+]

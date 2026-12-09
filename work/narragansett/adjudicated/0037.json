@@ -1,0 +1,29 @@
+[
+ {
+  "first": "June",
+  "second": "",
+  "correct": "June",
+  "verdict": "equivalent",
+  "note": "Margin month placed in text by first reader."
+ },
+ {
+  "first": "exited",
+  "second": "excited",
+  "correct": "excited",
+  "verdict": "second",
+  "note": "x written like the x of 'exposing', followed by c."
+ },
+ {
+  "first": "Catherina",
+  "second": "Catherine",
+  "correct": "Catherines",
+  "verdict": "neither",
+  "note": "Written 'St Catherines.' with final s."
+ },
+ {
+  "first": "wicket",
+  "second": "wicker",
+  "correct": "wicket",
+  "verdict": "first"
+ }
+]

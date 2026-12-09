@@ -1,0 +1,31 @@
+{
+  "leaf": 65,
+  "kind": "journal",
+  "running_head": "Pacific Ocean.",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "Wednes ~~st~~ 1st",
+      "date_iso": "1860-08-01",
+      "place_ms": "Pacific Ocean",
+      "text": "The wind moderated and\nhauled around to the southward last\nnight, and all sail was made. A very\nheavy swell running from the west made\nthe ship roll heavily. A Spanish bark was\nclose to us this morning, on the port beam\nand keep us company for a time when\nshe sherd[?] off and run acrossed our stern\nabout a mile when she hauled on the same\ncourse as ourselves, keeping in sight. The weather\nis quite warm and pleasant, and seems like\nour old run to Rio.\nLat 36° 28' S\nLong 76° 40' W",
+      "lat_ms": "Lat 36° 28' S",
+      "lon_ms": "Long 76° 40' W",
+      "lat": -36.4667,
+      "lon": -76.6667
+    },
+    {
+      "continued": false,
+      "date_ms": "Thurs 3d[?]",
+      "date_iso": "1860-08-02",
+      "place_ms": "Pacific Ocean",
+      "text": "A light breeze this forenoon, but\nit increased to a moderate gale in the\nafternoon. \"For once in his natural life,\nTimothy _carried sail_. the topgallant sails were\ncarried untill they were of no use, and after\nthey were furled. the topsails were carried with a\nhardihood perfectly astounding in this ship.\nOur friend the Don, and another ship was\nto leeward, and I have a wicked misgiving that\nthis uncommon piece of daring was displayed\nto give the Don and the other neighbor a\nproper idea of the way sail is carried upon\nan American man-of-war, than from any ~~of~~\nself reliance or strength of character of his own.\nÆsop's fable to the letter, often time and place\nmake timid men bold.\nLat 35° 32' S\nLong 74° 38' W",
+      "lat_ms": "Lat 35° 32' S",
+      "lon_ms": "Long 74° 38' W",
+      "lat": -35.5333,
+      "lon": -74.6333
+    }
+  ],
+  "uncertain": "The day word in the second entry is written 'Thurs 3d' but the calendar says Thursday 2 August 1860; I have written it as read, with [?], and the date_iso follows the calendar. The strike-through before 'Wednes 1st' is read as 'st'. 'Timothy' has a quote mark before it and no closing quote. The ~~of~~ after 'any' is a faint strike and may be a mark. 'Æsop's' is read as written. The running head 'Pacific Ocean' is at the top. The folio at top right is faint and not transcribed. Line breaks are approximate.",
+  "summary": "On 1 August 1860 the wind goes southward, a heavy swell runs from the west, and a Spanish bark keeps company with the ship for a while. The weather is warm, like the old run to Rio. On 2 August a gale comes up in the afternoon; the writer says that the captain, Timothy, carried sail to show off to the Don and another ship that was to leeward, and he uses an Aesop fable to explain it. Positions given are 36 deg 28 min S and 35 deg 32 min S."
+}

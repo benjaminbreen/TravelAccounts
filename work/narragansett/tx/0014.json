@@ -1,0 +1,42 @@
+{
+  "leaf": 14,
+  "kind": "journal",
+  "running_head": "Atlantic Ocean",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "Mond[ay] 16th",
+      "date_iso": "1860-04-16",
+      "place_ms": "",
+      "text": "by the old salts as sign that we are\nnear the N E trade winds.\nLat 31° 25' N\nLong 39° 50' W",
+      "lat_ms": "Lat 31° 25' N",
+      "lon_ms": "Long 39° 50' W",
+      "lat": 31.4167,
+      "lon": -39.8333
+    },
+    {
+      "continued": false,
+      "date_ms": "Tues[day] 17th",
+      "date_iso": "1860-04-17",
+      "place_ms": "",
+      "text": "Bunk[?]. bunk bunk - bunk bunk\nbunk, the engine has been going all night\nand all day without stopping; The sea\nhas been very smooth and a light wind right-\nahead and we have made very good time under\nsteam. Our course has been S ½ E making Lat\nas we have got quite far enough to the East.\nPassed very near to a ship this morning. but-\nnot near enough to hail her; saw two or three\nothers but very distant. The coal is disappear-\n-ing rapidly. and if the screw is kept in the\nwater much longer, we shall have to depend\non the rags to carry us along. Par Excellence\nmade the remark today that he should stop\nsteaming tomorrow wind or no wind. to\nwhich the Asst[ant]s Engr[ineer]s say amen.\nLat 29° 06' N\nLong 37° 46' W",
+      "lat_ms": "Lat 29° 06' N",
+      "lon_ms": "Long 37° 46' W",
+      "lat": 29.1,
+      "lon": -37.7667
+    },
+    {
+      "continued": false,
+      "date_ms": "Wednes[day] 18th",
+      "date_iso": "1860-04-18",
+      "place_ms": "",
+      "text": "Triced up the screw this\nmorning although the wind was very light and\nhas been so all day; but we could not steam\nand keep our coal too, so we shall have\nto trust to dame fortune for a fair wind.\nThere has been light catspaws from the N E\nall day moving the ship about 1 or 2 knots\nThe Nautilus abound in great numbers in\nthis part of the ocean. and relieve the monotony\nof the ocean by their little sails as they float-\nby the ship. Our course has been by S ½ E\nand we have made more Lat than before\nLat 26° 34' N Long 36° 50' W",
+      "lat_ms": "Lat 26° 34' N",
+      "lon_ms": "Long 36° 50' W",
+      "lat": 26.5667,
+      "lon": -36.8333
+    }
+  ],
+  "uncertain": "Top of the page has a page number [9] in the corner, not part of the text. The margin date 'Mond 16th' has a scribble over the word 'Mond' that I could not read. The first lines (16th) carry on from leaf 0013 and the date is repeated in the margin; it is marked continued. 'Bunk[?]' at the start of the 17th: the first word is either 'Bunk' or 'Dunk'. 'Triced' is read from the image; not checked against another reading. The 18th has the Lat and Long line at the foot of the page, in one line in the image.",
+  "summary": "At sea in the Atlantic, 16 to 18 April 1860. Steaming continues, and the coal is running low. Par Excellence says he will stop steaming tomorrow, and the Assistant Engineers agree. The ship heads south by east toward the trade winds, sees ships at a distance, and the writer notes the Nautilus floating by. Positions: 31 degrees 25 minutes N, 39 degrees 50 minutes W on 16 April; 29 degrees 06 minutes N, 37 degrees 46 minutes W on 17 April; 26 degrees 34 minutes N, 36 degrees 50 minutes W on 18 April."
+}

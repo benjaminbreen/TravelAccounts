@@ -1,0 +1,37 @@
+[
+ {
+  "first": "season",
+  "second": "reason",
+  "correct": "reason",
+  "verdict": "second",
+  "note": ""
+ },
+ {
+  "first": "commenced",
+  "second": "commened",
+  "correct": "commened",
+  "verdict": "second",
+  "note": ""
+ },
+ {
+  "first": "",
+  "second": "exercise",
+  "correct": "exercise",
+  "verdict": "second",
+  "note": "'exercise' is not struck out"
+ },
+ {
+  "first": "",
+  "second": "the",
+  "correct": "th[e]",
+  "verdict": "second",
+  "note": "written 'th' in the left margin before 'boats', not struck out"
+ },
+ {
+  "first": "&",
+  "second": "",
+  "correct": "~~t~~",
+  "verdict": "neither",
+  "note": "a single letter, apparently t, struck through; not an ampersand"
+ }
+]

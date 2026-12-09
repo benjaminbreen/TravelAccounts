@@ -1,0 +1,29 @@
+[
+ {
+  "first": "March",
+  "second": "",
+  "correct": "March",
+  "verdict": "equivalent",
+  "note": "first reader repeats the margin date in the text; the second keeps it only in date_ms"
+ },
+ {
+  "first": "they",
+  "second": "",
+  "correct": "~~they~~",
+  "verdict": "second",
+  "note": "'they' is struck through at the start of the line"
+ },
+ {
+  "first": "juie",
+  "second": "piece",
+  "correct": "piece",
+  "verdict": "second"
+ },
+ {
+  "first": "piest",
+  "second": "pickest",
+  "correct": "piefest[?]",
+  "verdict": "neither",
+  "note": "enlarged crop: p, dotted i, e (or c), then a letter with loops above and below like the writer's f, then e-s-t; no k"
+ }
+]

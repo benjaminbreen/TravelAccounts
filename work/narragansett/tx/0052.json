@@ -1,0 +1,20 @@
+{
+  "leaf": 52,
+  "kind": "journal",
+  "running_head": "Straits of Magellan,",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "Sund[ay] 15th",
+      "date_iso": "1860-07-15",
+      "place_ms": "Sandy Point\nFamine Reach.",
+      "text": "Sandy Point\nFamine Reach.\nWe arrived at this place about 1 P M and and[?] anchored in the roads ~~about~~ 1 mile from the shore. Our ensign was shown, and the long pennant of the Captains, in order to impress the inhabitants with a proper idea of his rank; these were answered from the shore, by the Chilian flag, and a boat soon after came off with the Govenor to pay his respects and learn the news. As he did not happen into our quarters we did not learne any of the items of city life in Pantigonia, but a young English boy who came off in the boat gave us much information of the place, and other matters connected with. It is nominally a Chilian penal colony, but the standard of morals is very high in that country, or the laws not rigorously enforced, if the number of prisioners here is any indication of its condition, for there is but one prisioner guarded by fifty soldiers. The Govenor rules with unlimited power according to his description, and has some singular ideas of justice and fair dealing, treating the men very harshly, using the cat unsparingly for trifling offences, killed a number of dogs belonging to the men because they run faster than his and caught the deer, keeping back part of their provisions and whiskey and pocketing the proceeds, living on the best the place afforded without any regard for the wants of the colony; and other eccentricities too numerous to mention.",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "Pencil folio [47] at top right, not transcribed. 'Sandy Point' and 'Famine Reach.' are written as the place heading below the date. 'about' is struck through once in the first sentence. 'P M and and anchored' has the word 'and' apparently doubled; marked [?]. 'Pantigonia' is the writer's spelling and is kept. The Governor and the English boy are not named. The text ends at the foot of the leaf; the page is complete for the entry.",
+  "summary": "The ship reaches Sandy Point, Famine Reach, on Sunday 15 July 1860 and anchors a mile from shore. The Chilian Governor comes off in a boat. The writer describes the colony as a Chilian penal colony run by a Governor with unlimited power, who treats the men harshly and keeps back provisions."
+}

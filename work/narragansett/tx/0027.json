@@ -1,0 +1,31 @@
+{
+  "leaf": 27,
+  "kind": "journal",
+  "running_head": "Atlantic Ocean,",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "May— Mond[ay] 21st",
+      "date_iso": "1860-05-21",
+      "place_ms": "",
+      "text": "started up and brandishing their\ncutlasses attacked the imaginary enemy, snapping\ntheir pistols in the mean time, while the pikemen\nmade teriffic thrusts with the long pikes over\ntheir heads, and the marines firing rapidly or\nsnapping their locks in imitation. After this\nsham fight had been carried on to the entire\nsatisfaction of the Capt[ain], they were recalled to\ntheir quarters again, and the alarm of fire\nwas given by striking the ships bell very rapidly.\nThe hose was rapidly coupled and led to the\nplace designated, and the hand force pump\nput in operation, and worked to the satisfaction\nof all concerned; then the order was given to\nrun ~~out~~ the guns and secure, and then piped\nbelow. Two barks an (English and French)\nwere but a short distance from our ship\nduring the performance, and probably witnessd\nthem. The English Capt[ain] was onboard of the\nFrenchman, and remained untill dark when\nhe returned to his own ship. They were both\nsteering the same course as our ship, but as\nthe wind was light and spread more canvass\nthey outsailed us. Our Brazilian friend was\nin sight astern, so we had some satisfaction\nin beating him.\nLat 17° 50' S\nLong 36° 02' W",
+      "lat_ms": "Lat 17° 50' S",
+      "lon_ms": "Long 36° 02' W",
+      "lat": -17.83,
+      "lon": -36.03
+    },
+    {
+      "continued": false,
+      "date_ms": "Tues[day] 22d",
+      "date_iso": "1860-05-22",
+      "place_ms": "",
+      "text": "Nothing of any importance today.\nthe names of the barques we saw yesterday\nwas the [illegible] of London, and French barque\nLat 19° 00' S\nLong 36° 37' W",
+      "lat_ms": "Lat 19° 00' S",
+      "lon_ms": "Long 36° 37' W",
+      "lat": -19.0,
+      "lon": -36.62
+    }
+  ],
+  "uncertain": "Page number not visible in this leaf. The entry opens with a repeated 'Mond 21st' heading, which continues the entry at the foot of leaf 0026 ('the boarders'). 'run ~~out~~' is doubtful: the word 'out' appears scribbled over, possibly struck; the struck form is given. 'teriffic' is read as written. 'was the [illegible] of London': the image shows a gap after 'the' where a name would be, and I could not read it. 'Tues 22d' is read as Tuesday, which fits 22 May 1860. 'Brazilian' here and 'Brazillian' on leaf 0026 are copied as each is written. Lat and long converted from degrees and minutes as written.",
+  "summary": "Atlantic Ocean, 21 and 22 May. On the 21st the crew finish their drill: a mock boarding with pistols and pikes, a mock fire with the hose and hand pump, then the guns are secured. Two barques, one English and one French, were close by during the drill. The English captain went aboard the French barque until dark. Both barques outsailed the Narragansett in light wind, but the Brazilian brig fell astern. On the 22nd nothing of importance; the writer says he saw two barques the day before, one of London (the name is illegible) and a French barque, but gives no names. Positions 17 50 S, 36 02 W (21 May) and 19 00 S, 36 37 W (22 May)."
+}

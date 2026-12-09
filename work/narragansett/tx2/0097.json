@@ -1,0 +1,45 @@
+{
+  "leaf": 97,
+  "kind": "journal",
+  "running_head": "Callao.",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "Sept",
+      "date_iso": null,
+      "place_ms": "Callao.",
+      "margin": "Sept",
+      "text": "artillery cavalry and infantry of\nthe regular army. but they are a sorry\nlooking set at the best. and would\nhardly make an equal number of\nYankes run",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Mond 1st.",
+      "date_iso": "1860-10-01",
+      "place_ms": "Callao.",
+      "margin": "Oct",
+      "text": "All hands at work today\nin the Engineers' department rushing\noff the work on hand to go to sea\non Sat. but it is rather doubtful\nwhether we get away. The mail on\nWednes will probably bring more definite\nnews of the exploring expedition we are\ndetailed to assist. and if the orders\nare strict the Wyoming will probably\nbe ordered to go in our place. The\nmost of the officers wish to leave if\npossible and the Chief Engineer is doing\nhis utmost to get things in readiness.\nThe lead has all been taken off as that is\none of the last engineering hobbys and like\nall new brooms sweeps clean. However if no\none made experiments. the world would\nmake but little progress in science. so we\nmust contribute our mite",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Tues 2d.",
+      "date_iso": "1860-10-02",
+      "place_ms": "Callao.",
+      "margin": "",
+      "text": "A very pleasant day. but the most\nof the Engineers were too busy to enjoy it.\nWe finished setting the steam valves. and are\nnow waiting for some other work that is ashore.\nThe Mutinee English sloop of war arrived\nlast night from Valparaiso. and saluted\nthe different flags in port. She was one of\nour nearest neighbors in 7 but we are anchored\ntoo far out to suit his views. and he has\ngone in some mile or more farther.",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "'Mutinee' read as written (could be Mutine). 'in 7' before 'but' unclear (possibly a figure or 'in ?'). Year inferred from the brief (cruise 1859-61).",
+  "summary": "At Callao; engineers hurry repairs to sail on Saturday, doubt about the exploring expedition and the Wyoming taking their place; on 2 Oct the English sloop of war Mutinee arrives from Valparaiso."
+}

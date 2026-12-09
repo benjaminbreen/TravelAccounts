@@ -1,0 +1,31 @@
+{
+  "leaf": 80,
+  "kind": "journal",
+  "running_head": "Callao.",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "",
+      "date_iso": "1860-09-04",
+      "place_ms": "",
+      "text": "see the ruins of old Callao which are\nfast being filled up and obliterated.\nSome bones of the garrison who perished here when\nthe castle was besieged by Bolivar are\nscattered around and in the arches of the\nruins, whitened and bleached by the long\nexposure to the weather. The bigoted and\nnarrow religious prejudices of the people\nprevent any one from digging amon the\nruins for the treasure which lies buried\nbeneath, and there it will remain untill\nsome radical change is made in the country.\nSome papers of late dates interested\nme at Crosby & Co's who were very kind\nand obliging in their civilities.\nA very exciting scene was witnessed\nby the ship's company this morning. a large\nwhale was attacked by two large thrashers\nwhich fastened themselves to his body. and\nwhen he came to the surface of the water\nthey lashed his body with the most terrific\nblows. They finally all disappeared, leaving\nus in doubt as to the result of the struggl[e][clipped]\nThe thrashers are generally victorious, and\nkill the whale, eating only his tongue,\nand leaving his huge carcass to drift about\nthe ocean a prey to the numerous birds of\nprey, or perhaps some fortunate whaler may\npick it up, and make a bo[?] prize.",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Wednes 5th",
+      "date_iso": "1860-09-05",
+      "place_ms": "",
+      "text": "The Lancaster arrived this\nmorning to the great satisfaction of\nall hands, but to the general disappointmen[t][clipped]\nof all hands, brought no letter bag, but\nconsidering the facts in their proper light-",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "Running head 'Callao.'; the pencil page number [75] at top right is not transcribed. The top entry has no date and carries on from the Tues 4th entry on leaf 0079 ('point to'), so it is marked continued. 'bo[?] prize' is doubtful. 'amon' and 'untill' are copied as written. 'Crosby & Co's' is copied as written; the ampersand is kept. 'struggl[e]' and 'disappointmen[t]' are clipped at the right edge. The Wednes 5th entry ends at the foot of the page with 'light-' and continues on the next leaf (0081). 5 September 1860 was a Wednesday, so date_iso agrees with the weekday.",
+  "summary": "Callao, 4 to 5 September 1860. On the ruins of old Callao, the bones of the garrison who died when Bolivar besieged the castle lie scattered, and treasure is thought to remain buried beneath. Papers of late dates are had at Crosby & Co's. A whale is attacked by two thrashers in sight of the ship. The Lancaster arrives on 5 September with no letter bag."
+}

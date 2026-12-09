@@ -1,0 +1,8767 @@
+[
+ {
+  "leaf": 0,
+  "words": 0,
+  "words2": 0,
+  "differing_words": 0,
+  "substantive_words": 0,
+  "diffs": []
+ },
+ {
+  "leaf": 1,
+  "words": 174,
+  "words2": 175,
+  "differing_words": 2,
+  "substantive_words": 2,
+  "diffs": [
+   {
+    "first": "18",
+    "second": "19",
+    "before": "died at Washington D C",
+    "after": "May 1910 J S On",
+    "minor": false
+   },
+   {
+    "first": "",
+    "second": "H",
+    "before": "C 18 May 1910 J",
+    "after": "S On Oct 14 in",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 2,
+  "words": 38,
+  "words2": 39,
+  "differing_words": 2,
+  "substantive_words": 0,
+  "diffs": [
+   {
+    "first": "ascertained",
+    "second": "ascer tained",
+    "before": "if required could be readily",
+    "after": "Henry B Worth",
+    "minor": true
+   }
+  ]
+ },
+ {
+  "leaf": 3,
+  "words": 0,
+  "words2": 0,
+  "differing_words": 0,
+  "substantive_words": 0,
+  "diffs": []
+ },
+ {
+  "leaf": 4,
+  "words": 0,
+  "words2": 0,
+  "differing_words": 0,
+  "substantive_words": 0,
+  "diffs": []
+ },
+ {
+  "leaf": 5,
+  "words": 0,
+  "words2": 0,
+  "differing_words": 0,
+  "substantive_words": 0,
+  "diffs": []
+ },
+ {
+  "leaf": 6,
+  "words": 219,
+  "words2": 219,
+  "differing_words": 1,
+  "substantive_words": 1,
+  "diffs": [
+   {
+    "first": "Northard",
+    "second": "Northerd",
+    "before": "easy wind light from the",
+    "after": "and a heavy ground swell",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 7,
+  "words": 262,
+  "words2": 264,
+  "differing_words": 9,
+  "substantive_words": 7,
+  "diffs": [
+   {
+    "first": "considering",
+    "second": "consid ing",
+    "before": "low figure for the ship",
+    "after": "the circumstances An opinion has",
+    "minor": false
+   },
+   {
+    "first": "broadside",
+    "second": "broad side",
+    "before": "Afterwards manned one of the",
+    "after": "guns and fired several round",
+    "minor": true
+   },
+   {
+    "first": "36",
+    "second": "30",
+    "before": "40 17 N Long 70",
+    "after": "W Christmas at sea and",
+    "minor": false
+   },
+   {
+    "first": "two",
+    "second": "too",
+    "before": "Christmas at sea and Sunday",
+    "after": "Instead of a good discourse",
+    "minor": false
+   },
+   {
+    "first": "grated",
+    "second": "greeted",
+    "before": "friends our ears have been",
+    "after": "with the perpetual chug chug",
+    "minor": false
+   },
+   {
+    "first": "grating",
+    "second": "greeting",
+    "before": "the engine the rough discordant",
+    "after": "of the coal buckets as",
+    "minor": false
+   },
+   {
+    "first": "our",
+    "second": "over",
+    "before": "as the firemen hauled them",
+    "after": "the floor slaming and banging",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 8,
+  "words": 285,
+  "words2": 286,
+  "differing_words": 6,
+  "substantive_words": 4,
+  "diffs": [
+   {
+    "first": "detestable",
+    "second": "delectable",
+    "before": "fireroom and the",
+    "after": "odors of the bilge and",
+    "minor": false
+   },
+   {
+    "first": "its",
+    "second": "it s",
+    "before": "could pass but life has",
+    "after": "ups and downs and this",
+    "minor": true
+   },
+   {
+    "first": "raisins",
+    "second": "rasins",
+    "before": "pudding and some champagne and",
+    "after": "as a sort of after",
+    "minor": false
+   },
+   {
+    "first": "sails",
+    "second": "sail",
+    "before": "and that with steam and",
+    "after": "combined We have been laying",
+    "minor": false
+   },
+   {
+    "first": "confusion",
+    "second": "conclusion",
+    "before": "Department to come to some",
+    "after": "in regard to the final",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 9,
+  "words": 236,
+  "words2": 239,
+  "differing_words": 8,
+  "substantive_words": 8,
+  "diffs": [
+   {
+    "first": "scarcely",
+    "second": "hardly",
+    "before": "speed attained although very fair",
+    "after": "came up to the expectations",
+    "minor": false
+   },
+   {
+    "first": "port side",
+    "second": "sport said",
+    "before": "gale of wind lost the",
+    "after": "boat which was taken off",
+    "minor": false
+   },
+   {
+    "first": "water",
+    "second": "watches",
+    "before": "aft which made the fireroom",
+    "after": "very close and hot The",
+    "minor": false
+   },
+   {
+    "first": "Northard",
+    "second": "Northerd",
+    "before": "sail wind light from the",
+    "after": "steering E by S Lat",
+    "minor": false
+   },
+   {
+    "first": "",
+    "second": "April 4th",
+    "before": "N Long 61 45 W",
+    "after": "Lat 36 36 N Long",
+    "minor": false
+   },
+   {
+    "first": "",
+    "second": "6th",
+    "before": "N Long 72 49 W",
+    "after": "Lat 34 59 N Long",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 10,
+  "words": 260,
+  "words2": 264,
+  "differing_words": 11,
+  "substantive_words": 9,
+  "diffs": [
+   {
+    "first": "ships",
+    "second": "ship",
+    "before": "with light with some swell",
+    "after": "rolling heavily At 11 30",
+    "minor": false
+   },
+   {
+    "first": "topgallant",
+    "second": "top gallant",
+    "before": "out of topsails and set",
+    "after": "sails which eased the ship",
+    "minor": true
+   },
+   {
+    "first": "done",
+    "second": "some",
+    "before": "showing English Colors passed us",
+    "after": "3 miles to windward steering",
+    "minor": false
+   },
+   {
+    "first": "windward",
+    "second": "windard",
+    "before": "us done 3 miles to",
+    "after": "steering to the Northard starboard",
+    "minor": false
+   },
+   {
+    "first": "Northard",
+    "second": "Northerd",
+    "before": "to windward steering to the",
+    "after": "starboard tacks aboard Saw a",
+    "minor": false
+   },
+   {
+    "first": "",
+    "second": "Sund 8th",
+    "before": "on the engines and boilers",
+    "after": "Lat 33 40 N Lat",
+    "minor": false
+   },
+   {
+    "first": "",
+    "second": "&c",
+    "before": "been running 7 7 5",
+    "after": "Engine making from 48 to",
+    "minor": false
+   },
+   {
+    "first": "Cap",
+    "second": "Capt",
+    "before": "48 to 50 turns The",
+    "after": "has restricted the amount of",
+    "minor": false
+   },
+   {
+    "first": "nincompoops",
+    "second": "rincompoops",
+    "before": "down the steam Fools and",
+    "after": "are not all dead yet",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 11,
+  "words": 279,
+  "words2": 275,
+  "differing_words": 13,
+  "substantive_words": 9,
+  "diffs": [
+   {
+    "first": "Purser s",
+    "second": "Pursers",
+    "before": "the officers invested as the",
+    "after": "prices are always fair if",
+    "minor": true
+   },
+   {
+    "first": "manner",
+    "second": "",
+    "before": "is studied aboard of a",
+    "after": "to a much greater extent",
+    "minor": false
+   },
+   {
+    "first": "on board",
+    "second": "onboard",
+    "before": "only five days coal was",
+    "after": "The screw was aired immediately",
+    "minor": true
+   },
+   {
+    "first": "fogyism",
+    "second": "foggism",
+    "before": "and the staysails The old",
+    "after": "of the quarter deck being",
+    "minor": false
+   },
+   {
+    "first": "then",
+    "second": "them",
+    "before": "deck being fearful of trusting",
+    "after": "out over weights although the",
+    "minor": false
+   },
+   {
+    "first": "weights",
+    "second": "night",
+    "before": "of trusting then out over",
+    "after": "although the weather was very",
+    "minor": false
+   },
+   {
+    "first": "the wind lig",
+    "second": "there was lit",
+    "before": "weather was very fine and",
+    "after": "Lat at 31 34 Long",
+    "minor": false
+   },
+   {
+    "first": "at",
+    "second": "",
+    "before": "and the wind lig Lat",
+    "after": "31 34 Long 5? 45",
+    "minor": false
+   },
+   {
+    "first": "5?",
+    "second": "50",
+    "before": "Lat at 31 34 Long",
+    "after": "45",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 12,
+  "words": 283,
+  "words2": 280,
+  "differing_words": 8,
+  "substantive_words": 6,
+  "diffs": [
+   {
+    "first": "&",
+    "second": "",
+    "before": "S & W steering E",
+    "after": "S E studding sails set",
+    "minor": false
+   },
+   {
+    "first": "sleerage",
+    "second": "steerage",
+    "before": "promulgated an order that the",
+    "after": "should be reported every morning",
+    "minor": false
+   },
+   {
+    "first": "o clock",
+    "second": "oclock",
+    "before": "reported every morning before 10",
+    "after": "ready for inspection by par",
+    "minor": true
+   },
+   {
+    "first": "by",
+    "second": "",
+    "before": "o clock ready for inspection",
+    "after": "par excellence which order was",
+    "minor": false
+   },
+   {
+    "first": "received",
+    "second": "recieved",
+    "before": "par excellence which order was",
+    "after": "with much indignation by the",
+    "minor": false
+   },
+   {
+    "first": "I",
+    "second": "S",
+    "before": "point or two to the",
+    "after": "and our is changed to",
+    "minor": false
+   },
+   {
+    "first": "hammocks",
+    "second": "hamocks",
+    "before": "were called to air their",
+    "after": "and bedding and in truth",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 13,
+  "words": 279,
+  "words2": 278,
+  "differing_words": 8,
+  "substantive_words": 6,
+  "diffs": [
+   {
+    "first": "I",
+    "second": "S",
+    "before": "been very pleasant wind nearly",
+    "after": "steering by the wind on",
+    "minor": false
+   },
+   {
+    "first": "o clock",
+    "second": "oclock",
+    "before": "lowered this morning about 7",
+    "after": "and has been going all",
+    "minor": true
+   },
+   {
+    "first": "kns",
+    "second": "knots",
+    "before": "45 turns 6 to 7",
+    "after": "this evening 60 turns 8",
+    "minor": false
+   },
+   {
+    "first": "kns",
+    "second": "kts",
+    "before": "evening 60 turns 8 5",
+    "after": "The Chief Engin and the",
+    "minor": false
+   },
+   {
+    "first": "Engin",
+    "second": "Engineer",
+    "before": "8 5 kns The Chief",
+    "after": "and the Grand Vizier came",
+    "minor": false
+   },
+   {
+    "first": "nonsensical",
+    "second": "monsensical",
+    "before": "to loggerheads today about some",
+    "after": "regulation which the latter wished",
+    "minor": false
+   },
+   {
+    "first": "I",
+    "second": "F",
+    "before": "latter wished to enforce Mr",
+    "after": "took very firm and decided",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 14,
+  "words": 276,
+  "words2": 277,
+  "differing_words": 4,
+  "substantive_words": 4,
+  "diffs": [
+   {
+    "first": "sails",
+    "second": "salts",
+    "before": "by the old",
+    "after": "as sign that we are",
+    "minor": false
+   },
+   {
+    "first": "sags",
+    "second": "rags",
+    "before": "have to depend on the",
+    "after": "to carry us along Par",
+    "minor": false
+   },
+   {
+    "first": "relieve",
+    "second": "relive",
+    "before": "part of the ocean and",
+    "after": "the monotony of the ocean",
+    "minor": false
+   },
+   {
+    "first": "",
+    "second": "by",
+    "before": "ship Our course has been",
+    "after": "S ½ E and we",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 15,
+  "words": 259,
+  "words2": 261,
+  "differing_words": 10,
+  "substantive_words": 8,
+  "diffs": [
+   {
+    "first": "shocks",
+    "second": "chocks",
+    "before": "Carpenters gang who are making",
+    "after": "for one of the waist",
+    "minor": false
+   },
+   {
+    "first": "today",
+    "second": "to day",
+    "before": "Nothing of any note occurred",
+    "after": "Lat 25 40 N Long",
+    "minor": true
+   },
+   {
+    "first": "I",
+    "second": "S",
+    "before": "Under sail all day wind",
+    "after": "sailing by the wind Saw",
+    "minor": false
+   },
+   {
+    "first": "bargue",
+    "second": "bargree",
+    "before": "by the wind Saw a",
+    "after": "about five miles distant steering",
+    "minor": false
+   },
+   {
+    "first": "steam",
+    "second": "stea",
+    "before": "donkey boilers to see if",
+    "after": "could be kept up under",
+    "minor": false
+   },
+   {
+    "first": "boiler",
+    "second": "boilers",
+    "before": "kept up under with one",
+    "after": "alone started the engines about",
+    "minor": false
+   },
+   {
+    "first": "I",
+    "second": "S",
+    "before": "5 and 6 knots wind",
+    "after": "sea smooth heavy swell from",
+    "minor": false
+   },
+   {
+    "first": "",
+    "second": "&",
+    "before": "swell from N E steering",
+    "after": "S by E Engines not",
+    "minor": false
+   },
+   {
+    "first": "34",
+    "second": "38",
+    "before": "25 31 N Long 35",
+    "after": "W",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 16,
+  "words": 240,
+  "words2": 240,
+  "differing_words": 6,
+  "substantive_words": 6,
+  "diffs": [
+   {
+    "first": "windard",
+    "second": "windward",
+    "before": "Saw a large ship to",
+    "after": "steering N saw another about",
+    "minor": false
+   },
+   {
+    "first": "Rogers",
+    "second": "Sogers",
+    "before": "could not make her out",
+    "after": "and sailors were exercised in",
+    "minor": false
+   },
+   {
+    "first": "1/2",
+    "second": "½",
+    "before": "from the Eastward steering S",
+    "after": "W sea smooth and heavy",
+    "minor": false
+   },
+   {
+    "first": "and",
+    "second": "with",
+    "before": "S 1/2 W sea smooth",
+    "after": "heavy ground swell running from",
+    "minor": false
+   },
+   {
+    "first": "windard",
+    "second": "windward",
+    "before": "us some five miles to",
+    "after": "steering N The usual routine",
+    "minor": false
+   },
+   {
+    "first": "09",
+    "second": "04",
+    "before": "around the ship Lat 22",
+    "after": "N Long 33 33 W",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 17,
+  "words": 229,
+  "words2": 227,
+  "differing_words": 10,
+  "substantive_words": 8,
+  "diffs": [
+   {
+    "first": "gallant",
+    "second": "gallants",
+    "before": "set fore topmast and top",
+    "after": "studding sails Weather very fine",
+    "minor": false
+   },
+   {
+    "first": "Whit",
+    "second": "White",
+    "before": "W All hands mustered in",
+    "after": "pants today for the first",
+    "minor": false
+   },
+   {
+    "first": "day s",
+    "second": "days",
+    "before": "have made a very good",
+    "after": "run Lat 10 29 N",
+    "minor": true
+   },
+   {
+    "first": "quarters",
+    "second": "quaters",
+    "before": "crew were exercised at their",
+    "after": "and one round of shell",
+    "minor": false
+   },
+   {
+    "first": "customers",
+    "second": "custom",
+    "before": "be too safe from such",
+    "after": "The gunner stated that one",
+    "minor": false
+   },
+   {
+    "first": "government",
+    "second": "goverment",
+    "before": "stated that one round cost",
+    "after": "about $ 18 00 just",
+    "minor": false
+   },
+   {
+    "first": "$ 18",
+    "second": "$14",
+    "before": "one round cost government about",
+    "after": "00 just an able seamans",
+    "minor": false
+   },
+   {
+    "first": "seamans",
+    "second": "seaman",
+    "before": "18 00 just an able",
+    "after": "wages a very substantial argument",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 18,
+  "words": 244,
+  "words2": 246,
+  "differing_words": 12,
+  "substantive_words": 10,
+  "diffs": [
+   {
+    "first": "S",
+    "second": "N",
+    "before": "part of this day from",
+    "after": "E steering S S E",
+    "minor": false
+   },
+   {
+    "first": "and",
+    "second": "at",
+    "before": "of the Marines got wrathy",
+    "after": "one of his fellows and",
+    "minor": false
+   },
+   {
+    "first": "of",
+    "second": "",
+    "before": "the eye to the great",
+    "after": "damage of marine number two",
+    "minor": false
+   },
+   {
+    "first": "S",
+    "second": "N",
+    "before": "a light breeze from the",
+    "after": "E all day varying from",
+    "minor": false
+   },
+   {
+    "first": "32",
+    "second": "52",
+    "before": "for other constellations Lat 5",
+    "after": "N Long 26 24 W",
+    "minor": false
+   },
+   {
+    "first": "today",
+    "second": "to day",
+    "before": "A change in the weather",
+    "after": "The Capt got into a",
+    "minor": true
+   },
+   {
+    "first": "ludicrous",
+    "second": "ludricous",
+    "before": "Capt got into a most",
+    "after": "fright this forenoon while the",
+    "minor": false
+   },
+   {
+    "first": "pain",
+    "second": "rain",
+    "before": "had the deck because a",
+    "after": "squall made its appearance to",
+    "minor": false
+   },
+   {
+    "first": "windard",
+    "second": "wind w ard",
+    "before": "squall made its appearance to",
+    "after": "and had all sail but",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 19,
+  "words": 248,
+  "words2": 248,
+  "differing_words": 10,
+  "substantive_words": 8,
+  "diffs": [
+   {
+    "first": "",
+    "second": "Con",
+    "before": "",
+    "after": "hubbub generally The squall amounted",
+    "minor": false
+   },
+   {
+    "first": "McGregor",
+    "second": "Mc Gregor",
+    "before": "from the yard and striking",
+    "after": "who was on the after",
+    "minor": true
+   },
+   {
+    "first": "hold",
+    "second": "",
+    "before": "hatch knocked him into the",
+    "after": "fireroom and bruised him most",
+    "minor": false
+   },
+   {
+    "first": "made",
+    "second": "mad",
+    "before": "the Carpenter and they were",
+    "after": "as comfortable as possible under",
+    "minor": false
+   },
+   {
+    "first": "30",
+    "second": "50",
+    "before": "2 59 N Long 25",
+    "after": "W Steaming all day but",
+    "minor": false
+   },
+   {
+    "first": "5 1/2",
+    "second": "5½",
+    "before": "all day but making only",
+    "after": "or 6 knots weather squally",
+    "minor": false
+   },
+   {
+    "first": "afternoons",
+    "second": "afternoon",
+    "before": "but none were taken This",
+    "after": "the Capt took alarm at",
+    "minor": false
+   },
+   {
+    "first": "agreable",
+    "second": "agreeable",
+    "before": "propeller was aired instanter very",
+    "after": "for the Engineers Lat 0",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 20,
+  "words": 229,
+  "words2": 232,
+  "differing_words": 5,
+  "substantive_words": 3,
+  "diffs": [
+   {
+    "first": "",
+    "second": "{",
+    "before": "Saw several vessels very distant",
+    "after": "Lat 1 14 N Long",
+    "minor": false
+   },
+   {
+    "first": "",
+    "second": "{",
+    "before": "distant Lat 1 14 N",
+    "after": "Long 25 50 W Light",
+    "minor": false
+   },
+   {
+    "first": "considerable",
+    "second": "considerabl e",
+    "before": "53 W Moderate breeze with",
+    "after": "swell steering by the wind",
+    "minor": true
+   },
+   {
+    "first": "1/2",
+    "second": "½",
+    "before": "to go her course S",
+    "after": "W Very fine weather and",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 21,
+  "words": 187,
+  "words2": 186,
+  "differing_words": 4,
+  "substantive_words": 4,
+  "diffs": [
+   {
+    "first": "Barque",
+    "second": "Bargue",
+    "before": "S E Passed an English",
+    "after": "this forenoon Lat 6 56",
+    "minor": false
+   },
+   {
+    "first": "grow",
+    "second": "growl",
+    "before": "Rio Nothing to do but",
+    "after": "and find fault which the",
+    "minor": false
+   },
+   {
+    "first": "vies with",
+    "second": "outdo",
+    "before": "Engineers Mess of this ship",
+    "after": "any other Mess and might",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 22,
+  "words": 255,
+  "words2": 256,
+  "differing_words": 2,
+  "substantive_words": 2,
+  "diffs": [
+   {
+    "first": "received",
+    "second": "recieved",
+    "before": "right ahead small favors thankfully",
+    "after": "for anything is better than",
+    "minor": false
+   },
+   {
+    "first": "",
+    "second": "to",
+    "before": "the hooks were rather difficult",
+    "after": "masticate he was not hooked",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 23,
+  "words": 255,
+  "words2": 254,
+  "differing_words": 6,
+  "substantive_words": 4,
+  "diffs": [
+   {
+    "first": "Jack s",
+    "second": "Jacks",
+    "before": "choice cutlets were appropriated for",
+    "after": "mess and also his jaws",
+    "minor": true
+   },
+   {
+    "first": "lazy",
+    "second": "dainty",
+    "before": "supper which some of the",
+    "after": "young men of the mess",
+    "minor": false
+   },
+   {
+    "first": "the",
+    "second": "this",
+    "before": "the lazy young men of",
+    "after": "mess pretended to consider a",
+    "minor": false
+   },
+   {
+    "first": "fraction",
+    "second": "fractio",
+    "before": "found seventeen tons and a",
+    "after": "Light winds and calm with",
+    "minor": false
+   },
+   {
+    "first": "thereby",
+    "second": "therby",
+    "before": "of Lat was made today",
+    "after": "showing some things can be",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 24,
+  "words": 255,
+  "words2": 252,
+  "differing_words": 6,
+  "substantive_words": 6,
+  "diffs": [
+   {
+    "first": "May Wednes 16th",
+    "second": "",
+    "before": "",
+    "after": "very light winds and calms",
+    "minor": false
+   },
+   {
+    "first": "Cromwell",
+    "second": "Cromell",
+    "before": "5 P M spoke ship",
+    "after": "of Boston 46 days from",
+    "minor": false
+   },
+   {
+    "first": "epile",
+    "second": "excite",
+    "before": "order this craft would not",
+    "after": "their admiration to an unlimited",
+    "minor": false
+   },
+   {
+    "first": "seen",
+    "second": "seend",
+    "before": "of her Several sail were",
+    "after": "during the day but very",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 25,
+  "words": 266,
+  "words2": 266,
+  "differing_words": 4,
+  "substantive_words": 4,
+  "diffs": [
+   {
+    "first": "or",
+    "second": "on",
+    "before": "chance should bring us together",
+    "after": "our station Our courses are",
+    "minor": false
+   },
+   {
+    "first": "hill",
+    "second": "hail",
+    "before": "English brig this morning arthur",
+    "after": "20 days from Rio bound",
+    "minor": false
+   },
+   {
+    "first": "stering",
+    "second": "steering",
+    "before": "N E to N W",
+    "after": "S S W A heavy",
+    "minor": false
+   },
+   {
+    "first": "stering",
+    "second": "steering",
+    "before": "Fine breeze tonight from E",
+    "after": "S W by S studding",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 26,
+  "words": 237,
+  "words2": 239,
+  "differing_words": 4,
+  "substantive_words": 4,
+  "diffs": [
+   {
+    "first": "",
+    "second": "herm",
+    "before": "Exchanged signals with a Brazillian",
+    "after": "brig this afternoon which had",
+    "minor": false
+   },
+   {
+    "first": "till",
+    "second": "but at",
+    "before": "same course as we were",
+    "after": "sunset she was only a",
+    "minor": false
+   },
+   {
+    "first": "barque",
+    "second": "bargue",
+    "before": "only a mile distant A",
+    "after": "was also in sight at",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 27,
+  "words": 233,
+  "words2": 233,
+  "differing_words": 4,
+  "substantive_words": 4,
+  "diffs": [
+   {
+    "first": "terriffic",
+    "second": "teriffic",
+    "before": "time while the pikemen made",
+    "after": "thrusts with the long pikes",
+    "minor": false
+   },
+   {
+    "first": "witnessed",
+    "second": "witnessd",
+    "before": "during the performance and probably",
+    "after": "them The English Capt was",
+    "minor": false
+   },
+   {
+    "first": "barques",
+    "second": "bargues",
+    "before": "today the names of the",
+    "after": "we saw yesterday was the",
+    "minor": false
+   },
+   {
+    "first": "barque",
+    "second": "bargue",
+    "before": "the of London and French",
+    "after": "Lat 19 00 S Long",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 28,
+  "words": 245,
+  "words2": 245,
+  "differing_words": 9,
+  "substantive_words": 3,
+  "diffs": [
+   {
+    "first": "studdingsails",
+    "second": "studding sails",
+    "before": "Fine breeze all day with",
+    "after": "set making five and six",
+    "minor": true
+   },
+   {
+    "first": "37",
+    "second": "39",
+    "before": "Lat 21 59 S Long",
+    "after": "54 W Started fires about",
+    "minor": false
+   },
+   {
+    "first": "o clock",
+    "second": "oclock",
+    "before": "W Started fires about 11",
+    "after": "and the Engines about 1",
+    "minor": true
+   },
+   {
+    "first": "9½",
+    "second": "9 1/2",
+    "before": "70 turns made 9 and",
+    "after": "knots sea smooth Wind very",
+    "minor": false
+   },
+   {
+    "first": "o clock",
+    "second": "oclock",
+    "before": "did not arrive untill 8",
+    "after": "The harbour and city looked",
+    "minor": true
+   }
+  ]
+ },
+ {
+  "leaf": 29,
+  "words": 279,
+  "words2": 279,
+  "differing_words": 7,
+  "substantive_words": 7,
+  "diffs": [
+   {
+    "first": "",
+    "second": "He",
+    "before": "Warsaw Bashaw donned cocked hat",
+    "after": "and went ashore to see",
+    "minor": false
+   },
+   {
+    "first": "the",
+    "second": "this",
+    "before": "so Good morning We sailed",
+    "after": "morning for St Catharines to",
+    "minor": false
+   },
+   {
+    "first": "onboard",
+    "second": "outboard",
+    "before": "only restriction was to remain",
+    "after": "all night or rather no",
+    "minor": false
+   },
+   {
+    "first": "wholesome",
+    "second": "wholsome",
+    "before": "went ashore and had a",
+    "after": "horror of having anything of",
+    "minor": false
+   },
+   {
+    "first": "I ll",
+    "second": "to",
+    "before": "coming aboard the ship but",
+    "after": "show the consistency of his",
+    "minor": false
+   },
+   {
+    "first": "same",
+    "second": "sand",
+    "before": "have got to go after",
+    "after": "There is some very fine",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 30,
+  "words": 305,
+  "words2": 304,
+  "differing_words": 5,
+  "substantive_words": 5,
+  "diffs": [
+   {
+    "first": "would",
+    "second": "woud",
+    "before": "filligree work than good taste",
+    "after": "warrant The Rue de Ovardo",
+    "minor": false
+   },
+   {
+    "first": "Ovardo",
+    "second": "Ovirdo",
+    "before": "would warrant The Rue de",
+    "after": "is the Broadway of the",
+    "minor": false
+   },
+   {
+    "first": "run",
+    "second": "rune",
+    "before": "to allow the water to",
+    "after": "away The other streets are",
+    "minor": false
+   },
+   {
+    "first": "&",
+    "second": "",
+    "before": "a covered passage leading across",
+    "after": "a street to his chapel",
+    "minor": false
+   },
+   {
+    "first": "unmeal",
+    "second": "urinal",
+    "before": "outside is use for a",
+    "after": "by everybody It is worthy",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 31,
+  "words": 270,
+  "words2": 271,
+  "differing_words": 5,
+  "substantive_words": 5,
+  "diffs": [
+   {
+    "first": "",
+    "second": "U",
+    "before": "an agent sent to the",
+    "after": "States to purchase or have",
+    "minor": false
+   },
+   {
+    "first": "run",
+    "second": "reen",
+    "before": "old trap will have to",
+    "after": "to Valparaiso if it holds",
+    "minor": false
+   },
+   {
+    "first": "untill",
+    "second": "untell",
+    "before": "bid good bye to Rio",
+    "after": "I have another to examine",
+    "minor": false
+   },
+   {
+    "first": "examine",
+    "second": "examin",
+    "before": "untill I have another to",
+    "after": "it better and have a",
+    "minor": false
+   },
+   {
+    "first": "pass",
+    "second": "have",
+    "before": "my visit so it will",
+    "after": "to be accepted in lieu",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 32,
+  "words": 244,
+  "words2": 243,
+  "differing_words": 8,
+  "substantive_words": 6,
+  "diffs": [
+   {
+    "first": "ran",
+    "second": "run",
+    "before": "effects of two men who",
+    "after": "away in Rio The prias",
+    "minor": false
+   },
+   {
+    "first": "in",
+    "second": "on",
+    "before": "in Rio The prias realised",
+    "after": "some things was a little",
+    "minor": false
+   },
+   {
+    "first": "prices",
+    "second": "prias",
+    "before": "a little stiff for auction",
+    "after": "but Jack took it for",
+    "minor": false
+   },
+   {
+    "first": "leak",
+    "second": "leek",
+    "before": "to 20 There is a",
+    "after": "also as the fresh water",
+    "minor": false
+   },
+   {
+    "first": "to night",
+    "second": "tonight",
+    "before": "little harder and got in",
+    "after": "but Naval stupidity is proverbial",
+    "minor": true
+   },
+   {
+    "first": "P",
+    "second": "A",
+    "before": "the anchorage untill after 12",
+    "after": "M We met a French",
+    "minor": false
+   },
+   {
+    "first": "boatt",
+    "second": "boat",
+    "before": "out and he sent a",
+    "after": "",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 33,
+  "words": 259,
+  "words2": 260,
+  "differing_words": 5,
+  "substantive_words": 3,
+  "diffs": [
+   {
+    "first": "and",
+    "second": "an",
+    "before": "lighters which is a slow",
+    "after": "tedious job as we lay",
+    "minor": false
+   },
+   {
+    "first": "Catharines",
+    "second": "Catherina",
+    "before": "game The town of St",
+    "after": "is some eight or ten",
+    "minor": false
+   },
+   {
+    "first": "merchantmen",
+    "second": "merchant men",
+    "before": "laying here one or two",
+    "after": "and one whaler of New",
+    "minor": true
+   },
+   {
+    "first": "near",
+    "second": "nearer",
+    "before": "to warp the ship in",
+    "after": "the shore in order to",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 34,
+  "words": 286,
+  "words2": 286,
+  "differing_words": 3,
+  "substantive_words": 3,
+  "diffs": [
+   {
+    "first": "Catheart",
+    "second": "Cathcart",
+    "before": "orders from the ship Mr",
+    "after": "the American Consul and also",
+    "minor": false
+   },
+   {
+    "first": "Government",
+    "second": "Goverment",
+    "before": "also the coal agent for",
+    "after": "was on the beach waiting",
+    "minor": false
+   },
+   {
+    "first": "munificent",
+    "second": "munificient",
+    "before": "receipts which are not very",
+    "after": "Some of my friends and",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 35,
+  "words": 258,
+  "words2": 261,
+  "differing_words": 9,
+  "substantive_words": 4,
+  "diffs": [
+   {
+    "first": "Government",
+    "second": "Goverment",
+    "before": "that belong to",
+    "after": "the aggregate amounting to some",
+    "minor": false
+   },
+   {
+    "first": "generally suppose",
+    "second": "genally suppo",
+    "before": "this country where one would",
+    "after": "labor to be very cheap",
+    "minor": false
+   },
+   {
+    "first": "is",
+    "second": "was",
+    "before": "with a southerly wind which",
+    "after": "directly ahead after we get",
+    "minor": false
+   },
+   {
+    "first": "landsman",
+    "second": "lands man",
+    "before": "is much stronger than a",
+    "after": "would credit without some proof",
+    "minor": true
+   },
+   {
+    "first": "consequence",
+    "second": "con se quence",
+    "before": "reverses occurred to them in",
+    "after": "I have had several rambles",
+    "minor": true
+   }
+  ]
+ },
+ {
+  "leaf": 36,
+  "words": 274,
+  "words2": 273,
+  "differing_words": 3,
+  "substantive_words": 3,
+  "diffs": [
+   {
+    "first": "June",
+    "second": "",
+    "before": "",
+    "after": "the first impression I first",
+    "minor": false
+   },
+   {
+    "first": "Visjier",
+    "second": "Vizzier",
+    "before": "The course of the Grand",
+    "after": "in regard to bum boats",
+    "minor": false
+   },
+   {
+    "first": "Visjier",
+    "second": "Vizzier",
+    "before": "often the case the Grand",
+    "after": "is immediately sent for and",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 37,
+  "words": 274,
+  "words2": 273,
+  "differing_words": 4,
+  "substantive_words": 4,
+  "diffs": [
+   {
+    "first": "June",
+    "second": "",
+    "before": "",
+    "after": "following the instincts of his",
+    "minor": false
+   },
+   {
+    "first": "exited",
+    "second": "excited",
+    "before": "position and the only feeling",
+    "after": "by the view will be",
+    "minor": false
+   },
+   {
+    "first": "Catherina",
+    "second": "Catherine",
+    "before": "sail was made for St",
+    "after": "but the fever was raging",
+    "minor": false
+   },
+   {
+    "first": "wicket",
+    "second": "wicker",
+    "before": "from the beach A decayed",
+    "after": "fence surrounds the graves only",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 38,
+  "words": 262,
+  "words2": 261,
+  "differing_words": 3,
+  "substantive_words": 3,
+  "diffs": [
+   {
+    "first": "great",
+    "second": "",
+    "before": "all are alike to the",
+    "after": "destroyer watch therefore for ye",
+    "minor": false
+   },
+   {
+    "first": "Catherina",
+    "second": "Catherine",
+    "before": "lee of the Island St",
+    "after": "s and banked the fires",
+    "minor": false
+   },
+   {
+    "first": "Cap",
+    "second": "Capt",
+    "before": "of heavy weather outside The",
+    "after": "is very anxious to save",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 39,
+  "words": 227,
+  "words2": 227,
+  "differing_words": 1,
+  "substantive_words": 1,
+  "diffs": [
+   {
+    "first": "northward",
+    "second": "nothward",
+    "before": "which hauled around to the",
+    "after": "when all sail was made",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 40,
+  "words": 202,
+  "words2": 201,
+  "differing_words": 1,
+  "substantive_words": 1,
+  "diffs": [
+   {
+    "first": "the",
+    "second": "",
+    "before": "are in good spirits at",
+    "after": "good luck we have met",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 41,
+  "words": 237,
+  "words2": 237,
+  "differing_words": 1,
+  "substantive_words": 1,
+  "diffs": [
+   {
+    "first": "farner",
+    "second": "farmer",
+    "before": "rolling heavily as the old",
+    "after": "is afraid to carry sail",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 42,
+  "words": 229,
+  "words2": 229,
+  "differing_words": 3,
+  "substantive_words": 3,
+  "diffs": [
+   {
+    "first": "spied",
+    "second": "speed",
+    "before": "much it would retard the",
+    "after": "of the ship under sail",
+    "minor": false
+   },
+   {
+    "first": "At Frenck",
+    "second": "A French",
+    "before": "50 turns 8 6 knots",
+    "after": "barque and another ship passed",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 43,
+  "words": 256,
+  "words2": 257,
+  "differing_words": 5,
+  "substantive_words": 5,
+  "diffs": [
+   {
+    "first": "contend",
+    "second": "content",
+    "before": "gentlemen Yesterday we had to",
+    "after": "with a 2½ knot current",
+    "minor": false
+   },
+   {
+    "first": "2½",
+    "second": "2 1/2",
+    "before": "had to contend with a",
+    "after": "knot current caused by the",
+    "minor": false
+   },
+   {
+    "first": "commission",
+    "second": "ommission",
+    "before": "officer reminded him of his",
+    "after": "and some words of a",
+    "minor": false
+   },
+   {
+    "first": "done",
+    "second": "some",
+    "before": "for by the Capt and",
+    "after": "very fatherly advice and admonition",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 44,
+  "words": 231,
+  "words2": 236,
+  "differing_words": 18,
+  "substantive_words": 16,
+  "diffs": [
+   {
+    "first": "S",
+    "second": "",
+    "before": "the states Lat 36 08",
+    "after": "Long 50 37 W Lat",
+    "minor": false
+   },
+   {
+    "first": "S",
+    "second": "",
+    "before": "37 W Lat 36 38",
+    "after": "Long 50 26 W Lat",
+    "minor": false
+   },
+   {
+    "first": "",
+    "second": "37 29 S Long 51 07 W Lat",
+    "before": "Long 50 26 W Lat",
+    "after": "38 34 S Long 54",
+    "minor": false
+   },
+   {
+    "first": "34",
+    "second": "38",
+    "before": "50 26 W Lat 38",
+    "after": "S Long 54 14 W",
+    "minor": false
+   },
+   {
+    "first": "Albatross",
+    "second": "Albratoss",
+    "before": "seen today and several large",
+    "after": "The water was much discolored",
+    "minor": false
+   },
+   {
+    "first": "today",
+    "second": "to day",
+    "before": "occurred yesterday was amicably settled",
+    "after": "after some diplomacy by the",
+    "minor": true
+   },
+   {
+    "first": "in",
+    "second": "",
+    "before": "diplomacy by the Capt and",
+    "after": "some explanation by each of",
+    "minor": false
+   },
+   {
+    "first": "momentous",
+    "second": "momentuous",
+    "before": "parties and thus ended this",
+    "after": "affair which threatened to assume",
+    "minor": false
+   },
+   {
+    "first": "a",
+    "second": "",
+    "before": "affair which threatened to assume",
+    "after": "more formidable proportions and end",
+    "minor": false
+   },
+   {
+    "first": "these",
+    "second": "thes",
+    "before": "court martial to one of",
+    "after": "parties The Engineer who was",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 45,
+  "words": 217,
+  "words2": 218,
+  "differing_words": 3,
+  "substantive_words": 3,
+  "diffs": [
+   {
+    "first": "me",
+    "second": "one",
+    "before": "may be the result of",
+    "after": "no credit would be gained",
+    "minor": false
+   },
+   {
+    "first": "12½",
+    "second": "12 1/2",
+    "before": "long run From 10 to",
+    "after": "knots was frequent",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 46,
+  "words": 264,
+  "words2": 267,
+  "differing_words": 9,
+  "substantive_words": 7,
+  "diffs": [
+   {
+    "first": "",
+    "second": "tonight",
+    "before": "are not doing so well",
+    "after": "making but 7½ I have",
+    "minor": false
+   },
+   {
+    "first": "7½",
+    "second": "7 1/2",
+    "before": "doing so well making but",
+    "after": "I have no reason to",
+    "minor": false
+   },
+   {
+    "first": "groan",
+    "second": "growl",
+    "before": "I have no reason to",
+    "after": "for this time for two",
+    "minor": false
+   },
+   {
+    "first": "devotee",
+    "second": "devotees",
+    "before": "occupation and rarely rewards its",
+    "after": "unless an effort is made",
+    "minor": false
+   },
+   {
+    "first": "Pantagonia",
+    "second": "Pantigonia",
+    "before": "becalmed off the coast of",
+    "after": "rough sea cold raw weather",
+    "minor": false
+   },
+   {
+    "first": "Cypher",
+    "second": "Cipher",
+    "before": "of the day and invited",
+    "after": "to join them which was",
+    "minor": false
+   },
+   {
+    "first": "50",
+    "second": "5 0",
+    "before": "64 02 W Lat 49",
+    "after": "S Long 65 29 W",
+    "minor": true
+   }
+  ]
+ },
+ {
+  "leaf": 47,
+  "words": 272,
+  "words2": 280,
+  "differing_words": 11,
+  "substantive_words": 11,
+  "diffs": [
+   {
+    "first": "",
+    "second": "Lat 51 16 S Long 63 3 9 W",
+    "before": "S Long 62 51 W",
+    "after": "Five days since I made",
+    "minor": false
+   },
+   {
+    "first": "early",
+    "second": "entry",
+    "before": "days since I made an",
+    "after": "in my journal having made",
+    "minor": false
+   },
+   {
+    "first": "I",
+    "second": "",
+    "before": "unfortunate enough to get caught",
+    "after": "started fires on the night",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 48,
+  "words": 249,
+  "words2": 248,
+  "differing_words": 4,
+  "substantive_words": 4,
+  "diffs": [
+   {
+    "first": "July",
+    "second": "",
+    "before": "",
+    "after": "slowly as the Capt was",
+    "minor": false
+   },
+   {
+    "first": "go",
+    "second": "be",
+    "before": "they were let out to",
+    "after": "turns when the forward link",
+    "minor": false
+   },
+   {
+    "first": "by",
+    "second": "S",
+    "before": "strong from S steering S",
+    "after": "W Engines making about 40",
+    "minor": false
+   },
+   {
+    "first": "abaut",
+    "second": "about",
+    "before": "7 knots and this evening",
+    "after": "8 and 9 The wind",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 49,
+  "words": 258,
+  "words2": 259,
+  "differing_words": 7,
+  "substantive_words": 5,
+  "diffs": [
+   {
+    "first": "by",
+    "second": "S",
+    "before": "morning but hauled to E",
+    "after": "E and increased to a",
+    "minor": false
+   },
+   {
+    "first": "35",
+    "second": "95",
+    "before": "Straits at 12 o clock",
+    "after": "miles and this evening we",
+    "minor": false
+   },
+   {
+    "first": "all",
+    "second": "alled",
+    "before": "the Cape The hatches are",
+    "after": "battened down again and everything",
+    "minor": false
+   },
+   {
+    "first": "Magellass",
+    "second": "Magellan",
+    "before": "W Possession Bay Straits of",
+    "after": "Made land this morning at",
+    "minor": false
+   },
+   {
+    "first": "steaming",
+    "second": "steam",
+    "before": "for the Straits under easy",
+    "after": "The order was passed about",
+    "minor": false
+   },
+   {
+    "first": "cows",
+    "second": "cow s",
+    "before": "of the ship like the",
+    "after": "narrative of world wide notoriety",
+    "minor": true
+   }
+  ]
+ },
+ {
+  "leaf": 50,
+  "words": 265,
+  "words2": 270,
+  "differing_words": 12,
+  "substantive_words": 8,
+  "diffs": [
+   {
+    "first": "its",
+    "second": "it s",
+    "before": "passed Virgin Point in all",
+    "after": "purity and innocence distant 5",
+    "minor": true
+   },
+   {
+    "first": "frigious",
+    "second": "pigions",
+    "before": "A flock of beautiful white",
+    "after": "flew around the ship for",
+    "minor": false
+   },
+   {
+    "first": "black",
+    "second": "bleak",
+    "before": "many places and presented a",
+    "after": "and desolate appearance hardly habitable",
+    "minor": false
+   },
+   {
+    "first": "columns",
+    "second": "colums",
+    "before": "much more by man Two",
+    "after": "of smoke were seen this",
+    "minor": false
+   },
+   {
+    "first": "habitation",
+    "second": "habitations",
+    "before": "showing unmistakeable signs of human",
+    "after": "but the long distance and",
+    "minor": false
+   },
+   {
+    "first": "distance",
+    "second": "dista",
+    "before": "human habitation but the long",
+    "after": "and the intervening hills prevented",
+    "minor": false
+   },
+   {
+    "first": "Sams",
+    "second": "Sam s",
+    "before": "sight of one of Uncle",
+    "after": "Sloops of war This evening",
+    "minor": true
+   },
+   {
+    "first": "",
+    "second": "anchored some three",
+    "before": "of war This evening we",
+    "after": "or four miles",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 51,
+  "words": 239,
+  "words2": 241,
+  "differing_words": 6,
+  "substantive_words": 6,
+  "diffs": [
+   {
+    "first": "11½",
+    "second": "11 1/2",
+    "before": "the log showed 11 and",
+    "after": "knots We set sail in",
+    "minor": false
+   },
+   {
+    "first": "wave whose",
+    "second": "war whoop",
+    "before": "a ludicrous attempt at a",
+    "after": "The strong current against us",
+    "minor": false
+   },
+   {
+    "first": "",
+    "second": "a",
+    "before": "against us prevented our making",
+    "after": "a good run and we",
+    "minor": false
+   },
+   {
+    "first": "Was",
+    "second": "We",
+    "before": "only about miles of distance",
+    "after": "anchored in Gregory Bay this",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 52,
+  "words": 251,
+  "words2": 253,
+  "differing_words": 6,
+  "substantive_words": 4,
+  "diffs": [
+   {
+    "first": "",
+    "second": "about",
+    "before": "We arrived at this place",
+    "after": "1 P M and and",
+    "minor": false
+   },
+   {
+    "first": "learn",
+    "second": "learne",
+    "before": "our quarters we did not",
+    "after": "any of the items of",
+    "minor": false
+   },
+   {
+    "first": "Pantagonia",
+    "second": "Pantigonia",
+    "before": "items of city life in",
+    "after": "but a young English boy",
+    "minor": false
+   },
+   {
+    "first": "prisioners",
+    "second": "prisoners",
+    "before": "enforced if the number of",
+    "after": "here is any indication of",
+    "minor": false
+   },
+   {
+    "first": "indication",
+    "second": "indi cation",
+    "before": "of prisioners here is any",
+    "after": "of its condition for there",
+    "minor": true
+   }
+  ]
+ },
+ {
+  "leaf": 53,
+  "words": 275,
+  "words2": 276,
+  "differing_words": 5,
+  "substantive_words": 3,
+  "diffs": [
+   {
+    "first": "that",
+    "second": "their",
+    "before": "people is about 120 and",
+    "after": "term of service is two",
+    "minor": false
+   },
+   {
+    "first": "government",
+    "second": "goverment",
+    "before": "sent out by the Chilian",
+    "after": "The vessel was expected in",
+    "minor": false
+   },
+   {
+    "first": "Pantegonian",
+    "second": "Pantigonian",
+    "before": "he seemed very grateful for",
+    "after": "literature is hardly up to",
+    "minor": false
+   },
+   {
+    "first": "comfortable",
+    "second": "comf ortable",
+    "before": "good and we lay very",
+    "after": "and have a good nights",
+    "minor": true
+   }
+  ]
+ },
+ {
+  "leaf": 54,
+  "words": 258,
+  "words2": 258,
+  "differing_words": 3,
+  "substantive_words": 3,
+  "diffs": [
+   {
+    "first": "imprisoned",
+    "second": "imprisioned",
+    "before": "to the man who was",
+    "after": "and found him to be",
+    "minor": false
+   },
+   {
+    "first": "until",
+    "second": "untill",
+    "before": "6 this morning and steamed",
+    "after": "about 1 P M when",
+    "minor": false
+   },
+   {
+    "first": "pretence",
+    "second": "pretense",
+    "before": "cold barren bluff with no",
+    "after": "to a harbour and no",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 55,
+  "words": 295,
+  "words2": 295,
+  "differing_words": 7,
+  "substantive_words": 7,
+  "diffs": [
+   {
+    "first": "Pantegonian",
+    "second": "Pantigonian",
+    "before": "was flag officer of the",
+    "after": "navy and his consort a",
+    "minor": false
+   },
+   {
+    "first": "These",
+    "second": "Their",
+    "before": "one who undstood the language",
+    "after": "canoes were very rude in",
+    "minor": false
+   },
+   {
+    "first": "sticks",
+    "second": "stakes",
+    "before": "of skins fastened to small",
+    "after": "for timbers and looked very",
+    "minor": false
+   },
+   {
+    "first": "Lloyds",
+    "second": "Loyds",
+    "before": "a first class premium at",
+    "after": "They had all of their",
+    "minor": false
+   },
+   {
+    "first": "muscles",
+    "second": "musels",
+    "before": "holding their food and some",
+    "after": "and shellfish which they had",
+    "minor": false
+   },
+   {
+    "first": "son",
+    "second": "som",
+    "before": "like a spear head and",
+    "after": "feathers on the other end",
+    "minor": false
+   },
+   {
+    "first": "scantly",
+    "second": "scantily",
+    "before": "nakedness for they were very",
+    "after": "clothed",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 56,
+  "words": 309,
+  "words2": 311,
+  "differing_words": 10,
+  "substantive_words": 8,
+  "diffs": [
+   {
+    "first": "necklace",
+    "second": "neck tie",
+    "before": "it remained like a huge",
+    "after": "Three or four came aboard",
+    "minor": false
+   },
+   {
+    "first": "marines",
+    "second": "marine s",
+    "before": "a old woolen shirt a",
+    "after": "cap and a dilapidated pair",
+    "minor": true
+   },
+   {
+    "first": "dilapidated",
+    "second": "delapidated",
+    "before": "a marines cap and a",
+    "after": "pair of trousers and another",
+    "minor": false
+   },
+   {
+    "first": "sou",
+    "second": "sow",
+    "before": "old dress coat and a",
+    "after": "wester which made a most",
+    "minor": false
+   },
+   {
+    "first": "made",
+    "second": "mad",
+    "before": "and a sou wester which",
+    "after": "a most unique attire and",
+    "minor": false
+   },
+   {
+    "first": "laughed",
+    "second": "laughad",
+    "before": "as well as any and",
+    "after": "and yelled like mad men",
+    "minor": false
+   },
+   {
+    "first": "cover",
+    "second": "covere",
+    "before": "canoes while the lazy men",
+    "after": "themselves with skins and crouch",
+    "minor": false
+   },
+   {
+    "first": "buccaneer",
+    "second": "buccaner",
+    "before": "One old rascal looked like",
+    "after": "of the olden time if",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 57,
+  "words": 270,
+  "words2": 269,
+  "differing_words": 9,
+  "substantive_words": 9,
+  "diffs": [
+   {
+    "first": "pleasant",
+    "second": "plasant",
+    "before": "others We had a very",
+    "after": "time with them and I",
+    "minor": false
+   },
+   {
+    "first": "climes and",
+    "second": "clines",
+    "before": "pursue our voyage to warmer",
+    "after": "where nature has been more",
+    "minor": false
+   },
+   {
+    "first": "contemporaries",
+    "second": "cotemporaries",
+    "before": "way as their more aristocratic",
+    "after": "We have not had the",
+    "minor": false
+   },
+   {
+    "first": "Pantagonian",
+    "second": "Pantsgonian",
+    "before": "the gigantic specimens of the",
+    "after": "race if any exist but",
+    "minor": false
+   },
+   {
+    "first": "34",
+    "second": "84",
+    "before": "particular who was in here",
+    "after": "days describe them as very",
+    "minor": false
+   },
+   {
+    "first": "proportioned Pray",
+    "second": "proportion Gray",
+    "before": "feet in height and well",
+    "after": "one of our men says",
+    "minor": false
+   },
+   {
+    "first": "on",
+    "second": "in",
+    "before": "of our men says these",
+    "after": "the canoes belong to Terra",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 58,
+  "words": 285,
+  "words2": 283,
+  "differing_words": 10,
+  "substantive_words": 8,
+  "diffs": [
+   {
+    "first": "sat",
+    "second": "so",
+    "before": "seen in shore but we",
+    "after": "far out that they did",
+    "minor": false
+   },
+   {
+    "first": "has",
+    "second": "",
+    "before": "to notice us The land",
+    "after": "was very high and in",
+    "minor": false
+   },
+   {
+    "first": "mountains",
+    "second": "montains",
+    "before": "very steep descent Two high",
+    "after": "look down upon us while",
+    "minor": false
+   },
+   {
+    "first": "renowned",
+    "second": "renowened",
+    "before": "loon but he sustained the",
+    "after": "agility of his species and",
+    "minor": false
+   },
+   {
+    "first": "stand",
+    "second": "steamd",
+    "before": "the gallant skipper so we",
+    "after": "up with two again this",
+    "minor": false
+   },
+   {
+    "first": "made a",
+    "second": "madea",
+    "before": "two again this morning and",
+    "after": "very fine run today Passed",
+    "minor": true
+   },
+   {
+    "first": "barque",
+    "second": "bargue",
+    "before": "run today Passed a Chilian",
+    "after": "this forenoon the of Valparaiso",
+    "minor": false
+   },
+   {
+    "first": "Valparaiso",
+    "second": "Valvaraiso",
+    "before": "barque this forenoon the of",
+    "after": "35 days out bound for",
+    "minor": false
+   },
+   {
+    "first": "wind",
+    "second": "winds",
+    "before": "every one She reported southerly",
+    "after": "and very light outside which",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 59,
+  "words": 267,
+  "words2": 268,
+  "differing_words": 6,
+  "substantive_words": 4,
+  "diffs": [
+   {
+    "first": "some",
+    "second": "som",
+    "before": "they had been surveying and",
+    "after": "curiosities and gealogical specimens brought",
+    "minor": false
+   },
+   {
+    "first": "vegetation",
+    "second": "vegitation",
+    "before": "very rocky and but little",
+    "after": "exists a little evergreen and",
+    "minor": false
+   },
+   {
+    "first": "Gamar",
+    "second": "Tamar",
+    "before": "brush comprise the whole Point",
+    "after": "A very stormy windy day",
+    "minor": false
+   },
+   {
+    "first": "spin",
+    "second": "run",
+    "before": "well and made the screw",
+    "after": "right merrily The mountains near",
+    "minor": false
+   },
+   {
+    "first": "mountain",
+    "second": "mount ain",
+    "before": "wind which sweep down the",
+    "after": "We are well protected from",
+    "minor": true
+   }
+  ]
+ },
+ {
+  "leaf": 60,
+  "words": 258,
+  "words2": 256,
+  "differing_words": 8,
+  "substantive_words": 6,
+  "diffs": [
+   {
+    "first": "stormy",
+    "second": "storming",
+    "before": "A miserable rainy",
+    "after": "day with heavy squals of",
+    "minor": false
+   },
+   {
+    "first": "squals",
+    "second": "squalls",
+    "before": "rainy stormy day with heavy",
+    "after": "of wind We have made",
+    "minor": false
+   },
+   {
+    "first": "guese",
+    "second": "geese",
+    "before": "four or five ducks and",
+    "after": "Whether they will be good",
+    "minor": false
+   },
+   {
+    "first": "o clock",
+    "second": "oclock",
+    "before": "again this morning about 7",
+    "after": "wind blowing strong from N",
+    "minor": true
+   },
+   {
+    "first": "Harbour of Mercy",
+    "second": "A wind",
+    "before": "1 P M in Port",
+    "after": "The wind has blown hard",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 61,
+  "words": 281,
+  "words2": 284,
+  "differing_words": 10,
+  "substantive_words": 8,
+  "diffs": [
+   {
+    "first": "propeller",
+    "second": "propellar",
+    "before": "",
+    "after": "or side wheel duck from",
+    "minor": false
+   },
+   {
+    "first": "",
+    "second": "a",
+    "before": "steamer its paddles It presents",
+    "after": "a very singular looking appearance",
+    "minor": false
+   },
+   {
+    "first": "Pharaohs clean",
+    "second": "Pharaoh s lean",
+    "before": "shot but he belonged to",
+    "after": "kine and was reserved to",
+    "minor": false
+   },
+   {
+    "first": "time",
+    "second": "tim",
+    "before": "who had been wrecked some",
+    "after": "previously and had brought what",
+    "minor": false
+   },
+   {
+    "first": "spears",
+    "second": "species",
+    "before": "most extreme degree affording no",
+    "after": "or vegetation of any account",
+    "minor": false
+   },
+   {
+    "first": "obtaind",
+    "second": "obtain d",
+    "before": "boat visited the wreck but",
+    "after": "nothing as she was full",
+    "minor": true
+   },
+   {
+    "first": "southward",
+    "second": "southwest",
+    "before": "The wind hauled to the",
+    "after": "last night to the great",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 62,
+  "words": 268,
+  "words2": 268,
+  "differing_words": 5,
+  "substantive_words": 5,
+  "diffs": [
+   {
+    "first": "Antartic",
+    "second": "Antarctic",
+    "before": "very striking idea of the",
+    "after": "regions Numerous yarns were in",
+    "minor": false
+   },
+   {
+    "first": "this",
+    "second": "his",
+    "before": "morning if he could see",
+    "after": "way out I hope the",
+    "minor": false
+   },
+   {
+    "first": "clock",
+    "second": "clk",
+    "before": "were off by 7 o",
+    "after": "Wind about South and a",
+    "minor": false
+   },
+   {
+    "first": "53",
+    "second": "55",
+    "before": "knots engine making 56 and",
+    "after": "revolutions wind abeam and topsails",
+    "minor": false
+   },
+   {
+    "first": "northard",
+    "second": "northward",
+    "before": "put her off to the",
+    "after": "and make a bee line",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 63,
+  "words": 211,
+  "words2": 211,
+  "differing_words": 2,
+  "substantive_words": 2,
+  "diffs": [
+   {
+    "first": "the",
+    "second": "ther",
+    "before": "make steam enough to keep",
+    "after": "engine going so the Capt",
+    "minor": false
+   },
+   {
+    "first": "26",
+    "second": "20",
+    "before": "about 9 knots Lat 44",
+    "after": "S Long 80 38 W",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 64,
+  "words": 220,
+  "words2": 220,
+  "differing_words": 3,
+  "substantive_words": 3,
+  "diffs": [
+   {
+    "first": "barque",
+    "second": "bargue",
+    "before": "heavy sea Passed a merchant",
+    "after": "at dark steering the same",
+    "minor": false
+   },
+   {
+    "first": "44",
+    "second": "41",
+    "before": "arriving soon in Valparaiso Lat",
+    "after": "48 S Long 80 56",
+    "minor": false
+   },
+   {
+    "first": "this",
+    "second": "the",
+    "before": "notorious northers which prevail on",
+    "after": "coast Reefed topsails and made",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 65,
+  "words": 229,
+  "words2": 228,
+  "differing_words": 6,
+  "substantive_words": 4,
+  "diffs": [
+   {
+    "first": "kept",
+    "second": "keep",
+    "before": "on the port beam and",
+    "after": "us company for a time",
+    "minor": false
+   },
+   {
+    "first": "shed",
+    "second": "shered",
+    "before": "for a time when she",
+    "after": "off and ran across our",
+    "minor": false
+   },
+   {
+    "first": "ran across",
+    "second": "run acrossed",
+    "before": "when she shed off and",
+    "after": "our stern about a mile",
+    "minor": false
+   },
+   {
+    "first": "topgallant sails",
+    "second": "topgallantsails",
+    "before": "life Timothy carried sail the",
+    "after": "were carried untill they were",
+    "minor": true
+   }
+  ]
+ },
+ {
+  "leaf": 66,
+  "words": 269,
+  "words2": 270,
+  "differing_words": 2,
+  "substantive_words": 0,
+  "diffs": [
+   {
+    "first": "disappointment",
+    "second": "disappoint ment",
+    "before": "off again to the great",
+    "after": "of all hands and detriment",
+    "minor": true
+   }
+  ]
+ },
+ {
+  "leaf": 67,
+  "words": 268,
+  "words2": 269,
+  "differing_words": 5,
+  "substantive_words": 5,
+  "diffs": [
+   {
+    "first": "1",
+    "second": "1st",
+    "before": "very little credit to the",
+    "after": "lieut and to crown the",
+    "minor": false
+   },
+   {
+    "first": "",
+    "second": "&c",
+    "before": "their respects to the Capt",
+    "after": "but the ship is not",
+    "minor": false
+   },
+   {
+    "first": "slatten",
+    "second": "slattern",
+    "before": "noticed many things of a",
+    "after": "appearance and left with no",
+    "minor": false
+   },
+   {
+    "first": "Yanke",
+    "second": "Yankee",
+    "before": "very exalted notions of a",
+    "after": "man of war A weeks",
+    "minor": false
+   },
+   {
+    "first": "acc",
+    "second": "occu",
+    "before": "books A large number of",
+    "after": "",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 68,
+  "words": 272,
+  "words2": 273,
+  "differing_words": 4,
+  "substantive_words": 4,
+  "diffs": [
+   {
+    "first": "nasty",
+    "second": "mostly",
+    "before": "are laying here",
+    "after": "merchantmen but no American man",
+    "minor": false
+   },
+   {
+    "first": "lackeyd",
+    "second": "lackeyed",
+    "before": "alone starched up like a",
+    "after": "footman in gold lace and",
+    "minor": false
+   },
+   {
+    "first": "",
+    "second": "for",
+    "before": "deserves my heart felt thanks",
+    "after": "for a bountiful dinner I",
+    "minor": false
+   },
+   {
+    "first": "received",
+    "second": "recieved",
+    "before": "I learn as the Capt",
+    "after": "a note from the American",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 69,
+  "words": 253,
+  "words2": 254,
+  "differing_words": 5,
+  "substantive_words": 5,
+  "diffs": [
+   {
+    "first": "clearing",
+    "second": "learning",
+    "before": "looking over the files and",
+    "after": "the items that have transpired",
+    "minor": false
+   },
+   {
+    "first": "00",
+    "second": "oo",
+    "before": "giving your humble servant $750",
+    "after": "not bad The appearance of",
+    "minor": false
+   },
+   {
+    "first": "this",
+    "second": "V",
+    "before": "not bad The appearance of",
+    "after": "is more like an American",
+    "minor": false
+   },
+   {
+    "first": "the",
+    "second": "that",
+    "before": "seen and far superior to",
+    "after": "Dago city Rio The buildings",
+    "minor": false
+   },
+   {
+    "first": "",
+    "second": "V",
+    "before": "superior to the Dago city",
+    "after": "Rio The buildings are very",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 70,
+  "words": 247,
+  "words2": 247,
+  "differing_words": 1,
+  "substantive_words": 1,
+  "diffs": [
+   {
+    "first": "Engineers",
+    "second": "Enginiers",
+    "before": "the bad management of the",
+    "after": "It is exclusively Scotch and",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 71,
+  "words": 249,
+  "words2": 250,
+  "differing_words": 6,
+  "substantive_words": 6,
+  "diffs": [
+   {
+    "first": "to",
+    "second": "our",
+    "before": "at such prices Hove in",
+    "after": "anchor this morning under the",
+    "minor": false
+   },
+   {
+    "first": "Lieut",
+    "second": "Leuff",
+    "before": "immediate supervision of the 1st",
+    "after": "who made a great display",
+    "minor": false
+   },
+   {
+    "first": "Nary",
+    "second": "Mary",
+    "before": "name given her in Norfolk",
+    "after": "a go given on account",
+    "minor": false
+   },
+   {
+    "first": "",
+    "second": "a",
+    "before": "have been thrown up by",
+    "after": "volcanic action near Juan Fernandez",
+    "minor": false
+   },
+   {
+    "first": "in",
+    "second": "on",
+    "before": "a fine breeze which hauled",
+    "after": "our quarter during the day",
+    "minor": false
+   },
+   {
+    "first": "foggy",
+    "second": "fogy",
+    "before": "been jogging along in old",
+    "after": "style all day Lat 30",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 72,
+  "words": 243,
+  "words2": 243,
+  "differing_words": 3,
+  "substantive_words": 3,
+  "diffs": [
+   {
+    "first": "or",
+    "second": "for",
+    "before": "very nasty job The men",
+    "after": "coal heavers are all ordered",
+    "minor": false
+   },
+   {
+    "first": "matter",
+    "second": "matters",
+    "before": "will have to settle the",
+    "after": "Lat 25 07 S Long",
+    "minor": false
+   },
+   {
+    "first": "Capt",
+    "second": "Cap",
+    "before": "is leaked out that the",
+    "after": "wants to make a good",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 73,
+  "words": 190,
+  "words2": 189,
+  "differing_words": 3,
+  "substantive_words": 3,
+  "diffs": [
+   {
+    "first": "light",
+    "second": "lighty",
+    "before": "The same",
+    "after": "breeze all day sea so",
+    "minor": false
+   },
+   {
+    "first": "both",
+    "second": "",
+    "before": "a general apathy and indifference",
+    "after": "fore and aft to anything",
+    "minor": false
+   },
+   {
+    "first": "do",
+    "second": "to",
+    "before": "which might be most disastrous",
+    "after": "this little floating community especially",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 74,
+  "words": 242,
+  "words2": 242,
+  "differing_words": 10,
+  "substantive_words": 6,
+  "diffs": [
+   {
+    "first": "49",
+    "second": "47",
+    "before": "in the morning Lat 16",
+    "after": "S Long 76 31 W",
+    "minor": false
+   },
+   {
+    "first": "o clock",
+    "second": "oclock",
+    "before": "which was reported about 8",
+    "after": "It was very foggy and",
+    "minor": true
+   },
+   {
+    "first": "veil",
+    "second": "vail",
+    "before": "weather most courteously raised the",
+    "after": "which obscured the land and",
+    "minor": false
+   },
+   {
+    "first": "Capt",
+    "second": "Cap",
+    "before": "obscured the land and the",
+    "after": "inspired with a sudden fit",
+    "minor": false
+   },
+   {
+    "first": "run",
+    "second": "ran",
+    "before": "to the anchorage was soon",
+    "after": "and we anchored outside of",
+    "minor": false
+   },
+   {
+    "first": "inshore",
+    "second": "in shore",
+    "before": "Wyoming was anchored some distance",
+    "after": "and close to the castle",
+    "minor": true
+   },
+   {
+    "first": "proceeding",
+    "second": "proceding",
+    "before": "would be a most commendable",
+    "after": "if this Capt could have",
+    "minor": false
+   },
+   {
+    "first": "Capt",
+    "second": "Cap",
+    "before": "most commendable proceeding if this",
+    "after": "could have some practical lessons",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 75,
+  "words": 250,
+  "words2": 251,
+  "differing_words": 5,
+  "substantive_words": 5,
+  "diffs": [
+   {
+    "first": "Capt",
+    "second": "Cap",
+    "before": "Lieuts and a suggestion from",
+    "after": "Mitchell that he should anchor",
+    "minor": false
+   },
+   {
+    "first": "Capt",
+    "second": "Cap",
+    "before": "the weak brain of our",
+    "after": "and the order was given",
+    "minor": false
+   },
+   {
+    "first": "",
+    "second": "be",
+    "before": "the fires so we shall",
+    "after": "be a permanency for some",
+    "minor": false
+   },
+   {
+    "first": "been",
+    "second": "ben",
+    "before": "is stationed here and has",
+    "after": "here some three months The",
+    "minor": false
+   },
+   {
+    "first": "miss",
+    "second": "mis",
+    "before": "to San Lorenzo for some",
+    "after": "demeanor not clearly understood The",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 76,
+  "words": 226,
+  "words2": 226,
+  "differing_words": 4,
+  "substantive_words": 4,
+  "diffs": [
+   {
+    "first": "received",
+    "second": "recieved",
+    "before": "when we get them We",
+    "after": "a visit from the Engineers",
+    "minor": false
+   },
+   {
+    "first": "qualities",
+    "second": "qualit",
+    "before": "for a propeller Her sailing",
+    "after": "are rather inferior to our",
+    "minor": false
+   },
+   {
+    "first": "Mitchell",
+    "second": "Mitche",
+    "before": "return to their friends Captain",
+    "after": "dined with our Captain this",
+    "minor": false
+   },
+   {
+    "first": "firmness",
+    "second": "firmnes",
+    "before": "sustains a high reputation for",
+    "after": "",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 77,
+  "words": 224,
+  "words2": 224,
+  "differing_words": 8,
+  "substantive_words": 4,
+  "diffs": [
+   {
+    "first": "Butler",
+    "second": "Buhler",
+    "before": "discreditable to the ship Mr",
+    "after": "one of the 3d Asst",
+    "minor": false
+   },
+   {
+    "first": "our",
+    "second": "on",
+    "before": "ship but it may be",
+    "after": "shore A survey was held",
+    "minor": false
+   },
+   {
+    "first": "today",
+    "second": "to day",
+    "before": "was held on our engines",
+    "after": "by order of the Captain",
+    "minor": true
+   },
+   {
+    "first": "Captain",
+    "second": "Cap",
+    "before": "today by order of the",
+    "after": "The board consisting of the",
+    "minor": false
+   },
+   {
+    "first": "shell",
+    "second": "mill",
+    "before": "the Wyoming If the old",
+    "after": "gets hauled to pieces here",
+    "minor": false
+   },
+   {
+    "first": "President s",
+    "second": "Presidents",
+    "before": "festivities in honor of the",
+    "after": "birth day Nothing any great",
+    "minor": true
+   }
+  ]
+ },
+ {
+  "leaf": 78,
+  "words": 221,
+  "words2": 222,
+  "differing_words": 8,
+  "substantive_words": 8,
+  "diffs": [
+   {
+    "first": "important",
+    "second": "impatant",
+    "before": "viewed the elevation of this",
+    "after": "appendage with the liveliest interest",
+    "minor": false
+   },
+   {
+    "first": "Speedonas",
+    "second": "Fredonia s",
+    "before": "2d Lieut to open the",
+    "after": "letter bag which was supposed",
+    "minor": false
+   },
+   {
+    "first": "enclosed",
+    "second": "inclosed",
+    "before": "supposed to have some letters",
+    "after": "directed to this ship but",
+    "minor": false
+   },
+   {
+    "first": "this",
+    "second": "their",
+    "before": "some letters enclosed directed to",
+    "after": "ship but nothing was found",
+    "minor": false
+   },
+   {
+    "first": "groems",
+    "second": "gems",
+    "before": "eye maple and very rich",
+    "after": "of oriental painting interspersed She",
+    "minor": false
+   },
+   {
+    "first": "cylinders",
+    "second": "cylinder",
+    "before": "painting interspersed She has four",
+    "after": "a high pressure exhausting into",
+    "minor": false
+   },
+   {
+    "first": "pressure",
+    "second": "pressur",
+    "before": "pressure exhausting into a low",
+    "after": "and Morgans feathering floats in",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 79,
+  "words": 249,
+  "words2": 248,
+  "differing_words": 7,
+  "substantive_words": 5,
+  "diffs": [
+   {
+    "first": "minutes",
+    "second": "minut",
+    "before": "coast Saturday night at 15",
+    "after": "before 12 experienced a slight",
+    "minor": false
+   },
+   {
+    "first": "any",
+    "second": "an",
+    "before": "experienced a slight shock of",
+    "after": "earthquake which awoke several of",
+    "minor": false
+   },
+   {
+    "first": "this",
+    "second": "their",
+    "before": "get to them and then",
+    "after": "novelty will wear off and",
+    "minor": false
+   },
+   {
+    "first": "expire",
+    "second": "excite",
+    "before": "novelty will wear off and",
+    "after": "no interest I visited the",
+    "minor": false
+   },
+   {
+    "first": "afternoon",
+    "second": "afterno",
+    "before": "I visited the town this",
+    "after": "for a short time but",
+    "minor": false
+   },
+   {
+    "first": "one s",
+    "second": "ones",
+    "before": "the principle of cutting off",
+    "after": "nose to spite the face",
+    "minor": true
+   }
+  ]
+ },
+ {
+  "leaf": 80,
+  "words": 247,
+  "words2": 246,
+  "differing_words": 7,
+  "substantive_words": 5,
+  "diffs": [
+   {
+    "first": "ashes",
+    "second": "arches",
+    "before": "scattered around and in the",
+    "after": "of the ruins whitened and",
+    "minor": false
+   },
+   {
+    "first": "anon",
+    "second": "among",
+    "before": "prevent any one from digging",
+    "after": "the ruins for the treasure",
+    "minor": false
+   },
+   {
+    "first": "ship s",
+    "second": "ships",
+    "before": "scene was witnessed by the",
+    "after": "company this morning a large",
+    "minor": true
+   },
+   {
+    "first": "struggle",
+    "second": "struggl",
+    "before": "to the result of the",
+    "after": "The thrashers are generally victorious",
+    "minor": false
+   },
+   {
+    "first": "bottle",
+    "second": "better",
+    "before": "it up and make a",
+    "after": "prize The Lancaster arrived this",
+    "minor": false
+   },
+   {
+    "first": "disappointment",
+    "second": "disappointmen",
+    "before": "hands but to the general",
+    "after": "of all hands brought no",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 81,
+  "words": 254,
+  "words2": 254,
+  "differing_words": 8,
+  "substantive_words": 4,
+  "diffs": [
+   {
+    "first": "Starth",
+    "second": "North",
+    "before": "blowing off steam like a",
+    "after": "River steamboat was hardly in",
+    "minor": false
+   },
+   {
+    "first": "actually",
+    "second": "actualy",
+    "before": "ill humour today and was",
+    "after": "heard to swear in one",
+    "minor": false
+   },
+   {
+    "first": "relief",
+    "second": "relie",
+    "before": "hoped that he will find",
+    "after": "in a good nights rest",
+    "minor": false
+   },
+   {
+    "first": "1st",
+    "second": "1 st",
+    "before": "of his way tomorrow The",
+    "after": "Luff is ashore and the",
+    "minor": true
+   },
+   {
+    "first": "approval",
+    "second": "approva",
+    "before": "shape order to meet the",
+    "after": "of ye Commodore and this",
+    "minor": false
+   },
+   {
+    "first": "gentlemen s",
+    "second": "gentlemens",
+    "before": "a measure for the old",
+    "after": "choler",
+    "minor": true
+   }
+  ]
+ },
+ {
+  "leaf": 82,
+  "words": 224,
+  "words2": 227,
+  "differing_words": 12,
+  "substantive_words": 4,
+  "diffs": [
+   {
+    "first": "Rroad",
+    "second": "R Road",
+    "before": "myself in a genuine American",
+    "after": "car en route for the",
+    "minor": true
+   },
+   {
+    "first": "bullfight",
+    "second": "bull fight",
+    "before": "but more particularly a real",
+    "after": "reported to be the last",
+    "minor": true
+   },
+   {
+    "first": "customs",
+    "second": "custom",
+    "before": "the strange language and stranger",
+    "after": "of smoking in the cars",
+    "minor": false
+   },
+   {
+    "first": "which",
+    "second": "",
+    "before": "appearance of the country through",
+    "after": "I was riding I should",
+    "minor": false
+   },
+   {
+    "first": "must",
+    "second": "most",
+    "before": "I was riding I should",
+    "after": "certainly have thought myself on",
+    "minor": false
+   },
+   {
+    "first": "Rroad",
+    "second": "R Road",
+    "before": "of the redoubtable Cape Cod",
+    "after": "jogging along in a most",
+    "minor": true
+   },
+   {
+    "first": "most",
+    "second": "mos",
+    "before": "Rroad jogging along in a",
+    "after": "exemplary manner There is nothing",
+    "minor": false
+   },
+   {
+    "first": "its",
+    "second": "it s",
+    "before": "have been a mission in",
+    "after": "day but now in a",
+    "minor": true
+   }
+  ]
+ },
+ {
+  "leaf": 83,
+  "words": 260,
+  "words2": 260,
+  "differing_words": 3,
+  "substantive_words": 3,
+  "diffs": [
+   {
+    "first": "bannah",
+    "second": "bannan",
+    "before": "and enclosed large gardens of",
+    "after": "and orange trees laden with",
+    "minor": false
+   },
+   {
+    "first": "Yankees",
+    "second": "Yankies",
+    "before": "the watery eyes of us",
+    "after": "who were on the train",
+    "minor": false
+   },
+   {
+    "first": "train",
+    "second": "trai",
+    "before": "Yankees who were on the",
+    "after": "The track is laid directly",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 84,
+  "words": 253,
+  "words2": 254,
+  "differing_words": 12,
+  "substantive_words": 10,
+  "diffs": [
+   {
+    "first": "",
+    "second": "&",
+    "before": "beautiful white candles were burning",
+    "after": "in some gallery our alcove",
+    "minor": false
+   },
+   {
+    "first": "for arena",
+    "second": "or areana",
+    "before": "of the day The ring",
+    "after": "in which these exhibitions take",
+    "minor": false
+   },
+   {
+    "first": "exhibitions",
+    "second": "exibitions",
+    "before": "for arena in which these",
+    "after": "take place is in the",
+    "minor": false
+   },
+   {
+    "first": "Everybody",
+    "second": "Every body",
+    "before": "city on the NE side",
+    "after": "seemed to be going in",
+    "minor": true
+   },
+   {
+    "first": "as",
+    "second": "a",
+    "before": "ladies children and in fact",
+    "after": "great many that were not",
+    "minor": false
+   },
+   {
+    "first": "recived",
+    "second": "received",
+    "before": "or the place where they",
+    "after": "the entrance fee a sort",
+    "minor": false
+   },
+   {
+    "first": "in",
+    "second": "",
+    "before": "rough shed with a narrow",
+    "after": "for the great publie to",
+    "minor": false
+   },
+   {
+    "first": "publie",
+    "second": "public",
+    "before": "narrow in for the great",
+    "after": "to pass throng Investing greato",
+    "minor": false
+   },
+   {
+    "first": "throng",
+    "second": "through",
+    "before": "the great publie to pass",
+    "after": "Investing greato reals at a",
+    "minor": false
+   },
+   {
+    "first": "greato",
+    "second": "greatio",
+    "before": "publie to pass throng Investing",
+    "after": "reals at a table where",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 85,
+  "words": 258,
+  "words2": 258,
+  "differing_words": 2,
+  "substantive_words": 2,
+  "diffs": [
+   {
+    "first": "Maladors",
+    "second": "Matadors",
+    "before": "from each other for the",
+    "after": "to dodge behind when the",
+    "minor": false
+   },
+   {
+    "first": "gat",
+    "second": "gate",
+    "before": "on the left is the",
+    "after": "for the entrance of the",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 86,
+  "words": 258,
+  "words2": 258,
+  "differing_words": 5,
+  "substantive_words": 5,
+  "diffs": [
+   {
+    "first": "cuirassiers",
+    "second": "curaissers",
+    "before": "one with a regiment of",
+    "after": "who occupied seats in the",
+    "minor": false
+   },
+   {
+    "first": "other",
+    "second": "othe",
+    "before": "in the circle and the",
+    "after": "with the new regiment The",
+    "minor": false
+   },
+   {
+    "first": "manœuvres",
+    "second": "maneuveres",
+    "before": "was cleared and executed some",
+    "after": "very beautifully I was very",
+    "minor": false
+   },
+   {
+    "first": "ribbons",
+    "second": "ribbon",
+    "before": "rose or bow made of",
+    "after": "fastened on the back of",
+    "minor": false
+   },
+   {
+    "first": "opened",
+    "second": "opend",
+    "before": "arena and instantly a small",
+    "after": "when in came the hero",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 87,
+  "words": 257,
+  "words2": 258,
+  "differing_words": 6,
+  "substantive_words": 6,
+  "diffs": [
+   {
+    "first": "",
+    "second": "Taurus",
+    "before": "Matador dodged one side while",
+    "after": "went bolting off at nothing",
+    "minor": false
+   },
+   {
+    "first": "success",
+    "second": "succes",
+    "before": "again but with no better",
+    "after": "the other Matadors now relieved",
+    "minor": false
+   },
+   {
+    "first": "skillfully",
+    "second": "skillfuly",
+    "before": "gumbo handled his scarf so",
+    "after": "that his bullship was completely",
+    "minor": false
+   },
+   {
+    "first": "plush",
+    "second": "pluck",
+    "before": "varys in length according to",
+    "after": "shown by the bull if",
+    "minor": false
+   },
+   {
+    "first": "until",
+    "second": "untill",
+    "before": "they keep up the sport",
+    "after": "he is sufficiently worried or",
+    "minor": false
+   },
+   {
+    "first": "minutes",
+    "second": "minuts",
+    "before": "much spirit after a few",
+    "after": "one of the men runs",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 88,
+  "words": 236,
+  "words2": 236,
+  "differing_words": 3,
+  "substantive_words": 3,
+  "diffs": [
+   {
+    "first": "trimmed",
+    "second": "trimed",
+    "before": "short stick in each hand",
+    "after": "with bright colored paper one",
+    "minor": false
+   },
+   {
+    "first": "bull",
+    "second": "brute",
+    "before": "in each shoulder of the",
+    "after": "and quickly dodges on one",
+    "minor": false
+   },
+   {
+    "first": "attention",
+    "second": "attent",
+    "before": "cloth attached to attract the",
+    "after": "of the bull while he",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 89,
+  "words": 246,
+  "words2": 245,
+  "differing_words": 6,
+  "substantive_words": 4,
+  "diffs": [
+   {
+    "first": "signally",
+    "second": "ignobly",
+    "before": "not fight so he was",
+    "after": "driven out of the ring",
+    "minor": false
+   },
+   {
+    "first": "bull",
+    "second": "belt",
+    "before": "beautifully dressed with a splendid",
+    "after": "of velvet an embroidered gold",
+    "minor": false
+   },
+   {
+    "first": "gratified",
+    "second": "gratifies",
+    "before": "in this feat but it",
+    "after": "the taste of the Spanish",
+    "minor": false
+   },
+   {
+    "first": "wicker cage",
+    "second": "wickercage",
+    "before": "the shape of a light",
+    "after": "of cats tied securely by",
+    "minor": true
+   },
+   {
+    "first": "securely",
+    "second": "securly",
+    "before": "wicker cage of cats tied",
+    "after": "by a string It was",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 90,
+  "words": 249,
+  "words2": 249,
+  "differing_words": 9,
+  "substantive_words": 5,
+  "diffs": [
+   {
+    "first": "bull s",
+    "second": "bulls",
+    "before": "a man riding on a",
+    "after": "back but he was quickly",
+    "minor": true
+   },
+   {
+    "first": "fell",
+    "second": "felt",
+    "before": "away after the accident I",
+    "after": "very much satisfied with the",
+    "minor": false
+   },
+   {
+    "first": "ladies",
+    "second": "ladie s",
+    "before": "these people and especially the",
+    "after": "who enter into the spirit",
+    "minor": true
+   },
+   {
+    "first": "cry",
+    "second": "cryg",
+    "before": "to excite their feelings they",
+    "after": "bravo bravo with the greatest",
+    "minor": false
+   },
+   {
+    "first": "admiration",
+    "second": "animation",
+    "before": "bravo bravo with the greatest",
+    "after": "The scene was indeed brilliant",
+    "minor": false
+   },
+   {
+    "first": "where Pizarro",
+    "second": "wher Pizzaro",
+    "before": "and was shown the vault",
+    "after": "s remains are laying a",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 91,
+  "words": 250,
+  "words2": 252,
+  "differing_words": 5,
+  "substantive_words": 3,
+  "diffs": [
+   {
+    "first": "",
+    "second": "long",
+    "before": "with crime and blood but",
+    "after": "since silent and dead What",
+    "minor": false
+   },
+   {
+    "first": "bronze",
+    "second": "bronz",
+    "before": "the statue of Bolivar in",
+    "after": "a masterpiece of statuary in",
+    "minor": false
+   },
+   {
+    "first": "masterpiece",
+    "second": "master piece",
+    "before": "of Bolivar in bronze a",
+    "after": "of statuary in the square",
+    "minor": true
+   },
+   {
+    "first": "bought",
+    "second": "brought",
+    "before": "short ride in the cars",
+    "after": "us down to the salt",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 92,
+  "words": 241,
+  "words2": 242,
+  "differing_words": 5,
+  "substantive_words": 5,
+  "diffs": [
+   {
+    "first": "occurred",
+    "second": "occured",
+    "before": "his Nothing of any note",
+    "after": "to day Some Spanish ladies",
+    "minor": false
+   },
+   {
+    "first": "",
+    "second": "of",
+    "before": "to the great disgust of",
+    "after": "some of the officers and",
+    "minor": false
+   },
+   {
+    "first": "Bills",
+    "second": "Pills",
+    "before": "of the officers and especially",
+    "after": "who had to leave the",
+    "minor": false
+   },
+   {
+    "first": "three",
+    "second": "twice",
+    "before": "The boat was called away",
+    "after": "but the fair senoritas changed",
+    "minor": false
+   },
+   {
+    "first": "Engs",
+    "second": "Engrs",
+    "before": "day Two of the Asst",
+    "after": "of the Lancaster Mr Cahill",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 93,
+  "words": 236,
+  "words2": 237,
+  "differing_words": 5,
+  "substantive_words": 5,
+  "diffs": [
+   {
+    "first": "season",
+    "second": "reason",
+    "before": "of old Callao and the",
+    "after": "may be peculiar to them",
+    "minor": false
+   },
+   {
+    "first": "commenced",
+    "second": "commened",
+    "before": "the round of inspection was",
+    "after": "first with the large guns",
+    "minor": false
+   },
+   {
+    "first": "",
+    "second": "exercise",
+    "before": "of inspection was commenced first",
+    "after": "with the large guns the",
+    "minor": false
+   },
+   {
+    "first": "",
+    "second": "the",
+    "before": "arms and rifles and lastly",
+    "after": "boats were manned and some",
+    "minor": false
+   },
+   {
+    "first": "&",
+    "second": "",
+    "before": "gun after spending an hour",
+    "after": "in the attempt Some other",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 94,
+  "words": 220,
+  "words2": 221,
+  "differing_words": 5,
+  "substantive_words": 3,
+  "diffs": [
+   {
+    "first": "gruil",
+    "second": "quiet",
+    "before": "Station A very dull and",
+    "after": "day Some gentlemen came on",
+    "minor": false
+   },
+   {
+    "first": "extended",
+    "second": "exten ded",
+    "before": "Ward Room and an invitation",
+    "after": "to my humble self one",
+    "minor": true
+   },
+   {
+    "first": "1",
+    "second": "O",
+    "before": "Lancaster was here also and",
+    "after": "of the Starboard steerage Mr",
+    "minor": false
+   },
+   {
+    "first": "Castilla",
+    "second": "Castillia",
+    "before": "Canadas Yesterday His Excellency President",
+    "after": "visited the Lancaster and was",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 95,
+  "words": 244,
+  "words2": 245,
+  "differing_words": 4,
+  "substantive_words": 2,
+  "diffs": [
+   {
+    "first": "surprise",
+    "second": "suprise",
+    "before": "dignitaries His visit was a",
+    "after": "in part the commanding officer",
+    "minor": false
+   },
+   {
+    "first": "surpise",
+    "second": "suprise",
+    "before": "before Johnny although taken by",
+    "after": "carried out the civilities with",
+    "minor": false
+   },
+   {
+    "first": "returned",
+    "second": "retur ned",
+    "before": "have been ashore on liberty",
+    "after": "as drunk as drunk could",
+    "minor": true
+   }
+  ]
+ },
+ {
+  "leaf": 96,
+  "words": 230,
+  "words2": 229,
+  "differing_words": 5,
+  "substantive_words": 5,
+  "diffs": [
+   {
+    "first": "Naney",
+    "second": "Nancy",
+    "before": "to our Chief and Miss",
+    "after": "would doubtless come in for",
+    "minor": false
+   },
+   {
+    "first": "Mercedes",
+    "second": "Mercades",
+    "before": "of the feast day of",
+    "after": "when all the girls turn",
+    "minor": false
+   },
+   {
+    "first": "fulfilled",
+    "second": "puzzled",
+    "before": "character but it would have",
+    "after": "a stranger exceedingly to have",
+    "minor": false
+   },
+   {
+    "first": "fillagree",
+    "second": "fillagrie",
+    "before": "with the usual amount of",
+    "after": "work peculiar to Catholic taste",
+    "minor": false
+   },
+   {
+    "first": "&",
+    "second": "",
+    "before": "in front of the Cathedral",
+    "after": "and then returned to the",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 97,
+  "words": 242,
+  "words2": 242,
+  "differing_words": 7,
+  "substantive_words": 7,
+  "diffs": [
+   {
+    "first": "Yankees",
+    "second": "Yankes",
+    "before": "make an equal number of",
+    "after": "run All hands at work",
+    "minor": false
+   },
+   {
+    "first": "pushing",
+    "second": "rushing",
+    "before": "today in the Engineers department",
+    "after": "off the work on hand",
+    "minor": false
+   },
+   {
+    "first": "so",
+    "second": "",
+    "before": "off the work on hand",
+    "after": "to go to sea on",
+    "minor": false
+   },
+   {
+    "first": "exploding",
+    "second": "exploring",
+    "before": "more definite news of the",
+    "after": "expedition we are detailed to",
+    "minor": false
+   },
+   {
+    "first": "scienee",
+    "second": "science",
+    "before": "make but little progress in",
+    "after": "so we must contribute our",
+    "minor": false
+   },
+   {
+    "first": "Mutine",
+    "second": "Mutinee",
+    "before": "work that is ashore The",
+    "after": "English sloop of war arrived",
+    "minor": false
+   },
+   {
+    "first": "",
+    "second": "7",
+    "before": "of our nearest neighbors in",
+    "after": "but we are anchored too",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 98,
+  "words": 232,
+  "words2": 233,
+  "differing_words": 5,
+  "substantive_words": 5,
+  "diffs": [
+   {
+    "first": "Yankees",
+    "second": "Yankes",
+    "before": "shore to prevent the barbarous",
+    "after": "from bombarding the town The",
+    "minor": false
+   },
+   {
+    "first": "bombarding",
+    "second": "bombardig",
+    "before": "prevent the barbarous Yankees from",
+    "after": "the town The report probably",
+    "minor": false
+   },
+   {
+    "first": "Panama",
+    "second": "Pannama",
+    "before": "However when we arrive at",
+    "after": "I shall look for the",
+    "minor": false
+   },
+   {
+    "first": "does",
+    "second": "docs",
+    "before": "shall look for the missing",
+    "after": "and the papers and magazines",
+    "minor": false
+   },
+   {
+    "first": "",
+    "second": "+",
+    "before": "and Sayers excites the greatest",
+    "after": "interest on board among the",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 99,
+  "words": 236,
+  "words2": 236,
+  "differing_words": 6,
+  "substantive_words": 6,
+  "diffs": [
+   {
+    "first": "education",
+    "second": "eddication",
+    "before": "who has received a little",
+    "after": "and elected orator by common",
+    "minor": false
+   },
+   {
+    "first": "penance",
+    "second": "pennance",
+    "before": "Lima and prepare to do",
+    "after": "at some Botany Bay port",
+    "minor": false
+   },
+   {
+    "first": "Botany",
+    "second": "Bolany",
+    "before": "to do penance at some",
+    "after": "Bay port on the Mexican",
+    "minor": false
+   },
+   {
+    "first": "joke",
+    "second": "brisk",
+    "before": "or three days The best",
+    "after": "is that we are going",
+    "minor": false
+   },
+   {
+    "first": "blunting",
+    "second": "bunting",
+    "before": "in the offing and the",
+    "after": "was kept flying after sunset",
+    "minor": false
+   },
+   {
+    "first": "Mutine",
+    "second": "Mutinee",
+    "before": "kept flying after sunset The",
+    "after": "sailed this afternoon for Pannama",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 100,
+  "words": 243,
+  "words2": 245,
+  "differing_words": 9,
+  "substantive_words": 6,
+  "diffs": [
+   {
+    "first": "Pannama",
+    "second": "Pannaman",
+    "before": "acquainted if we meet in",
+    "after": "Nothing but the same monolony",
+    "minor": false
+   },
+   {
+    "first": "monolony",
+    "second": "monotony",
+    "before": "Pannama Nothing but the same",
+    "after": "of man of war life",
+    "minor": false
+   },
+   {
+    "first": "Bayonaise",
+    "second": "B a yonaise",
+    "before": "was the sloop of war",
+    "after": "and this morning with the",
+    "minor": true
+   },
+   {
+    "first": "Crapaud",
+    "second": "Trapau",
+    "before": "of courtesy characteristic of Johnny",
+    "after": "he banged away the customary",
+    "minor": false
+   },
+   {
+    "first": "government",
+    "second": "goverment",
+    "before": "purposes than those intended by",
+    "after": "It is rather a queer",
+    "minor": false
+   },
+   {
+    "first": "queer",
+    "second": "geer",
+    "before": "government It is rather a",
+    "after": "state of things when a",
+    "minor": false
+   },
+   {
+    "first": "Castillia",
+    "second": "Castellia",
+    "before": "to be governor or President",
+    "after": "the present President is not",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 101,
+  "words": 285,
+  "words2": 285,
+  "differing_words": 6,
+  "substantive_words": 6,
+  "diffs": [
+   {
+    "first": "Castilla",
+    "second": "Castilia",
+    "before": "cost them anything to change",
+    "after": "is a man of great",
+    "minor": false
+   },
+   {
+    "first": "barque",
+    "second": "bargue",
+    "before": "harbour last night by the",
+    "after": "Mary Hill of Boston catching",
+    "minor": false
+   },
+   {
+    "first": "before",
+    "second": "befor",
+    "before": "burning brightly for several hours",
+    "after": "she was put out Boats",
+    "minor": false
+   },
+   {
+    "first": "much",
+    "second": "not",
+    "before": "flames but they did avail",
+    "after": "untill the arrival of the",
+    "minor": false
+   },
+   {
+    "first": "arrival",
+    "second": "arrivall",
+    "before": "did avail much untill the",
+    "after": "of the French boats with",
+    "minor": false
+   },
+   {
+    "first": "Tiger",
+    "second": "Vixen",
+    "before": "in her The English steamer",
+    "after": "came in this forenoon from",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 102,
+  "words": 283,
+  "words2": 283,
+  "differing_words": 5,
+  "substantive_words": 5,
+  "diffs": [
+   {
+    "first": "infantry",
+    "second": "ifantry",
+    "before": "I saw two regiments of",
+    "after": "down in the bed of",
+    "minor": false
+   },
+   {
+    "first": "ablutions",
+    "second": "abbutions",
+    "before": "before One regiment finished their",
+    "after": "while I was looking at",
+    "minor": false
+   },
+   {
+    "first": "formed",
+    "second": "famed",
+    "before": "I was looking at them",
+    "after": "ranks sounded a series of",
+    "minor": false
+   },
+   {
+    "first": "tune",
+    "second": "piece",
+    "before": "of execrable trumpets played a",
+    "after": "with band and then filed",
+    "minor": false
+   },
+   {
+    "first": "and",
+    "second": "as",
+    "before": "was a very fine one",
+    "after": "if I had an artists",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 103,
+  "words": 285,
+  "words2": 286,
+  "differing_words": 3,
+  "substantive_words": 1,
+  "diffs": [
+   {
+    "first": "routine",
+    "second": "routin",
+    "before": "Off again after an endless",
+    "after": "of humbug and ceremony with",
+    "minor": false
+   },
+   {
+    "first": "today",
+    "second": "to day",
+    "before": "been firing at a target",
+    "after": "with rather indifferent success The",
+    "minor": true
+   }
+  ]
+ },
+ {
+  "leaf": 104,
+  "words": 232,
+  "words2": 232,
+  "differing_words": 2,
+  "substantive_words": 2,
+  "diffs": [
+   {
+    "first": "feeling",
+    "second": "feelings",
+    "before": "over and a more harmonious",
+    "after": "will prevail in future Lat",
+    "minor": false
+   },
+   {
+    "first": "flute",
+    "second": "ffute",
+    "before": "pieces of music on the",
+    "after": "which pleased the small audience",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 105,
+  "words": 270,
+  "words2": 270,
+  "differing_words": 4,
+  "substantive_words": 4,
+  "diffs": [
+   {
+    "first": "23",
+    "second": "25",
+    "before": "up a little Lat 6",
+    "after": "S Long 81 25 W",
+    "minor": false
+   },
+   {
+    "first": "and",
+    "second": "an",
+    "before": "8 knots and more passed",
+    "after": "spoke the American schooner Page",
+    "minor": false
+   },
+   {
+    "first": "an",
+    "second": "?an",
+    "before": "the American schooner Page of",
+    "after": "from San Francisco bound to",
+    "minor": false
+   },
+   {
+    "first": "last",
+    "second": "bast",
+    "before": "Paita A steamer passed us",
+    "after": "night and a ship also",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 106,
+  "words": 254,
+  "words2": 258,
+  "differing_words": 7,
+  "substantive_words": 7,
+  "diffs": [
+   {
+    "first": "14",
+    "second": "4",
+    "before": "the best possible grace Lat",
+    "after": "30 S Long 81 25",
+    "minor": false
+   },
+   {
+    "first": "",
+    "second": "Guayaquill Ecuador",
+    "before": "S Long 81 25 W",
+    "after": "We arrived this evening about",
+    "minor": false
+   },
+   {
+    "first": "bungaling",
+    "second": "bengaling",
+    "before": "M and after a most",
+    "after": "and unseamanlike attempt we moored",
+    "minor": false
+   },
+   {
+    "first": "unseamanlike",
+    "second": "unseam en like",
+    "before": "after a most bungaling and",
+    "after": "attempt we moored ship with",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 107,
+  "words": 261,
+  "words2": 263,
+  "differing_words": 10,
+  "substantive_words": 6,
+  "diffs": [
+   {
+    "first": "",
+    "second": "Captain that",
+    "before": "",
+    "after": "the tide was turning and",
+    "minor": false
+   },
+   {
+    "first": "immediately",
+    "second": "immediatly",
+    "before": "if he got under weigh",
+    "after": "he would have it in",
+    "minor": false
+   },
+   {
+    "first": "crocodiles",
+    "second": "crockidiles",
+    "before": "and the river full of",
+    "after": "or alligators ready to devour",
+    "minor": false
+   },
+   {
+    "first": "Neptune s",
+    "second": "Neptunes",
+    "before": "after our long sojourn on",
+    "after": "domains The forest is a",
+    "minor": true
+   },
+   {
+    "first": "runs",
+    "second": "was",
+    "before": "run in darkness The current",
+    "after": "very swiftly some five or",
+    "minor": false
+   },
+   {
+    "first": "thought",
+    "second": "tonight",
+    "before": "any idea of the place",
+    "after": "although it looks very bright",
+    "minor": false
+   },
+   {
+    "first": "today",
+    "second": "to day",
+    "before": "the court martial was read",
+    "after": "by the captain 30 days",
+    "minor": true
+   }
+  ]
+ },
+ {
+  "leaf": 108,
+  "words": 270,
+  "words2": 276,
+  "differing_words": 12,
+  "substantive_words": 8,
+  "diffs": [
+   {
+    "first": "",
+    "second": "Mond 15",
+    "before": "",
+    "after": "A confounded hot day thermometer",
+    "minor": false
+   },
+   {
+    "first": "everybody",
+    "second": "every body",
+    "before": "thermometer up to baking and",
+    "after": "looking for a place to",
+    "minor": true
+   },
+   {
+    "first": "everybody",
+    "second": "every body",
+    "before": "place to keep cool and",
+    "after": "complained of ill success in",
+    "minor": true
+   },
+   {
+    "first": "success",
+    "second": "sucess",
+    "before": "and everybody complained of ill",
+    "after": "in fact it is the",
+    "minor": false
+   },
+   {
+    "first": "principal",
+    "second": "principa",
+    "before": "yet There is but one",
+    "after": "street where they do business",
+    "minor": false
+   },
+   {
+    "first": "further",
+    "second": "farther",
+    "before": "but I must withold any",
+    "after": "opinions untill I have been",
+    "minor": false
+   },
+   {
+    "first": "",
+    "second": "Tues 16",
+    "before": "the town and its lions",
+    "after": "Another steaming hot day The",
+    "minor": false
+   },
+   {
+    "first": "work",
+    "second": "worok",
+    "before": "so they must expect to",
+    "after": "for it",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 109,
+  "words": 284,
+  "words2": 287,
+  "differing_words": 5,
+  "substantive_words": 5,
+  "diffs": [
+   {
+    "first": "",
+    "second": "Oct Wednes 17",
+    "before": "",
+    "after": "Quite an eventful day for",
+    "minor": false
+   },
+   {
+    "first": "Excelleney",
+    "second": "Excellency",
+    "before": "the arms which pleased His",
+    "after": "very much The large pivot",
+    "minor": false
+   },
+   {
+    "first": "have",
+    "second": "are",
+    "before": "recovered from the effects They",
+    "after": "",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 110,
+  "words": 279,
+  "words2": 281,
+  "differing_words": 10,
+  "substantive_words": 10,
+  "diffs": [
+   {
+    "first": "Oct",
+    "second": "",
+    "before": "",
+    "after": "miserably paved full of timber",
+    "minor": false
+   },
+   {
+    "first": "posses",
+    "second": "posess",
+    "before": "he is fortunate enough to",
+    "after": "one The only redeemable feature",
+    "minor": false
+   },
+   {
+    "first": "redeemable",
+    "second": "redeemiable",
+    "before": "to posses one The only",
+    "after": "feature in the city are",
+    "minor": false
+   },
+   {
+    "first": "souviners",
+    "second": "sousiners",
+    "before": "and bought 5 sombreros as",
+    "after": "of my visit here The",
+    "minor": false
+   },
+   {
+    "first": "had",
+    "second": "hed",
+    "before": "active campaign at least I",
+    "after": "a fine opportunity to observe",
+    "minor": false
+   },
+   {
+    "first": "sagmuffin",
+    "second": "ragmuffin",
+    "before": "flag this morning A more",
+    "after": "set never existed and Falstaff",
+    "minor": false
+   },
+   {
+    "first": "",
+    "second": "Flag",
+    "before": "sagmuffin set never existed and",
+    "after": "Falstaff himself would reject them",
+    "minor": false
+   },
+   {
+    "first": "",
+    "second": "Thurs 18",
+    "before": "ready to go any time",
+    "after": "Nothing to do but lay",
+    "minor": false
+   },
+   {
+    "first": "defeating",
+    "second": "defective",
+    "before": "year The artillery is the",
+    "after": "branch just now and there",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 111,
+  "words": 265,
+  "words2": 271,
+  "differing_words": 17,
+  "substantive_words": 15,
+  "diffs": [
+   {
+    "first": "Oct",
+    "second": "",
+    "before": "",
+    "after": "and Flores is anxious to",
+    "minor": false
+   },
+   {
+    "first": "",
+    "second": "Fri 19",
+    "before": "is anxious to be ready",
+    "after": "The Andes propeller English came",
+    "minor": false
+   },
+   {
+    "first": "",
+    "second": "Sat 20",
+    "before": "Ward Room mess this afternoon",
+    "after": "We were favored by a",
+    "minor": false
+   },
+   {
+    "first": "from",
+    "second": "",
+    "before": "favored by a visit by",
+    "after": "a beautiful young lady this",
+    "minor": false
+   },
+   {
+    "first": "an",
+    "second": "ano",
+    "before": "left the states She is",
+    "after": "English lady the daughter of",
+    "minor": false
+   },
+   {
+    "first": "Loufs",
+    "second": "Lufs",
+    "before": "flute and one of the",
+    "after": "tuned his guitar but did",
+    "minor": false
+   },
+   {
+    "first": "familias",
+    "second": "familas",
+    "before": "to execute any thing Pater",
+    "after": "accompanied his daughter which made",
+    "minor": false
+   },
+   {
+    "first": "",
+    "second": "Sund 21 st",
+    "before": "aboard as passengers to Pannama",
+    "after": "Nothing to do but read",
+    "minor": false
+   },
+   {
+    "first": "",
+    "second": "Mond 22",
+    "before": "now ready for the match",
+    "after": "We sailed this morning at",
+    "minor": false
+   },
+   {
+    "first": "run down",
+    "second": "rundown",
+    "before": "turns without everything heating Our",
+    "after": "the river was not varied",
+    "minor": true
+   },
+   {
+    "first": "varied",
+    "second": "marked",
+    "before": "down the river was not",
+    "after": "by anything of any great",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 112,
+  "words": 293,
+  "words2": 296,
+  "differing_words": 12,
+  "substantive_words": 10,
+  "diffs": [
+   {
+    "first": "Oct",
+    "second": "",
+    "before": "",
+    "after": "is solemn convention pi a",
+    "minor": false
+   },
+   {
+    "first": "pi",
+    "second": "in",
+    "before": "Oct is solemn convention",
+    "after": "a tree Half way down",
+    "minor": false
+   },
+   {
+    "first": "big",
+    "second": "brig",
+    "before": "river we passed a guard",
+    "after": "and a fort with a",
+    "minor": false
+   },
+   {
+    "first": "this",
+    "second": "their",
+    "before": "did not work up to",
+    "after": "average speed However we got",
+    "minor": false
+   },
+   {
+    "first": "anything",
+    "second": "any thing",
+    "before": "hospitality for he left without",
+    "after": "given him to eat during",
+    "minor": true
+   },
+   {
+    "first": "Sew",
+    "second": "Tues 23 d Screw",
+    "before": "the fee for piloting is",
+    "after": "up this morning and a",
+    "minor": false
+   },
+   {
+    "first": "Engineers",
+    "second": "Enginer",
+    "before": "B one of the Asst",
+    "after": "was suspended by the Captain",
+    "minor": false
+   },
+   {
+    "first": "requird",
+    "second": "required",
+    "before": "of all the Engrs are",
+    "after": "when steaming In the afternoon",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 113,
+  "words": 222,
+  "words2": 262,
+  "differing_words": 41,
+  "substantive_words": 41,
+  "diffs": [
+   {
+    "first": "",
+    "second": "Wednes 24",
+    "before": "",
+    "after": "A steady 6 knot breeze",
+    "minor": false
+   },
+   {
+    "first": "abou",
+    "second": "about",
+    "before": "Passed a schooner this afternoon",
+    "after": "three miles distant steering South",
+    "minor": false
+   },
+   {
+    "first": "",
+    "second": "Lat 0 30 N Long 81 34 W Thurs 25",
+    "before": "very abundant in these latitudes",
+    "after": "One of the most beautiful",
+    "minor": false
+   },
+   {
+    "first": "",
+    "second": "Lat 1 19 N Long 80 47 W Fri 26",
+    "before": "470 miles distant from Pannama",
+    "after": "Passed the English mail steamer",
+    "minor": false
+   },
+   {
+    "first": "",
+    "second": "Lat 3 16 N Long 80 23 W Sat 27",
+    "before": "now 330 miles from Pannama",
+    "after": "Only 160 miles distant to",
+    "minor": false
+   },
+   {
+    "first": "",
+    "second": "Lat 6 02 N Long 79 49 W",
+    "before": "a precaution to any accident",
+    "after": "",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 114,
+  "words": 257,
+  "words2": 271,
+  "differing_words": 19,
+  "substantive_words": 17,
+  "diffs": [
+   {
+    "first": "",
+    "second": "Oct 28 th Sund",
+    "before": "",
+    "after": "Steaming all day in a",
+    "minor": false
+   },
+   {
+    "first": "not",
+    "second": "hot",
+    "before": "of letters missing It is",
+    "after": "enough here to satisfy a",
+    "minor": false
+   },
+   {
+    "first": "",
+    "second": "Mond 29 th",
+    "before": "here to satisfy a Tartar",
+    "after": "Nothing to do today but",
+    "minor": false
+   },
+   {
+    "first": "",
+    "second": "Tues 30 th",
+    "before": "scene of the afternoon here",
+    "after": "A lieut from the St",
+    "minor": false
+   },
+   {
+    "first": "dined",
+    "second": "died",
+    "before": "lieut from the St Marys",
+    "after": "in the Ward Room and",
+    "minor": false
+   },
+   {
+    "first": "1st",
+    "second": "1 st",
+    "before": "one of our boats The",
+    "after": "Lieut asserted his authority in",
+    "minor": true
+   },
+   {
+    "first": "",
+    "second": "Wednes 31 st",
+    "before": "and raining like a sieve",
+    "after": "Mr M the spiritual Luff",
+    "minor": false
+   },
+   {
+    "first": "apologize",
+    "second": "apologise",
+    "before": "early this morning probably to",
+    "after": "for his indiscretion yesterday Commenced",
+    "minor": false
+   },
+   {
+    "first": "calm",
+    "second": "calorie",
+    "before": "dirty and wet Rain and",
+    "after": "as usual",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 115,
+  "words": 273,
+  "words2": 283,
+  "differing_words": 23,
+  "substantive_words": 19,
+  "diffs": [
+   {
+    "first": "Coaling",
+    "second": "Nov 1 st Thurs Coalg",
+    "before": "",
+    "after": "ship and doing nothing generally",
+    "minor": false
+   },
+   {
+    "first": "nothing",
+    "second": "nothg",
+    "before": "Coaling ship and doing",
+    "after": "generally The Multine is here",
+    "minor": false
+   },
+   {
+    "first": "Multine",
+    "second": "Mutinee",
+    "before": "and doing nothing generally The",
+    "after": "is here again and sailed",
+    "minor": false
+   },
+   {
+    "first": "canvas",
+    "second": "canvass Fri 2 d",
+    "before": "and sailed into port under",
+    "after": "Nothing worthy of notice occured",
+    "minor": false
+   },
+   {
+    "first": "squalls",
+    "second": "roste",
+    "before": "occured to day Rain and",
+    "after": "is the order of the",
+    "minor": false
+   },
+   {
+    "first": "",
+    "second": "Sat 3 d",
+    "before": "the order of the day",
+    "after": "Miss Fanny increased the ships",
+    "minor": false
+   },
+   {
+    "first": "Fanny",
+    "second": "Fany",
+    "before": "order of the day Miss",
+    "after": "increased the ships company by",
+    "minor": false
+   },
+   {
+    "first": "o clock",
+    "second": "oclock",
+    "before": "commenced last night about 12",
+    "after": "when she carried the first",
+    "minor": true
+   },
+   {
+    "first": "attempting",
+    "second": "attemptg",
+    "before": "put in Henrys hammock In",
+    "after": "to get in herself she",
+    "minor": false
+   },
+   {
+    "first": "Her",
+    "second": "H er",
+    "before": "covered her from the rain",
+    "after": "attachment to her master is",
+    "minor": true
+   },
+   {
+    "first": "operations",
+    "second": "operat",
+    "before": "so heavy as to suspend",
+    "after": "in the lighter A small",
+    "minor": false
+   },
+   {
+    "first": "usual",
+    "second": "insual",
+    "before": "was turned out again as",
+    "after": "This entry will pass for",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 116,
+  "words": 275,
+  "words2": 279,
+  "differing_words": 13,
+  "substantive_words": 13,
+  "diffs": [
+   {
+    "first": "Nov",
+    "second": "",
+    "before": "",
+    "after": "for the duties He is",
+    "minor": false
+   },
+   {
+    "first": "profession",
+    "second": "proffession",
+    "before": "will succeed in his new",
+    "after": "and give satisfaction to the",
+    "minor": false
+   },
+   {
+    "first": "",
+    "second": "Sund 4",
+    "before": "old maid of fifty winters",
+    "after": "I went on board the",
+    "minor": false
+   },
+   {
+    "first": "service",
+    "second": "",
+    "before": "and Surgeon to hear the",
+    "after": "which is performed every Sabbath",
+    "minor": false
+   },
+   {
+    "first": "Franeisco",
+    "second": "Francisco",
+    "before": "arrived this afternoon from San",
+    "after": "with the mails and passengers",
+    "minor": false
+   },
+   {
+    "first": "",
+    "second": "Mond 5 th",
+    "before": "is probably a coal ship",
+    "after": "I made a mistake in",
+    "minor": false
+   },
+   {
+    "first": "yesterday",
+    "second": "yes t",
+    "before": "of the steamer which arrived",
+    "after": "Sunday It was the Colon",
+    "minor": false
+   },
+   {
+    "first": "Colon",
+    "second": "Cortez",
+    "before": "yesterday Sunday It was the",
+    "after": "that came from San Franeisco",
+    "minor": false
+   },
+   {
+    "first": "Franeisco",
+    "second": "Francisco",
+    "before": "Colon that came from San",
+    "after": "and the Gautamala from the",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 117,
+  "words": 283,
+  "words2": 287,
+  "differing_words": 6,
+  "substantive_words": 6,
+  "diffs": [
+   {
+    "first": "",
+    "second": "Tues 6",
+    "before": "",
+    "after": "The English mail steamer arrived",
+    "minor": false
+   },
+   {
+    "first": "influence",
+    "second": "influen",
+    "before": "adventures great accomplishments and immense",
+    "after": "at the Department were all",
+    "minor": false
+   },
+   {
+    "first": "",
+    "second": "Wednes 7",
+    "before": "same gale he blew here",
+    "after": "I had duty ashore to",
+    "minor": false
+   },
+   {
+    "first": "most",
+    "second": "vast",
+    "before": "and cornices giving them a",
+    "after": "",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 118,
+  "words": 298,
+  "words2": 296,
+  "differing_words": 5,
+  "substantive_words": 3,
+  "diffs": [
+   {
+    "first": "Nov",
+    "second": "",
+    "before": "",
+    "after": "venerable and singular appearance The",
+    "minor": false
+   },
+   {
+    "first": "“bus”",
+    "second": "bus",
+    "before": "and not least a genuine",
+    "after": "which makes periodical trips to",
+    "minor": false
+   },
+   {
+    "first": "prison",
+    "second": "prision",
+    "before": "regular army We passed the",
+    "after": "which contained as villanous a",
+    "minor": false
+   },
+   {
+    "first": "Lancaster s",
+    "second": "Lancasters",
+    "before": "drill seargent Some of the",
+    "after": "men got into a row",
+    "minor": true
+   }
+  ]
+ },
+ {
+  "leaf": 119,
+  "words": 303,
+  "words2": 309,
+  "differing_words": 9,
+  "substantive_words": 7,
+  "diffs": [
+   {
+    "first": "",
+    "second": "Nov Thurs 8 th",
+    "before": "",
+    "after": "I had another tramp ashore",
+    "minor": false
+   },
+   {
+    "first": "",
+    "second": "Fri 9 th",
+    "before": "the Paris of South America",
+    "after": "A very quiet day nothing",
+    "minor": false
+   },
+   {
+    "first": "Asst s",
+    "second": "assts",
+    "before": "Three of the 3 d",
+    "after": "are quietly sleeping their last",
+    "minor": true
+   }
+  ]
+ },
+ {
+  "leaf": 120,
+  "words": 261,
+  "words2": 259,
+  "differing_words": 6,
+  "substantive_words": 6,
+  "diffs": [
+   {
+    "first": "Now I",
+    "second": "Noo to",
+    "before": "",
+    "after": "have gone up into the",
+    "minor": false
+   },
+   {
+    "first": "pleasant",
+    "second": "pleasants",
+    "before": "island has a number of",
+    "after": "residents in the way of",
+    "minor": false
+   },
+   {
+    "first": "tour",
+    "second": "row",
+    "before": "sheep also After a short",
+    "after": "around the island we returned",
+    "minor": false
+   },
+   {
+    "first": "Sat 10th",
+    "second": "",
+    "before": "us satisfied with our exercise",
+    "after": "The mail arrived from the",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 121,
+  "words": 289,
+  "words2": 290,
+  "differing_words": 9,
+  "substantive_words": 7,
+  "diffs": [
+   {
+    "first": "Capts",
+    "second": "Capt n s",
+    "before": "but no one but the",
+    "after": "clerk went in her Some",
+    "minor": false
+   },
+   {
+    "first": "sailor s",
+    "second": "sailors",
+    "before": "officer but he has a",
+    "after": "failings and if he does",
+    "minor": true
+   },
+   {
+    "first": "dreught",
+    "second": "draught",
+    "before": "no wind to make a",
+    "after": "and the other one was",
+    "minor": false
+   },
+   {
+    "first": "turns",
+    "second": "tuns",
+    "before": "Steaming all day making 55",
+    "after": "smooth sea light breeze with",
+    "minor": false
+   },
+   {
+    "first": "&",
+    "second": "8",
+    "before": "part of the time logging",
+    "after": "knots the same old song",
+    "minor": false
+   },
+   {
+    "first": "guilt",
+    "second": "quite",
+    "before": "the line After he was",
+    "after": "",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 122,
+  "words": 246,
+  "words2": 263,
+  "differing_words": 21,
+  "substantive_words": 19,
+  "diffs": [
+   {
+    "first": "proves",
+    "second": "process",
+    "before": "bowline over his head which",
+    "after": "the shark disliked very much",
+    "minor": false
+   },
+   {
+    "first": "brethren",
+    "second": "bretheren",
+    "before": "the hook Several of his",
+    "after": "were in sight but the",
+    "minor": false
+   },
+   {
+    "first": "foretopgallant",
+    "second": "fortopgallant",
+    "before": "bird perched himself on the",
+    "after": "yard arm and took a",
+    "minor": false
+   },
+   {
+    "first": "",
+    "second": "Lat 5 57 N Long 80 09 W",
+    "before": "flying so long without rest",
+    "after": "A disagreeable rainy day with",
+    "minor": false
+   },
+   {
+    "first": "Assts",
+    "second": "Asst s",
+    "before": "and the amusement of the",
+    "after": "and firemen I was favored",
+    "minor": true
+   },
+   {
+    "first": "",
+    "second": "Lat 3 15 N Long 80 24 W",
+    "before": "we can make her go",
+    "after": "",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 123,
+  "words": 249,
+  "words2": 274,
+  "differing_words": 30,
+  "substantive_words": 30,
+  "diffs": [
+   {
+    "first": "fiery",
+    "second": "firey",
+    "before": "still holds on like a",
+    "after": "creditor and the engines have",
+    "minor": false
+   },
+   {
+    "first": "ev",
+    "second": "eve",
+    "before": "hawk companion was caught this",
+    "after": "by one of the men",
+    "minor": false
+   },
+   {
+    "first": "when",
+    "second": "whence he",
+    "before": "satisfaction he let him go",
+    "after": "he took lodgings on the",
+    "minor": false
+   },
+   {
+    "first": "",
+    "second": "Lat 0 52 N Long 80 49 W",
+    "before": "lodgings on the main yard",
+    "after": "Land ho this morning broad",
+    "minor": false
+   },
+   {
+    "first": "running",
+    "second": "runing",
+    "before": "of the time the screw",
+    "after": "55 to 60 turns If",
+    "minor": false
+   },
+   {
+    "first": "Paita",
+    "second": "Payta",
+    "before": "we shall be in to",
+    "after": "tomorrow eve and have a",
+    "minor": false
+   },
+   {
+    "first": "",
+    "second": "Lat 1 09 S Long 81 03 W",
+    "before": "and have a short rest",
+    "after": "The engines have worked very",
+    "minor": false
+   },
+   {
+    "first": "",
+    "second": "Lat 5 48 N Long 81 18 W",
+    "before": "shall be in by midnight",
+    "after": "",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 124,
+  "words": 303,
+  "words2": 303,
+  "differing_words": 2,
+  "substantive_words": 2,
+  "diffs": [
+   {
+    "first": "bluff",
+    "second": "bluf",
+    "before": "The shore is a high",
+    "after": "of clay rock and sand",
+    "minor": false
+   },
+   {
+    "first": "bluff",
+    "second": "bluf",
+    "before": "level place formed by the",
+    "after": "falling away and is nearly",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 125,
+  "words": 281,
+  "words2": 281,
+  "differing_words": 4,
+  "substantive_words": 4,
+  "diffs": [
+   {
+    "first": "600",
+    "second": "two",
+    "before": "fortunate this cruise having only",
+    "after": "bbls three years out He",
+    "minor": false
+   },
+   {
+    "first": "",
+    "second": "early",
+    "before": "way for Panama We left",
+    "after": "this morning with a light",
+    "minor": false
+   },
+   {
+    "first": "24 hrs",
+    "second": "Thurs",
+    "before": "we shall be in Callao",
+    "after": "night Lat Long",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 126,
+  "words": 288,
+  "words2": 302,
+  "differing_words": 20,
+  "substantive_words": 18,
+  "diffs": [
+   {
+    "first": "schools",
+    "second": "shools",
+    "before": "stones throw One or two",
+    "after": "of porpoises were also seen",
+    "minor": false
+   },
+   {
+    "first": "",
+    "second": "Lat 8 16 S Long 79 55 W",
+    "before": "with 55 to 58 turns",
+    "after": "The old engine shows signs",
+    "minor": false
+   },
+   {
+    "first": "drizzly",
+    "second": "drizzily",
+    "before": "weather has been cloudy and",
+    "after": "something like our N E",
+    "minor": false
+   },
+   {
+    "first": "Callao",
+    "second": "Lat 10 09 S Long 78 46 W",
+    "before": "sometimes making only 5 knots",
+    "after": "We arrived at 1 30",
+    "minor": false
+   },
+   {
+    "first": "o clock",
+    "second": "oclock",
+    "before": "Castillia this morning at 6",
+    "after": "by several officers of high",
+    "minor": true
+   }
+  ]
+ },
+ {
+  "leaf": 127,
+  "words": 278,
+  "words2": 279,
+  "differing_words": 9,
+  "substantive_words": 7,
+  "diffs": [
+   {
+    "first": "purpose",
+    "second": "purposes",
+    "before": "seeing at a glance the",
+    "after": "of the conspirators he ordered",
+    "minor": false
+   },
+   {
+    "first": "were",
+    "second": "",
+    "before": "the same as when we",
+    "after": "here before We are to",
+    "minor": false
+   },
+   {
+    "first": "today",
+    "second": "to day",
+    "before": "Everything has been very quiet",
+    "after": "and nothing of any note",
+    "minor": true
+   },
+   {
+    "first": "today received",
+    "second": "to day recieved",
+    "before": "invitation All hands coaling ship",
+    "after": "2 lighters containing about 60",
+    "minor": false
+   },
+   {
+    "first": "Anea",
+    "second": "Inca",
+    "before": "alongside in the morning The",
+    "after": "arrived with a hog boat",
+    "minor": false
+   },
+   {
+    "first": "she",
+    "second": "which",
+    "before": "are imported for the lard",
+    "after": "is made into oil The",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 128,
+  "words": 269,
+  "words2": 268,
+  "differing_words": 2,
+  "substantive_words": 2,
+  "diffs": [
+   {
+    "first": "jackknife",
+    "second": "jackaknife",
+    "before": "some whales teeth and a",
+    "after": "He had a number of",
+    "minor": false
+   },
+   {
+    "first": "not",
+    "second": "",
+    "before": "to day but I did",
+    "after": "care to remain so I",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 129,
+  "words": 295,
+  "words2": 295,
+  "differing_words": 4,
+  "substantive_words": 4,
+  "diffs": [
+   {
+    "first": "received",
+    "second": "recieved",
+    "before": "the officers and men Some",
+    "after": "nothing and indulged in all",
+    "minor": false
+   },
+   {
+    "first": "squandris",
+    "second": "quandries",
+    "before": "indulged in all kinds of",
+    "after": "in consequence while others of",
+    "minor": false
+   },
+   {
+    "first": "received",
+    "second": "recieved",
+    "before": "fit for ears polite I",
+    "after": "one that has been three",
+    "minor": false
+   },
+   {
+    "first": "raised",
+    "second": "razeed",
+    "before": "one of their old frigates",
+    "after": "to a sloop of war",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 130,
+  "words": 317,
+  "words2": 316,
+  "differing_words": 10,
+  "substantive_words": 8,
+  "diffs": [
+   {
+    "first": "pickly",
+    "second": "rickety",
+    "before": "The first target was a",
+    "after": "trap with an upright spar",
+    "minor": false
+   },
+   {
+    "first": "piers about",
+    "second": "pieces also",
+    "before": "an upright spar and cross",
+    "after": "the top and bottom and",
+    "minor": false
+   },
+   {
+    "first": "water",
+    "second": "walter",
+    "before": "be kept upright in the",
+    "after": "by bags of shot and",
+    "minor": false
+   },
+   {
+    "first": "slackened",
+    "second": "launched",
+    "before": "passing Lorenzo the trap was",
+    "after": "and a boat lowered to",
+    "minor": false
+   },
+   {
+    "first": "plump",
+    "second": "lump",
+    "before": "affair tumbled together in a",
+    "after": "and disabled it for one",
+    "minor": false
+   },
+   {
+    "first": "like",
+    "second": "tire",
+    "before": "We could see the balls",
+    "after": "as they went flying through",
+    "minor": false
+   },
+   {
+    "first": "o clock",
+    "second": "oclock",
+    "before": "We arrived here about 3",
+    "after": "via the Chinchas and anchored",
+    "minor": true
+   },
+   {
+    "first": "Lieut",
+    "second": "Leuf",
+    "before": "the islands and the first",
+    "after": "went aboard of one or",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 131,
+  "words": 335,
+  "words2": 336,
+  "differing_words": 7,
+  "substantive_words": 5,
+  "diffs": [
+   {
+    "first": "part",
+    "second": "party",
+    "before": "large",
+    "after": "of ladies and gentlemen were",
+    "minor": false
+   },
+   {
+    "first": "chutes",
+    "second": "shutes",
+    "before": "for transporting it to the",
+    "after": "where it is taken by",
+    "minor": false
+   },
+   {
+    "first": "informed",
+    "second": "inf ormed",
+    "before": "of the cars I was",
+    "after": "that the guano has all",
+    "minor": true
+   },
+   {
+    "first": "exercise",
+    "second": "exercis",
+    "before": "the supply fails it will",
+    "after": "the abilities of their rulers",
+    "minor": false
+   },
+   {
+    "first": "means",
+    "second": "dimes",
+    "before": "their rulers to procure the",
+    "after": "for the national expenditures From",
+    "minor": false
+   },
+   {
+    "first": "There",
+    "second": "Theres",
+    "before": "also conveniences for unloading lighters",
+    "after": "is a great deal of",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 132,
+  "words": 306,
+  "words2": 316,
+  "differing_words": 19,
+  "substantive_words": 17,
+  "diffs": [
+   {
+    "first": "",
+    "second": "Dec Sat 8th",
+    "before": "",
+    "after": "I went ashore with Beehler",
+    "minor": false
+   },
+   {
+    "first": "Beehler",
+    "second": "Beuhler",
+    "before": "I went ashore with",
+    "after": "this forenoon to see what",
+    "minor": false
+   },
+   {
+    "first": "completly",
+    "second": "completely",
+    "before": "and a two hours inspection",
+    "after": "satisfied me and I never",
+    "minor": false
+   },
+   {
+    "first": "",
+    "second": "a",
+    "before": "had signs of hotel and",
+    "after": "Fonda in the fond expectation",
+    "minor": false
+   },
+   {
+    "first": "expectation",
+    "second": "expect ation",
+    "before": "and Fonda in the fond",
+    "after": "of finding something to eat",
+    "minor": true
+   },
+   {
+    "first": "quadrille",
+    "second": "quartette",
+    "before": "the profession In one a",
+    "after": "of hombres were talking very",
+    "minor": false
+   },
+   {
+    "first": "appears",
+    "second": "appeared",
+    "before": "Fonda an old crosseyed woman",
+    "after": "to be the mayor domo",
+    "minor": false
+   },
+   {
+    "first": "",
+    "second": "Sund 9",
+    "before": "but none hit the mark",
+    "after": "We left for Callao this",
+    "minor": false
+   },
+   {
+    "first": "s",
+    "second": "",
+    "before": "We left for Callao this",
+    "after": "afternoon stopping a few minutes",
+    "minor": false
+   },
+   {
+    "first": "Chinehas",
+    "second": "Chinchas",
+    "before": "a few minutes at the",
+    "after": "After leaving the islands we",
+    "minor": false
+   },
+   {
+    "first": "",
+    "second": "Mond 10th",
+    "before": "wind was fresh and fair",
+    "after": "Callao Back again in our",
+    "minor": false
+   },
+   {
+    "first": "",
+    "second": "Tues 11th",
+    "before": "Commodore sends us away again",
+    "after": "Nothing to write about but",
+    "minor": false
+   },
+   {
+    "first": "daily",
+    "second": "duty",
+    "before": "but the usual routine of",
+    "after": "",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 133,
+  "words": 300,
+  "words2": 304,
+  "differing_words": 16,
+  "substantive_words": 14,
+  "diffs": [
+   {
+    "first": "",
+    "second": "Dec Wednes 12th",
+    "before": "",
+    "after": "The mail steamer came in",
+    "minor": false
+   },
+   {
+    "first": "in from",
+    "second": "",
+    "before": "The mail steamer came",
+    "after": "in from Valparaiso last night",
+    "minor": false
+   },
+   {
+    "first": "",
+    "second": "Mond 17th",
+    "before": "day and a cool breeze",
+    "after": "Nothing but the dull monotony",
+    "minor": false
+   },
+   {
+    "first": "fast",
+    "second": "",
+    "before": "routine on board for the",
+    "after": "few days and nothing of",
+    "minor": false
+   },
+   {
+    "first": "",
+    "second": "Sund 23d",
+    "before": "which will be very acceptable",
+    "after": "Since I made my last",
+    "minor": false
+   },
+   {
+    "first": "",
+    "second": "ve",
+    "before": "be very acceptable Since I",
+    "after": "made my last entry we",
+    "minor": false
+   },
+   {
+    "first": "Arizona",
+    "second": "Arizonia",
+    "before": "go on as usual The",
+    "after": "frigate came over from Lorenzo",
+    "minor": false
+   },
+   {
+    "first": "Chilian",
+    "second": "Thisbee",
+    "before": "for a short time The",
+    "after": "sloop of war French got",
+    "minor": false
+   },
+   {
+    "first": "Naney",
+    "second": "Nancy",
+    "before": "the great alarm of Miss",
+    "after": "who contrived to get in",
+    "minor": false
+   },
+   {
+    "first": "o clock",
+    "second": "oclock",
+    "before": "wanderers returned by the one",
+    "after": "boat looking rather seedy and",
+    "minor": true
+   }
+  ]
+ },
+ {
+  "leaf": 134,
+  "words": 290,
+  "words2": 293,
+  "differing_words": 9,
+  "substantive_words": 7,
+  "diffs": [
+   {
+    "first": "",
+    "second": "Christmas Tues Dec 25th",
+    "before": "",
+    "after": "What pleasant family greetings and",
+    "minor": false
+   },
+   {
+    "first": "sale",
+    "second": "sal",
+    "before": "fancy articles were offered for",
+    "after": "were temporarily put up for",
+    "minor": false
+   },
+   {
+    "first": "mestizos",
+    "second": "natives",
+    "before": "other refreshments The negroes and",
+    "after": "had their cooking utensils in",
+    "minor": false
+   },
+   {
+    "first": "in",
+    "second": "if",
+    "before": "mestizos had their cooking utensils",
+    "after": "full array and all kinds",
+    "minor": false
+   },
+   {
+    "first": "evening s",
+    "second": "evenings",
+    "before": "the priests and finished my",
+    "after": "ramble in the Plaza where",
+    "minor": true
+   }
+  ]
+ },
+ {
+  "leaf": 135,
+  "words": 272,
+  "words2": 281,
+  "differing_words": 16,
+  "substantive_words": 16,
+  "diffs": [
+   {
+    "first": "",
+    "second": "Jan 4th 1861 Mond 7th",
+    "before": "",
+    "after": "The usual monotony of ship",
+    "minor": false
+   },
+   {
+    "first": "",
+    "second": "Wednes 9th",
+    "before": "studying for the expected examination",
+    "after": "A very pleasant day several",
+    "minor": false
+   },
+   {
+    "first": "Buchanta",
+    "second": "Bachanta",
+    "before": "two or three sailed The",
+    "after": "steam frigate of 50 guns",
+    "minor": false
+   },
+   {
+    "first": "Wit",
+    "second": "whit",
+    "before": "with Rear Admiral of the",
+    "after": "who is the flag officer",
+    "minor": false
+   },
+   {
+    "first": "",
+    "second": "Thurs 10th",
+    "before": "distance astern of our ship",
+    "after": "The Buchanta saluted the fort",
+    "minor": false
+   },
+   {
+    "first": "Buchanta",
+    "second": "Bachanta",
+    "before": "astern of our ship The",
+    "after": "saluted the fort this morning",
+    "minor": false
+   },
+   {
+    "first": "fort",
+    "second": "port",
+    "before": "ship The Buchanta saluted the",
+    "after": "this morning with 21 guns",
+    "minor": false
+   },
+   {
+    "first": "love",
+    "second": "one",
+    "before": "fight probably with a real",
+    "after": "in view with the Bolivians",
+    "minor": false
+   },
+   {
+    "first": "department",
+    "second": "deportment",
+    "before": "pointed suggestions about the general",
+    "after": "of the Engineers which afforded",
+    "minor": false
+   },
+   {
+    "first": "recover",
+    "second": "wear",
+    "before": "and the old fellow will",
+    "after": "his good humor again",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 136,
+  "words": 296,
+  "words2": 301,
+  "differing_words": 11,
+  "substantive_words": 9,
+  "diffs": [
+   {
+    "first": "",
+    "second": "Fri 11th",
+    "before": "",
+    "after": "The 2d cutter went over",
+    "minor": false
+   },
+   {
+    "first": "o clock",
+    "second": "oclock",
+    "before": "morning and returned about 9",
+    "after": "with a large number of",
+    "minor": true
+   },
+   {
+    "first": "",
+    "second": "Sat 12th",
+    "before": "heads with his indelible mark",
+    "after": "All hands have had a",
+    "minor": false
+   },
+   {
+    "first": "Buchanta",
+    "second": "Bachanta",
+    "before": "as suits their fancy The",
+    "after": "has been blazing away a",
+    "minor": false
+   },
+   {
+    "first": "",
+    "second": "Sund 13th",
+    "before": "on the 14th for Panama",
+    "after": "Mr Pearson and a friend",
+    "minor": false
+   },
+   {
+    "first": "Buchanta",
+    "second": "Bachanta",
+    "before": "afterwards went on board the",
+    "after": "to see the machinery of",
+    "minor": false
+   },
+   {
+    "first": "are",
+    "second": "were",
+    "before": "Field London The Asst Engrs",
+    "after": "very attentive and polite to",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 137,
+  "words": 266,
+  "words2": 276,
+  "differing_words": 15,
+  "substantive_words": 15,
+  "diffs": [
+   {
+    "first": "",
+    "second": "Tues 15th",
+    "before": "we stayed there very well",
+    "after": "Everything quiet to day Castilla",
+    "minor": false
+   },
+   {
+    "first": "Buchanta",
+    "second": "Bachanta",
+    "before": "of the officers of the",
+    "after": "visited our ship to day",
+    "minor": false
+   },
+   {
+    "first": "",
+    "second": "Wednes 16th",
+    "before": "the first thing to do",
+    "after": "Our valiant commander dined with",
+    "minor": false
+   },
+   {
+    "first": "",
+    "second": "Thurs 17th",
+    "before": "quiet as a Puritan Sunday",
+    "after": "The Ward Room had the",
+    "minor": false
+   },
+   {
+    "first": "",
+    "second": "Sund 2 th",
+    "before": "which accounts for the attentions",
+    "after": "News from home again yesterday",
+    "minor": false
+   },
+   {
+    "first": "until",
+    "second": "untill",
+    "before": "short time longer in force",
+    "after": "they can find some proper",
+    "minor": false
+   },
+   {
+    "first": "one",
+    "second": "on",
+    "before": "out of the Union in",
+    "after": "sense and not out in",
+    "minor": false
+   },
+   {
+    "first": "near a",
+    "second": "rear d at",
+    "before": "earn their bread much more",
+    "after": "wealthy nation as they now",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 138,
+  "words": 295,
+  "words2": 299,
+  "differing_words": 8,
+  "substantive_words": 8,
+  "diffs": [
+   {
+    "first": "Assit",
+    "second": "Asst",
+    "before": "all well Some of the",
+    "after": "Engineers of the Buchanta made",
+    "minor": false
+   },
+   {
+    "first": "Buchanta",
+    "second": "Bachanta",
+    "before": "the Assit Engineers of the",
+    "after": "made us a short call",
+    "minor": false
+   },
+   {
+    "first": "",
+    "second": "Wednes 23d",
+    "before": "fine and everything is quiet",
+    "after": "The Admiral inspected the Calypso",
+    "minor": false
+   },
+   {
+    "first": "",
+    "second": "Fri 25th",
+    "before": "recreation while we remain here",
+    "after": "The Saranac arrived this morning",
+    "minor": false
+   },
+   {
+    "first": "her",
+    "second": "their",
+    "before": "most indolent life One of",
+    "after": "officers the Purser got most",
+    "minor": false
+   },
+   {
+    "first": "and",
+    "second": "at",
+    "before": "of our ship this evening",
+    "after": "went away in high dudgeon",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 139,
+  "words": 304,
+  "words2": 305,
+  "differing_words": 5,
+  "substantive_words": 5,
+  "diffs": [
+   {
+    "first": "Buchanta",
+    "second": "Bachanta",
+    "before": "made a visit to the",
+    "after": "this afternoon and had a",
+    "minor": false
+   },
+   {
+    "first": "agreeable",
+    "second": "agreable",
+    "before": "afternoon and had a very",
+    "after": "time with the Engineers Mess",
+    "minor": false
+   },
+   {
+    "first": "supernumeraries",
+    "second": "supernumaries",
+    "before": "six Asst Engineers and two",
+    "after": "and a jolly fine mess",
+    "minor": false
+   },
+   {
+    "first": "",
+    "second": "of",
+    "before": "The English have upwards of",
+    "after": "400 steamers while we have",
+    "minor": false
+   },
+   {
+    "first": "Buchanta",
+    "second": "Bachanta",
+    "before": "have less than 40 The",
+    "after": "has a great many officers",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 140,
+  "words": 285,
+  "words2": 285,
+  "differing_words": 5,
+  "substantive_words": 3,
+  "diffs": [
+   {
+    "first": "rangements",
+    "second": "angements",
+    "before": "much inferior in her ar",
+    "after": "and power of her battery",
+    "minor": false
+   },
+   {
+    "first": "disagreeable",
+    "second": "disagreable",
+    "before": "which gives her a very",
+    "after": "smell between the decks However",
+    "minor": false
+   },
+   {
+    "first": "",
+    "second": "then",
+    "before": "be a general delivery when",
+    "after": "they arrive at Vancouver s",
+    "minor": false
+   },
+   {
+    "first": "Vancouver s",
+    "second": "Vancouvers",
+    "before": "delivery when they arrive at",
+    "after": "Island One of the renowned",
+    "minor": true
+   }
+  ]
+ },
+ {
+  "leaf": 141,
+  "words": 298,
+  "words2": 307,
+  "differing_words": 11,
+  "substantive_words": 9,
+  "diffs": [
+   {
+    "first": "",
+    "second": "Sund 27",
+    "before": "",
+    "after": "Three of our mess were",
+    "minor": false
+   },
+   {
+    "first": "",
+    "second": "Thurs 28",
+    "before": "a fine breeze all day",
+    "after": "A very beautiful day Several",
+    "minor": false
+   },
+   {
+    "first": "Shibee",
+    "second": "Thisbee",
+    "before": "Among the latter was the",
+    "after": "which sailed for home after",
+    "minor": false
+   },
+   {
+    "first": "",
+    "second": "so",
+    "before": "out and there are many",
+    "after": "happy hearts on board to",
+    "minor": false
+   },
+   {
+    "first": "",
+    "second": "Sund Feb 3d",
+    "before": "item in purchasing articles here",
+    "after": "A very quiet still day",
+    "minor": false
+   },
+   {
+    "first": "messroom",
+    "second": "mess room",
+    "before": "very still here in our",
+    "after": "Some of the officers of",
+    "minor": true
+   }
+  ]
+ },
+ {
+  "leaf": 142,
+  "words": 299,
+  "words2": 301,
+  "differing_words": 8,
+  "substantive_words": 8,
+  "diffs": [
+   {
+    "first": "Col",
+    "second": "Coll",
+    "before": "and Stripes have been made",
+    "after": "Anderson is in Fort Sumpter",
+    "minor": false
+   },
+   {
+    "first": "received",
+    "second": "recieved",
+    "before": "the effect that Anderson had",
+    "after": "a reinforcement of 250 men",
+    "minor": false
+   },
+   {
+    "first": "way",
+    "second": "war",
+    "before": "have a taste of practical",
+    "after": "if they persist in their",
+    "minor": false
+   },
+   {
+    "first": "all",
+    "second": "ball",
+    "before": "if she can be closed",
+    "after": "around it will not be",
+    "minor": false
+   },
+   {
+    "first": "",
+    "second": "Sat 9th",
+    "before": "the island on the occasion",
+    "after": "A very dull week with",
+    "minor": false
+   },
+   {
+    "first": "dull",
+    "second": "full",
+    "before": "on the occasion A very",
+    "after": "week with us here on",
+    "minor": false
+   },
+   {
+    "first": "bubbly",
+    "second": "lubberly",
+    "before": "leaving port was the most",
+    "after": "affair of the kind I",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 143,
+  "words": 282,
+  "words2": 284,
+  "differing_words": 7,
+  "substantive_words": 7,
+  "diffs": [
+   {
+    "first": "Sim",
+    "second": "Jim",
+    "before": "",
+    "after": "can take courage I was",
+    "minor": false
+   },
+   {
+    "first": "showed",
+    "second": "shoved",
+    "before": "twice at them when they",
+    "after": "off It appears they have",
+    "minor": false
+   },
+   {
+    "first": "some",
+    "second": "soone",
+    "before": "when the ship was here",
+    "after": "time ago and they took",
+    "minor": false
+   },
+   {
+    "first": "seargeant",
+    "second": "seargent",
+    "before": "guard of marines with the",
+    "after": "were sent aboard to keep",
+    "minor": false
+   },
+   {
+    "first": "nusance",
+    "second": "nuisance",
+    "before": "best remedy for this great",
+    "after": "and a few examples ought",
+    "minor": false
+   },
+   {
+    "first": "",
+    "second": "Sund 17th",
+    "before": "be made of the devils",
+    "after": "We have had a very",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 144,
+  "words": 310,
+  "words2": 309,
+  "differing_words": 9,
+  "substantive_words": 5,
+  "diffs": [
+   {
+    "first": "Feb",
+    "second": "",
+    "before": "",
+    "after": "Carnival During the first three",
+    "minor": false
+   },
+   {
+    "first": "balconies",
+    "second": "balconie",
+    "before": "take their positions in the",
+    "after": "and verandahs armed with cups",
+    "minor": false
+   },
+   {
+    "first": "enemy s",
+    "second": "enemys",
+    "before": "the privilege of storming the",
+    "after": "position and turning their weapons",
+    "minor": true
+   },
+   {
+    "first": "vigilant",
+    "second": "vigillant",
+    "before": "pedestrian and by keeping a",
+    "after": "lookout one can sometimes accomplish",
+    "minor": false
+   },
+   {
+    "first": "everyone",
+    "second": "every one",
+    "before": "of eggshells is enormous for",
+    "after": "feels in duty bound to",
+    "minor": true
+   },
+   {
+    "first": "missile",
+    "second": "missle",
+    "before": "to suffer Another more elegant",
+    "after": "is the wax eggs filled",
+    "minor": false
+   },
+   {
+    "first": "aquaintance",
+    "second": "acquaintance",
+    "before": "on any particular friend or",
+    "after": "as a token of esteem",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 145,
+  "words": 327,
+  "words2": 326,
+  "differing_words": 2,
+  "substantive_words": 2,
+  "diffs": [
+   {
+    "first": "Feb",
+    "second": "",
+    "before": "",
+    "after": "and friendship and is a",
+    "minor": false
+   },
+   {
+    "first": "sealing",
+    "second": "scaling",
+    "before": "of men go around with",
+    "after": "ladders and take the balconies",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 146,
+  "words": 302,
+  "words2": 303,
+  "differing_words": 9,
+  "substantive_words": 7,
+  "diffs": [
+   {
+    "first": "Chicha",
+    "second": "Chiche",
+    "before": "blow out eating fish drinking",
+    "after": "and Pisco and dance the",
+    "minor": false
+   },
+   {
+    "first": "dance",
+    "second": "dancy",
+    "before": "drinking Chicha and Pisco and",
+    "after": "the Nama Zuake I went",
+    "minor": false
+   },
+   {
+    "first": "Nama Zuake",
+    "second": "Sama Quake",
+    "before": "and Pisco and dance the",
+    "after": "I went down a short",
+    "minor": false
+   },
+   {
+    "first": "rehearsa",
+    "second": "rehesdsa",
+    "before": "actors were exhausted when the",
+    "after": "terminated the music with a",
+    "minor": false
+   },
+   {
+    "first": "",
+    "second": "„",
+    "before": "when the rehearsa terminated the",
+    "after": "music with a violent effort",
+    "minor": false
+   },
+   {
+    "first": "",
+    "second": "“",
+    "before": "the rehearsa terminated the music",
+    "after": "with a violent effort from",
+    "minor": false
+   },
+   {
+    "first": "Satan s",
+    "second": "Satans",
+    "before": "spectators a faint idea of",
+    "after": "domicil Good nature seemed to",
+    "minor": true
+   }
+  ]
+ },
+ {
+  "leaf": 147,
+  "words": 321,
+  "words2": 320,
+  "differing_words": 13,
+  "substantive_words": 13,
+  "diffs": [
+   {
+    "first": "Feb",
+    "second": "",
+    "before": "",
+    "after": "which the former was killed",
+    "minor": false
+   },
+   {
+    "first": "fireeaters",
+    "second": "fireaters",
+    "before": "cause for alarm as the",
+    "after": "have taken possesion of the",
+    "minor": false
+   },
+   {
+    "first": "possesion",
+    "second": "posession",
+    "before": "as the fireeaters have taken",
+    "after": "of the forts and arsenals",
+    "minor": false
+   },
+   {
+    "first": "government have",
+    "second": "goverment hase",
+    "before": "and open civil war The",
+    "after": "taken a firmer stand which",
+    "minor": false
+   },
+   {
+    "first": "&",
+    "second": "a",
+    "before": "week will settle the controversy",
+    "after": "give peace and quiet to",
+    "minor": false
+   },
+   {
+    "first": "received",
+    "second": "recieved",
+    "before": "to the coun try I",
+    "after": "two letters with good news",
+    "minor": false
+   },
+   {
+    "first": "& C",
+    "second": "H",
+    "before": "the monied interests of F",
+    "after": "and it will be long",
+    "minor": false
+   },
+   {
+    "first": "permits",
+    "second": "recruits",
+    "before": "and on the port for",
+    "after": "It was a very pleasant",
+    "minor": false
+   },
+   {
+    "first": "B Havens",
+    "second": "F H Cravers",
+    "before": "are two more of the",
+    "after": "He made me a present",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 148,
+  "words": 301,
+  "words2": 297,
+  "differing_words": 9,
+  "substantive_words": 7,
+  "diffs": [
+   {
+    "first": "Fri 22d Washington s",
+    "second": "Washingtons",
+    "before": "",
+    "after": "Birthday but no salute from",
+    "minor": false
+   },
+   {
+    "first": "one shore",
+    "second": "ohehore",
+    "before": "we should salute but our",
+    "after": "Betty informed him that he",
+    "minor": false
+   },
+   {
+    "first": "Frenchman s",
+    "second": "Frenchmans",
+    "before": "sounded very strange on the",
+    "after": "ears To day as I",
+    "minor": true
+   },
+   {
+    "first": "",
+    "second": "day",
+    "before": "on duty A very fine",
+    "after": "and very quiet too A",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 149,
+  "words": 290,
+  "words2": 291,
+  "differing_words": 6,
+  "substantive_words": 6,
+  "diffs": [
+   {
+    "first": "$3",
+    "second": "$5",
+    "before": "7 hours a day wages",
+    "after": "00 This job will reflect",
+    "minor": false
+   },
+   {
+    "first": "Guayaquil",
+    "second": "Guayaguil",
+    "before": "the steamer running ashore in",
+    "after": "river One of the intermediate",
+    "minor": false
+   },
+   {
+    "first": "steamers",
+    "second": "ste mers",
+    "before": "river One of the intermediate",
+    "after": "brought the mails and passengers",
+    "minor": false
+   },
+   {
+    "first": "receive",
+    "second": "recieve",
+    "before": "to retreat I did not",
+    "after": "a thing my papers having",
+    "minor": false
+   },
+   {
+    "first": "Guayaquil",
+    "second": "Guayaguil",
+    "before": "Calypso sailed this week for",
+    "after": "The Calanthe has been over",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 150,
+  "words": 265,
+  "words2": 264,
+  "differing_words": 8,
+  "substantive_words": 4,
+  "diffs": [
+   {
+    "first": "March",
+    "second": "",
+    "before": "",
+    "after": "occurred this week on our",
+    "minor": false
+   },
+   {
+    "first": "shaves",
+    "second": "shaved",
+    "before": "so much excited that he",
+    "after": "off his whiskers to avoid",
+    "minor": false
+   },
+   {
+    "first": "quarantined",
+    "second": "quarintined",
+    "before": "to avoid recognition and has",
+    "after": "himself A more egregious ass",
+    "minor": false
+   },
+   {
+    "first": "ship s",
+    "second": "ships",
+    "before": "conduct has excessively amused the",
+    "after": "company The percentage on American",
+    "minor": true
+   },
+   {
+    "first": "Sat",
+    "second": "Fri",
+    "before": "The Saranac arrived from Valparaiso",
+    "after": "evening and took a berth",
+    "minor": false
+   },
+   {
+    "first": "remained",
+    "second": "rem ained",
+    "before": "to Lima last evening and",
+    "after": "untill this morning There was",
+    "minor": true
+   }
+  ]
+ },
+ {
+  "leaf": 151,
+  "words": 333,
+  "words2": 331,
+  "differing_words": 8,
+  "substantive_words": 4,
+  "diffs": [
+   {
+    "first": "Guayaquil This",
+    "second": "Guayaguil Tues",
+    "before": "Saranac sailed for Panama via",
+    "after": "morning all well Her officers",
+    "minor": false
+   },
+   {
+    "first": "Excellency s",
+    "second": "Excellencys",
+    "before": "arrival of the steamer His",
+    "after": "servant informed the authorities of",
+    "minor": true
+   },
+   {
+    "first": "mattresses",
+    "second": "mattrasses",
+    "before": "concealed under a pile of",
+    "after": "and removed to a Peruvian",
+    "minor": false
+   },
+   {
+    "first": "fine",
+    "second": "fun",
+    "before": "ashore there would have been",
+    "after": "for a week as Castilla",
+    "minor": false
+   },
+   {
+    "first": "Christ s",
+    "second": "Christs",
+    "before": "to see the representation of",
+    "after": "entry into Jerusalem but the",
+    "minor": true
+   }
+  ]
+ },
+ {
+  "leaf": 152,
+  "words": 343,
+  "words2": 341,
+  "differing_words": 4,
+  "substantive_words": 4,
+  "diffs": [
+   {
+    "first": "March",
+    "second": "",
+    "before": "",
+    "after": "and a figure representing the",
+    "minor": false
+   },
+   {
+    "first": "they",
+    "second": "",
+    "before": "spirit suggested to me that",
+    "after": "the different shades might possibly",
+    "minor": false
+   },
+   {
+    "first": "juie",
+    "second": "piece",
+    "before": "the band playing a solemn",
+    "after": "of music The mail arrived",
+    "minor": false
+   },
+   {
+    "first": "piest",
+    "second": "pickest",
+    "before": "with people dressed in their",
+    "after": "attire and presenting a most",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 153,
+  "words": 331,
+  "words2": 327,
+  "differing_words": 9,
+  "substantive_words": 5,
+  "diffs": [
+   {
+    "first": "March April",
+    "second": "",
+    "before": "",
+    "after": "male and female soldier and",
+    "minor": false
+   },
+   {
+    "first": "o clock",
+    "second": "oclock",
+    "before": "began to leave about nine",
+    "after": "and by ten there were",
+    "minor": true
+   },
+   {
+    "first": "o clock",
+    "second": "oclock",
+    "before": "colors half mast At nine",
+    "after": "Fri morn the castle fired",
+    "minor": true
+   },
+   {
+    "first": "Stombey",
+    "second": "Tombez",
+    "before": "to the island in the",
+    "after": "last eve and returned this",
+    "minor": false
+   },
+   {
+    "first": "hosses",
+    "second": "brasses",
+    "before": "Tues to try the new",
+    "after": "but it is not decided",
+    "minor": false
+   },
+   {
+    "first": "received",
+    "second": "recieved",
+    "before": "here for some time We",
+    "after": "a mail",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 154,
+  "words": 284,
+  "words2": 283,
+  "differing_words": 11,
+  "substantive_words": 7,
+  "diffs": [
+   {
+    "first": "April",
+    "second": "",
+    "before": "",
+    "after": "from Panama on Tues morning",
+    "minor": false
+   },
+   {
+    "first": "received",
+    "second": "recieved",
+    "before": "hand that I should have",
+    "after": "in Jan There is some",
+    "minor": false
+   },
+   {
+    "first": "ondents",
+    "second": "ondants",
+    "before": "O department or my corresp",
+    "after": "are very tardy in acknowledging",
+    "minor": false
+   },
+   {
+    "first": "received",
+    "second": "recieved",
+    "before": "my letters for I have",
+    "after": "no letter for the last",
+    "minor": false
+   },
+   {
+    "first": "indefinite",
+    "second": "indifinite",
+    "before": "the last steamer were rather",
+    "after": "and somewhat exciting Mr Lincoln",
+    "minor": false
+   },
+   {
+    "first": "collecting",
+    "second": "coll ecting",
+    "before": "to the southern forts and",
+    "after": "the revenue in the gulph",
+    "minor": true
+   },
+   {
+    "first": "government",
+    "second": "goverment",
+    "before": "be ordered home to sustain",
+    "after": "in enforcing the laws but",
+    "minor": false
+   },
+   {
+    "first": "ship s",
+    "second": "ships",
+    "before": "north A number of the",
+    "after": "company have been afflicted with",
+    "minor": true
+   },
+   {
+    "first": "and",
+    "second": "any",
+    "before": "circus arrived here this week",
+    "after": "give their first entertainment this",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 155,
+  "words": 280,
+  "words2": 279,
+  "differing_words": 10,
+  "substantive_words": 6,
+  "diffs": [
+   {
+    "first": "Master s",
+    "second": "Masters",
+    "before": "account of the absence of",
+    "after": "mate Boardman who was not",
+    "minor": true
+   },
+   {
+    "first": "coinciding",
+    "second": "coneiding",
+    "before": "the nature of such exibitions",
+    "after": "with the feelings of the",
+    "minor": false
+   },
+   {
+    "first": "The",
+    "second": "There",
+    "before": "of the secession movement there",
+    "after": "circus performed to day in",
+    "minor": false
+   },
+   {
+    "first": "Plaza",
+    "second": "Place",
+    "before": "performed to day in the",
+    "after": "de Acho and attracted an",
+    "minor": false
+   },
+   {
+    "first": "estimated",
+    "second": "esti mated",
+    "before": "and attracted an immense crowd",
+    "after": "from 10 000 to 15",
+    "minor": true
+   },
+   {
+    "first": "8 000",
+    "second": "$7000",
+    "before": "000 to 15 000 Over",
+    "after": "were taken before the entertainment",
+    "minor": false
+   },
+   {
+    "first": "quiet",
+    "second": "quite",
+    "before": "wealth It has been very",
+    "after": "here this week very little",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 156,
+  "words": 327,
+  "words2": 323,
+  "differing_words": 10,
+  "substantive_words": 8,
+  "diffs": [
+   {
+    "first": "Callao April Sund 21st",
+    "second": "",
+    "before": "",
+    "after": "A very quiet day on",
+    "minor": false
+   },
+   {
+    "first": "government",
+    "second": "goverment",
+    "before": "less the seceders attack the",
+    "after": "forces Lincoln s policy seems",
+    "minor": false
+   },
+   {
+    "first": "Lincoln s",
+    "second": "Lincolns",
+    "before": "seceders attack the government forces",
+    "after": "policy seems to confound the",
+    "minor": true
+   },
+   {
+    "first": "received",
+    "second": "recieved",
+    "before": "the re volted states I",
+    "after": "a letter from home with",
+    "minor": false
+   },
+   {
+    "first": "",
+    "second": "success",
+    "before": "success in his efforts and",
+    "after": "good health to carry them",
+    "minor": false
+   },
+   {
+    "first": "burghmasters",
+    "second": "burghomasters",
+    "before": "of the day and the",
+    "after": "will have to sail by",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 157,
+  "words": 306,
+  "words2": 307,
+  "differing_words": 8,
+  "substantive_words": 4,
+  "diffs": [
+   {
+    "first": "Captain s",
+    "second": "Captains",
+    "before": "slightly erratic and smote the",
+    "after": "lady with an iron belaying",
+    "minor": true
+   },
+   {
+    "first": "sergeant",
+    "second": "sargeant",
+    "before": "very interesting scene occurred The",
+    "after": "reported everything quiet in Warsaw",
+    "minor": false
+   },
+   {
+    "first": "Iroingo",
+    "second": "Trouin 90",
+    "before": "when he left The Dupay",
+    "after": "gun ship flag ship of",
+    "minor": false
+   },
+   {
+    "first": "gaffs",
+    "second": "yaffs",
+    "before": "but most lubberly rigged the",
+    "after": "of the fore and aft",
+    "minor": false
+   },
+   {
+    "first": "anything",
+    "second": "any thing",
+    "before": "were almost upright and looked",
+    "after": "but seamen like Probably she",
+    "minor": true
+   }
+  ]
+ },
+ {
+  "leaf": 158,
+  "words": 296,
+  "words2": 297,
+  "differing_words": 13,
+  "substantive_words": 13,
+  "diffs": [
+   {
+    "first": "munificently",
+    "second": "munificiently",
+    "before": "who will never give very",
+    "after": "for charitable objects unless there",
+    "minor": false
+   },
+   {
+    "first": "lift",
+    "second": "left",
+    "before": "enjoyed their visit highly and",
+    "after": "the ship in the sundown",
+    "minor": false
+   },
+   {
+    "first": "Trouine",
+    "second": "Trouin",
+    "before": "the sundown boat The Dupay",
+    "after": "returned from Lorenzo three days",
+    "minor": false
+   },
+   {
+    "first": "practicing",
+    "second": "practiceing",
+    "before": "ago where she had been",
+    "after": "her battery and anchored a",
+    "minor": false
+   },
+   {
+    "first": "received",
+    "second": "recieved",
+    "before": "salutes with the castle We",
+    "after": "an addition to our ships",
+    "minor": false
+   },
+   {
+    "first": "received",
+    "second": "recieved",
+    "before": "hearty as can be We",
+    "after": "a mail from the states",
+    "minor": false
+   },
+   {
+    "first": "government",
+    "second": "goverment",
+    "before": "items and secession movements The",
+    "after": "is taking a firm stand",
+    "minor": false
+   },
+   {
+    "first": "Lorenzo",
+    "second": "Lorentzo",
+    "before": "The Carpenter went over to",
+    "after": "yesterday with the 1st cutter",
+    "minor": false
+   },
+   {
+    "first": "trip",
+    "second": "run",
+    "before": "for Pisco for a short",
+    "after": "and target practice Weighed anchor",
+    "minor": false
+   },
+   {
+    "first": "1 PM",
+    "second": "4 P M",
+    "before": "Weighed anchor this afternoon at",
+    "after": "and sailed for the Chinchas",
+    "minor": false
+   },
+   {
+    "first": "healing",
+    "second": "heating",
+    "before": "give no indi cations of",
+    "after": "yet It seems like old",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 159,
+  "words": 290,
+  "words2": 293,
+  "differing_words": 10,
+  "substantive_words": 8,
+  "diffs": [
+   {
+    "first": "Piseo",
+    "second": "Pisco",
+    "before": "the screw fresh breeze ahead",
+    "after": "Anchored this morning about 9",
+    "minor": false
+   },
+   {
+    "first": "to morrow",
+    "second": "tomorrow",
+    "before": "we return to the Chinchas",
+    "after": "and shall remain there a",
+    "minor": true
+   },
+   {
+    "first": "government",
+    "second": "goverment",
+    "before": "at the islands now the",
+    "after": "having reduced the shipments in",
+    "minor": false
+   },
+   {
+    "first": "Piseo",
+    "second": "Pisco",
+    "before": "improved the occasion to visit",
+    "after": "a two hours inspection having",
+    "minor": false
+   },
+   {
+    "first": "",
+    "second": "Island San Lorenzo",
+    "before": "by some of the officials",
+    "after": "We anchored here this afternoon",
+    "minor": false
+   },
+   {
+    "first": "",
+    "second": "was",
+    "before": "knots As a consequence Lorenzo",
+    "after": "not in sight this morning",
+    "minor": false
+   },
+   {
+    "first": "pitable",
+    "second": "pitiable",
+    "before": "in the navy is truly",
+    "after": "and he should be kept",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 160,
+  "words": 316,
+  "words2": 316,
+  "differing_words": 5,
+  "substantive_words": 5,
+  "diffs": [
+   {
+    "first": "",
+    "second": "I",
+    "before": "Island is greatly reduced since",
+    "after": "was here twelve years ago",
+    "minor": false
+   },
+   {
+    "first": "government",
+    "second": "goverment",
+    "before": "not been touched yet The",
+    "after": "has curtailed the ship ment",
+    "minor": false
+   },
+   {
+    "first": "first barge",
+    "second": "fine large",
+    "before": "street of rum shops A",
+    "after": "pier has also been built",
+    "minor": false
+   },
+   {
+    "first": "to",
+    "second": "",
+    "before": "are used for conveying it",
+    "after": "the lighters instead of the",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 161,
+  "words": 344,
+  "words2": 343,
+  "differing_words": 9,
+  "substantive_words": 5,
+  "diffs": [
+   {
+    "first": "sently",
+    "second": "senty",
+    "before": "time they must have standing",
+    "after": "over the guano heaps and",
+    "minor": false
+   },
+   {
+    "first": "Purser s",
+    "second": "Pursers",
+    "before": "the guano with Evans the",
+    "after": "Clerk climbed over the cliffs",
+    "minor": true
+   },
+   {
+    "first": "climbed",
+    "second": "climbered",
+    "before": "Evans the Purser s Clerk",
+    "after": "over the cliffs pelted the",
+    "minor": false
+   },
+   {
+    "first": "remain ing",
+    "second": "rem aining",
+    "before": "estimate of the amount still",
+    "after": "with its value in dollars",
+    "minor": true
+   },
+   {
+    "first": "meni",
+    "second": "nem",
+    "before": "dollars and cents and decided",
+    "after": "con that the Peruvian government",
+    "minor": false
+   },
+   {
+    "first": "government",
+    "second": "goverment",
+    "before": "meni con that the Peruvian",
+    "after": "could not do a more",
+    "minor": false
+   },
+   {
+    "first": "many",
+    "second": "may",
+    "before": "the last resting place of",
+    "after": "a wanderer who has paid",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 162,
+  "words": 331,
+  "words2": 331,
+  "differing_words": 2,
+  "substantive_words": 2,
+  "diffs": [
+   {
+    "first": "crude",
+    "second": "rude",
+    "before": "have a board with a",
+    "after": "inscription by some of their",
+    "minor": false
+   },
+   {
+    "first": "covers",
+    "second": "cover",
+    "before": "to the deceased The Chinaman",
+    "after": "their graves with small stones",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 163,
+  "words": 327,
+  "words2": 325,
+  "differing_words": 6,
+  "substantive_words": 2,
+  "diffs": [
+   {
+    "first": "so",
+    "second": "go",
+    "before": "it was of no avail",
+    "after": "he must to the great",
+    "minor": false
+   },
+   {
+    "first": "to morrow",
+    "second": "tomorrow",
+    "before": "targets for the small arms",
+    "after": "the different divisions being detailed",
+    "minor": true
+   },
+   {
+    "first": "were",
+    "second": "ware",
+    "before": "exercise All of the divisions",
+    "after": "ashore this forenoon drilling and",
+    "minor": false
+   },
+   {
+    "first": "coal heaver",
+    "second": "coalheaver",
+    "before": "give them the credit A",
+    "after": "made the best shot of",
+    "minor": true
+   }
+  ]
+ },
+ {
+  "leaf": 164,
+  "words": 314,
+  "words2": 314,
+  "differing_words": 14,
+  "substantive_words": 4,
+  "diffs": [
+   {
+    "first": "Square",
+    "second": "zouave",
+    "before": "with blank cartridge playing the",
+    "after": "drill and a variety of",
+    "minor": false
+   },
+   {
+    "first": "Sharpe s",
+    "second": "Sharpes",
+    "before": "variety of other evolutions The",
+    "after": "rifles had a precious tramp",
+    "minor": true
+   },
+   {
+    "first": "PM",
+    "second": "P M",
+    "before": "They returned aboard about 1",
+    "after": "with a fine relish for",
+    "minor": true
+   },
+   {
+    "first": "gunner s",
+    "second": "gunners",
+    "before": "satisfied with the frolic The",
+    "after": "mate looked as savage as",
+    "minor": true
+   },
+   {
+    "first": "butcher s",
+    "second": "butchers",
+    "before": "looked as savage as a",
+    "after": "dog when the arms were",
+    "minor": true
+   },
+   {
+    "first": "PM",
+    "second": "P M",
+    "before": "inside and out At 3",
+    "after": "we weighed anchor and steamed",
+    "minor": true
+   },
+   {
+    "first": "Corneille",
+    "second": "Corneillsa",
+    "before": "here and the French sloop",
+    "after": "the same vessel that we",
+    "minor": false
+   },
+   {
+    "first": "Friday",
+    "second": "Fri eve",
+    "before": "arrival of the mail on",
+    "after": "with further intelligence from home",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 165,
+  "words": 313,
+  "words2": 313,
+  "differing_words": 5,
+  "substantive_words": 5,
+  "diffs": [
+   {
+    "first": "Baltic",
+    "second": "Baltie",
+    "before": "and baggage in the steamer",
+    "after": "having been conveyed there from",
+    "minor": false
+   },
+   {
+    "first": "government",
+    "second": "goverment",
+    "before": "are aroused to support the",
+    "after": "and avenge the insult Jeff",
+    "minor": false
+   },
+   {
+    "first": "Jeff",
+    "second": "Jef",
+    "before": "government and avenge the insult",
+    "after": "Davis has offered letters of",
+    "minor": false
+   },
+   {
+    "first": "receive",
+    "second": "recieve",
+    "before": "any quantity I did not",
+    "after": "a letter but one of",
+    "minor": false
+   },
+   {
+    "first": "respondents",
+    "second": "spondants",
+    "before": "but one of my cor",
+    "after": "very thoughtfully send me a",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 166,
+  "words": 318,
+  "words2": 319,
+  "differing_words": 5,
+  "substantive_words": 5,
+  "diffs": [
+   {
+    "first": "Spanish",
+    "second": "French",
+    "before": "none of our officers understanding",
+    "after": "and the Chief Engineer of",
+    "minor": false
+   },
+   {
+    "first": "particularly",
+    "second": "particularily",
+    "before": "we could observe The battery",
+    "after": "was a model of neatness",
+    "minor": false
+   },
+   {
+    "first": "fashioned",
+    "second": "fashion",
+    "before": "deck guns are the old",
+    "after": "carronades on slides The officers",
+    "minor": false
+   },
+   {
+    "first": "assists",
+    "second": "asst s",
+    "before": "in pay and rank The",
+    "after": "are petty",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 167,
+  "words": 347,
+  "words2": 345,
+  "differing_words": 14,
+  "substantive_words": 6,
+  "diffs": [
+   {
+    "first": "Chief s",
+    "second": "Chiefs",
+    "before": "like our own service The",
+    "after": "rank is about the same",
+    "minor": true
+   },
+   {
+    "first": "Crapaus",
+    "second": "Crapaud",
+    "before": "with the Ward Room Johnny",
+    "after": "is behind the age in",
+    "minor": false
+   },
+   {
+    "first": "privileges",
+    "second": "priviliges",
+    "before": "to him the honors and",
+    "after": "which the impor tance of",
+    "minor": false
+   },
+   {
+    "first": "Napier s",
+    "second": "Napiers",
+    "before": "them I learned they were",
+    "after": "of Glasgow but I cannot",
+    "minor": true
+   },
+   {
+    "first": "received",
+    "second": "recieved",
+    "before": "visit and the attention we",
+    "after": "and I hope to have",
+    "minor": false
+   },
+   {
+    "first": "day s",
+    "second": "days",
+    "before": "vessel Another steamer with twenty",
+    "after": "later news from the states",
+    "minor": true
+   },
+   {
+    "first": "today",
+    "second": "to day",
+    "before": "news from the states arrived",
+    "after": "to the great satisfaction of",
+    "minor": true
+   },
+   {
+    "first": "northern",
+    "second": "nothern",
+    "before": "prominent public building in the",
+    "after": "states volunteers enlisting and every",
+    "minor": false
+   },
+   {
+    "first": "volunteers",
+    "second": "voluteers",
+    "before": "building in the northern states",
+    "after": "enlisting and every form of",
+    "minor": false
+   },
+   {
+    "first": "pageantry",
+    "second": "peageantry",
+    "before": "of the dread and stern",
+    "after": "of war A strict blockade",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 168,
+  "words": 313,
+  "words2": 311,
+  "differing_words": 6,
+  "substantive_words": 4,
+  "diffs": [
+   {
+    "first": "June",
+    "second": "",
+    "before": "",
+    "after": "falling into the hands of",
+    "minor": false
+   },
+   {
+    "first": "stayed",
+    "second": "staid",
+    "before": "good news for I have",
+    "after": "here quite long enough The",
+    "minor": false
+   },
+   {
+    "first": "to day",
+    "second": "today",
+    "before": "Minister visited the French ships",
+    "after": "and was recieved with the",
+    "minor": true
+   },
+   {
+    "first": "valiant",
+    "second": "valaint",
+    "before": "not far behind especially the",
+    "after": "cannonier who was drunk as",
+    "minor": false
+   },
+   {
+    "first": "Louff",
+    "second": "Luff",
+    "before": "knots The cannonier and 1st",
+    "after": "indulged in a small row",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 169,
+  "words": 279,
+  "words2": 279,
+  "differing_words": 4,
+  "substantive_words": 2,
+  "diffs": [
+   {
+    "first": "Done",
+    "second": "",
+    "before": "",
+    "after": "last night and the former",
+    "minor": false
+   },
+   {
+    "first": "prepared",
+    "second": "pre pared",
+    "before": "afternoon so we shall be",
+    "after": "for a brush if anything",
+    "minor": true
+   },
+   {
+    "first": "Leat",
+    "second": "Lat",
+    "before": "old boat is measuring off",
+    "after": "in fine style We like",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 170,
+  "words": 263,
+  "words2": 264,
+  "differing_words": 3,
+  "substantive_words": 1,
+  "diffs": [
+   {
+    "first": "7",
+    "second": "1",
+    "before": "excursion for their health Lat",
+    "after": "25 N Long 80 56",
+    "minor": false
+   },
+   {
+    "first": "occured",
+    "second": "oc cured",
+    "before": "W Nothing of any importance",
+    "after": "to day engines working well",
+    "minor": true
+   }
+  ]
+ },
+ {
+  "leaf": 171,
+  "words": 296,
+  "words2": 295,
+  "differing_words": 8,
+  "substantive_words": 6,
+  "diffs": [
+   {
+    "first": "June",
+    "second": "",
+    "before": "",
+    "after": "armies A host of resignations",
+    "minor": false
+   },
+   {
+    "first": "received",
+    "second": "recieved",
+    "before": "to come back again I",
+    "after": "a letter from home with",
+    "minor": false
+   },
+   {
+    "first": "daytime",
+    "second": "day time",
+    "before": "fallen and that in the",
+    "after": "I have been ashore obtaining",
+    "minor": true
+   },
+   {
+    "first": "Ritchie",
+    "second": "Reitche",
+    "before": "Union on Wednes 12th Capt",
+    "after": "administering the oath to our",
+    "minor": false
+   },
+   {
+    "first": "government",
+    "second": "goverment",
+    "before": "were called out by the",
+    "after": "Southern Chivalry Bah The Ouizibo",
+    "minor": false
+   },
+   {
+    "first": "Ouizibo",
+    "second": "Orizibo",
+    "before": "government Southern Chivalry Bah The",
+    "after": "came in from San Francisco",
+    "minor": false
+   },
+   {
+    "first": "land",
+    "second": "",
+    "before": "over to the Saranac to",
+    "after": "leave three men who are",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 172,
+  "words": 295,
+  "words2": 299,
+  "differing_words": 16,
+  "substantive_words": 10,
+  "diffs": [
+   {
+    "first": "June",
+    "second": "",
+    "before": "",
+    "after": "will leave their bones Steaming",
+    "minor": false
+   },
+   {
+    "first": "low",
+    "second": "on",
+    "before": "sea very smooth The land",
+    "after": "the starboard side has been",
+    "minor": false
+   },
+   {
+    "first": "Guatemala",
+    "second": "Gautemala",
+    "before": "away to the westward The",
+    "after": "passed us at midnight on",
+    "minor": false
+   },
+   {
+    "first": "disgust",
+    "second": "dis gust",
+    "before": "fresh water to the great",
+    "after": "of the Assts Engs on",
+    "minor": true
+   },
+   {
+    "first": "Assts Engs",
+    "second": "Ass t Eng rs",
+    "before": "the great disgust of the",
+    "after": "on watch The crew have",
+    "minor": false
+   },
+   {
+    "first": "bestowed",
+    "second": "be stowed",
+    "before": "at home where charity is",
+    "after": "in many instances for the",
+    "minor": true
+   },
+   {
+    "first": "generously",
+    "second": "generous ly",
+    "before": "gallant men who have so",
+    "after": "come forward to the assistance",
+    "minor": true
+   },
+   {
+    "first": "brethren",
+    "second": "bretheren",
+    "before": "to the assistance of their",
+    "after": "Lat 7 11 N Long",
+    "minor": false
+   },
+   {
+    "first": "miserable",
+    "second": "miserably",
+    "before": "these latitudes The engines work",
+    "after": "and require constant watching Lat",
+    "minor": false
+   },
+   {
+    "first": "disagreeable",
+    "second": "disagreable",
+    "before": "and making the place as",
+    "after": "as it possibly could be",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 173,
+  "words": 295,
+  "words2": 297,
+  "differing_words": 9,
+  "substantive_words": 7,
+  "diffs": [
+   {
+    "first": "June",
+    "second": "",
+    "before": "",
+    "after": "The Gopher received some severe",
+    "minor": false
+   },
+   {
+    "first": "received",
+    "second": "recieved",
+    "before": "June The Gopher",
+    "after": "some severe knocks during the",
+    "minor": false
+   },
+   {
+    "first": "760",
+    "second": "460",
+    "before": "the S Distant from Acapulco",
+    "after": "miles Very dully on board",
+    "minor": false
+   },
+   {
+    "first": "55",
+    "second": "5 8",
+    "before": "shoals of skipjacks Lat 13",
+    "after": "N Long 95 24 W",
+    "minor": false
+   },
+   {
+    "first": "24",
+    "second": "2 8",
+    "before": "13 55 N Long 95",
+    "after": "W A rainy wet no",
+    "minor": false
+   },
+   {
+    "first": "almost",
+    "second": "al most",
+    "before": "no wind and the sea",
+    "after": "as smooth as a mill",
+    "minor": true
+   }
+  ]
+ },
+ {
+  "leaf": 174,
+  "words": 307,
+  "words2": 310,
+  "differing_words": 12,
+  "substantive_words": 6,
+  "diffs": [
+   {
+    "first": "June",
+    "second": "",
+    "before": "",
+    "after": "thread for adjusting the slides",
+    "minor": false
+   },
+   {
+    "first": "asthmatic",
+    "second": "asthmetic",
+    "before": "getting to be wheezy and",
+    "after": "but it is owing to",
+    "minor": false
+   },
+   {
+    "first": "stopped",
+    "second": "stopp ed",
+    "before": "the stern after the screw",
+    "after": "and one was hooked and",
+    "minor": true
+   },
+   {
+    "first": "9",
+    "second": "7",
+    "before": "M after a run of",
+    "after": "days from Panama the longest",
+    "minor": false
+   },
+   {
+    "first": "",
+    "second": "aw",
+    "before": "the water valves must give",
+    "after": "way and another hot job",
+    "minor": false
+   },
+   {
+    "first": "vouchsafed",
+    "second": "vouschafed",
+    "before": "hours longer detention was kindly",
+    "after": "us However we were quite",
+    "minor": false
+   },
+   {
+    "first": "coasting",
+    "second": "coast ing",
+    "before": "found the Cyane and several",
+    "after": "craft The harbor is an",
+    "minor": true
+   },
+   {
+    "first": "commenced",
+    "second": "comm enced",
+    "before": "town The rainy season has",
+    "after": "in good earnest for we",
+    "minor": true
+   },
+   {
+    "first": "prevails",
+    "second": "prevai",
+    "before": "Panama a cool breeze generally",
+    "after": "during the afternoon The scenery",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 175,
+  "words": 336,
+  "words2": 341,
+  "differing_words": 15,
+  "substantive_words": 9,
+  "diffs": [
+   {
+    "first": "remind",
+    "second": "re mind",
+    "before": "most scrupulously clean The streets",
+    "after": "one of the early days",
+    "minor": true
+   },
+   {
+    "first": "appearance",
+    "second": "app earance",
+    "before": "of paving by their primitive",
+    "after": "but as everyone goes on",
+    "minor": true
+   },
+   {
+    "first": "celebrating",
+    "second": "celebra ting",
+    "before": "day which the people were",
+    "after": "by extra cockfighting and horse",
+    "minor": true
+   },
+   {
+    "first": "spirit",
+    "second": "sport ?",
+    "before": "the cock pit where this",
+    "after": "is carried on in its",
+    "minor": false
+   },
+   {
+    "first": "gratifies",
+    "second": "gratiffies",
+    "before": "the stakes and as it",
+    "after": "two common features of the",
+    "minor": false
+   },
+   {
+    "first": "indispen",
+    "second": "indespen",
+    "before": "and blood it forms an",
+    "after": "sible institution to these towns",
+    "minor": false
+   },
+   {
+    "first": "one",
+    "second": "on",
+    "before": "elevating sport was the horsemanship",
+    "after": "one of the principal streets",
+    "minor": false
+   },
+   {
+    "first": "committee",
+    "second": "com ittee",
+    "before": "ever collects then the cleaning",
+    "after": "of buzzards pigs goats and",
+    "minor": false
+   },
+   {
+    "first": "justification",
+    "second": "purification",
+    "before": "curs contribute greatly to the",
+    "after": "of the town The people",
+    "minor": false
+   },
+   {
+    "first": "intelligen",
+    "second": "intelligent",
+    "before": "but they appear much more",
+    "after": "",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 176,
+  "words": 318,
+  "words2": 322,
+  "differing_words": 15,
+  "substantive_words": 8,
+  "diffs": [
+   {
+    "first": "June",
+    "second": "",
+    "before": "",
+    "after": "than that race which is",
+    "minor": false
+   },
+   {
+    "first": "now",
+    "second": "s ot",
+    "before": "is properly developed The steamers",
+    "after": "stop here to coal and",
+    "minor": false
+   },
+   {
+    "first": "oftener",
+    "second": "often",
+    "before": "to see our own people",
+    "after": "as well as to hear",
+    "minor": false
+   },
+   {
+    "first": "received",
+    "second": "recieved",
+    "before": "were among the passengers We",
+    "after": "our mail with ten days",
+    "minor": false
+   },
+   {
+    "first": "9",
+    "second": "f",
+    "before": "cheers The Cyane exercised her",
+    "after": "battery at target firing this",
+    "minor": false
+   },
+   {
+    "first": "onboard",
+    "second": "on board",
+    "before": "around A very quiet day",
+    "after": "last night it rained great",
+    "minor": true
+   },
+   {
+    "first": "until",
+    "second": "untill",
+    "before": "it ommitted to clear away",
+    "after": "late in the forenoon The",
+    "minor": false
+   },
+   {
+    "first": "finishing",
+    "second": "fin ishing",
+    "before": "true man of war style",
+    "after": "her salute long before us",
+    "minor": true
+   },
+   {
+    "first": "effect",
+    "second": "offect",
+    "before": "rapidity and make a finer",
+    "after": "A little powder burned in",
+    "minor": false
+   },
+   {
+    "first": "powder",
+    "second": "po w der",
+    "before": "a finer effect A little",
+    "after": "burned in this manner when",
+    "minor": true
+   }
+  ]
+ },
+ {
+  "leaf": 177,
+  "words": 327,
+  "words2": 326,
+  "differing_words": 6,
+  "substantive_words": 6,
+  "diffs": [
+   {
+    "first": "July",
+    "second": "",
+    "before": "",
+    "after": "we enter a port would",
+    "minor": false
+   },
+   {
+    "first": "police",
+    "second": "notice",
+    "before": "a port would ensure more",
+    "after": "than we have generally had",
+    "minor": false
+   },
+   {
+    "first": "lot",
+    "second": "tot",
+    "before": "the afternoon and an extra",
+    "after": "given to the Engineers by",
+    "minor": false
+   },
+   {
+    "first": "st",
+    "second": "t",
+    "before": "the Engineers by the Ass",
+    "after": "Engineers For myself the day",
+    "minor": false
+   },
+   {
+    "first": "pounds",
+    "second": "rounds",
+    "before": "fired upwards of one hundred",
+    "after": "last evening with blank cartridge",
+    "minor": false
+   },
+   {
+    "first": "recieving",
+    "second": "recieved",
+    "before": "days later news & I",
+    "after": "two letters and some papers",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 178,
+  "words": 308,
+  "words2": 312,
+  "differing_words": 13,
+  "substantive_words": 3,
+  "diffs": [
+   {
+    "first": "July",
+    "second": "",
+    "before": "",
+    "after": "nevertheless to see people who",
+    "minor": false
+   },
+   {
+    "first": "language",
+    "second": "lang uage",
+    "before": "people who could speak our",
+    "after": "once more We learned that",
+    "minor": true
+   },
+   {
+    "first": "today",
+    "second": "to day",
+    "before": "reading our papers and letters",
+    "after": "but the news indicate anything",
+    "minor": true
+   },
+   {
+    "first": "particularly",
+    "second": "par ticularly",
+    "before": "any suspicious vessels and more",
+    "after": "the mail steamer now due",
+    "minor": true
+   },
+   {
+    "first": "passed",
+    "second": "pass ed",
+    "before": "any form A small sloop",
+    "after": "us in shore during the",
+    "minor": true
+   },
+   {
+    "first": "pocket",
+    "second": "rocket",
+    "before": "clock and sent up a",
+    "after": "but we saw nothing I",
+    "minor": false
+   },
+   {
+    "first": "proceeded",
+    "second": "pro ceeded",
+    "before": "coaled here last night and",
+    "after": "on her voyage A comnet",
+    "minor": true
+   },
+   {
+    "first": "comnet",
+    "second": "commet",
+    "before": "proceeded on her voyage A",
+    "after": "was visible last night attracting",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 179,
+  "words": 300,
+  "words2": 300,
+  "differing_words": 10,
+  "substantive_words": 8,
+  "diffs": [
+   {
+    "first": "July",
+    "second": "",
+    "before": "",
+    "after": "in managing it they will",
+    "minor": false
+   },
+   {
+    "first": "pocket",
+    "second": "rocket",
+    "before": "lights and sent up a",
+    "after": "but our lookouts did not",
+    "minor": false
+   },
+   {
+    "first": "surprise",
+    "second": "suprise",
+    "before": "out She took us by",
+    "after": "being unexpected by the officers",
+    "minor": false
+   },
+   {
+    "first": "instantly",
+    "second": "instanter",
+    "before": "The Capt went on board",
+    "after": "and remained until near sundown",
+    "minor": false
+   },
+   {
+    "first": "until",
+    "second": "untill",
+    "before": "on board instantly and remained",
+    "after": "near sundown to the great",
+    "minor": false
+   },
+   {
+    "first": "appeared",
+    "second": "appeard",
+    "before": "of the 1st Lieut who",
+    "after": "very anxious to go on",
+    "minor": false
+   },
+   {
+    "first": "Engr",
+    "second": "Eng r",
+    "before": "news to the Engineers Chief",
+    "after": "Whipple has been ordered home",
+    "minor": true
+   },
+   {
+    "first": "Felt",
+    "second": "Peltz",
+    "before": "W and 1st Ass t",
+    "after": "is now in charge Our",
+    "minor": false
+   },
+   {
+    "first": "Fillian",
+    "second": "Fithian",
+    "before": "in charge Our Chief Mr",
+    "after": "is to be ordered home",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 180,
+  "words": 333,
+  "words2": 333,
+  "differing_words": 13,
+  "substantive_words": 9,
+  "diffs": [
+   {
+    "first": "July",
+    "second": "",
+    "before": "",
+    "after": "Mr Montgomery to our ship",
+    "minor": false
+   },
+   {
+    "first": "Hitchins",
+    "second": "Fitzhugh s",
+    "before": "Montgomery to our ship Mr",
+    "after": "orders did not come up",
+    "minor": false
+   },
+   {
+    "first": "Ti",
+    "second": "Wi",
+    "before": "not come up in the",
+    "after": "so we have a spare",
+    "minor": false
+   },
+   {
+    "first": "steamers",
+    "second": "steamer",
+    "before": "a few days untill the",
+    "after": "arrives when he will probably",
+    "minor": false
+   },
+   {
+    "first": "Asst s",
+    "second": "Assts",
+    "before": "ordered by Congress The 1st",
+    "after": "on the Lancaster were in",
+    "minor": true
+   },
+   {
+    "first": "flatter",
+    "second": "flutter",
+    "before": "Lancaster were in a great",
+    "after": "in consequence of this change",
+    "minor": false
+   },
+   {
+    "first": "Capt",
+    "second": "Cap",
+    "before": "charge of 1st Lieut Murray",
+    "after": "Mitchell having been dismissed at",
+    "minor": false
+   },
+   {
+    "first": "cheered",
+    "second": "cheerd",
+    "before": "The crew of the Le",
+    "after": "Mr Fitzhugh tremendously as he",
+    "minor": false
+   },
+   {
+    "first": "received",
+    "second": "recieved",
+    "before": "two officers from the Cyane",
+    "after": "the same compliment The oath",
+    "minor": false
+   },
+   {
+    "first": "refused",
+    "second": "refus ed",
+    "before": "Officer The men at first",
+    "after": "to take it unless the",
+    "minor": true
+   }
+  ]
+ },
+ {
+  "leaf": 181,
+  "words": 302,
+  "words2": 301,
+  "differing_words": 15,
+  "substantive_words": 11,
+  "diffs": [
+   {
+    "first": "he",
+    "second": "Gaett",
+    "before": "instanter under such circumstances for",
+    "after": "would become very arrogant and",
+    "minor": false
+   },
+   {
+    "first": "She",
+    "second": "The",
+    "before": "limit to his demands hereafter",
+    "after": "Lancaster sailed last evening for",
+    "minor": false
+   },
+   {
+    "first": "remain",
+    "second": "re main",
+    "before": "San Francisco where she will",
+    "after": "for the present so we",
+    "minor": true
+   },
+   {
+    "first": "She",
+    "second": "The",
+    "before": "Flag ship here once more",
+    "after": "Cyane will go to sea",
+    "minor": false
+   },
+   {
+    "first": "Sund 28th",
+    "second": "",
+    "before": "very brilliant in this port",
+    "after": "The steamer arrived Fri from",
+    "minor": false
+   },
+   {
+    "first": "except",
+    "second": "exceptione",
+    "before": "fighting but no decisive action",
+    "after": "in Missouri where the secession",
+    "minor": false
+   },
+   {
+    "first": "engagement",
+    "second": "engage ment",
+    "before": "position of the armies an",
+    "after": "must take place soon Success",
+    "minor": true
+   },
+   {
+    "first": "Fitchin",
+    "second": "Fitthian",
+    "before": "the Stars and Stripes Mr",
+    "after": "s orders came and he",
+    "minor": false
+   },
+   {
+    "first": "and",
+    "second": "",
+    "before": "Mr Fitchin s orders came",
+    "after": "he will leave in the",
+    "minor": false
+   },
+   {
+    "first": "leave",
+    "second": "left",
+    "before": "orders came and he will",
+    "after": "in the Golden Age yesterday",
+    "minor": false
+   },
+   {
+    "first": "Spick",
+    "second": "Frick",
+    "before": "at 3 o clock Mr",
+    "after": "will assume charge untill further",
+    "minor": false
+   },
+   {
+    "first": "barque",
+    "second": "bargue",
+    "before": "untill further orders An American",
+    "after": "arrived from San Francisco this",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 182,
+  "words": 339,
+  "words2": 345,
+  "differing_words": 17,
+  "substantive_words": 7,
+  "diffs": [
+   {
+    "first": "between",
+    "second": "betwen",
+    "before": "ship a ridiculous scene ensued",
+    "after": "the gentlemen ? of the",
+    "minor": false
+   },
+   {
+    "first": "laughed",
+    "second": "laug hed",
+    "before": "amusing to the men who",
+    "after": "and jested about it for",
+    "minor": true
+   },
+   {
+    "first": "relizin",
+    "second": "return",
+    "before": "the party ashore give a",
+    "after": "entertainment to some of the",
+    "minor": false
+   },
+   {
+    "first": "straight",
+    "second": "straught",
+    "before": "blowing fresh making a good",
+    "after": "and comparatively cool in the",
+    "minor": false
+   },
+   {
+    "first": "comparatively",
+    "second": "comparitively",
+    "before": "making a good straight and",
+    "after": "cool in the engine room",
+    "minor": false
+   },
+   {
+    "first": "intelligence",
+    "second": "intelli gence",
+    "before": "ten days later dates and",
+    "after": "of a battle near Manassas",
+    "minor": true
+   },
+   {
+    "first": "immediately",
+    "second": "im mediately",
+    "before": "heavy engagement will be fought",
+    "after": "for the forces are close",
+    "minor": true
+   },
+   {
+    "first": "privateers",
+    "second": "priviteers",
+    "before": "to the Union boys The",
+    "after": "from the south are making",
+    "minor": false
+   },
+   {
+    "first": "fluttering",
+    "second": "flutt ering",
+    "before": "the south are making a",
+    "after": "among the merchantmen some twenty",
+    "minor": true
+   },
+   {
+    "first": "",
+    "second": "J",
+    "before": "the states occurred Fri morning",
+    "after": "Cyrus one of the marines",
+    "minor": false
+   },
+   {
+    "first": "crews",
+    "second": "crew",
+    "before": "but little impression on the",
+    "after": "who played their games and",
+    "minor": false
+   },
+   {
+    "first": "without",
+    "second": "with out",
+    "before": "and carried on their jokes",
+    "after": "any regard to the sad",
+    "minor": true
+   }
+  ]
+ },
+ {
+  "leaf": 183,
+  "words": 115,
+  "words2": 116,
+  "differing_words": 3,
+  "substantive_words": 1,
+  "diffs": [
+   {
+    "first": "expressing",
+    "second": "expr essing",
+    "before": "and a rough way of",
+    "after": "it A party of ladies",
+    "minor": true
+   },
+   {
+    "first": "time",
+    "second": "tune",
+    "before": "evening with some favorite Spanish",
+    "after": "accompanied with a harp At",
+    "minor": false
+   }
+  ]
+ },
+ {
+  "leaf": 184,
+  "words": 0,
+  "words2": 0,
+  "differing_words": 0,
+  "substantive_words": 0,
+  "diffs": []
+ },
+ {
+  "leaf": 185,
+  "words": 0,
+  "words2": 0,
+  "differing_words": 0,
+  "substantive_words": 0,
+  "diffs": []
+ },
+ {
+  "leaf": 186,
+  "words": 0,
+  "words2": 0,
+  "differing_words": 0,
+  "substantive_words": 0,
+  "diffs": []
+ },
+ {
+  "leaf": 187,
+  "words": 0,
+  "words2": 0,
+  "differing_words": 0,
+  "substantive_words": 0,
+  "diffs": []
+ },
+ {
+  "leaf": 188,
+  "words": 0,
+  "words2": 0,
+  "differing_words": 0,
+  "substantive_words": 0,
+  "diffs": []
+ },
+ {
+  "leaf": 189,
+  "words": 0,
+  "words2": 0,
+  "differing_words": 0,
+  "substantive_words": 0,
+  "diffs": []
+ },
+ {
+  "leaf": 190,
+  "words": 0,
+  "words2": 0,
+  "differing_words": 0,
+  "substantive_words": 0,
+  "diffs": []
+ },
+ {
+  "leaf": 191,
+  "words": 0,
+  "words2": 0,
+  "differing_words": 0,
+  "substantive_words": 0,
+  "diffs": []
+ }
+]

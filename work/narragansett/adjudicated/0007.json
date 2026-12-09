@@ -1,0 +1,43 @@
+[
+ {
+  "first": "considering",
+  "second": "consid ing",
+  "correct": "consid-ing",
+  "verdict": "second",
+  "note": "Writer broke the word consid- / ing across the line and left out 'er'."
+ },
+ {
+  "first": "36",
+  "second": "30",
+  "correct": "30",
+  "verdict": "second",
+  "note": "Long 70° 30' W."
+ },
+ {
+  "first": "two",
+  "second": "too",
+  "correct": "too",
+  "verdict": "second"
+ },
+ {
+  "first": "grated",
+  "second": "greeted",
+  "correct": "greeted",
+  "verdict": "second",
+  "note": "No closed a after gr; the letters are g-r-e-e-t-e-d (writer's spelling)."
+ },
+ {
+  "first": "grating",
+  "second": "greeting",
+  "correct": "greting",
+  "verdict": "neither",
+  "note": "Line-end word reads g-r-e-t-i-n-g with one e; no a."
+ },
+ {
+  "first": "our",
+  "second": "over",
+  "correct": "our",
+  "verdict": "first",
+  "note": "Line end 'our' (o-u-r), no e."
+ }
+]

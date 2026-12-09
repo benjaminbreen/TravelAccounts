@@ -1,0 +1,37 @@
+{
+  "leaf": 95,
+  "kind": "journal",
+  "running_head": "Callao.",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "",
+      "date_iso": "1860-09-23",
+      "place_ms": "Callao",
+      "courses": [],
+      "winds": [],
+      "margin": "",
+      "text": "other honors usually shown to such\nhigh dignitaries. His visit was a\nsuprise in part. the commanding officer\nof the L[?] having received notice of his visit\nonly half an hour before he came onboard.\nThe Flag officer and Captain were both in\nLima and hurried down but they were too\nlate and met him returning from the\nship. The President then visited the\nFrench sloop of war and was saluted as\nbefore. Johnny although taken by suprise,\ncarried out the civilities with the promptness\nand alacrity peculiar to their nation, and\nshowed his ship to be in thorough discipline.\nA large^number^ of the young officers of the different\nships in the squadron were ashore last night\non a frolic, to see the town and people\nand other things of importance. After\nrolling ten pins for an hour or more.\nwe took a turn around town visited the\ndance houses and some other houses of\nrather questionable reputation observed life\nin Callao. our feeling was more of disgust\nthan any other character. and we went off\nto the ships in one boat - twelve in the party,\nsinging a lively song perfectly satisfied with\nour visit.",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Wednes 26th",
+      "date_iso": "1860-09-26",
+      "place_ms": "Callao",
+      "courses": [],
+      "winds": [],
+      "margin": "",
+      "text": "A very dull day. nothing of\nany importance to notice. Some of the\nmen who have been ashore on liberty returned\nas drunk as drunk could be. Three\nof these worthies. had some difficulty with\nsome of the Peruvian officers and were\nconfined in the Callaboose, and returned",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "The first entry continues from leaf 0094 (Sunday 23rd) with no day mark, so date_ms is empty and date_iso 1860-09-23 is carried over. 'Wednes 26th' is as written; date_iso is inferred from the weekday (26 September 1860 was a Wednesday). Doubtful: 'L[?]' (the writer's abbreviation for the Lancaster, probably), 'number' interlined above 'large', 'Johnny' (spelled 'Johny' on leaf 0092), 'importance' (the final letters are hard to read), and 'Callaboose' (the jail, as written). The entry runs to the foot of the leaf and continues on the next leaf. Overlap with the bottom half was transcribed once.",
+  "summary": "Callao, September 23 to 26. The President of Peru makes a visit to the Lancaster and the French sloop of war; the Lancaster's commander received only half an hour's notice. Young officers from the squadron spend a night ashore; the writer's party goes to dance houses and other places in town, and returns by boat. On Wednesday the 26th the men who had been ashore on liberty come back drunk, and three of them are put in the Callaboose after a quarrel with Peruvian officers."
+}

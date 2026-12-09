@@ -1,0 +1,33 @@
+{
+ "leaf": 65,
+ "kind": "journal",
+ "running_head": "Pacific Ocean",
+ "entries": [
+  {
+   "continued": false,
+   "date_ms": "Wednes ~~2d~~ 1st",
+   "date_iso": "1860-08-01",
+   "place_ms": "Pacific Ocean",
+   "margin": "Aug.",
+   "text": "The wind moderated and\nhauled around to the southward last\nnight. and all sail was made. a very\nheavy swell running from the west. made\nthe ship roll heavily. A Spanish bark was\nclose to us this morning. on the port beam\nand keep us company for a time when\nshe shered off and run acrossed our stern.\nabout a mile when she hauled on the same\ncourse as ourselves. keeping in sight. The weather\nis quite warm and pleasant. and seems like\nour old run to Rio.\nLat. 36° 28' S.\nLong. 76° 40' W.",
+   "lat_ms": "Lat. 36° 28' S.",
+   "lon_ms": "Long. 76° 40' W.",
+   "lat": -36.4667,
+   "lon": -76.6667
+  },
+  {
+   "continued": false,
+   "date_ms": "Thurs 3d.",
+   "date_iso": "1860-08-02",
+   "place_ms": "Pacific Ocean",
+   "margin": "",
+   "text": "A light breeze this forenoon, but\nit increased to a moderate gale. in the\nafternoon. For once in his natural life.\nTimothy _carried sail_. the topgallantsails were\ncarried untill they were of no use. and after\nthey were furled. the topsails were carried with a\nhardihood perfectly astounding in this ship.\nOur friend the Don. and another ship was\nto leeward. and I have a wicked misgiving that.\nthis uncommon piece of daring was displayed.\nto give the Don and the other neighbor a\nproper idea of the way sail is carried upon\nan American man-of-war. than from any ~~of~~\nself reliance or strength of character of his own.\nÆsop's fable to the letter. often time and place\nmake timid men bold.\nLat. 35° 32' S.\nLong. 74° 38' W",
+   "lat_ms": "Lat. 35° 32' S.",
+   "lon_ms": "Long. 74° 38' W",
+   "lat": -35.5333,
+   "lon": -74.6333
+  }
+ ],
+ "uncertain": "Date of first entry: the writer struck a figure (2d?) and wrote 1st. Second entry is written 'Thurs 3d' but Thursday was 2 August 1860 (1 Aug was Wednesday); date_iso set to 08-02, as the weekday and sequence indicate, though the writer's numeral is 3. 'shered' and 'acrossed' as written (second possibly 'across'). 'neighbor' written with a long-f-like b. 'Timothy' underlined text is 'carried sail'. Superscript mark above 'Timothy' and 'For' is a capital flourish.",
+ "summary": "At sea off Chile. A Spanish bark keeps company on 1 August. On the next day the writer remarks that the captain ('Timothy') for once carried sail in a moderate gale, to impress a Spanish 'Don' and another ship to leeward. Positions given."
+}

@@ -1,0 +1,22 @@
+[
+  {
+    "first": "",
+    "second": "Oct Wednes 17",
+    "correct": "Oct Wednes 17",
+    "verdict": "equivalent",
+    "note": "margin date; first reading has it in date_ms"
+  },
+  {
+    "first": "Excelleney",
+    "second": "Excellency",
+    "correct": "Excellency",
+    "verdict": "second",
+    "note": "writer's c is formed like e throughout"
+  },
+  {
+    "first": "have",
+    "second": "are",
+    "correct": "are",
+    "verdict": "second"
+  }
+]

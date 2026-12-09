@@ -1,0 +1,42 @@
+{
+  "leaf": 115,
+  "kind": "journal",
+  "running_head": "Panama",
+  "entries": [
+    {
+      "continued": false,
+      "date_ms": "Nov 1st Thurs[day].",
+      "date_iso": "1860-11-01",
+      "place_ms": "",
+      "text": "Coali[n]g ship and doing nothi[n]g\ngenerally. The Mutinee is here again and sailed\ninto port- under canvass.",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Fri[day] 2d.",
+      "date_iso": "1860-11-02",
+      "place_ms": "",
+      "text": "Nothing worthy of notice occured\nto day. Rain and rodste[?] is the order of the\nday.",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "continued": false,
+      "date_ms": "Sat[urday] 3d.",
+      "date_iso": "1860-11-03",
+      "place_ms": "",
+      "text": "Miss Fany increased the ships\ncompany by a dozen puppies this morning to the\ngreat interest- . The operation commenced last-\nnight- about- 12 o'clock. when she carried the first-\none and put- in Henrys hammock. In attempti[n]g\nto get- in herself she awoke him. when he got-\nup and put- her in a box and covered her from\nthe rain. Her attachment- to her master is very strong\nas her actions last- night- show. To day she will not-\npermit any one but- him to handle her progeny.\nThis evening seven were taken away from her as\nthe whole family is rather large for one.\nA heavy swell has been running all day,\nand the ship rolled so heavy as to suspend operat[clipped]\nin the lighter. A small lake was turned out-\nagain as usual. This entry will pass for Fri\nand Sat- both. as it- is dated one day ahead.\nNothing of importance has occurred to day.\nCunningham came aboard and made us a call this\nafternoon, the first we have recieved from the\nLancaster. Upham the Paymasters Clerk left\nthe ship this morning for home. being disgusted\nwith the service, and this ship in particular. He\nhas a very unfortunate disposition. which makes\nhim very disagreeable when he has the sulks. and\nhis departure will not be very much regretted.\nOne of the ordinary seaman. Evans has been appointed\nhis successor. and appears to be fully competent",
+      "lat_ms": "",
+      "lon_ms": "",
+      "lat": null,
+      "lon": null
+    }
+  ],
+  "uncertain": "'rodste[?]' (2 Nov) is doubtful, and 'operat[clipped]' is cut off at the edge of the image. 'to the great interest- .' is as written, with an apparent gap. 'One of the ordinary seaman. Evans has been appointed' is as written and lacks a verb. 'occured' and 'recieved' are as written. The 3 Nov entry runs off the foot of the page mid-sentence ('fully competent') and continues on leaf 0116. Page number faint, not read.",
+  "summary": "Panama, 1 to 3 November 1860. The ship is coaling, and the Mutinee comes into port under canvas on the 1st; rain on the 2nd. The entry for Saturday 3rd, which the writer says stands for Friday and Saturday both, tells how the ship's dog Miss Fany has a dozen puppies, the first in Henry's hammock. A heavy swell stops work in the lighter. Cunningham calls from the Lancaster, the first visit from that ship. Upham, the Paymaster's clerk, leaves the ship for home disgusted with the service, and the ordinary seaman Evans is appointed in his place."
+}

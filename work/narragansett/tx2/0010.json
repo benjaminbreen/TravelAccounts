@@ -1,0 +1,34 @@
+{
+ "leaf": 10,
+ "kind": "journal",
+ "running_head": "Atlantic Ocean.",
+ "entries": [
+  {
+   "continued": false,
+   "date_ms": "April Mond 9",
+   "date_iso": "1860-04-09",
+   "place_ms": "Atlantic Ocean.",
+   "text": "Weather very fine with light, with some\nswell ship rolling heavily. At 11-30 A M shook\nreefs out of topsails and set top gallant sails\nwhich eased the ship very much. A large ship\nshowing English Colors passed us some 3 miles\nto windard steering to the Northerd starboard\ntacks aboard. Saw a sail right astern but soon\nsunk her. At 5 P M wore ship wind light\nfrom E. Nothing of any importance occurred\ntoday; some of the hands working on the engines and\nboilers"
+  },
+  {
+   "continued": false,
+   "date_ms": "Sund 8th",
+   "date_iso": "1860-04-08",
+   "place_ms": "Atlantic Ocean.",
+   "text": "Sund 8th Lat 33° 40' N    Lat 32° 1' N\nLong 58° 51' W    Long .",
+   "lat_ms": "Lat 33° 40' N",
+   "lon_ms": "Long 58° 51' W",
+   "lat": 33.67,
+   "lon": -58.85
+  },
+  {
+   "continued": false,
+   "date_ms": "Tues 10th",
+   "date_iso": "1860-04-10",
+   "place_ms": "Atlantic Ocean.",
+   "text": "Started fires this morning and\nstarted the Engines about noon, wind very\nlight from the South. saw a sail on the\nStarboard quarter, and another astern; we\nsoon left them after we commenced steaming\nA finback whale and a blackfish sported\naround the ship this morning, and a albicore\nwas seen once or twice.\nWe have had a very good opportunity to try\nour steaming powers today as the sea has been\nvery smooth and very little wind, but the\nlog shows no improvement in speed, and she rolls\nlike a log, while under steam. 8½ knots, 60\nturns of the Screw is the best time we have made\nThe greater part we have been running 7, 7, 5- &c[?]\nEngine making from 48 to 50 turns. The Capt[ain]\nhas restricted the amount of coal to 40 buckets\na watch which of course cuts down the steam.\nFools and rincompoops are not all dead\nyet and some of them go to sea."
+  }
+ ],
+ "uncertain": "Pencil [5] at top right. 'April' is in the margin above 'Mond 9'. The Lat/Long line after the Monday entry is headed 'Sund 8th' and has a second Lat 32° 1' N with the Long left blank (probably for the 9th; recorded in text only). 'sunk her' (sail sunk below horizon), 'albicore', 'rincompoops' copied as read; '7, 7, 5- &c' is doubtful. 'windard' as written.",
+ "summary": "Mid-Atlantic, April 1860: heavy rolling, an English ship passes to windward, a sail sinks astern; on the 10th engines started in light wind, whales and an albicore seen, speed 8½ knots at 60 turns, the captain limits coal to 40 buckets a watch, and the writer remarks on fools going to sea."
+}

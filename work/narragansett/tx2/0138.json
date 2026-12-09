@@ -1,0 +1,45 @@
+{
+ "leaf": 138,
+ "kind": "journal",
+ "running_head": "Callao.",
+ "entries": [
+  {
+   "continued": true,
+   "date_ms": "",
+   "date_iso": "1861-01-20",
+   "place_ms": "Callao.",
+   "margin": "Jan",
+   "text": "— they will settle the differences peaceably\nand allow the affairs of the nation to go on\nin their usual manner. I had two letters from\nhome with good news. and all well.\nSome of the Asst Engineers of the Bachanta\nmade us a short call this afternoon and\nwere much pleased with their reception.\nThe weather has been very fine. and everything is\nquiet.",
+   "lat_ms": "",
+   "lon_ms": "",
+   "lat": null,
+   "lon": null
+  },
+  {
+   "continued": false,
+   "date_ms": "Wednes 23d,",
+   "date_iso": "1861-01-23",
+   "place_ms": "Callao.",
+   "margin": "",
+   "text": "Wednes[day] 23d, The Admiral inspected the Calypso\nto day. and put them through a genuine course of\nsprouts[?] as the expression goes. and he did not\nhesitate to give the orders himself. and in a way\nthat expressed his will. Several American ships came\nin this morning, and the harbour begins to look\nlively again. I went ashore this forenoon and\nindulged in a bath on the beach. near the ice\nhouse. and it is the first time I have been in\nthe salt water for years. The water was very cold\nand I made my exit in a few minutes after I went\nin. A little practice will soon accustom me to it;\nand it will be a very refreshing recreation while we\nremain here.",
+   "lat_ms": "",
+   "lon_ms": "",
+   "lat": null,
+   "lon": null
+  },
+  {
+   "continued": false,
+   "date_ms": "Fri 25th,",
+   "date_iso": "1861-01-25",
+   "place_ms": "Callao.",
+   "margin": "",
+   "text": "Fri[day] 25th, The Saranac arrived this morning\nfrom a cruise to look for the Levant. but she heard\nno tidings of her. She looks rather rusty now, but a\nfew weeks in port will change her appearance. She is\nto remain here two weeks. and then to proceed to Valparaiso\nWe are to remain here two months longer playing guard\nboat for Callao. and doing nothing at all; a most\nindolent life. One of their officers (the Purser) got most\ngloriously tight on board of our ship this evening. at[?]\nwent away in high dudgeon at some fancied affront\nto his dignity. Naval officers have a peculiar weakness for",
+   "lat_ms": "",
+   "lon_ms": "",
+   "lat": null,
+   "lon": null
+  }
+ ],
+ "uncertain": "Page number [133] top right. Page opens mid-sentence; 'Jan' in left margin; text continues from previous leaf. 'sprouts' (course of sprouts) doubtful. 'at went away' after 'evening.' doubtful reading, perhaps a mark for 'and'. 'Saranac' and 'Levant' as written. 'Asst' kept unexpanded. Entry Fri 25th ends 'weakness for' and continues on next leaf. Weekday abbreviations expanded by me.",
+ "summary": "At Callao, late January 1861: the Admiral inspects the Calypso; the writer bathes on the beach near the ice house; the Saranac arrives from a cruise looking for the Levant; the Narragansett is to stay two months more as guard boat; a Saranac purser gets drunk aboard."
+}

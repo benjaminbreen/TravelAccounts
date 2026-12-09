@@ -1,0 +1,31 @@
+{
+  "leaf": 23,
+  "kind": "journal",
+  "running_head": "Atlantic Ocean",
+  "entries": [
+    {
+      "continued": true,
+      "date_ms": "Mond[ay] 14th",
+      "date_iso": "1860-05-14",
+      "place_ms": "",
+      "text": "in his gullet. and after a\nfew choice cutlets were appropriated for Jacks'\nmess, and also his jaws taken out, his remains\nwere thrown overboard as a warning to all\nother sharks not to trust to appearances.\nHe was quite a small one, about five or\nsix feet long, and two rows of teeth around\neach jaw. Our mess had a piece fried for\nsupper, which some of the dainty young men\nof this mess pretended to consider a great\ndelicacy; but copious doses of Worcestershire sauce\nand catsup to make it go down. Some\nfeeble attempts at wit were made after\ntea, by one or two of the aforesaid young men,\nbut they were promptly frowned down by the\nolder members of the mess, on the ground that\nany undue exercise of that faculty, while under\nthe influence of Shark meat would certainly be\nfollowed by a corresponding fit of stupidity,\nat some subsequent time. A sail was\nreported, but too distant to make out.\nLat 10° 39' S\nLong 33° 02' W",
+      "lat_ms": "Lat 10° 39' S",
+      "lon_ms": "Long 33° 02' W",
+      "lat": -10.65,
+      "lon": -33.0333
+    },
+    {
+      "continued": false,
+      "date_ms": "Tues[day] 15th",
+      "date_iso": "1860-05-15",
+      "place_ms": "",
+      "text": "Saw several sails today, one of\nwhich was a large merchant ship supposed\nto be the same one that we passed May 3d.\nMeasured the coal remaing in the bunkers\nto day and found seventeen tons and a fraction.\nLight winds and calm, with a very heavy\nground swell running from the S. One\nwhole mile of Lat was made today, therby\nshowing some things can be done as well as\nothers.\nLat 10° 40' S\nLong 32° 51' W",
+      "lat_ms": "Lat 10° 40' S",
+      "lon_ms": "Long 32° 51' W",
+      "lat": -10.6667,
+      "lon": -32.85
+    }
+  ],
+  "uncertain": "The 14th entry carries on from leaf 0022 ('Nothing but a piece of pork was found' + 'in his gullet.'), and the date is repeated in the margin. 'remaing' as written. The 15th's Lat/Long line closes the page. No other doubtful readings. Page is the last of the requested range.",
+  "summary": "Still becalmed in the South Atlantic, 14 to 15 May 1860, at about 10 degrees S, 33 degrees W. The shark is eaten at the mess and its jaws kept. A sail is reported and then a large merchant ship seen. The coal in the bunkers is measured at seventeen tons and a fraction. One mile of latitude is made on 15 May."
+}

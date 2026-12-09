@@ -1,0 +1,16 @@
+[
+ {
+  "first": "37",
+  "second": "39",
+  "correct": "39",
+  "verdict": "second",
+  "note": "Long 39° 54'; the 9 appears written over a 7"
+ },
+ {
+  "first": "9½",
+  "second": "9 1/2",
+  "correct": "9½",
+  "verdict": "equivalent",
+  "note": "fraction notation"
+ }
+]

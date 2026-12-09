@@ -1,0 +1,37 @@
+[
+  {
+    "first": "1",
+    "second": "1st",
+    "correct": "1st",
+    "verdict": "second",
+    "note": "'st' written superscript, not supplied"
+  },
+  {
+    "first": "",
+    "second": "&c",
+    "correct": "&c",
+    "verdict": "second",
+    "note": "'Capt &c.'"
+  },
+  {
+    "first": "slatten",
+    "second": "slattern",
+    "correct": "slattern",
+    "verdict": "second",
+    "note": ""
+  },
+  {
+    "first": "Yanke",
+    "second": "Yankee",
+    "correct": "Yanke",
+    "verdict": "first",
+    "note": "writer's spelling"
+  },
+  {
+    "first": "acc",
+    "second": "occu",
+    "correct": "occu[clipped]",
+    "verdict": "unreadable",
+    "note": "'occu' then a blot at the clipped right edge"
+  }
+]
